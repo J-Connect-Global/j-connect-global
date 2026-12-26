@@ -295,39 +295,18 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-12-26",
     "last_verified": "2026-12-26",
-    "tags": [
-      "銀行口座",
-      "本人確認",
-      "A1"
-    ],
+    "tags": ["銀行口座", "本人確認", "A1"],
     "home_visible": false,
     "home_order": 70,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/bank-account-phrases/",
-    "situation": [
-      "bank",
-      "appointment",
-      "administration"
-    ],
-    "goal": [
-      "new-arrival",
-      "daily-life"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "writing",
-      "reading"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["bank", "appointment", "administration"],
+    "goal": ["new-arrival", "daily-life"],
+    "level": ["A1", "A2"],
+    "skill": ["speaking", "listening", "writing", "reading"],
+    "duration": ["30min"],
     "official_sources": [
       {
         "title": "Verbraucherzentrale：Goldene Regeln für sicheres Onlinebanking（2026年12月2日確認）",
@@ -339,16 +318,8 @@
       }
     ],
     "disclaimer_type": "finance_language",
-    "related_articles": [
-      "behoerde-anmeldung-phrases",
-      "health-insurance-phrases",
-      "telephone-phrases"
-    ],
-    "related_living_guides": [
-      "bank-account-germany",
-      "germany-first-30-days",
-      "schufa-guide"
-    ],
+    "related_articles": ["behoerde-anmeldung-phrases", "health-insurance-phrases", "telephone-phrases"],
+    "related_living_guides": ["bank-account-germany", "germany-first-30-days", "schufa-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -497,40 +468,18 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-12-26",
     "last_verified": "2026-12-26",
-    "tags": [
-      "電話",
-      "予約",
-      "聞き返し",
-      "留守番電話",
-      "A1",
-      "A2"
-    ],
+    "tags": ["電話", "予約", "聞き返し", "留守番電話", "A1", "A2"],
     "home_visible": false,
     "home_order": 110,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/telephone-phrases/",
-    "situation": [
-      "phone",
-      "appointment"
-    ],
-    "goal": [
-      "daily-life",
-      "new-arrival",
-      "employment",
-      "healthcare"
-    ],
-    "level": [
-      "A1"
-    ],
-    "skill": [
-      "speaking",
-      "listening"
-    ],
-    "duration": [
-      "5min"
-    ],
+    "situation": ["phone", "appointment"],
+    "goal": ["daily-life", "new-arrival", "employment", "healthcare"],
+    "level": ["A1"],
+    "skill": ["speaking", "listening"],
+    "duration": ["5min"],
     "official_sources": [
       {
         "title": "DIN：都市名を使う綴り用語表と任意の利用（2026年11月27日確認）",
@@ -538,17 +487,8 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "appointment-phrase",
-      "hospital-phrases",
-      "work-email-phrases",
-      "auslaenderbehoerde-residence-phrases"
-    ],
-    "related_living_guides": [
-      "anmeldung-guide",
-      "health-insurance-guide",
-      "bank-account-germany"
-    ],
+    "related_articles": ["appointment-phrase", "hospital-phrases", "work-email-phrases", "auslaenderbehoerde-residence-phrases"],
+    "related_living_guides": ["anmeldung-guide", "health-insurance-guide", "bank-account-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",

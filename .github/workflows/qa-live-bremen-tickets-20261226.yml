@@ -1,0 +1,113 @@
+name: Live Bremen article checks
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-bremen-tickets-20261226.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-bremen:
+    if: github.head_ref == 'qa/live-bremen-tickets-20261226'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned Chromium test dependency
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+      - name: Check Japanese and English production pages
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          
+          const origin = 'https://j-connect-global.com';
+          const expected = '7db86b40c0e0ffe447335c72d160cf645c4c2755';
+          const bremenPath = lang => '/germany/' + lang + '/living/bremen-weekend-trip/';
+          const readManifest = async () => {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
+              {cache: 'no-store', signal: AbortSignal.timeout(20000)});
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          };
+          
+          let deployment;
+          for (let attempt = 0; attempt < 20; attempt++) {
+            deployment = await readManifest();
+            if (deployment === expected) break;
+            await new Promise(resolve => setTimeout(resolve, 7500));
+          }
+          assert.equal(deployment, expected, 'Unexpected live deployment');
+          
+          const browser = await chromium.launch({headless: true});
+          const results = [];
+          try {
+            for (const lang of ['ja', 'en']) {
+              for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({viewport: {width, height: 980}, locale: lang});
+                const errors = [];
+                const earlyMap = [];
+                page.on('pageerror', error => errors.push(error.message));
+                page.on('request', request => {
+                  const url = new URL(request.url());
+                  if (url.hostname === 'maps.googleapis.com' || url.hostname === 'maps.google.com' ||
+                      url.hostname === 'www.google.com' && url.pathname.startsWith('/maps')) {
+                    earlyMap.push(url.origin + url.pathname);
+                  }
+                });
+                const url = origin + bremenPath(lang);
+                const response = await page.goto(url, {waitUntil:'domcontentloaded'});
+                assert.equal(response.status(), 200);
+                assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);
+                const body = page.locator('.article-body');
+                const text = await body.textContent();
+                const phrases = lang === 'ja'
+                  ? ['短距離券（KurzstreckenTicket）','3.40ユーロ','9.50ユーロ','2027年1月1日','3.50ユーロ','9.80ユーロ','6〜14歳']
+                  : ['short-hop ticket (KurzstreckenTicket)','€3.40','€9.50','1 January 2027','€3.50','€9.80','aged 6 to 14'];
+                for (const phrase of phrases) assert(text.includes(phrase), lang + ' missing ' + phrase);
+                for (const suffix of ['einzeltickets','tagestickets']) {
+                  assert.equal(await body.locator('a[href="https://www.vbn.de/tickets/' + suffix + '"]').count(), 1);
+                }
+                const sources = await page.locator('.article-hero-image, .article-body img').evaluateAll(async elements => {
+                  const readable = elements.filter(img => !img.getAttribute('src')?.includes('/icons/') &&
+                    !img.classList.contains('icon') && img.getAttribute('aria-hidden') !== 'true');
+                  return Promise.all(readable.map(async img => {
+                    img.loading = 'eager';
+                    await img.decode();
+                    return [img.currentSrc, img.naturalWidth];
+                  }));
+                });
+                assert(sources.length >= 23);
+                assert(sources.every(([,width]) => width > 0));
+                assert(sources.some(([url]) => url.includes('/bremen-weekend-trip-guide-map-v2')));
+                const toc = page.locator('.article-mobile-toc summary');
+                if (await toc.isVisible()) await toc.click();
+                const item = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                const hash = await item.getAttribute('href');
+                await item.click();
+                assert.equal(decodeURIComponent(new URL(page.url()).hash), decodeURIComponent(hash));
+                assert(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
+                assert.deepEqual(errors, []);
+                assert.deepEqual(earlyMap, []);
+                results.push({lang, width, images: sources.length, rates: true, toc: true});
+                await page.close();
+              }
+            }
+          } finally {
+            await browser.close();
+          }
+          assert.equal(await readManifest(), expected);
+          assert.equal(results.length, 6);
+          console.log(JSON.stringify({deployment, results}));
+          JS

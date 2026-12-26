@@ -1220,7 +1220,7 @@
     "status": "published",
     "published_at": "2026-08-08",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "ドイツ雇用",
       "失業率",
@@ -1256,9 +1256,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-08-31"
+      "reviewed_by": "J-Connect編集部（連邦雇用庁の8月の発表）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-01"
     }
   },
   {
@@ -1274,14 +1274,14 @@
     "content_type": "news",
     "source_type": "manual",
     "area": "ドイツ全土",
-    "summary": "ドイツの2026年7月消費者物価指数は前年同月比2.8％、前月比0.8％の暫定値。全国平均と各家庭の負担が違う理由、食費・エネルギー・固定費を自分の家計で確かめる方法を解説します。",
+    "summary": "ドイツの2026年7月消費者物価指数は前年同月比2.8％、前月比0.8％で、確報も暫定値と一致しました。全国平均と各家庭の負担が違う理由、食費・エネルギー・固定費を自分の家計で確かめる方法を解説します。",
     "url": "/germany/ja/events/news/germany-inflation-july-2026/",
     "markdown_path": "/content/events/news/germany-inflation-july-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "ドイツ物価",
       "インフレ",
@@ -1317,9 +1317,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-08-13"
+      "reviewed_by": "J-Connect編集部（連邦統計局の7月の確報）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-01"
     }
   },
   {
@@ -1522,7 +1522,7 @@
   },
   {
     "id": "N012",
-    "title": "ドイツGDPは2026年4〜6月期に0.2％増｜暮らしと仕事への意味",
+    "title": "ドイツの2026年4〜6月期GDP、速報の0.2％増から0.3％増に改定｜暮らしと仕事への意味",
     "slug": "germany-gdp-q2-2026",
     "image_url": "/assets/img/events/germany-gdp-q2-2026.webp",
     "image": "/assets/img/events/germany-gdp-q2-2026.webp",
@@ -1533,14 +1533,14 @@
     "content_type": "news",
     "source_type": "manual",
     "area": "ドイツ全土",
-    "summary": "ドイツの2026年第2四半期実質GDPは前期比0.2％増。小幅なプラスを好景気と即断せず、仕事、賃金、家計、求人とどう結び付けて読むかを一般の生活者向けに解説します。",
+    "summary": "ドイツの2026年第2四半期実質GDPは速報で前期比0.2％増、詳細発表で0.3％増。小幅なプラスを好景気と即断せず、仕事、賃金、家計、求人とどう結び付けて読むかを一般の生活者向けに解説します。",
     "url": "/germany/ja/events/news/germany-gdp-q2-2026/",
     "markdown_path": "/content/events/news/germany-gdp-q2-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "ドイツGDP",
       "ドイツ経済",
@@ -1577,9 +1577,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-08-26"
+      "reviewed_by": "J-Connect編集部（連邦統計局の第2四半期詳細発表と訂正箇所）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-01"
     }
   },
   {
@@ -1658,7 +1658,7 @@
     "status": "published",
     "published_at": "2026-08-08",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "ドイツ輸入物価",
       "物価",
@@ -1695,9 +1695,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-08-31"
+      "reviewed_by": "J-Connect編集部（連邦統計局の6月の輸入物価）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-01"
     }
   },
   {
@@ -2149,7 +2149,7 @@
     "status": "published",
     "published_at": "2026-08-29",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "ドイツ雇用",
       "失業率",
@@ -2186,9 +2186,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-09-30"
+      "reviewed_by": "J-Connect編集部（連邦雇用庁の7月の発表）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-01"
     }
   },
   {
@@ -2555,7 +2555,7 @@
     "source_type": "manual",
     "published_at": "2026-09-18",
     "updated_at": "2026-09-18",
-    "last_verified": "2026-09-17",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/germany-inflation-august-2026/",
     "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_320_611.html",
     "image": "/assets/img/events/germany-inflation-august-2026.webp",
@@ -2573,9 +2573,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-09-17",
-      "next_review_due": "2026-10-15"
+      "reviewed_by": "J-Connect編集部（連邦統計局の8月の確報）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-01"
     }
   },
   {

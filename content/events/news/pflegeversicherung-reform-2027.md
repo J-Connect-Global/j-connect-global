@@ -86,3 +86,5 @@ SGB XI第55条第3項では、対象となる加入者に23歳の誕生月が終
 - [連邦議会資料21/9687：採択文（対照表右欄、PDF）](https://dserver.bundestag.de/btd/21/096/2109687.pdf)
 - [社会法典第11編第55条：現行の保険料規定](https://www.gesetze-im-internet.de/sgb_11/__55.html)
 - [連邦議会：介護再編法の審議経過（DIP）](https://dip.bundestag.de/vorgang/gesetz-zur-neuordnung-der-pflegeversicherung-pflegeneuordnungsgesetz/340168)
+
+保険者に問い合わせる前に、[ドイツの医療保険の仕組み](/germany/ja/living/health-insurance-guide/)で加入先の名称を確認し、質問を「今の給付」と「改正後に変わる可能性がある点」に分けて書き出しましょう。

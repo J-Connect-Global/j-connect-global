@@ -120,6 +120,8 @@ Euro 7は、車両の排出性能やバッテリー耐久性を定める技術�
 
 はい。Euro 7は電動車も対象に含み、排気管からの排出がない車でも、ブレーキ・タイヤの摩耗や駆動用バッテリーの耐久性に関する要件が関係します。
 
+購入候補を比べるときは、[ドイツで車を登録する手順](/germany/ja/living/buying-registering-car-germany/)に沿って必要書類を確認し、型式認証日と初度登録日を別々に販売店へ尋ねましょう。
+
 ## 公式情報
 
 - [ドイツ連邦環境庁：乗用車・軽商用車の排出基準（2026年8月13日更新）](https://www.umweltbundesamt.de/themen/verkehr/emissionsstandards/pkw-leichte-nutzfahrzeuge)

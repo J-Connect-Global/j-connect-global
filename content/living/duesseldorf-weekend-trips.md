@@ -8,7 +8,7 @@ summary: "デュッセルドルフから車・鉄道で行ける週末旅行先3
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-12-24"
+updated_at: "2026-12-26"
 last_verified: "2026-12-15"
 canonical_url: "/germany/ja/living/duesseldorf-weekend-trips/"
 image: "/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp"
@@ -120,9 +120,9 @@ official_sources:
 :::
 
 - **ドイツ・片道**　車 40分〜1時間15分。鉄道・バス 45分〜1時間20分。Köln経由または直通でBrühl駅。
-- **おすすめの季節・子連れ**　春末〜秋。低年齢なら宮殿前の花壇で折り返す。別邸往復と館内見学を連続させないと昼寝の時刻を守りやすい。
-- **現地予算と予約**　両館は2027年2月末まで休館。別邸は3月2日再開予定。アウグストゥスブルク宮殿の再開日は未定。庭園の開門時間は公式案内へ。
-- **現地の目印**　Schloss Augustusburg、Brühl駅西側。[施設・観光局の公式案内](https://www.schlossbruehl.de/schloss-augustusburg-in-bruehl-nrw/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Schloss%20Augustusburg%E3%80%81Br%C3%BChl%E9%A7%85%E8%A5%BF%E5%81%B4%20%E3%83%89%E3%82%A4%E3%83%84)
+- **おすすめの季節・子連れ**　庭園だけなら45〜60分が目安。昼寝の時間を優先するなら宮殿前で折り返す。
+- **現地予算と予約**　両館は2027年2月末まで休館。別邸は3月2日再開予定、本館は未定。庭園は11〜2月8〜17時、2026年12月29日は10時開園。
+- **現地の目印**　Schloss Augustusburg、Brühl駅西側。[庭園・宮殿の開門時間](https://www.schlossbruehl.de/oeffnungszeiten-schloesser-bruehl/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Schloss%20Augustusburg%E3%80%81Br%C3%BChl%E9%A7%85%E8%A5%BF%E5%81%B4%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### クサンテン｜ローマ都市遺跡
 
@@ -141,8 +141,8 @@ official_sources:
 
 - **ドイツ・片道**　車 50分〜1時間20分。鉄道・バス 1時間15分〜2時間。DuisburgからXantenへ、駅から入口は別途徒歩。
 - **おすすめの季節・子連れ**　春〜初秋。子どもと一緒なら神殿や円形闘技場を選んで歩き、雨が強ければ屋内展示を中心にする。
-- **現地予算と予約**　大人1人1日€25〜45。公園・博物館は大人€11、18歳未満無料。12月24・25・31日は休園・休館、元日開館。冬は来園口を確認。
-- **現地の目印**　LVR-Archäologischer Park Xanten、港の神殿入口 Am Rheintor、46509 Xanten。[施設・観光局の公式案内](https://www.lvr.de/archaeologischer-park-xanten/ihr-besuch/eintrittspreise-und-oeffnungszeiten/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=LVR-Arch%C3%A4ologischer%20Park%20Xanten%E3%80%81%E6%B8%AF%E3%81%AE%E7%A5%9E%E6%AE%BF%E5%85%A5%E5%8F%A3%20Am%20Rheintor%E3%80%8146509%20Xanten%20%E3%83%89%E3%82%A4%E3%83%84)
+- **現地予算と予約**　大人1日€25〜45の目安。公園・博物館は大人€11、18歳未満無料。冬は10〜16時。12月24・25・31日休館、元日開館。
+- **現地の目印**　冬はローマ博物館入口（Trajanstraße 10）。港の神殿入口は12〜2月閉鎖。[施設・観光局の公式案内](https://www.lvr.de/archaeologischer-park-xanten/ihr-besuch/eintrittspreise-und-oeffnungszeiten/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=LVR-R%C3%B6merMuseum%2C%20Trajanstra%C3%9Fe%2010%2C%2046509%20Xanten)
 
 ### アーヘン｜大聖堂と旧市街
 
@@ -160,8 +160,8 @@ official_sources:
 
 - **ドイツ・片道**　車 50分〜1時間25分。鉄道・バス 1時間10分〜1時間40分。Aachen Hbfから旧市街まで別途徒歩。
 - **おすすめの季節・子連れ**　通年。礼拝の時間と重なったら広場や菓子店を先に回れる。短い行程で途中の休憩を入れやすい。
-- **現地予算と予約**　大人1人1日€15〜40。通常の大聖堂入場は無料。礼拝中の観光見学は不可。ガイドや宝物館を加える場合はDominformationへ。
-- **現地の目印**　Aachener Dom、Domhof 1、52062 Aachen。[施設・観光局の公式案内](https://www.aachen-tourismus.de/aachen-entdecken/details/poi/aachener-dom/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Aachener%20Dom%E3%80%81Domhof%201%E3%80%8152062%20Aachen%20%E3%83%89%E3%82%A4%E3%83%84)
+- **現地予算と予約**　大人1日€15〜40の目安。大聖堂は無料。2026年12月31日は16:30まで、2027年1月1日は13〜16:30。両日とも宝物館と案内所は休館。
+- **現地の目印**　Aachener Dom、Domhof 1、52062 Aachen。[大聖堂の開館時間](https://www.aachenerdom.de/oeffnungszeiten/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Aachener%20Dom%E3%80%81Domhof%201%E3%80%8152062%20Aachen%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### ケーニヒスヴィンター｜ドラッヘンフェルス
 
@@ -198,14 +198,14 @@ official_sources:
 ![白い動物の輪郭をかたどった入口付近の広場（2006年）](/assets/images/living/new-year-trips-muenster-03.webp "白い動物の輪郭をかたどった入口付近の広場（2006年）")
 :::
 
-- **ドイツ・片道**　車 1時間20分〜2時間。鉄道・バス 1時間15分〜1時間50分でMünster Hbf。湖西側の博物館へはさらに市バス。
+- **ドイツ・片道**　車 1時間20分〜2時間。鉄道・バス 1時間15分〜1時間50分でMünster Hbf。博物館へは14番バスのZoo/Naturkundemuseum行き。
 - **おすすめの季節・子連れ**　春〜秋／雨ならプラネタリウム。湖一周を前提にせず、子どもが疲れたら西岸からバスで戻る。プラネタリウムは対象年齢と上映言語で選ぶ。
-- **現地予算と予約**　大人1人1日€20〜50。プラネタリウムの希望回は公式ショップで確保。館は工事による展示・入口の変更案内も掲載。
-- **現地の目印**　LWL-Museum für Naturkunde、Sentruper Straße 285、48161 Münster。[施設・観光局の公式案内](https://www.lwl-naturkundemuseum-muenster.de/de/mein-besuch/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=LWL-Museum%20f%C3%BCr%20Naturkunde%E3%80%81Sentruper%20Stra%C3%9Fe%20285%E3%80%8148161%20M%C3%BCnster%20%E3%83%89%E3%82%A4%E3%83%84)
+- **現地予算と予約**　大人1日€20〜50の目安。展示は大晦日休館、元日9〜18時。大晦日は湖岸散歩へ。プラネタリウムは上映時刻・年齢・言語を確認して別に予約。
+- **現地の目印**　LWL-Museum für Naturkunde、Sentruper Straße 285、48161 Münster。[博物館の開館日と料金](https://www.lwl-naturkundemuseum-muenster.de/de/besucherservice/oeffnungszeiten-und-preise/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=LWL-Museum%20f%C3%BCr%20Naturkunde%E3%80%81Sentruper%20Stra%C3%9Fe%20285%E3%80%8148161%20M%C3%BCnster%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### モンシャウ｜織物商の館と木組みの町
 
-ルール川を渡る小橋から木組みの家並みを眺め、織物商の邸宅Rotes Hausへ。館の入場時刻が合わなければ広場で昼食を先に取る。
+ルール川の小橋から木組みの家並みへ。織物商の邸宅Rotes Hausは冬季休館。冬は川沿いと広場の街歩きにし、館内が目当てなら4月以降に。
 
 :::market-venue-gallery
 ![モンシャウの川沿いの木組み家屋と赤い花](/assets/images/living/monschau-half-timbered-houses-editorial-photo.webp "モンシャウの川沿いに並ぶ木組み家屋（2025年撮影）（撮影：J-Connect編集部）")
@@ -274,9 +274,9 @@ Valkhofparkの高台からワール川を眺め、護岸へ下りてDe Basteiへ
 :::
 
 - **オランダ・片道**　車 1時間15分～1時間40分。鉄道・バス Arnhem Centraalまで1時間15分～1時間50分。園へはさらに市バス3番。
-- **おすすめの季節・子連れ**　春～秋。冬は公開範囲を確認。広い屋外施設なので歩行距離を先に決める。季節によって公園散策のみの日もあり、室内見学や乗車を当てにする前に運営暦を確認。
+- **おすすめの季節・子連れ**　冬の特別期は2027年1月10日まで。1月11日〜2月12日は全園休園。再開後の閑散期は歴史的建物の内部を見られず、園内トラムも休止。入園日と公開範囲を先に確認。
 - **現地予算と予約**　大人1人1日€30～55。公式Ticket shopで訪問日を選択。駅からはOpenluchtmuseum停留所下車。
-- **現地の目印**　Nederlands Openluchtmuseum, Hoeferlaan 4, Arnhem。[施設・観光局の公式案内](https://www.openluchtmuseum.nl/en/plan-your-visit) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Nederlands%20Openluchtmuseum%2C%20Hoeferlaan%204%2C%20Arnhem%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **現地の目印**　Nederlands Openluchtmuseum, Hoeferlaan 4, Arnhem。[施設・観光局の公式案内](https://www.openluchtmuseum.nl/nl/openingstijden) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Nederlands%20Openluchtmuseum%2C%20Hoeferlaan%204%2C%20Arnhem%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### マーストリヒト（Maastricht）
 

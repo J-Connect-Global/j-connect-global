@@ -88,6 +88,8 @@ image_credit: "Rolf Heinrich, Köln / CC BY 3.0 / Wikimedia Commons"
 
 運行時刻と販売状況は[ベルギー国鉄の公式案内](https://www.b-europe.com/EN/Trains/ICE)や[ドイツ鉄道の検索](https://www.bahn.de/)で確認してください。写真に写る列車や駅は資料写真で、特定便の使用車両や現在の設備を保証するものではありません。
 
+往路と復路で別の街を経由するなら、[ブリュッセルの週末プラン](/germany/ja/living/brussels-weekend-trip/)から駅に戻るまでの時間を見積もり、最終日の観光を一つ減らした案も作っておきましょう。
+
 ## 写真の出典
 
 - 主画像：[ケルンのメッセ・ドイツ駅を通るICE車両](https://commons.wikimedia.org/wiki/File:ICE_3_K%C3%B6ln-Deutz_2015-11-02.JPG) — Rolf Heinrich, Köln / [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)。

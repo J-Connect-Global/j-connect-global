@@ -315,6 +315,7 @@ jobs:
 
       - name: Build clean Pages artifact
         env:
+          AD_APPROVAL_PUBLIC_KEY: ${{ vars.AD_APPROVAL_PUBLIC_KEY }}
           MY_JCONNECT_PUBLISHABLE_KEY: ${{ vars.MY_JCONNECT_PUBLISHABLE_KEY }}
           MY_JCONNECT_EMAIL_OTP_ENABLED: ${{ vars.MY_JCONNECT_EMAIL_OTP_ENABLED }}
         run: node scripts/build-pages-artifact.mjs --site-dir _site --commit-sha "${{ inputs.commit_sha }}"

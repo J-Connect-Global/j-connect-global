@@ -8,7 +8,7 @@ status: "published"
 published: true
 published_at: "2026-11-05"
 updated_at: "2026-12-24"
-last_verified: "2026-12-20"
+last_verified: "2026-12-26"
 tags: ["クリスマス", "年末年始", "あいさつ", "カード", "メール", "A1", "A2"]
 canonical_url: "/germany/ja/learn-german/christmas-new-year-greetings/"
 image_alt: "クリスマスの飾りがある机でドイツ語のグリーティングカードを書く人のAI生成イメージ"
@@ -221,6 +221,10 @@ Kitaや学校の先生へは、子どもの名前を入れて「Danke, dass Mia 
 - `Weihnachten`（あいさつでは複数扱い）→ `frohe Weihnachten`
 
 あいさつとして単独で言うときも、文頭の「Ich wünsche dir」が省略されていると考えると、語尾の形が覚えやすくなります。そのため「Guten Rutsch!」「Frohes neues Jahr!」「Frohe Weihnachten!」と、名詞によって形容詞の語尾が変わります。
+
+12月29日に同僚からGuten Rutsch!と言われたら、親しい一人にはDanke, dir auch!、敬語で話す相手にはDanke, Ihnen auch!と返せます。年が明けてから同じ人に会ったら、今度はFrohes neues Jahr!と声をかけます。
+
+[Dudenで年末のあいさつと語源を確認する](https://www.duden.de/rechtschreibung/Rutsch)
 
 「zu Weihnachten」と「an Weihnachten」は、どちらも「クリスマスに」という意味です。地域や話し手によって選び方が異なりますが、どちらも使われます。
 

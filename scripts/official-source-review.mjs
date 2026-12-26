@@ -15,7 +15,7 @@ function oldHash(text) {
 }
 
 const dates = /(?<!\d)(?:\d{4}[-/年]\d{1,2}[-/月]\d{1,2}日?|\d{1,2}\.\d{1,2}\.\d{4}|\d{1,2}月\d{1,2}日|\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December)(?: \d{4})?|\d{1,2}\. ?(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)(?: \d{4})?|\d{1,2}\.\d{1,2}\.)(?!\d)/giu;
-const times = /(?<!\d)(?:[01]?\d|2[0-4])(?::[0-5]\d(?:\s*Uhr)?|(?:[–-]\d{1,2})?\s*Uhr|時(?!間)(?:\d{1,2}分)?)(?!\d)/giu;
+const times = /(?<!\d)(?:[01]?\d|2[0-4])(?::[0-5]\d(?:\s*Uhr)?|(?:\s*[–-]\s*\d{1,2})?\s*Uhr|時(?!間)(?:\d{1,2}分)?)(?!\d)/giu;
 // Keep thousands groups intact on either side of the currency. A final separator
 // with one or two digits is decimal, so 1.250,50 € compares equal to €1,250.50.
 const valuePattern = '(?:\\d{1,3}(?:[., \\u00a0\\u202f]\\d{3})+|\\d+)(?:[.,]\\d{1,2})?(?!\\d)';
@@ -31,8 +31,8 @@ export function prices(text) {
   }).sort();
 }
 
-const exceptions = /(?:\b(?:außer|ausser|ausgenommen|geschlossen|ruhetage?|betriebsferien|entfällt|abweichende|ausnahme|except|exceptions?|excluding|closed|closes?(?= (?:on|\d\d?\b)(?!:))|closures?|closing (?:on|days)|unless|exempt)\b|除く|除き|除い|費別|通行規制|特則|例外|休業|閉庁|休館|対象外)/giu;
-const proposals = /(?:\b(?:voraussichtlich|geplant|entwurf|vorschlag|vorbehaltlich|proposed|planned|expected|draft|tentative)\b|(?<!滞在)予定(?!表)|見込み|未確定|法案|検討中)/giu;
+const exceptions = /(?:\b(?:außer|ausser|ausgenommen|geschlossen|abgesagt|ausfall|fällt\s+aus|entfallen|gesperrt|sperrung|verlegt|verschoben|abgesperrt|cancelled|canceled|postponed|suspended|ruhetage?|betriebsferien|entfällt|abweichende|ausnahme|except|exceptions?|excluding|closed|closes?(?= (?:on|\d\d?\b)(?!:))|closures?|closing (?:on|days)|unless|exempt)\b|除く|除き|除い|費別|通行規制|特則|例外|臨時休業|休業|閉庁|休館|中止|延期|運休|通行止め|対象外)/giu;
+const proposals = /(?:\b(?:voraussichtlich|geplant|noch nicht beschlossen|noch offen|pending approval|subject to approval|entwurf|vorschlag|vorbehaltlich|proposed|planned|expected|draft|tentative)\b|(?<!滞在)予定(?!表)|審議中|承認待ち|見込み|未確定|法案|検討中)/giu;
 const tokens = { date: dates, time: times, cost: amounts, exception: exceptions, proposal: proposals };
 const same = (left, right) => JSON.stringify(left) === JSON.stringify(right);
 

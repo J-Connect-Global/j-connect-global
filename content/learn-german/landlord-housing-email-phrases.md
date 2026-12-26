@@ -7,7 +7,8 @@ summary: "内見予約・必要書類・入居・暖房などの修理・管理�
 status: "published"
 published: true
 published_at: "2026-06-19"
-last_verified: "2026-06-19"
+last_verified: "2026-12-26"
+next_review: "2027-06-26"
 tags: ["住まい","大家","メール"]
 canonical_url: "/germany/ja/learn-german/landlord-housing-email-phrases/"
 related_articles: ["work-email-phrases", "telephone-phrases", "appointment-phrase"]
@@ -15,7 +16,8 @@ image_caption: "AI生成の編集イメージ。ドイツの住まいで大家�
 image: "/assets/img/learn-german/landlord-housing-email-phrases.webp"
 image_alt: "ドイツの住まいで大家さんと話し合う入居者のイメージ"
 image_credit: "J-Connect"
-updated_at: "2026-12-02"
+official_sources: [{"title":"消費者センターの内見教材（2026年12月26日確認）","url":"https://www.verbraucherzentrale.de/media/21087/download?file=Baustein_5_komplett.pdf#page=8"}]
+updated_at: "2026-12-26"
 ---
 
 # 大家・管理会社へのドイツ語｜内見・修理・書類・退去のメールと実践会話
@@ -39,6 +41,8 @@ updated_at: "2026-12-02"
 
 ## 物件問い合わせ・内見で使うフレーズ
 
+Warmmiete の金額だけでは、電気代や暖房などのどの費用が含まれるかは判断できません。募集広告と契約条件によって違うため、金額と含まれる費用を別々に尋ねましょう。
+
 | ドイツ語 | 日本語 |
 | --- | --- |
 | Ist die Wohnung noch verfügbar? | その部屋はまだ空いていますか。 |
@@ -50,18 +54,6 @@ updated_at: "2026-12-02"
 | Wäre eine Besichtigung am Samstag möglich? | 土曜日に内見できますか。 |
 | Gibt es einen alternativen Termin? | 別の日時はありますか。 |
 | Können Sie mir die genaue Adresse mitteilen? | 正確な住所を教えていただけますか。 |
-
-## 会話例1：内見を申し込む
-
-| 話す人 | ドイツ語 | 日本語 |
-| --- | --- | --- |
-| 自分 | Guten Tag. Ich interessiere mich für die Wohnung in Ihrer Anzeige. Ist sie noch verfügbar? | こんにちは。広告に掲載されている部屋に興味があります。まだ空いていますか。 |
-| 管理会社 | Ja. Möchten Sie die Wohnung besichtigen? | はい。内見をご希望ですか。 |
-| 自分 | Sehr gern. Wäre am Donnerstag nach 17 Uhr ein Termin möglich? | ぜひお願いします。木曜日17時以降は可能でしょうか。 |
-| 管理会社 | Wir könnten Ihnen Freitag um 16 Uhr anbieten. | 金曜日16時でしたら可能です。 |
-| 自分 | Das passt. Welche Unterlagen soll ich zur Besichtigung mitbringen? | 大丈夫です。内見にはどの書類を持参すればよいですか。 |
-| 管理会社 | Ich sende Ihnen eine kurze Liste per E-Mail. | 簡単な一覧をメールで送ります。 |
-| 自分 | Vielen Dank. Dann bis Freitag! | ありがとうございます。それでは金曜日に！ |
 
 **件名：** Anfrage zur Wohnung in [Adresse]
 
@@ -75,6 +67,18 @@ updated_at: "2026-12-02"
 > [Name]
 
 日本語：[住所]の部屋に興味があり、まだ空いているか伺いたいです。[日付]または別候補の[日付]に内見できますか。必要書類も教えてください。
+
+## 会話例1：内見を申し込む
+
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 自分 | Guten Tag. Ich interessiere mich für die Wohnung in Ihrer Anzeige. Ist sie noch verfügbar? | こんにちは。広告に掲載されている部屋に興味があります。まだ空いていますか。 |
+| 管理会社 | Ja. Möchten Sie die Wohnung besichtigen? | はい。内見をご希望ですか。 |
+| 自分 | Sehr gern. Wäre am Donnerstag nach 17 Uhr ein Termin möglich? | ぜひお願いします。木曜日17時以降は可能でしょうか。 |
+| 管理会社 | Wir könnten Ihnen Freitag um 16 Uhr anbieten. | 金曜日16時でしたら可能です。 |
+| 自分 | Das passt. Welche Unterlagen soll ich zur Besichtigung mitbringen? | 大丈夫です。内見にはどの書類を持参すればよいですか。 |
+| 管理会社 | Ich sende Ihnen eine kurze Liste per E-Mail. | 簡単な一覧をメールで送ります。 |
+| 自分 | Vielen Dank. Dann bis Freitag! | ありがとうございます。それでは金曜日に！ |
 
 ## 入居・契約について確認する
 
@@ -107,6 +111,23 @@ updated_at: "2026-12-02"
 
 問題の場所、発生日、具体的な状況を伝えると担当者が確認しやすくなります。緊急の故障は、契約や管理会社の案内にある緊急連絡先を確認してください。
 
+**件名：** Reparaturanfrage – [Problem], Wohnung [Adresse]
+
+> Sehr geehrte Damen und Herren,
+>
+> seit [Datum] funktioniert [kurze Beschreibung] in meiner Wohnung in [Adresse] nicht richtig. Das Problem betrifft [Raum oder Gerät].
+>
+> Könnten Sie bitte eine Reparatur veranlassen und mir einen möglichen Termin nennen? Ich bin am [Datum] von [Uhrzeit] bis [Uhrzeit] zu Hause.
+>
+> Vielen Dank für Ihre Unterstützung.
+>
+> Mit freundlichen Grüßen
+> [Name]
+
+日本語：[日付]から[住所]の住居で[問題]が正常に機能していません。[場所・設備]に関する問題です。修理を手配し、候補日時を教えてください。[日付][時間帯]は在宅しています。
+
+写真を実際に添付した場合だけ「Ich habe Fotos beigefügt.（写真を添付しました）」を加えてください。発生日・場所・症状が分かるように書き、添付ファイルに不要な個人情報が写り込んでいないか確認しましょう。
+
 ## 会話例2：暖房の不具合について連絡する
 
 | 話す人 | ドイツ語 | 日本語 |
@@ -118,21 +139,6 @@ updated_at: "2026-12-02"
 | 自分 | Morgen bin ich zwischen 8 und 12 Uhr zu Hause. Wäre das möglich? | 明日は8時から12時まで在宅しています。可能でしょうか。 |
 | 管理会社 | Ich frage bei der zuständigen Firma nach. | 担当業者に確認します。 |
 | 自分 | Vielen Dank. Bitte geben Sie mir Bescheid, sobald der Termin feststeht. | ありがとうございます。日時が確定したらお知らせください。 |
-
-**件名：** Reparaturanfrage – [Problem], Wohnung [Adresse]
-
-> Sehr geehrte Damen und Herren,
->
-> seit [Datum] funktioniert [kurze Beschreibung] in meiner Wohnung in [Adresse] nicht richtig. Das Problem betrifft [Raum oder Gerät]. Im Anhang finden Sie bei Bedarf Fotos.
->
-> Könnten Sie bitte eine Reparatur veranlassen und mir einen möglichen Termin nennen? Ich bin am [Datum] von [Uhrzeit] bis [Uhrzeit] zu Hause.
->
-> Vielen Dank für Ihre Unterstützung.
->
-> Mit freundlichen Grüßen
-> [Name]
-
-日本語：[日付]から[住所]の住居で[問題]が正常に機能していません。[場所・設備]に関する問題です。修理を手配し、候補日時を教えてください。[日付][時間帯]は在宅しています。
 
 ## 連絡が来ない・状況が改善しないとき
 
@@ -169,7 +175,7 @@ updated_at: "2026-12-02"
 | Was soll ich vor der Übergabe erledigen? | 引き渡し前に何を済ませればよいですか。 |
 | Wann und wie erfolgt die Abrechnung der Kaution? | 敷金の精算はいつ、どのように行われますか。 |
 
-以下は退去準備の問い合わせ文例です。解約そのものの有効性、通知の形式や期限については契約書と専門家の案内を確認してください。
+以下は退去時の物件引き渡しについて問い合わせる文例で、賃貸契約の解約通知ではありません。解約に必要な形式や期限を確認する場合は、契約書と専門家の案内を参照してください。
 
 **件名：** Bitte um Informationen zur Wohnungsübergabe
 
@@ -206,6 +212,8 @@ updated_at: "2026-12-02"
 - 不具合の場合は、発生日、場所、症状、写真を整理する。
 - 希望する日時を明記し、受領確認や次の対応を尋ねる。
 - 契約・解約・費用に関する大切な判断は、契約書と専門家の説明を確認する。
+
+内見を申し込む練習には[消費者センターの内見教材（PDF）](https://www.verbraucherzentrale.de/media/21087/download?file=Baustein_5_komplett.pdf#page=8)が使えます。候補日を二つ決め、「Ich kann am Dienstag ab 17 Uhr oder am Samstagvormittag. Passt Ihnen einer der Termine?（火曜の17時以降か土曜の午前に伺えます。どちらかご都合はいかがですか）」と伝えましょう。
 
 ## 関連記事
 

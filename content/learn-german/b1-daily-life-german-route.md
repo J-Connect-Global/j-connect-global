@@ -7,11 +7,11 @@ summary: "A2からB1を目指し、住まい・保険・役所・仕事で事実
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-07-16"
+last_verified: "2026-12-26"
 tags: ["B1","生活ドイツ語","説明力"]
 canonical_url: "/germany/ja/learn-german/b1-daily-life-german-route/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-12-15"
+updated_at: "2026-12-26"
 ---
 
 # B1を目指す生活ドイツ語ルート
@@ -94,9 +94,11 @@ updated_at: "2026-12-15"
 - [DW・Nicos Wegとは？無料でドイツ語を学べるオンライン教材](/germany/ja/learn-german/dw-nicos-weg-guide/)
 - [ZDFでドイツ語リスニングを鍛える方法](/germany/ja/learn-german/zdf-listening-german-guide/)
 - [VHSとは？ドイツで通える市民講座のドイツ語コース](/germany/ja/learn-german/vhs-german-course-guide/)
-- [Goethe-Institut の公式練習教材](https://www.goethe.de/ins/de/de/prf/gzb1/ueb.html)（B1試験、2026年12月15日確認）
+- [Goethe-Institut B1試験の練習教材（2026年12月26日確認）](https://www.goethe.de/ins/de/de/prf/gzb1/ueb.html)
 
 B1試験を目標にする人は、公式の練習教材で読む・聞く・書く・話すの4技能を別に練習します。この生活ルートは試験合格を保証するものではありません。
+
+成人向けのB1モデル問題を開き、まず話す練習の動画を一度見ます。次に予約変更の例で、別の曜日を一つ提案して相手の返答を聞き、決まった日時を復唱しましょう。試験用の課題と、実際の連絡を想定した練習を同じ日に行うと、返答を聞いて次に何を言うかまで練習できます。
 
 ## 関連する生活ガイド
 

@@ -7,6 +7,8 @@ test.beforeEach(async({page})=>{
 });
 for(const lang of ['ja','en']){
   test('advertising trial is contextual and responsive: '+lang,async({page})=>{
+    // Exercise the intended house state independently of future real campaigns.
+    await page.route('**/assets/data/advertising.json',r=>r.fulfill({json:{schemaVersion:1,familySlugs:['nrw-family-day-trips','kita-u3-tagesmutter-guide'],config:{schemaVersion:1,house:{enabled:true,list:true,articleSlugs:['nrw-family-day-trips']},campaigns:[],approval:null}}}));
     const base='/germany/'+lang;
     await page.goto(base+'/living/'+category);
     const ad=page.locator('.jc-ad--house');

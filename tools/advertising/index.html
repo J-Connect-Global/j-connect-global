@@ -1,10 +1,10 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="jc-csrf" content="__CSRF__"><title>J-Connect | 広告管理</title><link rel="stylesheet" href="/admin.css"><script defer src="/admin.js"></script></head><body>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="jc-csrf" content="__CSRF__"><title>J-Connect | 広告管理</title><link rel="stylesheet" href="admin.css"><script defer src="admin.js"></script></head><body>
 <header><div class="brand">J-Connect <span>広告運用</span></div><p>非公開 · ローカル管理</p></header>
 <main><div class="toolbar"><h1>広告契約・掲載管理</h1><button id="backup">非公開バックアップ</button><button id="public-export">配信用候補を出力</button></div><p id="status" role="status">読み込み中…</p>
 <div class="stats"><div>契約・相談<strong id="count">—</strong></div><div>請求済・未入金<strong id="outstanding">—</strong></div><div>更新期限30日以内<strong id="renewals">—</strong></div></div>
 <section><div class="toolbar"><h2>契約・請求の台帳</h2><button id="new">新規追加</button></div><div class="table-wrap"><table><thead><tr><th>取引先</th><th>種類</th><th>状態</th><th>掲載期間</th><th>金額</th><th>請求</th><th>更新期限</th><th>操作</th></tr></thead><tbody id="contracts"></tbody></table></div></section>
 <section id="editor" hidden><h2>契約を編集</h2><form id="form"><div class="fields">
-<label>キャンペーンID (英数字・ハイフン)<input name="id" required pattern="[a-z0-9][a-z0-9-]{0,79}"></label>
+<label>キャンペーンID (英数字・ハイフン)<input name="id" required pattern="[a-z0-9][a-z0-9\-]{0,79}"></label>
 <label>広告主・取引先<input name="advertiser" required maxlength="250"></label>
 <label>連絡先（非公開）<input name="contact" maxlength="250"></label>
 <label>種類<select name="kind"><option value="banner">バナー</option><option value="pr-article">PR記事</option></select></label>

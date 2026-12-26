@@ -6,8 +6,10 @@ import {generateKeyPairSync,sign} from 'node:crypto';
 import {validateConfig,resolveAd,routeSlot,mayMeasure} from '../assets/js/advertising-policy.mjs';
 import {readAdvertising,approvalPayload,requireAdvertisingApproval,protectedFiles} from './advertising-release.mjs';
 import {emptyStore,validateStore,publicExport,reportTotals,saveStore,readStore} from './advertising-admin-store.mjs';
-const {config,slugs}=await readAdvertising();
-assert.equal(config.campaigns.length,0);
+const {config:productionConfig,slugs}=await readAdvertising();
+await requireAdvertisingApproval(productionConfig);
+// Tests must remain valid after the first real approved campaign.
+const config={schemaVersion:1,house:{enabled:true,list:true,articleSlugs:['nrw-family-day-trips']},campaigns:[],approval:null};
 assert.ok(slugs.includes('nrw-family-day-trips'));
 const house=structuredClone(config.house);
 const route=routeSlot('/germany/ja/living/','?category='+encodeURIComponent('家族・子育て'),slugs);
@@ -30,6 +32,8 @@ assert.throws(()=>validateConfig({...candidate,campaigns:[{...demo,articleSlugs:
 assert.throws(()=>validateConfig({...candidate,campaigns:[demo,{...demo,id:'other'}]},slugs),/Overlapping/);
 assert.throws(()=>validateConfig({...candidate,campaigns:[{...demo,creatives:{ja:{...demo.creatives.ja,url:'javascript:alert(1)'}}}]},slugs));
 assert.throws(()=>validateConfig({...candidate,campaigns:[{...demo,contractEmail:'private@example.com'}]},slugs));
+assert.throws(()=>validateConfig({...candidate,campaigns:[{...demo,id:42}]},slugs));
+assert.throws(()=>validateConfig({...candidate,campaigns:[{...demo,creatives:{ja:{...demo.creatives.ja,url:'https://127.0.0.1/'}}}]},slugs));
 await assert.rejects(requireAdvertisingApproval(candidate),/blocked/);
 assert.equal(mayMeasure({origin:'https://j-connect-global.com',consent:'accepted',gaLoaded:true,visible:true,ad:{type:'paid'}}),true);
 assert.equal(mayMeasure({origin:'https://preview.example.com',consent:'accepted',gaLoaded:true,visible:true,ad:{type:'paid'}}),false);

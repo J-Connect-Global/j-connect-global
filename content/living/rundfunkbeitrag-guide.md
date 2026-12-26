@@ -9,8 +9,8 @@ status: "published"
 published: true
 published_at: "2026-03-10"
 updated_at: "2026-11-07"
-last_verified: "2026-11-07"
-next_review: "2026-12-15"
+last_verified: "2026-12-26"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/rundfunkbeitrag-guide/"
 image_alt: "テレビのあるドイツのリビングで放送負担金関連の通知を確認する夫婦"
 related_articles: ["rundfunkbeitrag-meldedatenabgleich-2026", "moving-checklist-germany", "germany-first-30-days", "anmeldung-guide"]
@@ -41,6 +41,8 @@ image_credit: "J-Connect"
 # ドイツの放送負担金（旧GEZ）｜月18.36ユーロ・同居は1住戸1件・免除と引っ越し
 
 ドイツには、テレビやラジオを持っているかにかかわらず、原則として住戸ごとに公共放送を支える負担金があります。この記事は、ドイツへ引っ越した人が「自分が新たに払うのか、同居人の登録に加わるのか」を判断し、手紙を放置せずに手続きするための案内です。読み終えると、制度の理由、金額、同居・学生寮・引っ越しでの違いが分かります。
+
+同居人がすでに支払っていて自分宛てに照会状が届いたら、手紙の Aktenzeichen（照会番号）と同居人の Beitragsnummer（負担金の登録番号）を別々に用意します。照会番号は自分の手紙への回答に、登録番号はその住戸で誰が支払っているかを示すために使います。
 
 ## なぜ「テレビを持つ人」ではなく「住戸」が払うのか
 

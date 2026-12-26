@@ -9,8 +9,8 @@ status: "published"
 published: true
 published_at: "2026-08-01"
 updated_at: "2026-10-31"
-last_verified: "2026-08-30"
-next_review: "2026-11-30"
+last_verified: "2026-12-26"
+next_review: "2027-01-26"
 canonical_url: "/germany/ja/living/doctor-appointment-germany/"
 image_alt: "ドイツの診療所で受付に健康保険証を提示する日本人の患者"
 related_articles: ["health-insurance-guide", "pregnancy-birth-germany", "germany-first-30-days", "epa-guide-germany", "japanese-speaking-doctors-germany", "dentist-germany-guide", "christmas-holiday-medical-care-germany"]
@@ -31,6 +31,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 # ドイツで医師の予約を取る方法｜かかりつけ医の探し方・夜間は116117・救急は112
 
 ドイツで体調を崩したときは、症状の緊急度と診療時間によって相談先が変わります。この記事は、ドイツで暮らす日本語話者が「まずどこへ連絡するか」を判断し、医師探し、予約、受診、処方までの流れをつかむための案内です。読み終えると、かかりつけ医、専門医、時間外診療、救急を使い分けられるようになります。
+
+紹介状を受け取ったら、受付を離れる前に「Brauche ich für die Terminvermittlung über die 116117 einen Vermittlungscode?」（116117で予約を取るには仲介コードが必要ですか）と確認しましょう。必要なら、紹介状のどこにコードが記載されているかもその場で聞けます。
 
 > **緊急時：** 意識障害、強い胸痛、重い呼吸困難、大量出血、重大な事故など、命や重い後遺症に関わる可能性がある場合は **112** へ連絡してください。この記事を読んで自己判断を続けないでください。
 

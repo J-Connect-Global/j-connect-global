@@ -9,8 +9,8 @@ status: "published"
 published: true
 published_at: "2026-06-12"
 updated_at: "2026-10-17"
-last_verified: "2026-08-31"
-next_review: "2026-11-30"
+last_verified: "2026-12-26"
+next_review: "2027-01-26"
 canonical_url: "/germany/ja/living/tax-id-steuernummer-steuerklasse/"
 related_articles: ["income-tax-return-germany","germany-first-30-days","anmeldung-guide","bank-account-germany"]
 official_sources:
@@ -33,6 +33,8 @@ image_credit: "J-Connect"
 # ドイツの税務IDが届かないとき｜税務署番号・給与税区分との違いと勤務先に伝えること
 
 この記事は、ドイツで就職や確定申告をするときに出会う三つの税務情報を、役割ごとに整理するガイドです。個人に一生付く番号、税務署が案件を管理する番号、毎月の給与から税を仮に差し引く区分の違いを説明します。読み終えると、勤務先や税務署から何を求められているかを見分け、違う番号を提出する混乱を防げます。
+
+勤務先の入力欄が「IdNr.」でも、手元の税務署の手紙には Steuernummer しか見当たらない場合があります。まず以前の給与税証明書（Lohnsteuerbescheinigung）の Identifikationsnummer 欄を探してください。見つからなければ、別の番号を入力せず、給与担当者に提出期限と後日の提出方法を確認します。
 
 ![ドイツの税務書類を番号の役割ごとに整理する日本人居住者](/assets/images/living/japanese-resident-paperwork-editorial-v1.webp "税務の書類は、個人・税務署の案件・給与計算に分けて考える")
 

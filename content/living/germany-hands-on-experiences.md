@@ -47,7 +47,7 @@ hero_image: "/assets/img/living/germany-hands-on-experiences.webp"
   - title: "The Clay Company｜ろくろと焼成"
     url: "https://www.the-clay-company.com/toepferkurse/drehscheiben-kurse/"
   - title: "アルテ・ドンバッハ｜営業日と入館料"
-    url: "https://www.lvr.de/industriemuseum/de/die_museen/bergisch_gladbach/besucherinfos_4/Ihr_Besuch_10.html"
+    url: "https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/besuch/"
   - title: "Dorotheenhütte｜ガラス体験と冬休み"
     url: "https://www.dorotheenhuette.info/praktische-infos/oeffnungszeiten/"
   - title: "Erdbeerhof Dahmen｜開園情報"
@@ -249,9 +249,9 @@ Schwerinstraße 7。火〜土曜の営業時間中に電話でのみ予約でき
 
 Alte Dombach, 51465 Bergisch Gladbach。駅からバス426番でDombach下車、約300mです。通常は火〜金曜10〜17時、土日祝11〜18時、月曜休館。2026年12月23日〜2027年1月1日は全館休館で、カーニバルにも特別休館があります。
 
-紙すきを目当てにする場合は、2027年1月2日以降で営業日を選び直してください。冬休みに体験先を決めるときは、開館日と実習の受付時間を確認してから出発しましょう。 [LVR全館の特別休館日](https://www.lvr.de/industriemuseum/de/die_museen/bergisch_gladbach/besucherinfos_4/Ihr_Besuch_10.html)
+紙すきを目当てにする場合は、2027年1月2日以降で営業日を選び直してください。冬休みに体験先を決めるときは、開館日と実習の受付時間を確認してから出発しましょう。 [LVR全館の特別休館日](https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/besuch/)
 
-[製紙博物館の地図](https://www.google.com/maps/search/?api=1&query=LVR%20Industriemuseum%20Papierm%C3%BChle%20Alte%20Dombach%20Bergisch%20Gladbach) · [展示と団体プログラム](https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/) · [開館日・入館料・交通](https://www.lvr.de/industriemuseum/de/die_museen/bergisch_gladbach/besucherinfos_4/Ihr_Besuch_10.html)
+[製紙博物館の地図](https://www.google.com/maps/search/?api=1&query=LVR%20Industriemuseum%20Papierm%C3%BChle%20Alte%20Dombach%20Bergisch%20Gladbach) · [展示と団体プログラム](https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/) · [開館日・入館料・交通](https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/besuch/)
 
 ### 11. ドロテーンヒュッテ｜黒い森で職人の技を見て、自分でも一つ作る [Google マップ](https://www.google.com/maps/search/?api=1&query=48.29028%2C8.21402)
 

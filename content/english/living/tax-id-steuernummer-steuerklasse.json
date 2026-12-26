@@ -150,5 +150,6 @@
   "ドイツの確定申告（Steuererklärung）入門｜会社員の義務・任意の見分け方、期限、ELSTERの流れ": "Filing a German income tax return — When employees must file, deadlines and submitting through ELSTER",
   "ドイツ移住後の手続きチェックリスト｜最初の30日にすること": "Moving to Germany: what to do in your first 30 days",
   "ドイツの住民登録（Anmeldung）｜入居後2週間の期限・必要書類・予約が取れないとき": "Registering your address in Germany (Anmeldung): the two-week deadline, documents and what to do if you cannot get an appointment",
-  "ドイツの銀行口座開設｜必要書類・選び方・Basiskonto": "Opening a bank account in Germany: required documents, choosing an account and the basic payment account (Basiskonto)"
+  "ドイツの銀行口座開設｜必要書類・選び方・Basiskonto": "Opening a bank account in Germany: required documents, choosing an account and the basic payment account (Basiskonto)",
+  "勤務先の入力欄が「IdNr.」でも、手元の税務署の手紙には Steuernummer しか見当たらない場合があります。まず以前の給与税証明書（Lohnsteuerbescheinigung）の Identifikationsnummer 欄を探してください。見つからなければ、別の番号を入力せず、給与担当者に提出期限と後日の提出方法を確認します。": "If payroll asks for your IdNr. but a tax office letter only shows a Steuernummer, look for Identifikationsnummer on a previous annual wage tax statement (Lohnsteuerbescheinigung). If you still cannot find it, ask payroll how and when to submit it later. Leave the field blank until you have the right number."
 }

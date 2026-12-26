@@ -18,6 +18,8 @@
     const {width: W, height: H} = svg.viewBox.baseVal;
     const tools = map.querySelector('.ks-tools');
     const marks = svg.querySelector('.ks-marks');
+    const leaders = draw(svg,'g',{'pointer-events':'none'});
+    marks.before(leaders);
     const paths = [...svg.querySelectorAll('.ks-line')];
     const pins = [...svg.querySelectorAll('a')];
     const minus = tools.querySelector('.ks-minus');
@@ -45,6 +47,7 @@
       minus.disabled = zoom <= 1;
       map.classList.toggle('ks-zoomed',zoom>1);
       marks.replaceChildren();
+      leaders.replaceChildren();
       const compact = w < 475;
       const radius = compact ? 12 : 14;
       const font = compact ? 11 : 13;
@@ -60,9 +63,11 @@
           let score=Math.abs(dx+width/2)+Math.abs(dy+height/2);
           for (const [l,t,r,b] of occupied) {
             if (l<box[2]+3 && r>left-3 && t<box[3]+3 && b>top-3) score+=20000;
+            const tx=clamp(x,box[0]+5,box[2]-5), ty=clamp(y,box[1]+5,box[3]-5);
+            for (const step of [.25,.5,.75]) if (inBox([l,t,r,b],[x+(tx-x)*step,y+(ty-y)*step],1)) score+=900;
           }
           for(const pt of pts) if(inBox(box,pt,4)) score+=200;
-          for(const pt of dots) if(inBox(box,pt,3)) score+=6;
+          for(const pt of dots) if(inBox(box,pt,3)) score+=26;
           if(score<cost){best=box;cost=score;}
         }
         occupied.push(best);
@@ -81,7 +86,7 @@
         [gap,-height-gap],[-width-gap,-height-gap],[gap,gap],[-width-gap,gap]
       ]);
       for (const {p,length} of traces) {
-        const step=compact?43:61;
+        const step=compact?48:68;
         for(let distance=step*.6; distance<length*scale-12; distance+=step) {
           const pos = n=>screen(p.getPointAtLength((distance+n)/scale));
           const [x,y]=pos(0),[a,b]=pos(-7),[c,d]=pos(7);
@@ -121,7 +126,7 @@
         const width=radius*2+(label?Math.ceil(measure.measureText(name).width)+10:0);
         const box=place(x,y,width,radius*2,offsets(width,radius*2,[6,24,44,68]));
         const [l,t]=box;
-        leader(pin,x,y,box,'#133259');
+        leader(draw(leaders,'g',{transform:world(x,y)}),x,y,box,'#133259');
         const g=draw(pin,'g',{transform:'translate('+(l-x)+' '+(t-y)+')'});
         draw(g,'rect',{x:-1,y:-1,width:width+2,height:radius*2+2,rx:radius+1,fill:'white',stroke:'#16395e','stroke-width':1.5});
         draw(g,'circle',{cx:radius,cy:radius,r:radius,fill:'#122f54'});

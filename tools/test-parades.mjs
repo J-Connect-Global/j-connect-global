@@ -125,7 +125,9 @@ async function check(context,{width,lang,city,i}) {
     await page.addStyleTag({content:'html {scroll-behavior:auto!important} *,*::before,*::after {transition:none!important;animation:none!important}'});
     const maps=page.locator('.ks-panel .ks-map'), mapCount=await maps.count();
     const cards=page.locator('.ks-places .ks-point'), gallery=page.locator('[data-article-gallery]');
-    if (shots) {
+    if(shots) {
+      await page.addStyleTag({content:'header, [role="banner"] {visibility:hidden!important}'});
+      await page.evaluate(()=>{for (const el of document.body.querySelectorAll('*')) if (['sticky','fixed'].includes(getComputedStyle(el).position) && !el.querySelector('.ks-map')) el.style.visibility='hidden';});
       await theme(page,i?'light':'dark');
       await page.evaluate(async () => {
         await Promise.all([document.fonts.ready,...Array.from(document.querySelectorAll('.ks-places img,.ks-panel img'),im=>{
@@ -137,6 +139,7 @@ async function check(context,{width,lang,city,i}) {
         await theme(page,'light');
       }
       assert(mapCount>0,'Missing map');
+      if(i===2 && width===1440)await shot(page,page.locator('.ks-chart').first(),'chart');
       for(let j=0;j<mapCount;j++) await shot(page,maps.nth(j),city+'-'+width+'-'+(j+1));
     } else {
       await test('Navigation',async()=>{
@@ -166,6 +169,8 @@ async function check(context,{width,lang,city,i}) {
       });
       await test('Map panels',async()=>{
         assert(mapCount===((i===2||i===3)?2:1),'Map count '+mapCount);
+        const imgs = await page.locator('.ks-map image').evaluateAll(async arr=>Promise.all(arr.map(async el=>{const im=new Image();im.src=el.getAttribute('href');await im.decode();return [im.naturalWidth,im.naturalHeight]})));
+        assert(imgs.length===mapCount && imgs.every(([w,h])=>w>1000&&h>900),'Map files '+JSON.stringify(imgs));
         assert(await page.locator('.ks-panel select').count()===0,'Unexpected selector');
       });
       for(let j=0;j<mapCount;j++) await test('Map '+(j+1),async()=>{

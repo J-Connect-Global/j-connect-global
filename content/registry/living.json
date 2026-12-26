@@ -4111,6 +4111,18 @@
     ],
     "official_sources": [
       {
+        "title": "KV Nordrhein｜診療所検索",
+        "url": "https://patienten.kvno.de/praxissuche"
+      },
+      {
+        "title": "116117｜予約仲介と紹介コード",
+        "url": "https://www.116117.de/de/terminservice.php"
+      },
+      {
+        "title": "全国保険医協会（KBV）｜健康保険証と代替の保険証明",
+        "url": "https://www.kbv.de/praxis/praxisfuehrung/egk"
+      },
+      {
         "title": "連邦保健省の健康情報：医師の選び方と予約",
         "url": "https://gesund.bund.de/en/arztwahl-und-terminsuche"
       },
@@ -4129,18 +4141,6 @@
       {
         "title": "連邦保健省の健康情報：電子就労不能証明",
         "url": "https://gesund.bund.de/die-elektronische-arbeitsunfaehigkeitsbescheinigung-eau"
-      },
-      {
-        "title": "KV Nordrhein｜診療所検索",
-        "url": "https://patienten.kvno.de/praxissuche"
-      },
-      {
-        "title": "116117｜予約仲介と紹介コード",
-        "url": "https://www.116117.de/de/terminservice.php"
-      },
-      {
-        "title": "全国保険医協会（KBV）｜健康保険証と代替の保険証明",
-        "url": "https://www.kbv.de/praxis/praxisfuehrung/egk"
       }
     ],
     "disclaimer_type": "medical",

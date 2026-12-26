@@ -179,7 +179,7 @@ image_credit: "Tony Webster / Wikimedia Commons / CC BY 2.0"
 
 プラザの一般入場は2026年10月5日から有料です。通常は毎日10〜24時、最終入場は23時30分。12月24日は終日休み、12月31日は18時までで最終入場は17時30分です。
 
-## ⑥ ランドゥングスブリュッケン｜3番桟橋から62番のフェリーへ [Google マップ](https://www.google.com/maps/search/?api=1&query=53.5450752%2C9.9698458)
+## ⑥ ランドゥングスブリュッケン｜62番のフェリー乗り場 [Google マップ](https://www.google.com/maps/search/?api=1&query=53.5450752%2C9.9698458)
 
 :::photo-gallery
 ![エルベ川を走るハンブルクの公共フェリー、赤いザンクト・パウリ号](/assets/images/living/hamburg-hadag-st-pauli-2022.webp "HADAGのフェリー、ザンクト・パウリ号（2022年撮影）。船体の色や船名は便によって変わるので、行き先と系統番号を見て乗ります。")

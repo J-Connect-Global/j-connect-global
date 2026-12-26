@@ -1,9 +1,37 @@
 import { test, expect } from "@playwright/test";
 
 const locales = [
-  ["ja", "アプリのダウンロード", "スマホアプリ版をダウンロード", "デスクトップ版をダウンロード", "J-Connectをスマホに", "オフラインです"],
-  ["en", "Download J-Connect", "Download mobile app", "Download desktop app", "Take J-Connect with you", "You're offline"]
+  ["ja", "J-Connectのインストール", "スマホ版をインストール", "PC版をインストール", "J-Connectをスマホに", "オフラインです"],
+  ["en", "Install J-Connect", "Install mobile app", "Install desktop app", "Take J-Connect with you", "You're offline"]
 ];
+
+const devices = [
+  { platform: "android", ua: "Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 Chrome/131.0 Mobile Safari/537.36", os: "Linux armv8l", touch: 5, hint: true, device: "mobile" },
+  { platform: "ios", ua: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1", os: "iPhone", touch: 5, hint: false, device: "mobile" },
+  { platform: "ios", ua: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15) AppleWebKit/605.1.15 Version/18.0 Safari/605.1.15", os: "MacIntel", touch: 5, hint: false, device: "mobile" },
+  { platform: "mac", ua: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15) AppleWebKit/605.1.15 Version/18.0 Safari/605.1.15", os: "MacIntel", touch: 0, hint: false, device: "desktop" },
+  { platform: "desktop", ua: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36", os: "Win32", touch: 0, hint: false, device: "desktop" },
+  { platform: "mobile", ua: "Mock mobile browser", os: "Linux", touch: 1, hint: true, device: "mobile" }
+];
+
+async function mockDevice(page, device, webInstall = false) {
+  await page.addInitScript(({device, webInstall}) => {
+    for (const [key, value] of Object.entries({
+      userAgent: device.ua, platform: device.os, maxTouchPoints: device.touch,
+      userAgentData: {mobile: device.hint}, standalone: false,
+      install: webInstall ? async () => {
+        window.__pwaInstallCalls++;
+        if (window.__pwaInstallReject) throw new DOMException("Cancelled", "AbortError");
+        return {manifestId: "/germany/"};
+      } : undefined
+    })) Object.defineProperty(navigator, key, {configurable: true, value});
+    window.__pwaInstallCalls = 0;
+    window.__pwaInstallReject = false;
+    window.addEventListener("beforeinstallprompt", event => {
+      if (event.isTrusted) { event.preventDefault(); event.stopImmediatePropagation(); }
+    }, {capture: true});
+  }, {device, webInstall});
+}
 
 for (const [locale, title, mobile, desktop, myTitle, offlineTitle] of locales) {
   test(`${locale}: installable portal and safe offline fallback`, async ({ page, context, request }) => {
@@ -85,51 +113,73 @@ for (const [locale, title, mobile, desktop, myTitle, offlineTitle] of locales) {
     } finally { await context.setOffline(false); }
   });
 
-  test(`${locale}: manual install instructions without a native prompt`, async ({ page }) => {
-    // Suppress the native event before the application registers its listener,
-    // so the fallback works on browsers that never expose beforeinstallprompt.
-    await page.addInitScript(() => {
-      window.addEventListener("beforeinstallprompt", event => {
-        event.preventDefault();
-        event.stopImmediatePropagation();
-      }, { capture: true });
+  for (const [index, device] of devices.entries()) {
+    test(`${locale}: device-specific manual guide (${device.platform}-${index})`, async ({ page }) => {
+      await mockDevice(page, device);
+      await page.goto(`/germany/${locale}/`);
+      const install = page.getByRole("region", {name: title});
+      const own = install.locator(`[data-pwa-device="${device.device}"]`);
+      const other = install.locator(`[data-pwa-device="${device.device === "mobile" ? "desktop" : "mobile"}"]`);
+      await expect(install).toHaveAttribute("data-platform", device.platform);
+      await expect(install.locator("summary")).toHaveText([mobile, desktop]);
+      await own.locator("summary").click();
+      await expect(own).toHaveAttribute("open", "");
+      await expect(own.locator("[data-guide]:visible")).toHaveCount(1);
+      await expect(own.locator(`[data-guide~="${device.platform}"]:visible`)).toHaveCount(1);
+      await expect(own.locator("[data-other]")).not.toBeVisible();
+      const bounds = await own.locator(".jc-pwa-guide").boundingBox();
+      expect(bounds.x).toBeGreaterThanOrEqual(0);
+      expect(bounds.x + bounds.width).toBeLessThanOrEqual(page.viewportSize().width + 1);
+      await other.locator("summary").click();
+      await expect(own).not.toHaveAttribute("open", "");
+      await expect(other.locator("[data-guide]:visible")).toHaveCount(1);
+      await expect(other.locator("[data-other]")).toBeVisible();
+      await other.locator("summary").press("Escape");
+      await expect(other).not.toHaveAttribute("open", "");
+      await expect(other.locator("summary")).toBeFocused();
     });
+  }
+
+  for (const device of [devices[0], devices[4]]) {
+    test(`${locale}: matching ${device.device} opens native confirmation with one click`, async ({ page }) => {
+      await mockDevice(page, device);
+      await page.goto(`/germany/${locale}/`);
+      await page.evaluate(() => {
+        window.__pwaPromptCalls = 0;
+        const event = new Event("beforeinstallprompt", {cancelable: true});
+        event.prompt = async () => { window.__pwaPromptCalls++; };
+        event.userChoice = Promise.resolve({ outcome: "dismissed" });
+        window.dispatchEvent(event);
+      });
+      const own = page.locator(`.jc-pwa-home [data-pwa-device="${device.device}"]`);
+      const other = page.locator(`.jc-pwa-home [data-pwa-device="${device.device === "mobile" ? "desktop" : "mobile"}"]`);
+      await other.locator("summary").click();
+      await expect(other.locator("[data-other]")).toBeVisible();
+      expect(await page.evaluate(() => window.__pwaPromptCalls)).toBe(0);
+      await own.locator("summary").click();
+      await expect.poll(() => page.evaluate(() => window.__pwaPromptCalls)).toBe(1);
+      await expect(own).toHaveAttribute("open", "");
+      await expect(other).not.toHaveAttribute("open", "");
+      await expect(own.locator("[data-guide]:visible")).toHaveCount(1);
+    });
+  }
+
+  test(`${locale}: Web Install API success and rejection fallback`, async ({page}) => {
+    await mockDevice(page, devices[4], true);
     await page.goto(`/germany/${locale}/`);
-    const install = page.getByRole("region", { name: title });
-    const mobileChoice = install.locator('[data-pwa-device="mobile"]');
-    const desktopChoice = install.locator('[data-pwa-device="desktop"]');
-    await expect(mobileChoice.locator("summary")).toHaveText(mobile);
-    await expect(desktopChoice.locator("summary")).toHaveText(desktop);
-    await mobileChoice.locator("summary").click();
-    await expect(mobileChoice).toHaveAttribute("open", "");
-    await expect(install.getByText("Android", {exact: true})).toBeVisible();
-    await expect(install.getByText("iPhone", {exact: true})).toBeVisible();
-    await desktopChoice.locator("summary").click();
-    await expect(mobileChoice).not.toHaveAttribute("open", "");
-    await expect(desktopChoice).toHaveAttribute("open", "");
-    await expect(install.getByText("Windows / Mac", {exact: true})).toBeVisible();
-    await desktopChoice.locator("summary").press("Escape");
-    await expect(desktopChoice).not.toHaveAttribute("open", "");
-    await expect(desktopChoice.locator("summary")).toBeFocused();
-  });
-  test(`${locale}: matching device invokes the install prompt`, async ({ page }) => {
-    await page.addInitScript(() => {
-      Object.defineProperty(navigator, "userAgent", { configurable: true, value: "Mock desktop browser" });
-      Object.defineProperty(navigator, "userAgentData", { configurable: true, value: { mobile: false } });
-      window.addEventListener("beforeinstallprompt", event => {
-        if (event.isTrusted) { event.preventDefault(); event.stopImmediatePropagation(); }
-      }, { capture: true });
-    });
-    await page.goto(`/germany/${locale}/`);
-    await page.evaluate(() => {
-      window.__pwaPromptCalls = 0;
-      const event = new Event("beforeinstallprompt", { cancelable: true });
-      event.prompt = async () => { window.__pwaPromptCalls++; };
-      event.userChoice = Promise.resolve({ outcome: "dismissed" });
-      window.dispatchEvent(event);
-    });
-    await page.locator('.jc-pwa-home [data-pwa-device="desktop"] summary').click();
-    await expect.poll(() => page.evaluate(() => window.__pwaPromptCalls)).toBe(1);
-    await expect(page.locator('.jc-pwa-home [data-pwa-device="desktop"]')).toHaveAttribute("open", "");
+    const install = page.getByRole("region", {name: title});
+    const own = install.locator('[data-pwa-device="desktop"]');
+    await install.locator('[data-pwa-device="mobile"] summary').click();
+    expect(await page.evaluate(() => window.__pwaInstallCalls)).toBe(0);
+    await page.evaluate(() => { window.__pwaInstallReject = true; });
+    await own.locator("summary").click();
+    await expect.poll(() => page.evaluate(() => window.__pwaInstallCalls)).toBe(1);
+    await expect(own.locator('[data-guide="desktop"]')).toBeVisible();
+    await expect(install.getByRole("status")).not.toBeVisible();
+    await page.evaluate(() => { window.__pwaInstallReject = false; });
+    await own.locator("summary").click();
+    await expect.poll(() => page.evaluate(() => window.__pwaInstallCalls)).toBe(2);
+    await expect(install.getByRole("status")).toBeVisible();
+    await expect(own).not.toHaveAttribute("open", "");
   });
 }

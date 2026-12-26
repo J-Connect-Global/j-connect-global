@@ -1,28 +1,28 @@
 (() => {
-  if ("serviceWorker" in navigator && isSecureContext)
-    navigator.serviceWorker.register("/germany/app-worker.js",{scope:"/germany/"}).catch(()=>{});
-  const home=document.querySelector(".jc-pwa-home");
-  if(!home)return;
-  if(navigator.standalone){home.hidden=true;return;}
-  const choices=[...home.querySelectorAll("details")];
-  const close=()=>choices.forEach(choice=>choice.open=false);
-  const mobile=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
-    (navigator.platform==="MacIntel" && navigator.maxTouchPoints>1) || navigator.userAgentData?.mobile;
+  const n=navigator,h=document.querySelector(".jc-pwa-home");
+  if("serviceWorker"in n&&isSecureContext)
+    n.serviceWorker.register("/germany/app-worker.js",{scope:"/germany/"}).catch(()=>{});
+  if(!h)return;
+  if(n.standalone){h.hidden=true;return;}
+  const u=n.userAgent,ios=/iPhone|iPad|iPod/i.test(u)||n.platform==="MacIntel"&&n.maxTouchPoints>1;
+  const platform=ios?"ios":/Android/i.test(u)?"android":n.userAgentData?.mobile?"mobile":/Macintosh.*Version\/.*Safari/.test(u)?"mac":"desktop";
+  h.dataset.platform=platform;
+  const mobile=/ios|android|mobile/.test(platform),cs=[...h.querySelectorAll("details")];
+  const close=()=>cs.forEach(c=>c.open=false),done=()=>{pending=null;close();h.querySelector("[data-pwa-installed]").hidden=false;};
   let pending;
-  addEventListener("beforeinstallprompt",event=>{event.preventDefault();pending=event;});
-  for(const choice of choices){
-    choice.querySelector("summary").onclick=async event=>{
-      choices.forEach(other=>{if(other!==choice)other.open=false;});
-      if(!pending || (choice.dataset.pwaDevice==="mobile")!==Boolean(mobile))return;
-      event.preventDefault();
-      choice.open=false;
-      const prompt=pending;
-      pending=null;
-      try{await prompt.prompt();if((await prompt.userChoice)?.outcome==="dismissed")choice.open=true;}
-      catch{choice.open=true;}
-    };
-  }
-  document.addEventListener("click",event=>{if(!home.contains(event.target))close();});
-  home.addEventListener("keydown",event=>{if(event.key==="Escape")close();});
-  addEventListener("appinstalled",()=>{close();home.querySelector("[data-pwa-installed]").hidden=false;});
+  addEventListener("beforeinstallprompt",e=>{e.preventDefault();pending=e;});
+  for(const c of cs)c.querySelector("summary").onclick=async e=>{
+    cs.forEach(d=>{if(d!==c)d.open=false;});
+    if((c.dataset.pwaDevice==="mobile")!==mobile||!pending&&typeof n.install!=="function")return;
+    e.preventDefault();c.open=false;
+    try{
+      if(pending){
+        const p=pending;pending=null;
+        await p.prompt();if((await p.userChoice)?.outcome==="dismissed")c.open=true;
+      }else{await n.install();done();}
+    }catch{c.open=true;}
+  };
+  document.addEventListener("click",e=>{if(!h.contains(e.target))close();});
+  h.addEventListener("keydown",e=>{if(e.key==="Escape")close();});
+  addEventListener("appinstalled",done);
 })();

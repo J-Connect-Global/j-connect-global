@@ -17,9 +17,19 @@ jobs:
       - run: npm ci
       - name: Prepare local carnival photography
         run: |
-          if test -f tools/prepare-carnival-photos.mjs; then node tools/prepare-carnival-photos.mjs; fi
+          if test -f tools/prepare-carnival-photos.mjs; then
+            command -v convert || (sudo apt-get update -qq && sudo apt-get install -y imagemagick)
+            node tools/prepare-carnival-photos.mjs
+            git add -- assets/images/events/karneval-2027
+            if ! git diff --cached --quiet; then
+              git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m 'Prepare local WebP photos for the NRW guides'
+              git push origin HEAD:refs/heads/build/nrw-karneval-2027-1226
+            fi
+          fi
       - name: Generate the static editions
-        run: npm run build
+        if: hashFiles('content/events/nrw-carnival-2027.md') != ''
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
       - name: Record regenerated pages on preparation branch only
         run: |
           git add -- content assets germany sitemap.xml llms.txt index.html
@@ -29,3 +39,4 @@ jobs:
             git push origin HEAD:refs/heads/build/nrw-karneval-2027-1226
           fi
       - run: npm run validate
+        if: hashFiles('content/events/nrw-carnival-2027.md') != ''

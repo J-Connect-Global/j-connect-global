@@ -6,6 +6,7 @@
   const GA_MEASUREMENT_ID = "G-BSKBFKQY19";
   const STORAGE_KEY = "jconnect_cookie_consent"; // accepted / denied
   const LEGACY_STORAGE_KEY = "ng_cookie_consent";
+  const AD_METRICS_KEY = "jconnect_ad_metrics_consent_v1";
   const IS_GERMANY_JA_PAGE = location.pathname === "/germany/ja" || location.pathname.indexOf("/germany/ja/") === 0;
 
   const isEditorialPage = () => /^\/germany\/(?:ja|en)\/(?:living|events)(?:\/|$)/.test(location.pathname)
@@ -106,7 +107,7 @@
       <div class="cookie-inner">
         <div class="cookie-text">
           <h2 class="cookie-title" id="cookie-consent-title">${english ? 'Cookie preferences' : 'Cookie設定'}</h2>
-          <p id="cookie-consent-description">${english ? 'With your permission, we use cookies to measure page visits, article card views and clicks, and how far readers scroll. This helps us improve J-Connect.' : 'このサイトでは、閲覧状況や記事カードの表示・クリック、本文の到達度を集計し、サイトを改善するためにCookieを使用しています。'}</p>
+          <p id="cookie-consent-description">${english ? 'With your permission, we use cookies to measure page visits, article card views and clicks, how far readers scroll, and aggregate advertisement impressions and clicks. This helps us improve J-Connect and report aggregate ad performance.' : 'このサイトでは、閲覧状況や記事カードの表示・クリック、本文の到達度、広告の表示・クリックを集計し、サイトの改善と広告実績の報告にCookieを使用しています。'}</p>
         </div>
         <div class="cookie-actions" role="group" aria-label="${english ? 'Cookie choices' : 'Cookieの選択'}">
           <button id="cookie-accept" type="button">${english ? 'Accept' : '同意する'}</button>
@@ -122,6 +123,7 @@
     acceptButton.onclick = function () {
       localStorage.setItem(STORAGE_KEY, "accepted");
       localStorage.setItem(LEGACY_STORAGE_KEY, "accepted");
+      localStorage.setItem(AD_METRICS_KEY, "accepted");
       loadGA();
       removeBanner(focusReturnTarget);
     };
@@ -129,6 +131,7 @@
     declineButton.onclick = function () {
       localStorage.setItem(STORAGE_KEY, "denied");
       localStorage.setItem(LEGACY_STORAGE_KEY, "denied");
+      localStorage.setItem(AD_METRICS_KEY, "denied");
       denyGA();
       removeBanner(focusReturnTarget);
     };

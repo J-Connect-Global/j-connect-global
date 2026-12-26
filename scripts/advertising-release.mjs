@@ -5,7 +5,7 @@ import {fileURLToPath} from 'node:url';
 import {familySlugs,validateConfig,AD_SIZES} from '../assets/js/advertising-policy.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const protectedFiles = [
-  'assets/js/advertising-policy.mjs','assets/js/advertising.mjs','assets/css/advertising.css',
+  'assets/js/advertising-policy.mjs','assets/js/advertising.mjs','assets/css/advertising.css','assets/js/cookie-consent.js',
   'scripts/advertising-release.mjs','scripts/build-pages-artifact.mjs'
 ];
 const sha = value=>createHash('sha256').update(value).digest('hex');
@@ -106,7 +106,7 @@ export async function publishAdvertising(siteDir,englishEnabled,{preview=false,r
     await writeFile(contact,contactHtml.replace('</main>','<p class="jc-ad-guide"><a href="/germany/'+lang+'/advertising/">'+(lang==='ja'?'広告掲載・PR記事のご案内':'Advertising and sponsored articles')+'</a></p>\n</main>'));
     const privacy=path.join(siteDir,'germany',lang,'privacy','index.html');
     const privacyHtml=await readFile(privacy,'utf8');
-    const note=lang==='ja'?'広告枠は記事のカテゴリーに応じて配信し、個人に合わせた配信は行いません。Cookie同意後のみ、広告の表示・クリック、公開キャンペーン識別子、掲載位置、言語、クエリ文字列を除く公開ページのパスをGA4で集計します。広告主に個別閲覧履歴は提供しません。':'Ads are contextual, not personalised. With analytics consent only, GA4 measures ad impressions and clicks with a public campaign identifier, placement, language and public page path without query strings. Advertisers do not receive individual browsing histories.';
+    const note=lang==='ja'?'広告枠は記事のカテゴリーに応じて配信し、個人に合わせた配信は行いません。広告測定を説明したCookie同意後のみ、広告の表示・クリック、公開キャンペーン識別子、掲載位置、言語、クエリ文字列を除く公開ページのパスをGA4で集計します。広告主に個別閲覧履歴は提供しません。':'Ads are contextual, not personalised. Only after consent to the notice covering ad measurement, GA4 measures ad impressions and clicks with a public campaign identifier, placement, language and public page path without query strings. Advertisers do not receive individual browsing histories.';
     await writeFile(privacy,privacyHtml.replace('</main>','<section id="advertising-analytics" class="jc-ad-guide"><h2>'+(lang==='ja'?'広告の表示と効果測定':'Advertising and measurement')+'</h2><p>'+note+'</p></section>\n</main>'));
   }
   return manifest;

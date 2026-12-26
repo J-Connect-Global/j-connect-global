@@ -35,9 +35,10 @@ assert.throws(()=>validateConfig({...candidate,campaigns:[{...demo,contractEmail
 assert.throws(()=>validateConfig({...candidate,campaigns:[{...demo,id:42}]},slugs));
 assert.throws(()=>validateConfig({...candidate,campaigns:[{...demo,creatives:{ja:{...demo.creatives.ja,url:'https://127.0.0.1/'}}}]},slugs));
 await assert.rejects(requireAdvertisingApproval(candidate),/blocked/);
-assert.equal(mayMeasure({origin:'https://j-connect-global.com',consent:'accepted',gaLoaded:true,visible:true,ad:{type:'paid'}}),true);
-assert.equal(mayMeasure({origin:'https://preview.example.com',consent:'accepted',gaLoaded:true,visible:true,ad:{type:'paid'}}),false);
-assert.equal(mayMeasure({origin:'https://j-connect-global.com',consent:'denied',gaLoaded:true,visible:true,ad:{type:'paid'}}),false);
+assert.equal(mayMeasure({origin:'https://j-connect-global.com',consent:'accepted',adConsent:'accepted',gaLoaded:true,visible:true,ad:{type:'paid'}}),true);
+assert.equal(mayMeasure({origin:'https://preview.example.com',consent:'accepted',adConsent:'accepted',gaLoaded:true,visible:true,ad:{type:'paid'}}),false);
+assert.equal(mayMeasure({origin:'https://j-connect-global.com',consent:'denied',adConsent:'accepted',gaLoaded:true,visible:true,ad:{type:'paid'}}),false);
+assert.equal(mayMeasure({origin:'https://j-connect-global.com',consent:'accepted',gaLoaded:true,visible:true,ad:{type:'paid'}}),false);
 const dir=await mkdtemp(path.join(os.tmpdir(),'jc-ads-'));
 try{
   for(const file of protectedFiles){await mkdir(path.dirname(path.join(dir,file)),{recursive:true});await cp(file,path.join(dir,file));}

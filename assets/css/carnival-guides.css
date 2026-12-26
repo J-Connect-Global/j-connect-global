@@ -52,3 +52,9 @@
   .ks-map {min-width:0}
   .ks-point {scroll-margin-top:130px}
 }
+.ks-cities .ks-point[hidden] {display:none!important}
+.ks-filter {display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:1rem}
+.ks-filter button {min-height:40px;padding:6px 12px;border:1px solid #aeb8c9;border-radius:22px;background:#fff;color:#152341;font:inherit;font-weight:bold;font-size:.94rem;cursor:pointer}
+.ks-filter button:is(:hover,:focus-visible) {outline:2px solid #d78342;outline-offset:1px}
+.ks-filter button[aria-pressed="true"] {background:#a7113a;color:#fff;border-color:#a7113a}
+.ks-filter [role="status"] {font-size:.87rem;font-weight:bold;margin-inline-start:5px}

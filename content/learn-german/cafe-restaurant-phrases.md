@@ -218,6 +218,8 @@ image_url: "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp"
 
 末尾の参考教材「Deutschtrainer 54」で、メニューを頼む表現と会計をお願いする表現を探してみてください。その二つの間に自分の好きな料理の注文を挟めば、レストランでの一連のやり取りを練習できます。別会計の会話と明細は編集部のオリジナルです。
 
+注文に慣れたら[DWのレストラン語彙集（PDF）](https://static.dw.com/downloads/59710887/deutschtrainer-054-im-restaurant-wortschatz-englisch.pdf)から一品選び、「Für mich bitte …」で注文してみましょう。次は売り切れと言われたつもりで「Dann nehme ich …」に替え、別の一品を頼みます。
+
 ## 次に練習するなら
 
 - [スーパーや店で使うドイツ語](/germany/ja/learn-german/shopping-phrases/)：在庫・価格・返品を聞くとき。

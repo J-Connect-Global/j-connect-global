@@ -2824,7 +2824,7 @@ function updateHub(type, items, events) {
     .filter(item => item.published && item.hub_visible));
   published.sort(compareListingDates);
   const cards = published
-    .map(item => renderLivingHubCard(item, item.type === 'living' && bySlug.get(item.slug)).replace(/^[ \t]+/gm, ''))
+    .map(item => renderLivingHubCard(item, item.type === 'living' && bySlug.get(item.slug)).replace(/>\s+</g, '><'))
     .join('\n\n');
 
   const html = readText(hubPath);
@@ -3243,11 +3243,11 @@ function catalogueCredits(items, features) {
   return lines.join('\n');
 }
 
-// Use the search preview and a single error handler per grid.
+// Living already styles .life-media img. Avoid a redundant class for every card on the combined list.
 function renderCatalogueMedia(item, feature, living = false) {
   const { src, alt, ai } = catalogueImage(item, feature);
   const frame = living ? 'life-media' : 'article-card-media';
-  return `<div class="${frame} card-media"><img class="article-card-image" src="${escapeAttribute(src)}" alt="${escapeAttribute(alt)}"${contentImageDimensionAttributes(src, 'article-card-image')} loading="lazy"${living && ai ? ' data-ai' : ''}></div>`;
+  return `<div class="${frame} card-media"><img ${living ? '' : 'class="article-card-image" '}src="${escapeAttribute(src)}" alt="${escapeAttribute(alt)}"${contentImageDimensionAttributes(src, 'article-card-image')} loading="lazy"${living && ai ? ' data-ai' : ''}></div>`;
 }
 
 function renderLivingHubCard(item, feature) {

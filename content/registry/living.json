@@ -9666,7 +9666,7 @@
     "published": true,
     "published_at": "2026-11-29",
     "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-26",
     "next_review": "2026-12-09",
     "canonical_url": "/germany/ja/living/christmas-gifts-germany/",
     "article_standard": "2026-11",
@@ -9761,9 +9761,9 @@
     "disclaimer_type": "living",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（メーカー・小売店の掲載価格、仕様、店舗案内を照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-09"
+      "reviewed_by": "J-Connect編集部（ニーダーエッガーの容量と表示価格）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -9903,7 +9903,7 @@
     "published": true,
     "published_at": "2026-11-29",
     "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "next_review": "2026-12-23",
     "canonical_url": "/germany/ja/living/germany-supermarket-wine/",
     "image": "/assets/img/living/germany-supermarket-wine/berlin-wine-aisle.webp",
@@ -9997,9 +9997,9 @@
     "disclaimer_type": "living",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（4社の公式商品ページ・価格条件・店舗営業時間・画像利用条件を照合）",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-23"
+      "reviewed_by": "J-Connect編集部（ALDI SÜDの750ml商品の容量表示）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -10017,16 +10017,16 @@
     "disclaimer_type": "living",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部：ALDI SÜDとREWEの公式商品情報、画像提供条件と写真出典を照合",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-21"
+      "reviewed_by": "J-Connect編集部（REWEの刻みほうれん草の表示例）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "home_order": 586,
     "title": "ドイツのスーパーで買えるおすすめ冷凍食品10選｜和食に使える野菜から魚・アイスまで",
     "category": "暮らし・買い物",
     "summary": "みそ汁に入れたいほうれん草と、じゃがいもに添えたいほうれん草。ALDI SÜDとREWEの冷凍食品10品を、ドイツ語の表示、商品写真、量と単価で比較。魚スティックを2人で8本食べた日の費用も計算します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "tags": [
       "冷凍食品",
       "スーパー",
@@ -10118,7 +10118,7 @@
     "published": true,
     "published_at": "2026-11-29",
     "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "next_review": "2026-12-23",
     "canonical_url": "/germany/ja/living/dm-rossmann-winter-essentials/",
     "article_standard": "2026-11",
@@ -10152,9 +10152,9 @@
     "disclaimer_type": "living",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（公式の商品情報・価格・店舗案内を照合）",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-23"
+      "reviewed_by": "J-Connect編集部（dmのUltra Sensitive商品情報）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "official_sources": [
       {

@@ -9,8 +9,8 @@ status: "published"
 published: true
 published_at: "2026-11-29"
 updated_at: "2026-12-15"
-last_verified: "2026-12-15"
-next_review: "2026-12-23"
+last_verified: "2026-12-26"
+next_review: "2027-01-09"
 canonical_url: "/germany/ja/living/germany-supermarket-wine/"
 image: "/assets/img/living/germany-supermarket-wine/berlin-wine-aisle.webp"
 hero_image: "/assets/img/living/germany-supermarket-wine/berlin-wine-aisle.webp"
@@ -56,6 +56,10 @@ official_sources:
 ---
 
 # ドイツのスーパーで迷わないワインの選び方｜trocken・süßの読み方と和食に合う8本
+
+棚で750mlと1Lの瓶を比較するときは、値札のGrundpreis（単位価格）を見ます。掲載例の750mlで1.99ユーロは1L当たり約2.65ユーロです。1Lで2.79ユーロの瓶との差は、同じ量に換算すると約14セントです。
+
+[ALDI SÜDの750ml商品の容量表示](https://www.aldi-sued.de/produkt/no-brand-weisser-burgunder-qba-0-75-l-000000000000557207)
 
 塩で食べる天ぷらに、レモンを搾りたい気分でしょうか。それとも今夜は、甘辛いタレを煮詰めた鶏の照り焼きでしょうか。ドイツのスーパーで同じリースリングの棚を見ていても、前者なら「trocken」、後者なら「feinherb」が候補になります。
 

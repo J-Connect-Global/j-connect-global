@@ -118,15 +118,28 @@ test('Section titles and shared photo-list preferences agree across editions', a
   for (const locale of ['ja','en']) {
     for (const route of sections) {
       await open(page, `/germany/${locale}/${route}`);
-      const heading = page.locator('h1.jc-pillar-title');
-      await expect(heading).toBeVisible();
-      const typography = await heading.evaluate(node => {
-        const style = getComputedStyle(node);
-        return [style.fontFamily, style.fontWeight, style.fontSize, style.borderInlineStartWidth];
-      });
-      first[locale] ??= typography;
-      expect(typography).toEqual(first[locale]);
-      expect(typography.at(-1)).toBe('5px');
+      if (route === '') {
+        // Home keeps a semantic heading but intentionally uses a compact action row.
+        const heading = page.getByRole('heading', { name: 'J-Connect Germany', level: 1, exact: true });
+        await expect(heading).toHaveCount(1);
+        await expect(heading).toHaveCSS('position', 'absolute');
+        const size = await heading.boundingBox();
+        expect(size.width).toBeLessThanOrEqual(1);
+        expect(size.height).toBeLessThanOrEqual(1);
+        await expect(page.locator('.home-intro-copy, .home-intro .jc-pillar-title, .jc-pwa-install')).toHaveCount(0);
+        await expect(page.locator('.home-intro .jc-pwa-home summary')).toHaveCount(2);
+        await expect(page.locator('.home-intro .home-brand-film')).toBeVisible();
+      } else {
+        const heading = page.locator('h1.jc-pillar-title');
+        await expect(heading).toBeVisible();
+        const typography = await heading.evaluate(node => {
+          const style = getComputedStyle(node);
+          return [style.fontFamily, style.fontWeight, style.fontSize, style.borderInlineStartWidth];
+        });
+        first[locale] ??= typography;
+        expect(typography).toEqual(first[locale]);
+        expect(typography.at(-1)).toBe('5px');
+      }
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${locale} ${route}`).toBe(true);
       if (lists[route]) await expect(selected(page, route, 'list')).toHaveAttribute('aria-pressed', 'true');
     }
@@ -259,7 +272,12 @@ test('Primary headings share a rail and opening offset', async ({ page }) => {
       expect(Math.abs(heading.y - news.y), route).toBeLessThan(1);
     }
     await open(page, root);
-    expect(Math.abs((await measure()).x - news.x)).toBeLessThan(1);
+    // Compare the visible Home action row's rail, not its visually hidden h1.
+    const opening = page.locator('.home-intro.jc-opening');
+    await expect(opening).toBeVisible();
+    const box = await opening.boundingBox();
+    expect(Math.abs(box.x - news.x)).toBeLessThan(1);
+    expect(box.height).toBeLessThan(page.viewportSize().width >= 900 ? 80 : 155);
   }
 });
 

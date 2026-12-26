@@ -70,7 +70,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-31"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-12-15"
 canonical_url: "/germany/ja/events/duesseldorf-carnival-2026-27-guide/"
 official_url: "https://www.helau.cc/de/pages/veranstaltungen-3"
@@ -93,7 +93,7 @@ image_credit: "@infozentrale / Wikimedia Commons / CC0"
 | 2月4日（木）11時11分 | 女性のカーニバルの日、市庁舎に「突入」 | マルクト広場（地点3）。無料 |
 | 2月6日（土）14時 | 子どもと若者の行列を見る | 旧市街。無料 |
 | 2月7日（日）11時から | 仮装して歩くケー・トライベン | ケーニヒスアレー（地点2周辺）。無料 |
-| 2月8日（月）昼ごろ | バラの月曜日、風刺の山車を見る | 市中心部。市庁舎の観覧席は77〜111ユーロ |
+| 2月8日（月）12時30分（主催者の行事案内） | バラの月曜日、風刺の山車を見る | 市中心部。市庁舎の観覧席は77〜111ユーロ |
 | 2月9日（火）19時 | 王子とヴェネツィアを見送る | マルクト広場（地点3）。無料 |
 | 2月10日（水） | 灰の水曜日。シーズンの終わり | 見送りの行事は団体ごとに異なる |
 
@@ -200,6 +200,14 @@ image_credit: "@infozentrale / Wikimedia Commons / CC0"
 ### 5. エリーザベト通りとビルカー・アレーの交差点で解散 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.210755%2C6.776676)
 
 最後はカール・テオドール通り、カゼルネン通りを経てエリーザベト通りを南へ。地点5で徒歩のグループと楽隊が解散し、騎馬隊や車両はさらに先に進みます。隊列がそろった姿を見たい場合は、解散地点の手前を選んでください。
+
+### 車いすで見るときは、観覧席の広場を確認する
+
+LVRは2月8日のグラーフ・アドルフ広場に、車いす利用者と付き添いの人が一緒に見られる席を案内しています。市庁舎のマルクト広場で販売される観覧席とは場所も受付も別です。券の手配はLVRの案内へ。すでに予約した人は、地図の「Marktplatz」と「Graf-Adolf-Platz」を取り違えないよう、券面の広場名を待ち合わせ先に使うと安心です。
+
+[LVR：グラーフ・アドルフ広場の観覧席](https://www.lvr.de/lvr/engagement/karneval-fuer-alle/karten-fuer-menschen-im-rollstuhl/) · [グラーフ・アドルフ広場を地図で開く](https://www.google.com/maps/search/?api=1&query=Graf-Adolf-Platz%2C+D%C3%BCsseldorf)
+
+主催委員会の12時30分は行事一覧にある時刻です。市庁舎の観覧席の開場は10時15分。どの時刻も、①〜⑤の各地点に先頭の山車が着く時刻を保証するものではありません。短時間だけ見る人は、見物場所と帰りの停留所を同じ側に置き、行列を横切らずに帰れるようにしましょう。
 
 ## 旧市街のガラス容器禁止と、当日の移動
 

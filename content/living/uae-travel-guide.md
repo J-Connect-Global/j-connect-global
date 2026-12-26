@@ -9,7 +9,7 @@ summary: "UAEのドバイとアブダビを歴史・建築・食文化から知�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-02"
+updated_at: "2026-12-24"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/uae-travel-guide/"
@@ -75,6 +75,14 @@ UAEは七つの首長国からなり、ドバイは国名ではありません�
 市場で人物を撮影する際は、本人の許可を取るようにしましょう。展示内容や営業時間は運営者の案内で確認できます。
 
 ![砂色の建物に設けられた風を取り込む塔](/assets/images/living/uae-editorial-112.webp "UAEで撮影した風塔のある建築（撮影：J-Connect編集部）")
+
+### 将来の半日案｜クリークを渡るか、展示を見るか
+
+旧市街の街並みを見たいなら、アル・ファヒディの路地を歩き、Bur Dubai Abra Stationから水上交通CR1で対岸のDeira Old Souqへ。伝統型アブラは片道1人AED 1なので、大人2人が1回渡る運賃はAED 2です。CR1は時刻表にオンデマンドと記載されています。待ち時間を見込み、帰りは往路と同じ船着場を使うか、先に別の帰路を決めておきます。
+
+展示が目的なら、川を渡る前にアル・シンダガ博物館を主目的に。香りの展示では、香油や香水が暮らしのどんな場面で使われるかに注目できます。公表案内は10〜20時、最終入場19時、大人AED 50。大人2人で入館した場合はAED 100で、船や地下鉄の運賃は別です。ここでは渡航を検討できる状況になった場合の比較として、12月24日に交通と入館案内を確認しました。
+
+[ドバイ交通局の船の路線と運賃](https://www.rta.ae/wps/portal/rta/ae/public-transport/marine/about-marine) ／ [観光局の展示・料金案内](https://www.visitdubai.com/en/articles/dubais-top-11-cultural-locations)
 
 ## アブダビ｜宗教建築と美術を読む
 

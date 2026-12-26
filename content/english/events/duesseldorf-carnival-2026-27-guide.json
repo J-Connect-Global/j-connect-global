@@ -111,7 +111,6 @@
   "2月7日（日）11時から": "Sun 7 Feb, from 11:00",
   "仮装して歩くケー・トライベン": "Join the Kö-Treiben costume walk",
   "ケーニヒスアレー（地点2周辺）。無料": "Königsallee (around point 2), free",
-  "2月8日（月）昼ごろ": "Mon 8 Feb, around midday",
   "バラの月曜日、風刺の山車を見る": "Rose Monday and the satirical floats",
   "市中心部。市庁舎の観覧席は77〜111ユーロ": "City centre. Town hall grandstand €77–111",
   "2月9日（火）19時": "Tue 9 Feb, 19:00",
@@ -235,5 +234,12 @@
   "ドイツの2027年の催し": "Events in Germany in 2027",
   "主催者、市、観光局の情報を2026年12月15日に確認しました。写真は過去の行事と街並みです。撮影年は写真ごとに記載しています。": "Checked against the organiser’s, city’s and tourism board’s information on 15 December 2026. Each photograph is dated and shows a past event or a view of the city.",
   "デュッセルドルフのバラの月曜日。南東の出発地点からケーニヒスアレー東側、市庁舎、カールス広場を経て南の解散地点へ": "Düsseldorf on Rose Monday. From the southeast via the east side of Königsallee, the town hall and Carlsplatz to the finish in the south.",
-  "2月8日の行列が通る順に①〜⑤を付けました。通過する道路は下の公式経路図で確認できます。編集部作成の概略図（縮尺不同）。": "Numbers follow the order of the parade on 8 February. For the streets in between, see the official route below. Schematic by J-Connect, not to scale."
+  "2月8日の行列が通る順に①〜⑤を付けました。通過する道路は下の公式経路図で確認できます。編集部作成の概略図（縮尺不同）。": "Numbers follow the order of the parade on 8 February. For the streets in between, see the official route below. Schematic by J-Connect, not to scale.",
+  "2月8日（月）12時30分（主催者の行事案内）": "Mon 8 February, 12:30 (organiser’s event listing)",
+  "車いすで見るときは、観覧席の広場を確認する": "For wheelchair seating, check which square your stand is in",
+  "LVRは2月8日のグラーフ・アドルフ広場に、車いす利用者と付き添いの人が一緒に見られる席を案内しています。市庁舎のマルクト広場で販売される観覧席とは場所も受付も別です。券の手配はLVRの案内へ。すでに予約した人は、地図の「Marktplatz」と「Graf-Adolf-Platz」を取り違えないよう、券面の広場名を待ち合わせ先に使うと安心です。": "For 8 February, the LVR lists spaces on Graf-Adolf-Platz for wheelchair users and their companions. The ticketed stand on Marktplatz outside the town hall is a different location with a separate booking process. Follow the LVR instructions to request a place. If you have tickets, use the square printed on them as your meeting point, taking care to distinguish Marktplatz from Graf-Adolf-Platz.",
+  "主催委員会の12時30分は行事一覧にある時刻です。市庁舎の観覧席の開場は10時15分。どの時刻も、①〜⑤の各地点に先頭の山車が着く時刻を保証するものではありません。短時間だけ見る人は、見物場所と帰りの停留所を同じ側に置き、行列を横切らずに帰れるようにしましょう。": "The organiser lists 12:30 for the event. The town-hall stand opens at 10:15. Neither time gives the arrival time of the first float at any of points 1–5. For a short visit, pick a viewing spot and a return stop on the same side of the route so you can leave without crossing the parade.",
+  "LVR：グラーフ・アドルフ広場の観覧席": "LVR: accessible stand on Graf-Adolf-Platz",
+  "グラーフ・アドルフ広場を地図で開く": "Open Graf-Adolf-Platz in Google Maps",
+  "最終更新: 2026-12-24": "Last updated: 24 December 2026"
 }

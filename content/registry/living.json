@@ -8790,12 +8790,44 @@
       {
         "title": "放送負担金窓口｜転居と同居（2026年12月26日確認）",
         "url": "https://www.rundfunkbeitrag.de/presse-und-aktuelles/servicethemen/worauf-muessen-sie-bei-einem-umzug-achten"
+      },
+      {
+        "title": "滞在法第81条｜申請中の滞在と就労（2026年12月26日確認）",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+      },
+      {
+        "title": "デュッセルドルフ市｜仮証明書（2026年12月26日確認）",
+        "url": "https://www.duesseldorf.de/auslaenderamt/weitere-serviceleistungen/fiktionsbescheinigung"
+      },
+      {
+        "title": "市の住民登録窓口｜国外への転出（2026年12月26日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/240/show"
+      },
+      {
+        "title": "日本年金機構｜日独社会保障協定の対象制度（2026年12月26日確認）",
+        "url": "https://www.nenkin.go.jp/service/shaho-kyotei/kunibetsu/kyoteitimesystem.html"
+      },
+      {
+        "title": "デジタル庁｜マイナンバーカードの国外継続利用（2026年12月26日確認）",
+        "url": "https://www.digital.go.jp/policies/mynumber_faq_03"
+      },
+      {
+        "title": "デュッセルドルフ市｜海外からの編入相談（2026年12月26日確認）",
+        "url": "https://www.duesseldorf.de/amt-fuer-migration-und-integration/kommunales-integrationszentrum/seiteneinstiegsberatung"
+      },
+      {
+        "title": "連邦交通省｜EU・EEA域外の運転免許（PDF）（2026年12月26日確認）",
+        "url": "https://www.bmv.de/SharedDocs/DE/Anlage/StV/auslaendische-fahrerlaubnisse-merkblatt-ausserhalb-eu-und-ewr-staaten.pdf?__blob=publicationFile#page=2"
+      },
+      {
+        "title": "日本総領事館｜日本免許と翻訳の手続き（2026年12月26日確認）",
+        "url": "https://www.dus.emb-japan.go.jp/itpr_ja/k_certification_menkyo.html"
       }
     ],
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AIによる公式一次資料の照合。BMG §§17・19・27・29、AufenthV §41、AufenthG §4a、BGB §551、市・税務庁・外務省・116117等の一般案内。個別判断と専門家監修は含まない）",
+      "reviewed_by": "J-Connect編集部（AIによる公的原典の照合。BMG §§17・19・27・29、AufenthV §41、AufenthG §§4a・81、BGB §551、市・連邦交通省・税務庁・外務省・日本年金機構・116117等。個別判断と専門家監修は含まない）",
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-02-24"
     },

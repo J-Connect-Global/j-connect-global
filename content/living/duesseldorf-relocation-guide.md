@@ -52,6 +52,22 @@ official_sources:
     url: "https://www.dus.emb-japan.go.jp/itpr_ja/11_000001_00908.html"
   - title: "放送負担金窓口｜転居と同居（2026年12月26日確認）"
     url: "https://www.rundfunkbeitrag.de/presse-und-aktuelles/servicethemen/worauf-muessen-sie-bei-einem-umzug-achten"
+  - title: "滞在法第81条｜申請中の滞在と就労（2026年12月26日確認）"
+    url: "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+  - title: "デュッセルドルフ市｜仮証明書（2026年12月26日確認）"
+    url: "https://www.duesseldorf.de/auslaenderamt/weitere-serviceleistungen/fiktionsbescheinigung"
+  - title: "市の住民登録窓口｜国外への転出（2026年12月26日確認）"
+    url: "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/240/show"
+  - title: "日本年金機構｜日独社会保障協定の対象制度（2026年12月26日確認）"
+    url: "https://www.nenkin.go.jp/service/shaho-kyotei/kunibetsu/kyoteitimesystem.html"
+  - title: "デジタル庁｜マイナンバーカードの国外継続利用（2026年12月26日確認）"
+    url: "https://www.digital.go.jp/policies/mynumber_faq_03"
+  - title: "デュッセルドルフ市｜海外からの編入相談（2026年12月26日確認）"
+    url: "https://www.duesseldorf.de/amt-fuer-migration-und-integration/kommunales-integrationszentrum/seiteneinstiegsberatung"
+  - title: "連邦交通省｜EU・EEA域外の運転免許（PDF）（2026年12月26日確認）"
+    url: "https://www.bmv.de/SharedDocs/DE/Anlage/StV/auslaendische-fahrerlaubnisse-merkblatt-ausserhalb-eu-und-ewr-staaten.pdf?__blob=publicationFile#page=2"
+  - title: "日本総領事館｜日本免許と翻訳の手続き（2026年12月26日確認）"
+    url: "https://www.dus.emb-japan.go.jp/itpr_ja/k_certification_menkyo.html"
 image_url: "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.webp"
 image_alt: "デュッセルドルフのライン川とラインタワー"
 image_caption: "デュッセルドルフのライン川とラインタワー｜J-Connect編集部撮影"
@@ -93,7 +109,7 @@ image: "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.w
 | ドイツ現地採用 | 雇用開始前の就労許可、給与口座、保険 | [滞在許可](/germany/ja/living/residence-permit-renewal-germany/) |
 | 家族帯同 | 全員の国籍・到着日・在留資格・保険・教育 | [家族呼び寄せ](/germany/ja/living/family-reunification-spouse-work-germany/) |
 | 先に本人が渡独 | 仮住まいの登録可否、家族用住宅の入居日 | [引っ越しチェックリスト](/germany/ja/living/moving-checklist-germany/) |
-| 自家用車・社用車を使用 | 免許切替えの期限、駐車場、保険と社用車条件 | [運転免許](/germany/ja/living/drivers-license-japan-germany/) |
+| 自家用車・社用車を使用 | 日本の免許で運転できる期間、駐車場、保険と社用車条件 | [運転免許](/germany/ja/living/drivers-license-japan-germany/) |
 :::
 
 ## デュッセルドルフの住みやすさ｜地域を選ぶ前に街を知る
@@ -179,11 +195,15 @@ image: "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.w
 
 海外転出の届出、年金・日本の健康保険、住民税や確定申告、銀行・携帯・クレジットカードの海外居住時の扱いは、所属会社、自治体、金融機関ごとに確認します。日本の電話番号を解約する前に、オンライン銀行などの本人確認の方法が海外から使えるかも調べてください。
 
+日本のマイナンバーカードを国外でも使いたい日本国籍の方は、出国前に住所地の市区町村で、転出届と一緒にカードを提示して国外継続利用の手続きをします。日本の国外転出届と、渡航後に日本の在外公館へ出す在留届は別の手続きです。
+
 手荷物には渡航初日から必要な薬、書類、充電器、眼鏡、子どもの必需品を入れ、航空便・船便に預ける物と区別します。ドイツで入手しやすい消耗品は現地調達にして、荷物量と初期費用を抑えられます。電化製品は電圧・プラグ形状・製品表示を確認してください。
 
 [日本を出国する前の手続き](/germany/ja/living/leaving-japan-before-moving-germany/)
 
 [日独社会保障協定と年金](/germany/ja/living/japan-germany-social-security-pension/)
+
+日独社会保障協定で二重加入を防ぐ対象は公的年金です。日本からの一時派遣に該当する場合は、人事に適用証明書の手配を確認してください。年金の証明書だけで本人や家族の医療費がカバーされるとは限りません。医療保険の加入先と保障開始日は別に確認します。
 
 ### 4. 仮住まいを決める
 
@@ -266,7 +286,7 @@ image: "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.w
 
 [連邦住民登録法第27条｜住民登録の例外](https://www.gesetze-im-internet.de/bmg/__27.html)
 
-1. 実際の住居の市名・住所を確認し、入居証明（Wohnungsgeberbestätigung）の発行を家主に依頼する。
+1. 実際の住所を確認し、貸主・管理会社・転貸人など住居を提供する人に入居証明（Wohnungsgeberbestätigung）を依頼する。
 2. 公式サービスで用件を選択し、空き枠を検索する。すぐに予約できない場合も検索・問い合わせの履歴を保存する。
 3. パスポート、入居証明、状況別の必要書類、予約確認を揃える。家族が一緒に入居する場合は家族全員分の身分証などを確認する。
 4. 手続き後は登録証明（Meldebestätigung）の氏名・住所・入居日を確認し、安全に保存する。誤りはその場で相談する。
@@ -286,6 +306,18 @@ image: "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.w
 デュッセルドルフ市が管轄する場合は、外国人局のオンライン申請で就労目的なら「Erwerbstätigkeit」から該当する手続きを選びます。市はメールでの申請を受け付けていません。近郊に住む場合は、居住地を担当する外国人局を確認します。
 
 窓口での質問例「Ab wann darf ich bei diesem Arbeitgeber arbeiten?」（この雇用主のもとでいつから働けますか）。申請の受領記録と現在の許可証・付帯書類を用意します。審査中に出張する場合は、出発前に再入国に必要な書類も確認します。
+
+### 仮証明書で働けるか、ドイツへ戻れるか
+
+滞在許可を申請した後、カードが届く前に勤務や海外出張の予定がある場合は、受領メールだけで判断しないでください。仮証明書（Fiktionsbescheinigung）の該当条項、期限、就労条件と旅券の有効期間を確認します。デュッセルドルフ市では仮証明書の発行依頼に専用の連絡フォームを使います。
+
+初回申請の例：ビザ免除で入国し、滞在法第81条第3項の証明書を受け取った場合、この証明書だけではドイツへの再入国は認められません。就労についても、申請した事実だけで働き始めず、許可された仕事と開始日を確認します。
+
+更新の例：対象となる滞在資格の期限内に更新などを申請し、第81条第4項が適用されると、原則として従来の就労制限も引き継がれます。有効な同項の証明書と有効な旅券でドイツへ再入国できます。渡航先や経由国の入国条件は別に確認してください。
+
+新しい滞在資格の発行手続きが進み、第81条第5a項に基づく就労許可が仮証明書に記載される場合もあります。転職や職務変更を伴う場合は、記載された条件が新しい仕事を含むか外国人局へ確認します。
+
+[デュッセルドルフ市｜仮証明書の種類と申請先](https://www.duesseldorf.de/auslaenderamt/weitere-serviceleistungen/fiktionsbescheinigung)
 
 [デュッセルドルフ市｜外国人局のオンライン申請](https://www.duesseldorf.de/auslaenderamt)
 
@@ -336,7 +368,7 @@ image: "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.w
 
 連邦中央税務庁の再通知案内では、初めての住民登録から3か月経っても税務IDの通知が来ない場合、オンラインで再通知を申し込めます。電話やメールによる番号の通知は行わないと案内されています。給与への影響があるときは3か月を待たずに会社と確認しましょう。
 
-税務ID（個人識別番号）、Steuernummer（税務署の管理番号）、Steuerklasse（給与源泉徴収区分）は異なります。給与明細の税・社会保険・社用車や手当の扱いは、自分の雇用と申告条件に沿って確認します。税務区分だけを変更して手取りを増やせば年間の最終税額も同じだけ減る、とは限りません。
+給与担当に番号を伝える前に、求められているのが個人のSteuer-IDか、税務署の管理番号（Steuernummer）かを確認します。給与が日独双方から支払われる場合は、給与明細と赴任契約を手元に、源泉徴収・申告の担当者と提出期限を確認してください。
 
 [連邦中央税務庁｜税務IDの再通知](https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html)
 
@@ -398,6 +430,8 @@ image: "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.w
 :::
 
 教育の選択は、赴任期間、帰国後の進学、子どもの現在の言語、学校までの負担、会社の学費補助を組み合わせて決めます。学校の場所が先に決まっている家庭は、住宅の内見条件に送り迎えの時間を加えると実際の生活をイメージしやすくなります。
+
+海外からデュッセルドルフ市に転入し、就学義務のある子どもがドイツ語で授業を受けるのに支援を必要とする場合、市の編入相談（Seiteneinstiegsberatung）を確認します。すでに学校を割り当てられた後の転校相談とは窓口が異なります。
 
 [日本人家庭の学校選び](/germany/ja/living/schools-germany-japanese-families/)
 
@@ -469,7 +503,9 @@ image: "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.w
 - 車：公共交通で行きにくい職場、郊外の送迎。確認項目は駐車、保険、免許、渋滞、維持費。
 :::
 
-切符や定期券は、行き先、運行会社、列車の種類、同伴者・自転車の条件を確認して選びましょう。公共交通の公式路線図では、最寄駅のバリアフリー設備や乗換え経路も確認できます。車の利用が前提なら、日本の免許の有効性と切替えの期限を早めに担当窓口へ確認してください。
+切符や定期券は、行き先、運行会社、列車の種類、同伴者・自転車の条件を確認して選びましょう。ベビーカーや大きな荷物がある場合は、乗り換え駅のエレベーターと移動時間も調べてください。
+
+有効な日本の運転免許でドイツ国内を運転できるのは、必要書類などの条件を満たす場合、ドイツに通常の居住地を定めてから原則6か月です。これは運転できる期間です。切替申請が受理されても、自動で運転できる期間が延びるわけではありません。入国日と居住開始日が違う場合や、翻訳・国際運転免許証の要否は、運転前に免許窓口で確認しましょう。
 
 [Rheinbahn｜路線と交通情報](https://www.rheinbahn.de/fahren)
 
@@ -575,7 +611,7 @@ J-ConnectのAIツールは、ドイツ語の手紙を読み解いたり返信案
 - 帰国後：敷金・共益費の精算、給与・税関連書類、住所変更の残件確認
 :::
 
-ドイツ国内に新たな住居を持たず転出する場合、連邦住民登録法第17条では原則として転出後2週間以内に住民登録の抹消（Abmeldung）が必要とされ、最も早く転出の1週間前から届け出られます。住居の解約と登録抹消は別手続きです。
+ドイツ国内に次の住居を持たず退去する場合、住民登録の抹消（Abmeldung）は、実際の退去日の1週間前から退去後2週間以内に行います。基準は退去日です。航空券の日付や賃貸借の終了日が異なる場合は特に注意してください。解約の連絡だけで登録は抹消されません。
 
 [本帰国の手続き完全チェックリスト](/germany/ja/living/returning-to-japan-checklist/)
 

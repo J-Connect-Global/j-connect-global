@@ -59,11 +59,11 @@ test("mobile Home has no overflow and can activate dark mode", async ({ page }) 
   await assertRouteReady(page);
 });
 
-test("the Dresden feature and its photo credit are visible on mobile in both editions", async ({ page }) => {
+test("the NRW Carnival feature and its photo credit are visible on mobile in both editions", async ({ page }) => {
   for (const locale of ["ja", "en"]) {
     await openRoute(page, `/germany/${locale}/`);
     const feature = page.locator(".home-featured .home-card-credit-group").filter({
-      has: page.locator('a[href$="/dresden-striezelmarkt-2026-guide/"]')
+      has: page.locator('a[href$="/nrw-carnival-2027/"]')
     });
     const card = feature.locator(".home-card");
     const image = card.locator("img");
@@ -72,12 +72,12 @@ test("the Dresden feature and its photo credit are visible on mobile in both edi
     await card.scrollIntoViewIfNeeded();
     await expect(card).toBeVisible();
     await expect.poll(() => image.evaluate(node =>
-      node.complete && node.naturalWidth > 0 && node.currentSrc.includes("dresden-altmarkt-market-2024-hero")
+      node.complete && node.naturalWidth > 0 && node.currentSrc.includes("rhineland-carnival-11-11")
     )).toBe(true);
     await expect(source).toBeHidden();
     await credit.locator("summary").click();
     await expect(source).toBeVisible();
-    await expect(credit.getByRole("link", { name: "CC BY 4.0" })).toBeVisible();
+    await expect(credit.getByRole("link", { name: "CC BY-SA 4.0" })).toBeVisible();
     await expect(credit.locator(".article-photo-credit")).toHaveCSS("display", "block");
     const clearance = await feature.evaluate(node =>
       node.querySelector(".article-photo-credit").getBoundingClientRect().top -

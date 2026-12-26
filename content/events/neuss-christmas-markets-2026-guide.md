@@ -189,7 +189,7 @@ ZIN（Zukunftsinitiative Innenstadt Neuss e.V.）が案内する中心街のア�
 | ![ブラートヴルストのAIイラスト](/assets/images/events/cologne-food-bratwurst-ai-20261205.webp) | Bratwurst | ブラートヴルスト | パンとも相性の良い焼きソーセージ。②・⑤で案内あり。 |
 | ![砂糖がけアーモンドのAIイラスト](/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp) | Gebrannte Mandeln | ゲブランテ・マンデルン | 砂糖がけの香ばしいアーモンド。②・⑤で案内あり。 |
 
-:::article-card christmas-market-food-guide
+[ライベクーヘンや焼き菓子を屋台料理の図鑑で探す](/germany/ja/events/columns/christmas-market-food-guide/)
 
 ### 屋台での注文・支払い
 
@@ -201,7 +201,7 @@ ZIN（Zukunftsinitiative Innenstadt Neuss e.V.）が案内する中心街のア�
 | Kann ich mit Karte zahlen? | カードで払えますか？ |
 | Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ |
 
-:::article-card christmas-market-phrases
+[飲み物の注文からカップの返却まで、音声を聞いて練習する](/germany/ja/learn-german/christmas-market-phrases/)
 
 ### 1人分の予算
 

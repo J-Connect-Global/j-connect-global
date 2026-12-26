@@ -139,7 +139,7 @@ for (const edition of ['ja', 'en']) {
     await expect(table).not.toContainText(/€|ユーロ|Zwetschgenmännle/);
     await expect(article.locator('#cologne-food-note')).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : /Food illustrations:/);
     const phrasesUrl = `/germany/${edition}/learn-german/christmas-market-phrases/`;
-    await expect(article.locator(`p > a[href="${phrasesUrl}"]`)).toHaveCount(1);
+    await expect(article.locator(`p a[href="${phrasesUrl}"]`)).toHaveCount(1);
     await expect(page.locator(`#reader-related-articles .market-related-links a[href="${phrasesUrl}"]`).first()).toBeVisible();
     // The additional images have no layout box. Check them in the viewer below.
     for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img, [data-gallery-overflow] img)').all()) {

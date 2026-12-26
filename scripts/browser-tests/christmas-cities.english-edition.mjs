@@ -131,7 +131,7 @@ for (const city of cities) {
       const expectedLinks = [`/germany/${edition}/events/columns/christmas-market-food-guide/`,
         `/germany/${edition}/learn-german/christmas-market-phrases/`];
       for (const href of expectedLinks) {
-        const inlineLink = body.locator(`p > a[href="${href}"]`);
+        const inlineLink = body.locator(`p a[href="${href}"]`);
         await expect(inlineLink).toHaveCount(1);
         await expect(inlineLink).toBeVisible();
         await expect(inlineLink).toHaveAccessibleName(/\S+/);

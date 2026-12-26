@@ -9,8 +9,8 @@ status: "published"
 published: true
 published_at: "2026-08-02"
 updated_at: "2026-10-31"
-last_verified: "2026-08-30"
-next_review: "2026-11-30"
+last_verified: "2026-12-26"
+next_review: "2027-01-26"
 canonical_url: "/germany/ja/living/residence-permit-renewal-germany/"
 image_alt: "ドイツの滞在許可に関する書類を自宅で整理する日本人の住民"
 related_articles: ["permanent-residence-germany", "anmeldung-guide", "germany-first-30-days", "moving-checklist-germany"]
@@ -37,6 +37,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 # ドイツの滞在許可を申請・更新する方法｜期限、必要書類、審査中の証明（Fiktionsbescheinigung）
 
 ドイツの滞在許可は、カードの有効期限だけでなく、滞在目的と就労条件まで一緒に確認する必要があります。この記事は、ドイツに住む日本人が、新規申請や更新の準備を早めに始め、申請が受理された記録と審査中の権利を確認するための案内です。読み終えると、現在の許可の読み方から、新しいカードを受け取るまでの流れを整理できます。
+
+滞在許可の期限が3月31日で、取れた予約が4月15日なら、予約メールの件名と本文を確認します。Terminbestätigung（予約確認）しかなければ、期限前に更新申請を提出できる窓口を外国人局に確認し、申請内容と送信日時が分かる控えを残してください。
 
 > **重要：** 滞在・就労・再入国の可否は、現在の許可、申請時期、申請内容、発行された証明によって変わります。この記事は一般的な整理で、個別案件の法的判断ではありません。旅行や転職など重要な予定がある場合は、管轄の外国人局へ書面で確認してください。
 

@@ -8097,7 +8097,7 @@
     "url": "/germany/ja/events/nrw-christmas-market-day-trips-2026/",
     "markdown_path": "/content/events/nrw-christmas-market-day-trips-2026.md",
     "canonical_url": "/germany/ja/events/nrw-christmas-market-day-trips-2026/",
-    "image_url": "/assets/img/events/nrw-christmas-market-day-trips-2026.webp",
+    "image_url": "/assets/images/living/cologne-harbour-christmas-market.webp",
     "published": true,
     "status": "published",
     "home_visible": true,
@@ -8109,14 +8109,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-07"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "title": "NRWの子連れクリスマスマーケット2026｜デュッセルドルフ・ケルン発、近場と日帰り7会場",
     "category": "季節行事",
-    "summary": "赤ちゃんと行きやすいケルン港、工作を楽しむモンシャウ、ニコラウスに会えるメローデ城など7会場を比較。2026年の開催日、家族料金、ベビーカーで使える出口、おむつ替え室、駐車場とシャトルを紹介します。",
+    "summary": "NRWとオランダ南部のクリスマスマーケット7会場を比較。クリスマス後に開く4つの行き先の最終日、ベビーカーで使える出口、おむつ替え室、洞窟の家族料金を確認できます。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "クリスマスマーケット",
       "日帰り旅行",
@@ -8126,7 +8126,7 @@
       "2026年12月",
       "アドベント"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "aachen-christmas-market-2026-guide",
       "cologne-christmas-markets-2026-guide",
@@ -8141,6 +8141,14 @@
     "event_date": "2026-11-13〜2027-01-03",
     "official_url": "",
     "official_sources": [
+      {
+        "title": "ケルン港の開催期間",
+        "url": "https://hafen-weihnachtsmarkt.de/de"
+      },
+      {
+        "title": "デュッセルドルフの祝日営業時間",
+        "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq"
+      },
       {
         "title": "ケルン港の子ども向け企画",
         "url": "https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten"
@@ -8202,10 +8210,10 @@
         "url": "https://www.visitmaastricht.com/nl/doen/events/magisch-maastricht/kerstmarkt"
       }
     ],
-    "image": "/assets/img/events/nrw-christmas-market-day-trips-2026-photo-20261202.webp",
-    "image_alt": "ドイツの木組みの家が並ぶ冬の旧市街と明かりに包まれたクリスマスマーケット",
-    "image_caption": "AI生成の編集イメージ。ドイツの木組みの家が並ぶ冬の旧市街と明かりに包まれたクリスマスマーケット。",
-    "image_credit": "J-Connect"
+    "image": "/assets/images/living/cologne-harbour-christmas-market.webp",
+    "image_alt": "ケルンのチョコレート博物館前、水辺に白い屋根の屋台が並ぶクリスマスマーケット",
+    "image_caption": "ケルン港のクリスマスマーケットを見渡す。2021年11月20日撮影。2026年の設備や屋台配置は本文の公式会場図を参照。",
+    "image_credit": "Jorge Franganillo"
   },
   {
     "slug": "nrw-ice-rinks-winter-2026-27",

@@ -160,7 +160,7 @@ DB Navigatorの経路を開いて `Meinen Sie diese Verbindung?`（この経路�
 
 ## ゆっくり話してもらう・書いてもらう
 
-- `Können Sie bitte etwas langsamer sprechen?`（もう少しゆっくり話していただけますか）
+- *Können Sie bitte etwas langsamer sprechen?*（もう少しゆっくり話していただけますか）
 - `Können Sie das bitte wiederholen?`（もう一度言っていただけますか）
 - `Können Sie das bitte aufschreiben?`（書いていただけますか）
 - `Können Sie mir das auf der Karte zeigen?`（地図上で示していただけますか）

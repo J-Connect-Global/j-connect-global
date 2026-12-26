@@ -118,7 +118,17 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ① ブルク広場・観覧車（Burgplatz / Wheel of Vision）：ライン川と旧市街を一望 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.227027358533,6.7712849378586)
 
+:::market-venue-gallery
 ![ブルク広場の観覧車Wheel of Visionと手前に続くクリスマスマーケットの灯り](/assets/images/events/duesseldorf-wheel-real-20261206.webp "① ブルク広場の観覧車「Wheel of Vision」と周囲の灯り（撮影年不明）。")
+![ブルク広場の観覧車と青い照明に浮かぶ城塔（2025年撮影）](/assets/images/events/duesseldorf-venue-1-blue-wheel-and-schlossturm-20261222.webp "ブルク広場の観覧車と青い照明に浮かぶ城塔（2025年撮影）")
+![ブルク広場で見上げた観覧車の青い支柱とゴンドラ（2025年撮影）](/assets/images/events/duesseldorf-venue-1-wheel-from-below-20261222.webp "ブルク広場で見上げた観覧車の青い支柱とゴンドラ（2025年撮影）")
+![ブルク広場に連なる屋台と城塔、夕暮れの観覧車（2014年撮影）](/assets/images/events/duesseldorf-venue-1-burgplatz-stalls-and-tower-20261222.webp "ブルク広場に連なる屋台と城塔、夕暮れの観覧車（2014年撮影）")
+![ブルク広場の観覧車のゴンドラと電飾の近景（2014年撮影）](/assets/images/events/duesseldorf-venue-1-wheel-gondola-detail-20261222.webp "ブルク広場の観覧車のゴンドラと電飾の近景（2014年撮影）")
+![ブルク広場に点灯した観覧車と足元のクリスマス装飾（2025年撮影）](/assets/images/events/duesseldorf-venue-1-wheel-and-christmas-village-20261222.webp "ブルク広場に点灯した観覧車と足元のクリスマス装飾（2025年撮影）")
+![ブルク広場で観覧車の前に連なる屋台と来場者（2022年撮影）](/assets/images/events/duesseldorf-venue-1-burgplatz-front-stalls-20261223.webp "ブルク広場で観覧車の前に連なる屋台と来場者（2022年撮影）")
+![夕方のブルク広場。赤く光る観覧車の足元で屋台を巡る来場者（2022年撮影）](/assets/images/events/duesseldorf-venue-1-burgplatz-wheel-and-visitors-20261223.webp "夕方のブルク広場。赤く光る観覧車の足元で屋台を巡る来場者（2022年撮影）")
+![広場の外から見たブルク広場の赤い観覧車の全景（2022年撮影）](/assets/images/events/duesseldorf-venue-1-burgplatz-red-wheel-20261223.webp "広場の外から見たブルク広場の赤い観覧車の全景（2022年撮影）")
+:::
 
 高さ55mの観覧車は、ライン川と旧市街を一緒に見渡せる体験です。閉鎖型で暖房のあるゴンドラに乗り、通常の1回は約10〜12分。日中の街並みと夜の灯りで見え方が変わるので、②を歩く時間に合わせて選べます。
 
@@ -136,7 +146,14 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ② ロンカリの川沿いマーケット（Roncalli’s Weihnachtspromenade）：川辺の灯りとサーカスの世界 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.226923,6.771376)
 
+:::market-venue-gallery
 ![ロンカリの川沿いマーケットに並ぶガラス張りの屋台とイルミネーション](/assets/images/events/duesseldorf-roncalli-real-20261206.webp "② ロンカリのヴァイナハツプロムナーデ。ガラス張りの屋台と川沿いの灯り（撮影年不明）。")
+![ライン川沿いにあるロンカリのクリスマスマーケットの入口（2026年撮影）](/assets/images/events/duesseldorf-venue-2-riverside-gate-20261222.webp "ライン川沿いにあるロンカリのクリスマスマーケットの入口（2026年撮影）")
+![川沿いのガラス張りの屋台に並ぶ冬の衣類（2025年撮影）](/assets/images/events/duesseldorf-venue-2-glass-stall-display-20261222.webp "川沿いのガラス張りの屋台に並ぶ冬の衣類（2025年撮影）")
+![ロンカリの川沿い市場の入口から見える屋台と青い観覧車（2025年撮影）](/assets/images/events/duesseldorf-venue-2-promenade-at-night-20261222.webp "ロンカリの川沿い市場の入口から見える屋台と青い観覧車（2025年撮影）")
+![ロンカリの会場にあるガラス張りのウール製品の屋台（2026年撮影）](/assets/images/events/duesseldorf-venue-2-wool-stall-20261222.webp "ロンカリの会場にあるガラス張りのウール製品の屋台（2026年撮影）")
+![開設初年のロンカリの川沿いマーケット。モミの木に囲まれた入口と木造屋台（2024年撮影）](/assets/images/events/duesseldorf-venue-2-roncalli-first-season-20261223.webp "開設初年のロンカリの川沿いマーケット。モミの木に囲まれた入口と木造屋台（2024年撮影）")
+:::
 
 **初めて・デート・食事｜滞在目安：45〜75分**
 
@@ -151,6 +168,10 @@ image_credit: "Düsseldorf Tourismus"
 :::market-venue-gallery
 ![旧市街マルクト広場で両側に並ぶクリスマス屋台と来場者、周囲の建物](/assets/images/events/duesseldorf-altstadt-wide-real-20261206.webp "③ 旧市街マルクト広場（Marktplatz）の屋台と来場者、周囲の建物（2014年撮影）。")
 ![デュッセルドルフ市庁舎前の赤い屋台とクリスマスツリー（2014年撮影）](/assets/images/events/duesseldorf-market-gallery-01.webp "デュッセルドルフ市庁舎前の赤い屋台とクリスマスツリー（2014年撮影）")
+![市庁舎の照明と赤い屋根のクリスマス屋台（2014年撮影）](/assets/images/events/duesseldorf-venue-3-town-hall-and-red-roofs-20261222.webp "市庁舎の照明と赤い屋根のクリスマス屋台（2014年撮影）")
+![市庁舎前のクリスマスツリーと灯りがともる屋台（2025年撮影）](/assets/images/events/duesseldorf-venue-3-marktplatz-tree-at-night-20261222.webp "市庁舎前のクリスマスツリーと灯りがともる屋台（2025年撮影）")
+![デュッセルドルフのマルクト広場。「Nikolausdörfchen」の入口に屋台の灯りが並ぶ（2001年撮影）](/assets/images/events/duesseldorf-venue-3-historical-nikolausdoerfchen-2001.webp "デュッセルドルフのマルクト広場。「Nikolausdörfchen」の入口に屋台の灯りが並ぶ（2001年撮影）")
+![フリンガー通りのクリスマスピラミッド。灯りを見上げる来場者（2001年撮影）](/assets/images/events/duesseldorf-venue-3-historical-flinger-pyramid-2001.webp "フリンガー通りのクリスマスピラミッド。灯りを見上げる来場者（2001年撮影）")
 :::
 
 **初めて・街歩き・お土産｜滞在目安：45〜75分**
@@ -163,7 +184,16 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ④ メルヘンマーケット（Märchen-Markt）：お話と甘い香りを楽しむ広場 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.22633,6.78037)
 
+:::market-venue-gallery
 ![シャドー広場のメルヘンマーケットに並ぶ白い屋台と回転木馬](/assets/images/events/duesseldorf-maerchen-real-20261206.webp "④ シャドー広場のメルヘンマーケット。白い屋台と回転木馬（撮影年不明）。")
+![シャドー広場のメルヘンマーケット。星とおとぎ話の切り絵を飾ったナッツ屋台（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-roasted-nut-stall-20261223.webp "シャドー広場のメルヘンマーケット。星とおとぎ話の切り絵を飾ったナッツ屋台（2022年撮影）")
+![シャドー広場のメルヘンマーケット。電飾で縁取られた屋台の前を行き交う人々（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-evening-square-20261223.webp "シャドー広場のメルヘンマーケット。電飾で縁取られた屋台の前を行き交う人々（2022年撮影）")
+![シャドー広場のメルヘンマーケット。とんがり屋根の屋台が並ぶ通路と来場者（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-busy-stall-lane-20261223.webp "シャドー広場のメルヘンマーケット。とんがり屋根の屋台が並ぶ通路と来場者（2022年撮影）")
+![シャドー広場のメルヘンマーケット。星形の灯りに照らされたクリスマス飾りの屋台（2022年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-ornament-stall-2022.webp "シャドー広場のメルヘンマーケット。星形の灯りに照らされたクリスマス飾りの屋台（2022年撮影）")
+![白い童話の切り絵を飾ったメルヘンマーケットの屋台で、羊の毛皮製品を選ぶ来場者（2023年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-sheepskin-stall-2023.webp "白い童話の切り絵を飾ったメルヘンマーケットの屋台で、羊の毛皮製品を選ぶ来場者（2023年撮影）")
+![シャドー広場で、白や青の電飾が光る飲み物の屋台の前に集まる人々（2021年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-lit-drink-stalls-2021.webp "シャドー広場で、白や青の電飾が光る飲み物の屋台の前に集まる人々（2021年撮影）")
+![夕暮れのシャドー広場。メリーゴーラウンドと屋台の前を行き交う人々（2021年撮影）](/assets/images/events/duesseldorf-venue-4-maerchen-carousel-at-dusk-2021.webp "夕暮れのシャドー広場。メリーゴーラウンドと屋台の前を行き交う人々（2021年撮影）")
+:::
 
 **子ども連れ・甘いもの・買い物の合間｜滞在目安：45〜60分**
 
@@ -175,7 +205,11 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ⑤ ケーボーゲンのマーケット（Kö-Bogen-Markt）：街の建築と手仕事、子どもの体験 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.2276,6.7834)
 
+:::market-venue-gallery
 ![ケーボーゲンマーケットで灯りに包まれた二階建てのグリュートゥルムヒェン](/assets/images/events/duesseldorf-koebogen-real-20261206.webp "⑤ ケーボーゲンマーケットのグリュートゥルムヒェン（GlühTürmchen）。灯りをまとった二階建ての屋台（撮影年不明）。")
+![ケーボーゲンの市場の木造屋台「Düsseltreff」。トナカイの飾りの下で来場者が休憩している（2024年撮影）](/assets/images/events/duesseldorf-venue-5-koebogen-duesseltreff-2024.webp "ケーボーゲンの市場の木造屋台「Düsseltreff」。トナカイの飾りの下で来場者が休憩している（2024年撮影）")
+![ケーボーゲンの市場で、色とりどりのアルパカウール製品を並べた屋台（2026年撮影）](/assets/images/events/duesseldorf-venue-5-koebogen-alpaca-stall-2026.webp "ケーボーゲンの市場で、色とりどりのアルパカウール製品を並べた屋台（2026年撮影）")
+:::
 
 **子ども連れ・贈り物・街の建築｜滞在目安：45〜75分**
 
@@ -187,7 +221,12 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ⑥ シャドー通りマーケット（Schadow-Markt）：買い物の通りで見つける小さな贈り物 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.22664,6.7835)
 
+:::market-venue-gallery
 ![シャドー通りに並ぶ青いクリスマス屋台と歩行空間、回転木馬、周囲の建物](/assets/images/events/duesseldorf-schadow-wide-real-20261206.webp "⑥ シャドー通りのマーケット。青い屋台が続く通りと回転木馬、周囲の建物（撮影年不明）。")
+![シャドー通りのクリスマスマーケットでぬいぐるみを並べた屋台（2026年撮影）](/assets/images/events/duesseldorf-venue-6-toy-stall-on-schadowstrasse-20261222.webp "シャドー通りのクリスマスマーケットでぬいぐるみを並べた屋台（2026年撮影）")
+![シャドー通りのマーケットで人形劇を待つ観客とカスペルの舞台（2022年撮影）](/assets/images/events/duesseldorf-venue-6-schadow-puppet-theatre-20261223.webp "シャドー通りのマーケットで人形劇を待つ観客とカスペルの舞台（2022年撮影）")
+![シャドー通りを歩く来場者の奥に、グリル屋台「Weihnachtsgrill」の看板が見える（2025年撮影）](/assets/images/events/duesseldorf-venue-6-schadow-weihnachtsgrill-2025.webp "シャドー通りを歩く来場者の奥に、グリル屋台「Weihnachtsgrill」の看板が見える（2025年撮影）")
+:::
 
 **ショッピング・お土産・短時間の散策｜滞在目安：30〜45分**
 
@@ -199,7 +238,10 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ⑦ ウィンター・ヴィレッジ（The Winter Village）：ケーニヒスアレーの光と食をゆっくり [Google マップ](https://www.google.com/maps/search/?api=1&query=51.22528,6.77929)
 
+:::market-venue-gallery
 ![ウィンター・ヴィレッジの看板とイルミネーションを撮影する来場者](/assets/images/events/duesseldorf-winter-village-visitors.webp "⑦ ウィンター・ヴィレッジの入口で、来場者が看板や会場の灯りを撮影しています（撮影年未確認）。")
+![ウィンター・ヴィレッジのケーニヒスアレーで、ペルー風の肉詰めポテトを売る屋台と来場者（2025年撮影）](/assets/images/events/duesseldorf-venue-7-winter-village-peruvian-food-stall-2025.webp "ウィンター・ヴィレッジのケーニヒスアレーで、ペルー風の肉詰めポテトを売る屋台と来場者（2025年撮影）")
+:::
 
 **デート・友人・食事｜滞在目安：45〜75分**
 
@@ -327,16 +369,16 @@ image_credit: "Düsseldorf Tourismus"
 | --- | --- | --- | --- |
 | 12月24日 | 11:00–15:00 | 休業 | 休業 |
 | 12月25日 | 休業 | 13:00–19:00 | 13:00–18:00（スケートのみ） |
-| 12月26日 | 14時開場。②⑦は20時、③〜⑥は21時まで | 13:00–19:00 | 13:00–18:00 |
+| 12月26日 | 14時開場。②⑦は20時、③〜⑥は21時まで | 13:00–19:00 | 13:00開場（終了時刻は公式で当日確認） |
 | 12月27〜30日 | 各会場の通常営業時間 | 11:00–20:00 | 11:00–21:00 |
 | 12月31日 | 終了 | 11:00–19:00 | 11:00–18:00 |
-| 2027年1月1日 | 終了 | 13:00–19:00 | 13:00–18:00 |
+| 2027年1月1日 | 終了 | 13:00–19:00 | 13:00–19:00 |
 | 1月2日 | 終了 | 11:00–21:00 | 11:00–21:00 |
 | 1月3日 | 終了 | 11:00–20:00（最終日） | 11:00–20:00 |
 | 1月4〜10日 | 終了 | 終了 | 日〜木11:00–20:00、金・土11:00–21:00 |
 :::
 
-観覧車・スケートとも11月22日は休業です。12月25日はKö on Iceの飲食やアイスシュトックまで営業するという意味ではありません。現地の運行状況と帰りの交通も確認し、[NRWのクリスマス・年末営業日ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)も参考にしてください。
+12月25日はKö on Iceの滑走のみ営業予定です。元日はスケートリンクと飲食スタンドが13:00–19:00、Füchschen-Almは休業です。26日の滑走終了時刻は施設の当日案内を確認してください。観覧車の運行状況と帰りの交通も確認し、[NRWのクリスマス・年末営業日ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)も参考にしてください。
 
 ## よくある質問（FAQ）
 

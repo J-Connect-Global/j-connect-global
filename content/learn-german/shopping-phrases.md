@@ -7,8 +7,8 @@ summary: "ドイツ語での買い物に使える例文集。スーパーで商�
 status: "published"
 published: true
 published_at: "2026-06-20"
-updated_at: "2026-12-02"
-last_verified: "2026-08-01"
+updated_at: "2026-12-23"
+last_verified: "2026-12-23"
 tags: ["買い物", "スーパー", "レジ", "Pfand", "返品", "A1", "A2"]
 canonical_url: "/germany/ja/learn-german/shopping-phrases/"
 related_articles: ["telephone-phrases", "appointment-phrase", "pharmacy-prescription-phrases"]
@@ -19,9 +19,9 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 
 # ドイツ語の買い物フレーズ｜スーパー・レジ・返品・配送の例文と日本語訳
 
-ドイツでの買い物は、セルフサービスだけで終わらず、パン・肉の量を伝える、青果を量る、Pfandを返す、レジで支払方法を答える、返品理由を説明する場面があります。通販では、荷物が届かないことや一部だけ届いたことを販売店に伝える表現も役立ちます。
+レジで「Bon dazu?」と聞こえたら、レシートが欲しいときは「Ja, bitte.」、不要なら「Nein, danke.」。袋を頼むときは「Eine Tüte, bitte.」です。
 
-長い文は不要です。**探している物＋必要な量・条件＋確認したいこと**の順で伝えれば、短いドイツ語で対応できます。
+最初の5分は、下の10文から「商品を探す」「支払う」「困ったとき」の一言を選び、声に出してみましょう。次にレジの会話で、店員の質問だけを聞いて答える練習ができます。
 
 ## まず覚える10文
 
@@ -40,6 +40,34 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 
 ![ドイツの市場で野菜について質問する買い物客と店員](/assets/images/learn-german/shopping-phrases-scene-20261202.webp "AI生成の編集イメージ。ドイツの市場で野菜について質問する買い物客と店員。")
 
+## レジでよく聞かれること
+
+| 店員の表現 | 意味 | 答え方 |
+| --- | --- | --- |
+| Haben Sie eine Kundenkarte? | 会員カードはありますか。 | `Nein, danke.` / `Ja, hier.` |
+| Sammeln Sie Punkte? | ポイントを集めていますか。 | `Nein, danke.` |
+| Möchten Sie eine Tüte? | 袋は必要ですか。 | `Ja, bitte.` / `Nein, danke.` |
+| Bar oder mit Karte? | 現金ですか、カードですか。 | `Mit Karte, bitte.` |
+| Möchten Sie den Kassenbon? | レシートは必要ですか。 | `Ja, bitte.` |
+| Haben Sie die App? | アプリはありますか。 | `Nein.` / `Ja.` |
+
+聞き取りのコツは「Karte」の前の音です。「Kundenkarte?」なら会員カードの有無、「Bar oder mit Karte?」なら支払い方法を聞いています。会員カードは持っていないけれどカードで払う場合、最初は「Nein.」、次は「Mit Karte, bitte.」と答えます。
+
+### 会計の短い会話
+
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 店員 | Haben Sie eine Kundenkarte? | 会員カードはありますか。 |
+| 自分 | Nein, danke. | いいえ、結構です。 |
+| 店員 | Möchten Sie eine Tüte? | 袋は必要ですか。 |
+| 自分 | Nein, danke. Ich habe eine Tasche dabei. | いいえ、結構です。自分の袋があります。 |
+| 店員 | Bar oder mit Karte? | 現金ですか、カードですか。 |
+| 自分 | Mit Karte, bitte. Und den Kassenbon hätte ich gern. | カードでお願いします。レシートもいただけますか。 |
+
+練習では条件を逆にしてみましょう。袋が必要で、現金払い、レシートは不要です。店員の質問ごとに止めて答えてから、次の例と比べてください。
+
+答えの例は「Ja, eine Tüte, bitte.」「Bar, bitte.」「Nein, danke.」です。
+
 ## 商品を探す
 
 | 場面 | ドイツ語 | 日本語 |
@@ -55,19 +83,34 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 
 商品写真を見せる場合は、`Ich suche genau dieses Produkt.`（まさにこの商品を探しています）と添えます。
 
+## 価格表示・セールを確認する
+
+| 表示・質問 | 日本語 |
+| --- | --- |
+| Ist der Rabatt schon im angezeigten Preis enthalten? | 割引は表示価格に含まれていますか。 |
+| Gilt das Angebot nur mit der App? | この特売はアプリ利用時だけですか。 |
+| Gilt der Preis pro Stück oder pro Packung? | 価格は1個あたりですか、1パックあたりですか。 |
+| Der Preis an der Kasse ist höher als am Regal. | レジ価格が棚の表示より高いです。 |
+| Könnten Sie den Preis bitte prüfen? | 価格を確認していただけますか。 |
+| Ist dieser Gutschein noch gültig? | このクーポンはまだ有効ですか。 |
+
+セール条件に `ab 2 Stück`（2個から）、`nur diese Woche`（今週のみ）、`mit Kundenkarte`（会員カード利用時）のような制限がないか確認します。
+
 ## 商品ラベル・成分を確認する
 
 | 確認 | ドイツ語 | 日本語 |
 | --- | --- | --- |
-| 砂糖なし | Ist das ohne Zuckerzusatz? | 砂糖不使用ですか。 |
+| 砂糖の添加 | Ist das ohne Zuckerzusatz? | 砂糖を加えずに作られていますか。 |
 | 乳糖なし | Ist das laktosefrei? | 乳糖不使用ですか。 |
 | グルテン | Ist das glutenfrei? | グルテンフリーですか。 |
 | 動物性原料 | Ist das vegan oder vegetarisch? | ヴィーガンまたはベジタリアンですか。 |
 | アレルゲン | Enthält das [成分]? | [成分]が含まれていますか。 |
 | 痕跡 | Kann das Spuren von Nüssen enthalten? | ナッツが微量に含まれる可能性がありますか。 |
-| 使用期限 | Wo finde ich das Mindesthaltbarkeitsdatum? | 賞味期限はどこにありますか。 |
+| 賞味期限 | Wo finde ich das Mindesthaltbarkeitsdatum? | 賞味期限はどこにありますか。 |
 | 消費期限 | Ist das noch bis [日付] zu verbrauchen? | [日付]までに消費する商品ですか。 |
 | 調理方法 | Wie wird das zubereitet? | これはどう調理しますか。 |
+
+「ohne Zuckerzusatz」は糖類を加えていないという意味で、果物などに由来する糖類を含むことがあります。EUでは「zuckerfrei」（無糖）も、100gまたは100mlあたりの糖類が0.5g以下なら表示できます。実際の量は栄養成分表の「davon Zucker」で確認しましょう。
 
 強いアレルギーがある場合は、店員の口頭説明だけでなく、包装の原材料・アレルゲン表示を自分でも確認します。
 
@@ -108,6 +151,18 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 
 聞き返されたら、数字だけでなく単位も繰り返します。
 
+### 量り売りで少し多くてもいいか聞かれたら
+
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 自分 | Ich hätte gern zweihundert Gramm Gouda. | ゴーダチーズを200グラムお願いします。 |
+| 店員 | Es sind jetzt 230 Gramm. Darf es etwas mehr sein? | 今230グラムです。少し多くてもいいですか。 |
+| 自分 | Lieber etwas weniger, bitte. | できればもう少し減らしてください。 |
+| 店員 | Jetzt sind es 195 Gramm. Passt das? | 今195グラムです。これでいいですか。 |
+| 自分 | Ja, das passt. Vielen Dank! | はい、それで大丈夫です。ありがとうございます。 |
+
+230グラムのままでよければ、最初の質問に「Ja, das passt so.」と答えます。「Sonst noch etwas?」はほかに注文があるかを尋ねる言葉です。以上なら「Nein, das ist alles. Danke!」で締めくくれます。
+
 ## Pfandを返す
 
 Pfand対象のボトル・缶は、店内の返却機へ入れ、`Pfandbon`を受け取ってレジで精算します。
@@ -121,28 +176,6 @@ Pfand対象のボトル・缶は、店内の返却機へ入れ、`Pfandbon`を�
 | 現金 | Kann der Pfandbetrag ausgezahlt werden? | Pfand分を現金で受け取れますか。 |
 
 すべての容器がすべての店で返却できるとは限りません。機械が拒否したら無理に押し込まず、店員へ確認します。
-
-## レジでよく聞かれること
-
-| 店員の表現 | 意味 | 答え方 |
-| --- | --- | --- |
-| Haben Sie eine Kundenkarte? | 会員カードはありますか。 | `Nein, danke.` / `Ja, hier.` |
-| Sammeln Sie Punkte? | ポイントを集めていますか。 | `Nein, danke.` |
-| Möchten Sie eine Tüte? | 袋は必要ですか。 | `Ja, bitte.` / `Nein, danke.` |
-| Bar oder mit Karte? | 現金ですか、カードですか。 | `Mit Karte, bitte.` |
-| Möchten Sie den Kassenbon? | レシートは必要ですか。 | `Ja, bitte.` |
-| Haben Sie die App? | アプリはありますか。 | `Nein.` / `Ja.` |
-
-### 会計の短い会話
-
-| 話す人 | ドイツ語 | 日本語 |
-| --- | --- | --- |
-| 店員 | Haben Sie eine Kundenkarte? | 会員カードはありますか。 |
-| 自分 | Nein, danke. | いいえ、結構です。 |
-| 店員 | Möchten Sie eine Tüte? | 袋は必要ですか。 |
-| 自分 | Nein, danke. Ich habe eine Tasche dabei. | いいえ、結構です。自分の袋があります。 |
-| 店員 | Bar oder mit Karte? | 現金ですか、カードですか。 |
-| 自分 | Mit Karte, bitte. Und den Kassenbon hätte ich gern. | カードでお願いします。レシートもいただけますか。 |
 
 ## カード・現金・支払いエラー
 
@@ -204,6 +237,16 @@ Pfand対象のボトル・缶は、店内の返却機へ入れ、`Pfandbon`を�
 > Welche Möglichkeiten habe ich: Rückgabe, Umtausch oder Reparatur?
 > 返品、交換、修理のどの選択肢がありますか。
 
+## 会話例：不良品を返す
+
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 自分 | Guten Tag. Ich möchte diesen Artikel reklamieren. | こんにちは。この商品に不具合があるので、対応をお願いしたいです。 |
+| 店員 | Was ist das Problem? | どういった問題がありますか。 |
+| 自分 | Das Gerät lässt sich nicht einschalten. Ich habe es gestern gekauft und den Kassenbon dabei. | 電源が入りません。昨日購入し、レシートも持参しました。 |
+| 店員 | Möchten Sie einen Austausch? | 交換をご希望ですか。 |
+| 自分 | Ja, bitte. Falls das nicht möglich ist, möchte ich wissen, ob der Betrag zurückerstattet werden kann. | はい、お願いします。難しい場合は返金できるか知りたいです。 |
+
 ## 配送状況・未配達を問い合わせる
 
 まず**注文番号（Bestellnummer）**と**追跡番号（Sendungsnummer）**を分けて控えます。注文が複数の箱で届く場合は、どの箱の追跡番号が未着なのかを伝えます。確認手順は[DHLが配達済みなのに届かない場合](/germany/ja/living/dhl-delivered-but-not-received/)を参照してください。
@@ -254,29 +297,6 @@ Pfand対象のボトル・缶は、店内の返却機へ入れ、`Pfandbon`を�
 
 `Ich kann mein Paket an der Packstation nicht abholen. Mir fehlt der Benachrichtigungscode.`（ロッカーで荷物を受け取れません。通知コードがありません）と状況を伝えられます。通常の直接指定の受取コードが出ない場合は、最後を`In der App wird kein Abholcode angezeigt.`（アプリに受取コードが表示されません）へ変えます。どちらが必要かは[Packstationの使い方](/germany/ja/living/dhl-packstation-guide/)で確認します。
 
-## 価格表示・セールを確認する
-
-| 表示・質問 | 日本語 |
-| --- | --- |
-| Ist der Rabatt schon im angezeigten Preis enthalten? | 割引は表示価格に含まれていますか。 |
-| Gilt das Angebot nur mit der App? | この特売はアプリ利用時だけですか。 |
-| Gilt der Preis pro Stück oder pro Packung? | 価格は1個あたりですか、1パックあたりですか。 |
-| Der Preis an der Kasse ist höher als am Regal. | レジ価格が棚の表示より高いです。 |
-| Könnten Sie den Preis bitte prüfen? | 価格を確認していただけますか。 |
-| Ist dieser Gutschein noch gültig? | このクーポンはまだ有効ですか。 |
-
-セール条件に `ab 2 Stück`（2個から）、`nur diese Woche`（今週のみ）、`mit Kundenkarte`（会員カード利用時）のような制限がないか確認します。
-
-## 会話例：不良品を返す
-
-| 話す人 | ドイツ語 | 日本語 |
-| --- | --- | --- |
-| 自分 | Guten Tag. Ich möchte diesen Artikel reklamieren. | こんにちは。この商品について苦情を申し出たいです。 |
-| 店員 | Was ist das Problem? | どういった問題がありますか。 |
-| 自分 | Das Gerät lässt sich nicht einschalten. Ich habe es gestern gekauft und den Kassenbon dabei. | 電源が入りません。昨日購入し、レシートも持参しました。 |
-| 店員 | Möchten Sie einen Austausch? | 交換をご希望ですか。 |
-| 自分 | Ja, bitte. Falls das nicht möglich ist, möchte ich wissen, ob der Betrag zurückerstattet werden kann. | はい、お願いします。難しい場合は返金できるか知りたいです。 |
-
 ## よくある失敗
 
 ### `umtauschen`と`zurückgeben`を区別しない
@@ -298,6 +318,8 @@ Pfand対象のボトル・缶は、店内の返却機へ入れ、`Pfandbon`を�
 ### アレルギー情報を店員の記憶だけに頼る
 
 包装表示や公式製品情報を自分でも確認し、不明なら購入を急がないようにします。
+
+- [欧州委員会：栄養表示の「無糖」と「糖類無添加」（2026年12月23日確認）](https://food.ec.europa.eu/food-safety/labelling-and-nutrition/nutrition-and-health-claims/nutrition-claims_en)
 
 ## 関連記事
 

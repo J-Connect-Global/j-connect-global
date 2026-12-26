@@ -225,8 +225,6 @@
   "31日休館。元日は案内所が正午開館、資料館も開館。": "Closed on the 31st. Both open on 1 January, the visitor centre from noon.",
   "イーストサイド・ギャラリーの案内所は2026年12月24日から2027年1月2日まで休みです。⑦の案内所とは休業期間が違います。②のドームは年明けの保守作業でも閉鎖予定があり、最初は2027年3月29日〜4月2日。この期間も屋上テラスは見学できる予定です。": "The East Side Gallery visitor centre closes from 24 December 2026 through 2 January 2027. Its dates differ from those at ⑦. At ② the first scheduled maintenance closure of the dome in 2027 runs from 29 March to 2 April. The roof terrace is expected to remain open during that work.",
   "市内のAB券と空港までのABC券": "AB for the city and ABC for the airport",
-  "ベルリンの駅で、旧東西に広がる地区と文化施設の位置を見比べる旅行者": "A traveller at a Berlin station comparing neighbourhoods and cultural venues in the former East and West",
-  "広いベルリンでは、移動そのものが都市の異なる時代と地区をつなぐ。AI生成の編集イメージ。実際の現地写真ではありません。": "In a city as large as Berlin, a journey across town connects neighbourhoods and periods of history. AI-generated editorial illustration, not a photograph of the location.",
   "大人の通常運賃": "Standard adult fare",
   "AB・市内": "AB within Berlin",
   "ABC・市内とBER空港の間": "ABC between the city and BER airport",
@@ -236,7 +234,6 @@
   "24時間券（24-Stunden-Karte）": "24-hour ticket (24-Stunden-Karte)",
   "11.20ユーロ": "€11.20",
   "12.90ユーロ": "€12.90",
-  "2026年12月15日確認。片道券は120分有効で、同じ方向への乗り換えができます。往復や周回には使えません。市内で大人1人が通常の片道券で往復すれば8ユーロ。別の区間も含めて3枚使うと12ユーロなので、最初の利用から24時間以内なら24時間券が0.80ユーロ安くなります。": "Checked on 15 December 2026. A single ticket allows transfers for 120 minutes in one direction. Return and circular journeys are excluded. Two standard AB singles cost €8. Three cost €12, so if all three journeys fall within 24 hours, a 24-hour ticket saves €0.80.",
   "大人用の24時間券は6〜14歳の子どもを3人まで同伴できます。ベルリン・ブランデンブルク空港（BER）はC区域。ここに挙げた券で市内と空港の間を移動するなら、ABCを選びます。出発当日はBVGの「Traffic News」で路線とエレベーター、Sバーンの運行情報は同ページからS-Bahn Berlinに進んで確認します。": "An adult 24-hour ticket covers up to three accompanying children aged 6–14. Berlin Brandenburg Airport (BER) is in zone C, so choose ABC from the table for travel between the city and the airport. On the day, check BVG’s Traffic News for your line and lift status. Follow its S-Bahn Berlin link for suburban rail updates.",
   "列車の運行情報は": "For departure boards, see our ",
   "鉄道旅行ガイド": "rail travel guide",
@@ -250,5 +247,15 @@
   "新しいドームを載せた国会議事堂。戦災の傷を残した新博物館。そして、住んでいた人の記録とともに残された通り。二日間の写真を並べてみると、ベルリンの人たちが、何を新しくし、何を残すかを場所ごとに考えてきたことが見えてきます。": "A new dome on the Reichstag, the scars of war inside the Neues Museum, a street remembered through the lives of its residents. Look back through your photographs and you’ll see how differently Berliners answered the question of what to keep and what to rebuild.",
   "ベルリン中央駅から南の国会議事堂と門、記念碑を経て、東の博物館島へ。翌日は北のベルナウアー通りへ": "From Berlin Hauptbahnhof head south to the Reichstag, the gate and the memorial, then east to Museum Island. On day two, go north to Bernauer Straße.",
   "緑の点線は初日の見学順。⑦は翌日、公共交通で訪ねる壁の記念館です。別案のイーストサイドギャラリーは図の東側の範囲外です。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。": "The dashed line shows day one. Take public transport to the Wall Memorial (7) on day two. The alternative, the East Side Gallery, lies east of this map. Schematic by J-Connect, not to scale. Locations © OpenStreetMap contributors.",
-  "観光スポットの開館時間、チケット、展示、交通機関の運行、ストライキ、工事、イベントによる閉鎖、天候条件は変わることがあります。出発前に公式情報を確認してください。": "Opening hours, ticket options, exhibitions and transport services can change. Check official notices before you leave for updates on strikes, construction, event closures and weather."
+  "観光スポットの開館時間、チケット、展示、交通機関の運行、ストライキ、工事、イベントによる閉鎖、天候条件は変わることがあります。出発前に公式情報を確認してください。": "Opening hours, ticket options, exhibitions and transport services can change. Check official notices before you leave for updates on strikes, construction, event closures and weather.",
+  "片道券は120分有効で、同じ方向への乗り換えができます。市内で大人1人が往復するならAB片道券2枚で8ユーロ。別々の3区間を24時間内に乗るなら片道券3枚で12ユーロとなり、2027年1月以降も24時間券の方が0.50ユーロ安くなります。空港へは一回だけの移動か、市内の移動を含めて続けて使うかで券を選びましょう。": "A single ticket is valid for 120 minutes, with transfers in the same direction. Two AB singles for a return trip in the city cost €8. Three separate trips within 24 hours cost €12 with singles, so from January 2027 the AB 24-hour ticket still saves €0.50. For travel to or from the airport, factor in any further trips in the city before buying a ticket.",
+  "ベルリン中央駅のヨーロッパ広場口のコンコースとクリスマスの照明": "Berlin Central Station concourse at the Europaplatz exit, lit for Christmas",
+  "ヨーロッパ広場口を望むベルリン中央駅。列車を降りたら出口名を先に確認すると合流しやすくなります。2023年12月撮影。": "Berlin Central Station at the Europaplatz exit in December 2023. Checking the exit name before leaving the station makes it easier to meet up.",
+  "12月末まで5ユーロ、1月1日から5.20ユーロ": "€5 through 31 December, €5.20 from 1 January",
+  "12月末まで11.20ユーロ、1月1日から11.50ユーロ": "€11.20 through 31 December, €11.50 from 1 January",
+  "12月末まで12.90ユーロ、1月1日から13.20ユーロ": "€12.90 through 31 December, €13.20 from 1 January",
+  "VBBの2027年運賃表（PDF）": "VBB’s 2027 fares (PDF)",
+  "（12月24日確認）": " (checked 24 December)",
+  "／ 作者：JoachimKohler-HB ／ 利用条件：": " / Creator: JoachimKohler-HB / Licence: ",
+  "最終更新: 2026-12-24": "Last updated: 24 December 2026"
 }

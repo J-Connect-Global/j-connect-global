@@ -34,6 +34,10 @@ export function compactWeekendTripArticle(html) {
     link.replace(/(?:%[89A-F][0-9A-F])+/gi, sequence => {
       try { return decodeURIComponent(sequence); } catch { return sequence; }
     }));
+  return compactBlockWhitespace(html);
+}
+
+export function compactBlockWhitespace(html) {
   // Drop pretty-print indentation without changing inline word boundaries or
   // the contents of scripts, styles and preformatted examples.
   html = html.replace(/<(script|style|pre|textarea)\b[^>]*>[\s\S]*?<\/\1>|^[ \t]+(?=<)/gm, match => match.startsWith('<') ? match : '');

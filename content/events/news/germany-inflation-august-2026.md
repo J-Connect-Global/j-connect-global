@@ -92,6 +92,8 @@ image_credit: "Andrea Lang / CC BY-SA 4.0 / Wikimedia Commons"
 
 掲載写真は過去に撮影された買い物の場面です。写っている値札や商品構成は2026年8月の統計を示すものではありません。統計の原表と説明は[連邦統計局の消費者物価ページ](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html)で確認できます。
 
+食費を追うなら、[10月の物価記事](/germany/ja/events/news/germany-inflation-october-2026/)と同じ品目を選び、レシートの金額を100グラム当たりに換算しましょう。容量が変わった商品も比べられます。
+
 ## 写真の出典
 
 - 主画像：[ハンブルクの食品スーパーの店内](https://commons.wikimedia.org/wiki/File:Edeka_in_der_Rindermarkthalle_2014.jpg) — Andrea Lang / [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)。

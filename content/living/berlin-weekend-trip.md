@@ -8,7 +8,7 @@ summary: "ベルリン中央駅から国会議事堂、ブランデンブルク�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-12-15"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/berlin-weekend-trip/"
@@ -285,16 +285,18 @@ image_credit: "Jörg Braukmann / Wikimedia Commons / CC BY-SA 4.0"
 
 ## 市内のAB券と空港までのABC券
 
-![ベルリンの駅で、旧東西に広がる地区と文化施設の位置を見比べる旅行者](/assets/images/living/berlin-transit-transfer-editorial-v1.webp "広いベルリンでは、移動そのものが都市の異なる時代と地区をつなぐ。AI生成の編集イメージ。実際の現地写真ではありません。")
+![ベルリン中央駅のヨーロッパ広場口のコンコースとクリスマスの照明](/assets/images/living/berlin-hbf-europaplatz-december-2023.webp "ヨーロッパ広場口を望むベルリン中央駅。列車を降りたら出口名を先に確認すると合流しやすくなります。2023年12月撮影。")
 
 :::article-info
 | 大人の通常運賃 | AB・市内 | ABC・市内とBER空港の間 |
 | --- | --- | --- |
-| 片道券（Einzelfahrschein） | 4ユーロ | 5ユーロ |
-| 24時間券（24-Stunden-Karte） | 11.20ユーロ | 12.90ユーロ |
+| 片道券（Einzelfahrschein） | 4ユーロ | 12月末まで5ユーロ、1月1日から5.20ユーロ |
+| 24時間券（24-Stunden-Karte） | 12月末まで11.20ユーロ、1月1日から11.50ユーロ | 12月末まで12.90ユーロ、1月1日から13.20ユーロ |
 :::
 
-2026年12月15日確認。片道券は120分有効で、同じ方向への乗り換えができます。往復や周回には使えません。市内で大人1人が通常の片道券で往復すれば8ユーロ。別の区間も含めて3枚使うと12ユーロなので、最初の利用から24時間以内なら24時間券が0.80ユーロ安くなります。
+片道券は120分有効で、同じ方向への乗り換えができます。市内で大人1人が往復するならAB片道券2枚で8ユーロ。別々の3区間を24時間内に乗るなら片道券3枚で12ユーロとなり、2027年1月以降も24時間券の方が0.50ユーロ安くなります。空港へは一回だけの移動か、市内の移動を含めて続けて使うかで券を選びましょう。
+
+[VBBの2027年運賃表（PDF）](https://www.vbb.de/fileadmin/user_upload/VBB/Dokumente/Tickets-Abonnements/preise-2027.pdf)（12月24日確認）
 
 大人用の24時間券は6〜14歳の子どもを3人まで同伴できます。ベルリン・ブランデンブルク空港（BER）はC区域。ここに挙げた券で市内と空港の間を移動するなら、ABCを選びます。出発当日はBVGの「Traffic News」で路線とエレベーター、Sバーンの運行情報は同ページからS-Bahn Berlinに進んで確認します。
 

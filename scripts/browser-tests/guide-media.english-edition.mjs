@@ -53,3 +53,34 @@ for (const [slug, counts] of [
     });
   }
 }
+
+for (const lang of ['ja', 'en']) {
+  test(`${lang} E034 ice rinks: no overview map, preserve venue links and galleries`, async ({ page }) => {
+    const requests = [];
+    await page.route('https://www.google.com/maps**', route => {
+      requests.push(route.request().url());
+      return route.abort();
+    });
+    await openRoute(page, `/germany/${lang}/events/nrw-ice-rinks-winter-2026-27/`);
+    const body = page.locator('.article-body');
+    await expect(body.locator('.guide-map, .cologne-map-switches, iframe[src*="google.com/maps"], img[src*="nrw-ice-rinks-winter-2026-27-guide-map"]')).toHaveCount(0);
+    const stops = body.locator('a.article-heading-map');
+    await expect(stops).toHaveCount(3);
+    const queries = ['51.22581124,6.77890778', '50.936257,6.960679', '51.49007,7.03724'];
+    for (let i = 0; i < queries.length; i++) {
+      const stop = stops.nth(i);
+      await expect(stop).toBeVisible();
+      await expect(stop).toHaveAttribute('target', '_blank');
+      expect(new URL(await stop.getAttribute('href')).searchParams.get('query')).toBe(queries[i]);
+    }
+    // The lightbox upgrades the source photo-gallery class to guide-gallery.
+    const galleries = body.locator('.guide-gallery.is-gallery-ready[data-article-gallery="inline"]');
+    await expect(galleries).toHaveCount(3);
+    for (const [i, photos] of [6, 7, 8].entries()) {
+      await expect(galleries.nth(i).locator('a.article-inline-image-zoom')).toHaveCount(photos);
+    }
+    await expect(body.locator('img[src*="nrw-ice-rinks-2026-27-seasons"]')).toHaveCount(1);
+    expect(requests).toEqual([]);
+    await assertNoHorizontalOverflow(page);
+  });
+}

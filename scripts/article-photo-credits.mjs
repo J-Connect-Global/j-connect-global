@@ -16,7 +16,10 @@ export function parseArticlePhotoCredits(catalog) {
         throw new Error(`Photo credit is missing ${field}.`);
       }
     }
-    for (const field of ['source_url', 'license_url']) {
+    const urlFields = image.author_url === undefined
+      ? ['source_url', 'license_url']
+      : ['source_url', 'license_url', 'author_url'];
+    for (const field of urlFields) {
       if (new URL(image[field]).protocol !== 'https:') {
         throw new Error(`Photo ${field} must use HTTPS.`);
       }

@@ -578,6 +578,11 @@ test('a shared English article opens in a fresh browser and switches back to the
 });
 
 test('English Home preserves original public cards and the mobile menu stays within the viewport', async ({ page }) => {
+  // Test the generated detail URL against posts present at build time.
+  // A later post has a different URL until the next publication.
+  await page.route(url => url.searchParams.get('action') === 'getPosts', route => route.fulfill({
+    json:{ok:true,items:activeCommunityPosts},headers:{'access-control-allow-origin':'*'}
+  }));
   await page.goto('/germany/en/');
   await page.getByRole('button', { name: 'Decline' }).click();
   for (const section of ['#homeJobsMini', '#homeJobsCards']) {
@@ -590,8 +595,13 @@ test('English Home preserves original public cards and the mobile menu stays wit
   for (const section of ['#homeCommunityMini', '#homeCommunityCards']) {
     const post = page.locator(`${section} a[data-post-id]`).first();
     await expect(post).not.toHaveAttribute('data-public-snapshot-item', 'community');
-    const postTitle = await post.locator('strong').innerText();
-    await expect(post.locator('img')).toHaveAttribute('alt', 'Image for ' + postTitle);
+    // The live feed may replace the first card between two Playwright reads.
+    // Inspect its title and alternative text together on the same DOM node.
+    await expect.poll(() => post.evaluate(card => {
+      const title = card.querySelector('strong')?.innerText;
+      const alt = card.querySelector('img')?.getAttribute('alt');
+      return !card.hasAttribute('data-public-snapshot-item') && !!title && alt === 'Image for ' + title;
+    })).toBe(true);
     await expect(post).toHaveAttribute('href', /\/germany\/en\/community\/posts\//);
   }
   const menu = page.locator('.site-header .header-category-trigger');
@@ -600,6 +610,23 @@ test('English Home preserves original public cards and the mobile menu stays wit
   await page.locator('.category-dropdown').getByRole('link', {name:'About J-Connect'}).click();
   await expect(page).toHaveURL(url => url.pathname === '/germany/en/about/');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('English Home links a new post by ID before its detail page is generated', async ({page})=>{
+  const id='post_home-live-only';
+  const fresh={...activeCommunityPosts[0],id,post_id:id,detail_url:undefined,
+    title:'同期前の新しい投稿', published_at:'2099-01-01T12:00:00Z',
+    created_at:'2099-01-01T12:00:00Z', updated_at:'2099-01-01T12:00:00Z'};
+  await page.route(url=>url.searchParams.get('action')==='getPosts',route=>route.fulfill({
+    json:{ok:true,items:[fresh,...activeCommunityPosts]},headers:{'access-control-allow-origin':'*'}
+  }));
+  await page.goto('/germany/en/');
+  for(const area of ['#homeCommunityMini','#homeCommunityCards']){
+    const card=page.locator(area+' a[data-post-id="'+id+'"]');
+    await expect(card.locator('strong')).toHaveText(fresh.title);
+    await expect(card.locator('img')).toHaveAttribute('alt','Image for '+fresh.title);
+    await expect(card).toHaveAttribute('href',/\/germany\/en\/community\/\?id=post_home-live-only$/);
+  }
 });
 
 test.describe('English homepage Community dates in another time zone', () => {

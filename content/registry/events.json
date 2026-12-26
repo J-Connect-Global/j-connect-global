@@ -199,8 +199,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "updated_at": "2026-12-24",
+    "last_verified": "2026-12-24",
     "tags": [
       "家族向け",
       "週末",
@@ -243,6 +243,18 @@
       {
         "title": "デュッセルドルフ市｜郵便施設からKAP1へ",
         "url": "https://www.duesseldorf.de/stadtbuechereien/standorte/zentralbibliothek/kap1"
+      },
+      {
+        "title": "ケルン市立博物館｜年末年始の営業時間",
+        "url": "https://www.koelnisches-stadtmuseum.de/besuchen/oeffnungszeiten/"
+      },
+      {
+        "title": "ツォルフェアアイン財団｜2026年末と年始の開館日",
+        "url": "https://www.zollverein.de/news/oeffnungszeiten-waehrend-der-feiertage-auf-dem-unesco-welterbe-zollverein/"
+      },
+      {
+        "title": "デュッセルドルフ市｜KAP1のクリスマス休暇の開館情報",
+        "url": "https://www.duesseldorf.de/stadtbuechereien/news/newsdetailseite/newsdetail/die-zentralbibliothek-im-kap1-ist-erstmals-am-zweiten-weihnachtstag-geoeffnet"
       }
     ],
     "disclaimer_type": "event",
@@ -255,7 +267,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
+      "last_reviewed_at": "2026-12-24",
       "next_review_due": "2027-01-15"
     },
     "image_caption": "3. デュッセルドルフの森でこちらを向くダマジカ。角の先が手のひらのように広がる（2024年3月）",
@@ -273,7 +285,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-06-12",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-07-06",
     "tags": [
       "マーケット",
@@ -352,7 +364,7 @@
       "チケット",
       "劇場"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "related_articles": [
       "duesseldorf-city-guide",
       "cologne-city-guide",
@@ -449,8 +461,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-28",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-07-06",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "熱波",
       "夏",
@@ -469,7 +481,16 @@
     "location": "",
     "event_date": "随時確認",
     "official_url": "",
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "ドイツ連邦保健ポータルの熱中症と救急対応（2026年12月26日確認）",
+        "url": "https://gesund.bund.de/hitze-und-gesundheit"
+      },
+      {
+        "title": "連邦公衆衛生研究所の暑さ対策（2026年12月26日確認）",
+        "url": "https://www.klima-mensch-gesundheit.de/hitzeschutz/empfehlungen-bei-hitze/"
+      }
+    ],
     "disclaimer_type": "news_explainer",
     "related_articles": [
       "flu-covid-vaccination-2026-27",
@@ -478,9 +499,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-06",
-      "next_review_due": "2026-12-28"
+      "reviewed_by": "J-Connect編集部（連邦保健ポータル・BIÖGで熱射病の救急対応と日常の暑さ対策を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-05-01"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
@@ -500,8 +521,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-28",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-07-06",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "ワールドカップ",
       "サッカー",
@@ -520,14 +541,23 @@
     "location": "",
     "event_date": "随時確認",
     "official_url": "",
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "FIFAの2026年大会日程・結果（2026年12月26日確認）",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicosa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+      },
+      {
+        "title": "ドイツ連邦環境省の屋外観戦に関する特例と有効期間（2026年12月26日確認）",
+        "url": "https://www.bundesumweltministerium.de/gesetz/verordnung-ueber-den-laermschutz-bei-oeffentlichen-fernsehdarbietungen-im-freien-ueber-die-fussball-weltmeisterschaft-der-maenner-2026"
+      }
+    ],
     "disclaimer_type": "news_explainer",
     "related_articles": [],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-06",
-      "next_review_due": "2026-12-28"
+      "reviewed_by": "J-Connect編集部（FIFAの開催日程と連邦環境省の騒音特例の終了日を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-05-01"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
@@ -724,19 +754,19 @@
     "title": "ケルン東アジア美術館2026｜日本・中国・韓国を比べて見る",
     "slug": "cologne-east-asian-art-museum-2026",
     "image_url": "/assets/img/events/cologne-east-asian-art-museum-2026.webp",
-    "image": "/assets/img/events/cologne-east-asian-art-museum-2026.webp",
-    "image_alt": "東アジアの陶磁器や漆芸を展示する静かな美術館を見学する来館者",
+    "image": "/assets/images/events/cologne-mok-exterior.webp",
+    "image_alt": "アーヘナー池の水面とケルン東アジア美術館のレンガ造りの外観、秋の木々",
     "image_caption": "AI生成の編集イメージ。実際の美術館内装・展示作品・来館者を撮影または複製したものではありません。",
     "image_credit": "AI-generated editorial image / J-Connect",
     "category": "芸術・文化",
-    "summary": "ケルン東アジア美術館の2026年展示を、日本美術だけ切り離さず、中国・韓国との共通点と違い、宗教・素材・現代作家の対話から紹介。作品を比較して見る視点を解説します。",
+    "summary": "ケルン東アジア美術館の開館時間・入館料・年末年始の休館日と、日本・中国・韓国の美術を比べる鑑賞プラン。所蔵品と建物の実写真、2026〜27年の展覧会情報を紹介します。",
     "url": "/germany/ja/events/cologne-east-asian-art-museum-2026/",
     "markdown_path": "/content/events/cologne-east-asian-art-museum-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "updated_at": "2026-12-23",
+    "last_verified": "2026-12-23",
     "tags": [
       "ケルン",
       "日本美術",
@@ -757,6 +787,10 @@
     "official_url": "https://museum-fuer-ostasiatische-kunst.de/Exhibitions",
     "official_sources": [
       {
+        "title": "東アジア美術館の歴史と建築（2026年12月23日確認）",
+        "url": "https://museum-fuer-ostasiatische-kunst.de/Museum"
+      },
+      {
         "title": "ケルン東アジア美術館 展覧会一覧",
         "url": "https://museum-fuer-ostasiatische-kunst.de/Exhibitions"
       },
@@ -767,6 +801,22 @@
       {
         "title": "East Asia in Motion",
         "url": "https://museum-fuer-ostasiatische-kunst.de/East-Asia-in-Motion"
+      },
+      {
+        "title": "漆芸展（Layers and Cuts）",
+        "url": "https://museum-fuer-ostasiatische-kunst.de/Layers-and-Cuts"
+      },
+      {
+        "title": "馬の年を祝う展覧会（Celebrating the Lunar Year of the Horse）",
+        "url": "https://museum-fuer-ostasiatische-kunst.de/Celebrating-the-Lunar-Year-of-the-Horse"
+      },
+      {
+        "title": "生きる像（Living Images）",
+        "url": "https://museum-fuer-ostasiatische-kunst.de/Living-Images"
+      },
+      {
+        "title": "99の器、一つの宇宙（終了済み）",
+        "url": "https://museum-fuer-ostasiatische-kunst.de/99-Bowls-One-Cosmos"
       },
       {
         "title": "Gods, spirits and demons 日本常設展示",
@@ -781,8 +831,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-10-20"
+      "last_reviewed_at": "2026-12-23",
+      "next_review_due": "2027-01-15"
     }
   },
   {
@@ -3034,7 +3084,7 @@
       },
       {
         "title": "連邦官報｜EUブルーカード最低給与の告示（BAnz AT 22.12.2026 B2、12月23日確認）",
-        "url": "https://www.bundesanzeiger.de/pub/de/amtlicher-teil?0=&edition=BAnz+AT+22.12.2026&year=2026"
+        "url": "https://www.bundesanzeiger.de/pub/publication/A27XnceQ8Ml0GZYYyQ9/content/A27XnceQ8Ml0GZYYyQ9/BAnz%20AT%2022.12.2026%20B2.pdf?inline="
       },
       {
         "title": "シュトゥットガルト市｜2027年のEUブルーカードの年収基準（12月23日確認）",
@@ -4064,15 +4114,15 @@
     "disclaimer_type": "editorial_column",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-27",
+      "reviewed_by": "J-Connect editorial (AI-assisted source check, archives and 2025 statistics)",
+      "last_reviewed_at": "2026-12-23",
       "next_review_due": "2027-11-01"
     },
     "title": "クリスマスツリーはドイツから広まった？｜リンゴを飾った「楽園の木」と、年に2,000万本以上の今",
     "category": "季節・文化",
-    "summary": "世界中で飾られるクリスマスツリーは、ドイツ語圏で育った習慣です。中世の「楽園の木」の劇、1605年のシュトラスブルクの記録、教会の反対からろうそくの普及まで、ツリーがドイツの家庭に広まるまでの道のりと、今のドイツのツリー事情を紹介します。",
+    "summary": "ツリーの赤い玉は、かつてのリンゴの名残でしょうか。アルザスの会計簿やストラスブールの手稿、英国王室の日記から、クリスマスツリーが広まった道のりをたどります。ドイツの生木の産地、飾りに合う木の選び方、水やりと回収のコツも紹介します。",
     "published_at": "2026-10-27",
-    "last_verified": "2026-10-27",
+    "last_verified": "2026-12-23",
     "tags": [
       "クリスマス",
       "クリスマスツリー",
@@ -4081,7 +4131,7 @@
       "季節文化",
       "冬"
     ],
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-23",
     "related_articles": [
       "advent-wreath-calendar-origin",
       "christmas-markets-duesseldorf",
@@ -4095,23 +4145,51 @@
     "official_url": "https://katholisch.de/artikel/317-weihnachtsbaum",
     "official_sources": [
       {
-        "title": "カトリック教会ポータル（katholisch.de）：クリスマスツリー",
+        "title": "セレスタ市公文書館｜1521年の会計簿（CC53、PDF）",
+        "url": "https://www.selestat.fr/fileadmin/user_upload/Archives_municipales/documents/Les_tr%C3%A9sors_d_archives_du_16e_si%C3%A8cle.pdf"
+      },
+      {
+        "title": "セレスタ市｜聖トマスの日とモミの木",
+        "url": "https://www.selestat.fr/mes-sorties/agenda/noel-a-selestat/selestat-et-son-sapin"
+      },
+      {
+        "title": "『ディー・ガルテンラウベ』1889年868頁｜ストラスブールの記録の翻刻",
+        "url": "https://de.wikisource.org/wiki/Seite:Die_Gartenlaube_(1889)_868.jpg"
+      },
+      {
+        "title": "ドイツ科学年2022｜楽園の劇とツリー飾りの由来",
+        "url": "https://www.wissenschaftsjahr.de/2022/fragen/antworten/detailansicht/woher-kommt-die-tradition-mit-dem-weihnachtsbaum.html"
+      },
+      {
+        "title": "katholisch.de｜中世の劇から家庭のツリーへ",
         "url": "https://katholisch.de/artikel/317-weihnachtsbaum"
       },
       {
-        "title": "カトリック教会ポータル（katholisch.de）：もみの木の勝利",
+        "title": "katholisch.de｜ストラスブールの説教とワイマールの広場",
         "url": "https://katholisch.de/artikel/7286-siegeszug-eines-nadelholzes"
       },
       {
-        "title": "ドイツ森林保護協会（SDW）：クリスマスツリー",
+        "title": "英国王室コレクション｜王室のクリスマスツリー",
+        "url": "https://www.rct.uk/articles/royal-christmas-trees"
+      },
+      {
+        "title": "ドイツ森林保護協会（SDW）｜家庭のツリーと樹種",
         "url": "https://www.sdw.de/ueber-den-wald/waldwissen/weihnachtsbaum/"
       },
       {
-        "title": "連邦統計局：アドベントとクリスマス",
-        "url": "https://www.destatis.de/DE/Themen/Querschnitt/Weihnachten/Advent/_inhalt.html"
+        "title": "ドイツ連邦統計局｜2025年の輸入統計（2026年11月26日発表）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N084_51_42.html"
       },
       {
-        "title": "連邦環境庁（UBA）：クリスマスツリーの選び方",
+        "title": "再生可能資源専門機関（FNR）｜ツリーの栽培と流通（2026年12月8日）",
+        "url": "https://wald.fnr.de/aktuelles/pressemitteilungen/aktuelle-nachricht/der-weihnachtsbaum-im-faktencheck-2026-1"
+      },
+      {
+        "title": "NRW州農業会議所｜切り口と水やり",
+        "url": "https://www.landwirtschaftskammer.de/presse/aa-2026-30-02.htm"
+      },
+      {
+        "title": "ドイツ連邦環境庁｜生木の産地、人工ツリーの再利用と回収",
         "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/oekologisch-zertifizierte-weihnachtsbaeume-aus-der"
       }
     ],
@@ -7013,7 +7091,7 @@
         "url": "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/original-regional/"
       },
       {
-        "title": "フォイヤーツァンゲンボウレ：主催者の2026年営業案内（2026年12月6日確認）",
+        "title": "フォイヤーツァンゲンボウレ：主催者の2026年営業案内（2026年12月24日確認）",
         "url": "https://www.nuernberger-feuerzangenbowle.de/"
       },
       {
@@ -7061,7 +7139,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-23",
     "last_verified": "2026-12-06",
     "canonical_url": "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/",
     "official_url": "https://www.christkindlesmarkt.de/",
@@ -7525,7 +7603,7 @@
       "NRW",
       "季節行事"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "city": "ケルン",
     "location": "クロートヴィヒ広場、市中心部、各地区（行事ごとに異なる）",
     "event_date": "2026-11-11 開幕／2027-01-30 幽霊の行列／2027-02-04〜2027-02-10 街頭カーニバルから灰の水曜日まで",
@@ -7689,7 +7767,7 @@
       "NRW",
       "季節行事"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "city": "デュッセルドルフ",
     "location": "市庁舎前のマルクト広場、旧市街、ケーニヒスアレー、市中心部の行列ルートなど",
     "event_date": "2026-11-11 ホッペディッツの目覚め／2027-02-04〜2027-02-10 街頭カーニバル",
@@ -9494,7 +9572,7 @@
       "家族旅行",
       "ランニング"
     ],
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-24",
     "related_articles": [
       "cologne-marathon-2026-guide",
       "cologne-family-trip",
@@ -10221,21 +10299,21 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式資料照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-18"
+      "last_reviewed_at": "2026-12-24",
+      "next_review_due": "2027-11-15"
     },
     "title": "ドイツのクリスマスイブの過ごし方｜贈り物を開ける時間、礼拝、招かれたときのドイツ語",
     "category": "季節・文化",
-    "summary": "ドイツのクリスマスイブ、Heiligabendの過ごし方を紹介。贈り物を開けるBescherungの由来、招待への返事と手土産、子連れでの礼拝の探し方、2026年のデュッセルドルフで買い物やマーケットに行ける時間をまとめました。",
+    "summary": "ドイツのクリスマスイブに招かれたときのドイツ語、贈り物、手土産を紹介。2026年12月24日のデュッセルドルフでは、子連れで行ける礼拝と市中心部のマーケット、NRWの買い物時間を確認できます。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-24",
     "canonical_url": "/germany/ja/events/columns/christmas-eve-in-germany/",
     "tags": [
       "クリスマスイブ",
       "贈り物",
       "デュッセルドルフ"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-24",
     "related_articles": [
       "german-christmas-dinner",
       "german-japanese-christmas-traditions",
@@ -10249,6 +10327,10 @@
     "official_url": "https://www.evdus.de/kalender/weihnachten",
     "official_sources": [
       {
+        "title": "デュッセルドルフ福音主義教会：2026年12月24日の礼拝一覧（2026年12月24日確認）",
+        "url": "https://www.evdus.de/b/gottesdienste-an-heiligabend-70391797"
+      },
+      {
         "title": "デュッセルドルフ福音主義教会：季節の行事予定（2026年11月29日確認）",
         "url": "https://www.evdus.de/kalender/weihnachten"
       },
@@ -10261,20 +10343,16 @@
         "url": "https://www.deutschland.de/de/topic/leben/wie-deutschland-weihnachten-feiert"
       },
       {
-        "title": "NRW州店舗営業時間法 第4条ほか（2026年11月29日確認）",
+        "title": "NRW州店舗営業時間法 第4条ほか（2026年12月24日確認）",
         "url": "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/"
       },
       {
-        "title": "NRW州の祝日法 第2条（ラインラント福音主義教会収録）（2026年11月29日確認）",
+        "title": "NRW州の祝日法 第2条（ラインラント福音主義教会収録）（2026年12月24日確認）",
         "url": "https://www.kirchenrecht-ekir.de/document/2956"
       },
       {
-        "title": "Visit Düsseldorf：市中心部の特別営業時間（2026年11月29日確認）",
+        "title": "Visit Düsseldorf：市中心部の特別営業時間（2026年12月24日確認）",
         "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq"
-      },
-      {
-        "title": "dm：季節限定商品の表示価格（2026年11月29日確認）",
-        "url": "https://www.dm.de/app-root-context/dmbio-weihnachts-limited-edition-940478"
       }
     ],
     "image": "/assets/img/events/christmas-eve-in-germany.webp",
@@ -10399,7 +10477,7 @@
       "NRW",
       "年間カレンダー"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "related_articles": [
       "duesseldorf-carnival-2026-27-guide",
       "japan-day-duesseldorf",
@@ -11197,7 +11275,7 @@
     "id": "E046",
     "slug": "nrw-christmas-markets-after-christmas-2026",
     "title": "クリスマス後も開くマーケット2026｜ケルン・デュッセルドルフの12月24日〜1月10日早見表",
-    "summary": "12月25日は3会場とも休み。26日はケルンが11時、デュッセルドルフが14時から。大晦日・元日の営業時間、港と旧市街の歩き方、家族4人のスケート代まで日付別に確認できます。",
+    "summary": "12月25日は3つの市場が休み。デュッセルドルフの観覧車とスケートは13時から。26日・大晦日・元日の営業時間、ケルン旧市街から港への散策、家族で滑る費用を比較します。",
     "content_type": "event",
     "category": "季節行事",
     "city": "デュッセルドルフ・ケルン",
@@ -11213,7 +11291,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-22",
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-22",
     "next_review": "2026-12-30",
     "canonical_url": "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/",
@@ -11226,15 +11304,15 @@
     ],
     "official_sources": [
       {
-        "title": "旧市街の会期・休業日と最寄り駅（2026年12月22日確認）",
+        "title": "旧市街の会期・休業日と最寄り駅（2026年12月23日確認）",
         "url": "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
       },
       {
-        "title": "港の特別営業時間とアクセス（2026年12月22日確認）",
+        "title": "港の特別営業時間とアクセス（2026年12月23日確認）",
         "url": "https://hafen-weihnachtsmarkt.de/de/besuch"
       },
       {
-        "title": "デュッセルドルフ観光局の年末営業案内（2026年12月22日確認）",
+        "title": "デュッセルドルフ観光局の年末営業案内（2026年12月23日確認）",
         "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
       },
       {
@@ -11242,12 +11320,24 @@
         "url": "https://www.koelnerweihnachtsmarkt.com/de/"
       },
       {
-        "title": "ホイマルクトの滑走時間・料金（2026年12月22日確認）",
+        "title": "ホイマルクトの滑走時間・料金（2026年12月23日確認）",
         "url": "https://www.heinzels-wintermaerchen.de/eislaufen/"
       },
       {
         "title": "旧市街の年末年始プログラム（2026年12月22日確認）",
         "url": "https://www.heinzels-wintermaerchen.de/programm/"
+      },
+      {
+        "title": "Kö on Iceの施設別・祝日営業時間（2026年12月24日確認）",
+        "url": "https://deg-winterwelt.de/oeffnungszeiten"
+      },
+      {
+        "title": "ブルク広場の観覧車の年末年始営業時間（2026年12月24日確認）",
+        "url": "https://www.duesseldorf.riesenrad.info/informationen/"
+      },
+      {
+        "title": "ウィンター・ヴィレッジの12月26日の営業時間（2026年12月24日確認）",
+        "url": "https://thewintervillage-dus.de/besucherinfo/"
       }
     ],
     "source_type": "manual",
@@ -11482,6 +11572,194 @@
       "reviewed_by": "J-Connect編集部（連邦統計局第455号・第429号、連邦ネットワーク庁、連邦政府、写真の利用条件を照合）",
       "last_reviewed_at": "2026-12-23",
       "next_review_due": "2027-01-29"
+    }
+  },
+  {
+    "slug": "nrw-christmas-together-2026",
+    "id": "N048",
+    "content_type": "news",
+    "category": "文化",
+    "title": "クリスマスイブを誰かと過ごす｜ケルンの地域カフェとミュールハイムの劇場が開く午後",
+    "summary": "2026年12月24日、ケルンの地域カフェとミュールハイムの劇場が14時から交流の場を開きます。定員・参加方法の違い、初めて訪れる人が気をつけたいこと、26日以降の選択肢を紹介します。",
+    "official_sources": [
+      {
+        "title": "Theater an der Ruhr｜24日のホワイエ開放、無料入場と事前連絡（2026年12月24日確認）",
+        "url": "https://www.theateranderruhr.de/de/kalender/stuecke/11119-alle-jahre-wieder-dieses-jahr-zusammen"
+      },
+      {
+        "title": "ミュールハイム市｜24日の劇場の行事案内（2026年12月24日確認）",
+        "url": "https://www1.muelheim-ruhr.de/node/485531"
+      },
+      {
+        "title": "CAFE mittendrin｜24日のイベント、定員と申し込み（2026年12月24日確認）",
+        "url": "https://www.cafe-mittendrin.de/aktuelles-events/events/Weihnachten-im-CAFE/"
+      },
+      {
+        "title": "CAFE mittendrin｜近隣支援、年明けの展示と行事（2026年12月24日確認）",
+        "url": "https://www.cafe-mittendrin.de/"
+      },
+      {
+        "title": "Radio Köln｜ケルンの交流企画、12月17日報道（2026年12月24日確認）",
+        "url": "https://www.radiokoeln.de/artikel/weihnachten-nicht-allein-diese-angebote-gibt-es-in-koeln-2835537"
+      },
+      {
+        "title": "WDR／Tagesschau｜祝日の交流企画、12月22日報道（2026年12月24日確認）",
+        "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-weihnachten-gemeinsam-angebote-gegen-einsamkeit-an-den-feiertagen-100.html"
+      },
+      {
+        "title": "ARD Tagesschau｜ケルンの近隣ボランティア、12月23日報道（2026年12月24日確認）",
+        "url": "https://www.youtube.com/watch?v=R8LGVa4e8Dk"
+      },
+      {
+        "title": "WDR／Tagesschau｜NRWの祝日の交通見通し、12月22日報道（2026年12月24日確認）",
+        "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-stau-an-weihnachten-in-nrw-wann-und-wo-es-auf-strassen-und-schienen-voll-wird-100.html"
+      },
+      {
+        "title": "ケルン市｜クリスマスと年末年始の文化施設の開館日（2026年12月24日確認）",
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/kultur/kultur-zwischen-den-jahren"
+      },
+      {
+        "title": "Kompetenznetz Einsamkeit｜一人でいることと孤独感（2026年12月24日確認）",
+        "url": "https://kompetenznetz-einsamkeit.de/einsamkeit"
+      }
+    ],
+    "related_articles": [
+      "christmas-eve-in-germany",
+      "cologne-christmas-markets-2026-guide",
+      "cologne-city-guide",
+      "nrw-christmas-markets-after-christmas-2026",
+      "germany-import-prices-november-2026"
+    ],
+    "city": "ケルン・ミュールハイム",
+    "area": "NRW",
+    "location": "",
+    "event_date": "2026年12月24日・クリスマスイブ",
+    "next_review": "2026-12-27",
+    "tags": [
+      "クリスマスイブ",
+      "地域交流",
+      "文化施設",
+      "NRW",
+      "ケルン"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "last_verified": "2026-12-24",
+    "canonical_url": "/germany/ja/events/news/nrw-christmas-together-2026/",
+    "official_url": "https://www.theateranderruhr.de/de/kalender/stuecke/11119-alle-jahre-wieder-dieses-jahr-zusammen",
+    "image": "/assets/img/living/cologne-city-guide.webp",
+    "image_alt": "ライン川に架かるホーエンツォレルン橋とケルン大聖堂",
+    "image_caption": "ケルンのホーエンツォレルン橋と大聖堂（2026年9月の資料写真）。交流会の会場は市の北東にあるデュンヴァルト地区です。",
+    "image_credit": "TeKappa · CC BY-SA 4.0",
+    "url": "/germany/ja/events/news/nrw-christmas-together-2026/",
+    "markdown_path": "/content/events/news/nrw-christmas-together-2026.md",
+    "home_visible": false,
+    "home_order": 9854,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（主催者2件、ミュールハイム・ケルンの自治体、WDR／ARD、Radio Köln、写真出典を照合）",
+      "last_reviewed_at": "2026-12-24",
+      "next_review_due": "2026-12-27"
+    }
+  },
+  {
+    "slug": "germany-fireworks-cleanup-levy-2027",
+    "id": "N049",
+    "content_type": "news",
+    "category": "政治",
+    "title": "ドイツの花火に2027年から環境負担金｜1kg当たり0.691ユーロは誰が払う？",
+    "summary": "2027年1月1日から、プラスチックを含む花火がドイツの使い捨てプラスチック基金の対象に。公布済みの単価、最初の報告時期、自治体の清掃費と店頭価格への関係を解説します。",
+    "official_sources": [
+      {
+        "title": "連邦政府｜2027年1月の制度変更、2026年12月22日公表（2026年12月26日確認）",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+      },
+      {
+        "title": "連邦官報｜定率を定めた改正規則、2026年12月2日公布（第363号、PDF）（2026年12月26日確認）",
+        "url": "https://www.recht.bund.de/bgbl/1/2026/363/regelungstext.pdf?__blob=publicationFile&v=1"
+      },
+      {
+        "title": "使い捨てプラスチック基金法｜第29条、登録期限・最初の対象年・報告日（2026年12月26日確認）",
+        "url": "https://www.gesetze-im-internet.de/ewkfondsg/__29.html"
+      },
+      {
+        "title": "使い捨てプラスチック基金法｜第3条、対象事業者の定義（2026年12月26日確認）",
+        "url": "https://www.gesetze-im-internet.de/ewkfondsg/__3.html"
+      },
+      {
+        "title": "使い捨てプラスチック基金法｜第13条、重量を使った負担額の決定（2026年12月26日確認）",
+        "url": "https://www.gesetze-im-internet.de/ewkfondsg/__13.html"
+      },
+      {
+        "title": "使い捨てプラスチック基金法｜別表2、製品別の対象費用（2026年12月26日確認）",
+        "url": "https://www.gesetze-im-internet.de/ewkfondsg/anlage_2.html"
+      },
+      {
+        "title": "使い捨てプラスチック基金法｜第19条、支払いの点数制（2026年12月26日確認）",
+        "url": "https://www.gesetze-im-internet.de/ewkfondsg/__19.html"
+      },
+      {
+        "title": "連邦環境庁｜単価の根拠となった調査と基金の案内（2026年12月26日確認）",
+        "url": "https://www.umweltbundesamt.de/ewkf"
+      },
+      {
+        "title": "IT-Recht Kanzlei｜独立解説。負担額は草案段階の記述につき公布版で照合（2026年12月26日確認）",
+        "url": "https://www.it-recht-kanzlei.de/einwegkunststoffabgabe-feuerwerkskoerper-2027.html"
+      },
+      {
+        "title": "デュッセルドルフ市｜2026〜27年の年越しの規制と対象区域（2026年12月26日確認）",
+        "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt"
+      }
+    ],
+    "related_articles": [
+      "germany-silvester-fireworks-rules",
+      "german-berliner-krapfen-silvester",
+      "nrw-christmas-together-2026",
+      "germany-import-prices-november-2026"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2027年1月1日から適用",
+    "next_review": "2027-01-05",
+    "tags": [
+      "ドイツの政策",
+      "花火",
+      "ごみ清掃",
+      "使い捨てプラスチック"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
+    "canonical_url": "/germany/ja/events/news/germany-fireworks-cleanup-levy-2027/",
+    "official_url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604",
+    "image": "/assets/img/events/germany-silvester-fireworks-rules.webp",
+    "image_alt": "フランクフルトの川沿いに上がる年越しの花火",
+    "image_caption": "2009年元日のフランクフルト（資料写真）。新しい基金の制度が始まる前の花火です。",
+    "image_credit": "Thomas Wolf / www.foto-tw.de · CC BY-SA 3.0",
+    "url": "/germany/ja/events/news/germany-fireworks-cleanup-levy-2027/",
+    "markdown_path": "/content/events/news/germany-fireworks-cleanup-levy-2027.md",
+    "home_visible": false,
+    "home_order": 9855,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（連邦官報、基金法、連邦環境庁、自治体案内および独立解説と写真出典を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-05"
     }
   }
 ]

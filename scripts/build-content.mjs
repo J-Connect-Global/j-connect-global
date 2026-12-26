@@ -4228,8 +4228,11 @@ function renderArticleHeroMedia(type, item) {
 function renderArticlePhotoCredit(src, { compact = false } = {}) {
   const credit = articlePhotoCredits.get(src);
   if (!credit) return '';
+  const author = credit.author_url
+    ? `<a href="${escapeAttribute(credit.author_url)}">${escapeHtml(credit.author)}</a>`
+    : escapeHtml(credit.author);
   if (credit.credit_format === 'author-license-source') {
-    return `<span class="article-photo-credit">${escapeHtml(credit.author)} / <a href="${escapeAttribute(credit.license_url)}">${escapeHtml(credit.license)}</a> (via <a href="${escapeAttribute(credit.source_url)}">${escapeHtml(credit.source_name)}</a>) ／ 加工：${escapeHtml(credit.modifications)}</span>`;
+    return `<span class="article-photo-credit">${author} / <a href="${escapeAttribute(credit.license_url)}">${escapeHtml(credit.license)}</a> (via <a href="${escapeAttribute(credit.source_url)}">${escapeHtml(credit.source_name)}</a>) ／ 加工：${escapeHtml(credit.modifications)}</span>`;
   }
   if (compact) {
     const { sourceLabel, edits } = compactPhotoCredit(credit);
@@ -4237,7 +4240,7 @@ function renderArticlePhotoCredit(src, { compact = false } = {}) {
     const license = `<a href="${escapeAttribute(credit.license_url)}">${escapeHtml(credit.license)}</a>`;
     return `<span class="article-photo-credit article-photo-credit--compact">${source}${edits ? ` · ${license} · ${escapeHtml(edits)}` : ''}</span>`;
   }
-  return `<span class="article-photo-credit">出典：<a href="${escapeAttribute(credit.source_url)}">${escapeHtml(credit.source_name)}</a> ／ 作者：${escapeHtml(credit.author)} ／ 利用条件：<a href="${escapeAttribute(credit.license_url)}">${escapeHtml(credit.license)}</a> ／ 加工：${escapeHtml(credit.modifications)}</span>`;
+  return `<span class="article-photo-credit">出典：<a href="${escapeAttribute(credit.source_url)}">${escapeHtml(credit.source_name)}</a> ／ 作者：${author} ／ 利用条件：<a href="${escapeAttribute(credit.license_url)}">${escapeHtml(credit.license)}</a> ／ 加工：${escapeHtml(credit.modifications)}</span>`;
 }
 
 function uniqueArray(values) {

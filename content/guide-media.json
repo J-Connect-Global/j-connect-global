@@ -112,7 +112,8 @@
     }
   },
   "/germany/ja/events/nrw-ice-rinks-winter-2026-27/": {
-    "map": "/assets/images/events/nrw-ice-rinks-winter-2026-27-guide-map-v2.webp",
+    "destinationLinks": true,
+    "googleMap": false,
     "sources": [
       "https://www.visitduesseldorf.de/attraktionen/eisbahn-koe-on-ice-2900b3b21a",
       "https://commons.wikimedia.org/wiki/Category:Reiterstandbild_Friedrich_Wilhelm_III_in_Köln",

@@ -144,14 +144,20 @@ for (const edition of ['ja', 'en']) {
           && style.backgroundColor !== 'rgba(0, 0, 0, 0)';
       }), 'Every numbered area should have the shared accent and background').toBe(true);
       const figure = heading.locator('xpath=following-sibling::*[1][self::figure] | following-sibling::*[1][@data-article-gallery]/figure');
-      if (index === 5) {
-        await expect(figure.locator('img')).toHaveCount(0);
+      await expect(figure).toHaveClass(/article-inline-figure/);
+      await expect(figure.locator('img')).toHaveCount(1);
+      await expect(figure.locator('img')).toHaveAttribute('src', /frankfurt.*\.webp$/);
+      await expect(figure.locator('img')).not.toHaveAttribute('alt', '');
+      await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
+      const additionalPhotos = [8, 1, 4, 1, 0, 1][index];
+      const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
+      if (additionalPhotos) {
+        await gallery.scrollIntoViewIfNeeded();
+        await expect(gallery).toHaveClass(/is-gallery-ready/);
+        await expect(gallery.locator('.cologne-gallery-previews figure')).toHaveCount(additionalPhotos);
+        await expect(gallery.locator('.cologne-gallery-previews figure:visible')).toHaveCount(Math.min(4, additionalPhotos));
       } else {
-        await expect(figure).toHaveClass(/article-inline-figure/);
-        await expect(figure.locator('img')).toHaveCount(1);
-        await expect(figure.locator('img')).toHaveAttribute('src', /frankfurt.*\.webp$/);
-        await expect(figure.locator('img')).not.toHaveAttribute('alt', '');
-        await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
+        await expect(gallery).toHaveCount(0);
       }
       const link = heading.getByRole('link', { name: edition === 'ja' ? 'Google マップで開く' : 'Open in Google Maps' });
       await expect(link).toHaveAttribute('aria-describedby', await label.getAttribute('id'));
@@ -215,7 +221,7 @@ for (const edition of ['ja', 'en']) {
     await expect(article.locator(`.reader-inline-card a[data-reader-card][href="/germany/${edition}/learn-german/christmas-market-phrases/"]`)).toHaveCount(1);
     await expect(article.locator('[data-learn-de]')).toHaveCount(0);
     if (edition === 'en') expect(await article.innerText(), 'English article must not contain untranslated Japanese').not.toMatch(/[ぁ-んァ-ヶ一-龠]/);
-    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img), footer img').all()) await checkImage(image);
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img, [data-gallery-overflow] img), footer img').all()) await checkImage(image);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'No horizontal page overflow').toBe(true);
     // Keep section coordinates beside the full-page image so visual reviewers can
     // inspect readable crops without the sticky header covering element captures.
@@ -289,7 +295,9 @@ for (const edition of ['ja', 'en']) {
     await expect(dialog).not.toBeVisible();
     await expect(mapLink).toBeFocused();
 
-    const photoLink = page.locator('h3.venue-heading').first().locator('xpath=following-sibling::figure[1]').locator('a.article-inline-image-zoom');
+    const photoLink = page.locator('h3.venue-heading').first()
+      .locator('xpath=following-sibling::*[1][@data-article-gallery]/figure')
+      .locator('a.article-inline-image-zoom');
     const photoSource = await photoLink.getAttribute('href');
     await photoLink.scrollIntoViewIfNeeded();
     await photoLink.press('Enter');

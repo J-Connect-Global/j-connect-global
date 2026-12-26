@@ -141,7 +141,8 @@ for (const edition of ['ja', 'en']) {
     const phrasesUrl = `/germany/${edition}/learn-german/christmas-market-phrases/`;
     await expect(article.locator(`.reader-inline-card a[data-reader-card][href="${phrasesUrl}"]`)).toHaveCount(1);
     await expect(page.locator(`#reader-related-articles .market-related-links a[href="${phrasesUrl}"]`).first()).toBeVisible();
-    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img)').all()) {
+    // The additional images have no layout box. Check them in the viewer below.
+    for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img, [data-gallery-overflow] img)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);
       await image.evaluate(async node => { await node.decode(); });
@@ -153,6 +154,44 @@ for (const edition of ['ja', 'en']) {
     await saveScreenshot(table, testInfo, edition, 'food');
     await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
     await saveScreenshot(page, testInfo, edition, 'full', { fullPage: true });
+  });
+
+  test(`Nuremberg venue galleries open the remaining photos in sequence (${edition})`, async ({ page }) => {
+    test.setTimeout(60_000);
+    await openGuide(page, edition);
+    const headings = page.locator('.article-body h3.venue-heading');
+    const dialog = page.locator('#jc-article-image-dialog');
+    for (let index = 0; index < 3; index += 1) {
+      const gallery = headings.nth(index).locator('xpath=following-sibling::*[1][@data-article-gallery]');
+      await gallery.scrollIntoViewIfNeeded();
+      const previews = gallery.locator('.cologne-gallery-previews figure');
+      await expect.poll(() => previews.count()).toBeGreaterThanOrEqual(8);
+      const total = 1 + await previews.count();
+      await expect(gallery.locator('.cologne-gallery-previews figure:visible')).toHaveCount(4);
+      const more = previews.nth(3).locator('a.article-inline-image-zoom');
+      await expect(more.locator('[data-gallery-more]')).toHaveText(`+${total - 4}`);
+      await more.press('Enter');
+      await expect(dialog).toBeVisible();
+      const urls = await gallery.locator('a.article-inline-image-zoom').evaluateAll(links => links.map(link => link.href));
+      expect(new Set(urls).size).toBe(total);
+      const image = dialog.locator('img');
+      const position = dialog.locator('.jc-article-gallery-position');
+      // The fourth thumbnail opens image five. Advance through every photo, including the cover.
+      for (let offset = 0; offset < total; offset += 1) {
+        if (offset > 0) await page.keyboard.press('ArrowRight');
+        const i = (4 + offset) % total;
+        await expect(position).toHaveText(`${i + 1} / ${total}`);
+        await expect(image).toHaveAttribute('src', urls[i]);
+        await image.evaluate(node => node.decode());
+        await expect(dialog.locator('.jc-article-gallery-caption .article-photo-credit')).toBeVisible();
+      }
+      await page.keyboard.press('ArrowLeft');
+      await expect(position).toHaveText(`3 / ${total}`);
+      await expect(image).toHaveAttribute('src', urls[2]);
+      await page.keyboard.press('Escape');
+      await expect(dialog).not.toBeVisible();
+      await expect(more).toBeFocused();
+    }
   });
 
   test(`Nuremberg photographs, map and food enlarge on the same page (${edition})`, async ({ page, context }, testInfo) => {

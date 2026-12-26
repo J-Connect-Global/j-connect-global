@@ -13,8 +13,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-09",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-10-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["予約", "電話", "メール", "キャンセル", "日時変更", "A1", "A2"],
     "home_visible": true,
     "home_order": 10,
@@ -27,14 +27,19 @@
     "level": ["A1", "A2"],
     "skill": ["speaking", "listening", "writing"],
     "duration": ["10min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "市民窓口の予約案内（2026年12月26日確認）",
+        "url": "https://www.duesseldorf.de/einwohnerangelegenheiten/"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["telephone-phrases", "hospital-phrases", "behoerde-anmeldung-phrases", "work-email-phrases", "pharmacy-prescription-phrases"],
     "related_living_guides": ["doctor-appointment-germany", "anmeldung-guide", "health-insurance-guide"],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-19",
+      "reviewed_by": "J-Connect編集部（市民窓口の予約案内を確認し、日英の問い合わせ例と応答練習を照合）",
+      "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-04-19"
     },
     "home_image_class": "img-office",
@@ -106,8 +111,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-07",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-12-02",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["仕事", "メール", "ビジネスドイツ語", "A2", "B1", "B2"],
     "home_visible": true,
     "home_order": 30,
@@ -131,8 +136,8 @@
     "related_living_guides": ["tax-id-steuernummer-steuerklasse", "bank-account-germany"],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-02",
+      "reviewed_by": "J-Connect編集部（Goethe-InstitutのA1表現集を確認し、日英の問い合わせ例と応答練習を照合）",
+      "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-06-02"
     },
     "home_image_class": "img-meeting",
@@ -152,8 +157,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-19",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-24",
+    "last_verified": "2026-12-24",
     "tags": ["役所", "Anmeldung", "A1"],
     "home_visible": true,
     "home_order": 40,
@@ -166,15 +171,24 @@
     "level": ["A1"],
     "skill": ["speaking", "reading"],
     "duration": ["15min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "デュッセルドルフ市：住民登録の案内（自治体の例、2026年12月24日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show"
+      },
+      {
+        "title": "連邦登録法（BMG）第17条：登録と登録解除（2026年12月24日確認）",
+        "url": "https://www.gesetze-im-internet.de/bmg/__17.html"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["appointment-phrase", "bank-account-phrases", "telephone-phrases"],
     "related_living_guides": ["anmeldung-guide", "germany-first-30-days", "moving-checklist-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-12-19"
+      "last_reviewed_at": "2026-12-24",
+      "next_review_due": "2027-03-24"
     },
     "home_image_class": "img-office",
     "home_phrase": {
@@ -195,8 +209,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-19",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-06-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["住まい", "大家", "メール"],
     "home_visible": true,
     "home_order": 50,
@@ -209,15 +223,20 @@
     "level": ["A2", "B1"],
     "skill": ["speaking", "listening", "writing", "reading"],
     "duration": ["30min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "消費者センターの内見教材（2026年12月26日確認）",
+        "url": "https://www.verbraucherzentrale.de/media/21087/download?file=Baustein_5_komplett.pdf#page=8"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["work-email-phrases", "telephone-phrases", "appointment-phrase"],
     "related_living_guides": ["rent-apartment-germany", "schufa-guide", "moving-checklist-germany", "rundfunkbeitrag-guide"],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-06-19",
-      "next_review_due": "2026-12-19"
+      "reviewed_by": "J-Connect編集部（消費者センターの内見教材を確認し、日英の問い合わせ例と応答練習を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "home_image_class": "img-meeting",
     "home_phrase": {
@@ -241,8 +260,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-19",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-06-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["Kita", "学校", "メール"],
     "home_visible": true,
     "home_order": 60,
@@ -255,15 +274,20 @@
     "level": ["A2", "B1"],
     "skill": ["speaking", "listening", "writing", "reading"],
     "duration": ["30min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "デュッセルドルフ市のKita-Navigator利用案内（2026年12月26日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/5237/show"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["parenting-phrases", "telephone-phrases", "appointment-phrase"],
     "related_living_guides": ["kita-u3-tagesmutter-guide", "pregnancy-birth-germany", "health-insurance-guide"],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-06-19",
-      "next_review_due": "2026-12-19"
+      "reviewed_by": "J-Connect編集部（デュッセルドルフ市のKita-Navigator利用案内を確認し、日英の問い合わせ例と応答練習を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "home_image_class": "img-office",
     "home_phrase": {
@@ -284,8 +308,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-06-20",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["銀行口座", "本人確認", "A1"],
     "home_visible": false,
     "home_order": 70,
@@ -302,6 +326,10 @@
       {
         "title": "Verbraucherzentrale：Goldene Regeln für sicheres Onlinebanking（2026年12月2日確認）",
         "url": "https://www.verbraucherzentrale.de/sites/default/files/2021-12/smsu_modul_4_risiken_im_netz_2112.pdf#page=33"
+      },
+      {
+        "title": "Verbraucherzentrale：Girokarte紛失時に銀行と警察へ連絡する手順",
+        "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/bankkarte-verloren-immer-bei-bank-und-polizei-sperren-lassen-97101"
       }
     ],
     "disclaimer_type": "finance_language",
@@ -310,8 +338,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-06-20",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
@@ -368,8 +396,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-08-01",
+    "updated_at": "2026-12-23",
+    "last_verified": "2026-12-23",
     "tags": ["買い物", "スーパー", "レジ", "Pfand", "返品", "A1", "A2"],
     "home_visible": false,
     "home_order": 90,
@@ -382,15 +410,20 @@
     "level": ["A1", "A2"],
     "skill": ["speaking", "listening", "writing"],
     "duration": ["5min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "欧州委員会：栄養表示の「無糖」と「糖類無添加」（2026年12月23日確認）",
+        "url": "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/nutrition-and-health-claims/nutrition-claims_en"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["telephone-phrases", "appointment-phrase", "pharmacy-prescription-phrases"],
     "related_living_guides": ["dhl-delivered-but-not-received", "dhl-packstation-guide", "germany-pfand-return-guide"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-01",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-23",
+      "next_review_due": "2027-03-23"
     },
     "image_alt": "スーパーのレジでカード払いをする女性と買い物袋",
     "image": "/assets/img/learn-german/shopping-phrases.webp"
@@ -448,8 +481,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-08-01",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["電話", "予約", "聞き返し", "留守番電話", "A1", "A2"],
     "home_visible": false,
     "home_order": 110,
@@ -474,8 +507,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-01",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image_alt": "自宅で笑顔で電話をかける日本人女性",
     "image_caption": "AI生成の編集イメージ。自宅で笑顔で電話をかける日本人女性。",
@@ -1155,7 +1188,7 @@
     "last_verified": "2026-07-19",
     "canonical_url": "/germany/ja/learn-german/travel-german-phrases/",
     "tags": ["旅行", "駅", "ホテル", "観光案内所", "ドイツ語フレーズ"],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-23",
     "content_type": "phrase",
     "situation": ["travel", "transport", "hotel"],
     "goal": ["daily-life", "travel"],
@@ -1295,8 +1328,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-12-02",
-    "last_verified": "2026-08-01",
+    "updated_at": "2026-12-24",
+    "last_verified": "2026-12-24",
     "tags": ["電気", "インターネット", "引っ越し", "解約", "Zählerstand", "A2", "B1"],
     "home_visible": true,
     "home_order": 7,
@@ -1321,6 +1354,14 @@
       {
         "title": "Bundesnetzagentur：通信契約",
         "url": "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Vertrag/start.html"
+      },
+      {
+        "title": "Bundesnetzagentur：電気・ガスの請求書",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/RechnungenSperrungen/Rechnungen-table.html"
+      },
+      {
+        "title": "Bundesnetzagentur：通信障害",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Stoerung/artikel.html"
       }
     ],
     "disclaimer_type": "language_learning",
@@ -1329,7 +1370,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-01",
+      "last_reviewed_at": "2026-12-24",
       "next_review_due": "2027-02-01"
     },
     "home_phrase": {
@@ -1409,8 +1450,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-28",
-    "updated_at": "2026-11-30",
-    "last_verified": "2026-11-28",
+    "updated_at": "2026-12-23",
+    "last_verified": "2026-12-23",
     "tags": ["カフェ", "レストラン", "注文", "会計", "A1", "A2"],
     "home_visible": true,
     "home_order": 1,
@@ -1425,16 +1466,16 @@
     "duration": ["15min"],
     "official_sources": [
       {
-        "title": "Deutsche Welle：Deutschtrainer 54『Im Restaurant』語彙・表現（2026年11月28日確認）",
+        "title": "Deutsche Welle：Deutschtrainer 54『Im Restaurant』語彙・表現（2026年12月23日確認）",
         "url": "https://static.dw.com/downloads/59710887/deutschtrainer-054-im-restaurant-wortschatz-englisch.pdf"
       }
     ],
     "disclaimer_type": "language_learning",
     "related_articles": ["shopping-phrases", "travel-german-phrases", "telephone-phrases"],
     "review": {
-      "status": "needs_review",
-      "reviewed_by": "AI-assisted editorial draft; independent review pending",
-      "last_reviewed_at": "2026-11-28",
+      "status": "reviewed",
+      "reviewed_by": "DW Deutschtrainer 54でメニュー・注文・会計依頼を照合。編集部の別会計例について品数・金額・日英対訳を確認。",
+      "last_reviewed_at": "2026-12-23",
       "next_review_due": "2027-05-28"
     },
     "image": "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp",
@@ -1459,8 +1500,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-12-06",
-    "updated_at": "2026-12-06",
-    "last_verified": "2026-12-06",
+    "updated_at": "2026-12-24",
+    "last_verified": "2026-12-26",
     "tags": ["クリスマスマーケット", "グリューワイン", "Pfand", "屋台グルメ", "買い物", "A1", "A2", "B1"],
     "home_visible": false,
     "home_order": 1,
@@ -1475,7 +1516,7 @@
     "duration": ["30min"],
     "official_sources": [
       {
-        "title": "ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月6日確認）",
+        "title": "ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月24日確認）",
         "url": "https://www.koelnerweihnachtsmarkt.com/de/gutscheine-feiern-auf-dem-weihnachtsmarkt/"
       },
       {
@@ -1495,9 +1536,9 @@
     "related_articles": ["cafe-restaurant-phrases", "christmas-new-year-greetings", "travel-german-phrases", "shopping-phrases"],
     "related_living_guides": [],
     "review": {
-      "status": "needs_review",
-      "reviewed_by": "AI-assisted editorial draft; independent review pending",
-      "last_reviewed_at": "2026-12-06",
+      "status": "reviewed",
+      "reviewed_by": "J-Connect AI editorial review: Cologne organiser voucher and mug return terms, German phrases, 12 quiz answers and bilingual A2 exercise",
+      "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-11-01"
     },
     "image": "/assets/img/learn-german/christmas-market-phrases-munich.webp",

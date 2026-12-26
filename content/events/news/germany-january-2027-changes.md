@@ -38,7 +38,7 @@ official_sources:
   - title: "連邦参議院の同意決議（2026年11月20日）"
     url: "https://dserver.bundestag.de/brd/2026/0576-26B.pdf"
   - title: "連邦官報｜EUブルーカード最低給与の告示（BAnz AT 22.12.2026 B2、12月23日確認）"
-    url: "https://www.bundesanzeiger.de/pub/de/amtlicher-teil?0=&edition=BAnz+AT+22.12.2026&year=2026"
+    url: "https://www.bundesanzeiger.de/pub/publication/A27XnceQ8Ml0GZYYyQ9/content/A27XnceQ8Ml0GZYYyQ9/BAnz%20AT%2022.12.2026%20B2.pdf?inline="
   - title: "シュトゥットガルト市｜2027年のEUブルーカードの年収基準（12月23日確認）"
     url: "https://welcome.stuttgart.de/microsite/welcome-center/ankommen/aufenthalt/blaue-karte-eu"
   - title: "ドイツ鉄道のドイツチケット料金と継続手続き"
@@ -206,7 +206,7 @@ image_url: "/assets/img/events/germany-january-2027-changes-cover-v2.webp"
 
 ## 参考情報（初回確認：2026年10月21日／主要制度の進捗再確認：2026年12月20日）
 
-- [連邦官報｜EUブルーカード最低給与の告示（BAnz AT 22.12.2026 B2、12月23日確認）](https://www.bundesanzeiger.de/pub/de/amtlicher-teil?0=&edition=BAnz+AT+22.12.2026&year=2026)
+- [連邦官報｜EUブルーカード最低給与の告示（BAnz AT 22.12.2026 B2、12月23日確認）](https://www.bundesanzeiger.de/pub/publication/A27XnceQ8Ml0GZYYyQ9/content/A27XnceQ8Ml0GZYYyQ9/BAnz%20AT%2022.12.2026%20B2.pdf?inline=)
 - [シュトゥットガルト市｜2027年のEUブルーカードの年収基準（12月23日確認）](https://welcome.stuttgart.de/microsite/welcome-center/ankommen/aufenthalt/blaue-karte-eu)
 - [連邦官報：社会保険計算値令2027（2026年I第387号）](https://www.recht.bund.de/bgbl/1/2026/387/regelungstext.pdf?__blob=publicationFile&v=1)
 - [所得税法第66条：児童手当の額](https://www.gesetze-im-internet.de/estg/__66.html)

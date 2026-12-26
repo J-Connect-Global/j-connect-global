@@ -1,6 +1,16 @@
 (() => {
   if ("serviceWorker" in navigator && isSecureContext) {
-    navigator.serviceWorker.register("/germany/app-worker.js", {scope:"/germany/"}).catch(() => {});
+    const sw = navigator.serviceWorker;
+    const register = () => sw.register("/germany/app-worker.js", {scope:"/germany/"}).catch(() => {});
+    if (location.pathname.includes("/my/")) {
+      const ready = () => {
+        if (!sw.controller?.scriptURL.endsWith("/my/offline.js")) return;
+        sw.removeEventListener("controllerchange", ready);
+        register();
+      };
+      sw.addEventListener("controllerchange", ready);
+      ready();
+    } else register();
   }
   const panel = document.querySelector(".jc-pwa-install");
   if (!panel) return;

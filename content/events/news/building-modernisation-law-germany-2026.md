@@ -95,6 +95,8 @@ related_articles: ["baucode-nrw-september-2026", "germany-winter-mold-ventilatio
 
 「法改正で今月中に交換が必要」「この方式だけが将来合法」「補助は必ず受けられる」と急がせる営業には注意します。提案の前提、工事範囲、保証、騒音、補助が不採択の場合の扱いを書面で確認します。
 
+暖房の改修を告げられたら、[連邦政府の改正案内](https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/neues-gebaeudemodernisierungsgesetz-2430284)と大家からの工事通知を分けて読みましょう。工事前の状態は[暖房・換気の記録方法](/germany/ja/living/germany-heating-ventilation-mold-guide/)を参考に、部屋別に残しておくと説明しやすくなります。
+
 ## まとめ
 
 新しい法律は暖房方式の選択肢を広げましたが、長期費用や地域のエネルギー計画を考えなくてよくなったわけではありません。正常な設備を法改正だけで急いで交換せず、安全、残り寿命、建物の熱需要、地域インフラ、総費用を順に見ます。借主は技術選定より、工事と家賃・暖房費への具体的な影響を確認してください。

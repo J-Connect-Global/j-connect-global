@@ -110,7 +110,12 @@ function verifyAttribution(attribution, credit, label, compact = false) {
   }
   assert.ok(hasLink(credit.source_url, credit.source_name), `${label}: incorrect photo source link.`);
   assert.ok(hasLink(credit.license_url, credit.license), `${label}: incorrect photo license link.`);
-  const author = escapeHtml(credit.author);
+  const author = credit.author_url
+    ? `<a href="${escapeHtml(credit.author_url)}">${escapeHtml(credit.author)}</a>`
+    : escapeHtml(credit.author);
+  if (credit.author_url) {
+    assert.ok(hasLink(credit.author_url, credit.author), `${label}: incorrect photo author link.`);
+  }
   if (credit.credit_format === 'author-license-source') {
     assert.ok(attribution.startsWith(`${author} / <a`) && attribution.includes('</a> (via <a'),
       `${label}: incorrect author-requested photo credit format.`);

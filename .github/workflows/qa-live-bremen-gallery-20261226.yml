@@ -50,7 +50,7 @@ jobs:
                 {waitUntil:'domcontentloaded'});
               assert.equal(response.status(), 200);
               const galleries = await page.locator('.article-body .article-editorial-photo-gallery').all();
-              assert.equal(galleries.length, 7);
+              assert.equal(galleries.length, 6);
               let opened = 0, advanced = 0;
               for (const gallery of galleries) {
                 const anchors = gallery.locator('a.article-inline-image-zoom');

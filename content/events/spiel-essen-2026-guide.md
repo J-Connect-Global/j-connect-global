@@ -4,24 +4,28 @@ id: "E019"
 content_type: "event"
 category: "遊び・スポーツ・家族"
 title: "エッセン・ボードゲーム見本市2026｜遊んで分かる、ドイツの卓上文化"
-summary: "10月22〜25日のエッセン・ボードゲーム見本市を、初めての人にも分かる文化案内に。1983年の始まり、試遊の楽しさ、言葉の負担を見分けるコツ、オンライン限定の入場券を紹介します。"
+summary: "2026年10月にエッセンで開かれたボードゲーム見本市の記録。試遊で言葉の負担を見分けるコツと、主催者が発表した2027年の日程を紹介します。"
 official_sources:
   - title: "見本市主催者：入場券・開場時間・試遊"
     url: "https://www.spiel-essen.de/de/besuchen/tickets-oeffnungszeiten"
   - title: "見本市主催者：1983年からの歴史"
     url: "https://www.spiel-essen.de/de/ueber-uns/historie"
+  - title: "見本市主催者：2026年の開催報告"
+    url: "https://www.spiel-essen.de/de/presse?id=422&view=article"
+  - title: "見本市主催者：2027年の日程"
+    url: "https://www.spiel-essen.de/de/"
 related_articles: ["art-cologne-2026-guide", "germany-winter-time-2026", "kommern-saint-martin-2026-guide"]
 city: "エッセン"
 location: "エッセン見本市会場"
 event_date: "2026-10-22〜2026-10-25"
-next_review: "2026-10-26"
+next_review: "2027-06-26"
 tags: ["エッセン", "ボードゲーム", "2026年10月", "家族", "遊び", "文化"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-09-18"
-updated_at: "2026-10-19"
-last_verified: "2026-10-19"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/spiel-essen-2026-guide/"
 official_url: "https://www.spiel-essen.de/de/besuchen/tickets-oeffnungszeiten"
 image: "/assets/img/events/spiel-essen-2026-guide.webp"
@@ -32,7 +36,9 @@ image_credit: "Schrapers~commonswiki / CC BY 4.0 / Wikimedia Commons"
 
 # エッセン・ボードゲーム見本市2026｜遊んで分かる、ドイツの卓上文化
 
-2026年10月22〜25日、エッセンで一般の人も参加できる大規模なボードゲーム見本市が開かれます。正式名称は「SPIEL Essen」で、世界各地のゲームを見て、説明を聞き、実際に遊べる催しです。ゲームに詳しくない人や、家族・友人との新しい楽しみを探す人に向け、試遊の面白さ、催しの歴史、言葉に不安があっても選びやすいゲームの見方を紹介します。
+2026年10月22〜25日に開かれた「SPIEL Essen」は終了しました。主催者によると4日間で23万人が来場し、全日程の入場券が完売しました。次回は2027年10月21〜24日の予定です。以下の価格表は2026年の記録です。
+
+[主催者の2026年開催報告](https://www.spiel-essen.de/de/presse?id=422&view=article) ／ [次回の日程（公式）](https://www.spiel-essen.de/de/)
 
 ## 会場の主役は、箱よりもテーブル
 
@@ -95,9 +101,19 @@ image_credit: "Schrapers~commonswiki / CC BY 4.0 / Wikimedia Commons"
 | 家族1日券 | 67ユーロ（大人2人と4〜12歳の子ども最大3人） |
 | 試遊 | 入場後の追加料金なし。空席は保証されない |
 
-料金は8月5日以降の公式価格です。券種・販売状況は[公式チケット案内](https://www.spiel-essen.de/de/besuchen/tickets-oeffnungszeiten)を確認してください。会場写真は過去開催の記録で、2026年の配置や出展内容を示すものではありません。卓上で遊ぶ写真は、会場外の参考写真です。
+表は2026年8月5日以降に案内された価格です。2027年の券種と発売日は、主催者のチケット案内を確認してください。会場の写真は過去の開催記録です。卓上で遊ぶ写真は、会場外で撮影された参考写真です。
 
-エッセンの光の祭典は10月11日で終了しています。これからの屋内文化イベントなら、11月5〜8日の[ART COLOGNE](/germany/ja/events/art-cologne-2026-guide/)も別の選択肢です。見本市で味わえるのは、人と人が同じルールを共有して、しばらく別の世界で過ごす時間。ドイツの秋に室内で楽しめることを探している人にも、興味深い入口になるでしょう。
+[主催者のチケット案内](https://www.spiel-essen.de/de/besuchen/tickets-oeffnungszeiten)
+
+次回に初めて行くなら、試したい作品を一つ決め、遊び方が異なる予備候補も選んでおくと、満席のときに動きやすくなります。会場では、説明書の言語とカードに長文があるかをそれぞれ確認してから購入を決めましょう。
+
+他の街から朝の開場に合わせて移動するなら、まずエッセン中央駅での乗り換えと、帰りに乗れる便を確認します。
+
+[列車と乗り換えを確認する](/germany/ja/living/germany-train-travel-guide/)
+
+エッセンに泊まれるなら、見本市とは別の日にツォルフェアアインを訪ねると、同じ街の違う一面を見られます。
+
+[ツォルフェアアインの見学先を調べる](/germany/ja/events/columns/ruhr-coal-mining-history/)
 
 ## 写真の出典
 

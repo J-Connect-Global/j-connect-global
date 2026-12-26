@@ -2342,7 +2342,7 @@
     "content_type": "event",
     "category": "遊び・スポーツ・家族",
     "title": "エッセン・ボードゲーム見本市2026｜遊んで分かる、ドイツの卓上文化",
-    "summary": "10月22〜25日のエッセン・ボードゲーム見本市を、初めての人にも分かる文化案内に。1983年の始まり、試遊の楽しさ、言葉の負担を見分けるコツ、オンライン限定の入場券を紹介します。",
+    "summary": "2026年10月にエッセンで開かれたボードゲーム見本市の記録。試遊で言葉の負担を見分けるコツと、主催者が発表した2027年の日程を紹介します。",
     "official_sources": [
       {
         "title": "見本市主催者：入場券・開場時間・試遊",
@@ -2351,6 +2351,14 @@
       {
         "title": "見本市主催者：1983年からの歴史",
         "url": "https://www.spiel-essen.de/de/ueber-uns/historie"
+      },
+      {
+        "title": "見本市主催者：2026年の開催報告",
+        "url": "https://www.spiel-essen.de/de/presse?id=422&view=article"
+      },
+      {
+        "title": "見本市主催者：2027年の日程",
+        "url": "https://www.spiel-essen.de/de/"
       }
     ],
     "related_articles": [
@@ -2361,7 +2369,7 @@
     "city": "エッセン",
     "location": "エッセン見本市会場",
     "event_date": "2026-10-22〜2026-10-25",
-    "next_review": "2026-10-21",
+    "next_review": "2027-06-26",
     "tags": [
       "エッセン",
       "ボードゲーム",
@@ -2374,8 +2382,8 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-09-18",
-    "updated_at": "2026-10-19",
-    "last_verified": "2026-10-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/spiel-essen-2026-guide/",
     "official_url": "https://www.spiel-essen.de/de/besuchen/tickets-oeffnungszeiten",
     "image": "/assets/img/events/spiel-essen-2026-guide.webp",
@@ -2394,8 +2402,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-19",
-      "next_review_due": "2026-10-26"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     }
   },
   {
@@ -7115,7 +7123,7 @@
     "content_type": "event",
     "category": "芸術・文化",
     "title": "ケルン・ミュージアムナイト2026｜1枚の券で、夜の美術館と街をめぐる",
-    "summary": "2026年11月7日（土）18時〜翌1時、ケルンの美術館・博物館が夜に開く「ミュージアムナイト」が新しい形で戻ってきます。共通券で回れる施設の性格、夜に見る展示の面白さ、シャトルバスと公共交通、アート・ケルンとの券の連携を紹介します。",
+    "summary": "2026年11月7日に終了したケルン・ミュージアムナイトの記録。美術館の組み合わせ方、公共交通、アート・ケルンとの相互引き換えを紹介します。",
     "official_sources": [
       {
         "title": "ケルン・ミュージアムナイト公式サイト",
@@ -7143,7 +7151,7 @@
     "city": "ケルン",
     "location": "市内の美術館・博物館と臨時会場",
     "event_date": "2026-11-07",
-    "next_review": "2026-11-06",
+    "next_review": "2027-06-26",
     "tags": [
       "ケルン",
       "美術館",
@@ -7156,8 +7164,8 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-11-25",
-    "last_verified": "2026-10-30",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/cologne-museumsnacht-2026-guide/",
     "official_url": "https://koelner-museumsnacht.de/",
     "image": "/assets/img/events/cologne-museumsnacht-2026-guide.webp",
@@ -7176,8 +7184,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-30",
-      "next_review_due": "2026-11-06"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     }
   },
   {

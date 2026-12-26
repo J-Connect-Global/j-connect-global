@@ -921,7 +921,7 @@
     "status": "published",
     "published_at": "2026-08-01",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "全日保育",
       "小学校",
@@ -970,9 +970,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-09-15"
+      "reviewed_by": "J-Connect編集部（NRW州教育省の小学校全日保育案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -995,7 +995,7 @@
     "status": "published",
     "published_at": "2026-08-01",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "EU人工知能規則",
       "生成AI",
@@ -1044,9 +1044,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-10-01"
+      "reviewed_by": "J-Connect編集部（欧州委員会のAI法第50条ガイドライン）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -1069,7 +1069,7 @@
     "status": "published",
     "published_at": "2026-08-01",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "修理",
       "家電",
@@ -1117,9 +1117,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-11-01"
+      "reviewed_by": "J-Connect編集部（ドイツ民法施行法第229条第72節の経過規定）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -1142,7 +1142,7 @@
     "status": "published",
     "published_at": "2026-08-01",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "暖房",
       "建物近代化法",
@@ -1182,9 +1182,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-12-05"
+      "reviewed_by": "J-Connect編集部（連邦政府の暖房制度改正の案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -1329,7 +1329,7 @@
     "status": "published",
     "published_at": "2026-08-08",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "ライン川",
       "低水位",
@@ -1378,9 +1378,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-08-15"
+      "reviewed_by": "J-Connect編集部（カウプ観測所の水位・流量表示）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -1403,7 +1403,7 @@
     "status": "published",
     "published_at": "2026-08-08",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "EU包装規則",
       "包装廃棄物",
@@ -1444,9 +1444,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-11-15"
+      "reviewed_by": "J-Connect編集部（欧州委員会の包装と包装廃棄物の解説）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -2021,7 +2021,7 @@
     "status": "published",
     "published_at": "2026-08-29",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "2026年9月",
       "制度変更",
@@ -2054,9 +2054,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-10-01"
+      "reviewed_by": "J-Connect編集部（ドイツ鉄道の全駅への拡大に関する発表）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -2079,7 +2079,7 @@
     "status": "published",
     "published_at": "2026-08-29",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "NRW",
       "建築ルール",
@@ -2111,9 +2111,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-10-01"
+      "reviewed_by": "J-Connect編集部（NRW州建築法の9月1日施行版）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -8996,16 +8996,16 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-05",
-      "next_review_due": "2026-11-10"
+      "reviewed_by": "J-Connect編集部（連邦環境庁の申請処理状況）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "title": "ドイツのTHG-Quote 2026｜電気自動車の申告期限は11月15日（日）、休日扱いと手数料",
     "category": "交通・車",
     "summary": "ドイツで登録した純電気自動車の2026年分THG-Quoteは、非公開充電の定額推計について法令上の基準日が11月15日です。2026年は日曜日に当たるため、行政手続の一般的な期限延長規定が適用されるかを区別し、公共充電の翌年2月28日、環境庁手数料、仲介事業者の受付期限を整理します。",
     "published_at": "2026-11-07",
     "updated_at": "2026-11-05",
-    "last_verified": "2026-11-05",
+    "last_verified": "2026-12-26",
     "tags": [
       "THG-Quote",
       "電気自動車",

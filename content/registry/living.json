@@ -5085,7 +5085,7 @@
     "status": "published",
     "published_at": "2026-10-28",
     "updated_at": "2026-12-02",
-    "last_verified": "2026-11-05",
+    "last_verified": "2026-12-26",
     "next_review": "2027-01-15",
     "home_visible": false,
     "home_order": 109,
@@ -5096,9 +5096,9 @@
     "disclaimer_type": "employment",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：最低賃金（13.90・14.60ユーロ、連邦労働社会省）、上限633ユーロ・年7,596ユーロと計算式（社会法典第4編第8条、ミニジョブ・センター）、2か月の超過の例外、2％の一律課税（所得税法第40a条）を原典で確認。時間の表を検算",
-      "last_reviewed_at": "2026-11-05",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect編集部（ミニジョブセンターの2027年基準）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "tags": [
       "Minijob",

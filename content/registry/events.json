@@ -5399,15 +5399,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2026-11-15"
+      "reviewed_by": "J-Connect編集部（連邦統計局の9月訂正値・11月確報と連邦政府の燃料税案内を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-15"
     },
-    "title": "ドイツの9月物価は3.3％上昇｜2023年12月以来の高さ、エネルギーが14.9％上昇",
+    "title": "ドイツの9月物価は3.3％上昇｜2023年12月以来の高さ、エネルギーが15.1％上昇",
     "category": "お金・税金",
-    "summary": "ドイツの2026年9月の消費者物価は前年同月比3.3％上昇し、2023年12月以来の高い伸びになりました。主な原因は暖房用灯油やガソリンなどのエネルギーで、前年比14.9％の上昇です。一方、食品は0.4％とほぼ横ばい。10月から始まった燃料税の一時的な引き下げとあわせて、家計への影響を整理します。",
+    "summary": "ドイツの2026年9月の消費者物価は前年同月比3.3％上昇し、2023年12月以来の高い伸びになりました。主な原因は暖房用灯油やガソリンなどのエネルギーで、前年比15.1％の上昇です。一方、食品は0.4％とほぼ横ばい。10月から始まった燃料税の一時的な引き下げとあわせて、家計への影響を整理します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "物価",
       "インフレ",
@@ -8846,16 +8846,16 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-12-11"
+      "reviewed_by": "J-Connect編集部（連邦統計局の9月訂正と10月・11月確報を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-15"
     },
     "title": "ドイツの物価は2026年10月に2.8％上昇｜確報で確認、9月から鈍化",
     "category": "お金・税金",
     "summary": "連邦統計局が2026年11月17日に訂正した10月の確報では、消費者物価は前年比2.8％上昇、前月比0.1％低下。9月の3.3％から鈍化し、エネルギーは前年比12.7％上昇、食品・エネルギーを除く指数は2.1％でした。家計で確認すべき点を整理します。",
     "published_at": "2026-11-07",
     "updated_at": "2026-11-21",
-    "last_verified": "2026-11-21",
+    "last_verified": "2026-12-26",
     "tags": [
       "物価",
       "インフレ",
@@ -8913,16 +8913,16 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-05",
-      "next_review_due": "2026-11-30"
+      "reviewed_by": "J-Connect編集部（連邦雇用庁の10月・11月発表と社会法典第3編第38条・第141条を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-29"
     },
     "title": "ドイツの失業率は2026年10月に6.3％｜登録失業者295.5万人、季節調整後は増加",
     "category": "仕事",
     "summary": "連邦雇用庁の2026年10月統計では、登録失業者は295万5,000人、失業率は6.3％でした。前月比4万人減でも、季節調整後は4,000人増、前年同月比では4万4,000人増です。求人と広義の雇用不足指標を分け、求職者が地域・職種の状況を確認する方法を整理します。",
     "published_at": "2026-11-07",
     "updated_at": "2026-11-05",
-    "last_verified": "2026-11-05",
+    "last_verified": "2026-12-26",
     "tags": [
       "ドイツ雇用",
       "失業率",

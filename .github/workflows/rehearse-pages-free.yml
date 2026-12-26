@@ -1,0 +1,48 @@
+name: Pages Free migration rehearsal
+on:
+  pull_request:
+    paths:
+      - 'scripts/rehearse-pages-free.mjs'
+      - '.github/workflows/rehearse-pages-free.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages-free-rehearsal-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  dry-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: node --check scripts/rehearse-pages-free.mjs
+      - run: npm run build
+      - name: Read existing audio only
+        uses: actions/checkout@v4
+        with:
+          ref: german-audio-store
+          path: .cached-audio
+          persist-credentials: false
+      - name: Verify and stage existing audio without generation
+        env:
+          GERMAN_AUDIO_ENDPOINT: https://script.google.com/macros/s/disabled-dry-run/exec
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          git -C .cached-audio rev-parse HEAD
+          python3 scripts/german-audio.py publish --store .cached-audio --allow-missing-required
+          for film in assets/video/*.mp4; do
+            ffmpeg -nostdin -v error -xerror -i "$film" -f null -
+          done
+      - run: node scripts/build-pages-artifact.mjs --site-dir _site --commit-sha "${{ github.sha }}"
+      - run: npx --no-install playwright install chromium --only-shell
+      - run: node scripts/rehearse-pages-free.mjs

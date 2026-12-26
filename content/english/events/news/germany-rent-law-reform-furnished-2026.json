@@ -42,7 +42,6 @@
   "期間は原則6か月まで（条件によって合計8か月まで）。借りる人に短期で住む理由が必要": "Generally up to six months, extendable to eight in specified cases. The tenant must have a reason for needing a temporary home.",
   "住宅が足りない地域では、物価上昇が年3％を超えた分は、半分しか家賃に反映できない": "In designated tight markets, only half the annual inflation above 3% could be passed on through an index-linked rent increase",
   "賃貸法改正案「賃貸法II」の4つの柱": "Four measures in the government's Mietrecht II bill",
-  "連邦議会で審議中（2026年10月14日に公聴会）": "Under parliamentary consideration at the time of the 14 October 2026 hearing",
   "— 家具代を契約で分けて書く ／ 書かないと「家具なし」扱い": " — State the furniture supplement separately. If it is not disclosed, assess the rent as for an unfurnished home.",
   "— すべての家具がそろった物件 ／ 家具を除く家賃の10％まで": " — For a fully furnished home, a benchmark of up to 10% of the underlying net rent",
   "— 原則6か月まで（最長8か月） ／ 短期で住む理由が必要": " — Generally up to six months, with a possible extension to eight. A reason for temporary occupation is required.",
@@ -86,7 +85,6 @@
   "は、短期の賃貸に細かい期限を設けるなど、規制が複雑になりすぎると反対しました。": "argued that detailed deadlines for temporary lets would make the rules too complex.",
   "借りる人を支援する団体": "Tenant representatives",
   "は、家具代を10％までなら妥当とする目安は適切ではないと批判し、6か月という短期賃貸の期間も長すぎるとしました。一方で、短期の契約をつなげることを事実上できなくする点は評価しました。": "criticised the 10% furniture benchmark and considered six months too long for a temporary let. They welcomed the effort to curb repeated short-term contracts.",
-  "今回の改正案は、連邦議会で審議中で、まだ法律として決まったわけではありません。審議の中で、家具代の目安や短期賃貸の期間が変わる可能性もあります。いつから適用されるかも、法律が成立するまでは確定しません。": "At the time of the hearing the bill was under parliamentary consideration. Details such as the furniture benchmark and the length of temporary lets could still change, and the final commencement date had not been settled.",
   "契約書の家賃の内訳を確認": "Check the rent breakdown",
   "：家具付きの物件では、家具の分がいくらなのかを家主に聞いてみましょう。": " — Ask the landlord how much of a furnished flat's rent is charged for its furniture.",
   "インデックス賃料の契約かどうかを確認": "Check for indexation",
@@ -101,7 +99,6 @@
   "連邦司法・消費者保護省：政府案の概要（PDF）": "Federal Ministry of Justice and Consumer Protection: Government bill overview (PDF)",
   "連邦議会：専門家が賃貸法の改正を評価": "Bundestag: Experts assess the proposed tenancy changes",
   "連邦議会：賃貸法の改正案への賛否": "Bundestag: Views for and against the tenancy reform bill",
-  "本記事は2026年10月29日時点の公開情報をもとにした一般的な情報で、法律相談ではありません。法案は連邦議会で審議中で、内容は変わる可能性があります。個別の契約については、借りる人の団体（Mieterverein）や弁護士にご相談ください。": "This article reports on information available on 29 October 2026, while the bill was still under discussion. For advice on a particular contract, contact a tenants' association (Mieterverein) or a lawyer.",
   "本記事は日本語の生活解説です。速報や公式発表の代わりにはなりません。制度、交通、健康、安全に関わる判断は、自治体・交通機関・医療機関などの公式情報を確認してください。": "This article is a general explanation for Japanese residents. It is not a substitute for official announcements or updates. Decisions regarding policies, transportation, health, or safety should be based on official information from local authorities, transport providers, or medical institutions.",
   "公式情報・参考ソース": "Official information and reference sources",
   "公式情報を確認する": "Verify official information",
@@ -115,5 +112,10 @@
   "ドイツの住宅手当改正案を連邦議会が可決｜暖房費加算を維持、2027年1月の定期改定は見送り": "Bundestag passes housing benefit reform: heating component stays, January 2027 adjustment suspended",
   "ドイツ連邦議会は2026年12月11日、住宅手当（Wohngeld）の改正案を可決しました。採択文は暖房費加算を維持し、2027年1月1日の定期改定を一度見送ります。連邦参議院の同意と公布が残っています。": "On December 11, 2026, the Bundestag passed a reform of Germany’s housing benefit (Wohngeld). The adopted text keeps the heating-cost component and skips the regular adjustment due January 1, 2027. Bundesrat consent and official publication are still pending.",
   "ドイツの介護保険改革案を連邦議会が可決｜保険料の加算と介護等級1の経過措置": "Bundestag passes long-term care insurance reform: contribution surcharges and transitional relief for grade 1",
-  "ドイツ連邦議会は2026年12月11日、公的介護保険の改革案を可決しました。採択文では子どものいない加入者への加算は2027年1月から0.9パーセントポイントとなり、介護等級1には給付の経過措置があります。公布前の採択内容と家計への影響を整理します。": "On December 11, 2026, the Bundestag passed a reform of statutory long-term care insurance. The adopted text raises the childless surcharge to 0.9 percentage points from January 2027 and provides transitional relief for care grade 1. Here is what the Bundestag text would change for households once enacted."
+  "ドイツ連邦議会は2026年12月11日、公的介護保険の改革案を可決しました。採択文では子どものいない加入者への加算は2027年1月から0.9パーセントポイントとなり、介護等級1には給付の経過措置があります。公布前の採択内容と家計への影響を整理します。": "On December 11, 2026, the Bundestag passed a reform of statutory long-term care insurance. The adopted text raises the childless surcharge to 0.9 percentage points from January 2027 and provides transitional relief for care grade 1. Here is what the Bundestag text would change for households once enacted.",
+  "12月17日、連邦議会は修正案を可決しました。インデックス賃料の引き上げ制限について、議会が示した対象は、州が地域の比較家賃までの引き上げに低い上限（Kappungsgrenze）を設定した地域です。契約の住所が対象か、州の指定を確認してください。": "On 17 December the Bundestag passed an amended bill. Parliament linked the proposed limit on index-linked increases to areas where the state sets a lower cap (Kappungsgrenze) on rent increases up to the local comparable rent. Check the state designation for the address in your lease.",
+  "連邦議会の採決と修正内容（2026年12月17日）": "Bundestag vote and amendments on 17 December 2026",
+  "10月14日に公聴会、12月17日に連邦議会が修正案を可決": "Hearing on 14 October and Bundestag approval of the amended bill on 17 December",
+  "連邦議会での可決日と、各規定が契約に適用される日は異なります。上の比較は公聴会時点の政府案です。家賃の変更通知を受け取ったら、契約の締結日、通知の到着日、新家賃の開始日を並べ、公布された条文の施行日と経過措置を確認してください。": "A Bundestag vote does not by itself change your lease. The comparison above describes the government proposal at the hearing. If you receive a rent increase notice, check the lease date, the day you received the notice and the proposed start date against the effective date and transitional rules in the promulgated law.",
+  "2026年10月の公聴会と12月17日の連邦議会での採決を扱った記事です。個別の契約については、借主団体（Mieterverein）や弁護士にご相談ください。": "This report covers the October hearing and the Bundestag vote on 17 December 2026. Ask a tenants’ association (Mieterverein) or a lawyer about your own contract."
 }

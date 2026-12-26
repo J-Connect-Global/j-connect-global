@@ -23,14 +23,14 @@ city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
 event_date: "2026年10月時点のルール（電話での診断書の廃止は未実施）"
-next_review: "2026-12-15"
+next_review: "2027-01-04"
 tags: ["病欠", "診断書", "仕事", "eAU", "子どもの看病", "健康保険", "働き方", "ドイツ生活"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
 updated_at: "2026-10-29"
-last_verified: "2026-10-29"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/news/sick-note-rules-germany-2026/"
 official_url: "https://www.bundesregierung.de/breg-de/aktuelles/telefonische-krankschreibung-1800026"
 image: "/assets/img/events/sick-note-rules-germany-2026.webp"
@@ -42,6 +42,10 @@ image_credit: "J-Connect"
 # ドイツで病気で仕事を休むときのルール｜電話での診断書は廃止の方針、子どもの看病休暇は年15日
 
 朝起きたら熱がある。そんなとき、ドイツでは誰に、いつまでに、何を出せばよいのでしょうか。日本の会社とは手順がかなり違うので、初めての冬は戸惑う方も多いはずです。
+
+電話で初回の病欠証明を依頼できるのは、過去に対面で診療を受けて本人を把握している診療所で、重い症状がなく、ビデオ診療ができない場合です。医師が電話で判断できる場合も最長5暦日で、週末を含みます。金曜を初日とする5日間なら火曜までです。
+
+[連邦共同委員会の病欠証明の条件](https://www.g-ba.de/themen/veranlasste-leistungen/arbeitsunfaehigkeit/)
 
 このニュースでは、ドイツで働く方に向けて、病気で休むときの今のルールを整理します。あわせて、政府が進めている「電話での診断書」の廃止の方針と、子どもの看病で休むときのルールも紹介します。手順を知っておけば、体調が悪い朝に慌てずに済むはずです。
 

@@ -3258,15 +3258,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-26",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect編集部（連邦参議院の決議（2026年11月20日、PDF））",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "title": "【2027年】ドイツの健康保険料は上がる？ 追加保険料率「平均2.9%据え置き」の意味と乗り換え方",
     "category": "医療・健康",
     "summary": "ドイツ連邦保健省は2027年の公的医療保険の平均追加保険料率を2.9%と正式に定めました。実際に払う率は加入先の保険組合が決めます。負担差の計算例、値上げ時の特別解約権、乗り換え手順を整理します。",
     "published_at": "2026-10-26",
-    "last_verified": "2026-10-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "健康保険",
       "公的医療保険",
@@ -5691,15 +5691,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect編集部（連邦議会の採決と修正内容（2026年12月17日））",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "title": "家具付き・短期・インデックス賃貸のルールが変わる？｜ドイツの賃貸法改正案、連邦議会で公聴会",
     "category": "住まい",
     "summary": "ドイツ政府の賃貸法改正案「賃貸法II」について、連邦議会の法務委員会が2026年10月14日に公聴会を開きました。家具付き物件の家具代の明示、短期賃貸は原則6か月まで、物価に連動するインデックス賃料の上昇を抑える仕組みなどが柱です。駐在や留学で家具付き物件を借りることが多い日本人にも関係する内容を整理します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "賃貸",
       "家具付き物件",
@@ -5720,7 +5720,7 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026-10-14 連邦議会で公聴会（法案は審議中）",
+    "event_date": "2026-12-17 連邦議会が修正案を可決",
     "official_url": "https://www.bmjv.de/SharedDocs/Pressemitteilungen/DE/2026/0429_Miete_II.html",
     "official_sources": [
       {
@@ -6081,15 +6081,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect編集部（連邦共同委員会の病欠証明の条件）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "title": "ドイツで病気で仕事を休むときのルール｜電話での診断書は廃止の方針、子どもの看病休暇は年15日",
     "category": "仕事",
     "summary": "ドイツでは、病気で仕事を休むとき、まず会社に連絡し、多くの場合は4日目から医師の診断書が必要です。診断書は今は電子で保険組合に送られます。政府の連立与党は、電話で出せる診断書をやめ、1日目から診断書を必要にする方針を決めましたが、2026年10月時点では今のルールが続いています。子どもの看病で休めるのは、親1人につき子ども1人あたり年15日です。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "病欠",
       "診断書",

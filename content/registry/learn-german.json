@@ -308,8 +308,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-23",
-    "last_verified": "2026-06-20",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["銀行口座", "本人確認", "A1"],
     "home_visible": false,
     "home_order": 70,
@@ -326,6 +326,10 @@
       {
         "title": "Verbraucherzentrale：Goldene Regeln für sicheres Onlinebanking（2026年12月2日確認）",
         "url": "https://www.verbraucherzentrale.de/sites/default/files/2021-12/smsu_modul_4_risiken_im_netz_2112.pdf#page=33"
+      },
+      {
+        "title": "Verbraucherzentrale：Girokarte紛失時に銀行と警察へ連絡する手順",
+        "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/bankkarte-verloren-immer-bei-bank-und-polizei-sperren-lassen-97101"
       }
     ],
     "disclaimer_type": "finance_language",
@@ -334,8 +338,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-06-20",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
@@ -477,8 +481,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-23",
-    "last_verified": "2026-08-01",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": ["電話", "予約", "聞き返し", "留守番電話", "A1", "A2"],
     "home_visible": false,
     "home_order": 110,
@@ -503,8 +507,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-01",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image_alt": "自宅で笑顔で電話をかける日本人女性",
     "image_caption": "AI生成の編集イメージ。自宅で笑顔で電話をかける日本人女性。",

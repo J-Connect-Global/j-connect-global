@@ -8,8 +8,8 @@ status: "published"
 published: true
 published_at: "2026-11-01"
 updated_at: "2026-11-29"
-last_verified: "2026-11-18"
-next_review: "2026-11-27"
+last_verified: "2026-12-26"
+next_review: "2027-01-09"
 canonical_url: "/germany/ja/living/christmas-post-germany-to-japan-2026/"
 tags: ["日本へ荷物", "国際郵便", "国際書留", "UPU", "DHL", "Deutsche Post", "クリスマス", "年末年始", "税関", "2026年"]
 image: "/assets/img/living/christmas-post-germany-to-japan-2026.webp"
@@ -41,6 +41,10 @@ official_sources:
 ---
 
 # ドイツから日本へクリスマス・年末の荷物と手紙を送る2026｜締切・料金・税関書類・送れない物
+
+2026年のクリスマス向け差出期限はすべて過ぎました。これから日本へ送るなら、梱包後の重さと一番厚い部分を測ってから料金を比べてください。例えば厚さ4cmの箱は、重さが2kg以内でも厚さ3cmまでのPäckchen XSには入りません。追跡が必要ならPaketの条件も確認しましょう。
+
+[DHLの日本向けサイズ・料金表](https://www.dhl.de/de/privatkunden/pakete-versenden/weltweit-versenden/land/japan.html)
 
 ドイツから日本の家族や友人へクリスマスの贈り物やカードを送るなら、日本向けの締切はドイツ国内向けより約4週間早く、11月下旬です。この記事は、Deutsche Post・DHLで日本へ手紙や荷物を送る在独の人に向けて、2026年の公式締切、日本向けの料金、税関申告書の書き方、送れない物を順番に整理します。読み終えると、何をいつまでに、どの方法で送ればよいかを決められます。
 

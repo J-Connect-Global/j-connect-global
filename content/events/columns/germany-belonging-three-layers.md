@@ -7,7 +7,7 @@ content_type: "column"
 area: "ドイツ生活"
 event_date: "実践コラム"
 published_at: "2026-08-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-26"
 last_verified: "2026-12-15"
 next_review: "2027-02-28"
 summary: "ドイツに移り、話す人は増えたのに、疲れた日に電話できる相手がいない。パン屋で顔を合わせる人、役割を持てる場所、本音を話せる相手の違いを、日常の場面とドイツ語の一言から考えます。"
@@ -57,6 +57,14 @@ official_sources:
 **Guten Morgen! Gibt es das Brot auch samstags?**　おはようございます。このパンは土曜日もありますか。
 
 レジに列ができていたら、「Schönes Wochenende!（よい週末を）」でおしまい。子どもの送迎や犬の散歩で会釈を交わすだけの相手も、立派な顔見知りです。連絡先を交換しなくても、その関係には続きがあります。
+
+パン屋で注文するのが緊張する日は、好きなパンを一つだけ選んで、名前を覚えてから出かけてもいい。
+
+[パンの形と名前を見比べる](/germany/ja/living/germany-bread-guide/)
+
+お店に入る気分になれない日は、いつもの散歩道で、昨日と違うものを一つ探すだけでもいい。
+
+[同じ道をもう一度歩く](/germany/ja/events/columns/germany-autumn-forest-walk/)
 
 ## 雑談が苦手なら、一緒に何かできる場所へ
 

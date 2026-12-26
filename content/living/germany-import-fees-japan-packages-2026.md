@@ -8,8 +8,8 @@ status: "published"
 published: true
 published_at: "2026-11-07"
 updated_at: "2026-12-02"
-last_verified: "2026-11-05"
-next_review: "2026-11-10"
+last_verified: "2026-12-26"
+next_review: "2027-01-09"
 canonical_url: "/germany/ja/living/germany-import-fees-japan-packages-2026/"
 image: "/assets/img/living/germany-import-fees-japan-packages-2026.webp"
 image_alt: "ドイツの自宅玄関で国際小包を受け取る人"
@@ -37,6 +37,10 @@ image_credit: "J-Connect"
 ---
 
 # 日本からドイツに届く荷物の関税は？2026年11月の2ユーロ手数料と3ユーロ定額関税
+
+配達時に請求を受けたら、注文画面の支払い明細と配送会社の請求書を並べてみましょう。関税（Zoll）、輸入消費税（Einfuhrumsatzsteuer）、事業者の立替手数料（Auslagepauschale）を別々に確認します。合計額が似ていても、同じ項目を二度払ったかどうかは内訳を比べないと分かりません。
+
+[欧州委員会の関税・取扱手数料の説明](https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en)
 
 日本の通販サイトで買った商品をドイツに送る場合、2026年11月1日からEUの取扱手数料2ユーロが適用されています。荷物の本質的価値が150ユーロ以下の対象通販には、2026年7月1日から3ユーロの定額関税も別途かかる場合があります。2ユーロと3ユーロは、いずれもEU関税法上の「品目」を単位として計算されますが、対象となる荷物の価値と適用期間が異なります。輸入消費税や配送会社の手数料とは別です。通販、個人間ギフト、EU内倉庫から発送される商品を分け、追加費用の見分け方を説明します。
 

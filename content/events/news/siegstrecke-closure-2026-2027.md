@@ -76,9 +76,11 @@ image_credit: "J-Connect"
 
 工事期間は2026年12月16日確認時点の予定です。駅ごとの案内は下記の公式情報が優先されます。
 
-## 12月18〜21日は乗り換え駅に注意
+## 延長運転日の乗り換え駅
 
-12月18日（金）に出発し、21日（月）に戻る旅行では、往復とも延長運転の期間に入ります。通常ヘンネフで終わる代行バスは、この期間はジークブルク／ボンまで走る計画です。ケルン発の直行便とは分けて確認してください。
+2027年1月15〜18日は、ジーク線の代行バス延長とケルンの信号設備工事が重なる予定です。途中駅へ向かうなら、まず乗車日を指定し、通常のヘンネフと延長時のジークブルク／ボンのどちらで乗り換えるかを確認。ケルンからジーゲンまでの直行代行バスRE 9Xは別に探し、帰りの便も同じ手順で確認します。
+
+[DB InfraGOの区間別案内（2026-12-26確認）](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Troisdorf-Hennef-Siegen-DB-InfraGO-beginnt-im-Dezember-2026-mit-umfassender-Modernisierung-der-Siegstrecke-14100914)
 
 :::article-info
 | 対象日 | 通常ヘンネフ止まりの代行バス |
@@ -100,3 +102,5 @@ image_credit: "J-Connect"
 15分ごとにジーゲンまで行ける？~15分間隔はヘンネフとアウの間です。~途中で終わる便も含む本数です。終点と乗り継ぎを一緒に確認しましょう。
 路線図のHVZとは？~Hauptverkehrszeit~朝と午後から夕方の混雑時間帯を指します。RE 9Sはこの時間帯の増発便です。
 :::
+
+出発前に[NRWの運行情報](https://www.zuginfo.nrw/)で路線番号を検索し、代行バスの降車場所から次のホームまでの時間を見込みましょう。長距離列車に乗り継ぐなら[DBのダイヤ変更](/germany/ja/events/news/db-2027-timetable-family-ticket/)も確認してください。

@@ -8,9 +8,9 @@ summary: "コペンハーゲンを、海運、王室、市民生活、デザイ�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
-last_verified: "2026-07-19"
-next_review: "2026-10-15"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/copenhagen-weekend-trip/"
 related_articles: ["hamburg-weekend-trip","amsterdam-weekend-trip","bremen-weekend-trip"]
 official_sources:
@@ -53,6 +53,14 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 中心部では自転車道を横切るときに左右を確認し、道幅の狭い場所で立ち止まらないようにしましょう。海沿いは風が強い日もあるため、天候や子連れの旅行では館内施設と公共交通を中心に短縮できる行程がおすすめです。
 
+
+### 12月24日から1月2日までの行程を組み替える
+
+12月28日は月曜ですが、デザイン博物館は特別に10〜18時に開館します。12月27〜30日のどの日に組み込んでも同じ時間帯です。12月31日と元日は休館のため、年越しの滞在なら1月2日の10〜18時に回せます。
+
+休館日が中心なら、Kongens Nytorvからニューハウンへ入り、運河沿いの倉庫と家並みを見比べてから、歩けそうなら王宮広場を加えます。チボリのクリスマスは1月3日までですが、日ごとの入場枠と営業時刻を公式の購入画面で確認してから夕方の予定に入れましょう。
+
+[デザイン博物館の年末年始案内](https://designmuseum.dk/en/a-festive-christmas-at-the-design-museum/) · [チボリのクリスマス公式案内](https://www.tivoli.dk/en/opening-hours-and-seasons/christmas-in-tivoli)（2026年12月24日確認）
 
 ## 海に守られ、海へ開いた首都
 

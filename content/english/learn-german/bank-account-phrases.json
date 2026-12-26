@@ -203,5 +203,9 @@
   "手数料と適用される条件": "Fees and applicable conditions",
   "この表は料金表ではなく、銀行ごとの条件を比較するための確認メモです。窓口では Preis- und Leistungsverzeichnis を見せていただき、契約前に分からない項目を確認してください。": "This is a checklist for comparing conditions, not an actual fee schedule. Ask the branch for its Preis- und Leistungsverzeichnis (schedule of prices and services) and clarify anything you do not understand before entering into an agreement.",
   "カードの紛失や不審な取引は、練習よりも銀行への連絡を優先しましょう。公式の連絡先を自分で確認してから相談してください。": "If you lose your card or notice a suspicious transaction, contacting your bank takes priority over language practice. Verify the official contact details yourself first.",
-  "最終更新: 2026-12-23": "Last updated: 23 December 2026"
+  "最終更新: 2026-12-23": "Last updated: 23 December 2026",
+  "カードの利用停止を急ぐ場合は、銀行が案内する公式窓口でカードの種類を伝えます。Girokarteを紛失したときは、銀行での停止に加え、署名による口座引き落としへの対処も警察に相談してください。": "If you need to block a card urgently, use your bank’s official contact channel and say which type of card you lost. If it was a Girokarte, contact the police as well as asking the bank to block it. Ask the police about preventing payments authorised by signature and collected by direct debit.",
+  "Ich habe meine Girokarte verloren. Bitte sperren Sie die Karte.": "Ich habe meine Girokarte verloren. Bitte sperren Sie die Karte.",
+  "Girokarteを紛失しました。カードを停止してください。": "I’ve lost my Girokarte. Please block the card.",
+  "Verbraucherzentrale：Girokarte紛失時に銀行と警察へ連絡する手順": "Consumer Advice Centre: who to contact if you lose a Girokarte"
 }

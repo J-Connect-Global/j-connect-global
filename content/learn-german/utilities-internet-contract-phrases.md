@@ -244,6 +244,8 @@ ZählernummerとZählerstandは似ています。
 | Die Hardware muss zurückgesendet werden. | 機器を返送する必要があります。 | 期限、ラベル、追跡番号 |
 | Wir haben ein Störungsticket eröffnet. | 障害チケットを作成しました。 | チケット番号、次回連絡 |
 
+請求書を見ながら[連邦ネットワーク庁のGrundversorgungの説明](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Grundversorgung/start.html)を読み、「Bin ich in der Grundversorgung oder habe ich einen Sondervertrag?（基本供給ですか、それとも個別契約ですか）」と聞く練習をしましょう。
+
 ## 関連記事
 
 - [ドイツで電気・インターネットを契約する方法](/germany/ja/living/electricity-internet-contracts-germany/)

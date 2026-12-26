@@ -7,11 +7,11 @@ summary: "ドイツの求人を見つけたら、応募前の求人票、応募�
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-07-16"
+last_verified: "2026-12-26"
 tags: ["仕事探し","メール","B1"]
 canonical_url: "/germany/ja/learn-german/job-seeker-german-route/"
 image_caption: "AI生成の編集イメージ。仕事探しに向けて会話を練習する求職者と相談員。"
-updated_at: "2026-12-15"
+updated_at: "2026-12-26"
 image: "/assets/img/learn-german/job-seeker-german-route.webp"
 image_alt: "仕事探しに向けて会話を練習する求職者と相談員"
 image_credit: "J-Connect"
@@ -100,8 +100,14 @@ image_credit: "J-Connect"
 
 求人の `Deutschkenntnisse` はドイツ語力を指します。求人の条件と、資格認定や職業許可で定められた条件を区別してください。規制職では、必要な語学証明が別に求められることがあります。必要な水準は職種・雇用主・認定機関の案内で確認しましょう。
 
-- [連邦雇用庁：ドイツで働くための語学力（2026年12月15日確認）](https://www.arbeitsagentur.de/arbeiten-in-deutschland/deutschkenntnisse)
-- [Anerkennung in Deutschland：語学力と職業認定（2026年12月15日確認）](https://www.anerkennung-in-deutschland.de/html/de/pro/deutschkenntnisse.php)
+- [連邦雇用庁：ドイツで働くための語学力（2026年12月26日確認）](https://www.arbeitsagentur.de/arbeiten-in-deutschland/deutschkenntnisse)
+- [Anerkennung in Deutschland：語学力と職業認定](https://www.anerkennung-in-deutschland.de/html/de/pro/deutschkenntnisse.php)
+
+求人票の語学欄が「gute Deutschkenntnisse」だけなら、採用担当者には電話対応や書類作成の頻度を確認しましょう。応募書類を作る前に、その答えをもとに練習する場面を一つ選びます。
+
+*Wie oft muss ich in dieser Position auf Deutsch telefonieren?*
+
+この職種では、どのくらいの頻度でドイツ語で電話をかけますか？
 
 ## 使える教材・リソース
 

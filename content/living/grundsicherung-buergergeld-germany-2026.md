@@ -8,8 +8,8 @@ status: "published"
 published: true
 published_at: "2026-11-07"
 updated_at: "2026-11-07"
-last_verified: "2026-11-04"
-next_review: "2026-11-18"
+last_verified: "2026-12-26"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/grundsicherung-buergergeld-germany-2026/"
 image: "/assets/img/living/grundsicherung-buergergeld-germany-2026.webp"
 image_alt: "相談窓口で就職支援について話す求職者と相談員"
@@ -45,6 +45,8 @@ official_sources:
 # ドイツの求職者向け基礎保障とは？旧Bürgergeldからの変更と申請方法【2026年】
 
 ドイツでは2026年7月1日から、求職者向けの基礎保障制度が旧Bürgergeld（市民手当）から新しい制度へ移行しました。仕事を探している人だけでなく、働いていても世帯収入だけでは生活費をまかなえない人が対象になる場合があります。この記事では、失業保険との違い、対象条件、申請先と必要書類、外国籍の人が先に確認すべき点を整理します。
+
+ジョブセンターの決定通知を読むときは、家賃の合計だけで比較せず、基本家賃（Kaltmiete）、暖房以外の共益費（kalte Betriebskosten）、暖房費（Heizkosten）を契約書と照らし合わせます。金額が違う場合は、どの項目がいくら認められたかを計算明細で確認してください。
 
 :::article-info
 **申請前に確認する4つのポイント**
@@ -207,4 +209,4 @@ official_sources:
 - [社会法典第2編 §31a：義務違反時の給付減額](https://www.gesetze-im-internet.de/sgb_2/__31a.html)
 - [社会法典第2編 §37：申請と給付開始](https://www.gesetze-im-internet.de/sgb_2/__37.html)
 
-**確認日：2026年11月4日。** この記事は制度の概要を説明するもので、個別の受給資格・給付額・滞在許可への影響を確定するものではありません。制度運用や法令の変更、個別事情によって結論は異なります。専門家レビューが完了するまで公開しません。
+**確認日：2026年12月26日。** この記事は制度の概要を説明するもので、個別の受給資格・給付額・滞在許可への影響を確定するものではありません。制度運用や法令の変更、個別事情によって結論は異なります。

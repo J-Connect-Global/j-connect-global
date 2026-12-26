@@ -7,11 +7,17 @@ summary: "DWの無料動画教材Nicos Wegを、A1〜B1の基礎学習から生�
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-07-16"
+last_verified: "2026-12-26"
+next_review: "2027-06-26"
 tags: ["DW","Nicos Weg","無料教材"]
+official_sources:
+  - title: "DW Learn German"
+    url: "https://learngerman.dw.com/"
+  - title: "DW Akademie 2024/25年次報告書（英語、49ページ）"
+    url: "https://static.dw.com/downloads/73181475/DWA%20Report_2025_EN_WEB250707.pdf#page=49"
 canonical_url: "/germany/ja/learn-german/dw-nicos-weg-guide/"
 image_caption: "AI生成の編集イメージ。明るい自宅の学習机でヘッドフォンを使ってドイツ語を学ぶ人。"
-updated_at: "2026-12-15"
+updated_at: "2026-12-26"
 image: "/assets/img/learn-german/dw-nicos-weg-guide.webp"
 image_alt: "明るい自宅の学習机でヘッドフォンを使ってドイツ語を学ぶ人"
 image_credit: "J-Connect"
@@ -97,6 +103,12 @@ DWの教材は、動画の場面と練習問題を一緒に使うのがポイン
 
 提供元の説明：[DW Akademie 2024/25年次報告書（英語、49ページ）](https://static.dw.com/downloads/73181475/DWA%20Report_2025_EN_WEB250707.pdf#page=49)。2026年12月15日に公開資料を確認。教材の現在の画面、選択可能な言語は公式教材ページで確認してください。
 
+
+## 台詞を覚えたら、予定を一つ変えて通じるか試す
+
+動画を一度通して見たら、登場人物の目的を一文で言います。聞き取れた一文を選び、曜日・場所・相手のうち一つだけ入れ替えます。そのあと動画を閉じ、相手に変更を伝えるところから始めてください。
+
+たとえば火曜の希望を伝える練習なら、相手には水曜だけ空いている設定を頼みます。水曜の何時か聞き返して、最後に曜日と時刻を復唱します。翌日に同じ場面を一人で練習すると、場面を見て思い出した言葉と、自力で使えた言葉の違いが分かります。
 
 ## 関連する実用フレーズ
 

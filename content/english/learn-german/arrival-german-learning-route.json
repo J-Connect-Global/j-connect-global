@@ -120,8 +120,15 @@
   "書類の名前をメモし、分からなければ綴りを聞く。": "Write down the document name and ask for the spelling if unsure.",
   "フレーズを学ぶことと、実際に必要な手続きを確認することは別です。学習表には法定期限・料金を載せていません。最新の必要書類、対象条件、窓口、予約方法は手続き先の案内と以下の生活ガイドで確認してください。": "Learning phrases is different from checking the actual procedure. The practice tables do not specify legal deadlines or fees. Check the latest document requirements, eligibility, office and booking procedure with the responsible office and these practical guides.",
   "初回30分の目安です。次の用事を選ぶ5分、例文を声に出す10分、数字と返答を確認する10分、次に聞く質問を一つメモする5分。習得期間や手続き完了までの時間ではありません。": "Allow about 30 minutes for the first practice session: five minutes to choose a task, ten to say phrases aloud, ten to confirm details and possible replies, and five to note your next question. This is not a forecast of learning time or administrative processing time.",
-  "一人で練習するときは、相手の返答も自分で読んでみます。次の日は架空の曜日、時刻、書類に変えて言い直します。実際に聞き取れなかった言葉だけをノートに足すと、生活に直結する語彙がたまります。": "When practising alone, read the other person’s replies as well. The next day, substitute a fictional weekday, time and document. Record only the words you actually struggled to understand, building vocabulary that matters in daily life.",
+  "一人で練習するときは、窓口の返答も読んでみます。「Montag, den 12., um halb elf.」と聞いたら、「Am Montag, den 12., um 10:30 Uhr, richtig?」と曜日・日付・時刻を復唱します。halb elf は10時30分です。練習では曜日や日付を変え、実際の予約では最後に場所と持ち物を確認します。": "When practising alone, read the clerk’s reply too. If you hear “Montag, den 12., um halb elf,” repeat the weekday, date and time: “Am Montag, den 12., um 10:30 Uhr, richtig?” Halb elf means 10:30. Change the weekday or date when you practise. For a real appointment, also ask where to go and what to bring.",
   "ドイツ語フレーズ表": "German phrase table",
   "ドイツ語の例": "German example",
-  "聞き取れなかったときの一言は、声に出して練習しましょう。": "Practise saying this phrase aloud when you miss what someone says."
+  "聞き取れなかったときの一言は、声に出して練習しましょう。": "Practise saying this phrase aloud when you miss what someone says.",
+  "書類の名前が聞き取れなかったら": "When you miss the name of a document",
+  "ベルリン市の例で練習します。Erforderliche Unterlagen（必要書類）の欄から、入居を証明する言葉を探してください。Mietvertrag と Wohnungsgeberbestätigung のどちらでしょうか。": "Practise with the Berlin example. Under Erforderliche Unterlagen (required documents), find the term for confirmation that you moved in. Is it Mietvertrag or Wohnungsgeberbestätigung?",
+  "答えは Wohnungsgeberbestätigung です。Mietvertrag は賃貸契約書。ベルリン市の案内では、契約書だけで入居証明書の代わりにはなりません。ほかの自治体では、住んでいる市の案内を開いて同じ見出しを探しましょう。": "The answer is Wohnungsgeberbestätigung. A Mietvertrag is a tenancy agreement. Berlin explains that the agreement alone cannot replace confirmation from the housing provider. If you live elsewhere, look for the equivalent heading on your municipality’s website.",
+  "電話では長い単語を言い切れなくても、先に聞き取れた部分を伝えられます。": "On the phone, start with the part you caught, even if you cannot say the whole word.",
+  "「Bestätigung というところは分かりました。書類の正式な名前を教えていただけますか？」": "“I caught the word Bestätigung. What is the document called exactly?”",
+  "「その名前を一文字ずつ言っていただけますか？」。聞いた名前をメモし、案内の表記と照らし合わせます。": "“Could you spell the name for me?” Write it down and compare it with the wording on the website.",
+  "ベルリン市の住民登録案内": "Berlin’s residence registration guide"
 }

@@ -111,7 +111,7 @@
   "水筒と天候に合う服装": "Water bottle and weatherproof clothing",
   "返信が必要か": "Whether a reply is needed",
   "参加するかメールで連絡する。": "Email whether your child will participate.",
-  "まず3つの質問を声に出し、締切も別に探してください。": "Start by saying the three questions aloud, and look separately for the deadline.",
+  "4つの質問を声に出して答えましょう。本文の am Freitag は遠足の日、bis Mittwoch は返信の締切です。参加する場合は、「Mein Kind nimmt am Ausflug teil.」で返事ができます。参加しない場合は、「Mein Kind nimmt nicht am Ausflug teil.」に変えます。": "Answer the four questions aloud. In the notice, am Freitag gives the day of the trip and bis Mittwoch gives the reply deadline. To say your child will take part, reply “Mein Kind nimmt am Ausflug teil.” If your child will not take part, change it to “Mein Kind nimmt nicht am Ausflug teil.”",
   "連絡帳・画面に名前や個人情報がある場合は、外部サービスにそのまま送らないでください。同意書、医療上の指示、緊急連絡先などは意味を推測して記入せず、施設の担当者や通訳支援に確認しましょう。": "Do not send messages or screenshots containing names or personal information to external services. If you cannot understand consent forms, medical instructions or emergency contact requirements, check with the setting or an interpreter rather than guessing.",
   "場面": "Situation",
   "練習する一言": "Phrase to practise",
@@ -120,5 +120,12 @@
   "電話予約": "Book an appointment",
   "日時を確認": "Confirm the time",
   "電話では子どもの受診について、受付に必要な情報を確認してください。このページは語学練習であり、診断や医療上の判断をするための記事ではありません。": "When calling about a child’s appointment, confirm what information the practice needs. This is a language-learning guide, not a guide to diagnosis or medical decisions.",
-  "今日は一つの場面だけを選び、日付・時刻・用件を変えて口に出す練習をしましょう。30分は最初の自習の目安で、園探しや手続きの所要時間ではありません。保護者面談や習い事についての詳しい表現は今後追加予定です。": "Choose just one situation today and practise saying it with different dates, times and requests. Thirty minutes is a suggested initial study session, not the time required to find childcare or complete paperwork. More detailed lessons on parent meetings and extracurricular activities are planned."
+  "今日は一つの場面だけを選び、日付・時刻・用件を変えて口に出す練習をしましょう。30分は最初の自習の目安で、園探しや手続きの所要時間ではありません。保護者面談や習い事についての詳しい表現は今後追加予定です。": "Choose just one situation today and practise saying it with different dates, times and requests. Thirty minutes is a suggested initial study session, not the time required to find childcare or complete paperwork. More detailed lessons on parent meetings and extracurricular activities are planned.",
+  "園を見つけたら、空きと申込方法を分けて聞く": "After finding a Kita, ask about places and applications separately",
+  "連邦家庭ポータルで自分の州を探します。例えば Nordrhein-Westfalen の欄には KiTa-Finder NRW があります。候補の園名と連絡先を一つメモして、次の電話を練習しましょう。": "Find your state on the federal family portal. For example, the entry for Nordrhein-Westfalen lists KiTa-Finder NRW. Note the name and contact details of one centre and practise the call below.",
+  "練習の設定は「8月から、2歳の子どもを預けたい」です。園から Bitte melden Sie Ihr Kind über das Portal an. と言われたら、もう入園が決まったでしょうか。": "Imagine you need a place for a two-year-old from August. The centre says, “Bitte melden Sie Ihr Kind über das Portal an.” Has it offered you a place?",
+  "この返答で分かるのは「ポータルで申し込んでください」ということだけです。空き状況と次の手順をそれぞれ確認してみましょう。": "The reply only asks you to register through the portal. Check availability and the next step with two separate questions.",
+  "「8月から、2歳の子どもが入れる空きはありますか？」": "“Do you have a place for a two-year-old from August?”",
+  "「ポータルで申し込んだ後、園にも改めて連絡する必要がありますか？」。最後に、8月を自分の希望月に置き換えて言い直します。": "“Do I also need to contact you again after registering on the portal?” Repeat the first question with your preferred starting month.",
+  "連邦家庭ポータルの保育先検索案内": "Federal family portal guide to finding childcare"
 }

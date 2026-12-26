@@ -19,14 +19,14 @@ city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
 event_date: "2028-01-01 導入予定"
-next_review: "2026-12-15"
+next_review: "2027-01-09"
 tags: ["砂糖入り飲料税", "砂糖税", "清涼飲料", "健康保険", "税金", "2028年", "ドイツ生活"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
 updated_at: "2026-12-03"
-last_verified: "2026-12-03"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/news/sugar-drink-tax-germany-2027/"
 official_url: "https://www.bundesregierung.de/breg-de/aktuelles/zuckergetraenkesteuer-2457018"
 image: "/assets/img/events/sugar-drink-tax-germany-2027.webp"
@@ -38,6 +38,10 @@ image_credit: "J-Connect"
 # ドイツの砂糖入り飲料税、連邦議会が可決｜2028年1月から1リットル25〜35セントの予定
 
 連邦議会は2026年11月27日、砂糖を加えた飲料への課税を可決しました。開始予定は2028年1月1日。100mlあたりの糖類が5g、7g、9gに達するごとに税額が変わります。対象商品と家計への影響を紹介します。
+
+11月27日の連邦議会の可決後、連邦参議院は12月18日、2027年予算関連法について両院協議会の招集を求めないと決めました。12月はこの議会手続きの時期です。飲料への課税開始として法案に示された2028年1月1日とは区別してください。
+
+[連邦参議院の決議688/26（PDF）](https://dserver.bundestag.de/brd/2026/0688-26B.pdf)
 
 ## 議会で何が変わったのか
 

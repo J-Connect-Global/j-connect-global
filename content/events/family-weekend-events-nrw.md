@@ -7,7 +7,7 @@ city: "NRW"
 location: "NRW各地"
 event_date: "週末ごとに異なる"
 published_at: "2026-06-12"
-last_verified: "2026-12-15"
+last_verified: "2026-12-24"
 summary: "ケルンの昔の街並み、エッセンの選炭場、デュッセルドルフの森や図書館、ボンの移動遊園地。親子の疑問からNRWの5か所を選び、公式カレンダーで開催日・年齢・予約・料金を確かめる方法を紹介します。"
 tags: ["家族向け", "週末", "NRW", "博物館", "市民祭", "地域文化"]
 status: "published"
@@ -16,7 +16,7 @@ canonical_url: "/germany/ja/events/family-weekend-events-nrw/"
 official_url: ""
 related_articles: ["nrw-family-day-trips", "cologne-family-trip", "duesseldorf-family-trip", "germany-hands-on-experiences"]
 image_caption: "3. デュッセルドルフの森でこちらを向くダマジカ。角の先が手のひらのように広がる（2024年3月）"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 next_review: "2027-01-15"
 image: "/assets/img/events/family-weekend-events-nrw.webp"
 image_url: "/assets/img/events/family-weekend-events-nrw.webp"
@@ -35,6 +35,12 @@ official_sources:
     url: "https://www.bonn.de/pressemitteilungen/juli-2026/Festumzug-zu-Puetzchens-Markt-Teilnehmer-gesucht.php?loc=de"
   - title: "デュッセルドルフ市｜郵便施設からKAP1へ"
     url: "https://www.duesseldorf.de/stadtbuechereien/standorte/zentralbibliothek/kap1"
+  - title: "ケルン市立博物館｜年末年始の営業時間"
+    url: "https://www.koelnisches-stadtmuseum.de/besuchen/oeffnungszeiten/"
+  - title: "ツォルフェアアイン財団｜2026年末と年始の開館日"
+    url: "https://www.zollverein.de/news/oeffnungszeiten-waehrend-der-feiertage-auf-dem-unesco-welterbe-zollverein/"
+  - title: "デュッセルドルフ市｜KAP1のクリスマス休暇の開館情報"
+    url: "https://www.duesseldorf.de/stadtbuechereien/news/newsdetailseite/newsdetail/die-zentralbibliothek-im-kap1-ist-erstmals-am-zweiten-weihnachtstag-geoeffnet"
 ---
 
 # NRWの週末を家族で楽しむ｜子どもと地域文化に出会うイベント選び
@@ -162,16 +168,32 @@ official_sources:
 
 読み聞かせでは、めくる直前の一瞬に注目。絵が変わるのを待って息を止める子もいれば、次の場面を先に言ってしまう子もいます。児童劇なら同じ場面で役者はどんな顔をするでしょう。帰りの電車で登場人物を一人ずつ受け持って、好きなせりふを家の言葉で言ってみてください。
 
-市の児童向けカレンダーには分館の催しも並びます。たとえば2026年12月19日（土）の掲載内容は次のとおりです。いずれも無料・事前登録制で、別の週の開催や空席を示すものではありません。
+中央図書館KAP1では、2027年1月にフランス語と英語の親子向けの回があります。言語と対象年齢が違うので、希望する回を選んでから申し込みましょう。日程と参加条件は2026年12月26日に確認しました。
 
-| 12月19日の掲載例 | 年齢と内容 | 集合先 |
+| 2027年1月の日程 | 年齢と内容 | 集合先 |
 | --- | --- | --- |
-| 10時　Geschichtenzeit | 4歳から。紙芝居または絵本の上映後にお絵描きや工作 | エラー分館。Gertrudisplatz 16–18 |
-| 14時　Tales for Tots | 生後12〜36か月と付き添い。英語の歌とお話。きょうだい同伴可 | 中央図書館KAP1の児童エリア、Lesehöhle |
+| 1月16日（土）14時　Geschichtenzeit | 3歳から。フランス語の読み聞かせ | 中央図書館KAP1の児童エリア、Lesehöhle |
+| 1月23日（土）14時　Tales for Tots | 生後12〜36か月と付き添い。英語の歌とお話。きょうだい同伴可 | 中央図書館KAP1の児童エリア、Lesehöhle |
 
-個別のページの「Anmeldung」（申し込み）から各回の登録先を確認します。上の例ではエラー分館と中央図書館で窓口が異なります。会場を変えるときは、予約先も変わるか見てください。
+どちらも児童エリアのLesehöhleに集合し、事前申し込みが必要です。各回の公式ページの「Anmeldung」で登録先を確認してください。空席がなければ、開館時間を確認して親子で本を選ぶだけの訪問にも切り替えられます。
+
+[1月16日の公式案内・申し込み](https://www.duesseldorf.de/stadtbuechereien/veranstaltungen/veranstaltungsdetails/newsdetail/16012027-geschichtenzeit-in-anderen-sprachen-ab-3-jahren) · [1月23日の公式案内・申し込み](https://www.duesseldorf.de/stadtbuechereien/veranstaltungen/kinderveranstaltungen/kinderveranstaltungdetails/newsdetail/23012027-tales-for-tots)
 
 [児童向けの日程と各回の予約先](https://www.duesseldorf.de/stadtbuechereien/standorte/zentralbibliothek/kinderbibliothek) · [中央図書館の館内案内](https://www.duesseldorf.de/stadtbuechereien/standorte/zentralbibliothek) · [KAP1のエレベーターと設備](https://www.duesseldorf.de/b-info/konrad-adenauer-platz-1)
+
+## 2026年末・2027年始の休館日と代わりの行き先
+
+雨や寒さが強い日は、まず下表で屋内の候補を一つ決めます。日付は施設ごとに異なります。開館を確認できた場所に絞り、食事と移動に余裕を持たせましょう。
+
+| 行き先 | 休館日 | 使いやすい開館日・代替 |
+| --- | --- | --- |
+| ① ケルン市立博物館 | 12月24・25・31日、1月1日 | 12月26日は10:00〜17:00。模型で大聖堂を探す遊び一つに絞れば、未就学児と回りやすい。 |
+| ② エッセンのルール博物館 | 12月24・25・31日 | 12月26日・1月1日は10:00〜18:00。子どもが展示を一つ選び、残り時間は館内の動線と休憩に充てる。 |
+| ⑤ デュッセルドルフ中央図書館 KAP1 | 12月24・25・31日、1月1日 | 12月26・27日は11:00〜18:00、1月2日は9:00〜18:00、1月3日は11:00〜18:00。いずれもセルフサービス運営。 |
+
+晴れていれば③の野生動物公園も候補です。市の通常冬季案内では12月2日から1月15日まで9:00〜16:00で月曜休園。祝日の特別案内と天候は出発前に公式ページで確認してください。
+
+KAP1のセルフサービス時間は、読み聞かせなどの催しを前提にせず、本を自分で選んで親子で読む場所として使うと予定が立てやすくなります。
 
 ## 行く前に確認したいこと
 

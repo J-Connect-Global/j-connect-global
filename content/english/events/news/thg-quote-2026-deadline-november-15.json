@@ -30,7 +30,6 @@
   "です。これは一般の自家用車所有者に適用される期限ではありません。": ". This deadline does not apply to private vehicle owners in general.",
   "環境庁は賞金を直接支払いません。電力量を証明し、その証明を燃料事業者へ販売する民間事業者などを通じて、車両所有者に対価が支払われます。": "The German Environment Agency certifies eligible electricity and emissions reductions. Any payment comes through selling the certificate to an obligated fuel supplier, often via an intermediary.",
   "2026年4月17日以降の申請には、環境庁の審査手数料が発生します。金額は審査負担に応じて94.60〜6,500ユーロの範囲です。申請を仲介事業者に任せる場合、手数料を誰が負担するか契約で確認してください。": "Eligible applications submitted on or after 17 April 2026 are subject to an agency processing fee of €94.60 to €6,500, depending on the work involved. If using a broker, check who bears the cost.",
-  "仲介事業者の受付期限は、法律上の期限より早い場合があります。11月15日まで待たず、利用する事業者の締切を先に確認してください。": "Brokers can close applications before the statutory date so they have time to check and submit them.",
   "2026年のTHG-Quote申告期限": "The application deadline for the 2026 THG-Quote in Germany",
   "車両所有者と公共充電設備の運営者では、期限が異なります": "The deadline differs between vehicle owners and operators of public charging infrastructure",
   "純電気自動車の登録名義人": "Registered owner of a pure electric vehicle",
@@ -131,5 +130,11 @@
   "公式情報を確認する": "Check official information",
   "関連記事": "Related articles",
   "車の保険を見直すなら11月30日まで｜2026年の乗り換え期限と、値上げのときの特別解約": "Switching German car insurance: 2026 deadlines and special cancellation rights",
-  "ドイツの冬タイヤ義務2026｜交換時期・雪マーク・オールシーズンタイヤ": "German winter tyre rules in 2026: When winter tyres are needed, the Alpine symbol and all-season tyres"
+  "ドイツの冬タイヤ義務2026｜交換時期・雪マーク・オールシーズンタイヤ": "German winter tyre rules in 2026: When winter tyres are needed, the Alpine symbol and all-season tyres",
+  "車を買い替えた年は、": "If you changed cars this year, use the ",
+  "車両登録の書類一覧": "vehicle registration checklist",
+  "を手がかりに、新旧それぞれの登録日と申請先を別々に記録しておくと、問い合わせの際に混同せずに済みます。": " to log the registration date and application provider for each car separately.",
+  "仲介事業者が設けた受付期限は、法令上の期限より早い場合がありました。次回は利用する事業者の締切を先に確認してください。": "Brokers could close applications before the statutory deadline. For the next claim period, check your broker’s cut-off first.",
+  "2026年分の定額申告の11月の期限は過ぎました。申請済みの人は、仲介事業者が書類を受け取った日と、連邦環境庁へ提出した日を分けて確認してください。事業者の受付メールだけでは、当局への提出日や入金日までは分かりません。": "The November deadline for the 2026 flat-rate claim has passed. If you already applied, distinguish the date your broker received the documents from the date it submitted them to the Federal Environment Agency. A broker’s receipt alone does not establish the submission or payment date.",
+  "連邦環境庁の申請処理状況": "Federal Environment Agency processing updates"
 }

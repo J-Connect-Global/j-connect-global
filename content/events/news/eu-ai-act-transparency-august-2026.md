@@ -8,8 +8,8 @@ area: "ドイツ / EU"
 event_date: "2026-08-02適用"
 published_at: "2026-08-01"
 updated_at: "2026-08-30"
-last_verified: "2026-08-08"
-next_review: "2026-10-01"
+last_verified: "2026-12-26"
+next_review: "2027-01-09"
 summary: "EUの人工知能規則による透明性義務が2026年8月2日から適用。AIチャット、生成画像・音声、ディープフェイクで利用者がどんな表示を見かけるのか、表示が保証しないことも含めて解説します。"
 tags: ["EU人工知能規則", "生成AI", "AI表示", "ディープフェイク", "消費者", "ドイツ"]
 status: "published"
@@ -35,6 +35,10 @@ related_articles: ["eu-right-to-repair-2026-germany", "online-shopping-returns-g
 ---
 
 # EUのAI透明性ルールが2026年8月から適用｜利用者が知っておきたい表示
+
+例えば通販のチャット画面では、まず応対しているのがAIか、担当者と話すにはどこを選ぶかを探してみましょう。AIとの対話を知らせる表示と、返品の可否を判断する根拠は別です。返金の条件は注文時の規約と事業者の書面でも確認します。
+
+[欧州委員会のAI法第50条ガイドライン](https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems)
 
 この記事は、2026年8月からEUで適用されたAIの透明性ルールにより、一般の利用者がウェブサイト、画像、動画、音声でどのような表示を見かけるのかを説明します。AIチャットを使う人や、SNS上の映像が本物か気になる人に向け、表示の目的と限界を整理します。すべてのAI利用に同じラベルが付くわけではないことも分かります。
 
@@ -98,6 +102,8 @@ AI表示は品質証明ではありません。発信者、根拠、訂正方法
 ## 困ったときの行動
 
 詐欺やなりすましが疑われる場合は、送金や個人情報の入力を止め、利用中のサービスの通報機能を使います。会社や行政サービスのAI回答で問題が起きた場合は、会話日時と画面を保存し、人間の問い合わせ窓口を探します。権利侵害や被害が大きいときは、消費者相談、警察、法律の専門家など内容に合う窓口へ相談してください。
+
+具体例として、[欧州委員会の第50条Q&A](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act)と記事を読み比べるときは、[ドイツ語ニュースの読み方](/germany/ja/learn-german/german-news-reading-guide/)を使って、誰が誰に何を知らせるのかを一文で書き出してみましょう。
 
 ## まとめ
 

@@ -9,6 +9,7 @@ const withBrowser = process.argv.includes("--with-browser");
 const summaryArgs = process.env.GITHUB_STEP_SUMMARY ? ["--github-summary"] : [];
 
 const steps = [
+  ["Advertising release, expiry, consent and private records", "scripts/test-advertising.mjs"],
   ["Date changes, local reporting and bilingual reader tools", "scripts/test-reader-updates.mjs"],
   ["Selective browser CI policy", "scripts/test-select-browser-scope.mjs"],
   ["English illustration localization", "scripts/test-english-illustrations.mjs"],
@@ -50,6 +51,7 @@ const steps = [
   ["Site identity", "scripts/validate-site-identity.mjs"],
   ["Production parity markers", "scripts/validate-production-parity.mjs"],
   ["Build Pages artifact", "scripts/build-pages-artifact.mjs", "--site-dir", "_site"],
+  ["Artifact site identity", "scripts/validate-site-identity.mjs", "--site-dir", "_site"],
   ["Crawler-first public list snapshots", "scripts/test-public-list-snapshots.mjs", "--site-dir", "_site"],
   ["Public detail generation", "scripts/test-public-detail-generation.mjs", "--site-dir", "_site"],
   ["Artifact route, accessibility, and budget quality", "scripts/validate-artifact-quality.mjs", "--site-dir", "_site", ...summaryArgs],

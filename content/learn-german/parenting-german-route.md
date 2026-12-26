@@ -7,11 +7,13 @@ summary: "Kita・学校への欠席、早迎え、問い合わせ、持ち物や
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-07-16"
+last_verified: "2026-12-26"
 tags: ["子育て","Kita","A2"]
 canonical_url: "/germany/ja/learn-german/parenting-german-route/"
 image_caption: "AI生成の編集イメージ。ドイツの家庭で朝の通園や学校の準備をする親子。"
-updated_at: "2026-12-15"
+updated_at: "2026-12-26"
+next_review: "2027-06-26"
+official_sources: [{"title":"連邦家庭ポータルの保育先検索案内","url":"https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung/wie-finde-ich-einen-kita-platz--155596"}]
 image: "/assets/img/learn-german/parenting-german-route.webp"
 image_alt: "ドイツの家庭で朝の通園や学校の準備をする親子"
 image_credit: "J-Connect"
@@ -31,6 +33,24 @@ image_credit: "J-Connect"
 | 小児科を予約する | 用件、症状、予約日時を短く確認する。 | [病院予約の電話](/germany/ja/learn-german/hospital-phrases/) |
 | 電話を聞き返す | 聞き取れなかった部分をもう一度言ってもらう。 | [電話のドイツ語](/germany/ja/learn-german/telephone-phrases/) |
 :::
+
+## 園を見つけたら、空きと申込方法を分けて聞く
+
+[連邦家庭ポータルの保育先検索案内](https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung/wie-finde-ich-einen-kita-platz--155596)
+
+連邦家庭ポータルで自分の州を探します。例えば Nordrhein-Westfalen の欄には KiTa-Finder NRW があります。候補の園名と連絡先を一つメモして、次の電話を練習しましょう。
+
+練習の設定は「8月から、2歳の子どもを預けたい」です。園から Bitte melden Sie Ihr Kind über das Portal an. と言われたら、もう入園が決まったでしょうか。
+
+この返答で分かるのは「ポータルで申し込んでください」ということだけです。空き状況と次の手順をそれぞれ確認してみましょう。
+
+*Haben Sie ab August einen Platz für ein zweijähriges Kind?*
+
+「8月から、2歳の子どもが入れる空きはありますか？」
+
+*Muss ich mich nach der Anmeldung im Portal noch einmal bei Ihnen melden?*
+
+「ポータルで申し込んだ後、園にも改めて連絡する必要がありますか？」。最後に、8月を自分の希望月に置き換えて言い直します。
 
 ## 毎週使える3つの型
 
@@ -70,9 +90,9 @@ Am Freitag, den 20. November, machen wir einen Ausflug. Bitte bringen Sie eine T
 | Muss ich antworten? | 返信が必要か | 参加するかメールで連絡する。 |
 :::
 
-まず3つの質問を声に出し、締切も別に探してください。
+4つの質問を声に出して答えましょう。本文の am Freitag は遠足の日、bis Mittwoch は返信の締切です。参加する場合は、「Mein Kind nimmt am Ausflug teil.」で返事ができます。参加しない場合は、「Mein Kind nimmt nicht am Ausflug teil.」に変えます。
 
-`Wann? Was mitbringen? Muss ich antworten?`
+`Wann? Bis wann? Was mitbringen? Muss ich antworten?`
 
 連絡帳・画面に名前や個人情報がある場合は、外部サービスにそのまま送らないでください。同意書、医療上の指示、緊急連絡先などは意味を推測して記入せず、施設の担当者や通訳支援に確認しましょう。
 

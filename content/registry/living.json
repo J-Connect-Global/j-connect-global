@@ -624,7 +624,7 @@
     "status": "published",
     "published_at": "2026-06-27",
     "updated_at": "2026-12-23",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "tags": [
       "アーヘン",
       "日帰り旅行",
@@ -733,9 +733,9 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-21"
+      "reviewed_by": "J-Connect編集部（大聖堂の見学時間と最終入場）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "image_alt": "アーヘン大聖堂の外観",
     "image_caption": "旧市街から見たアーヘン大聖堂｜J-Connect編集部撮影",
@@ -770,7 +770,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-12-15",
+      "last_reviewed_at": "2026-12-24",
       "next_review_due": "2027-01-02"
     },
     "published": true,
@@ -780,7 +780,7 @@
     "category": "季節・文化",
     "summary": "ドイツの温泉・テルメ6施設を水着のルール、子どもの年齢、曜日で比較。温浴とサウナの券種、親子3人の土曜予算、最寄り駅からの行き方、2026〜27年の年末年始の特別営業を案内します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-24",
     "canonical_url": "/germany/ja/living/germany-therme-spa-guide/",
     "tags": [
       "ドイツの温泉",
@@ -790,7 +790,7 @@
       "子連れ",
       "スパ"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "related_articles": [
       "aachen-day-trip",
       "cologne-family-trip",
@@ -866,8 +866,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "ストラスブール",
       "週末旅行",
@@ -927,9 +927,9 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-09-15"
+      "reviewed_by": "J-Connect編集部（AI補助、年末年始の行程と公式の営業・交通案内を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-03"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -959,7 +959,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-15",
     "tags": [
       "ライン川",
@@ -1363,8 +1363,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "子連れ",
       "ケルン",
@@ -1448,9 +1448,9 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-18"
+      "reviewed_by": "J-Connect編集部（AI補助、年末年始の行程と公式の営業・交通案内を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-01"
     },
     "image_caption": "ケルンのライン公園の芝生と園路、対岸の大聖堂（2006年撮影）",
     "travel": {
@@ -1480,8 +1480,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "アムステルダム",
       "週末旅行",
@@ -1533,9 +1533,9 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-01"
+      "reviewed_by": "J-Connect編集部（AI補助、年末年始の行程と公式の営業・交通案内を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-03"
     },
     "image_alt": "アムステルダム週末旅行の記事イメージ",
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
@@ -1562,7 +1562,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-15",
     "tags": [
       "ハンブルク",
@@ -2096,8 +2096,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "ブリュッセル",
       "週末旅行",
@@ -2136,9 +2136,9 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "reviewed_by": "J-Connect編集部（AI補助、年末年始の行程と公式の営業・交通案内を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-03"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -2164,8 +2164,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "パリ",
       "週末旅行",
@@ -2216,9 +2216,9 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2027-03-15"
+      "reviewed_by": "J-Connect編集部（AI補助、年末年始の行程と公式の営業・交通案内を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-03"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -2419,8 +2419,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "ロンドン",
       "週末旅行",
@@ -2467,9 +2467,9 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2027-03-15"
+      "reviewed_by": "J-Connect編集部（AI補助、年末年始の行程と公式の営業・交通案内を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-03"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -2495,8 +2495,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "コペンハーゲン",
       "週末旅行",
@@ -2539,9 +2539,9 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "reviewed_by": "J-Connect編集部（AI補助、年末年始の開館日・時刻と行程を公式案内で再確認）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -2567,8 +2567,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "ワルシャワ",
       "週末旅行",
@@ -2615,9 +2615,9 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "reviewed_by": "J-Connect編集部（AI補助、年末年始の開館日・時刻と行程を公式案内で再確認）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "image": "/assets/images/living/warsaw-old-town-market-houses-editorial-photo.webp",
     "image_alt": "ワルシャワ旧市街の広場に並ぶ色彩豊かな家屋",
@@ -2645,8 +2645,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "クラクフ",
       "週末旅行",
@@ -2693,9 +2693,9 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-10-15"
+      "reviewed_by": "J-Connect編集部（AI補助、年末年始の開館日・時刻と行程を公式案内で再確認）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "image": "/assets/images/living/krakow-cloth-hall-market-editorial-photo.webp",
     "image_alt": "クラクフの中央市場広場に建つ織物会館",
@@ -2723,8 +2723,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "プラハ",
       "週末旅行",
@@ -2770,14 +2770,34 @@
       {
         "title": "Prague Castle - Current closures",
         "url": "https://www.hrad.cz/en/prague-castle-for-visitors/current-closures"
+      },
+      {
+        "title": "Prague Castle - Holiday opening hours 2026/27",
+        "url": "https://www.hrad.cz/en/prague-castle-for-visitors/current-closures/limited-opening-hours-in-st.-vitus-cathedral-in-december-2026-and-january-2027-13924"
+      },
+      {
+        "title": "Prague City Tourism - Old Town Hall hours and admission",
+        "url": "https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/"
+      },
+      {
+        "title": "Jewish Museum in Prague - Opening hours",
+        "url": "https://www.jewishmuseum.cz/en/info/visit/opening-hours/"
+      },
+      {
+        "title": "Jewish Museum in Prague - Admission",
+        "url": "https://www.jewishmuseum.cz/en/info/visit/admission/"
+      },
+      {
+        "title": "Prague Integrated Transport - City fares",
+        "url": "https://pid.cz/en/tickets-and-fare/"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2027-03-15"
+      "reviewed_by": "J-Connect編集部（AI補助、年末年始の開館日・時刻と行程を公式案内で再確認）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-07"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
     "travel": {
@@ -2803,7 +2823,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-15",
     "tags": [
       "バート・ヴィルドゥンゲン",
@@ -2947,7 +2967,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-15",
     "tags": [
       "デュッセルドルフ",
@@ -3039,7 +3059,7 @@
     "status": "published",
     "published_at": "2026-03-10",
     "updated_at": "2026-11-07",
-    "last_verified": "2026-11-07",
+    "last_verified": "2026-12-26",
     "tags": [
       "放送負担金",
       "引っ越し",
@@ -3100,9 +3120,9 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-07",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect編集部（Beitragsservice・料金と照会回答）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "image_caption": "AI生成の編集イメージ。テレビのあるドイツのリビングで放送負担金関連の通知を確認する夫婦。",
     "image_credit": "J-Connect",
@@ -3315,7 +3335,7 @@
     "status": "published",
     "published_at": "2026-06-12",
     "updated_at": "2026-10-17",
-    "last_verified": "2026-08-31",
+    "last_verified": "2026-12-26",
     "tags": [
       "税金",
       "税務識別番号",
@@ -3360,9 +3380,9 @@
     "disclaimer_type": "tax",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-31",
-      "next_review_due": "2026-11-30"
+      "reviewed_by": "J-Connect編集部（BZSt・個人識別番号）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-26"
     },
     "image_caption": "AI生成の編集イメージ。新しく届いた税務関連の通知書と給与明細を確認する会社員。",
     "image_alt": "新しく届いた税務関連の通知書と給与明細を確認する会社員",
@@ -3708,7 +3728,16 @@
       "residence-permit-renewal-germany",
       "moving-checklist-germany"
     ],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "連邦登録法：入居後の住民登録",
+        "url": "https://www.gesetze-im-internet.de/bmg/BJNR108410013.html"
+      },
+      {
+        "title": "ドイツ滞在令第41条：日本国籍者等の入国後申請",
+        "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+      }
+    ],
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
@@ -3866,7 +3895,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-05",
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-08-30",
     "tags": [
       "野鳥",
@@ -4007,7 +4036,7 @@
     "status": "published",
     "published_at": "2026-08-02",
     "updated_at": "2026-10-31",
-    "last_verified": "2026-08-30",
+    "last_verified": "2026-12-26",
     "tags": [
       "滞在許可",
       "更新",
@@ -4065,9 +4094,9 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-30",
-      "next_review_due": "2026-11-30"
+      "reviewed_by": "J-Connect編集部（AufenthG §81・ベルリン州証明案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-26"
     },
     "image_alt": "ドイツの滞在許可に関する書類を自宅で整理する日本人の住民",
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
@@ -4083,8 +4112,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-10-31",
-    "last_verified": "2026-08-30",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "医師",
       "病院予約",
@@ -4129,14 +4158,26 @@
       {
         "title": "連邦保健省の健康情報：電子就労不能証明",
         "url": "https://gesund.bund.de/die-elektronische-arbeitsunfaehigkeitsbescheinigung-eau"
+      },
+      {
+        "title": "116117｜予約仲介でコードなしで申し込める診療科",
+        "url": "https://www.116117.de/de/terminservice.php"
+      },
+      {
+        "title": "KV Nordrhein｜診療所検索",
+        "url": "https://patienten.kvno.de/praxissuche"
+      },
+      {
+        "title": "全国保険医協会（KBV）｜保険証と電子の代替証明",
+        "url": "https://www.kbv.de/praxis/praxisfuehrung/egk"
       }
     ],
     "disclaimer_type": "medical",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-30",
-      "next_review_due": "2026-11-30"
+      "reviewed_by": "J-Connect編集部（116117・予約と時間外診療）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-26"
     },
     "image_alt": "ドイツの診療所で受付に健康保険証を提示する日本人の患者",
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
@@ -4153,7 +4194,7 @@
     "status": "published",
     "published_at": "2026-08-01",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-30",
+    "last_verified": "2026-12-26",
     "tags": [
       "電気契約",
       "インターネット",
@@ -4201,9 +4242,9 @@
     "disclaimer_type": "consumer_contract",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-30",
-      "next_review_due": "2026-12-01"
+      "reviewed_by": "J-Connect編集部（Bundesnetzagentur・電力切替と解約期限）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-26"
     },
     "image_alt": "ドイツの新居で電気メーターと契約書を確認する日本人の夫婦",
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
@@ -4488,7 +4529,7 @@
       "通販",
       "受け取り"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "dhl-delivered-but-not-received",
       "germany-pfand-return-guide",
@@ -4498,6 +4539,10 @@
       {
         "title": "DHL：Packstationでの受取・保管期限",
         "url": "https://www.dhl.de/de/privatkunden/hilfe-kundenservice/packstation/empfangen.html"
+      },
+      {
+        "title": "DHL：再配達の条件・申し込み",
+        "url": "https://www.dhl.de/nochmal-zustellen"
       },
       {
         "title": "DHL：登録・本人確認・端末の有効化",
@@ -4596,7 +4641,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-20",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-11-20",
     "home_visible": false,
     "home_order": 6,
@@ -4757,7 +4802,7 @@
       "2027年",
       "出産後の手続き"
     ],
-    "updated_at": "2026-11-14",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "birth-procedures-germany",
       "pregnancy-birth-germany",
@@ -5003,15 +5048,15 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (AI-assisted; official sources checked, no immigration-law review)",
-      "last_reviewed_at": "2026-11-15",
-      "next_review_due": "2026-11-29"
+      "reviewed_by": "J-Connect AI editorial review: official EU status, FAQ, residence documents, fee and age exemptions",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-03"
     },
     "title": "ドイツ入国のEES・ETIASとは？2026年の日本人旅行者・在住者向けガイド",
     "category": "行政・滞在",
-    "summary": "EESは2026年4月10日に全面運用。ETIASは2026年11月15日現在、EU公式ページで申請受付前です。公式トップページは2026年第4四半期の開始予定を示していますが、具体的な開始日は未公表です。日本人短期旅行者とドイツ在住者の対応を分けて説明します。",
+    "summary": "EESは2026年4月10日に全面運用。ETIASは2026年12月26日現在、EU公式ページで申請受付前です。具体的な開始日はEUの運用状況ページで確認してください。日本人短期旅行者とドイツ在住者の対応を分けて説明します。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-15",
+    "last_verified": "2026-12-26",
     "next_review": "2026-11-29",
     "canonical_url": "/germany/ja/living/ees-etias-germany-japan-travel-2026/",
     "tags": [
@@ -5031,7 +5076,7 @@
     ],
     "official_sources": [
       {
-        "title": "EU公式：ETIAS開始予定時期（2026年第4四半期）",
+        "title": "EU公式：ETIASの運用状況と最新のお知らせ",
         "url": "https://travel-europe.europa.eu/etias"
       },
       {
@@ -5081,7 +5126,7 @@
     "status": "published",
     "published_at": "2026-10-28",
     "updated_at": "2026-12-02",
-    "last_verified": "2026-11-05",
+    "last_verified": "2026-12-26",
     "next_review": "2027-01-15",
     "home_visible": false,
     "home_order": 109,
@@ -5092,9 +5137,9 @@
     "disclaimer_type": "employment",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AI照合）2026-11-14：最低賃金（13.90・14.60ユーロ、連邦労働社会省）、上限633ユーロ・年7,596ユーロと計算式（社会法典第4編第8条、ミニジョブ・センター）、2か月の超過の例外、2％の一律課税（所得税法第40a条）を原典で確認。時間の表を検算",
-      "last_reviewed_at": "2026-11-05",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect編集部（ミニジョブセンターの2027年基準）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "tags": [
       "Minijob",
@@ -6124,7 +6169,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-20",
     "next_review": "2027-01-05",
     "home_visible": false,
@@ -6167,6 +6212,10 @@
         "url": "https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf"
       },
       {
+        "title": "連邦官報：2027年のEUブルーカード最低年収の告示（2026年12月26日確認）",
+        "url": "https://www.bundesanzeiger.de/pub/publication/A27XnceQ8Ml0GZYYyQ9/content/A27XnceQ8Ml0GZYYyQ9/BAnz%20AT%2022.12.2026%20B2.pdf?inline="
+      },
+      {
         "title": "滞在法 第18g条（EUブルーカード）",
         "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html"
       },
@@ -6203,16 +6252,16 @@
     "disclaimer_type": "living",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AI照合）2026-11-18：Deutsche Postのクリスマス締切、国際書留の2026年UPUルール、DHLの日本向けゾーン7料金、国際手紙料金を再確認",
-      "last_reviewed_at": "2026-11-18",
-      "next_review_due": "2026-11-27"
+      "reviewed_by": "J-Connect編集部（DHLの日本向けサイズ・料金表）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "canonical_url": "/germany/ja/living/christmas-post-germany-to-japan-2026/",
     "title": "ドイツから日本へクリスマス・年末の荷物と手紙を送る2026｜締切・料金・税関書類・送れない物",
     "category": "暮らし・買い物",
     "summary": "2026年のドイツから日本への公式締切は手紙・はがき11月25日、小包11月26日、Express12月18日。2026年1月から国際書留は書類専用になり、商品は送れません。日本向け料金、税関申告書、送れない物を整理します。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-18",
+    "last_verified": "2026-12-26",
     "tags": [
       "日本へ荷物",
       "国際郵便",
@@ -7841,16 +7890,16 @@
     "disclaimer_type": "tax",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-05",
-      "next_review_due": "2026-11-10"
+      "reviewed_by": "J-Connect編集部（欧州委員会の関税・取扱手数料の説明）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "canonical_url": "/germany/ja/living/germany-import-fees-japan-packages-2026/",
     "title": "日本からドイツに届く荷物の関税は？2026年11月の2ユーロ手数料と3ユーロ定額関税",
     "category": "暮らし・買い物",
     "summary": "2026年11月1日から、EU域外から消費者向けに発送される通販には、EU関税法上の「品目」ごとに2ユーロの取扱手数料が適用されています。荷物の本質的価値が150ユーロ以下の対象通販には3ユーロの定額関税も別途あり、輸入消費税や個人間ギフトとの違いを確認できます。",
     "published_at": "2026-11-07",
-    "last_verified": "2026-11-05",
+    "last_verified": "2026-12-26",
     "tags": [
       "日本からドイツ",
       "個人輸入",
@@ -7990,16 +8039,16 @@
     "disclaimer_type": "employment",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-04",
-      "next_review_due": "2026-11-18"
+      "reviewed_by": "J-Connect編集部（SGB II §§7, 9, 22・連邦雇用庁）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "title": "ドイツの求職者向け基礎保障とは？旧Bürgergeldからの変更と申請方法【2026年】",
     "category": "仕事",
     "summary": "2026年7月1日から旧Bürgergeldは新しい求職者向け基礎保障へ移行しました。対象条件、失業手当との違い、Jobcenterでの申請、外国籍の人が確認すべき在留資格上の注意点を、連邦政府・連邦雇用エージェンシー・法律の一次情報で整理します。",
     "published_at": "2026-11-07",
     "updated_at": "2026-11-07",
-    "last_verified": "2026-11-04",
+    "last_verified": "2026-12-26",
     "tags": [
       "Grundsicherungsgeld",
       "Bürgergeld",
@@ -8084,16 +8133,16 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-04",
-      "next_review_due": "2026-11-18"
+      "reviewed_by": "J-Connect編集部（WoGG §§22, 26・連邦官報2026 I 第423号）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "title": "ドイツの住宅手当（Wohngeld）とは？対象・申請方法・必要書類【2026年】",
     "category": "住まい",
     "summary": "ドイツの住宅手当は、家賃または自己所有住宅の負担を支える給付です。世帯人数・収入・対象家賃・自治体の家賃区分で決まる仕組み、申請先、必要書類、申請月からの支給、求職者向け基礎保障との併用制限を2026年の現行ルールに沿って解説します。",
     "published_at": "2026-11-07",
     "updated_at": "2026-12-02",
-    "last_verified": "2026-11-04",
+    "last_verified": "2026-12-26",
     "tags": [
       "Wohngeld",
       "住宅手当",
@@ -8677,17 +8726,17 @@
   },
   {
     "id": "L118",
-    "title": "デュッセルドルフ赴任ガイド｜渡独前から到着後・本帰国まで、やることと読む記事の順番",
+    "title": "デュッセルドルフ赴任完全ガイド｜住まい・生活費・手続き・家族帯同・本帰国",
     "slug": "duesseldorf-relocation-guide",
     "category": "役所・滞在",
-    "summary": "デュッセルドルフへの赴任が決まった人向けの入口ガイド。渡独前、到着直後、最初の1か月、生活が落ち着いてからの順に、やることと読むべき記事をまとめました。単身・家族帯同の違い、日本語で相談できる先、ドイツ語の手紙が届いたときのAIツールも案内します。",
+    "summary": "デュッセルドルフに赴任する人の完全ガイド。住む地区の選び方、家賃・生活費の試算、賃貸契約、渡独前から最初の90日、住民登録・滞在許可、医療・教育・交通、日本側の手続きと本帰国まで、写真・比較表・チェックリストで解説。",
     "url": "/germany/ja/living/duesseldorf-relocation-guide/",
     "markdown_path": "/content/living/duesseldorf-relocation-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-11-16",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-11-16",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "デュッセルドルフ",
       "赴任",
@@ -8714,20 +8763,128 @@
       "duesseldorf-city-guide",
       "returning-to-japan-checklist"
     ],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "デュッセルドルフ市｜住民登録サービス（2026年12月24日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show"
+      },
+      {
+        "title": "デュッセルドルフ市｜住民登録義務（2026年12月24日確認）",
+        "url": "https://www.duesseldorf.de/einwohnerangelegenheiten/meldeangelegenheiten/informationen-zur-meldepflicht/"
+      },
+      {
+        "title": "連邦住民登録法第17条｜登録・抹消（2026年12月26日確認）",
+        "url": "https://www.gesetze-im-internet.de/bmg/BMG.pdf#page=10"
+      },
+      {
+        "title": "連邦住民登録法第19・27・29条｜証明・例外・宿泊（2026年12月26日確認）",
+        "url": "https://www.gesetze-im-internet.de/bmg/BMG.pdf#page=11"
+      },
+      {
+        "title": "滞在規則第41条｜入国後の申請とICTカードの例外（2026年12月26日確認）",
+        "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+      },
+      {
+        "title": "滞在法第4a条｜就労条件（2026年12月26日確認）",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__4a.html"
+      },
+      {
+        "title": "デュッセルドルフ市｜外国人局（2026年12月24日確認）",
+        "url": "https://www.duesseldorf.de/auslaenderamt"
+      },
+      {
+        "title": "デュッセルドルフ市｜地区と行政区（2026年12月24日確認）",
+        "url": "https://www.duesseldorf.de/bv"
+      },
+      {
+        "title": "デュッセルドルフ市｜2025年募集家賃調査（2026年12月24日確認）",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/angebotsmieten-in-duesseldorf-2025-gestiegen"
+      },
+      {
+        "title": "ドイツ民法第551条｜住宅賃貸の敷金（2026年12月26日確認）",
+        "url": "https://www.gesetze-im-internet.de/bgb/BGB.pdf#page=161"
+      },
+      {
+        "title": "連邦ポータル｜医療保険（2026年12月24日確認）",
+        "url": "https://www.make-it-in-germany.com/en/arriving-living/getting-started/health-insurance"
+      },
+      {
+        "title": "116117｜医療当番と緊急時（2026年12月24日確認）",
+        "url": "https://www.116117.de/de/englisch.php"
+      },
+      {
+        "title": "外務省｜オンライン在留届（2026年12月26日確認）",
+        "url": "https://www.ezairyu.mofa.go.jp/RRnet/index.html"
+      },
+      {
+        "title": "連邦中央税務庁｜税務ID再通知（2026年12月24日確認）",
+        "url": "https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html"
+      },
+      {
+        "title": "デュッセルドルフ市｜Kita-Navigator（2026年12月24日確認）",
+        "url": "https://www.duesseldorf.de/familie/kinderbetreuung/kita-navigator"
+      },
+      {
+        "title": "Rheinbahn｜公共交通（2026年12月24日確認）",
+        "url": "https://www.rheinbahn.de/fahren"
+      },
+      {
+        "title": "観光局｜Little Tokyo（2026年12月24日確認）",
+        "url": "https://www.visitduesseldorf.de/erleben/sehenswertes/little-tokyo-duesseldorf"
+      },
+      {
+        "title": "在デュッセルドルフ日本国総領事館｜在留届（2026年12月26日確認）",
+        "url": "https://www.dus.emb-japan.go.jp/itpr_ja/11_000001_00908.html"
+      },
+      {
+        "title": "放送負担金窓口｜転居と同居（2026年12月26日確認）",
+        "url": "https://www.rundfunkbeitrag.de/presse-und-aktuelles/servicethemen/worauf-muessen-sie-bei-einem-umzug-achten"
+      },
+      {
+        "title": "滞在法第81条｜申請中の滞在と就労（2026年12月26日確認）",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+      },
+      {
+        "title": "デュッセルドルフ市｜仮証明書（2026年12月26日確認）",
+        "url": "https://www.duesseldorf.de/auslaenderamt/weitere-serviceleistungen/fiktionsbescheinigung"
+      },
+      {
+        "title": "市の住民登録窓口｜国外への転出（2026年12月26日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/240/show"
+      },
+      {
+        "title": "日本年金機構｜日独社会保障協定の対象制度（2026年12月26日確認）",
+        "url": "https://www.nenkin.go.jp/service/shaho-kyotei/kunibetsu/kyoteitimesystem.html"
+      },
+      {
+        "title": "デジタル庁｜マイナンバーカードの国外継続利用（2026年12月26日確認）",
+        "url": "https://www.digital.go.jp/policies/mynumber_faq_03"
+      },
+      {
+        "title": "デュッセルドルフ市｜海外からの編入相談（2026年12月26日確認）",
+        "url": "https://www.duesseldorf.de/amt-fuer-migration-und-integration/kommunales-integrationszentrum/seiteneinstiegsberatung"
+      },
+      {
+        "title": "連邦交通省｜EU・EEA域外の運転免許（PDF）（2026年12月26日確認）",
+        "url": "https://www.bmv.de/SharedDocs/DE/Anlage/StV/auslaendische-fahrerlaubnisse-merkblatt-ausserhalb-eu-und-ewr-staaten.pdf?__blob=publicationFile#page=2"
+      },
+      {
+        "title": "日本総領事館｜日本免許と翻訳の手続き（2026年12月26日確認）",
+        "url": "https://www.dus.emb-japan.go.jp/itpr_ja/k_certification_menkyo.html"
+      }
+    ],
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AI作成。既存記事への案内のみで、新しい制度情報は含まない）",
-      "last_reviewed_at": "2026-11-16",
-      "next_review_due": "2027-02-16"
+      "reviewed_by": "J-Connect編集部（AIによる公的原典の照合。BMG §§17・19・27・29、AufenthV §41、AufenthG §§4a・81、BGB §551、市・連邦交通省・税務庁・外務省・日本年金機構・116117等。個別判断と専門家監修は含まない）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-02-24"
     },
-    "image": "/assets/img/living/duesseldorf-relocation-guide-photo-20261202.webp",
-    "image_alt": "ドイツのライン川沿いを荷物とともに歩く新生活を始める人",
-    "image_url": "/assets/images/living/first-month-checklist.webp",
+    "image": "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.webp",
+    "image_alt": "デュッセルドルフのライン川とラインタワー",
+    "image_url": "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.webp",
     "home_order": 999,
-    "image_caption": "AI生成の編集イメージ。ドイツのライン川沿いを荷物とともに歩く新生活を始める人。",
-    "image_credit": "J-Connect"
+    "image_caption": "デュッセルドルフのライン川とラインタワー｜J-Connect編集部撮影"
   },
   {
     "id": "L135",
@@ -9130,15 +9287,15 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（各施設の収穫案内・料金告知と照合）",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-20"
+      "reviewed_by": "J-Connect編集部（AI補助、Dahmenのシーズン終了とGut Clarenhofの冬期営業を再確認。収穫期料金は過去の記録）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-31"
     },
     "title": "デュッセルドルフ発・NRWのフルーツ狩りと花摘み｜親子で選ぶ農園体験9選",
     "category": "家族・子育て",
     "summary": "いちご2.5kgを家族で摘むといくら？ 畑の入口、最低収穫量、車なしで行ける場所を比較。りんごの指定日や花摘み、かぼちゃ彫り、果樹園のジュース販売も紹介します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/living/nrw-fruit-picking-guide/",
     "tags": [
       "フルーツ狩り",
@@ -9148,7 +9305,7 @@
       "デュッセルドルフ",
       "NRW"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "duesseldorf-family-trip",
       "nrw-nature-relax-guide",
@@ -9304,9 +9461,9 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-07"
+      "reviewed_by": "J-Connect編集部（主催者の会期と残高払い戻し案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "published": true,
     "title": "クリスマスに訪れたいヨーロッパの街3選｜マーストリヒト・ストラスブール・ブルージュ",
@@ -9314,7 +9471,7 @@
     "summary": "12月25日も屋台が開く街、年始までスケートができる街は？ 2026年の開催日、点灯、料金、駅からのアクセス、子どもの休憩場所を比べ、デュッセルドルフ発の日帰りと1泊のコースを紹介します。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/living/europe-christmas-cities-from-nrw/",
     "tags": [
       "クリスマス",
@@ -9368,8 +9525,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-21"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-08"
     },
     "published": true,
     "title": "デュッセルドルフ発・冬の絶景日帰り4選｜ライン川の展望台、アイフェルの湖、雪の高原へ",
@@ -9377,7 +9534,7 @@
     "summary": "NRWで冬景色を楽しむ4コース。デュイスブルクの工場夜景、ドラッヘンフェルスの登山鉄道、アイフェル国立公園の湖、カーラー・アステンを、交通・駐車場・費用・子どもと歩く距離で比較します。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/living/nrw-winter-scenic-day-trips/",
     "tags": [
       "冬の日帰り",
@@ -9385,7 +9542,7 @@
       "NRW",
       "冬景色"
     ],
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "nrw-nature-relax-guide",
       "rhine-river-relax-guide",
@@ -9408,6 +9565,18 @@
       {
         "title": "www.winterberg.de｜山の紹介",
         "url": "https://www.winterberg.de/poi-detail/der-kahle-asten-5455"
+      },
+      {
+        "title": "デュイスブルク北景観公園｜年末年始の休館・特別点灯",
+        "url": "https://www.landschaftspark.de/news/offnungszeiten-im-dezember-2026/"
+      },
+      {
+        "title": "アイフェル国立公園｜ケルメターのレンジャー散策",
+        "url": "https://www.nationalpark-eifel.de/de/nationalpark-erleben/gefuehrte-wanderungen/ranger-touren/detail/Rangertour-Wilder-Kermeter-7G/"
+      },
+      {
+        "title": "ヴィンターベルク観光局｜カーラー・アステンのライブカメラ",
+        "url": "https://www.winterberg.de/service-kontakt/wetter-webcams/"
       }
     ],
     "image": "/assets/img/living/nrw-winter-scenic-day-trips.webp",
@@ -9429,8 +9598,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-23"
+      "last_reviewed_at": "2026-12-23",
+      "next_review_due": "2026-12-30"
     },
     "published": true,
     "title": "ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、日帰り・宿泊の3プラン",
@@ -9438,7 +9607,7 @@
     "summary": "ブリュールの遊園地、ミュンスターの動物園、ハンブルクのミニチュア・ワンダーランドを日別に比較。年末年始の家族料金、駐車場、休日の交通、雨の日の代案から日帰り・1泊・2泊の予定を立てられます。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-23",
     "canonical_url": "/germany/ja/living/germany-new-year-family-trips/",
     "tags": [
       "年末年始",
@@ -9446,7 +9615,7 @@
       "冬休み",
       "元日"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-23",
     "related_articles": [
       "hamburg-weekend-trip",
       "cologne-family-trip",
@@ -9513,6 +9682,22 @@
       {
         "title": "www.miniatur-wunderland.de｜クヌッフィンゲンの街と消防車",
         "url": "https://www.miniatur-wunderland.de/wunderland-entdecken/welten/knuffingen"
+      },
+      {
+        "title": "www.phantasialand.de｜冬の子ども向け設備",
+        "url": "https://www.phantasialand.de/de/themenpark/wintertraum/kindertraum/"
+      },
+      {
+        "title": "www.phantasialand.de｜チケットとベビーカーの規定",
+        "url": "https://www.phantasialand.de/de/themenpark/informationen-und-anreise/"
+      },
+      {
+        "title": "www.allwetterzoo.de｜家族連れとバリアフリー",
+        "url": "https://www.allwetterzoo.de/de/zoo-erleben/familienausflug-in-nrw/"
+      },
+      {
+        "title": "www.miniatur-wunderland.de｜子ども向けサービス",
+        "url": "https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/service/"
       }
     ],
     "image": "/assets/img/living/germany-new-year-family-trips.webp",
@@ -9538,7 +9723,7 @@
     "published": true,
     "published_at": "2026-11-29",
     "updated_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-26",
     "next_review": "2026-12-09",
     "canonical_url": "/germany/ja/living/christmas-gifts-germany/",
     "article_standard": "2026-11",
@@ -9633,9 +9818,9 @@
     "disclaimer_type": "living",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（メーカー・小売店の掲載価格、仕様、店舗案内を照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-09"
+      "reviewed_by": "J-Connect編集部（ニーダーエッガーの容量と表示価格）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -9775,7 +9960,7 @@
     "published": true,
     "published_at": "2026-11-29",
     "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "next_review": "2026-12-23",
     "canonical_url": "/germany/ja/living/germany-supermarket-wine/",
     "image": "/assets/img/living/germany-supermarket-wine/berlin-wine-aisle.webp",
@@ -9869,9 +10054,9 @@
     "disclaimer_type": "living",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（4社の公式商品ページ・価格条件・店舗営業時間・画像利用条件を照合）",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-23"
+      "reviewed_by": "J-Connect編集部（ALDI SÜDの750ml商品の容量表示）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -9889,16 +10074,16 @@
     "disclaimer_type": "living",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部：ALDI SÜDとREWEの公式商品情報、画像提供条件と写真出典を照合",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-21"
+      "reviewed_by": "J-Connect編集部（REWEの刻みほうれん草の表示例）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "home_order": 586,
     "title": "ドイツのスーパーで買えるおすすめ冷凍食品10選｜和食に使える野菜から魚・アイスまで",
     "category": "暮らし・買い物",
     "summary": "みそ汁に入れたいほうれん草と、じゃがいもに添えたいほうれん草。ALDI SÜDとREWEの冷凍食品10品を、ドイツ語の表示、商品写真、量と単価で比較。魚スティックを2人で8本食べた日の費用も計算します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "tags": [
       "冷凍食品",
       "スーパー",
@@ -9990,7 +10175,7 @@
     "published": true,
     "published_at": "2026-11-29",
     "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "next_review": "2026-12-23",
     "canonical_url": "/germany/ja/living/dm-rossmann-winter-essentials/",
     "article_standard": "2026-11",
@@ -10024,9 +10209,9 @@
     "disclaimer_type": "living",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（公式の商品情報・価格・店舗案内を照合）",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-23"
+      "reviewed_by": "J-Connect編集部（dmのUltra Sensitive商品情報）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "official_sources": [
       {
@@ -10088,8 +10273,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-24",
     "canonical_url": "/germany/ja/living/nrw-winter-outlet-shopping/",
     "tags": [
       "アウトレット",
@@ -10118,8 +10303,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-22"
+      "last_reviewed_at": "2026-12-24",
+      "next_review_due": "2027-01-04"
     },
     "official_sources": [
       {
@@ -10137,10 +10322,6 @@
       {
         "title": "オホトルプ｜adidasの対象商品と最終価格の表示",
         "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/angebote/adidas_8.12.-10.01"
-      },
-      {
-        "title": "オホトルプ｜adidasの購入特典と期間",
-        "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachtliches-extra-bei-adidas/"
       },
       {
         "title": "バート・ミュンスターアイフェル｜祝日・短縮営業",
@@ -10168,11 +10349,11 @@
       },
       {
         "title": "同施設｜WMFのフライパン2点セット",
-        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-pfannenset-2-teilig-4/"
+        "url": "https://www.cityoutletbadmuenstereifel.com/en/catalog/wmf/mfw-pan-set-2-piece-4/"
       },
       {
         "title": "同施設｜WMF Perfection 670の12月開始分",
-        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-perfection-670-4/"
+        "url": "https://www.cityoutletbadmuenstereifel.com/en/catalog/wmf/wmf-perfection-670-4/"
       },
       {
         "title": "同施設｜終了済みのWMF Perfection 670の11月分",
@@ -10183,12 +10364,16 @@
         "url": "https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/early-winter-sale/"
       },
       {
+        "title": "同施設｜Camel Activeの新しいセール",
+        "url": "https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/sale-22/"
+      },
+      {
         "title": "ルールモント｜日付別の営業時間、車と鉄道での行き方",
         "url": "https://www.mcarthurglen.com/de/Outlets/nl/designer-outlet-roermond/directions/"
       },
       {
-        "title": "ルールモント｜クリスマスセールの期間と対象",
-        "url": "https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/whats-on/christmas-sale/"
+        "title": "ルールモント｜12月26日開始のセールと対象",
+        "url": "https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/whats-on/sale/"
       },
       {
         "title": "ルールモント｜ブランド別の割引条件",
@@ -10223,8 +10408,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/living/germany-year-end-sale-shopping/",
     "tags": [
       "年末セール",
@@ -10253,9 +10438,9 @@
     "disclaimer_type": "living",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-20"
+      "reviewed_by": "J-Connect編集部（AI補助、REWE・dmの年末年始の店舗別営業時間と在庫確認手順を再照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-02"
     },
     "official_sources": [
       {
@@ -10339,9 +10524,9 @@
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
-    "next_review": "2026-12-23",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
+    "next_review": "2027-01-15",
     "canonical_url": "/germany/ja/living/dm-action-year-end-cleaning/",
     "article_standard": "2026-11",
     "tags": [
@@ -10374,8 +10559,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式の商品情報・価格・店舗案内を照合）",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-23"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-15"
     },
     "official_sources": [
       {
@@ -10523,7 +10708,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-12-01",
-    "updated_at": "2026-12-01",
+    "updated_at": "2026-12-23",
     "last_verified": "2026-12-01",
     "tags": [
       "ジョージア",
@@ -10550,16 +10735,16 @@
         "url": "https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/CGN/nach/GE/TBS.html"
       },
       {
-        "title": "ジョージア外務省：ビザ免除対象",
-        "url": "https://www.geoconsul.gov.ge/en/HtmlPage/html/View?id=25"
+        "title": "在ジョージア日本大使館：査証免除の対象",
+        "url": "https://www.ge.emb-japan.go.jp/itpr_ja/11_000001_00602.html"
       },
       {
         "title": "駐日ジョージア大使館：旅行保険の義務化",
-        "url": "https://japan.mfa.gov.ge/en"
+        "url": "https://japan.mfa.gov.ge/en/news/859509-attention-regarding-the-mandatory-presentation-of-overseas-travel-insurance-when-entering-georgia"
       },
       {
         "title": "ドイツ外務省：ジョージア渡航・安全情報",
-        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/georgiensicherheit-201918"
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/georgien-node/georgiensicherheit-201918"
       },
       {
         "title": "日本外務省：ジョージア危険情報",
@@ -10752,7 +10937,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-23",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/armenia-travel-guide/",
@@ -10767,6 +10952,10 @@
     ],
     "official_sources": [
       {
+        "title": "アルメニア外務省：年間の査証免除日数",
+        "url": "https://www.mfa.am/en/visafreelist"
+      },
+      {
         "title": "日本外務省：入国条件（2026年12月2日確認）",
         "url": "https://www.anzen.mofa.go.jp/m/mbimmigration_199.html"
       },
@@ -10776,7 +10965,7 @@
       },
       {
         "title": "ドイツ外務省：安全・帰国書類（2026年12月2日確認）",
-        "url": "https://www.auswaertiges-amt.de/de/service/laender/armenien-node/armeniensicherheit-201872"
+        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/armeniensicherheit-201872"
       },
       {
         "title": "Eurowings：ドイツ〜アルメニア（2026年12月2日確認）",
@@ -11353,7 +11542,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-23",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/morocco-travel-guide/",
@@ -11372,7 +11561,7 @@
       },
       {
         "title": "ドイツ外務省（2026年12月2日確認）",
-        "url": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080"
+        "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/marokkosicherheit-224080"
       },
       {
         "title": "Eurowings（2026年12月2日確認）",
@@ -11391,8 +11580,8 @@
         "url": "https://www.visitmorocco.com/en/travel-info/food-drinks"
       },
       {
-        "title": "ONCF（2026年12月2日確認）",
-        "url": "https://www.oncf-voyages.ma/media/static/ar/images/Marrakech-fes.pdf"
+        "title": "ONCF（2026年9月14日からの時刻表）",
+        "url": "https://www.oncf-voyages.ma/media/static/fr/images/Marrakech-Fes.pdf"
       },
       {
         "title": "独モロッコ関係（2026年12月2日確認）",
@@ -11442,7 +11631,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/uae-travel-guide/",
@@ -11624,7 +11813,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/botswana-travel-guide/",
@@ -11722,7 +11911,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/zambia-travel-guide/",
@@ -11807,7 +11996,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/zimbabwe-travel-guide/",
@@ -11896,7 +12085,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/lesotho-travel-guide/",
@@ -11989,7 +12178,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-24",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/iran-culture-guide/",
@@ -12003,7 +12192,7 @@
     ],
     "official_sources": [
       {
-        "title": "日本外務省（全土レベル4）（2026年12月2日確認）",
+        "title": "日本外務省（全土レベル4）（2026年12月24日確認）",
         "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_046.html"
       },
       {

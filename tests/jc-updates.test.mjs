@@ -169,3 +169,15 @@ test('fee comparison preserves a valid zero baseline and ignores a separate inva
   assert.equal(lines.length,1);
   assert.match(lines[0],/区域III.*€0 → 最新の表記 €80/);
 });
+test('Düsseldorf reports use the family calendar and respect Christmas closure',async()=>{
+  const {reportDay}=await import('../assets/js/living-updates/state.js');
+  const trip=(date,group)=>group==='family'?[{key:'dus',status:date.endsWith('25')?'closed':'match'}]:[];
+  assert.equal(reportDay('dus','2026-12-25','2026-12-26',trip),false);
+  assert.equal(reportDay('dus','2026-12-26','2026-12-26',trip),true);
+});
+test('rank real local questions, never suggest an unmatched answer',async()=>{
+  const {suggestQuestions}=await import('../assets/js/living-updates/state.js');
+  assert.deepEqual(suggestQuestions(['入場料は必要？','子どもや赤ちゃん連れでも楽しめる？'],'赤ちゃん 子ども'),[1]);
+  assert.deepEqual(suggestQuestions(['Cash?','When in January?'],'January'),[1]);
+  assert.deepEqual(suggestQuestions(['When?'],'tickets'),[]);
+});

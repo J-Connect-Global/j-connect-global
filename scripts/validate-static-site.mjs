@@ -160,6 +160,7 @@ const excludedWalkDirectories = new Set([
   'playwright-report',
   'test-results',
   '_site',
+  '_preview', // Deliberately isolated, non-production build; validated separately.
 ]);
 const htmlFiles = [];
 const textFiles = [];

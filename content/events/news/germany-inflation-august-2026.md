@@ -17,14 +17,14 @@ city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
 event_date: "2026年8月統計・9月10日発表"
-next_review: "2026-10-15"
+next_review: "2027-03-01"
 tags: ["物価", "インフレ", "家計", "食品", "エネルギー", "ドイツ生活"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-09-18"
 updated_at: "2026-09-18"
-last_verified: "2026-09-17"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/news/germany-inflation-august-2026/"
 official_url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_320_611.html"
 image: "/assets/img/events/germany-inflation-august-2026.webp"
@@ -34,6 +34,10 @@ image_credit: "Andrea Lang / CC BY-SA 4.0 / Wikimedia Commons"
 ---
 
 # ドイツの8月物価は2.9％上昇｜食費とエネルギーで違う家計の実感
+
+7月の前年比2.8％と8月の2.9％の差は0.1ポイントです。8月に前月比でいくら変わったかを調べるには、別の数字である0.2％を使います。7月に500ユーロだった買い物が総合指数と同じ動きをしたと仮定すると、8月は501ユーロです。
+
+[連邦統計局の8月の確報](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_320_611.html)
 
 ドイツ連邦統計局が9月10日に発表した2026年8月の消費者物価は、前年同月より2.9％上昇しました。食品全体の値上がりは小さい一方、燃料などの上昇が目立ち、何にお金を使うかで負担感が違います。ドイツで暮らす人に向け、最新数値の意味と「自分の生活ではもっと高く感じる」理由を、日々の買い物や住居費に結び付けて読み解きます。
 
@@ -91,6 +95,8 @@ image_credit: "Andrea Lang / CC BY-SA 4.0 / Wikimedia Commons"
 今回の発表では、総合の2.9％だけでなく、燃料、家庭向けエネルギー、食品の動きが異なる点が生活者にとって重要です。数字を見たら、自分の支出の中でどの項目が大きいか、契約や購入量に変化があったかを重ねて考えると、ニュースが家計の理解につながります。
 
 掲載写真は過去に撮影された買い物の場面です。写っている値札や商品構成は2026年8月の統計を示すものではありません。統計の原表と説明は[連邦統計局の消費者物価ページ](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html)で確認できます。
+
+食費を追うなら、[10月の物価記事](/germany/ja/events/news/germany-inflation-october-2026/)と同じ品目を選び、レシートの金額を100グラム当たりに換算しましょう。容量が変わった商品も比べられます。
 
 ## 写真の出典
 

@@ -49,8 +49,9 @@
   "ヴィッセンより先へ": "Beyond Wissen",
   "SEV RE 9のうち先へ行く便は毎時1本が基本。行き先欄にSiegenとあるか確認します。": "SEV RE 9 normally continues beyond Wissen once an hour. Look for Siegen on the destination display.",
   "ケルン中央駅の検索結果に「RE 9」と「RE 9X」が並んだら、末尾のXとバスの絵を見てください。列車でメッセ／ドイツ駅まで移動すると、中央駅発の直行バスとは出発地点がずれてしまいます。": "When RE 9 and RE 9X appear together, check the X and the bus symbol. Taking the train to Messe/Deutz would put you at a different station from the express bus departure at Köln Hbf.",
-  "12月18〜21日は乗り換え駅に注意": "A different interchange on 18–21 December",
-  "12月18日（金）に出発し、21日（月）に戻る旅行では、往復とも延長運転の期間に入ります。通常ヘンネフで終わる代行バスは、この期間はジークブルク／ボンまで走る計画です。ケルン発の直行便とは分けて確認してください。": "Both legs of a trip from Friday 18 to Monday 21 December fall in an extension period. Replacement routes normally ending at Hennef are scheduled to continue to Siegburg/Bonn. Check the direct bus from Cologne separately.",
+  "延長運転日の乗り換え駅": "Where to change on extension dates",
+  "2027年1月15〜18日は、ジーク線の代行バス延長とケルンの信号設備工事が重なる予定です。途中駅へ向かうなら、まず乗車日を指定し、通常のヘンネフと延長時のジークブルク／ボンのどちらで乗り換えるかを確認。ケルンからジーゲンまでの直行代行バスRE 9Xは別に探し、帰りの便も同じ手順で確認します。": "The extension of the Sieg line replacement buses is scheduled to overlap with the Cologne signalling works on 15–18 January 2027. For an intermediate stop, search your travel date first, then check whether you change at Hennef or at Siegburg/Bonn during the extension. Look up the direct RE 9X bus separately for the full Cologne–Siegen journey. Repeat the checks for your return.",
+  "DB InfraGOの区間別案内（2026-12-26確認）": "DB InfraGO’s route details (checked 26 December 2026)",
   "対象日": "Dates",
   "通常ヘンネフ止まりの代行バス": "Buses normally terminating at Hennef",
   "2026年12月18〜21日": "18–21 Dec 2026",
@@ -70,5 +71,10 @@
   "途中で終わる便も含む本数です。終点と乗り継ぎを一緒に確認しましょう。": "That count includes short workings. Check both the terminus and onward connection.",
   "路線図のHVZとは？": "What does HVZ mean?",
   "朝と午後から夕方の混雑時間帯を指します。RE 9Sはこの時間帯の増発便です。": "It means peak hours in the morning and from afternoon into early evening. RE 9S adds capacity during these periods.",
-  "DB公式路線図・代行バスの運行間隔と延長日程（PDF）": "DB route diagram, frequencies and extension dates (PDF)"
+  "DB公式路線図・代行バスの運行間隔と延長日程（PDF）": "DB route diagram, frequencies and extension dates (PDF)",
+  "出発前に": "Look up the line in ",
+  "NRWの運行情報": "NRW service updates",
+  "で路線番号を検索し、代行バスの降車場所から次のホームまでの時間を見込みましょう。長距離列車に乗り継ぐなら": " and allow time to walk from the replacement bus stop to the platform. For onward travel, check ",
+  "DBのダイヤ変更": "DB timetable changes",
+  "も確認してください。": " too."
 }

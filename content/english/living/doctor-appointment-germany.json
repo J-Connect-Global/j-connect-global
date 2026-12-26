@@ -1,6 +1,6 @@
 {
   "ドイツで医師の予約を取る方法｜かかりつけ医の探し方・夜間は116117・救急は112 | J-Connect Germany": "How to get a doctor’s appointment in Germany: GPs, specialists and out-of-hours care | J-Connect Germany",
-  "ドイツで体調を崩したときの相談先を、かかりつけ医、専門医、時間外診療、救急に分け、医師探しから受診後まで日本語で整理します。": "This article explains the various options for medical consultation in Germany—general practitioner, specialist, out-of-hours care, and emergency services—organised by situation, from finding a doctor to receiving treatment, all in Japanese.",
+  "ドイツで体調を崩したときの相談先を、かかりつけ医、専門医、時間外診療、救急に分け、医師探しから受診後まで日本語で整理します。": "Find the right doctor in Germany, book an appointment and check what to bring. Learn when to call 116117 or 112.",
   "ドイツの診療所で受付に健康保険証を提示する日本人の患者": "A Japanese patient presenting their health insurance card at the reception of a German clinic",
   "医師": "Doctor",
   "病院予約": "Hospital appointment",
@@ -128,5 +128,16 @@
   "公式情報・参考ソース": "Official information and reference sources",
   "116117：患者サービス・医師検索・時間外診療": "116117: Patient services, doctor search, out-of-hours medical care",
   "連邦保健省の健康情報：救急外来": "Federal Ministry of Health Health Information: Emergency Outpatient Services",
-  "連邦保健省の健康情報：電子就労不能証明": "Federal Ministry of Health Health Information: Electronic Certificate of Work Disability"
+  "連邦保健省の健康情報：電子就労不能証明": "Federal Ministry of Health Health Information: Electronic Certificate of Work Disability",
+  "紹介状を受け取ったら、受付を離れる前に「Brauche ich für die Terminvermittlung über die 116117 einen Vermittlungscode?」（116117で予約を取るには仲介コードが必要ですか）と確認しましょう。必要なら、紹介状のどこにコードが記載されているかもその場で聞けます。": "Before leaving with a referral, ask “Brauche ich für die Terminvermittlung über die 116117 einen Vermittlungscode?” (Do I need a booking code to arrange this appointment through 116117?) If you do, ask the receptionist to point it out on the referral.",
+  "公的保険で116117の予約仲介を使うとき、紹介コードなしで申し込めるのは、かかりつけ医、眼科、婦人科、小児科と心理療法の初回相談です。それ以外の専門医は、医師が発行した予約仲介コードの有無を確認してください。診療所に直接申し込むときは、受付の案内に従います。": "When using the 116117 appointment service with statutory health insurance, you can request a GP, ophthalmology, gynaecology, paediatric or initial psychotherapy appointment without a referral code. For other specialists, check whether you need a code issued by a doctor. If you contact a practice directly, follow its own booking instructions.",
+  "デュッセルドルフやケルンなど北ライン地域では、KV Nordrheinの診療所検索でも候補を探せます。住所や診療科で絞り、対応言語と新規患者の受け付けは診療所に確認しましょう。": "In the North Rhine region, including Düsseldorf and Cologne, you can also use KV Nordrhein’s practice finder. Search by location and specialty, then ask the practice about languages and whether it is taking new patients.",
+  "保険証を提示できないとき": "If you cannot show your insurance card",
+  "公的保険なら、受診前に保険会社へ代替証明（Ersatzbescheinigung）を依頼します。電子送付の場合は、受付で診療所のKIMアドレスを確認し、保険会社に伝えます。電子送付が難しければ、紙の代替証明を発行できるか保険会社に確認します。診療所が本人の同意を得て代わりに取り寄せてくれることもあるので、受付に確認してください。": "If you have statutory health insurance, request a replacement certificate (Ersatzbescheinigung) from your insurer before the appointment. For electronic delivery, ask reception for the practice’s KIM address and pass it to your insurer. If electronic delivery is impractical, ask the insurer for a paper certificate. The practice may also be able to request it for you with your consent. Check with reception.",
+  "民間保険なら、予約時に民間保険で受診することを伝え、当日の持ち物と請求書の受け取り方を確認します。": "If you have private insurance, tell the practice when booking and ask what to bring and how you will receive the invoice.",
+  "公的保険と民間保険の選び方": "How to choose between statutory and private health insurance",
+  "116117｜予約仲介でコードなしで申し込める診療科": "116117: appointments that can be requested without a referral code",
+  "KV Nordrhein｜診療所検索": "KV Nordrhein: practice finder",
+  "全国保険医協会（KBV）｜保険証と電子の代替証明": "KBV: insurance card and electronic replacement certificate",
+  "最終更新: 2026-12-26": "Last updated: 26 December 2026"
 }

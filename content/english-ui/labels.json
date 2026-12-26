@@ -204,6 +204,8 @@
   "仮の名前・日時で読み上げます。差し替え用の文例も確認できます。": "The recording uses sample names and dates. Open the template to see which details you can change.",
   "読み上げを停止": "Stop playback",
   "音声を再生できませんでした。": "Unable to play the audio.",
+  "この例文の録音音声はまだありません。端末のドイツ語読み上げ音声を有効にして再試行してください。": "This example does not have a recording yet. Enable German text-to-speech on your device and try again.",
+  "音声を再生できませんでした。通信または端末の音声設定を確認してください。": "Unable to play the audio. Check your connection or your device’s audio settings.",
   "ドイツ語をコピー": "Copy German text",
   "コピーできませんでした。文章を選択してコピーしてください。": "Could not copy. Select the text and copy it manually.",
   "ドイツ語を聞く": "Listen in German",

@@ -7,11 +7,13 @@ summary: "渡独直後の用事を起点に、住民登録・電話予約・銀�
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-06-20"
+last_verified: "2026-12-26"
 tags: ["到着直後","Anmeldung","A1"]
 canonical_url: "/germany/ja/learn-german/arrival-german-learning-route/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-12-15"
+updated_at: "2026-12-26"
+next_review: "2027-06-26"
+official_sources: [{"title":"ベルリン市の住民登録案内","url":"https://service.berlin.de/dienstleistung/120686/"}]
 ---
 
 # ドイツ到着直後に読むドイツ語ルート
@@ -77,6 +79,24 @@ updated_at: "2026-12-15"
 | 書類 | Reisepass / Bestätigung | 書類の名前をメモし、分からなければ綴りを聞く。 |
 :::
 
+## 書類の名前が聞き取れなかったら
+
+[ベルリン市の住民登録案内](https://service.berlin.de/dienstleistung/120686/)
+
+ベルリン市の例で練習します。Erforderliche Unterlagen（必要書類）の欄から、入居を証明する言葉を探してください。Mietvertrag と Wohnungsgeberbestätigung のどちらでしょうか。
+
+答えは Wohnungsgeberbestätigung です。Mietvertrag は賃貸契約書。ベルリン市の案内では、契約書だけで入居証明書の代わりにはなりません。ほかの自治体では、住んでいる市の案内を開いて同じ見出しを探しましょう。
+
+電話では長い単語を言い切れなくても、先に聞き取れた部分を伝えられます。
+
+*Ich habe nur „Bestätigung“ verstanden. Wie heißt das Dokument genau?*
+
+「Bestätigung というところは分かりました。書類の正式な名前を教えていただけますか？」
+
+*Könnten Sie mir den Namen bitte buchstabieren?*
+
+「その名前を一文字ずつ言っていただけますか？」。聞いた名前をメモし、案内の表記と照らし合わせます。
+
 ## 関連する生活ガイド
 
 フレーズを学ぶことと、実際に必要な手続きを確認することは別です。学習表には法定期限・料金を載せていません。最新の必要書類、対象条件、窓口、予約方法は手続き先の案内と以下の生活ガイドで確認してください。
@@ -96,6 +116,6 @@ updated_at: "2026-12-15"
 
 初回30分の目安です。次の用事を選ぶ5分、例文を声に出す10分、数字と返答を確認する10分、次に聞く質問を一つメモする5分。習得期間や手続き完了までの時間ではありません。
 
-一人で練習するときは、相手の返答も自分で読んでみます。次の日は架空の曜日、時刻、書類に変えて言い直します。実際に聞き取れなかった言葉だけをノートに足すと、生活に直結する語彙がたまります。
+一人で練習するときは、窓口の返答も読んでみます。「Montag, den 12., um halb elf.」と聞いたら、「Am Montag, den 12., um 10:30 Uhr, richtig?」と曜日・日付・時刻を復唱します。halb elf は10時30分です。練習では曜日や日付を変え、実際の予約では最後に場所と持ち物を確認します。
 
 - [A1から生活で困らないレベルを目指すドイツ語ルート](/germany/ja/learn-german/a1-daily-life-german-route/)

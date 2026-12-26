@@ -150,7 +150,7 @@
   "朝の引き渡しの会話の日本語を隠し、保育者の質問を聞いて答える。": "Hide the English in the morning drop-off dialogue. Listen to the nursery educator’s questions and answer them.",
   "迎えに来る時間を自分の予定に置き換え、時刻を一回声に出す。": "Choose a pick-up time that fits your day and say it aloud.",
   "体調、睡眠、持ち物を一文ずつ伝えられるようにする。": "Prepare to report your child's health, sleep, and belongings in one clear sentence each.",
-  "欠席や迎えの変更の連絡文をスマートフォンに準備しておく。": "Have a ready-made message on your smartphone for notifying about absences or changes to pickup times.",
+  "お迎えの変更を練習する。まず「Heute holt [Name] mein Kind um [Uhrzeit] ab.（今日は［名前］が［時刻］に迎えに行きます）」と伝え、「Was muss ich dafür vorab bei Ihnen hinterlegen?（事前にそちらへ何を届け出ればよいですか？）」と園の手順を確認する。": "Practise changing who will pick up your child. Start with “Heute holt [Name] mein Kind um [Uhrzeit] ab” (“Today, [name] will pick up my child at [time]”). Then ask “Was muss ich dafür vorab bei Ihnen hinterlegen?” (“What information do I need to give you in advance?”).",
   "関連記事": "Related articles",
   "Kita・学校への問い合わせで使うドイツ語": "German phrases for inquiries about Kita and schools",
   "NRWでKitaと保育ママを探す方法": "Finding a nursery or childminder in NRW",
@@ -186,5 +186,11 @@
   "木曜日14時半です。": "Thursday at 2:30 pm.",
   "木曜日2時半ですね。合っていますか。": "Thursday at half past two, is that correct?",
   "はい、そのとおりです。": "Yes, that's correct.",
-  "ありがとうございます。それでは木曜日に。": "Thank you. See you on Thursday."
+  "ありがとうございます。それでは木曜日に。": "Thank you. See you on Thursday.",
+  "健診を受けたことだけを園に伝えるには": "How to show the Kita that your child attended a check-up",
+  "園から Bitte bringen Sie einen Nachweis über die Teilnahme an der U-Untersuchung mit. と言われました。求められたのは、健診の結果でしょうか、受けたことの証明でしょうか。": "The Kita says, “Bitte bringen Sie einen Nachweis über die Teilnahme an der U-Untersuchung mit.” Are they asking for the results or for proof that your child attended?",
+  "手掛かりは Teilnahme（参加）です。黄色い健診手帳には結果を記録するページと、受診したことを示す取り外し可能なカードがあります。手帳を丸ごと渡す前に、必要な範囲を確認できます。": "The clue is Teilnahme (attendance). The yellow booklet has pages for the results and a removable card documenting attendance. Check what the centre needs before sharing the entire booklet.",
+  "「黄色い健診手帳の受診記録カードをお見せすれば十分ですか？」": "“Is it enough to show you the attendance card from the yellow booklet?”",
+  "「どの健診の証明が必要ですか？」。返答で聞いたUの後の番号を、カードの欄と照らし合わせましょう。": "“Which check-up do you need proof of?” Listen for the number after the U and find the corresponding entry on the card.",
+  "連邦公衆衛生研究所（BIÖG）の黄色い健診手帳の案内": "BIÖG guide to the yellow child health booklet"
 }

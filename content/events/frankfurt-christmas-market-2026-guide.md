@@ -34,14 +34,14 @@ related_articles: ["christmas-market-phrases", "gluehwein-christmas-market-guide
 city: "フランクフルト"
 location: "レーマーベルク広場、パウルス広場、ハウプトヴァッヘ、ロスマルクト広場、シュトルツェ広場、マイン川沿い"
 event_date: "2026-11-23〜2026-12-22"
-next_review: "2026-12-23"
+next_review: "2027-09-01"
 tags: ["クリスマスマーケット", "フランクフルト", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
 updated_at: "2026-12-06"
-last_verified: "2026-12-06"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/frankfurt-christmas-market-2026-guide/"
 official_url: "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
 image: "/assets/images/events/frankfurt-christmas-hero-20261206.webp"
@@ -51,6 +51,8 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 ---
 
 # フランクフルトのクリスマスマーケット完全ガイド
+
+フランクフルトの市は12月22日に終了し、レーマーのホールとパウロ教会の屋内展示も21日に終了しました。年末の旧市街散策では、広場からマイン川へ下る区間を歩き、写真にある季節の屋台や展示は次回の候補としてご覧ください。
 
 フランクフルトの冬の楽しみは、高層ビルのある繁華街から木組みの旧市街、マイン川へと続くクリスマスマーケットです。初めてならレーマーベルク広場のツリー、名物ベートマンヒェン、塔から響く金管演奏を軸に、ピンクの灯りのRosa Weihnachtや川沿いの子ども向け企画を組み合わせてみましょう。6エリアの写真と地図から、短い立ち寄りにも半日の散策にも合う訪ね方を選べます。
 
@@ -245,7 +247,7 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 
 予算は計画用の編集部目安で、確認済みの屋台価格表ではありません。返却するカップの保証金も、一時的に支払える現金を別に用意すると安心です。
 
-:::article-card christmas-market-food-guide
+[屋台の料理・菓子・温かい飲み物の選び方](/germany/ja/events/columns/christmas-market-food-guide/)
 
 ### 屋台での注文・支払い
 
@@ -258,8 +260,6 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 | Einen Kinderpunsch, bitte. | キンダープンシュを1杯ください。 |
 | Kann ich mit Karte zahlen? | カードで払えますか？ |
 | Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ |
-
-:::article-card christmas-market-phrases
 
 ### 1人分の予算
 

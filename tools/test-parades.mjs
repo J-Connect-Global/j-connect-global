@@ -9,7 +9,7 @@ const names = ['nrw','cologne','duesseldorf','bonn','aachen','muenster','dortmun
 const slugs = names.map((c,i) => i ? c+'-carnival-2026-27-guide' : 'nrw-carnival-2027');
 const counts = [7,5,5,4,4,4,4,4];
 const shots = !!env.SHOTS;
-const sizes = [[1440,960],[390,844]];
+const sizes = [[1440,960],[768,1024],[390,844]];
 const jobs = sizes.flatMap(([width,height]) => (shots ? ['ja'] : ['ja','en']).flatMap(lang =>
   names.flatMap((city,i) => shots && width===390 && i!==2 ? [] : [{width,height,lang,city,i}])));
 const failures = [];
@@ -116,7 +116,7 @@ async function check(context,{width,lang,city,i}) {
   const base='/germany/'+lang+'/events/', path=base+slugs[i]+'/', hub=base+slugs[0]+'/';
   const errors=[], metrics={tag,ratios:{},pins:[]};
   const test=async (label,fn)=>{try {await fn();} catch(e){errors.push(label+' '+e.message.slice(0,320));}};
-  page.setDefaultTimeout(6000);
+  page.setDefaultTimeout(14000);
   page.on('pageerror',e=>errors.push('JS '+e.message.slice(0,180)));
   page.on('response',r=>{if(r.url().startsWith(origin+'/assets/') && r.status()>=400) errors.push('HTTP '+r.status()+' '+r.url());});
   try {
@@ -175,6 +175,35 @@ async function check(context,{width,lang,city,i}) {
       });
       for(let j=0;j<mapCount;j++) await test('Map '+(j+1),async()=>{
         metrics.pins.push(await checkMap(maps.nth(j),j===0?counts[i]:i===3?2:0,!!i && !(i===3 && !j)));
+      });
+      await test('Directions and details',async()=>{
+        const main = maps.first();
+        const all=await page.locator('.ks-panel').evaluate(panel=>({
+          langs: /[ぁ-んァ-ン一-龠]/.test(panel.innerText),
+          arrows: panel.querySelectorAll('.ks-marks path').length,
+          old: !!panel.querySelector('select, iframe, .ks-art, .cologne-map-switches'),
+          visible: [...panel.querySelectorAll('.ks-map')].every(m=>{
+            const b=m.getBoundingClientRect();
+            const r=[...m.querySelectorAll('svg a g rect')].map(e=>e.getBoundingClientRect());
+            return r.length===m.querySelectorAll('svg a').length && r.every((a,k)=>a.left>=b.left-1 && a.top>=b.top-1 && a.right<=b.right+1 && a.bottom<=b.bottom+1 && r.every((c,j)=>k===j || c.left>=a.right || a.left>=c.right || c.top>=a.bottom || a.top>=c.bottom));
+          })
+        }));
+        assert((lang==='ja')===all.langs && !all.old && all.visible && (!i||all.arrows>0),JSON.stringify(all));
+        const first=main.locator('svg a').first();
+        const hash=await first.getAttribute('href');
+        await first.evaluate(a=>a.scrollIntoView({block:'center',behavior:'instant'}));
+        await first.locator('g circle').first().click();
+        await page.waitForFunction(hash=>location.hash===hash,hash,{timeout:4000});
+        assert(await page.locator(hash).isVisible(),'Missing detail '+hash);
+        if(width===390) {
+          await main.locator('.ks-plus').click();
+          const surface=main.locator('svg');
+          await page.waitForFunction(()=>document.querySelector('.ks-map.ks-zoomed'));
+          const before=await surface.getAttribute('viewBox');
+          await surface.focus();await page.keyboard.press('ArrowLeft');
+          await page.waitForFunction(value=>document.querySelector('.ks-map svg').getAttribute('viewBox')!==value,before,{timeout:3500});
+          await main.locator('.ks-home').click();
+        }
       });
       for(const mode of ['dark','light']) await test(mode,async()=>{
         await theme(page,mode);

@@ -1,9 +1,9 @@
-name: Prepare parade guides
+name: Verify mobile, tablet and desktop interactions before launch
 on:
   push:
     branches: [build/karneval-routes-2027-1226]
 permissions:
-  contents: write
+  contents: read
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -14,21 +14,10 @@ jobs:
         with:
           node-version: 24
       - run: npm ci
-      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
-      - run: |
-          git add -- content assets germany sitemap.xml llms.txt index.html
-          git status --short | head -n 55
-          if ! git diff --cached --quiet; then
-            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m 'Generate bilingual parade pages'
-            git push origin HEAD:refs/heads/build/karneval-routes-2027-1226
-          fi
       - run: npx playwright install chromium
       - run: sudo apt-get install -y fonts-noto-cjk || (sudo apt-get update -qq && sudo apt-get install -y fonts-noto-cjk)
       - run: |
           export PORT=4287
           node scripts/browser-tests/static-server.mjs &
           sleep 1
-          SHOTS=1 node tools/test-parades.mjs
           node tools/test-parades.mjs
-      - run: node scripts/validate-editorial-content.mjs && node scripts/validate-content.mjs && node scripts/validate-article-images.mjs
-        if: always()

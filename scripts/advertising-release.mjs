@@ -71,14 +71,14 @@ const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').r
 const assetsMarkup=slug=>slug ? '  <script type="module">import("/assets/js/advertising.mjs");</script>\n' : '  <script type="module">const load=()=>{if(new URLSearchParams(location.search).get("category")==="家族・子育て")import("/assets/js/advertising.mjs").catch(()=>{});};load();for(const name of ["popstate","pageshow","jconnect:header-filter"])window.addEventListener(name,load);</script>\n';
 function requiredMatch(html,regex,label) {const match=html.match(regex);if(!match)throw Error('Missing layout anchor: '+label);return match[0];}
 function block(html,name) {return requiredMatch(html,new RegExp('<!-- LAYOUT:ja-'+name+':start -->[\\s\\S]*?<!-- LAYOUT:ja-'+name+':end -->'),'site '+name);}
-function advertisingGuide(lang,layout,count) {
+function advertisingGuide(lang,layout) {
   const en=lang==='en', other=en?'ja':'en', text=(ja,enText)=>en?enText:ja;
   const title=text('広告掲載・PR記事のご案内','Advertising and sponsored articles');
   const lead=text('ドイツの暮らしに関心のある読者へ。子育てカテゴリーを中心に、関連性のあるサービスの掲載をご相談いただけます。','Reach readers interested in life in Germany. Ask us about relevant placements in our family and parenting section.');
   const scope=[
     [text('子育て一覧のみ','Parenting category only'),'15 €','30 €',text('カテゴリーの一覧ページに1枠。','One placement on the category listing.')],
     [text('一覧＋関連記事','Category + selected articles'),'25 €','60 €',text('関連する個別記事3〜5ページ。','Three to five relevant articles.')],
-    [text('カテゴリー全体','Entire parenting section'),'40 €','100 €',text('一覧＋現在の対象記事（'+count+'件）。追加記事は契約時に確認します。','Category listing and current eligible articles ('+count+'). Future articles are agreed separately.')]
+    [text('カテゴリー全体','Entire parenting section'),'40 €','100 €',text('一覧＋現在の対象記事すべて。追加記事は契約時に確認します。','Category listing and all currently eligible articles. Future articles are agreed separately.')]
   ];
   const cards=scope.map(([name,three,year,description])=>'<section class="ad-plan"><h3>'+esc(name)+'</h3><span class="ad-price">'+year+' / '+text('年','year')+'</span><p>'+three+' / '+text('3か月','3 months')+'</p><p>'+esc(description)+'</p></section>').join('');
   const header=block(layout,'header').replaceAll('/germany/'+other+'/contact/','/germany/'+other+'/advertising/');
@@ -95,7 +95,7 @@ export async function publishAdvertising(siteDir,englishEnabled,{preview=false,r
     const guideDir=path.join(siteDir,'germany',lang,'advertising');
     await mkdir(guideDir,{recursive:true});
     const layout=await readFile(path.join(siteDir,'germany',lang,'contact','index.html'),'utf8');
-    await writeFile(path.join(guideDir,'index.html'),advertisingGuide(lang,layout,slugs.length));
+    await writeFile(path.join(guideDir,'index.html'),advertisingGuide(lang,layout));
     for(const slug of ['',...slugs]) {
       const file=page(siteDir,lang,slug),html=await readFile(file,'utf8');
       if(!html.includes('</head>') || (slug?!html.includes('article-opening-context'):!html.includes('data-living-hub')))throw Error('Ad route missing required insertion anchor: '+file);

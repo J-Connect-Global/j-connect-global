@@ -173,7 +173,7 @@
   "④ バハラッハ駅｜帰りの列車を先に選ぶ": "④ Bacharach station • Choosing the return train",
   "⑤ アルテス・ハウス｜路地越しに眺める城": "⑤ Altes Haus • A castle glimpsed through the lanes",
   "⑥ バハラッハの川岸｜KD桟橋と市場の塔": "⑥ Bacharach waterfront • The KD pier and market tower",
-  "桟橋で川を背にして、駅への「Bahnhof」の表示を探します。ケルン方面はコブレンツ、バハラッハ方面はビンゲンが途中の大きな駅です。": "With your back to the river at the pier, look for Bahnhof signs. Trains for Cologne run via Koblenz. For Bacharach, check the direction of Bingen.",
+  "桟橋で川を背にして、駅への「Bahnhof」の表示を探します。ケルンへは北行きでコブレンツ経由。通常のRB26でバハラッハ④へは反対の南行きに乗り、オーバーヴェーゼルの次で降ります。ビンゲンまで行くと乗り過ごしです。": "With your back to the river at the pier, follow the signs for Bahnhof. Cologne-bound trains run north via Koblenz. For Bacharach (stop ④), take a regular southbound RB26 and get off after Oberwesel. Bingen is beyond Bacharach.",
   "⑦ ザンクト・ゴアール駅｜左岸の列車へ": "⑦ St. Goar station • Trains on the left bank",
   "右岸で降りたら、川沿いにカッツ城の見える町です。駅で「Bacharach」を探しても、同じ岸にその駅はありません。左岸へ戻る場合は町を出る前に、渡し船の運航や鉄道で川を渡る乗り換えを確認します。": "Burg Katz overlooks this riverside town on the right bank. Bacharach station is across the river. If you need the left bank, check ferry service or a rail connection across the Rhine before you leave town.",
   "⑧ ザンクト・ゴアールスハウゼン駅｜カッツ城のある右岸": "⑧ St. Goarshausen station • The bank with Burg Katz",
@@ -189,7 +189,8 @@
   "下流へはビンゲン10:15発、左岸の⑦ザンクト・ゴアール11:30着、対岸の⑧ザンクト・ゴアールスハウゼン11:40着。ローレライを見る向きと、降りたあとの帰路の岸を先に決めると、どちら向きに乗るか選びやすくなります。": "Downstream, the boat leaves Bingen at 10:15 and reaches ⑦ St. Goar on the left bank at 11:30, then ⑧ St. Goarshausen across the river at 11:40. Choose which bank you want to return from as well as which way you want to pass the Loreley.",
   "バハラッハの対岸を走る貨物列車と、中部ラインの川岸": "A freight train on the Rhine’s right bank across from Bacharach",
   "バハラッハから見たライン川右岸。写真の貨物列車と、④に停まる左岸のRB26は岸が異なります。2015年6月撮影。": "The right bank seen from Bacharach in June 2015. The freight train in the photograph runs across the river from the left-bank RB26 stop at ④.",
-  "最終更新: 2026-12-24": "Last updated: 24 December 2026",
-  "この例で現地は約3時間45分。工事や運休を反映した乗車日の検索が先です。ケルン周辺では2027年1月8日夜〜19日夜の工事が案内されています（12月15日発表確認）。直通便がない日は乗り継ぎも含めて滞在時間を計算し直してください。": "That leaves about three hours and 45 minutes on the ground. Search for your actual travel date first. The notice checked on 15 December lists works around Cologne from the evening of 8 January until the evening of 19 January 2027. Recalculate how much time you will have in town if you need to change trains.",
+  "最終更新: 2026-12-26": "Last updated: 26 December 2026",
+  "この例で現地は約3時間45分です。RB26では2027年1月4日0:00〜10日22:27に、ケルン・ボン空港とコブレンツ中央駅またはマインツ中央駅を結ぶ区間で時刻変更や列車・区間運休があります。1月8日21:00〜19日21:00にはケルン周辺で別の工事も予定されています。変更の対象は列車ごとに異なります（運行会社の案内を2026年12月26日に確認）。": "The sample itinerary leaves about three hours and 45 minutes in Bacharach. From 00:00 on 4 January to 22:27 on 10 January 2027, RB26 trains between Cologne Bonn Airport and Koblenz Hbf or Mainz Hbf are subject to timetable changes and full or partial cancellations. Separate works around Cologne are also scheduled from 21:00 on 8 January to 21:00 on 19 January. The changes depend on the train. We checked the operator’s notices on 26 December 2026.",
+  "工事の期間が重なる日は、行きと帰りを乗車日で検索してください。バハラッハ④からの帰りは、希望の便に加えてその次に使える接続も確認してから、散策に使える時間を逆算します。帰りの選択肢が少なければ、半日で歩けるケルン①〜③のコースに切り替えられます。": "When the works overlap, look up both legs for your actual travel date. For the return from Bacharach (stop ④), find a train that suits you and check the next usable connection before working out how long you can spend in town. If there are few options for getting back, the half-day Cologne walk (stops ①–③) is an alternative.",
   "／ 作者：Markus Trienke ／ 利用条件：": " / Creator: Markus Trienke / Licence: "
 }

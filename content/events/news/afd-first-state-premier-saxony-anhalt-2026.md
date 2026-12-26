@@ -4,7 +4,11 @@ id: "N042"
 content_type: "news"
 category: "政治・社会"
 title: "ドイツ初のAfD州首相誕生｜外国人居住者への影響は？"
-summary: "2026年12月8日、ザクセン＝アンハルト州議会はAfDのウルリヒ・ジークムント氏を州首相に選出しました。翌9日には移民政策を優先課題とする方針が報じられています。滞在許可、永住許可、帰化、外国人局の手続き、ほかの州への影響を、決定済みの事実と今後の可能性に分けて解説します。"
+summary: "州議会の記録では、首相の選出後に閣僚が紹介され、宣誓しました。暮らしに関わる発表を読むときは、発表した機関、対象の州や市、適用開始日の三つを確認してください。州議会の人事記録から、個人の滞在許可に関する判断を読み取ることはできません。
+
+[州議会の選出・宣誓記録](https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident)
+
+2026年12月8日、ザクセン＝アンハルト州議会はAfDのウルリヒ・ジークムント氏を州首相に選出しました。翌9日には移民政策を優先課題とする方針が報じられています。滞在許可、永住許可、帰化、外国人局の手続き、ほかの州への影響を、決定済みの事実と今後の可能性に分けて解説します。"
 official_sources:
   - title: "ザクセン＝アンハルト州議会：州首相選出と閣僚宣誓（12月8日）"
     url: "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
@@ -35,14 +39,14 @@ city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
 event_date: "2026年12月8日 州首相選出"
-next_review: "2026-12-16"
+next_review: "2027-01-09"
 tags: ["AfD","ドイツ政治","ザクセン＝アンハルト州","滞在許可","永住許可","帰化","ドイツ生活"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-12-09"
 updated_at: "2026-12-09"
-last_verified: "2026-12-09"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/news/afd-first-state-premier-saxony-anhalt-2026/"
 official_url: "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
 image: "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026.webp"

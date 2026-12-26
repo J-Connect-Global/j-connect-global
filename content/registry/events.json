@@ -2601,7 +2601,7 @@
     "source_type": "manual",
     "published_at": "2026-09-18",
     "updated_at": "2026-09-18",
-    "last_verified": "2026-09-17",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/cologne-antwerp-direct-ice-2026/",
     "official_url": "https://www.b-europe.com/EN/Trains/ICE",
     "image": "/assets/img/events/cologne-antwerp-direct-ice-2026.webp",
@@ -2619,9 +2619,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-09-17",
-      "next_review_due": "2026-10-18"
+      "reviewed_by": "J-Connect編集部（ベルギー国鉄のICE路線案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -2668,7 +2668,7 @@
     "source_type": "manual",
     "published_at": "2026-09-18",
     "updated_at": "2026-09-18",
-    "last_verified": "2026-09-17",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/germany-warning-day-2026-results/",
     "official_url": "https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-10-bundesweiter-warntag.html",
     "image": "/assets/img/events/germany-warning-day-2026-results.webp",
@@ -2686,9 +2686,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-09-17",
-      "next_review_due": "2026-10-18"
+      "reviewed_by": "J-Connect編集部（連邦市民保護・災害救援庁の次回日程）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -3219,7 +3219,7 @@
     "source_type": "manual",
     "published_at": "2026-10-21",
     "updated_at": "2026-12-02",
-    "last_verified": "2026-10-21",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/europe-protests-mofa-october-2026/",
     "official_url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C052.html",
     "url": "/germany/ja/events/news/europe-protests-mofa-october-2026/",
@@ -3232,9 +3232,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-21",
-      "next_review_due": "2026-10-30"
+      "reviewed_by": "J-Connect編集部（外務省の10月21日付広域情報）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "image": "/assets/img/events/europe-protests-mofa-october-2026.webp",
     "image_alt": "ヨーロッパの都市広場でプラカードを持つ人々の集会のイメージ",
@@ -5470,15 +5470,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-03",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect編集部（連邦参議院の決議688/26（PDF））",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "title": "ドイツの砂糖入り飲料税、連邦議会が可決｜2028年1月から1リットル25〜35セントの予定",
     "category": "暮らし・買い物",
     "summary": "連邦議会は2026年11月27日、砂糖を加えた飲料への課税を可決しました。開始予定は2028年1月1日。100mlあたりの糖類が5g、7g、9gに達するごとに税額が変わります。対象商品と家計への影響を紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-12-03",
+    "last_verified": "2026-12-26",
     "tags": [
       "砂糖入り飲料税",
       "砂糖税",
@@ -8701,7 +8701,7 @@
     "status": "published",
     "published_at": "2026-11-07",
     "updated_at": "2026-11-22",
-    "last_verified": "2026-11-21",
+    "last_verified": "2026-12-26",
     "next_review": "2026-11-09",
     "tags": [
       "放送負担金",
@@ -8747,9 +8747,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-12-14"
+      "reviewed_by": "J-Connect編集部（放送負担金事務局の回答フォーム一覧）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "content_type": "news",
     "city": "ドイツ全土",
@@ -8775,7 +8775,7 @@
     "status": "published",
     "published_at": "2026-11-07",
     "updated_at": "2026-11-22",
-    "last_verified": "2026-11-07",
+    "last_verified": "2026-12-26",
     "next_review": "2026-11-29",
     "tags": [
       "Euro 7",
@@ -8813,9 +8813,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-07",
-      "next_review_due": "2026-11-29"
+      "reviewed_by": "J-Connect編集部（EU規則2024/1257の適用日）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "content_type": "news",
     "city": "ドイツ全土",
@@ -10804,7 +10804,7 @@
     "source_type": "manual",
     "published_at": "2026-12-09",
     "updated_at": "2026-12-09",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/afd-first-state-premier-saxony-anhalt-2026/",
     "official_url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
     "image": "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026.webp",
@@ -10821,9 +10821,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (state parliament and current federal legal sources checked 2026-12-09; political proposals attributed to reporting; no individual legal advice)",
-      "last_reviewed_at": "2026-12-09",
-      "next_review_due": "2026-12-16"
+      "reviewed_by": "J-Connect編集部（州議会の選出・宣誓記録）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -10880,7 +10880,7 @@
     "source_type": "manual",
     "published_at": "2026-12-16",
     "updated_at": "2026-12-16",
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/germany-digital-driving-licence-december-2026/",
     "official_url": "https://www.bmv.de/SharedDocs/DE/Artikel/K/digitaler-fuehrerschein.html",
     "image": "/assets/img/living/drivers-license-japan-germany.webp",
@@ -10897,9 +10897,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect editorial (official sources checked 2026-12-16; dated news explainer)",
-      "last_reviewed_at": "2026-12-16",
-      "next_review_due": "2026-12-17"
+      "reviewed_by": "J-Connect編集部（連邦交通省のデジタル免許証案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {

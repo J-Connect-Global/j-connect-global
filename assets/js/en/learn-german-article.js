@@ -10,6 +10,11 @@
     }
     return variantCatalogueRequest;
   }
+  function createStyled(tag, className) {
+    const node = document.createElement(tag);
+    node.className = className;
+    return node;
+  }
   function mount(article) {
     if (!article) return;
 
@@ -21,8 +26,7 @@
     try { speed = Number(localStorage.getItem(speedKey) || 1); } catch {}
     speed = audio.setRate(speed);
     function playbackSpeedControl() {
-      const label = document.createElement('label');
-      label.className = 'learn-playback-speed';
+      const label = createStyled('label', 'learn-playback-speed');
       const text = document.createElement('span');
       text.textContent = "Playback speed";
       const input = document.createElement('input');
@@ -54,12 +58,10 @@
     const isLearningPage = /^\/germany\/(?:ja|en)\/learn-german\//.test(window.location.pathname);
     const hasConversation = hasPlayablePhrase('[data-learn-dialogue] [data-learn-de]');
     if (speechAvailable && (hasConversation || (isLearningPage && hasPlayablePhrase('[data-learn-de]')))) {
-      const controls = document.createElement('div');
-      controls.className = 'learn-playback-settings';
+      const controls = createStyled('div', 'learn-playback-settings');
       controls.append(playbackSpeedControl());
       if (article.querySelector('[data-learn-spoken]')) {
-        const note = document.createElement('span');
-        note.className = 'learn-playback-note';
+        const note = createStyled('span', 'learn-playback-note');
         note.textContent = "The recording uses sample names and dates. Open the template to see which details you can change.";
         controls.append(note);
       }
@@ -74,8 +76,7 @@
       eye: '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>'
     };
     const icon = key => `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${icons[key]}</svg>`;
-    const status = document.createElement('div');
-    status.className = 'learn-action-status';
+    const status = createStyled('div', 'learn-action-status');
     status.setAttribute('role', 'status');
     status.setAttribute('aria-live', 'polite');
     document.body.append(status);
@@ -263,15 +264,13 @@
         if (speechAvailable) element.after(speechButton(`Listen to “${text}”`, 'speech', [text], true));
         return;
       }
-      const actions = document.createElement('div');
-      actions.className = 'learn-inline-actions';
+      const actions = createStyled('div', 'learn-inline-actions');
       const speechEntry = dialogueSpeechEntry(element);
       if (speechAvailable) actions.append(speechButton("Listen in German", 'speech', [speechEntry], true));
       actions.append(copyButton(text));
       const container = element.closest('.learn-dialogue-bubble') || element.parentElement;
       if (speechAvailable && element.dataset.learnSpoken) {
-        const example = document.createElement('details');
-        example.className = 'learn-spoken-example';
+        const example = createStyled('details', 'learn-spoken-example');
         const summary = document.createElement('summary');
         summary.lang = document.documentElement.lang;
         const template = element.dataset.learnTemplate;
@@ -316,23 +315,17 @@
       let selectedVariant = 0;
       let variantRequestVersion = 0;
       function createTurn(entry) {
-        const turn = document.createElement('li');
-        turn.className = `learn-dialogue-turn${entry.own ? ' is-own' : ''}`;
-        const message = document.createElement('div');
-        message.className = 'learn-dialogue-message';
-        const role = document.createElement('span');
-        role.className = 'learn-dialogue-role';
+        const turn = createStyled('li', `learn-dialogue-turn${entry.own ? ' is-own' : ''}`);
+        const message = createStyled('div', 'learn-dialogue-message');
+        const role = createStyled('span', 'learn-dialogue-role');
         role.textContent = entry.role;
-        const bubble = document.createElement('div');
-        bubble.className = 'learn-dialogue-bubble';
-        const german = document.createElement('p');
-        german.className = 'learn-dialogue-german';
+        const bubble = createStyled('div', 'learn-dialogue-bubble');
+        const german = createStyled('p', 'learn-dialogue-german');
         german.lang = 'de';
         german.dataset.learnDe = '';
         german.dataset.learnVoice = entry.voice;
         german.textContent = entry.de;
-        const japanese = document.createElement('p');
-        japanese.className = 'learn-dialogue-japanese';
+        const japanese = createStyled('p', 'learn-dialogue-japanese');
         japanese.dataset.learnTranslation = '';
         japanese.textContent = entry.ja;
         bubble.append(german, japanese);
@@ -388,8 +381,7 @@
       const preceding = template.previousElementSibling;
       const subject = preceding?.textContent?.match(/^(?:件名|Betreff|Subject)[：:]\s*(.+)$/u)?.[1];
       const text = `${subject ? `Betreff: ${subject}\n\n` : ''}${lines.join('\n')}`;
-      const actions = document.createElement('div');
-      actions.className = 'learn-inline-actions';
+      const actions = createStyled('div', 'learn-inline-actions');
       actions.append(copyButton(text, "Copy email text", false));
       template.append(actions);
     });

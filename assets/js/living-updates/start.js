@@ -1,4 +1,4 @@
-import {articlePath, valid, storeFor, changes, nextSeason, councilStamp, normalizeBaseline, feeDifferences} from './state.js';
+import {suggestQuestions, articlePath, valid, storeFor, changes, nextSeason, councilStamp, normalizeBaseline, feeDifferences, withSections, changedSections} from './state.js';
 
 const route = articlePath(location.pathname.replace(/index\.html$/,''));
 const en = document.documentElement.lang === 'en';
@@ -36,8 +36,8 @@ const topics={
   'cologne-winter':['ケルンの冬','Cologne in winter','events/cologne-christmas-markets-2026-guide/'],
   'nrw-winter':['NRW発・子連れ7会場','Seven family outings from NRW','events/nrw-christmas-market-day-trips-2026/'],
   registration:['転入届','Residence registration','living/anmeldung-guide/'],
-  duesseldorf:['デュッセルドルフの市政','Düsseldorf council','events/#local-fees'],
-  'local-trends':['地域の料金推移','Local fee trends','events/#local-fees']
+  duesseldorf:['デュッセルドルフの市政','Düsseldorf council','events/'],
+  'local-trends':['地域の料金推移','Local fee trends','events/']
 };
 // Pin each render/action to one account. A sign-in may finish without navigation.
 function currentStorage(){
@@ -47,6 +47,19 @@ function currentStorage(){
 let catalogPromise;
 const catalog = ()=> catalogPromise ||= fetch('/assets/data/living-updates/'+lang+'.json',{cache:'no-cache'})
   .then(r=>{if(!r.ok)throw Error();return r.json();}).catch(()=>{catalogPromise=null;return null;});
+// One optional, language-wide resource. Never put a followed path, visit or
+// user identifier in a request. Unchanged guides need no additional download.
+let sectionsPromise;
+async function loadSections(key,snapshot){
+  if(!snapshot?.sectionRef)return snapshot;
+  const path=topics[key]?.[2]||key;
+  sectionsPromise ||= fetch('/assets/data/living-updates/'+lang+'-sections.json',{
+    cache:'no-cache',credentials:'omit',referrerPolicy:'no-referrer',
+    signal:globalThis.AbortSignal?.timeout?.(3000)
+  }).then(r=>r.ok?r.json():null).catch(()=>null);
+  const index=await sectionsPromise;
+  return withSections(snapshot,index?.[path]);
+}
 async function stamp(key, index){
   if (key==='duesseldorf'||key==='local-trends'){
     await import('./news.js');
@@ -63,7 +76,7 @@ function followHandler(note,view){
     const storage=view||currentStorage();
     const state=storage.load();
     if(!state[key]?.[lang]||visit){
-      const snapshot=await stamp(key,await catalog());
+      const snapshot=await loadSections(key,await stamp(key,await catalog()));
       if(!snapshot){note.textContent=retry;return;}
       const latest=storage.load();
       const baseline=latest[key]?.[lang]||snapshot;
@@ -81,6 +94,12 @@ async function myUpdates(){
   const suggestions=el('div',undefined,'jcu-row'), results=el('div');
   root.prepend(help);root.append(results,suggestions);
   const names=[t('日付','Dates'),t('時刻','Times'),t('金額','Prices'),t('予約・販売','Bookings'),t('本文・見出し','Text or title')];
+  const refresh=button(t('変更を再確認','Check for updates'),()=>{
+    catalogPromise=null;
+    sectionsPromise=null;
+    render();
+  });
+  root.insertBefore(refresh,results);
   let serial=0, owner;
   async function render(){
     const n=++serial;
@@ -140,6 +159,22 @@ async function myUpdates(){
         const label=!old?t('この言語で比較を開始できます','Start comparing this language'):diff.length?
           t('変更箇所　','Changed · ')+diff.map(i=>names[i]).join(' / '):newer?t('翌年版が公開されました','Next season’s guide is available'):t('比較開始時から変更なし','Unchanged since your last baseline');
         if(!scheduleChange||diff.length||newer)row.append(el('p',label));
+        if(diff.length && old?.sections && current.sectionRef){
+          const links=el('div');row.append(links);
+          // Show the article-level notice immediately, even offline or if
+          // the optional section list is still downloading.
+          loadSections(key,current).then(latest=>{
+            if(n!==serial || storage.owner!==currentStorage().owner)return;
+            const sections=changedSections(old,latest);
+            if(!sections.length)return;
+            links.append(el('strong',t('変更のあった節を読む','Read updated sections')));
+            for(const [id,title] of sections){
+              const entry=el('div');
+              entry.append(link(title,base+path+'#'+encodeURIComponent(id)));
+              links.append(entry);
+            }
+          });
+        }
         if(diff.includes(2)&&(key==='duesseldorf'||key==='local-trends')){
           for(const line of feeDifferences(old,current,window.JCNews.topics,en))row.append(el('p',line));
         }
@@ -154,11 +189,22 @@ async function myUpdates(){
     }
     if(n!==serial)return;
     list.prepend(...urgent,...revised);
+    if(updated){
+      const alert=el('p',urgent.length?
+        t('予定に影響する変更が'+urgent.length+'件あります。日時を再確認してください。',urgent.length+' saved visit(s) affected. Check the dates and times.'):
+        t('フォロー中の更新が'+updated+'件あります。',updated+' followed update(s).'),'jcu-status');
+      alert.setAttribute('role','status');
+      list.prepend(alert);
+    }
     results.replaceChildren(list);
     suggestions.replaceChildren(choices);
     if(choices.childElementCount)suggestions.prepend(el('strong',t('テーマ・ブックマークから選ぶ','Choose a topic or bookmark')));
     root.parentElement.querySelector('summary').textContent=t('続報・保存記事の変更','Followed updates')+' · '+updated+t('件の変更',' changed');
-    function save(k,value){
+    async function save(k,value){
+      if(value?.sectionRef){
+        value=await loadSections(k,value);
+        if(n!==serial)return;
+      }
       const data=storage.load();
       if(value)data[k]={...data[k],[lang]:value};else delete data[k];
       if(!storage.save(data)){note.textContent=failed;return;}
@@ -168,11 +214,13 @@ async function myUpdates(){
   }
   window.addEventListener('jcr-personal-changed',render);
   window.addEventListener('storage',e=>{if(!e.key||e.key==='jcr:owner'||e.key.endsWith('reader-updates-v1'))render();});
-  window.addEventListener('pageshow',e=>{if(e.persisted)render();});
+  window.addEventListener('pageshow',e=>{if(e.persisted)refresh.click();});
   await render();
 }
 async function init(){
   if(!main||document.querySelector('[data-jcu-ready]'))return;
+  // The regional council panel is no longer shown above public news content.
+  if(route==='events/'||route.startsWith('events/news/'))return;
   const style=el('link');style.rel='stylesheet';style.href='/assets/js/living-updates/style.css';style.dataset.jcuReady='';document.head.append(style);
   const body=main.querySelector('.article-body');
   const api={t,el,link,button,panel,status,base,main,en,route};
@@ -183,16 +231,6 @@ async function init(){
     const [explore]=await Promise.all([import('./explore.js'),import('./plan.js')]);
     return route==='community/'?explore.reports(api):explore.draft(api);
   }
-  if(route==='events/'||route.startsWith('events/news/')){
-    const anchor=body||main.querySelector('#news .jc-opening');
-    if(!anchor)return;
-    const root=panel(anchor,t('地域の続報 ｜ デュッセルドルフ市の料金と決定の経緯','Local follow-up · Düsseldorf fees and decisions'),'local-fees',!!body);
-    const card=el('div');root.append(card);
-    const note=status(root);
-    await import('./news.js');
-    window.JCNews.mount(card,{en,onFollow:followHandler(note)});
-    return;
-  }
   if(!body)return;
   if(/\/(?:elterngeld-guide-germany|birth-procedures-germany)\/$/.test(route))return (await import('./explore.js')).forms(api,body);
   const move=route==='living/anmeldung-guide/';
@@ -202,7 +240,27 @@ async function init(){
     const card=el('div');root.append(card);
     const note=status(root);
     await import('./plan.js');
-    window.JCPlan.mount(card,{en,mode:move?'move':'trip',onFollow:followHandler(note)});
+    const questions=[...body.querySelectorAll('h2[id],h3[id]')].filter(h=>/[？?]$/.test(h.textContent.trim()));
+    const next=el('div',undefined,'jcu-row');
+    root.append(next);
+    function onContext({day,family,stroller,late}){
+      next.replaceChildren();
+      if(!day||!questions.length)return;
+      const terms=[
+        family||stroller?'子ども 赤ちゃん 連れ ベビーカー babies children stroller family':'',
+        day.startsWith('2027-01')?'年始 何日 January':'',
+        /^2026-12-2[45]$/.test(day)?'12月24 25日 営業 Christmas December 24 25':'',
+        late?'夜 閉場 日帰り evening closing day trip':'',
+        '入場料 現金 cash admission'
+      ];
+      const indices=suggestQuestions(questions.map(h=>h.textContent),terms.join(' '));
+      if(indices.length)next.append(el('strong',t('この条件でよくある質問','Questions for this visit')));
+      for(const i of indices){
+        const h=questions[i];
+        next.append(link(h.textContent.trim(),'#'+encodeURIComponent(h.id)));
+      }
+    }
+    window.JCPlan.mount(card,{en,mode:move?'move':'trip',onFollow:followHandler(note),onContext});
     if(trip)root.append(link(t('ベビーカーでの入口情報・現地報告','Stroller access and local reports'),base+'community/#access-reports'));
   }
   if(!move && /^events\//.test(route)){

@@ -208,6 +208,7 @@ image_credit: "Düsseldorf Tourismus"
 :::market-venue-gallery
 ![ケーボーゲンマーケットで灯りに包まれた二階建てのグリュートゥルムヒェン](/assets/images/events/duesseldorf-koebogen-real-20261206.webp "⑤ ケーボーゲンマーケットのグリュートゥルムヒェン（GlühTürmchen）。灯りをまとった二階建ての屋台（撮影年不明）。")
 ![ケーボーゲンの市場の木造屋台「Düsseltreff」。トナカイの飾りの下で来場者が休憩している（2024年撮影）](/assets/images/events/duesseldorf-venue-5-koebogen-duesseltreff-2024.webp "ケーボーゲンの市場の木造屋台「Düsseltreff」。トナカイの飾りの下で来場者が休憩している（2024年撮影）")
+![ケーボーゲンの市場で、色とりどりのアルパカウール製品を並べた屋台（2026年撮影）](/assets/images/events/duesseldorf-venue-5-koebogen-alpaca-stall-2026.webp "ケーボーゲンの市場で、色とりどりのアルパカウール製品を並べた屋台（2026年撮影）")
 :::
 
 **子ども連れ・贈り物・街の建築｜滞在目安：45〜75分**
@@ -224,6 +225,7 @@ image_credit: "Düsseldorf Tourismus"
 ![シャドー通りに並ぶ青いクリスマス屋台と歩行空間、回転木馬、周囲の建物](/assets/images/events/duesseldorf-schadow-wide-real-20261206.webp "⑥ シャドー通りのマーケット。青い屋台が続く通りと回転木馬、周囲の建物（撮影年不明）。")
 ![シャドー通りのクリスマスマーケットでぬいぐるみを並べた屋台（2026年撮影）](/assets/images/events/duesseldorf-venue-6-toy-stall-on-schadowstrasse-20261222.webp "シャドー通りのクリスマスマーケットでぬいぐるみを並べた屋台（2026年撮影）")
 ![シャドー通りのマーケットで人形劇を待つ観客とカスペルの舞台（2022年撮影）](/assets/images/events/duesseldorf-venue-6-schadow-puppet-theatre-20261223.webp "シャドー通りのマーケットで人形劇を待つ観客とカスペルの舞台（2022年撮影）")
+![シャドー通りを歩く来場者の奥に、グリル屋台「Weihnachtsgrill」の看板が見える（2025年撮影）](/assets/images/events/duesseldorf-venue-6-schadow-weihnachtsgrill-2025.webp "シャドー通りを歩く来場者の奥に、グリル屋台「Weihnachtsgrill」の看板が見える（2025年撮影）")
 :::
 
 **ショッピング・お土産・短時間の散策｜滞在目安：30〜45分**
@@ -236,7 +238,10 @@ image_credit: "Düsseldorf Tourismus"
 
 ### ⑦ ウィンター・ヴィレッジ（The Winter Village）：ケーニヒスアレーの光と食をゆっくり [Google マップ](https://www.google.com/maps/search/?api=1&query=51.22528,6.77929)
 
+:::market-venue-gallery
 ![ウィンター・ヴィレッジの看板とイルミネーションを撮影する来場者](/assets/images/events/duesseldorf-winter-village-visitors.webp "⑦ ウィンター・ヴィレッジの入口で、来場者が看板や会場の灯りを撮影しています（撮影年未確認）。")
+![ウィンター・ヴィレッジのケーニヒスアレーで、ペルー風の肉詰めポテトを売る屋台と来場者（2025年撮影）](/assets/images/events/duesseldorf-venue-7-winter-village-peruvian-food-stall-2025.webp "ウィンター・ヴィレッジのケーニヒスアレーで、ペルー風の肉詰めポテトを売る屋台と来場者（2025年撮影）")
+:::
 
 **デート・友人・食事｜滞在目安：45〜75分**
 

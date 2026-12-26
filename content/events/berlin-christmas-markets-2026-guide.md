@@ -128,6 +128,10 @@ image_credit: "Leonhard Lenz"
 ![コンツェルトハウスの階段脇から眺めるジャンダルメンマルクト。白いテントの奥に夜の広場が広がります（2025年撮影）](/assets/images/events/berlin-venue-1-gendarmenmarkt-tents-and-concert-hall-20261223.webp "コンツェルトハウスの階段脇から眺めるジャンダルメンマルクト。白いテントの奥に夜の広場が広がります（2025年撮影）")
 ![夕暮れのジャンダルメンマルクトで光るツリーと白いテント。屋台を巡る来場者（2014年撮影）](/assets/images/events/berlin-venue-1-gendarmenmarkt-blue-hour-20261223.webp "夕暮れのジャンダルメンマルクトで光るツリーと白いテント。屋台を巡る来場者（2014年撮影）")
 ![ジャンダルメンマルクトの入り口。ツリーとヴァイナハツツァウバーの光る看板（2016年撮影）](/assets/images/events/berlin-venue-1-gendarmenmarkt-entrance-sign-20261223.webp "ジャンダルメンマルクトの入り口。ツリーとヴァイナハツツァウバーの光る看板（2016年撮影）")
+![ジャンダルメンマルクト。入口の電飾アーチの下を行き交う来場者（2006年撮影）](/assets/images/events/berlin-venue-1-gendarmenmarkt-historic-market-arch-2006.webp "ジャンダルメンマルクト。入口の電飾アーチの下を行き交う来場者（2006年撮影）")
+![ジャンダルメンマルクトの会場に飾られた大きなツリーと、下から灯りを眺める来場者（2012年撮影）](/assets/images/events/berlin-venue-1-gendarmenmarkt-illuminated-tree-2012.webp "ジャンダルメンマルクトの会場に飾られた大きなツリーと、下から灯りを眺める来場者（2012年撮影）")
+![ジャンダルメンマルクトの木造屋台で、温かい料理を注文する来場者（2014年撮影）](/assets/images/events/berlin-venue-1-gendarmenmarkt-hot-food-stall-2014.webp "ジャンダルメンマルクトの木造屋台で、温かい料理を注文する来場者（2014年撮影）")
+![ジャンダルメンマルクト。緑のガーランドを飾った飲食テントのテーブル席（2016年撮影）](/assets/images/events/berlin-venue-1-gendarmenmarkt-dining-tent-2016.webp "ジャンダルメンマルクト。緑のガーランドを飾った飲食テントのテーブル席（2016年撮影）")
 :::
 
 コンサートホールを背景に白い屋根が連なる「ヴァイナハツツァウバー」は、建築の眺めと手仕事を一緒に楽しめる市場です。暖房付きの工芸テントでは、ガラス、金属、木工、陶器、アクセサリーなどを見比べられます。職人の実演を眺めてから作品を選ぶ時間が、この会場の魅力です。[主催者の工芸案内](https://www.weihnachtsmarkt-berlin.de/kunsthandwerk/)

@@ -6,6 +6,37 @@ export function changes(a,b){
   const changed = [0,1,2,3].filter(i=>a.parts?.[i]!==b.parts?.[i]);
   return changed.length ? changed : [4];
 }
+const fingerprint = value => typeof value==='string' && /^[a-f0-9]{20}$/.test(value);
+function validSections(rows) {
+  if (!Array.isArray(rows) || !rows.length || rows.length>100) return false;
+  const ids=new Set(), titles=new Set();
+  for (const row of rows) {
+    if (!Array.isArray(row) || row.length!==3) return false;
+    const [id,title,hash]=row;
+    if (typeof id!=='string' || !/^[\p{L}\p{M}\p{N}_-]{1,160}$/u.test(id) ||
+        typeof title!=='string' || !title.trim() || title.length>256 || !fingerprint(hash) ||
+        ids.has(id) || titles.has(title)) return false;
+    ids.add(id);titles.add(title);
+  }
+  return true;
+}
+export function withSections(stamp,entry) {
+  // The two static resources can arrive from different deployments.
+  if (!fingerprint(stamp?.sectionRef) || !Array.isArray(entry) ||
+      entry[0]!==stamp.sectionRef || !validSections(entry[1])) return stamp;
+  return {...stamp,sections:entry[1]};
+}
+export function changedSections(before,after) {
+  if (!fingerprint(before?.hash) || !fingerprint(after?.hash) || before.hash===after.hash ||
+      !validSections(before.sections) || !validSections(after.sections)) return [];
+  // Match by anchor AND heading. An English heading can change while its
+  // Japanese anchor stays the same, and generated ordinal IDs can be reused.
+  const old = new Map(before.sections.map(row=>[row[0],row]));
+  return after.sections.filter(([id,title,hash])=>{
+    const prior=old.get(id);
+    return prior && prior[1]===title && prior[2]!==hash;
+  }).slice(0,3);
+}
 export function nextSeason(key, catalog) {
   if (!/christmas|striezelmarkt|carnival|festival|winter|japan-day/.test(key)) return '';
   const match=key.match(/\b(20\d\d)(?:-(20\d\d|\d\d))?\b/);
@@ -115,13 +146,13 @@ export function reportDay(site,date,today,trip) {
   if(!Number.isFinite(time)||new Date(time).toISOString().slice(0,10)!==date ||
       date>today || Date.parse(today)-time>90*86400000) return false;
   const key=site==='heumarkt' ? 'heu' : site;
-  return !trip || trip(date,'cologne').some(row=>row.key===key && row.status==='match');
+  return !trip || trip(date,site==='dus'?'family':'cologne').some(row=>row.key===key && row.status==='match');
 }
 export function countReports(items, visible, today, trip) {
   const counts = new Map(), seen = new Set();
   for (const row of items) {
     if(!row || !visible(row,false)) continue;
-    const match = String(row.body||'').match(/(?:^|\n)\[JC-ACCESS (port|dom|heumarkt) (\d{4}-\d\d-\d\d) (yes|no)\](?:\r?\n|$)/);
+    const match = String(row.body||'').match(/(?:^|\n)\[JC-ACCESS (port|dom|heumarkt|dus) (\d{4}-\d\d-\d\d) (yes|no)\](?:\r?\n|$)/);
     if(!match || !row.id || seen.has(row.id)) continue;
     const [,site,date,answer] = match;
     if(!reportDay(site,date,today,trip)) continue;
@@ -131,4 +162,16 @@ export function countReports(items, visible, today, trip) {
     counts.set(site,total);
   }
   return counts;
+}
+
+// Nearest-neighbour retrieval over the article's own published FAQ. The query
+// is generated from planner choices only. Never send or store a visit profile.
+export function suggestQuestions(headings,context) {
+  const tokens=text=>new Set((text.normalize('NFKC').toLowerCase().match(/[a-z0-9]+|[ぁ-ヿ一-龥]+/gu)||[])
+    .flatMap(w=>/^[a-z0-9]/.test(w)?[w]:Array.from(w.slice(1),(_,i)=>w.slice(i,i+2))));
+  const query=tokens(context);
+  const docs=headings.map(tokens);
+  const weight=term=>1+Math.log((1+docs.length)/(1+docs.filter(doc=>doc.has(term)).length));
+  return docs.map((doc,i)=>({i,score:[...doc].reduce((sum,w)=>sum+(query.has(w)?weight(w):0),0)/Math.sqrt(doc.size||1)}))
+    .filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,2).map(x=>x.i);
 }

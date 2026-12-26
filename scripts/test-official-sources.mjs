@@ -157,3 +157,11 @@ test('explicit opening and closure dates must agree even if both days occur on e
   assert.deepEqual(reviewCatalog({ [ja]: 'Closed on 22 December, open on 21 December' }), []);
   assert.deepEqual(reviewCatalog({ [ja]: 'December 21: closed. December 22: open.' })[0].fields, ['exception']);
 });
+
+test('cancelled services and conditional decisions require review',()=>{
+  for(const label of ['fällt aus','verschoben','gesperrt','cancelled','postponed','運休','延期'])
+    assert.ok(compare('Normal',label).fields.includes('exception'),label);
+  for(const label of ['noch nicht beschlossen','subject to approval','審議中'])
+    assert.ok(compare('Normal',label).fields.includes('proposal'),label);
+  assert.ok(compare('10 – 16 Uhr','11 – 16 Uhr').fields.includes('time'));
+});

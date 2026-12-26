@@ -15,14 +15,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 7
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '5d70418439dc9f301aa805948e577f09d3647ca7'
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Confirm the public service returns the approved bilingual HTML
+      - name: Reproduce the local public artifact from the deployed commit
+        run: |
+          npm ci --omit=dev --ignore-scripts
+          node scripts/build-pages-artifact.mjs --site-dir _site --commit-sha '5d70418439dc9f301aa805948e577f09d3647ca7'
+      - name: Confirm the public service returns the built bilingual HTML
         run: |
           node --input-type=module <<'JS'
           import assert from 'node:assert/strict';
           import { createHash } from 'node:crypto';
+          import { readFile } from 'node:fs/promises';
           
           const origin = 'https://j-connect-global.com';
           const expected = "5d70418439dc9f301aa805948e577f09d3647ca7";
@@ -36,14 +45,20 @@ jobs:
           };
           assert.equal(await manifest(), expected, 'Production start SHA differs');
           const differences = [];
+          let transformed = 0;
+          const hash = bytes => createHash('sha1').update('blob ' + bytes.length).update(Buffer.from([0])).update(bytes).digest('hex');
           for (let i = 0; i < files.length; i += 4) {
             const group = await Promise.allSettled(files.slice(i, i + 4).map(async item => {
               const response = await request(item.path);
               assert.equal(response.status, 200, item.path);
               assert.match(response.headers.get('content-type') || '', /text\/html/, item.path);
               const bytes = Buffer.from(await response.arrayBuffer());
-              const sha = createHash('sha1').update('blob ' + bytes.length).update(Buffer.from([0])).update(bytes).digest('hex');
-              return [item.path, item.sha, sha];
+              const local = await readFile('_site' + item.path + 'index.html');
+              const source = await readFile('.' + item.path + 'index.html');
+              assert.equal(hash(source), item.sha, item.path + ' source checkout');
+              const built = hash(local), served = hash(bytes);
+              if (built !== item.sha) transformed++;
+              return [item.path, built, served];
             }));
             for (const record of group) {
               if (record.status === 'rejected') differences.push(String(record.reason));
@@ -51,6 +66,6 @@ jobs:
             }
           }
           assert.equal(await manifest(), expected, 'Production changed during the audit');
-          console.log(JSON.stringify({deployment:expected, pages:files.length, exact:files.length-differences.length, differences}));
+          console.log(JSON.stringify({deployment:expected, pages:files.length, exact:files.length-differences.length, transformed, differences}));
           assert.deepEqual(differences, []);
                     JS

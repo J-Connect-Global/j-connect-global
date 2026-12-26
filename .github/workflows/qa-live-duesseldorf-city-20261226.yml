@@ -1,0 +1,130 @@
+name: Live Düsseldorf city guide and photo galleries
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-duesseldorf-city-20261226.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-duesseldorf-city:
+    if: github.head_ref == 'qa/live-duesseldorf-city-20261226'
+    runs-on: ubuntu-latest
+    timeout-minutes: 11
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned Chromium test dependency
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Verify next photo, keyboard navigation, and focus on the live page
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          
+          const origin = 'https://j-connect-global.com';
+          const marker = 'A Saturday timetable generally applies on 31 December';
+          async function manifest() {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
+              { cache: 'no-store', signal: AbortSignal.timeout(20000) });
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          }
+          
+          let expected;
+          for (let attempt=0;attempt<37;attempt++) {
+            const response = await fetch(origin+'/germany/en/living/duesseldorf-city-guide/?qa='+Date.now(), {cache:'no-store',signal:AbortSignal.timeout(15000)});
+            if (response.ok && (await response.text()).includes(marker)) { expected=await manifest(); break; }
+            await new Promise(resolve=>setTimeout(resolve,9000));
+          }
+          assert(expected, 'Changed Düsseldorf article was not visible.');
+          const browser = await chromium.launch();
+          const results = [];
+          try {
+            for (const lang of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+              const page = await browser.newPage({ viewport: { width, height: 900 } });
+              page.setDefaultTimeout(12000);
+              const errors = [], externalMaps = [];
+              page.on('pageerror', error => errors.push(error.message));
+              page.on('request', request => {
+                const url = new URL(request.url());
+                if (url.hostname === 'maps.google.com' || url.hostname === 'maps.googleapis.com' ||
+                    url.hostname === 'www.google.com' && url.pathname.startsWith('/maps')) externalMaps.push(url.href);
+              });
+              try {
+                const path = '/germany/' + lang + '/living/duesseldorf-city-guide/';
+                const response = await page.goto(origin + path, { waitUntil: 'domcontentloaded', timeout: 30000 });
+                assert.equal(response?.status(), 200);
+                assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                assert.equal(new URL(await page.locator('link[rel="canonical"]').getAttribute('href'),origin).pathname,path);
+                assert((await page.locator('.article-body').textContent()).includes(lang==='ja'?'12月31日は土曜、1月1日は日曜ダイヤが基本':marker));
+                const toc = page.locator('.article-mobile-toc summary');
+                if (await toc.isVisible()) await toc.click();
+                const link = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                const hash = await link.getAttribute('href');
+                await link.click();
+                assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(hash));
+                const groups = page.locator('.article-body .guide-gallery.is-gallery-ready[data-article-gallery="inline"]');
+                await groups.last().waitFor({ state: 'visible' });
+                assert.equal(await groups.count(), 5);
+                for (let group = 0; group < 5; group++) {
+                  const links = groups.nth(group).locator('a.article-inline-image-zoom');
+                  const total = await links.count();
+                  assert(total >= 2);
+                  const first = links.first();
+                  const firstImage = new URL(await first.getAttribute('href'), origin).href;
+                  const secondImage = new URL(await links.nth(1).getAttribute('href'), origin).href;
+                  assert.notEqual(firstImage, secondImage);
+          
+                  await first.click();
+                  const dialog = page.locator('#jc-article-image-dialog[open]');
+                  await dialog.waitFor();
+                  const image = dialog.locator('img');
+                  const counter = dialog.locator('.jc-article-gallery-position');
+                  async function expectPhoto(expectedUrl, position) {
+                    await page.waitForFunction(({ url, position, total }) => {
+                      const dialog = document.querySelector('#jc-article-image-dialog[open]');
+                      const img = dialog?.querySelector('img');
+                      return img && !img.hidden && img.complete && img.naturalWidth > 0 && img.src === url &&
+                        dialog.querySelector('.jc-article-gallery-position')?.textContent === position + ' / ' + total;
+                    }, { url: expectedUrl, position, total });
+                    assert.equal(await image.getAttribute('src'), expectedUrl);
+                    assert.equal(await counter.textContent(), position + ' / ' + total);
+                  }
+                  await expectPhoto(firstImage, 1);
+                  const caption = dialog.locator('.jc-article-gallery-caption');
+                  assert((await caption.textContent())?.trim().length > 0);
+                  await dialog.getByRole('button', { name: lang === 'ja' ? '次の写真' : 'Next photo', exact: true }).click();
+                  await expectPhoto(secondImage, 2);
+                  await page.keyboard.press('ArrowLeft');
+                  await expectPhoto(firstImage, 1);
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({ state: 'hidden' });
+                  assert(await first.evaluate(el => document.activeElement === el), 'Focus did not return to gallery photo');
+                  const result = { lang, width, group: group + 1, total, next: true, keyboard: true, focus: true };
+                  results.push(result);
+                  console.log(JSON.stringify(result));
+                }
+                assert.deepEqual(errors, []);
+                assert.deepEqual(externalMaps, []);
+                assert(await page.evaluate(()=>document.documentElement.scrollWidth) <= width);
+              } finally {
+                await page.close();
+              }
+            }
+          } finally {
+            await browser.close();
+          }
+          assert.equal(await manifest(), expected, 'Production changed during the gallery checks');
+          assert.equal(results.length, 30);
+          console.log(JSON.stringify({deployment: expected, galleryCases: results.length}));
+          JS

@@ -419,6 +419,8 @@ A1では、長い文より短い文を2つに分けるほうが安全です。
 
 独学だけで続かない場合は、VHSなどの講座を使い、J-Connectでは生活場面のフレーズを補う使い方が現実的です。
 
+自己紹介を録音して、[Goethe-Institutのレベル別説明](https://www.goethe.de/en/spr/kur/stu.html)のA1と比べてみましょう。「Ich wohne in Bonn.」と言えたら、今度は相手に「Und wo wohnen Sie?」と質問します。
+
 ## 関連する生活ガイド
 
 * [ドイツ生活最初の30日チェックリスト](/germany/ja/living/germany-first-30-days/)

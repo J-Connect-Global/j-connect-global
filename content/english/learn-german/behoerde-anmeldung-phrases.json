@@ -261,5 +261,8 @@
   "窓口からメールでの提出を案内された場合だけ使う文例です。送信前に提出先と方法を公式案内で確認し、求められていない個人書類を添付しないでください。": "Use this sample only if the office has instructed you to submit by email. Before sending, verify the recipient and method using official instructions, and do not attach personal documents that were not requested.",
   "自治体の案内と予約確認メールを見て、予約時刻・番号・窓口名・自分に必要な書類をメモします。": "Use your municipal instructions and appointment confirmation to note the time, booking number, office and documents you personally need.",
   "原本・コピーの指定や、家族について必要なものを事前に確認します。": "Check beforehand whether originals or copies are required, and which documents your family members need.",
-  "はい、予約番号は[番号]です。住民登録の件です。": "Yes, my appointment number is [number]. I am here to register my address."
+  "はい、予約番号は[番号]です。住民登録の件です。": "Yes, my appointment number is [number]. I am here to register my address.",
+  "予約する前に": "Pick a document in the ",
+  "デュッセルドルフ市の住民登録案内": "Düsseldorf registration guide",
+  "で必要書類を一つ選び、「Brauche ich das im Original?（原本が必要ですか）」と尋ねてみましょう。次は das を書類名に置き換えます。": " and ask “Brauche ich das im Original?” (Do I need the original?). Repeat the question using the document name in place of das."
 }

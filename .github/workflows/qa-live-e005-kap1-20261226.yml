@@ -107,13 +107,15 @@ jobs:
                         assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(hash));
                       }
                       const sessions = page.locator('.article-body table').filter({hasText:'Tales for Tots'});
-                      assert.equal(await sessions.count(),1);
+                      assert.equal(await sessions.count(),1,'The KAP1 readings table must exist');
                       assert.match(await sessions.innerText(),lang==='ja'?/1月16日.*1月23日/s:/16 January.*23 January/s);
                       for(const suffix of ['16012027-geschichtenzeit-in-anderen-sprachen-ab-3-jahren','23012027-tales-for-tots']) {
-                        assert.equal(await page.locator('.article-body a[href$="' + suffix + '"]').count(),1);
+                        const exact = await page.locator('.article-body a').evaluateAll((links,suffix)=>links.filter(a=>new URL(a.href).pathname.replace(/\/$/,'').endsWith(suffix)).length,suffix);
+                        assert.equal(exact,1,'Missing direct city booking link: '+suffix);
                       }
-                      const launch = page.locator('.article-editorial-photo-gallery a[href="/assets/images/events/nrw-family-weekends-kap-01.webp"]').first();
-                      assert.equal(await launch.count(),1);
+                      const launch = page.locator('img[src*="nrw-family-weekends-kap-01"]').first().locator('..').locator('..');
+                      await launch.waitFor({state:'attached',timeout:8000});
+                      assert.equal(await launch.evaluate(el=>el.tagName),'A','The KAP1 photo must have an enlargement link');
                       const source = await launch.getAttribute('href');
                       const popupPending = page.waitForEvent('popup',{timeout:9000}).catch(()=>null);
                       await launch.click({timeout:8000});

@@ -6,7 +6,9 @@
     "validate": "node scripts/validate-all.mjs",
     "validate:all": "node scripts/validate-all.mjs --build --with-browser",
     "validate:production": "node scripts/validate-production-parity.mjs",
-    "test:browser": "playwright test --config=playwright.config.mjs"
+    "test:browser": "playwright test --config=playwright.config.mjs",
+    "ads:admin": "node scripts/advertising-admin.mjs",
+    "ads:preview": "node scripts/build-advertising-preview.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.12.1",

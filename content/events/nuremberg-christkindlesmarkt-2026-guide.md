@@ -229,7 +229,7 @@ image_credit: "© Florian Trykowski"
 
 料理の根拠：[地元ソーセージ](https://www.christkindlesmarkt.de/nurnberger-bratwurste-tradition-seit-uber-700-jahren-1.4814421)、[レープクーヘン](https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/nurnberger-lebkuchen-viel-kostliches-auf-einer-oblate-1.2233589)、[ワインとノンアルコールの案内](https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/warmender-gluhwein-schon-verpackt-1.2233706)、[フォイヤーツァンゲンボウレの作り方](https://www.nuernberger-feuerzangenbowle.de/bowle.html)、[2026年の屋台配置図](https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf)。
 
-:::article-card christmas-market-food-guide
+[屋台の料理・菓子・温かい飲み物の選び方](/germany/ja/events/columns/christmas-market-food-guide/)
 
 ### 屋台での注文・支払い
 
@@ -244,8 +244,6 @@ image_credit: "© Florian Trykowski"
 | Einen Kinderpunsch, bitte. | キンダープンシュを1杯ください。 |
 | Kann ich mit Karte zahlen? | カードで払えますか？ |
 | Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ |
-
-:::article-card christmas-market-phrases
 
 ### 予算・カップのデポジット・専用コイン
 

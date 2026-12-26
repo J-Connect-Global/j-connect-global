@@ -9,37 +9,37 @@ related_articles: ["christmas-eve-in-germany", "german-christmas-dinner", "germa
 city: "ドイツ各地"
 location: ""
 event_date: "アドベント・クリスマスの季節"
-next_review: "2026-12-18"
+next_review: "2027-11-15"
 tags: ["ドイツと日本", "クリスマス", "祝日", "食文化"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
-last_verified: "2026-11-29"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/columns/german-japanese-christmas-traditions/"
 official_url: "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
 image: "/assets/img/events/german-japanese-christmas-traditions.webp"
 image_alt: "いちごと火を灯したろうそくを飾った日本のクリスマスケーキ"
 image_caption: "2011年12月24日に撮影された日本のクリスマスケーキ。"
 official_sources:
-  - title: "NRW州の日曜・祝日法（第2条）（2026年11月29日確認）"
+  - title: "NRW州の日曜・祝日法（第2条）（2026年12月26日確認）"
     url: "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
-  - title: "店舗営業時間法（第4条）（2026年11月29日確認）"
+  - title: "店舗営業時間法（第4条）（2026年12月26日確認）"
     url: "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/"
-  - title: "内閣府「国民の祝日」（2026年11月29日確認）"
+  - title: "内閣府「国民の祝日」（2026年12月26日確認）"
     url: "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
-  - title: "deutschland.deのクリスマスの習慣（2026年11月29日確認）"
+  - title: "deutschland.deのクリスマスの習慣（2026年12月26日確認）"
     url: "https://www.deutschland.de/en/topic/life/how-germany-celebrates-christmas"
-  - title: "ドイツの家庭料理3例（2026年11月29日確認）"
+  - title: "ドイツの家庭料理3例（2026年12月26日確認）"
     url: "https://www.deutschland.de/de/topic/leben/weihnachtsessen-aus-deutschland-drei-traditionsgerichte"
-  - title: "日本政府観光局による日本のクリスマス紹介（ドイツ語）（2026年11月29日確認）"
+  - title: "日本政府観光局による日本のクリスマス紹介（ドイツ語）（2026年12月26日確認）"
     url: "https://www.japan.travel/en/de/story/weihnachten-in-japan/"
-  - title: "不二家の沿革（2026年11月29日確認）"
+  - title: "不二家の沿革（2026年12月26日確認）"
     url: "https://www.fujiya-peko.co.jp/company/about/history/"
-  - title: "日本KFCの沿革（PDF）（2026年11月29日確認）"
+  - title: "日本KFCの沿革（PDF）（2026年12月26日確認）"
     url: "https://japan.kfc.co.jp/cmr/KFCreport2025_ALL.pdf"
-  - title: "日本KFCの2026年商品・価格の発表（2026年11月29日確認）"
+  - title: "日本KFCの2026年商品・価格の発表（2026年12月26日確認）"
     url: "https://prtimes.jp/main/html/rd/p/000000500.000032088.html"
 ---
 
@@ -58,9 +58,11 @@ official_sources:
 
 昼間に買い物するなら23日（水）までに主な食材をそろえ、24日は予約したパンやケーキの受け取りに絞ると動きやすくなります。駅・空港などには例外があります。近所の店や薬局を調べるときは[NRWのクリスマスの営業日と当番薬局](/germany/ja/living/nrw-christmas-opening-hours-2026/)へ。
 
+2027年は12月24日が金曜、25日が土曜、26日が日曜です。現行のNRW州法では、24日の一般小売店は原則14時まで、25日と26日は祝日で原則休業です。普段のスーパーなら27日（月）の営業時間を確認してください。家族を迎えるなら、必要な買い物と食事の招待を別々に予定表に入れておくと、どちらの用事で外出するか分かりやすくなります。
+
 ## 日本の「チキンとケーキ」はドイツでどう説明する？
 
-ドイツの知人に「日本ではなぜクリスマスにチキンを食べるの？」と聞かれたら、一つのきっかけを具体的に話せます。日本KFCが初めてクリスマスキャンペーンを行ったのは1974年。半世紀後の2026年にも、日本国内の店頭・ネットでパーティバーレルを予約できます。「オリジナル」はチキン8ピース、グラタン、チョコレートムースケーキ付きで税込5,990円、12月13日までの予約で5,490円。これは一社の季節商品の例です。
+ドイツの知人に「日本ではなぜクリスマスにチキンを食べるの？」と聞かれたら、一つのきっかけを具体的に話せます。日本KFCが初めてクリスマスキャンペーンを行ったのは1974年。半世紀後の2026年にも、日本国内の店頭・ネットでパーティバーレルを予約を受け付けました。「オリジナル」はチキン8ピース、グラタン、チョコレートムースケーキ付きで税込5,990円、12月13日までの予約で5,490円。これは一社の季節商品の例です。
 
 ケーキの歴史はさらに長く、不二家は横浜の元町で創業した1910年の12月にクリスマスケーキを発売し、ショートケーキの発売を1922年と記録しています。今の日本でおなじみのいちごと白いクリームのケーキと、創業当時の品を混同しないのが話のポイントです。
 

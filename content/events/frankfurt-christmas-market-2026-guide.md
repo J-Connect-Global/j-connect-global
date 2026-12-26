@@ -247,7 +247,7 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 
 予算は計画用の編集部目安で、確認済みの屋台価格表ではありません。返却するカップの保証金も、一時的に支払える現金を別に用意すると安心です。
 
-:::article-card christmas-market-food-guide
+[屋台の料理・菓子・温かい飲み物の選び方](/germany/ja/events/columns/christmas-market-food-guide/)
 
 ### 屋台での注文・支払い
 
@@ -260,8 +260,6 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 | Einen Kinderpunsch, bitte. | キンダープンシュを1杯ください。 |
 | Kann ich mit Karte zahlen? | カードで払えますか？ |
 | Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ |
-
-:::article-card christmas-market-phrases
 
 ### 1人分の予算
 

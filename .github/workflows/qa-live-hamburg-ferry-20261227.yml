@@ -1,0 +1,89 @@
+name: Hamburg ferry production verification
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-hamburg-ferry-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  verify-production:
+    if: github.head_ref == 'qa/live-hamburg-ferry-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - name: Verify the published ferry update
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          
+          const origin = 'https://j-connect-global.com';
+          const expected = "870a1cd84919b884b90c7385b9d44256cd2e85ad";
+          const pdf = 'https://www.hvv.de/resource/blob/146504/caf0847d0f44b3af4e62bdd93e399242/hvv_linienfahrplan_F62.pdf';
+          const heading = '6-ランドゥングスブリュッケン-62番のフェリー乗り場';
+          const oldAnchors = ['6-ランドゥングスブリュッケン-3番桟橋から62番のフェリーへ', '船着場から港の働きを見る'];
+          async function manifest() {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(), { cache: 'no-store' });
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          }
+          let sha;
+          for (let attempt = 0; attempt < 110; attempt++) {
+            sha = await manifest();
+            if (sha === expected) break;
+            await new Promise(resolve => setTimeout(resolve, 5000));
+          }
+          assert.equal(sha, expected, 'Production SHA');
+          
+          const browser = await chromium.launch();
+          const failures = [];
+          let passed = 0;
+          async function check(lang, width) {
+            const page = await browser.newPage({ viewport: { width, height: 900 } });
+            try {
+              const article = await page.goto(origin + '/germany/' + lang + '/living/hamburg-weekend-trip/?qa=' + expected.slice(0,7), { waitUntil: 'domcontentloaded', timeout: 25000 });
+              assert.equal(article.status(), 200);
+              assert.equal(await page.locator('html').getAttribute('lang'), lang);
+              const section = page.locator('h2[id="' + heading + '"]');
+              assert.equal(await section.count(), 1);
+              assert.doesNotMatch(await section.textContent(), /桟橋|pier 3/i, 'Ferry heading must remain independent of seasonal pier numbers');
+              for (const id of oldAnchors) {
+                assert.equal(await section.locator('[id="' + id + '"]').count(), 1);
+              }
+              const toc = page.locator('a[data-reader-heading]').filter({ hasText: lang === 'ja' ? '62番のフェリー乗り場' : 'where to board ferry 62' });
+              assert.ok(await toc.count() > 0);
+              const timetable = page.locator('.article-body a[href="' + pdf + '"]');
+              assert.equal(await timetable.count(), 1);
+              const winter = await timetable.evaluate(a => a.closest('p')?.textContent ?? '');
+              assert.match(winter, lang === 'ja' ? /2027年2月14日〜3月21日.*1番桟橋/ : /pier 1.*14 February to 21 March 2027/);
+              const holiday = await timetable.evaluate(a => a.closest('p')?.querySelector('a[href="https://hadag.de/de/linien/"]')?.textContent ?? '');
+              assert.match(holiday, /HADAG/);
+              const body = await page.locator('.article-body').textContent();
+              assert.match(body, lang === 'ja' ? /通常はBrücke 3/ : /normally (uses|from|leaves from) pier 3|usually[^.]+pier 3|normal[^.]+pier 3/i);
+              const lead = page.locator('img.article-hero-image');
+              assert.ok(await lead.evaluate(async im => { await im.decode(); return im.naturalWidth > 0 && im.currentSrc.includes("hamburg-weekend-trip") && Boolean(im.alt.trim()); }));
+              console.log('PASS', lang, width);
+              passed++;
+            } catch (error) {
+              failures.push(lang + ' ' + width + ': ' + error.message);
+              console.error(failures.at(-1));
+            } finally { await page.close(); }
+          }
+          
+          try {
+            await Promise.all(['ja','en'].flatMap(lang => [390,768,1440].map(width => check(lang,width))));
+            assert.equal(await manifest(), expected, 'Production SHA after checks');
+            console.log(passed + '/6 production scenarios passed.');
+            assert.deepEqual(failures, []);
+          } finally { await browser.close(); }
+          JS

@@ -210,6 +210,10 @@ body .site-header .theme-toggle-moon,
   body .site-header .brand-logo { width: 96px; }
   body .site-header .brand-region { font-size: 15px; }
 }
+@media (580px < width <= 700px) {
+  body .site-header .header-nav a { gap: 4px; padding-inline: 3px; font-size: 15px; }
+  body .site-header .header-subnav a { padding-inline: 5px; white-space: normal; text-align: center; text-wrap: balance; }
+}
 @media (max-width: 580px) {
   body .site-header .header-nav a {
     flex-direction: column; min-height: 49px; padding-inline: 2px; gap: 3px;
@@ -218,6 +222,17 @@ body .site-header .theme-toggle-moon,
   body .site-header .header-subnav a { min-height: 38px; padding-inline: 2px; font-size: clamp(12px, 3.35vw, 14px); white-space: normal; text-align: center; min-width: 0; }
   body .site-header :is(.header-nav, .header-subnav):lang(en) a { padding-inline: 1px; font-family: Arial, sans-serif; }
   body .site-header .header-subnav:lang(en) a { font-size: clamp(11.5px, 3.05vw, 13px); line-height: 1.2; white-space: normal; text-align: center; }
+  /* Allocate space for the shortest labels before sharing the remaining width. */
+  body .site-header .header-subnav:lang(en):has(> a:first-child[href$="/germany/en/living/"]) a {
+    flex-basis: min-content;
+    min-width: min-content;
+    text-wrap: balance;
+  }
+  body .site-header .header-subnav:lang(ja):has(> a:first-child[href$="/germany/ja/living/"]) a {
+    min-width: calc(3em + 5px);
+    word-break: auto-phrase;
+    text-wrap: balance;
+  }
   body :is(.jc-skip-target, #main-content :is(#news, #events, #columns, #learning-routes, #phrase-library, #job-listings)) {
     scroll-margin-top: 143px;
   }

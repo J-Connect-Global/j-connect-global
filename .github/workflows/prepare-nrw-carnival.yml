@@ -1,0 +1,31 @@
+name: Prepare NRW carnival article files
+on:
+  push:
+    branches: [build/nrw-karneval-2027-1226]
+permissions:
+  contents: write
+jobs:
+  generate:
+    if: github.repository == 'J-Connect-Global/j-connect-global'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - name: Prepare local carnival photography
+        run: |
+          if test -f tools/prepare-carnival-photos.mjs; then node tools/prepare-carnival-photos.mjs; fi
+      - name: Generate the static editions
+        run: npm run build
+      - name: Record regenerated pages on preparation branch only
+        run: |
+          git add -- content assets germany sitemap.xml llms.txt index.html
+          git status --short
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m 'Generate bilingual carnival guides and public listings'
+            git push origin HEAD:refs/heads/build/nrw-karneval-2027-1226
+          fi
+      - run: npm run validate

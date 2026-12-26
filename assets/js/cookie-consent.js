@@ -8,28 +8,19 @@
   const LEGACY_STORAGE_KEY = "ng_cookie_consent";
   const OWNER_OPTOUT_KEY = "jconnect_analytics_optout";
 
-  // A browser-local preference, not an authentication or geographic rule.
-  // The query switch forces navigation even from the same page. Remove it
-  // before analytics initialization, preserving all other URL components.
-  function readAnalyticsOptOut() {
-    const url = new URL(location.href);
-    const values = url.searchParams.getAll("jc_analytics");
-    const choice = values.length === 1 ? values[0] : null;
+  // Browser-local opt-out; preserve the existing consent.
+  const url = new URL(location.href);
+  const choice = url.searchParams.get("jc_analytics");
+  let analyticsOptOut = choice === "off";
+  try {
+    if (choice === "off") localStorage.setItem(OWNER_OPTOUT_KEY, "true");
+    if (choice === "on") localStorage.removeItem(OWNER_OPTOUT_KEY);
+    analyticsOptOut = localStorage.getItem(OWNER_OPTOUT_KEY) === "true";
     if (choice === "off" || choice === "on") {
-      try {
-        if (choice === "off") localStorage.setItem(OWNER_OPTOUT_KEY, "true");
-        else localStorage.removeItem(OWNER_OPTOUT_KEY);
-      } catch (_) {
-        // Storage can be blocked; still honor an opt-out for this page.
-        if (choice === "off") return true;
-      }
       url.searchParams.delete("jc_analytics");
-      try { history.replaceState(history.state, "", url.pathname + url.search + url.hash); } catch (_) {}
+      history.replaceState(history.state, "", url);
     }
-    try { return localStorage.getItem(OWNER_OPTOUT_KEY) === "true"; }
-    catch (_) { return false; }
-  }
-  const analyticsOptOut = readAnalyticsOptOut();
+  } catch (_) {}
   if (analyticsOptOut) window["ga-disable-" + GA_MEASUREMENT_ID] = true;
   const IS_GERMANY_JA_PAGE = location.pathname === "/germany/ja" || location.pathname.indexOf("/germany/ja/") === 0;
 

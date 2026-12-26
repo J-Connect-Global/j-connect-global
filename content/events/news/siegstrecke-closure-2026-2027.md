@@ -100,3 +100,5 @@ image_credit: "J-Connect"
 15分ごとにジーゲンまで行ける？~15分間隔はヘンネフとアウの間です。~途中で終わる便も含む本数です。終点と乗り継ぎを一緒に確認しましょう。
 路線図のHVZとは？~Hauptverkehrszeit~朝と午後から夕方の混雑時間帯を指します。RE 9Sはこの時間帯の増発便です。
 :::
+
+出発前に[NRWの運行情報](https://www.zuginfo.nrw/)で路線番号を検索し、代行バスの降車場所から次のホームまでの時間を見込みましょう。長距離列車に乗り継ぐなら[DBのダイヤ変更](/germany/ja/events/news/db-2027-timetable-family-ticket/)も確認してください。

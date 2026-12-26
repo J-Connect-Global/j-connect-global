@@ -7,7 +7,7 @@ summary: "ドイツ語の電話で、名乗る、用件を伝える、担当者�
 status: "published"
 published: true
 published_at: "2026-06-20"
-updated_at: "2026-12-02"
+updated_at: "2026-12-23"
 last_verified: "2026-08-01"
 tags: ["電話", "予約", "聞き返し", "留守番電話", "A1", "A2"]
 canonical_url: "/germany/ja/learn-german/telephone-phrases/"
@@ -27,6 +27,35 @@ image: "/assets/img/learn-german/telephone-phrases.webp"
 
 **名前 → 用件 → 希望する対応 → 確認**の4段階に分ければ、A1〜A2の短い表現でも進められます。
 
+相手の返答が速くても、すべて聞き取る必要はありません。次の表から必要な一文を選び、最後に日時や次の行動を確認します。
+
+| 電話中の困りごと | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 名前だけ聞きたい | Können Sie den Namen bitte noch einmal sagen? | お名前だけもう一度お願いします。 |
+| 時刻だけ聞きたい | Habe ich richtig verstanden: um 9:20 Uhr? | 9時20分で合っていますか。 |
+| 日付を書いてほしい | Könnten Sie mir das Datum bitte per E-Mail bestätigen? | 日付をメールで確認していただけますか。 |
+| 今は決められない | Ich möchte das erst in Ruhe prüfen. | まず落ち着いて確認したいです。 |
+
+## 最短の電話スクリプト
+
+電話がつながったら、名前、用件、お願いの3文を順番に読みます。顧客番号や予約番号は手元に置き、相手が必要としたときにだけ伝えます。
+
+> Guten Tag. Mein Name ist [氏名].
+> Ich rufe wegen [用件] an.
+> Ich möchte [希望する対応].
+
+例：
+
+> Guten Tag. Mein Name ist Tanaka.
+> Ich rufe wegen meines Termins an.
+> Ich möchte den Termin verschieben.
+
+日本語：
+
+> こんにちは。田中と申します。
+> 予約の件で電話しています。
+> 予約を変更したいです。
+
 ## 電話前に書く4項目
 
 電話をかける前に、次を紙または画面へ準備します。
@@ -42,25 +71,6 @@ image: "/assets/img/learn-german/telephone-phrases.webp"
 
 ![電話で話しながらノートにメモをとる人](/assets/images/learn-german/telephone-phrases-scene-20261202.webp "AI生成の編集イメージ。電話で話しながらノートにメモをとる人。")
 
-## 最短の電話スクリプト
-
-> Guten Tag. Mein Name ist [氏名].
-> Ich rufe wegen [用件] an.
-> Meine Kundennummer lautet [番号].
-> Ich möchte [希望する対応].
-
-例：
-
-> Guten Tag. Mein Name ist Tanaka.
-> Ich rufe wegen meines Termins an.
-> Ich möchte den Termin verschieben.
-
-日本語：
-
-> こんにちは。田中と申します。
-> 予約の件で電話しています。
-> 予約を変更したいです。
-
 ## 電話をかける・名乗る
 
 | 場面 | ドイツ語 | 日本語 |
@@ -70,7 +80,7 @@ image: "/assets/img/learn-german/telephone-phrases.webp"
 | 会社名も | Ich bin [氏名] von der Firma [会社名]. | [会社名]の[氏名]です。 |
 | 初めて電話 | Ich rufe zum ersten Mal bei Ihnen an. | 初めてお電話します。 |
 | 折り返し | Ich rufe zurück. Sie hatten mich angerufen. | 折り返しです。先ほどお電話をいただきました。 |
-| 着信理由 | Worum geht es? | どのようなご用件ですか。 |
+| 受付側の質問 | Worum geht es? | どのようなご用件ですか。 |
 | 相手確認 | Spreche ich mit Frau [姓]? / Spreche ich mit Herrn [姓]? | [姓]さんでしょうか。 |
 
 電話を受けた側が、会社名や診療所名の後に名字だけを速く言うことがあります。聞き取れなければ、すぐに確認します。
@@ -89,7 +99,7 @@ image: "/assets/img/learn-german/telephone-phrases.webp"
 | 契約 | Es geht um meinen Vertrag. | 契約の件です。 |
 | 申請 | Es geht um meinen Antrag vom [日付]. | [日付]の申請の件です。 |
 | 配送 | Ich rufe wegen einer Lieferung an. | 配送の件で電話しています。 |
-| 故障 | Ich möchte eine Störung melden. | 障害を届けたいです。 |
+| 故障 | Ich möchte eine Störung melden. | 不具合を報告したいです。 |
 | 質問 | Ich habe eine Frage zu [内容]. | [内容]について質問があります。 |
 | 苦情 | Ich möchte ein Problem mit [内容] klären. | [内容]の問題を解決したいです。 |
 
@@ -145,8 +155,10 @@ DINが2022年に公開した仕事・行政向けの綴り用語表では、都�
 
 ### 電話番号を区切る
 
-> Meine Telefonnummer ist 0176 – 123 – 45 – 67.
-> 私の電話番号は0176 – 123 – 45 – 67です。
+ここでは電話番号全体を架空の実在し得る番号で例示せず、最後の3桁だけを復唱する練習をしましょう。たとえば「4-5-6」が正しい場合は、次のように答えます。
+
+> Die letzten drei Ziffern sind vier, fünf, sechs.
+> 最後の3桁は4、5、6です。
 
 > Könnten Sie die Nummer bitte wiederholen?
 > 番号を復唱していただけますか。
@@ -165,8 +177,9 @@ DINが2022年に公開した仕事・行政向けの綴り用語表では、都�
 | 予約希望 | Ich hätte gern einen Termin. | 予約を取りたいです。 |
 | 最短 | Wann ist der nächste freie Termin? | 次の空きはいつですか。 |
 | 午前 | Haben Sie vormittags etwas frei? | 午前に空きはありますか。 |
-| 確認 | Ich möchte meinen Termin bestätigen. | 予約を確認したいです。 |
-| 変更 | Ich möchte den Termin verschieben. | 予約を変更したいです。 |
+| 確定 | Ich möchte meinen Termin bestätigen. | 予約を確定したいです。 |
+| 日時の照合 | Ist mein Termin am [日付] um [時刻]? | 私の予約は[日付]の[時刻]ですか。 |
+| 日時変更 | Ich möchte den Termin verschieben. | 予約の日時を変更したいです。 |
 | キャンセル | Ich muss den Termin leider absagen. | 残念ですが予約をキャンセルしなければなりません。 |
 | 遅刻 | Ich verspäte mich voraussichtlich um zehn Minuten. | 10分ほど遅れる見込みです。 |
 | 場所 | Könnten Sie mir die Adresse per E-Mail schicken? | 住所をメールで送っていただけますか。 |
@@ -191,17 +204,15 @@ DINが2022年に公開した仕事・行政向けの綴り用語表では、都�
 
 ## 留守番電話に残すメッセージ
 
-留守電は5要素に絞ります。
+留守電は4要素に絞ります。顧客・予約番号は必要な場合に限ります。
 
 1. 名前
 2. 用件
-3. 顧客・予約番号
-4. 電話番号
-5. 折り返し希望
+3. 電話番号
+4. 折り返し希望
 
 > Guten Tag. Mein Name ist [氏名].
 > Ich rufe wegen [用件] an.
-> Meine Kundennummer lautet [番号].
 > Meine Telefonnummer ist [番号].
 > Bitte rufen Sie mich zurück. Vielen Dank.
 
@@ -253,7 +264,7 @@ DINが2022年に公開した仕事・行政向けの綴り用語表では、都�
 
 ## 会話例：予約を変更する
 
-以下は学習用の架空の会話です。氏名・生年月日・日時は自分の情報に置き換えてください。
+以下は2026年8月を想定した架空の学習会話です。氏名・生年月日・日時は自分の情報に置き換えてください。
 
 | 話す人 | ドイツ語 | 日本語 |
 | --- | --- | --- |
@@ -276,6 +287,13 @@ DINが2022年に公開した仕事・行政向けの綴り用語表では、都�
 | 私 | Könnten Sie ihn um einen Rückruf bitten? | 折り返し電話するよう、お伝えいただけますか。 |
 | 受付 | Gern. Wie lautet Ihre Telefonnummer? | 承知しました。お電話番号を教えていただけますか。 |
 | 私 | Meine Telefonnummer ist [番号]. Könnten Sie die Nummer bitte wiederholen? | 私の電話番号は[番号]です。番号を復唱していただけますか。 |
+
+電話番号を聞き返す練習として、最後の3桁が4、5、6の場合を想定してみます。
+
+| ドイツ語 | 日本語 |
+| --- | --- |
+| Stimmen die letzten drei Ziffern: vier, fünf, sechs? | 最後の3桁は4、5、6で合っていますか。 |
+| Ja, genau. Vielen Dank. | はい、合っています。ありがとうございます。 |
 
 ## よくある失敗
 

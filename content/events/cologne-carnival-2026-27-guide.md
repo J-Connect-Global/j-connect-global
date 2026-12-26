@@ -76,7 +76,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-31"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-12-15"
 canonical_url: "/germany/ja/events/cologne-carnival-2026-27-guide/"
 official_url: "https://koelnerkarneval.de/"
@@ -94,7 +94,7 @@ image_credit: "Geolina163 / Wikimedia Commons / CC BY-SA 4.0"
 
 | 日付 | 行事と見どころ | 時間と注意点 |
 | --- | --- | --- |
-| 1月30日（土） | ガイスターツーク。仮面と生演奏の夜の行列 | 街頭カーニバル前の土曜。時刻・経路は発表待ち |
+| 1月30日（土） | ガイスターツーク。仮面と生演奏の夜の行列 | 19時にゴッテスヴェークを出発。ゾルシュトックから南市街へ |
 | 2月4日（木） | 女性のカーニバルの日。地点1でヤンとグリートの劇 | 劇は昼ごろ。行列は14時30分ごろが目安 |
 | 2月7日（日） | 学校と地区の行列。衣装の仕掛けや標語に注目 | 11時11分開始予定。沿道も混雑 |
 | 2月8日（月） | バラの月曜日。大型の山車と三人組 | 先頭の出発は10時。通過時刻は場所ごとに違う |
@@ -181,6 +181,14 @@ image_credit: "Geolina163 / Wikimedia Commons / CC BY-SA 4.0"
 
 [2月8日の出発時刻](https://koelnerkarneval.de/session/veranstaltungen/veranstaltung/koelner-rosenmontagszug-2026) · [行列の経路案内](https://koelnerkarneval.de/zuege/rosenmontagszug/zugweg) · [山車と沿道の楽しみ](https://koelnerkarneval.de/zuege/rosenmontagszug)
 
+### 立ち見、家族向けの席、車いす席を選ぶ
+
+家族向けの有料観覧席は、月曜ならホーエンツォレルンリングに子ども用スペース付きの席があります。日曜の学校・地区の行列を座って見たい人には、ホイマルクトに屋根付きの席があります。月曜もホイマルクトに屋根付き席がありますが、日によって券が別です。購入画面の日付と席の場所を確認してください。
+
+車いすを利用する人と付き添い1人には、LVRがホイマルクトの席を案内しています。月曜のホーエンツォレルンリングにある別のバリアフリー観覧席は、12月24日にLVRで配布終了を確認しました。通常の家族向け観覧席とは別の枠です。ホイマルクトの受付状況はLVRで確認してください。
+
+[祭典委員会：観覧席の種類と場所](https://koelnerkarneval.de/aktuelles/ticketverkauf-fuer-sitzungen-und-tribuenen-2027-startet) · [LVR：車いす対応の観覧席（開催日別）](https://www.lvr.de/lvr/engagement/karneval-fuer-alle/karten-fuer-menschen-im-rollstuhl/)
+
 ### すみれの火曜日から灰の水曜日へ
 
 2月9日のすみれの火曜日（Veilchendienstag）は、にぎわいがそれぞれの地区に帰っていく日です。酒場の前では、夜更けに「ヌッベル」と呼ばれるわら人形が、祭りの間の失敗を一手に引き受け、火にくべられる風習があります。2月10日は灰の水曜日（Aschermittwoch）。復活祭前の四旬節に入ります。
@@ -206,9 +214,9 @@ image_credit: "Geolina163 / Wikimedia Commons / CC BY-SA 4.0"
 
 ケルン市が記録する最初の幽霊の行列は1860年。現在の姿につながる転機は1991年でした。湾岸戦争の影響でバラの月曜日の行列が中止になり、反戦デモの人々と仮装した人々が一緒に街を歩いたのです。今も社会に訴えたいことを持ち寄れる場で、テーマとつながりのある通りや建物を訪ねるため、道順は毎年変わります。
 
-2027年は1月30日（土）。主催者のページで「Zugweg」が経路、「Aufstellung」が集合場所や集合時刻です。確認時点では経路を準備中との案内で、掲載中のニッペス地区の地図は2026年のものです。
+2027年1月30日（土）は19時に、ゾルシュトックのゴッテスヴェークとフェルディナント・シュミッツ通りの角を出発します。南市街へ進み、アイアープレッツヒェンを少し過ぎたマインツァー通りで終了する予定です。最初の隊列を見たいなら出発地点へ。南市街で見たいときは、当日の通過案内を確認してください。主催者のトップページの見出しに「2026」が残っていても、出発案内の日付は2027年1月30日です。
 
-[主催者の次回案内](https://www.geisterzug.de/) · [参加の決まり](https://www.geisterzug.de/geisterzug/zugregeln/) · [現代の行列の始まり](https://koelnerkarneval.de/zuege/geisterzug)
+[幽霊の行列の出発地点を地図で開く](https://www.google.com/maps/search/?api=1&query=Gottesweg+Ferdinand-Schmitz-Stra%C3%9Fe%2C+K%C3%B6ln) · [主催者の次回案内](https://www.geisterzug.de/) · [参加の決まり](https://www.geisterzug.de/geisterzug/zugregeln/) · [現代の行列の始まり](https://koelnerkarneval.de/zuege/geisterzug)
 
 ## 出発前に決めること｜休み、帰り道、持ち物
 

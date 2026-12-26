@@ -185,7 +185,7 @@
     b.addEventListener('click', fn);
     return b;
   }
-  function mount(root, {en = false, mode = 'trip', onFollow, family} = {}) {
+  function mount(root, {en = false, mode = 'trip', onFollow, onContext, family} = {}) {
     const t = (ja, english) => en ? english : ja;
     const isMove = mode === 'move';
     const today = new Intl.DateTimeFormat('sv-SE', { timeZone:'Europe/Berlin' }).format(new Date());
@@ -240,10 +240,17 @@
         button(t('賃貸契約書だけでいい？','Is a lease enough?'),()=>render('lease'))
       );
     }
-    wrap.append(fields, actions, output);
+    const extra=el('div');
+    if(isMove){
+      extra.append(el('strong',t('ボンへ転入する場合','Moving to Bonn')),
+        el('p',t('窓口は予約制です。上の2市の日別判定には含まれません。希望日の空き状況は市のページで確認してください。','In-person registration requires an appointment. The date comparison above covers Cologne and Düsseldorf only. Check availability with Bonn.')),
+        link(t('ボン市の必要書類と予約','Bonn documents and appointments'),'https://www.bonn.de/vv/produkte/Anmeldung-nach-dem-Meldegesetz'));
+    }
+    wrap.append(fields, actions, output, extra);
     function render(question) {
       const d = day.value, h = arrival.value ? Number(arrival.value) : null;
       const rows = isMove ? move(d) : trip(d, group.value, h);
+      if(!isMove)onContext?.({day:rows.length?d:'',family:group.value==='family',stroller:question==='stroller',late:h>=18});
       if(follow){
         follow.disabled=!rows.length;
         follow.textContent=isMove?t('この日の窓口情報をMyで追う','Follow this office visit in My'):
@@ -288,6 +295,19 @@
       } else {
         const matches = rows.filter(r=>r.status==='match').length;
         p(t('条件に合う会場　' + matches + '／' + rows.length, matches + ' of ' + rows.length + ' match the published schedule'), 'jcp-summary');
+        if (h!==null && matches) {
+          const closing=rows.filter(r=>r.status==='match').sort((a,b)=>a.end-b.end);
+          const first=closing[0];
+          const names=closing.filter(r=>r.end===first.end).map(r=>t(...venues[r.key])).join(en?', ':'、');
+          const left=first.end-h;
+          output.append(button(t('どこが最初に閉まる？','Which closes first?'),()=>{
+            const answer=el('p',names+' · '+clock(first.end)+t('閉場（到着から'+left+'時間）',' closing ('+left+(left===1?' hour':' hours')+' after arrival)'));
+            answer.tabIndex=-1;
+            closingButton.replaceWith(answer);
+            answer.focus();
+          }));
+          const closingButton=output.lastElementChild;
+        }
         if (!matches) {
           const next = nextVisit(d,group.value,h);
           if (next) {

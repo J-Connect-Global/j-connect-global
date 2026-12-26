@@ -17,6 +17,10 @@ vm.runInNewContext(source('../assets/js/german-audio.js'), { window, Audio: Fake
 const player = window.JCGermanAudio;
 assert.equal(player.available('der Termin'), true);
 assert.equal(player.available('unknown'), false);
+assert.equal(player.hasClip(' der  Termin '), true);
+assert.equal(player.hasClip('Hallo'), false);
+assert.equal(player.hasClip('Hallo', true), true);
+assert.equal(player.hasClip('unknown'), false);
 player.play(' der  Termin ');
 assert.equal(played[0].url, '/assets/audio/de/word.mp3');
 assert.equal(played[0].playbackRate, 1);
@@ -37,6 +41,32 @@ player.play('dynamic', { remote: () => new Promise(settle => { resolve = settle;
 player.stop();
 resolve('stale-audio');
 await new Promise(settle => setImmediate(settle));
+assert.equal(played.length, 2);
+
+// A missing static clip can only use device speech; no remote call is made.
+let lastUtterance;
+let nativeFailure = false;
+let nativeEnd = false;
+class FakeUtterance { constructor(text) { this.text = text; } }
+const nativeWindow = {
+  addEventListener() {}, JCGermanClips: {}, SpeechSynthesisUtterance: FakeUtterance,
+  speechSynthesis: { getVoices: () => [], cancel() {}, speak(utterance) { lastUtterance = utterance; } }
+};
+vm.runInNewContext(source('../assets/js/german-audio.js'), {
+  window: nativeWindow, SpeechSynthesisUtterance: FakeUtterance, Audio: FakeAudio, AbortController
+});
+const nativePlayer = nativeWindow.JCGermanAudio;
+const missingPhrase = 'Können Sie den Namen bitte noch einmal sagen?';
+assert.equal(nativePlayer.hasClip(missingPhrase), false);
+assert.equal(nativePlayer.available(missingPhrase), true);
+nativePlayer.play(missingPhrase, { failed: () => { nativeFailure = true; } });
+assert.equal(lastUtterance.lang, 'de-DE');
+assert.equal(lastUtterance.text, missingPhrase);
+lastUtterance.onerror({ error: 'voice-unavailable' });
+assert.equal(nativeFailure, true);
+nativePlayer.play(missingPhrase, { ended: () => { nativeEnd = true; } });
+lastUtterance.onend();
+assert.equal(nativeEnd, true);
 assert.equal(played.length, 2);
 
 const settings = new Map([['TTS_API_KEY', 'test'], ['CONVERSATION_MONTHLY_CHARACTERS', '5']]);

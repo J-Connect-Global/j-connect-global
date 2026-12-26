@@ -12,6 +12,7 @@ const heading = '\n## デュッセルドルフの市議会 / Düsseldorf council
 const topics = {
   waste: 'ごみ収集 / Waste', parking: '駐車 / Parking', certificate: '戸籍局 / Registry',
   transit: '交通 / Transport', utilities: '公共サービス / Utilities', culture: '文化 / Culture',
+  housing: '住宅・家賃 / Housing and rents', citizen: '市民窓口・外国人局 / Resident services and immigration office',
   family: '教育・子育て / Education and childcare'
 };
 

@@ -3,6 +3,32 @@
   "images": [
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neanderkirche,_Portal_Bolkerstra%C3%9Fe,_D%C3%BCsseldorf-Altstadt.jpg",
+      "author": "Jula2812",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-eve-neanderkirche-portal-2019.webp",
+        "/assets/images/events/christmas-eve-neanderkirche-portal-2019-768w.webp",
+        "/assets/images/events/christmas-eve-neanderkirche-portal-2019-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_Neanderkirche_n_SO.jpg",
+      "author": "Beckstet",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/christmas-eve-neanderkirche-interior-2010.webp",
+        "/assets/images/events/christmas-eve-neanderkirche-interior-2010-768w.webp",
+        "/assets/images/events/christmas-eve-neanderkirche-interior-2010-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Die_St._Petri_Kirche_%2C_St._Peter%27s_Church_Hamburg_1.jpg",
       "author": "Делфина",
       "license": "CC BY-SA 4.0",
@@ -17775,6 +17801,19 @@
       "source_title": "Weihnachtsmarkt am Schadowplatz, Düsseldorf, Deutschland"
     },
     {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Weihnachtsmarkt Schadowstraße, Düsseldorf, Dezember 2025.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Schadowstra%C3%9Fe,_D%C3%BCsseldorf,_Dezember_2025.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/duesseldorf-venue-6-schadow-weihnachtsgrill-2025.webp",
+        "/assets/images/events/duesseldorf-venue-6-schadow-weihnachtsgrill-2025-480w.webp"
+      ]
+    },
+    {
       "source_name": "Weihnachtskitsch am Gendarmenmarkt.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtskitsch_am_Gendarmenmarkt.jpg",
       "author": "O.Gaudig",
@@ -18465,6 +18504,251 @@
       "files": [
         "/assets/images/events/duesseldorf-venue-4-maerchen-ornament-stall-2022.webp",
         "/assets/images/events/duesseldorf-venue-4-maerchen-ornament-stall-2022-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Alpaka Love, Weihnachtsmarkt Düsseldorf, November 2026.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alpaka_Love,_Weihnachtsmarkt_D%C3%BCsseldorf,_November_2026.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/duesseldorf-venue-5-koebogen-alpaca-stall-2026.webp",
+        "/assets/images/events/duesseldorf-venue-5-koebogen-alpaca-stall-2026-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Peruanische Kartoffeltache mit Rinderhackfüllung, Weihnachtsmarkt Königsallee, Düsseldorf, Dezember 2025.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Peruanische_Kartoffeltache_mit_Rinderhackf%C3%BCllung,_Weihnachtsmarkt_K%C3%B6nigsallee,_D%C3%BCsseldorf,_Dezember_2025.jpg",
+      "author": "Kürschner",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/duesseldorf-venue-7-winter-village-peruvian-food-stall-2025.webp",
+        "/assets/images/events/duesseldorf-venue-7-winter-village-peruvian-food-stall-2025-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Christmas Gendarmenmarkt, Berlin 2006.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_Gendarmenmarkt,_Berlin_2006.jpg",
+      "author": "Clouha",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-historic-market-arch-2006.webp",
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-historic-market-arch-2006-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Weihnachtsbaum 2012 Gendarmenmarkt - panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsbaum_2012_Gendarmenmarkt_-_panoramio.jpg",
+      "author": "Jan Gumpinger",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-illuminated-tree-2012.webp",
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-illuminated-tree-2012-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Berlin Gendarmenmarkt (16157376506).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Gendarmenmarkt_(16157376506).jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-hot-food-stall-2014.webp",
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-hot-food-stall-2014-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "2016-11-22 Christmas market on Gendarmenmarkt, Berlin 02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2016-11-22_Christmas_market_on_Gendarmenmarkt,_Berlin_02.jpg",
+      "author": "Sergey Galyonkin",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 2.0で掲載。",
+      "files": [
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-dining-tent-2016.webp",
+        "/assets/images/events/berlin-venue-1-gendarmenmarkt-dining-tent-2016-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Ostasiatische_Kunst_K%C3%B6ln_-_Aachener_Weiher_und_Plastik-1959.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-mok-exterior.webp",
+        "/assets/images/events/cologne-mok-exterior-768w.webp",
+        "/assets/images/events/cologne-mok-exterior-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_ostasiatische_Kunst_-_Aachener_Weiher_%280489-93%29.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-mok-pond.webp",
+        "/assets/images/events/cologne-mok-pond-768w.webp",
+        "/assets/images/events/cologne-mok-pond-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Museum_f%C3%BCr_Ostasiatische_Kunst_03012015_Bodhisattva_assis_1.jpg",
+      "author": "Vassil",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-mok-bodhisattva.webp",
+        "/assets/images/events/cologne-mok-bodhisattva-768w.webp",
+        "/assets/images/events/cologne-mok-bodhisattva-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Museum_f%C3%BCr_Ostasiatische_Kunst_%4Borean_celadon_02.jpg",
+      "author": "Vassil",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-mok-celadon.webp",
+        "/assets/images/events/cologne-mok-celadon-768w.webp",
+        "/assets/images/events/cologne-mok-celadon-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%4Boreanischer_Hochzeitskasten_20221022_MOK.jpg",
+      "author": "Enyavar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-mok-lacquer.webp",
+        "/assets/images/events/cologne-mok-lacquer-768w.webp",
+        "/assets/images/events/cologne-mok-lacquer-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dragon_and_the_Buddhist_triad_blessing_a_child_%28cropped%29.jpg",
+      "author": "Arnoldius",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/cologne-mok-scroll.webp",
+        "/assets/images/events/cologne-mok-scroll-768w.webp",
+        "/assets/images/events/cologne-mok-scroll-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Winterland_Phantasialand.jpg",
+      "author": "Iscream icecream",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/new-year-trips-bruehl-winter-ice.webp",
+        "/assets/images/living/new-year-trips-bruehl-winter-ice-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taron_noite_Phantasialand.jpg",
+      "author": "Iscream icecream",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/new-year-trips-bruehl-winter-taron.webp",
+        "/assets/images/living/new-year-trips-bruehl-winter-taron-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waste_of_new_year_celebration_2023_at_Rheinstra%C3%9Fe_Berlin-Friedenau_04.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-berlin-new-year-debris-2023.webp",
+        "/assets/images/events/n049-berlin-new-year-debris-2023-768w.webp",
+        "/assets/images/events/n049-berlin-new-year-debris-2023-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Westpark_Muenchen_abgebranntes_Feuerwerk.JPG",
+      "author": "Usien",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-munich-westpark-debris-2012.webp",
+        "/assets/images/events/n049-munich-westpark-debris-2012-768w.webp",
+        "/assets/images/events/n049-munich-westpark-debris-2012-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AWB_K%C3%B6ln_An_Gross_St._Martin.jpg",
+      "author": "G. Friedrich",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-cologne-awb-old-town-2009.webp",
+        "/assets/images/events/n049-cologne-awb-old-town-2009-768w.webp",
+        "/assets/images/events/n049-cologne-awb-old-town-2009-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Poller_Zug_2011_Kehraus.jpg",
+      "author": "Duhon",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-cologne-poll-street-sweeper-2011.webp",
+        "/assets/images/events/n049-cologne-poll-street-sweeper-2011-768w.webp",
+        "/assets/images/events/n049-cologne-poll-street-sweeper-2011-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AWB_K%C3%B6ln%2C_Container_f%C3%BCr_Picknickabf%C3%A4lle.jpg",
+      "author": "Duhon",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-cologne-poll-waste-containers-2009.webp",
+        "/assets/images/events/n049-cologne-poll-waste-containers-2009-768w.webp",
+        "/assets/images/events/n049-cologne-poll-waste-containers-2009-480w.webp"
       ]
     }
   ]

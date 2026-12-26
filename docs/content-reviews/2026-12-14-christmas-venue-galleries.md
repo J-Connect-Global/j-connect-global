@@ -1,5 +1,29 @@
 # クリスマスマーケット会場ギャラリーの素材確認
 
+## 2026年12月24日の追加調査・ベルリンのジャンダルメンマルクト
+
+①ジャンダルメンマルクトの開催写真を4枚追加。代表1枚と追加8枚になった。入口の電飾と夜の人出、会場のツリー、木造の料理屋台、飲食テント内の席を日英で案内する。2006年の撮影日は画像のEXIF、2012・2014年の場所は原典の座標、2016年の会場と撮影日は作者の説明と原典メタデータを照合した。撮影年・作者・再掲載条件は写真ごとに表示。縦横比を保って縮小・WebP変換し、CC BY-SA 2.0の写真は同じ条件で掲載する。
+
+| 写真 | 撮影日 | 作者 | 利用条件 |
+| --- | --- | --- | --- |
+| [入口と来場者](https://commons.wikimedia.org/wiki/File:Christmas_Gendarmenmarkt,_Berlin_2006.jpg) | 2006年12月21日 | Clouha | CC BY 3.0 |
+| [会場のツリー](https://commons.wikimedia.org/wiki/File:Weihnachtsbaum_2012_Gendarmenmarkt_-_panoramio.jpg) | 2012年12月17日 | Jan Gumpinger | CC BY 3.0 |
+| [木造の屋台](https://commons.wikimedia.org/wiki/File:Berlin_Gendarmenmarkt_(16157376506).jpg) | 2014年12月26日 | Jorge Franganillo | CC BY 2.0 |
+| [飲食テント内](https://commons.wikimedia.org/wiki/File:2016-11-22_Christmas_market_on_Gendarmenmarkt,_Berlin_02.jpg) | 2016年11月22日 | Sergey Galyonkin | CC BY-SA 2.0 |
+
+## 2026年12月24日の追加調査・ケーボーゲンとウィンター・ヴィレッジ
+
+デュッセルドルフの2会場に1枚ずつ、Kürschnerの開催写真を追加した。写真はCC0。両言語に撮影年・作者・原典・利用条件を表示し、縦横比を保って縮小・WebP変換した。
+
+| 会場 | 代表 | 追加 | 8枚まで | 撮影場所の確認と残りの課題 |
+| --- | ---: | ---: | ---: | --- |
+| ⑤ ケーボーゲン | 1 | 2 | 6 | 2026年11月29日のアルパカ製品屋台。写真の店名と観光局の出店番号711、2026年の公式会場図を照合。残りは同会場の開催場面と再掲載条件を確認できる別のカットが未確定。 |
+| ⑦ ウィンター・ヴィレッジ | 1 | 1 | 7 | 2025年12月28日のペルー料理屋台。写真に写る店名・Königsallee 20・出店番号506を、2025年の公式会場図と主催者の出店者紹介に照合。別カットを確認できたFlickrの写真は再掲載許諾が確認できなかった。 |
+
+[⑤の写真原典](https://commons.wikimedia.org/wiki/File:Alpaka_Love,_Weihnachtsmarkt_D%C3%BCsseldorf,_November_2026.jpg)・[観光局の出店案内](https://www.visitduesseldorf.de/attraktionen/alpaca-love-20503f9521)・[2026年公式会場図](https://prospektbestellung.toubiz.de/media/prospekt/file/7140434_Weihnachten_2026_Faltplan_315x500_Online_1.pdf)
+
+[⑦の写真原典](https://commons.wikimedia.org/wiki/File:Peruanische_Kartoffeltache_mit_Rinderhackf%C3%BCllung,_Weihnachtsmarkt_K%C3%B6nigsallee,_D%C3%BCsseldorf,_Dezember_2025.jpg)・[2025年公式会場図](https://prospektbestellung.toubiz.de/media/prospekt/file/7645926_Weihnachten_2025_Faltplan_315x500_Ansicht.pdf)・[主催者の出店者紹介](https://thewintervillage-dus.de/partner/)・[Flickrの候補](https://www.flickr.com/photos/hhs/54954293202)
+
 ## 2026年12月24日の追加調査・デュッセルドルフのメルヘンマーケット
 
 ④シャドー広場の市場に2022年12月6日の開催写真を1枚追加。星形の灯りの下にクリスマス飾りが並ぶ屋台の正面が写る。撮影者の同日の写真と、2022年の出店資料、屋根を縁取る電飾と背景の建物を照合した。撮影者は Charles (usf1fan2)、CC BY 2.0。縮小・WebP変換後も帰属を表示する。フリンガー通りの別候補は開店前の屋台が閉まった状態、シャドー通りの候補は会場看板が主題のため採用しなかった。
@@ -9,6 +33,12 @@
 | デュッセルドルフ ④ メルヘン | 1 | 4 | 4 |
 
 [Flickrの原典](https://www.flickr.com/photos/charles79/52576450211/)・[同じ日のナッツ屋台](https://www.flickr.com/photos/charles79/52575993262/)・[2022年の主催者案内](https://www.visitduesseldorf.de/_Resources/Persistent/75863d1a662f28e636d7923b2de8c03b2b07f290/Weihnachten_2022_Kinderprogramm_Online.pdf)
+
+## 2026年12月24日の追加調査・デュッセルドルフのシャドー通り
+
+⑥シャドー通りへ、Kürschnerが2025年12月28日に撮影した屋台「Weihnachtsgrill」と来場者の実写を1枚追加。写真内の通り名と屋台の看板、観光局の出店所在地で会場を照合。原典はCC0。縦横比を保ち、縮小・WebP変換した。代表1枚と追加3枚で、残り5枚は同じ会場の開催風景と再掲載条件を確認できるカットが未確定。
+
+[写真原典と撮影日](https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Schadowstra%C3%9Fe,_D%C3%BCsseldorf,_Dezember_2025.jpg)・[観光局の出店案内](https://www.visitduesseldorf.de/attraktionen/weihnachtsgrill-933de9747c)・[利用条件](https://creativecommons.org/publicdomain/zero/1.0/)
 
 ## 2026年12月24日の追加調査・デュッセルドルフのシャドー広場
 

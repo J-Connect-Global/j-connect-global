@@ -65,7 +65,7 @@ image_credit: "TeKappa · CC BY-SA 4.0"
 ## 客席の手前、劇場のロビーが開く意味
 
 :::photo-gallery
-![街路から見たデュイスブルク劇場の外観](/assets/images/events/germany-theatre-2027-rhine-02.webp "劇場建築の比較資料として、近隣都市デュイスブルクの劇場（2026年）。この記事の交流会場はミュールハイムです。")
+![ミュールハイム・アン・デア・ルールのTheater an der Ruhrの正面](/assets/images/events/muelheim-theater-an-der-ruhr-2016.webp "ミュールハイムの交流会場、Theater an der Ruhrの外観（2016年4月9日撮影）。")
 ![デュイスブルク劇場のホワイエ](/assets/images/events/germany-theatre-2027-rhine-03.webp "劇場のホワイエがどんな空間かを伝える資料写真。デュイスブルク、2011年撮影。ミュールハイムの会場写真ではありません。")
 :::
 

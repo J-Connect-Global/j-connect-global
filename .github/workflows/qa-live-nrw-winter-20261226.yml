@@ -1,0 +1,110 @@
+name: Live winter article check
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-nrw-winter-20261226.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-winter:
+    if: github.head_ref == 'qa/live-nrw-winter-20261226'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned Chromium test dependency
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+      - name: Exercise the public Japanese and English winter guide
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+
+          const origin = 'https://j-connect-global.com';
+          const manifest = async () => {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
+              {cache: 'no-store', signal: AbortSignal.timeout(20000)});
+            assert.equal(response.status, 200);
+            const value = (await response.json()).commit_sha;
+            assert.match(value, /^[a-f0-9]{40}$/);
+            return value;
+          };
+          const before = await manifest();
+          const browser = await chromium.launch();
+          const results = [];
+          try {
+            for (const lang of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+              const page = await browser.newPage({viewport: {width, height: 900}});
+              page.setDefaultTimeout(10000);
+              const errors = [], mapRequests = [];
+              page.on('pageerror', error => errors.push(error.message));
+              page.on('request', request => {
+                const url = new URL(request.url());
+                if (url.hostname === 'maps.googleapis.com' || url.hostname === 'maps.google.com' ||
+                    url.hostname === 'www.google.com' && url.pathname.startsWith('/maps')) {
+                  mapRequests.push(url.origin + url.pathname);
+                }
+              });
+              const path = '/germany/' + lang + '/living/nrw-winter-scenic-day-trips/';
+              const response = await page.goto(origin + path, {waitUntil:'domcontentloaded',timeout:30000});
+              assert.equal(response.status(), 200);
+              assert.equal(new URL(page.url()).pathname,path);
+              assert.equal(await page.locator('html').getAttribute('lang'),lang);
+              const faq = page.locator('main h3').filter({hasText:lang==='ja'?/大晦日と元日で、車なし/:/New Year.s Eve.*without a car|without a car.*New Year.s Eve/i});
+              assert.equal(await faq.count(),1);
+              await page.locator('.article-body [data-guide-gallery]').last().waitFor();
+              const imgs = await page.locator('.article-hero-image, .article-body img').evaluateAll(async elements => {
+                return Promise.all(elements.map(async img => {
+                  img.loading = 'eager';
+                  try { await img.decode(); } catch {}
+                  return {src:img.currentSrc,width:img.naturalWidth};
+                }));
+              });
+              assert(imgs.length>30);
+              assert.deepEqual(imgs.filter(img=>!img.width),[]);
+              const toc = page.locator('.article-mobile-toc summary');
+              if (await toc.isVisible()) await toc.click();
+              const link = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+              const hash = await link.getAttribute('href');
+              await link.click();
+              assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(hash));
+              assert(await page.evaluate(value=>document.getElementById(decodeURIComponent(value.slice(1)))!==null,hash));
+              const groups = await page.locator('.article-body [data-guide-gallery]').all();
+              assert.equal(groups.length,4);
+              for (const group of groups) {
+                await group.locator('a.article-inline-image-zoom').first().click();
+                const dialog = page.locator('#jc-article-image-dialog[open]');
+                const image = dialog.locator('img');
+                const first = await image.evaluate(async img=>{await img.decode();return img.src;});
+                await dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true}).click();
+                const next = await image.evaluate(async img=>{await img.decode();return img.src;});
+                assert.notEqual(first,next);
+                await dialog.locator('.jc-article-lightbox-close').click();
+                await dialog.waitFor({state:'hidden'});
+              }
+              const scrollWidth = await page.evaluate(()=>document.documentElement.scrollWidth);
+              assert(scrollWidth <= width);
+              assert.deepEqual(errors,[]);
+              assert.deepEqual(mapRequests,[]);
+              results.push({lang,width,images:imgs.length,galleries:groups.length,toc:true,overflow:0,errors:0,earlyMaps:0});
+              console.log(JSON.stringify(results.at(-1)));
+              await page.close();
+            }
+          } finally {
+            await browser.close();
+          }
+          assert.equal(await manifest(),before,'The production deployment changed during testing.');
+          assert.equal(results.length,6);
+          console.log(JSON.stringify({deployment:before,cases:results}));
+          JS

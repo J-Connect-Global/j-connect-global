@@ -70,7 +70,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-14"
+updated_at: "2026-12-26"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/cologne-christmas-markets-2026-guide/"
 official_url: "https://www.koelnerweihnachtsmarkt.com/de/"
@@ -98,7 +98,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 | ① ケルン大聖堂前（Roncalliplatz） | 11/16〜12/23 | 日〜水11:00–21:00、木・金11:00–22:00、土10:00–22:00。11/22休業 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Roncalliplatz+K%C3%B6ln) |
 | ② アルター・マルクト（Alter Markt） | 11/23〜12/23 | 毎日11:00–22:00 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Alter+Markt+K%C3%B6ln) |
 | ③ ホイマルクト（Heumarkt） | 11/23〜2027/1/10 | 11:00–22:00、12/26以降11:00–21:00。12/24・25休業 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Heumarkt+K%C3%B6ln) |
-| ④ チョコレート博物館前（港マーケット） | 11/13〜12/23、12/26〜2027/1/3 | 日〜木11:00–21:00、金・土11:00–22:00。11/15は13時、11/22は18時開場。12/24・25休業、12/31は20:00まで | [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln) |
+| ④ チョコレート博物館前（港マーケット） | 11/13〜12/23、12/26〜2027/1/3 | クリスマス前は日〜木11:00–21:00、金・土11:00–22:00。11/15は13時、11/22は18時開場。12/24・25休業。12/26〜1/3は11:00–21:00（12/31のみ11:00–20:00） | [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln) |
 | ⑤ 天使の市場（Neumarkt） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Neumarkt+K%C3%B6ln) |
 | ⑥ ニコラウス村（Rudolfplatz） | 11/16〜12/23 | 日〜木11:00–21:00、金・土11:00–22:00。11/22休業 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Rudolfplatz+K%C3%B6ln) |
 | ⑦ シュタットガルテン（Stadtgarten） | 11/13〜12/23 | 月〜金16:00–21:30、土・日12:00–21:30。11/22は18:00開場 | [Google マップ](https://www.google.com/maps/search/?api=1&query=Stadtgarten+K%C3%B6ln) |
@@ -380,7 +380,9 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ### 12月26日以降のコース
 
-12月26日〜1月3日は、③ ホイマルクトで昼食やスケートを楽しんでから、④ 港へ徒歩約10〜15分。1月4日〜10日は③ ホイマルクトを目的地に。12月31日は港が20時までです。
+12月26日〜1月3日は、③ ホイマルクトで昼食やスケートを楽しんでから、④ 港へ徒歩約10〜15分。港の年末年始の営業時間は11:00〜21:00で、大晦日のみ20:00までです。1月2日（土）も閉場は21時です。③の屋台は21時まで、スケートは20時45分まで。1月4日〜10日に行くなら③を目的地にしましょう。
+
+年末年始の港とホイマルクトの営業時間は、2026年12月26日にそれぞれの主催者案内で再確認しました。
 
 [年末年始コースの徒歩経路を開く](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9318753%2C6.9639858&origin=50.936708%2C6.9606322)
 
@@ -408,7 +410,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 港マーケットではチュロスや、ハンガリーの揚げパン「ランゴシュ（Lángos）」も楽しめます。屋台の品ぞろえは会場ごとに異なります。
 
-:::article-card christmas-market-food-guide
+[屋台の料理を写真とドイツ語の看板名で選ぶ](/germany/ja/events/columns/christmas-market-food-guide/)
 
 お土産には木製オーナメント、キャンドル、陶器、焼き菓子、会場ごとに異なるデザインのマグカップなどがおすすめです。[グリューワインの楽しみ方](/germany/ja/events/columns/gluehwein-christmas-market-guide/)も出発前にチェックしてみてください。
 
@@ -425,9 +427,7 @@ Wie hoch ist das Pfand pro Tasse? | カップ1個の保証金はいくらです�
 Wo ist die Toilette? | トイレはどこですか？ | baf64737e32d626643635bbbe24a9824
 :::
 
-注文やカップの返却は、音声付きの実践会話で練習できます。
-
-:::article-card christmas-market-phrases
+[屋台での注文とマグの返却を音声付き会話で練習する](/germany/ja/learn-german/christmas-market-phrases/)
 
 ### 予算の目安
 

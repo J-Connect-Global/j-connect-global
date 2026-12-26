@@ -268,7 +268,7 @@ image_credit: "Corradox"
 
 [主催者：2026年の屋台一覧](https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf) ／ [出店者：Ardennen-Grillのメニュー](https://loosen.ac/gastronomie/)
 
-:::article-card christmas-market-food-guide
+[屋台の料理・菓子・温かい飲み物の選び方](/germany/ja/events/columns/christmas-market-food-guide/)
 
 ### 屋台での注文・支払い
 
@@ -276,7 +276,7 @@ image_credit: "Corradox"
 
 屋台で使うひと言：**Eine Tüte Printen, bitte.**（プリンテンを一袋お願いします）／ **Ist das ohne Alkohol?**（アルコールなしですか？）／ **Kann ich mit Karte zahlen?**（カードで払えますか？）
 
-:::article-card christmas-market-phrases
+[屋台の注文・支払い・カップ返却を音声付きで練習する](/germany/ja/learn-german/christmas-market-phrases/)
 
 ### カップの保証金と滞在全体の予算
 

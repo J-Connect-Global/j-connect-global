@@ -202,7 +202,7 @@ for (const edition of ['ja', 'en']) {
     await expect(foodTable).toHaveCount(1);
     expect(await foodTable.locator('.cologne-food-card').count()).toBeGreaterThanOrEqual(4);
     await expect(article.locator('#cologne-food-note')).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : /Food illustrations:/);
-    const phraseLink = article.locator(`.reader-inline-card a[data-reader-card][href="/germany/${edition}/learn-german/christmas-market-phrases/"]`);
+    const phraseLink = article.locator(`p > a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`);
     await expect(phraseLink).toHaveCount(1);
     if (edition === 'en') {
       expect(await article.innerText(), 'English prose and photo credits must be translated').not.toMatch(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u);

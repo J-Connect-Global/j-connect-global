@@ -4,7 +4,7 @@ id: "E034"
 content_type: "event"
 category: "遊び・スポーツ・家族"
 title: "NRWのアイスリンク2026/27｜デュッセルドルフ・ケルン・エッセンの期間と料金"
-summary: "3会場で12月25日に滑れるのはデュッセルドルフだけ。2027年元日は3会場とも営業予定（デュッセルドルフは13〜19時）。祝日の営業時間、子ども料金、家族4人の貸し靴込みの総額を比べます。"
+summary: "大みそかに滑れるのはデュッセルドルフとケルン。元日は3会場が営業予定です。冬休みの滑走時間と、子どもを含む家族4人の貸し靴込み料金を比べます。"
 official_sources:
   - title: "ハインツェルの冬のおとぎ話（ケルン）：スケートリンクの時間と料金2026"
     url: "https://www.heinzels-wintermaerchen.de/eislaufen/"
@@ -40,14 +40,14 @@ related_articles: ["christmas-markets-duesseldorf", "cologne-christmas-markets-2
 city: "NRW"
 location: "デュッセルドルフのコルネリウス広場、ケルンのホイマルクト広場、エッセンのツォルフェアアイン旧コークス工場"
 event_date: "2026-11-06〜2027-01-10（会場により異なる）"
-next_review: "2026-12-24"
+next_review: "2027-01-05"
 tags: ["スケート", "家族向け", "冬休み", "ケルン", "エッセン", "デュッセルドルフ", "2026年12月", "2027年1月"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-12-22"
-last_verified: "2026-12-22"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/nrw-ice-rinks-winter-2026-27/"
 official_url: ""
 image: "/assets/img/events/nrw-ice-rinks-winter-2026-27.webp"
@@ -58,7 +58,7 @@ image_credit: "J-Connect編集部（AI生成画像）"
 
 # NRWのアイスリンク2026/27｜デュッセルドルフ・ケルン・エッセンの期間と料金
 
-12月25日に家族で滑るなら、3会場のうち開いているのはデュッセルドルフだけです。初めての一歩をゆっくり練習したいなら、ペンギンにつかまって滑れるエッセンの開場直後。冬休みが明けた1月7〜10日も、ケルンの騎馬像やデュッセルドルフの噴水の周りには、もう少し氷が残ります。
+大みそかに滑るなら、デュッセルドルフは11〜18時、ケルンは11時〜20時45分。エッセンは休業です。元日は3会場とも営業予定で、午前中に滑れるのはケルンです。エッセンの最終日は1月6日、デュッセルドルフとケルンは1月10日です。
 
 ## 3会場の開催期間と料金｜家族4人で靴を借りるといくら？
 
@@ -106,6 +106,8 @@ NRW州の学校のクリスマス休暇は2026年12月23日（水）から2027�
 
 [デュッセルドルフの例外日](https://deg-winterwelt.de/oeffnungszeiten) · [ケルンの滑走時間](https://www.heinzels-wintermaerchen.de/eislaufen/) · [エッセンのシーズン案内（PDF）](https://www.zollverein.de/app/uploads/2026/11/Flyer-Zollverein-Eisbahn-2026-2027.pdf) · [NRW州の学校休暇](/germany/ja/living/nrw-school-holidays-2026-2027/) · [年末年始の買い物と交通](/germany/ja/living/nrw-christmas-opening-hours-2026/)
 
+デュッセルドルフの主催者ページでは、「Eisbahn & Eisstockschießen」がリンクの欄です。元日に「Füchschen Alm」の欄だけを見ると休業と表示されますが、リンクの予定は13〜19時です。エッセンの1月2日20時からのアイスディスコは、昼間の滑走とは券が分かれます。
+
 ## 1. デュッセルドルフ｜並木道の先、噴水を囲むケー・オン・アイス [Google マップ](https://www.google.com/maps/search/?api=1&query=51.22581124%2C6.77890778)
 
 :::photo-gallery
@@ -114,7 +116,7 @@ NRW州の学校のクリスマス休暇は2026年12月23日（水）から2027�
 ![雨の夜に上から見た氷面と、リンクの周りに並ぶ屋台（2017年11月）](/assets/images/events/nrw-ice-duesseldorf-03.webp "雨の夜に上から見た氷面と、リンクの周りに並ぶ屋台（2017年11月）")
 ![リンクのない季節のコルネリウス広場。中央の噴水の向こうにケーニヒスアレーが続く（2019年5月）](/assets/images/events/nrw-ice-duesseldorf-04.webp "リンクのない季節のコルネリウス広場。中央の噴水の向こうにケーニヒスアレーが続く（2019年5月）")
 ![広場の花壇越しに見える百貨店。冬の全景写真と見比べてみよう（2019年9月）](/assets/images/events/nrw-ice-duesseldorf-05.webp "広場の花壇越しに見える百貨店。冬の全景写真と見比べてみよう（2019年9月）")
-![コルネリウス広場からシャドウ広場へ抜ける道（2019年5月）](/assets/images/events/nrw-ice-duesseldorf-06.webp "コルネリウス広場からシャドウ広場へ抜ける道（2019年5月）")
+![コルネリウス広場からシャドウ広場へ抜ける道（2019年5月）](/assets/images/events/nrw-ice-duesseldorf-06.webp "シャドウ広場への道（2019年5月）")
 :::
 
 水路に沿って並木が続くケーニヒスアレー。通りの北端にあるコルネリウス広場を春に訪れると、真ん中には大きな噴水、その周りには花壇があります。冬の写真で同じ噴水を探すと、光の筋が傘のように広がる、その中心に見つかります。子どもと一緒に氷の上から見上げれば、噴水の高さもよく分かります。

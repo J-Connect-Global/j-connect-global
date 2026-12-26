@@ -903,38 +903,81 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-07-16",
-    "tags": ["DW", "Nicos Weg", "無料教材"],
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
+    "tags": [
+      "DW",
+      "Nicos Weg",
+      "無料教材"
+    ],
     "home_visible": false,
     "home_order": 210,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/dw-nicos-weg-guide/",
-    "situation": ["shopping", "phone", "medical", "administration"],
-    "goal": ["daily-life", "new-arrival"],
-    "level": ["A1", "A2", "B1"],
-    "skill": ["listening", "reading"],
-    "duration": ["15min"],
-    "resource_skills": ["listening", "reading"],
-    "resource_format": ["video", "website"],
-    "resource_level": ["A1", "A2", "B1"],
-    "resource_price_type": ["free"],
+    "situation": [
+      "shopping",
+      "phone",
+      "medical",
+      "administration"
+    ],
+    "goal": [
+      "daily-life",
+      "new-arrival"
+    ],
+    "level": [
+      "A1",
+      "A2",
+      "B1"
+    ],
+    "skill": [
+      "listening",
+      "reading"
+    ],
+    "duration": [
+      "15min"
+    ],
+    "resource_skills": [
+      "listening",
+      "reading"
+    ],
+    "resource_format": [
+      "video",
+      "website"
+    ],
+    "resource_level": [
+      "A1",
+      "A2",
+      "B1"
+    ],
+    "resource_price_type": [
+      "free"
+    ],
     "official_sources": [
       {
         "title": "DW Learn German",
         "url": "https://learngerman.dw.com/"
+      },
+      {
+        "title": "DW Akademie 2024/25年次報告書（英語、49ページ）",
+        "url": "https://static.dw.com/downloads/73181475/DWA%20Report_2025_EN_WEB250707.pdf#page=49"
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": ["shopping-phrases", "telephone-phrases", "appointment-phrase", "a1-daily-life-german-route", "b1-daily-life-german-route"],
+    "related_articles": [
+      "shopping-phrases",
+      "telephone-phrases",
+      "appointment-phrase",
+      "a1-daily-life-german-route",
+      "b1-daily-life-german-route"
+    ],
     "related_living_guides": [],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-16",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image_caption": "AI生成の編集イメージ。明るい自宅の学習机でヘッドフォンを使ってドイツ語を学ぶ人。",
     "image_credit": "J-Connect",
@@ -953,38 +996,81 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-07-16",
-    "tags": ["Duolingo", "アプリ", "A1"],
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
+    "tags": [
+      "Duolingo",
+      "アプリ",
+      "A1"
+    ],
     "home_visible": false,
     "home_order": 220,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/duolingo-german-guide/",
-    "situation": ["shopping", "phone"],
-    "goal": ["daily-life", "new-arrival"],
-    "level": ["A1", "A2"],
-    "skill": ["reading", "writing", "listening"],
-    "duration": ["5min"],
-    "resource_skills": ["reading", "writing", "listening"],
-    "resource_format": ["app"],
-    "resource_level": ["A1", "A2"],
-    "resource_price_type": ["freemium"],
+    "situation": [
+      "shopping",
+      "phone"
+    ],
+    "goal": [
+      "daily-life",
+      "new-arrival"
+    ],
+    "level": [
+      "A1",
+      "A2"
+    ],
+    "skill": [
+      "reading",
+      "writing",
+      "listening"
+    ],
+    "duration": [
+      "5min"
+    ],
+    "resource_skills": [
+      "reading",
+      "writing",
+      "listening"
+    ],
+    "resource_format": [
+      "app"
+    ],
+    "resource_level": [
+      "A1",
+      "A2"
+    ],
+    "resource_price_type": [
+      "freemium"
+    ],
     "official_sources": [
       {
         "title": "Duolingo German course",
         "url": "https://www.duolingo.com/course/de/en/Learn-German"
+      },
+      {
+        "title": "Duolingo公式：主要コースの学習範囲",
+        "url": "https://blog.duolingo.com/courses-teach-advanced-content/"
+      },
+      {
+        "title": "Goethe-Institut：A2成人向けモデル問題",
+        "url": "https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Modellsatz_Erwachsene.pdf"
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": ["shopping-phrases", "appointment-phrase", "a1-daily-life-german-route", "arrival-german-learning-route"],
+    "related_articles": [
+      "shopping-phrases",
+      "appointment-phrase",
+      "a1-daily-life-german-route",
+      "arrival-german-learning-route"
+    ],
     "related_living_guides": [],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-16",
-      "next_review_due": "2026-12-20"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },

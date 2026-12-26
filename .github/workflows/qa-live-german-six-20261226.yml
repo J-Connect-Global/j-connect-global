@@ -1,0 +1,94 @@
+name: Live six German learning guides
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-german-six-20261226.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-german:
+    if: github.head_ref == 'qa/live-german-six-20261226' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned Chromium test dependency
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+      - name: Exercise six Japanese and English learning guides on production
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          
+          const origin = 'https://j-connect-global.com';
+          const articles = [{"id":"G005","lang":"ja","path":"/germany/ja/learn-german/landlord-housing-email-phrases/","heading":"会話例1：内見を申し込む"},{"id":"G005","lang":"en","path":"/germany/en/learn-german/landlord-housing-email-phrases/","heading":"Dialogue 1: Arrange a viewing"},{"id":"G006","lang":"ja","path":"/germany/ja/learn-german/kita-school-inquiry-phrases/","heading":"会話例1：Kitaに空きがあるか電話する"},{"id":"G006","lang":"en","path":"/germany/en/learn-german/kita-school-inquiry-phrases/","heading":"Dialogue 1: Phone a nursery about a place"},{"id":"G008","lang":"ja","path":"/germany/ja/learn-german/health-insurance-phrases/","heading":"保険証をなくしたら、受付と保険者にどう聞く？"},{"id":"G008","lang":"en","path":"/germany/en/learn-german/health-insurance-phrases/","heading":"What to ask the practice and your insurer if you lose your card"},{"id":"G010","lang":"ja","path":"/germany/ja/learn-german/parenting-phrases/","heading":"会話例1：朝の引き渡しで子どもの様子を伝える"},{"id":"G010","lang":"en","path":"/germany/en/learn-german/parenting-phrases/","heading":"Dialogue 1: Explain how your child is feeling at drop-off"},{"id":"G013","lang":"ja","path":"/germany/ja/learn-german/arrival-german-learning-route/","heading":"読む順番"},{"id":"G013","lang":"en","path":"/germany/en/learn-german/arrival-german-learning-route/","heading":"Choose your next task"},{"id":"G016","lang":"ja","path":"/germany/ja/learn-german/parenting-german-route/","heading":"園を見つけたら、空きと申込方法を分けて聞く"},{"id":"G016","lang":"en","path":"/germany/en/learn-german/parenting-german-route/","heading":"After finding a Kita, ask about places and applications separately"}];
+          const manifest = async () => {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
+              { cache: 'no-store', signal: AbortSignal.timeout(20000) });
+            assert.equal(response.status, 200);
+            const sha = (await response.json()).commit_sha;
+            assert.match(sha, /^[a-f0-9]{40}$/);
+            return sha;
+          };
+          const before = await manifest();
+          const browser = await chromium.launch();
+          const results = [];
+          const checks = articles.flatMap(article => [390, 768, 1440].map(width => ({ ...article, width })));
+          const verify = async ({ id, lang, path, heading, width }) => {
+            const page = await browser.newPage({ viewport: { width, height: 900 } });
+            try {
+              page.setDefaultTimeout(10000);
+              await page.addInitScript(() => window === window.top && localStorage.setItem('jconnect_cookie_consent', 'denied'));
+              const errors = [];
+              page.on('pageerror', e => errors.push(e.message));
+              const r = await page.goto(origin + path + '?qa=' + Date.now(), { waitUntil: 'domcontentloaded', timeout: 30000 });
+              assert.equal(r.status(), 200);
+              assert.equal(new URL(page.url()).pathname, path);
+              assert.equal(await page.locator('html').getAttribute('lang'), lang);
+              assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), origin + path);
+              const body = page.locator('.article-body');
+              const target = body.getByRole('heading', { name: heading, exact: true });
+              await target.waitFor();
+              assert.equal(await target.count(), 1);
+              const examples = await body.locator('[lang="de"][data-learn-de]').count();
+              assert(examples >= (id === 'G013' || id === 'G016' ? 1 : 15), id + ' is missing its German examples');
+              const image = page.locator('main img[src]').first();
+              await image.scrollIntoViewIfNeeded();
+              assert(await image.evaluate(async img => { await img.decode(); return img.naturalWidth > 0; }));
+              const summary = page.locator('.article-mobile-toc summary');
+              if (await summary.isVisible()) await summary.click();
+              const jump = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+              const href = await jump.getAttribute('href');
+              assert(href?.startsWith('#'));
+              await jump.click();
+              assert.equal(decodeURIComponent(new URL(page.url()).hash), decodeURIComponent(href));
+              assert(await page.evaluate(v => document.getElementById(decodeURIComponent(v.slice(1))) !== null, href));
+              assert(await page.evaluate(w => document.documentElement.scrollWidth <= w + 2, width));
+              assert.deepEqual(errors, []);
+              const result = { id, lang, width, heading, examples, image: true, toc: true, overflow: 0, errors: 0 };
+              results.push(result);
+              console.log(JSON.stringify(result));
+            } finally {
+              await page.close();
+            }
+          };
+          try {
+            for (let i = 0; i < checks.length; i += 3) await Promise.all(checks.slice(i, i + 3).map(verify));
+          } finally {
+            await browser.close();
+          }
+          assert.equal(await manifest(), before, 'Production changed during the test');
+          assert.equal(results.length, 36);
+          console.log(JSON.stringify({deployment:before,cases:results}));
+          JS

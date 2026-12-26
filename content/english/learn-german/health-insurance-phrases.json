@@ -173,6 +173,6 @@
   "公的健康保険のカードを紛失し、明日受診するという設定です。受付で Ersatzbescheinigung と言われたら、再発行されるカードのことでしょうか。": "Imagine you have lost your statutory health insurance card and have an appointment tomorrow. The receptionist mentions an Ersatzbescheinigung. Does that mean a new card?",
   "ここで必要なのは、保険に加入していることをカードの代わりに示す証明書です。まず受付に、保険者のアプリから電子証明を依頼するための送付先を聞きます。": "It means proof of insurance you can use in place of the card. First ask the practice which address to select when requesting the electronic certificate in your insurer’s app.",
   "「保険者のアプリで、どのKIMアドレスを選べばよいですか？」。KIMは医療機関などが使う安全な通信の仕組みです。": "“Which KIM address should I select in my insurer’s app?” KIM is a secure messaging system used by healthcare providers.",
-  "「アプリが使えません。紙の代替証明書を発行していただけますか？」。こちらは保険者への質問です。受診日に間に合うか、受け取り方も確認しましょう。": "“I can’t use the app. Could you issue a paper replacement certificate?” Ask your insurer this question and check how to get it in time for your appointment.",
+  "「アプリが使えません。紙の代替証明書を発行していただけますか？」。こちらは保険者への質問です。受診日に間に合うか、受け取り方も確認しましょう。電子証明を依頼したあと、診療所に「Ist die Ersatzbescheinigung bei Ihnen angekommen?（代替証明書はそちらに届きましたか？）」と聞く練習をしておくと、受診前に受領を確認できます。": "“I can’t use the app. Could you issue a paper replacement certificate?” Ask your insurer this question and check how to get it in time for your appointment. If you have requested an electronic certificate, practise asking the practice “Ist die Ersatzbescheinigung bei Ihnen angekommen?” (“Have you received the replacement certificate?”).",
   "ドイツ連邦保険医協会（KBV）の保険証と代替証明の案内": "KBV guide to health cards and replacement certificates"
 }

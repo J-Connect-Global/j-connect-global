@@ -7,8 +7,9 @@ summary: "病院・美容室・役所の予約に使うドイツ語を、電話�
 status: "published"
 published: true
 published_at: "2026-06-09"
-updated_at: "2026-12-02"
-last_verified: "2026-10-19"
+official_sources: [{"title":"市民窓口の予約案内（2026年12月26日確認）","url":"https://www.duesseldorf.de/einwohnerangelegenheiten/"}]
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
 next_review: "2027-04-19"
 tags: ["予約", "電話", "メール", "キャンセル", "日時変更", "A1", "A2"]
 canonical_url: "/germany/ja/learn-german/appointment-phrase/"
@@ -69,7 +70,17 @@ related_articles: ["telephone-phrases", "hospital-phrases", "behoerde-anmeldung-
 | 受付 | Genau. Auf welchen Namen darf ich den Termin eintragen? | そのとおりです。どのお名前で予約を入れましょうか。 |
 | 自分 | Auf den Namen [氏名]. Könnten Sie mir die Bestätigung bitte per E-Mail schicken? | [氏名]でお願いします。メールで確認を送っていただけますか。 |
 
-用件を入れ替えるなら、`für eine Beratung`（相談）、`zur Anmeldung`（登録）のようにします。役所の登録手続きで使う表現は[住民登録のフレーズ集](/germany/ja/learn-german/behoerde-anmeldung-phrases/)にあります。
+用件を差し替えるときは、前置詞も含めて一つのまとまりとして選びましょう。次の3文はそのまま使えます。
+
+| 場面 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 相談 | Ich hätte gern einen Termin für eine Beratung. | 相談の予約を取りたいです。 |
+| 登録 | Ich hätte gern einen Termin zur Anmeldung. | 登録の予約を取りたいです。 |
+| カット | Ich hätte gern einen Termin zum Haareschneiden. | カットの予約を取りたいです。 |
+
+für の後ろにそのまま zur Anmeldung を入れないように注意してください。
+
+役所の登録手続きで使う表現は[住民登録のフレーズ集](/germany/ja/learn-german/behoerde-anmeldung-phrases/)にあります。
 
 ![スマートフォンで予約の電話をしながらメモをとる人](/assets/images/learn-german/appointment-phrase-scene-20261202.webp "AI生成の編集イメージ。スマートフォンで予約の電話をしながらメモをとる人。")
 
@@ -96,6 +107,18 @@ related_articles: ["telephone-phrases", "hospital-phrases", "behoerde-anmeldung-
 | Bringen Sie bitte Ihren Ausweis mit. | Ja, den bringe ich mit. Brauche ich noch weitere Unterlagen? | 身分証を持参してください。／はい、持参します。ほかにも書類が必要ですか。 |
 
 用件を聞かれたら、受付で必要な判断ができる程度に答えます。「詳しくは当日に説明します」だけで、予約の種類や緊急度に必要な情報まで省かないようにしてください。
+
+## 電話を切る前の確認：予約は確定した？
+
+「空きがある」という回答と、「あなたの名前で予約が入った」という回答は別です。以下は予約担当者からの架空の返答例です。次に何を聞けばよいか練習しましょう。
+
+| 相手の言い方 | 返答例 | 日本語 |
+| --- | --- | --- |
+| Wir hätten noch etwas frei. | Kann ich diesen Termin verbindlich buchen? | まだ空きがあります。／この日時で正式に予約できますか。 |
+| Ich habe Sie eingetragen. | Wo genau findet der Termin statt? | 予約を入れました。／予約の場所は具体的にどこですか。 |
+| Wir melden uns bei Ihnen. | Wann kann ich mit einer Rückmeldung rechnen? | こちらから連絡します。／いつ頃お返事をいただけますか。 |
+
+3つの返答はそれぞれ「予約を確定できるか」「場所はどこか」「いつ返答が来るか」を尋ねる練習です。予定表には日時・場所・確定済みかどうかをメモしておきましょう。
 
 ## メールで新しく予約する
 
@@ -142,6 +165,8 @@ related_articles: ["telephone-phrases", "hospital-phrases", "behoerde-anmeldung-
 **日本語：** 残念ですが、[日付][時刻]の[氏名]での予約をキャンセルしなければなりません。取り消しの確認を簡単にお送りください。ご理解ありがとうございます。
 
 期限や費用、電話・予約サイト等の指定された連絡方法は、予約先の案内を確認します。`Bis wann kann ich den Termin absagen?`（いつまでに取り消せますか）、`Fallen bei einer kurzfristigen Absage Kosten an?`（直前の取り消しには費用がかかりますか）と聞けます。直前の場合はメールを送って終わりにせず、予約先が指定する方法で連絡してください。
+
+練習には[市民窓口の予約案内](https://www.duesseldorf.de/einwohnerangelegenheiten/)を開き、用件を一つ選びます。「Ich brauche einen Termin zur Anmeldung.（住民登録の予約が必要です）」に続けて、「Gibt es auch nach 15 Uhr noch einen freien Termin?（15時を過ぎても空きがありますか）」と時間を絞ってみましょう。
 
 ## 次に読む記事
 

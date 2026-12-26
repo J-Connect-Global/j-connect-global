@@ -7,11 +7,13 @@ summary: "Kita・保育ママ・学校への空き確認、見学、待機リス
 status: "published"
 published: true
 published_at: "2026-06-19"
-last_verified: "2026-06-19"
+last_verified: "2026-12-26"
+next_review: "2027-06-26"
 tags: ["Kita","学校","メール"]
 canonical_url: "/germany/ja/learn-german/kita-school-inquiry-phrases/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-12-02"
+official_sources: [{"title":"デュッセルドルフ市のKita-Navigator利用案内（2026年12月26日確認）","url":"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/5237/show"}]
+updated_at: "2026-12-26"
 ---
 
 # Kita・学校への問い合わせで使うドイツ語｜空き確認・見学・待機リスト・メール
@@ -19,6 +21,16 @@ updated_at: "2026-12-02"
 ドイツで保育先や学校を探すときは、子どもの年齢、希望開始時期、預かり時間を簡潔に伝えることが大切です。このガイドでは、Kita、保育ママ、学校への問い合わせから、見学予約、待機リスト、必要書類、慣らし保育の質問まで、電話とメールで使えるドイツ語を日本語訳付きで紹介します。会話例の内容は個々の施設に合わせて調整できます。
 
 ## 問い合わせ前に準備する情報
+
+Kita・Tagespflege（保育ママ）への相談と学校への入学・転入相談では、最初に伝える情報が異なります。必要な情報だけを使い、正式な申込み方法や書類は自治体・施設の案内を確認しましょう。
+
+| 用件 | 最初に伝えること | ドイツ語 | 日本語 |
+| --- | --- | --- | --- |
+| Kita・保育ママ | 希望開始月と年齢 | Können wir uns für einen Betreuungsplatz bewerben? | 保育枠に申し込めますか。 |
+| 学校の入学 | 居住地域と入学予定年度 | An welche Stelle sollen wir uns wegen der Schulanmeldung wenden? | 入学のためにどの窓口に問い合わせればよいですか。 |
+| 転入 | 転居予定と学年 | Wie läuft der Schulwechsel ab? | 転校の手続きはどのように進みますか。 |
+
+次の準備表は主に保育先への問い合わせに使います。初回の相談では氏名や生年月日を一律に送る必要があると考えず、先方が必要とする項目と提出方法を確認してください。
 
 | 準備すること | ドイツ語 | 記入例 |
 | --- | --- | --- |
@@ -146,7 +158,7 @@ updated_at: "2026-12-02"
 
 日本語：そちらの施設に興味があり、見学したいです。[日付]か、別候補の[日付]に見学できますか。
 
-### 3. 待機リストの状況を確認する
+### 3. 問い合わせ後に状況を確認する
 
 **件名：** Rückfrage zum Betreuungsplatz – [Name des Kindes]
 
@@ -160,6 +172,12 @@ updated_at: "2026-12-02"
 > [Name]
 
 日本語：[日付]に保育枠を問い合わせました。その後の状況や、追加で必要な情報があるか確認したいです。
+
+既に待機リストに登録済みの場合は、次の文で登録状況を確認できます。
+
+| ドイツ語 | 日本語 |
+| --- | --- |
+| Könnten Sie uns bitte mitteilen, ob unser Kind noch auf der Warteliste steht? | 子どもが現在も待機リストに載っているか教えていただけますか。 |
 
 ### 4. 学校への登録に必要な書類を尋ねる
 
@@ -196,6 +214,8 @@ updated_at: "2026-12-02"
 - 希望する保育形態や対象施設で必要な申込手順を確認する。
 - 見学希望であれば候補日を二つ程度挙げる。
 - 施設の指示に沿って必要情報だけを送る。
+
+例えば、[デュッセルドルフ市のKita-Navigator案内](https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/5237/show)には Vormerkung という語が出てきます。「Ist unsere Vormerkung bei Ihnen eingegangen?（希望登録は届いていますか）」と受け付けを確認し、入園の可否は「Wann erfahren wir, ob wir einen Platz bekommen?（入園できるかはいつ分かりますか）」と別に尋ねましょう。
 
 ## 関連記事
 

@@ -643,38 +643,18 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-12-26",
     "last_verified": "2026-12-26",
-    "tags": [
-      "仕事探し",
-      "メール",
-      "B1"
-    ],
+    "tags": ["仕事探し", "メール", "B1"],
     "home_visible": false,
     "home_order": 150,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/job-seeker-german-route/",
-    "situation": [
-      "work",
-      "business-email",
-      "phone"
-    ],
-    "goal": [
-      "employment"
-    ],
-    "level": [
-      "A2",
-      "B1"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "reading",
-      "writing"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["work", "business-email", "phone"],
+    "goal": ["employment"],
+    "level": ["A2", "B1"],
+    "skill": ["speaking", "listening", "reading", "writing"],
+    "duration": ["30min"],
     "official_sources": [
       {
         "title": "連邦雇用庁：ドイツで働くための語学力",
@@ -682,18 +662,8 @@
       }
     ],
     "disclaimer_type": "business_language",
-    "related_articles": [
-      "work-email-phrases",
-      "telephone-phrases",
-      "workplace-conversation-phrases",
-      "tandem-language-exchange-guide",
-      "hellotalk-language-exchange-guide",
-      "b2-work-german-route"
-    ],
-    "related_living_guides": [
-      "tax-id-steuernummer-steuerklasse",
-      "bank-account-germany"
-    ],
+    "related_articles": ["work-email-phrases", "telephone-phrases", "workplace-conversation-phrases", "tandem-language-exchange-guide", "hellotalk-language-exchange-guide", "b2-work-german-route"],
+    "related_living_guides": ["tax-id-steuernummer-steuerklasse", "bank-account-germany"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -760,43 +730,18 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-12-26",
     "last_verified": "2026-12-26",
-    "tags": [
-      "B1",
-      "生活ドイツ語",
-      "説明力"
-    ],
+    "tags": ["B1", "生活ドイツ語", "説明力"],
     "home_visible": false,
     "home_order": 170,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/b1-daily-life-german-route/",
-    "situation": [
-      "administration",
-      "medical",
-      "housing",
-      "business-email",
-      "work"
-    ],
-    "goal": [
-      "daily-life",
-      "healthcare",
-      "housing-contract",
-      "employment"
-    ],
-    "level": [
-      "A2",
-      "B1"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "reading",
-      "writing"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["administration", "medical", "housing", "business-email", "work"],
+    "goal": ["daily-life", "healthcare", "housing-contract", "employment"],
+    "level": ["A2", "B1"],
+    "skill": ["speaking", "listening", "reading", "writing"],
+    "duration": ["30min"],
     "official_sources": [
       {
         "title": "Goethe-Institut B1試験の練習教材",
@@ -804,20 +749,8 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "work-email-phrases",
-      "landlord-housing-email-phrases",
-      "health-insurance-phrases",
-      "workplace-conversation-phrases",
-      "zdf-listening-german-guide",
-      "dw-nicos-weg-guide",
-      "vhs-german-course-guide"
-    ],
-    "related_living_guides": [
-      "rent-apartment-germany",
-      "health-insurance-guide",
-      "tax-id-steuernummer-steuerklasse"
-    ],
+    "related_articles": ["work-email-phrases", "landlord-housing-email-phrases", "health-insurance-phrases", "workplace-conversation-phrases", "zdf-listening-german-guide", "dw-nicos-weg-guide", "vhs-german-course-guide"],
+    "related_living_guides": ["rent-apartment-germany", "health-insurance-guide", "tax-id-steuernummer-steuerklasse"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -840,38 +773,18 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-12-26",
     "last_verified": "2026-12-26",
-    "tags": [
-      "B2",
-      "仕事",
-      "職場"
-    ],
+    "tags": ["B2", "仕事", "職場"],
     "home_visible": false,
     "home_order": 180,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/b2-work-german-route/",
-    "situation": [
-      "work",
-      "business-email",
-      "phone"
-    ],
-    "goal": [
-      "employment"
-    ],
-    "level": [
-      "B1",
-      "B2"
-    ],
-    "skill": [
-      "speaking",
-      "listening",
-      "reading",
-      "writing"
-    ],
-    "duration": [
-      "30min"
-    ],
+    "situation": ["work", "business-email", "phone"],
+    "goal": ["employment"],
+    "level": ["B1", "B2"],
+    "skill": ["speaking", "listening", "reading", "writing"],
+    "duration": ["30min"],
     "official_sources": [
       {
         "title": "Goethe-Institut B2試験の練習教材",
@@ -879,17 +792,8 @@
       }
     ],
     "disclaimer_type": "business_language",
-    "related_articles": [
-      "work-email-phrases",
-      "workplace-conversation-phrases",
-      "telephone-phrases",
-      "zdf-listening-german-guide",
-      "tandem-language-exchange-guide",
-      "vhs-german-course-guide"
-    ],
-    "related_living_guides": [
-      "tax-id-steuernummer-steuerklasse"
-    ],
+    "related_articles": ["work-email-phrases", "workplace-conversation-phrases", "telephone-phrases", "zdf-listening-german-guide", "tandem-language-exchange-guide", "vhs-german-course-guide"],
+    "related_living_guides": ["tax-id-steuernummer-steuerklasse"],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",

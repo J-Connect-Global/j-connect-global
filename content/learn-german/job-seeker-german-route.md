@@ -105,7 +105,7 @@ image_credit: "J-Connect"
 
 求人票の語学欄が「gute Deutschkenntnisse」だけなら、採用担当者には電話対応や書類作成の頻度を確認しましょう。応募書類を作る前に、その答えをもとに練習する場面を一つ選びます。
 
-<em lang="de">Wie oft muss ich in dieser Position auf Deutsch telefonieren?</em>
+*Wie oft muss ich in dieser Position auf Deutsch telefonieren?*
 
 この職種では、どのくらいの頻度でドイツ語で電話をかけますか？
 

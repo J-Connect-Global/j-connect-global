@@ -1,0 +1,83 @@
+name: Live Bremen photo controls
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-bremen-gallery-20261226.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-bremen-photo-controls:
+    if: github.head_ref == 'qa/live-bremen-gallery-20261226'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned Chromium dependency
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+      - name: Exercise production article photo controls
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+
+          const origin = 'https://j-connect-global.com';
+          const manifest = async () => {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
+              {cache:'no-store', signal:AbortSignal.timeout(20000)});
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          };
+          const before = await manifest();
+          assert.equal(before, '7db86b40c0e0ffe447335c72d160cf645c4c2755');
+          const browser = await chromium.launch();
+          const cases = [];
+          try {
+            for (const lang of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+              const page = await browser.newPage({viewport:{width,height:900}});
+              page.setDefaultTimeout(10000);
+              const response = await page.goto(origin + '/germany/' + lang + '/living/bremen-weekend-trip/',
+                {waitUntil:'domcontentloaded'});
+              assert.equal(response.status(), 200);
+              const galleries = await page.locator('.article-body .article-editorial-photo-gallery').all();
+              assert.equal(galleries.length, 7);
+              let opened = 0, advanced = 0;
+              for (const gallery of galleries) {
+                const anchors = gallery.locator('a.article-inline-image-zoom');
+                assert((await anchors.count()) >= 2);
+                await anchors.first().click();
+                const dialog = page.locator('#jc-article-image-dialog[open]');
+                const image = dialog.locator('img');
+                const first = await image.evaluate(async img => {await img.decode(); return img.src;});
+                opened++;
+                const nextButton = dialog.getByRole('button',
+                  {name:lang === 'ja' ? '次の写真' : 'Next photo', exact:true});
+                if (await nextButton.isVisible()) {
+                  await nextButton.click();
+                  const next = await image.evaluate(async img => {await img.decode();return img.src;});
+                  assert.notEqual(first,next);
+                  advanced++;
+                }
+                await dialog.locator('.jc-article-lightbox-close').click();
+                await dialog.waitFor({state:'hidden'});
+              }
+              cases.push({lang,width,opened,advanced});
+              await page.close();
+            }
+          } finally {
+            await browser.close();
+          }
+          assert.equal(await manifest(), before);
+          assert.equal(cases.length, 6);
+          console.log(JSON.stringify({deployment:before,cases}));
+          JS

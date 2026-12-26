@@ -21,7 +21,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-19"
-updated_at: "2026-10-20"
+updated_at: "2026-12-26"
 last_verified: "2026-10-19"
 canonical_url: "/germany/ja/events/columns/germany-winter-time-2026/"
 official_url: "https://germany.representation.ec.europa.eu/zeitumstellung_de"
@@ -61,6 +61,14 @@ image_credit: "AI-generated editorial image / J-Connect"
 時計を戻した日から、夕方の暗さが一段早く来たように感じます。太陽の動きが一晩で変わるのではなく、社会の時計を標準時へ戻すためです。
 
 仕事や学校の後に散歩していた人は、同じ時刻でも明るさが違います。秋の予定を詰めるより、明るいうちにしたい用事を週末の前半へ置く、帰宅後の過ごし方を室内へ移すなど、季節に合わせた小さな組み替えができます。
+
+いつもより早い時間に出て、同じ曲がり角で木漏れ日の位置を比べてみると、時計と日差しのずれを実感できます。
+
+[秋の森を歩くときの観察のヒント](/germany/ja/events/columns/germany-autumn-forest-walk/)
+
+行きは明るくても、帰りは暗いかもしれません。出発前に前後のライトを点けて確かめましょう。
+
+[自転車のライトと装備を確認する](/germany/ja/living/bicycle-rules-germany/)
 
 ## 廃止案はあるが、今年も変更する
 

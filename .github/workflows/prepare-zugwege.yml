@@ -1,0 +1,21 @@
+name: Prepare parade street references
+on:
+  push:
+    branches: [build/karneval-routes-2027-1226]
+permissions:
+  contents: write
+jobs:
+  street:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y osmium-tool
+      - run: python3 tools/streets.py
+      - name: Save editorial street data in temporary branch only
+        run: |
+          git add tools/streets
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m 'Extract street references from Geofabrik OSM data (ODbL 1.0)'
+            git push origin HEAD:refs/heads/build/karneval-routes-2027-1226
+          fi

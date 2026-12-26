@@ -8,13 +8,19 @@ summary: "ドイツで体調を崩したときの相談先を、かかりつけ�
 status: "published"
 published: true
 published_at: "2026-08-01"
-updated_at: "2026-10-31"
-last_verified: "2026-08-30"
-next_review: "2026-11-30"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-03-26"
 canonical_url: "/germany/ja/living/doctor-appointment-germany/"
 image_alt: "ドイツの診療所で受付に健康保険証を提示する日本人の患者"
 related_articles: ["health-insurance-guide", "pregnancy-birth-germany", "germany-first-30-days", "epa-guide-germany", "japanese-speaking-doctors-germany", "dentist-germany-guide", "christmas-holiday-medical-care-germany"]
 official_sources:
+  - title: "KV Nordrhein｜診療所検索"
+    url: "https://patienten.kvno.de/praxissuche"
+  - title: "116117｜予約仲介と紹介コード"
+    url: "https://www.116117.de/de/terminservice.php"
+  - title: "全国保険医協会（KBV）｜健康保険証と代替の保険証明"
+    url: "https://www.kbv.de/praxis/praxisfuehrung/egk"
   - title: "連邦保健省の健康情報：医師の選び方と予約"
     url: "https://gesund.bund.de/en/arztwahl-und-terminsuche"
   - title: "116117：患者サービス・医師検索・時間外診療"
@@ -60,9 +66,15 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 「ドイツでは必ず紹介状が必要」「紹介状さえあればすぐ診てもらえる」のどちらも正確ではありません。候補の診療所を見つけたら、紹介状の要否、新規患者の受け付け、保険の種類、最短の予約日を確認します。
 
+公的保険で116117の予約仲介を使う場合、専門医の診療科によっては紹介状の予約コード（Vermittlungscode）が必要です。かかりつけ医、眼科、婦人科、小児科の予約や、心理療法の初回相談はコードなしで申し込めます。診療所へ直接申し込む場合や、かかりつけ医を経由する保険契約では条件が異なるため、受付か保険会社に確認しましょう。
+
+[116117｜予約仲介と紹介コード](https://www.116117.de/de/terminservice.php)
+
 ## 医師の探し方
 
-最初に使いやすいのは、連邦保健省の医師検索と、全国共通の患者サービス **116117** です。郵便番号、診療分野、対応言語、バリアフリーなどで候補を絞れます。加入中の健康保険会社が独自の検索・予約支援を提供していることもあります。
+ドイツの診療所を探すときは、116117の医師検索や、デュッセルドルフ・ケルンなど北ライン地域ではKV Nordrheinの診療所検索が使えます。郵便番号と診療分野で絞り、対応言語やバリアフリーの条件も確認します。検索結果に出ても、新規患者を受け付けているかは診療所に直接尋ねてください。
+
+[KV Nordrhein｜診療所検索](https://patienten.kvno.de/praxissuche)
 
 候補が決まったら、地図アプリだけでなく診療所の公式サイトを見ます。確認したいのは、次の四点です。
 
@@ -95,22 +107,13 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 基本は、電子健康保険証、身分証明書、紹介状が必要ならその原本です。加えて、服用中の薬、アレルギー、過去の検査結果、症状が始まった日を一枚にまとめると診察が進みやすくなります。
 
-:::article-info
-**健康保険は立場で選ぶ**
+公的保険のカードが未着・紛失などで手元にない場合は、保険会社に代替証明（Ersatzbescheinigung）を頼みましょう。電子送付を使える場合は、診療所が指定する受取先を確認してから依頼します。紙で受け付ける場合もあるため、受診前に受付へ提示方法を聞いておくと安心です。
 
-保険料だけでなく、家族・将来の収入・帰国・GKV復帰条件も確認します。
+民間保険の場合は、予約時に民間保険で受診することを伝え、当日の持ち物と請求書の受け取り方を確認します。
 
-| 立場 | 確認のポイント |
-| --- | --- |
-| 会社員 | 年収77,400ユーロ以下は原則GKV。超える場合はGKVとPKVを検討。 |
-| 学生 | 年齢・大学区分・就労時間を確認し、入学前に証明を準備。 |
-| 配偶者・子 | GKV家族保険の所得・親の保険条件。 |
-| 自営業 | GKV任意加入かPKVを長期費用・家族込みで比較。 |
+[全国保険医協会（KBV）｜健康保険証と代替の保険証明](https://www.kbv.de/praxis/praxisfuehrung/egk)
 
-立場に合う保険を確認し、保険資格を用意して受診します。
-:::
-
-保険証がまだ届いていない、紛失した、読み取れない場合は、受診前に保険会社へ連絡して加入証明の送付方法を確認します。保険に入っていても、診療所側で資格を確認できなければ、いったん請求を受ける場合があります。
+保険の加入条件や費用は[健康保険の選び方](/germany/ja/living/health-insurance-guide/)で確認できます。
 
 ## 診察中に確認したいこと
 

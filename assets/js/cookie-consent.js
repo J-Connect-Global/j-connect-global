@@ -1,6 +1,6 @@
-// ===============================
+
 // J-Connect Cookie Consent
-// ===============================
+
 
 (function () {
   const GA_MEASUREMENT_ID = "G-BSKBFKQY19";
@@ -38,9 +38,8 @@
     analytics_storage: "denied"
   });
 
-  // -------------------------------
   // GA4 Loader（同意後のみ実行）
-  // -------------------------------
+
   function loadGA() {
     if (analyticsOptOut) return;
     if (!IS_GERMANY_JA_PAGE && !isEditorialPage()) return;
@@ -102,9 +101,8 @@
     return consent;
   }
 
-  // -------------------------------
   // UI生成
-  // -------------------------------
+
   function createBanner() {
     const focusReturnTarget = document.activeElement instanceof HTMLElement
       && document.activeElement !== document.body
@@ -196,9 +194,8 @@
     }
   }
 
-  // -------------------------------
   // 初期処理
-  // -------------------------------
+
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initCookieConsent);
   } else {

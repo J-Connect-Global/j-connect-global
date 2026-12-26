@@ -189,4 +189,107 @@ try {
 } finally {
   await browser.close();
 }
+// Check the local Pages runtime separately from the mocked 200/206 player tests.
+// This runs in an empty temporary working directory without a Cloudflare project.
+import { spawn } from 'node:child_process';
+import { setTimeout as delay } from 'node:timers/promises';
+
+async function rehearseHttp() {
+  const local='http://127.0.0.1:8788';
+  const proc=spawn('npx',['--yes','wrangler@4.53.0','pages','dev',site,
+    '--ip','127.0.0.1','--port','8788','--compatibility-date','2025-11-01'],{
+    cwd:root, detached:true, stdio:['ignore','pipe','pipe'],
+    env:{PATH:process.env.PATH,HOME:root,CI:'true',WRANGLER_SEND_METRICS:'false'}
+  });
+  let tail='';
+  const append=chunk=>{tail=(tail+chunk).slice(-1800)};
+  proc.stdout.on('data',append);
+  proc.stderr.on('data',append);
+  proc.on('error',e=>append(e.message));
+  const get=(path,headers={})=>{
+    const url=new URL(path,local);
+    assert.equal(url.origin,local);
+    return fetch(url,{headers,redirect:'manual',signal:AbortSignal.timeout(15000)});
+  };
+  const identical=async(path,file,mime)=>{
+    const res=await get(path);
+    assert.equal(res.status,200,path);
+    assert.match(res.headers.get('content-type')||'',mime,path);
+    assert(Buffer.from(await res.arrayBuffer()).equals(await readFile(join(site,file))),file);
+  };
+  try {
+    let ready=false;
+    for(let n=0;n<120 && proc.exitCode===null;n++) {
+      const probe=await get('/deployment-manifest.json').catch(()=>null);
+      if (probe) {
+        ready=probe.ok && (await probe.text())===await read('deployment-manifest.json');
+        if(ready) break;
+      }
+      await delay(1000);
+    }
+    assert(ready,'Wrangler did not serve this build: '+tail);
+    await identical('/robots.txt','robots.txt',/text\/plain/);
+    await identical('/sitemap.xml','sitemap.xml',/xml/);
+    await identical('/assets/data/advertising.json','assets/data/advertising.json',/json/);
+    await identical('/assets/js/advertising.mjs','assets/js/advertising.mjs',/javascript/);
+    for(const lang of ['ja','en']) {
+      const dir='germany/'+lang+'/';
+      const query='?category='+encodeURIComponent('家族・子育て');
+      for(const path of ['living/','living/nrw-family-day-trips/','advertising/']) {
+        await identical('/'+dir+path+(path==='living/'?query:''),dir+path+'index.html',/text\/html/);
+      }
+      const redirect=await get('/'+dir+'living/index.html'+query);
+      assert([301,302,307,308].includes(redirect.status));
+      assert.equal(new URL(redirect.headers.get('location'),local).href,local+'/'+dir+'living/'+query);
+    }
+    const missing=await get('/germany/ja/does-not-exist-rehearsal-954/');
+    assert.equal(missing.status,404);
+    await missing.body?.cancel();
+    const routes=[...(await read('sitemap.xml')).matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>new URL(m[1]));
+    assert(routes.length>0);
+    const failures=[];
+    for(let i=0;i<routes.length;i+=6) {
+      await Promise.all(routes.slice(i,i+6).map(async url=>{
+        assert.equal(url.origin,origin);
+        const res=await get(url.pathname);
+        if(res.status!==200 || !res.headers.get('content-type')?.includes('text/html')) {
+          failures.push([url.pathname,res.status]);
+        }
+        await res.arrayBuffer();
+      }));
+    }
+    console.log('Local Pages sitemap HTTP',routes.length,'errors',failures.length,failures.slice(0,5));
+    assert.equal(failures.length,0);
+    // A server can ignore Range. Validate the complete fallback and report its cost.
+    async function segment(path,start,length) {
+      const end=start+length-1;
+      const response=await get('/'+path,{Range:'bytes='+start+'-'+end,'Accept-Encoding':'identity'});
+      const original=await readFile(join(site,path));
+      const data=Buffer.from(await response.arrayBuffer());
+      const type=response.headers.get('content-type');
+      if(path.endsWith('.mp4')) assert.match(type||'',/^video\/mp4/);
+      if(response.status===206) {
+        assert.equal(response.headers.get('content-range'),'bytes '+start+'-'+end+'/'+original.length);
+        assert(data.equals(original.subarray(start,end+1)));
+      } else {
+        assert.equal(response.status,200);
+        assert(data.equals(original));
+      }
+      console.log('Local Pages media',path.split('.').at(-1),type,response.status,'requested',length,'received',data.length);
+    }
+    for(const v of videos) await segment(v.path,v.bytes-4096,4096);
+    const parts=Object.values(index).filter(entry=>entry[1]>0);
+    for(const n of [0,Math.floor(parts.length/2),parts.length-1]) {
+      const [name,start,length]=parts[n];
+      await segment(base+name,start,length);
+    }
+    console.log('Local Pages HTTP checks passed: JA/EN guides, ad links, MIME, query redirects, 404, sitemap and media.');
+  } finally {
+    if(proc.pid) {
+      try {process.kill(-proc.pid,'SIGTERM')} catch(e) {if(e.code!=='ESRCH') throw e}
+    }
+  }
+}
+await rehearseHttp();
+
 console.log('Rehearsal complete. No upload. Video terms, edge behavior and domain cutover remain separate checks.');

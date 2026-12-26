@@ -48,3 +48,26 @@ jobs:
       - run: node scripts/build-pages-artifact.mjs --site-dir _site --commit-sha "${{ github.sha }}"
       - run: npx --no-install playwright install chromium --only-shell
       - run: node scripts/rehearse-pages-free.mjs
+  preview-access:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && vars.AD_PREVIEW_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Confirm the existing private preview challenges anonymous readers
+        env:
+          PROJECT: ${{ vars.AD_PREVIEW_PROJECT }}
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          const project=process.env.PROJECT;
+          assert(/^jconnect-preview-[a-z0-9-]+$/.test(project),'Invalid preview project');
+          // Last verified advertising preview. Do not follow redirects, sign in, or log tokens.
+          const alias='https://preview-973.'+project+'.pages.dev';
+          for (const path of ['/germany/ja/living/?category=家族・子育て','/germany/en/living/?category=家族・子育て','/germany/ja/advertising/','/germany/en/advertising/','/assets/data/advertising.json']) {
+            const response=await fetch(alias+path,{redirect:'manual',signal:AbortSignal.timeout(15000)});
+            await response.body?.cancel();
+            const location=new URL(response.headers.get('location')||'/',alias);
+            console.log(path.split('?')[0],response.status);
+            assert([302,303,307].includes(response.status) && location.protocol==='https:' && location.hostname.endsWith('.cloudflareaccess.com') && location.pathname.startsWith('/cdn-cgi/access/login/'),'Preview Access challenge not verified');
+          }
+          NODE

@@ -8,7 +8,7 @@ summary: "ドイツ西部の街、公園、川辺でよく出会う野鳥を、�
 status: "published"
 published: true
 published_at: "2026-08-05"
-updated_at: "2026-11-30"
+updated_at: "2026-12-26"
 last_verified: "2026-08-30"
 next_review: "2027-02-28"
 canonical_url: "/germany/ja/living/germany-wild-birds-guide/"
@@ -261,6 +261,14 @@ note: 飼育個体に由来する都市の個体群です。
 水鳥へパンを与えるのは避けてください。鳥の栄養に適さず、食べ残しが水質悪化やネズミの増加につながります。観察だけでも、羽づくろい、縄張り争い、子育てなど十分に多くの行動を見られます。
 
 野鳥の名前をすべて暗記する必要はありません。「地面」「木の幹」「水面」「上空」のどこで何をしていたかを覚えると、次に同じ鳥へ会ったとき、街の風景が少し詳しく見えるようになります。
+
+葉が落ちた後、前は見えなかった枝のどこに鳥が止まるか、同じ場所から見上げてみましょう。
+
+[同じ道で季節を比べる森歩き](/germany/ja/events/columns/germany-autumn-forest-walk/)
+
+同じ鳥が餌場に戻ってきたときに迷ったら、調査の数え方を確認してから記録しましょう。
+
+[冬の野鳥調査の数え方](/germany/ja/events/germany-winter-bird-count-2027/)
 
 ## 公式・専門情報
 

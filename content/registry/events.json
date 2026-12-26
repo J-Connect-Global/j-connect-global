@@ -2167,7 +2167,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-15",
     "tags": [
       "孤独",
@@ -2782,7 +2782,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-09-18",
-    "updated_at": "2026-09-18",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-09-17",
     "canonical_url": "/germany/ja/events/columns/germany-autumn-forest-walk/",
     "official_url": "https://www.waldwissen.net/de/lebensraum-wald/baeume-und-waldpflanzen/herbstlliche-laubverfaerbung",
@@ -2996,7 +2996,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-19",
-    "updated_at": "2026-10-20",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-10-19",
     "canonical_url": "/germany/ja/events/columns/germany-winter-time-2026/",
     "official_url": "https://germany.representation.ec.europa.eu/zeitumstellung_de",
@@ -5005,7 +5005,7 @@
       "歴史",
       "NRW"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "duesseldorf-city-guide",
       "nrw-nature-relax-guide",

@@ -90,9 +90,9 @@ Am Freitag, den 20. November, machen wir einen Ausflug. Bitte bringen Sie eine T
 | Muss ich antworten? | 返信が必要か | 参加するかメールで連絡する。 |
 :::
 
-まず3つの質問を声に出し、締切も別に探してください。
+4つの質問を声に出して答えましょう。本文の am Freitag は遠足の日、bis Mittwoch は返信の締切です。参加する場合は、「Mein Kind nimmt am Ausflug teil.」で返事ができます。参加しない場合は、「Mein Kind nimmt nicht am Ausflug teil.」に変えます。
 
-`Wann? Was mitbringen? Muss ich antworten?`
+`Wann? Bis wann? Was mitbringen? Muss ich antworten?`
 
 連絡帳・画面に名前や個人情報がある場合は、外部サービスにそのまま送らないでください。同意書、医療上の指示、緊急連絡先などは意味を推測して記入せず、施設の担当者や通訳支援に確認しましょう。
 

@@ -280,7 +280,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### マーストリヒト（Maastricht）
 
-駅前のWyck地区から聖セルファース橋を渡り、かつての教会を使ったドミニカネン書店へ。旧内陣のカフェで一息入れ、Vrijthof広場からマース河畔へ戻る。
+駅前のWyckから聖セルファース橋を渡って元教会のドミニカネン書店へ。内陣のカフェを出たらVrijthof広場からマース河畔へ。
 
 :::market-venue-gallery
 ![マーストリヒトのマース川に架かる聖セルファース橋](/assets/images/living/t022-maastricht.webp "マーストリヒトのマース川に架かる聖セルファース橋（2013年撮影）")
@@ -293,13 +293,13 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **オランダ・片道**　車 1時間15分～1時間45分。鉄道・バス 2時間30分～3時間30分。Aachen経由など。
-- **おすすめの季節・子連れ**　春・秋。冬は書店とカフェを軸に。書店と広場を中心にすると歩く距離を調整しやすい。ベビーカーなら旧市街の石畳に余裕を見ておく。
-- **現地予算と予約**　大人1人1日€15～35。通常の買い物・街歩きは個人予約不要。講演やイベントに参加する場合は書店の催事案内へ。
-- **現地の目印**　Boekhandel Dominicanen, Dominicanerkerkstraat 1, Maastricht。[施設・観光局の公式案内](https://www.boekhandeldominicanen.nl/contact/adres-en-routebeschrijving) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Boekhandel%20Dominicanen%2C%20Dominicanerkerkstraat%201%2C%20Maastricht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **おすすめの季節・子連れ**　冬は書店とカフェへ。Vrijthofの市場は2026年12月27日まで。28日からは橋と川沿いを散策。石畳はベビーカーでゆっくり。
+- **現地予算と予約**　大人1人1日€15～35。街歩き・買い物は予約不要。講演は書店の催事案内へ。
+- **現地の目印**　Boekhandel Dominicanen, Dominicanerkerkstraat 1, Maastricht。[施設・観光局の公式案内](https://www.boekhandeldominicanen.nl/contact/adres-en-routebeschrijving) ／ [Vrijthofの開催日（2026-12-26確認）](https://www.visitmaastricht.com/en/agenda/1586559747/christmas-market-2) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Boekhandel%20Dominicanen%2C%20Dominicanerkerkstraat%201%2C%20Maastricht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### ハッセルト（Hasselt）
 
-日本庭園で池の鯉、滝、鐘を順に見て、昼は庭園でピクニック。午後は市中心部のGrote Marktへ。車なら庭園を最初の目的地にすると往復の市内移動を減らせる。
+開園期は日本庭園の鯉の池、滝、鐘を巡ってからGrote Marktへ。車なら庭園を先に。休園中は駅から旧市街を抜け、Kolonel DusartpleinのWinterlandへ（2027年1月3日まで）。
 
 :::market-venue-gallery
 ![ハッセルトの日本庭園](/assets/images/living/t022-hasselt.webp "ハッセルトの日本庭園（2026年撮影）")
@@ -313,13 +313,13 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ベルギー・片道**　車 1時間30分〜2時間。鉄道・バス 3時間45分〜4時間45分。ケルン・リエージュ経由でHasselt駅、庭園までの市内移動は別。
-- **おすすめの季節・子連れ**　桜を楽しむ春、葉の色が変わる秋。観光局は園内をベビーカー向けと案内。池の縁では手をつなぎ、ベンチを折り返し地点に。
+- **おすすめの季節・子連れ**　春は桜、秋は紅葉。園内はベビーカーで回れ、池の縁では手をつなぐ。Winterlandは入場無料、スケートなどは有料。市場は2026年12月31日と最終日1月3日は18時まで、元日は12時から。
 - **現地予算と予約**　大人1人1日€20〜40。観光局の大人参考料金は€7。2026年11月1日〜2027年3月1日は休園案内がある。開園日と催事はリンク内の庭園公式で確認。
-- **現地の目印**　日本庭園、Gouverneur Verwilghensingel 15, 3500 Hasselt。[施設・観光局の公式案内](https://www.visitlimburg.be/en/what-to-do/japanese-garden-hasselt) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%AC%E5%BA%AD%E5%9C%92%E3%80%81Gouverneur%20Verwilghensingel%2015%2C%203500%20Hasselt%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
+- **現地の目印**　日本庭園、Gouverneur Verwilghensingel 15, 3500 Hasselt。[施設・観光局の公式案内](https://www.visitlimburg.be/en/what-to-do/japanese-garden-hasselt) ／ [Winterland日程（2026-12-26確認）](https://www.winterland.be/nl/info/faq) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%AC%E5%BA%AD%E5%9C%92%E3%80%81Gouverneur%20Verwilghensingel%2015%2C%203500%20Hasselt%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ### ルーヴェン（Leuven）
 
-Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食後に大ベギン会院へ南下し、川を渡る小橋と赤れんがの家並みを一周する。
+駅からBondgenotenlaanを通って市庁舎前のGrote Marktへ。昼食後は大ベギン会院の小橋と赤れんがの路地へ。
 
 :::market-venue-gallery
 ![ルーヴェンの大ベギン会院を流れるディル川](/assets/images/living/t022-leuven.webp "ルーヴェンの大ベギン会院を流れるディル川（2017年撮影）")
@@ -333,9 +333,9 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 :::
 
 - **ベルギー・片道**　車 2〜2時間45分。鉄道・バス 2時間20分〜3時間40分。Liège-Guilleminsで国内ICへ乗換。
-- **おすすめの季節・子連れ**　春〜秋の散歩日和。石畳は小径車輪が揺れやすい。現在も人が暮らすため、走って遊ぶ休憩は会院の外で。
-- **現地予算と予約**　大人1人1日€15〜35。敷地の個人散策は無料。歴史を詳しく聞きたい人はKU Leuvenの週末ガイドを予約できる（一般€15）。
-- **現地の目印**　大ベギン会院、Groot Begijnhof, 3000 Leuven。[施設・観光局の公式案内](https://www.kuleuven.be/heritage/buildings-and-monuments/grand-beguinage/visit) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E3%83%99%E3%82%AE%E3%83%B3%E4%BC%9A%E9%99%A2%E3%80%81Groot%20Begijnhof%2C%203000%20Leuven%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
+- **おすすめの季節・子連れ**　会院は住宅地で路地は石畳。2026年12月31日は無料の植物園を先に（16時閉園）。元日は植物園休園、会院の散策へ。
+- **現地予算と予約**　大人1人1日€15〜35。散策無料。歴史を聞けるKU Leuvenの週末ガイドは一般€15、予約制。
+- **現地の目印**　大ベギン会院、Groot Begijnhof, 3000 Leuven。[施設・観光局の公式案内](https://www.kuleuven.be/heritage/buildings-and-monuments/grand-beguinage/visit) ／ [植物園の開園日（2026-12-26確認）](https://www.visitleuven.be/en/contact/kruidtuin?start_date=1798412400) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E3%83%99%E3%82%AE%E3%83%B3%E4%BC%9A%E9%99%A2%E3%80%81Groot%20Begijnhof%2C%203000%20Leuven%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ## 1泊2日で行く15か所
 

@@ -107,7 +107,7 @@ official_sources:
 
 ### ナリカラ要塞とアバノトゥバニ（Narikala / Abanotubani）
 
-旧市街の南側の丘に城壁が残り、麓には硫黄温泉地区が広がります。坂の上から赤い屋根と川の両岸を見渡すと、古い城塞都市の地形がよく分かります。温泉地区にはドーム屋根の浴場があり、予約制の個室を選べる施設もあります。営業時間・予約方法は希望の浴場で確認しましょう。[地図で見る](https://www.google.com/maps/search/?api=1&query=Narikala+Fortress+Tbilisi)
+旧市街の南の丘にナリカラの城壁が残り、麓には硫黄温泉街アバノトゥバニが広がります。坂を歩ける日は浴場のドームやジュマ・モスクを見ながら高台へ。坂を避けるなら対岸のリケ公園からロープウェイの運行を確認し、カルトリス・デダ像の周辺から赤い屋根と川の両岸を見渡せます。坂が濡れて運休も重なったら、硫黄温泉街と川沿いに絞ると回りやすくなります。城壁内の見学可否、浴場の営業時間と個室予約は別々に確認してください。[観光局の行き方（2026-12-26確認）](https://georgia.travel/kartlis-deda)・[地図で見る](https://www.google.com/maps/search/?api=1&query=Narikala+Fortress+Tbilisi)
 
 :::photo-gallery
 ![丘の斜面に続くトビリシ旧市街の赤い屋根と城壁](/assets/images/living/georgia-tbilisi-fortress-editorial-photo.webp "ナリカラ要塞周辺から見たトビリシの旧市街（2014年）（撮影：J-Connect編集部）")

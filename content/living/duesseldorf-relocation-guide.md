@@ -18,12 +18,12 @@ official_sources:
     url: "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show"
   - title: "デュッセルドルフ市｜住民登録義務（2026年12月24日確認）"
     url: "https://www.duesseldorf.de/einwohnerangelegenheiten/meldeangelegenheiten/informationen-zur-meldepflicht/"
-  - title: "連邦住民登録法第17条｜登録・抹消（2026年12月24日、公式検索結果参照・直接閲覧未確認）"
-    url: "https://www.gesetze-im-internet.de/bmg/__17.html"
+  - title: "連邦住民登録法第17条｜登録・抹消（2026年12月26日確認）"
+    url: "https://www.gesetze-im-internet.de/bmg/BMG.pdf#page=10"
   - title: "連邦住民登録法第19条｜入居証明（2026年12月24日確認）"
     url: "https://www.gesetze-im-internet.de/bmg/__19.html"
-  - title: "ドイツ外務省｜就労と滞在許可（2026年12月24日、公式検索結果参照・直接閲覧未確認）"
-    url: "https://www.auswaertiges-amt.de/en/visa-service/229964-229964"
+  - title: "ドイツ連邦政府 Make it in Germany｜就労と滞在許可（2026年12月26日確認）"
+    url: "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/2025_Willkommensmappe_EN.pdf#page=12"
   - title: "連邦ポータル｜就労・ビザFAQ（2026年12月24日確認）"
     url: "https://www.make-it-in-germany.com/en/advice-support/faq"
   - title: "デュッセルドルフ市｜外国人局（2026年12月24日確認）"
@@ -32,8 +32,8 @@ official_sources:
     url: "https://www.duesseldorf.de/bv"
   - title: "デュッセルドルフ市｜2025年募集家賃調査（2026年12月24日確認）"
     url: "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/angebotsmieten-in-duesseldorf-2025-gestiegen"
-  - title: "ドイツ民法第551条｜住宅賃貸の敷金（2026年12月24日、公式検索結果参照・直接閲覧未確認）"
-    url: "https://www.gesetze-im-internet.de/bgb/__551.html"
+  - title: "ドイツ民法第551条｜住宅賃貸の敷金（2026年12月26日確認）"
+    url: "https://www.gesetze-im-internet.de/bgb/BGB.pdf#page=161"
   - title: "連邦ポータル｜医療保険（2026年12月24日確認）"
     url: "https://www.make-it-in-germany.com/en/arriving-living/getting-started/health-insurance"
   - title: "116117｜医療当番と緊急時（2026年12月24日確認）"
@@ -78,7 +78,7 @@ image: "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.w
 
 住民登録と滞在許可は同じ手続きではありません。日本国籍の方は一定の条件で渡独後の滞在許可申請が可能ですが、就労を認める許可を得る前に働き始めることはできません。会社と外国人局・在外ドイツ公館の案内を確認し、出発前に処理するか、到着後に申請するかを決めてください。
 
-[ドイツ外務省｜就労のための滞在資格](https://www.auswaertiges-amt.de/en/visa-service/229964-229964)
+[ドイツ連邦政府 Make it in Germany｜就労のための滞在資格](https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/2025_Willkommensmappe_EN.pdf#page=12)
 
 ## あなたはどのケース？
 
@@ -230,7 +230,7 @@ image: "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.w
 
 住宅用賃貸の敷金には、ドイツ民法第551条で原則として共益費を除く月額家賃の3倍までという上限があります。現金による敷金には原則3回の月払いの権利も規定されています。契約の種類や例外を確認し、契約書と支払先を照合して送金してください。
 
-[BGB第551条｜住宅賃貸の敷金](https://www.gesetze-im-internet.de/bgb/__551.html)
+[BGB第551条｜住宅賃貸の敷金](https://www.gesetze-im-internet.de/bgb/BGB.pdf#page=161)
 
 ### 物件応募と内見の順序
 

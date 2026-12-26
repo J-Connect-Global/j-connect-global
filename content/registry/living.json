@@ -3708,7 +3708,16 @@
       "residence-permit-renewal-germany",
       "moving-checklist-germany"
     ],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "連邦登録法：入居後の住民登録",
+        "url": "https://www.gesetze-im-internet.de/bmg/BJNR108410013.html"
+      },
+      {
+        "title": "ドイツ滞在令第41条：日本国籍者等の入国後申請",
+        "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+      }
+    ],
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
@@ -3866,7 +3875,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-05",
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-08-30",
     "tags": [
       "野鳥",

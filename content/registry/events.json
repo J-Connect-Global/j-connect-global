@@ -9210,8 +9210,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-25",
-    "updated_at": "2026-11-25",
-    "last_verified": "2026-11-25",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "クリスマス",
       "電飾",
@@ -9245,6 +9245,10 @@
       {
         "title": "ミュンスター市消防局：クリスマスの防火対策",
         "url": "https://www.stadt-muenster.de/feuerwehr/berufsfeuerwehr/vorbeugender-brandschutz/tipps-fuer-ein-sicheres-weihnachtsfest"
+      },
+      {
+        "title": "EU公式 Your Europe：CE表示と製造者の責任",
+        "url": "https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/indexamp_en.htm"
       }
     ],
     "disclaimer_type": "event",
@@ -9256,14 +9260,15 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（消防協会・VDE・消費者センター・ミュンスター市の公式情報照合）",
-      "last_reviewed_at": "2026-11-25",
-      "next_review_due": "2026-12-15"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-10-15"
     },
     "image": "/assets/img/events/christmas-lights-candles-safety-germany.webp",
     "image_caption": "AI生成の編集イメージ。実際の家庭を撮影したものではありません。",
     "image_credit": "J-Connect編集部（AI生成画像）",
     "content_type": "event",
-    "home_order": 0
+    "home_order": 0,
+    "next_review": "2027-10-15"
   },
   {
     "id": "C034",

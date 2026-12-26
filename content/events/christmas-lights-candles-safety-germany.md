@@ -8,9 +8,9 @@ city: "ドイツ全国"
 location: "家庭・ベランダ・庭"
 event_date: "2026-11-24〜2027-01-06"
 published_at: "2026-11-25"
-updated_at: "2026-11-25"
-last_verified: "2026-11-25"
-next_review: "2026-12-15"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-10-15"
 summary: "ドイツの冬の電飾とろうそくを安全に使うための実用ガイド。GS・CE・IPの違い、屋外用ライトの選び方、子どもやペットがいる家庭の注意点、火災時の112を消防協会・消費者センター・VDEの一次情報で解説します。"
 tags: ["クリスマス", "電飾", "ろうそく", "火災予防", "安全表示", "ドイツ生活"]
 status: "published"
@@ -24,6 +24,8 @@ image_caption: "AI生成の編集イメージ。実際の家庭を撮影した�
 image_credit: "J-Connect編集部（AI生成画像）"
 related_articles: ["christmas-tree-origin-germany", "advent-wreath-calendar-origin", "germany-silvester-fireworks-rules"]
 official_sources:
+  - title: "EU公式 Your Europe：CE表示と製造者の責任"
+    url: "https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/indexamp_en.htm"
   - title: "ドイツ消防協会：クリスマスの安全対策（2025年12月17日）"
     url: "https://www.feuerwehrverband.de/zehn-tipps-des-deutschen-feuerwehrverbandes-fuer-ein-sicheres-weihnachtsfest/"
   - title: "ドイツ消費者センター：省エネ電飾と安全表示（2026年10月29日）"
@@ -35,8 +37,8 @@ official_sources:
 review:
   status: "reviewed"
   reviewed_by: "J-Connect編集部（消防協会・VDE・消費者センター・ミュンスター市の公式情報照合）"
-  last_reviewed_at: "2026-11-25"
-  next_review_due: "2026-12-15"
+  last_reviewed_at: "2026-12-26"
+  next_review_due: "2027-10-15"
 disclaimer_type: "event"
 ---
 
@@ -100,6 +102,8 @@ VDEは屋外用の電飾に少なくともIP44（防まつ形）の保護等級�
 4. **電源の容量を確認する。** 延長コードや電源タップに負荷を集中させないようにします。複数製品をつなぐ場合は説明書の上限を守ります。
 5. **設置場所を確認する。** 乾いた枝、紙、カーテン、暖房器具の近くを避けます。
 6. **外出・就寝前に消灯する。** VDEは電飾を無人の状態で電源につないだままにしないよう注意を促しています。
+
+片づける前に、ライト本体とアダプターの表示が読めるか確認しておきましょう。次の冬にベランダへ出すときは、両方の表示と説明書を照合します。家のマークなどで屋内専用と示された部品は屋外に出さず、用途が分からないものは屋外用として使わないでください。
 
 ## ろうそくと子ども・ペットのいる家庭
 

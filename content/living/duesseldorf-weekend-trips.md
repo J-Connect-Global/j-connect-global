@@ -198,10 +198,10 @@ official_sources:
 ![白い動物の輪郭をかたどった入口付近の広場（2006年）](/assets/images/living/new-year-trips-muenster-03.webp "白い動物の輪郭をかたどった入口付近の広場（2006年）")
 :::
 
-- **ドイツ・片道**　車 1時間20分〜2時間。鉄道・バス 1時間15分〜1時間50分でMünster Hbf。湖西側の博物館へはさらに市バス。
+- **ドイツ・片道**　車 1時間20分〜2時間。鉄道・バス 1時間15分〜1時間50分でMünster Hbf。博物館へは14番バスのZoo/Naturkundemuseum行き。
 - **おすすめの季節・子連れ**　春〜秋／雨ならプラネタリウム。湖一周を前提にせず、子どもが疲れたら西岸からバスで戻る。プラネタリウムは対象年齢と上映言語で選ぶ。
-- **現地予算と予約**　大人1人1日€20〜50。プラネタリウムの希望回は公式ショップで確保。館は工事による展示・入口の変更案内も掲載。
-- **現地の目印**　LWL-Museum für Naturkunde、Sentruper Straße 285、48161 Münster。[施設・観光局の公式案内](https://www.lwl-naturkundemuseum-muenster.de/de/mein-besuch/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=LWL-Museum%20f%C3%BCr%20Naturkunde%E3%80%81Sentruper%20Stra%C3%9Fe%20285%E3%80%8148161%20M%C3%BCnster%20%E3%83%89%E3%82%A4%E3%83%84)
+- **現地予算と予約**　大人1日€20〜50の目安。展示は大晦日休館、元日9〜18時。大晦日は湖岸散歩へ。プラネタリウムは上映時刻・年齢・言語を確認して別に予約。
+- **現地の目印**　LWL-Museum für Naturkunde、Sentruper Straße 285、48161 Münster。[博物館の開館日と料金](https://www.lwl-naturkundemuseum-muenster.de/de/besucherservice/oeffnungszeiten-und-preise/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=LWL-Museum%20f%C3%BCr%20Naturkunde%E3%80%81Sentruper%20Stra%C3%9Fe%20285%E3%80%8148161%20M%C3%BCnster%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### モンシャウ｜織物商の館と木組みの町
 

@@ -114,9 +114,9 @@
   "Drachenfelsbahn山麓駅、Drachenfelsstraße 53、Königswinter。": "Drachenfelsbahnhof, Drachenfelsstraße 53, Königswinter",
   "ミュンスター｜アー湖と自然史博物館": "Münster: Aasee and the natural history museum",
   "午前にプリンツィパルマルクトのアーケードを歩き、午後は市バスで自然史博物館へ。晴れていれば帰りにアー湖の岸を一部歩く。": "Walk beneath the arcades on Prinzipalmarkt in the morning and take a city bus to the natural history museum in the afternoon. In good weather, walk along part of the Aasee on your way back.",
-  "車 1時間20分〜2時間。鉄道・バス 1時間15分〜1時間50分でMünster Hbf。湖西側の博物館へはさらに市バス。": "By car: 1 hour 20 minutes–2 hours. By public transport: 1 hour 15 minutes–1 hour 50 minutes to Münster Hbf, then a local bus to the museum on the west side of the lake.",
+  "車 1時間20分〜2時間。鉄道・バス 1時間15分〜1時間50分でMünster Hbf。博物館へは14番バスのZoo/Naturkundemuseum行き。": "By car: 1 hour 20 minutes–2 hours. By public transport: 1 hour 15 minutes–1 hour 50 minutes to Münster Hbf. Then take bus 14 towards Zoo/Naturkundemuseum.",
   "春〜秋／雨ならプラネタリウム。湖一周を前提にせず、子どもが疲れたら西岸からバスで戻る。プラネタリウムは対象年齢と上映言語で選ぶ。": "Spring to autumn; in rainy weather, visit the planetarium. Do not assume a full loop around the lake. If children get tired, return by bus from the west shore. Choose the planetarium show based on age suitability and language of presentation.",
-  "大人1人1日€20〜50。プラネタリウムの希望回は公式ショップで確保。館は工事による展示・入口の変更案内も掲載。": "Adults: €20–50 per person per day. To secure preferred show times at the planetarium, book in advance via the official shop. The museum may change exhibitions or entrances due to construction, and such updates are published in advance.",
+  "大人1日€20〜50の目安。展示は大晦日休館、元日9〜18時。大晦日は湖岸散歩へ。プラネタリウムは上映時刻・年齢・言語を確認して別に予約。": "Suggested day budget €20–50 per adult. Exhibitions close on New Year’s Eve and open 09:00–18:00 on New Year’s Day. Walk by the lake on 31 December. Book planetarium shows separately after checking time, age and language.",
   "モンシャウ｜織物商の館と木組みの町": "Monschau | The Textile Merchant’s House and Timber-Frame Town",
   "車 1時間15分〜1時間55分。鉄道・バス 2時間30分〜3時間30分。Aachen-Rothe Erdeから急行バスでMonschau Altstadtへ。": "By car: 1 hour 15 minutes to 1 hour 55 minutes. By rail and bus: 2 hours 30 minutes to 3 hours 30 minutes. Take a fast bus from Aachen-Rothe Erde to Monschau Altstadt.",
   "春〜秋／冬は街歩き。谷底の石畳と坂上の城跡では歩きやすさが違う。乳幼児連れは川沿いに絞ると休憩場所を確保しやすい。": "Best in spring to autumn; winter is ideal for walking. The walkability differs between the stone-paved valley floor and the hilltop castle ruins. For young children or infants, focus on the riverbank to ensure convenient rest areas.",
@@ -822,5 +822,6 @@
   "ルール川の小橋から木組みの家並みへ。織物商の邸宅Rotes Hausは冬季休館。冬は川沿いと広場の街歩きにし、館内が目当てなら4月以降に。": "Start at the little bridge over the Rur and walk past the timber-framed houses. The cloth merchant’s Rotes Haus closes for winter. Walk the river and town square in winter, or come from April to see inside.",
   "冬の特別期は2027年1月10日まで。1月11日〜2月12日は全園休園。再開後の閑散期は歴史的建物の内部を見られず、園内トラムも休止。入園日と公開範囲を先に確認。": "The winter programme runs through 10 January 2027. The museum closes completely from 11 January to 12 February. In the low season after reopening, the historic buildings and museum tram are unavailable. Check the calendar before travelling.",
   "庭園・宮殿の開門時間": "Garden and palace opening hours",
-  "大聖堂の開館時間": "Cathedral opening hours"
+  "大聖堂の開館時間": "Cathedral opening hours",
+  "博物館の開館日と料金": "Museum hours and admission"
 }

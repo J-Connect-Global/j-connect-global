@@ -30,14 +30,14 @@ related_articles: ["hamburg-weekend-trip", "christmas-market-phrases", "gluehwei
 city: "ハンブルク"
 location: "Rathausmarkt、Jungfernstieg、Spielbudenplatz、St. Petri、Fleetinsel"
 event_date: "2026-11-09〜2026-12-23"
-next_review: "2026-12-07"
+next_review: "2027-09-01"
 tags: ["クリスマスマーケット", "ハンブルク", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
 updated_at: "2026-12-06"
-last_verified: "2026-12-06"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/hamburg-christmas-markets-2026-guide/"
 official_url: "https://www.hamburger-weihnachtsmarkt.com/"
 image: "/assets/img/events/hamburg-rathaus-hero-real-20261206.webp"
@@ -48,6 +48,8 @@ image_credit: "Frank Rietsch / Pexels License"
 ---
 
 # ハンブルクのクリスマスマーケット完全ガイド
+
+このページで紹介する5会場はすべて終了しました。市庁舎前で空飛ぶサンタを見られたのは12月23日までです。年末の港や運河を歩くなら、屋台を巡るコースのうち水辺の散歩区間を使い、別の冬イベントの営業は個別に確認してください。
 
 初めてのハンブルクなら、①市庁舎前の空飛ぶサンタと②アルスター湖畔を軸に、教会前や運河沿いを歩くのがおすすめです。夜の音楽を楽しむ③サンタ・パウリは、西側の歓楽街にある別の目的地。2026年は⑤フレートインゼルが12月22日、ほかの4会場が12月23日に終了します。
 

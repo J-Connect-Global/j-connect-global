@@ -1,11 +1,9 @@
-
 // J-Connect Cookie Consent
-
-
 (function () {
   const GA_MEASUREMENT_ID = "G-BSKBFKQY19";
   const STORAGE_KEY = "jconnect_cookie_consent"; // accepted / denied
   const LEGACY_STORAGE_KEY = "ng_cookie_consent";
+  const AD_METRICS_KEY = "jconnect_ad_metrics_consent_v1";
   const OWNER_OPTOUT_KEY = "jconnect_analytics_optout";
 
   // Browser-local opt-out; preserve the existing consent.
@@ -22,7 +20,7 @@
     }
   } catch (_) {}
   if (analyticsOptOut) window["ga-disable-" + GA_MEASUREMENT_ID] = true;
-  const IS_GERMANY_JA_PAGE = location.pathname === "/germany/ja" || location.pathname.indexOf("/germany/ja/") === 0;
+  const isJa = location.pathname === "/germany/ja" || location.pathname.startsWith("/germany/ja/");
 
   const isEditorialPage = () => /^\/germany\/(?:ja|en)\/(?:living|events)(?:\/|$)/.test(location.pathname)
     && document.querySelector("main[data-living-hub], main [data-living-hub], main [data-news-hub], main.reader-pilot .article-body");
@@ -31,26 +29,23 @@
     window.dataLayer.push(arguments);
   };
 
-  window.gtag("consent", "default", {
-    ad_storage: "denied",
-    ad_user_data: "denied",
-    ad_personalization: "denied",
-    analytics_storage: "denied"
-  });
-
-  // GA4 Loader（同意後のみ実行）
-
-  function loadGA() {
-    if (analyticsOptOut) return;
-    if (!IS_GERMANY_JA_PAGE && !isEditorialPage()) return;
-    if (/^\/germany\/(?:ja|en)\/my(?:\/|$)/.test(location.pathname)) return;
-
-    window.gtag("consent", "update", {
+  function consentState(mode, analytics) {
+    window.gtag("consent", mode, {
       ad_storage: "denied",
       ad_user_data: "denied",
       ad_personalization: "denied",
-      analytics_storage: "granted"
+      analytics_storage: analytics
     });
+  }
+  consentState("default", "denied");
+
+  // GA4: 同意後のみ
+  function loadGA() {
+    if (analyticsOptOut) return;
+    if (!isJa && !isEditorialPage()) return;
+    if (/^\/germany\/(?:ja|en)\/my(?:\/|$)/.test(location.pathname)) return;
+
+    consentState("update", "granted");
 
     if (window.JCONNECT_GA_LOADED) return;
     window.JCONNECT_GA_LOADED = true;
@@ -80,14 +75,7 @@
     document.head.appendChild(articleAnalytics);
   }
 
-  function denyGA() {
-    window.gtag("consent", "update", {
-      ad_storage: "denied",
-      ad_user_data: "denied",
-      ad_personalization: "denied",
-      analytics_storage: "denied"
-    });
-  }
+  function denyGA() { consentState("update", "denied"); }
 
   function getConsent() {
     const consent = localStorage.getItem(STORAGE_KEY);
@@ -101,14 +89,10 @@
     return consent;
   }
 
-  // UI生成
-
   function createBanner() {
-    const focusReturnTarget = document.activeElement instanceof HTMLElement
-      && document.activeElement !== document.body
-      && document.activeElement !== document.documentElement
-      ? document.activeElement
-      : null;
+    const active = document.activeElement;
+    const focusReturnTarget = active instanceof HTMLElement && active !== document.body
+      && active !== document.documentElement ? active : null;
     const banner = document.createElement("div");
     banner.id = "cookie-banner";
     banner.setAttribute("role", "dialog");
@@ -118,35 +102,30 @@
 
     const english = document.documentElement.lang === "en";
     banner.innerHTML = `
-      <div class="cookie-inner">
-        <div class="cookie-text">
-          <h2 class="cookie-title" id="cookie-consent-title">${english ? 'Cookie preferences' : 'Cookie設定'}</h2>
-          <p id="cookie-consent-description">${english ? 'With your permission, we use cookies to measure page visits, article card views and clicks, and how far readers scroll. This helps us improve J-Connect.' : 'このサイトでは、閲覧状況や記事カードの表示・クリック、本文の到達度を集計し、サイトを改善するためにCookieを使用しています。'}</p>
-        </div>
-        <div class="cookie-actions" role="group" aria-label="${english ? 'Cookie choices' : 'Cookieの選択'}">
-          <button id="cookie-accept" type="button">${english ? 'Accept' : '同意する'}</button>
-          <button id="cookie-decline" type="button">${english ? 'Decline' : '拒否する'}</button>
-        </div>
-      </div>
-    `;
+<div class="cookie-inner">
+<div class="cookie-text">
+<h2 class="cookie-title" id="cookie-consent-title">${english ? 'Cookie preferences' : 'Cookie設定'}</h2>
+<p id="cookie-consent-description">${english ? 'With your consent, cookies measure visits, article card and ad views/clicks, and reading depth to improve the site and report aggregate ad results.' : '同意後、Cookieで閲覧数、記事カードや広告の表示・クリック、本文の閲覧範囲を集計し、サイト改善と広告実績の報告に利用します。'}</p>
+</div>
+<div class="cookie-actions" role="group" aria-label="${english ? 'Cookie choices' : 'Cookieの選択'}">
+<button id="cookie-accept" type="button">${english ? 'Accept' : '同意する'}</button>
+<button id="cookie-decline" type="button">${english ? 'Decline' : '拒否する'}</button>
+</div>
+</div>
+`;
 
     document.body.appendChild(banner);
     const acceptButton = banner.querySelector("#cookie-accept");
     const declineButton = banner.querySelector("#cookie-decline");
 
-    acceptButton.onclick = function () {
-      localStorage.setItem(STORAGE_KEY, "accepted");
-      localStorage.setItem(LEGACY_STORAGE_KEY, "accepted");
-      loadGA();
+    function saveChoice(value) {
+      for (const key of [STORAGE_KEY, LEGACY_STORAGE_KEY, AD_METRICS_KEY]) localStorage.setItem(key, value);
+      if (value === "accepted") loadGA();
+      else denyGA();
       removeBanner(focusReturnTarget);
-    };
-
-    declineButton.onclick = function () {
-      localStorage.setItem(STORAGE_KEY, "denied");
-      localStorage.setItem(LEGACY_STORAGE_KEY, "denied");
-      denyGA();
-      removeBanner(focusReturnTarget);
-    };
+    }
+    acceptButton.onclick = () => saveChoice("accepted");
+    declineButton.onclick = () => saveChoice("denied");
 
     banner.addEventListener("keydown", function (event) {
       if (event.key !== "Escape") return;
@@ -154,16 +133,11 @@
       focusPageContent(focusReturnTarget);
     });
 
-    window.requestAnimationFrame(function () {
-      acceptButton.focus();
-    });
+    window.requestAnimationFrame(() => acceptButton.focus());
   }
 
   function focusPageContent(preferredTarget) {
-    if (preferredTarget?.isConnected) {
-      preferredTarget.focus();
-      return;
-    }
+    if (preferredTarget?.isConnected) return preferredTarget.focus();
     const main = document.querySelector("main");
     if (!main) return;
     const hadTabindex = main.hasAttribute("tabindex");
@@ -185,20 +159,11 @@
   function initCookieConsent() {
     const consent = getConsent();
 
-    if (consent === "accepted") {
-      loadGA();
-    } else if (consent === null) {
-      createBanner();
-    } else {
-      denyGA();
-    }
+    if (consent === "accepted") loadGA();
+    else if (consent === null) createBanner();
+    else denyGA();
   }
 
-  // 初期処理
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initCookieConsent);
-  } else {
-    initCookieConsent();
-  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initCookieConsent);
+  else initCookieConsent();
 })();

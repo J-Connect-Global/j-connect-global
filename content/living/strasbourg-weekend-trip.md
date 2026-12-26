@@ -8,9 +8,9 @@ summary: "ストラスブールを、大聖堂、川の産業、フランスと�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-15"
-last_verified: "2026-07-19"
-next_review: "2026-09-15"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/strasbourg-weekend-trip/"
 related_articles: ["aachen-day-trip", "amsterdam-weekend-trip", "cologne-city-guide"]
 official_sources:
@@ -40,6 +40,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ストラスブールは、フランスとドイツの間で、何度も所属する国が変わった街です。この記事では、駅から木組みの家が並ぶプティット・フランス、大聖堂、十九世紀の新市街へと歩く週末のルートを紹介します。言葉や建築、料理に残る2つの国の文化と、ヨーロッパの機関が置かれた理由にも触れます。
 
 ## 位置関係と基本ルート
+
+ストラスブールの屋台は2026年12月24日で終了しました。クレベール広場の大ツリーの点灯は1月3日まで、通りやショーウィンドーのイルミネーションは1月6日までです。1月4日以降に訪れるなら、大聖堂から旧市街の明かりをたどる夕方の散歩に切り替えましょう。
+
+[市の点灯日程](https://noel.strasbourg.eu/) · [トラムとバスの運行情報](https://www.cts-strasbourg.eu/fr/)
 
 ![Gare de StrasbourgからBarrage Vauban、Petite France、Grande Île、Cathédrale、Ill川沿いを巡る観光案内図](/assets/images/living/strasbourg-weekend-trip-guide-map-v2.webp "ストラスブール旧市街・川沿いルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 

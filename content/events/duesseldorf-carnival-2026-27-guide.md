@@ -6,6 +6,8 @@ category: "季節行事"
 title: "デュッセルドルフのカーニバル2026/27｜ホッペディッツの目覚めから、風刺の山車が進むバラの月曜日まで"
 summary: "2027年2月6日は子どもと若者の行列、7日はケーニヒスアレーの仮装散歩、8日は風刺の山車を迎えるバラの月曜日。市庁舎の観覧席、行列が通る順番、旧市街のガラス容器禁止の日時と区域を紹介します。"
 official_sources:
+  - title: "主催委員会｜2月6日の子どもパレード専用経路図と出発案内"
+    url: "https://www.helau.cc/de/pages/informationen-kinder-jugendumzug"
   - title: "デュッセルドルフ・カーニバル委員会：2026/27年シーズンの催し"
     url: "https://www.helau.cc/de/pages/veranstaltungen-3"
   - title: "デュッセルドルフ・カーニバル委員会：11月11日、ホッペディッツが目覚める"
@@ -60,7 +62,7 @@ official_sources:
     url: "https://www.helau.cc/de/News/233,14112026-kinderhoppeditz-erwachen"
   - title: "www.helau.cc｜カーニバルの家と博物館"
     url: "https://www.helau.cc/de/pages/haus-des-karnevals"
-related_articles: ["rhineland-carnival-11-11", "cologne-carnival-2026-27-guide", "duesseldorf-city-guide", "nrw-public-holidays-2027", "nrw-school-holidays-2026-2027"]
+related_articles: ["nrw-carnival-2027", "rhineland-carnival-11-11", "cologne-carnival-2026-27-guide", "duesseldorf-city-guide", "nrw-public-holidays-2027", "nrw-school-holidays-2026-2027"]
 city: "デュッセルドルフ"
 location: "市庁舎前のマルクト広場、旧市街、ケーニヒスアレー、市中心部の行列ルートなど"
 event_date: "2026-11-11 ホッペディッツの目覚め／2027-02-04〜2027-02-10 街頭カーニバル"
@@ -70,8 +72,8 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-31"
-updated_at: "2026-12-24"
-last_verified: "2026-12-15"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/duesseldorf-carnival-2026-27-guide/"
 official_url: "https://www.helau.cc/de/pages/veranstaltungen-3"
 image: "/assets/img/events/duesseldorf-carnival-2026-27-guide.webp"
@@ -84,6 +86,8 @@ image_credit: "@infozentrale / Wikimedia Commons / CC0"
 
 日曜日のケーニヒスアレーに、顔のまわりに大きな時計をつけた一団が現れました。別の年の月曜日には、海のプラスチックごみを取り上げた山車が街を走りました。デュッセルドルフでカーニバルを楽しむなら、まずは自分も仮装して歩くか、沿道で山車を待つかを決めてみましょう。
 
+[NRWの7都市を日程と地図で比べる](/germany/ja/events/nrw-carnival-2027/)
+
 ## 2027年の主な日程と会場｜土・日・月で何が違う？
 
 | 日時 | 選ぶ楽しみ | 会場と料金 |
@@ -91,9 +95,9 @@ image_credit: "@infozentrale / Wikimedia Commons / CC0"
 | 1月7日（木）19時 | 歌や漫談、ダンスのテレビ収録 | ラインテラッセ。25〜48ユーロ |
 | 2月2日（火）14時 | シニア向けの午後の催し | ブルク広場。無料 |
 | 2月4日（木）11時11分 | 女性のカーニバルの日、市庁舎に「突入」 | マルクト広場（地点3）。無料 |
-| 2月6日（土）14時 | 子どもと若者の行列を見る | 旧市街。無料 |
+| 2月6日（土）正午または14時 | 子どもと若者の行列を見る | 旧市街。無料 |
 | 2月7日（日）11時から | 仮装して歩くケー・トライベン | ケーニヒスアレー（地点2周辺）。無料 |
-| 2月8日（月）12時30分（主催者の行事案内） | バラの月曜日、風刺の山車を見る | 市中心部。市庁舎の観覧席は77〜111ユーロ |
+| 2月8日（月）12時20〜30分ごろ | バラの月曜日、風刺の山車を見る | 市中心部。市庁舎の観覧席は77〜111ユーロ |
 | 2月9日（火）19時 | 王子とヴェネツィアを見送る | マルクト広場（地点3）。無料 |
 | 2月10日（水） | 灰の水曜日。シーズンの終わり | 見送りの行事は団体ごとに異なる |
 
@@ -103,7 +107,7 @@ image_credit: "@infozentrale / Wikimedia Commons / CC0"
 
 ## 家族で出かける週末｜行列を見る土曜、仮装して歩く日曜
 
-:::photo-gallery
+:::market-venue-gallery
 ![ケーニヒスアレーを進む子どもカーニバルの隊列。当時の経路での撮影（2015年）](/assets/images/events/duesseldorf-carnival-children-2015.webp "ケーニヒスアレーを進む子どもカーニバルの隊列。当時の経路での撮影（2015年）")
 ![日曜のケー通りで大きな時計に扮した一団（2023年）](/assets/images/events/duesseldorf-carnival-weekend-02.webp "日曜のケー通りで大きな時計に扮した一団（2023年）")
 ![白いピアノの上にも仮装した人。ケー通りの日曜日（2023年）](/assets/images/events/duesseldorf-carnival-weekend-03.webp "白いピアノの上にも仮装した人。ケー通りの日曜日（2023年）")
@@ -117,7 +121,9 @@ image_credit: "@infozentrale / Wikimedia Commons / CC0"
 
 グループ衣装の審査には、子どもたち自身が作ったものという条件があります。選ばれると、月曜の大行列にも参加できます。月曜も見に行くなら、土曜に気に入った衣装の絵を子どもと描いておいて、山車の間に同じ色や形を探してみるのも楽しそうです。
 
-主催者の案内で、13時の「Aufstellung」はライン川沿いで参加者が整列する時間。行事の開始は14時です。会場欄にはゲレス・ギムナジウムの校庭も記載されていますが、見物の集合場所とは明記されていません。観覧場所は土曜の経路が発表されてから選びましょう。下の地図は月曜の行列用です。
+2月6日は主催委員会の専用経路図でブルク広場を正午に出発、総合日程では14時開始と案内されています。最初から見るなら正午より前の到着を考え、出発直前に専用ページを確認してください。行列はマルクト広場、カールス広場、ケーニヒスアレーを通り、コルネリウス広場で解散します。
+
+[土曜の子どもパレードの出発案内](https://www.helau.cc/de/pages/informationen-kinder-jugendumzug)
 
 隊列に加わる団体の申込期限は2026年12月15日。期限後は参加の保証がなく、徒歩グループには仮装が必要です。家族だけで気軽に衣装を着て歩きたい場合は、翌日のケーニヒスアレーが向いています。
 
@@ -135,7 +141,7 @@ image_credit: "@infozentrale / Wikimedia Commons / CC0"
 
 ## 2月8日、バラの月曜日｜風刺の山車はどこを通る？
 
-:::photo-gallery
+:::market-venue-gallery
 ![虹色の髪をした道化の山車を迎える観衆（2023年）](/assets/images/events/duesseldorf-carnival-parade-01.webp "虹色の髪をした道化の山車を迎える観衆（2023年）")
 ![黒と黄色の衣装で列をそろえる打楽器隊（2018年）](/assets/images/events/duesseldorf-carnival-parade-02.webp "黒と黄色の衣装で列をそろえる打楽器隊（2018年）")
 ![バラの月曜日、列の先を行く三人の騎手（2024年）](/assets/images/events/duesseldorf-carnival-parade-03.webp "バラの月曜日、列の先を行く三人の騎手（2024年）")
@@ -163,11 +169,11 @@ image_credit: "@infozentrale / Wikimedia Commons / CC0"
 
 番号は主催者の2027年の経路から選んだ五つの目印です。全長は観光局の案内で約5キロ。すべての曲がり角と通行する側は、公式図の赤い線（Zugweg）で確認できます。緑は整列区間（Aufstellung）、青は解散に向かう区間（Auflösung）です。
 
-![デュッセルドルフのバラの月曜日。南東の出発地点からケーニヒスアレー東側、市庁舎、カールス広場を経て南の解散地点へ](/assets/images/events/duesseldorf-carnival-2026-27-guide-guide-map-v2.webp "2月8日の行列が通る順に①〜⑤を付けました。通過する道路は下の公式経路図で確認できます。編集部作成の概略図（縮尺不同）。")
+:::carnival-map
 
 [2027年の公式経路図と通りの全リスト](https://www.helau.cc/de/pages/zugweg) · [観光局の行列案内](https://www.visitduesseldorf.de/event/rosenmontagszug-90ada89aad)
 
-:::photo-gallery
+:::market-venue-gallery
 ![ケーニヒスアレーを左右に分ける水路と橋（2008年）](/assets/images/events/duesseldorf-carnival-route-01.webp "ケーニヒスアレーを左右に分ける水路と橋（2008年）")
 ![通りの名を記したケーニヒスアレーの標識（2013年）](/assets/images/events/duesseldorf-carnival-route-02.webp "通りの名を記したケーニヒスアレーの標識（2013年）")
 ![催しのない日のマルクト広場と市庁舎（2013年）](/assets/images/events/duesseldorf-carnival-route-03.webp "催しのない日のマルクト広場と市庁舎（2013年）")
@@ -241,7 +247,7 @@ LVRは2月8日のグラーフ・アドルフ広場に、車いす利用者と付
 
 ## 市庁舎のバルコニーと、マスタードの壺から現れる道化
 
-:::photo-gallery
+:::market-venue-gallery
 ![市庁舎前の大きなマスタードの壺から現れたホッペディッツ（2024年）](/assets/images/events/duesseldorf-carnival-awakening-01.webp "市庁舎前の大きなマスタードの壺から現れたホッペディッツ（2024年）")
 ![演説の原稿を手にする当時のホッペディッツ（2024年）](/assets/images/events/duesseldorf-carnival-awakening-02.webp "演説の原稿を手にする当時のホッペディッツ（2024年）")
 ![市庁舎のバルコニーと広場に面したスクリーン（2024年）](/assets/images/events/duesseldorf-carnival-awakening-03.webp "市庁舎のバルコニーと広場に面したスクリーン（2024年）")
@@ -270,7 +276,7 @@ LVRは2月8日のグラーフ・アドルフ広場に、車いす利用者と付
 
 ### 灰の水曜日、道化はどこへ行く？
 
-:::photo-gallery
+:::market-venue-gallery
 ![ツォル通りに立つカーニバルの家（2017年）](/assets/images/events/duesseldorf-carnival-traditions-01.webp "ツォル通りに立つカーニバルの家（2017年）")
 ![カーニバルの家の入口を飾るティル・オイレンシュピーゲル（2017年）](/assets/images/events/duesseldorf-carnival-traditions-02.webp "カーニバルの家の入口を飾るティル・オイレンシュピーゲル（2017年）")
 ![歴代の王子とヴェネツィアをたたえる記念の壁（2021年）](/assets/images/events/duesseldorf-carnival-traditions-03.webp "歴代の王子とヴェネツィアをたたえる記念の壁（2021年）")
@@ -290,4 +296,4 @@ LVRは2月8日のグラーフ・アドルフ広場に、車いす利用者と付
 
 [11月11日の由来](/germany/ja/events/columns/rhineland-carnival-11-11/) · [ケルンのカーニバル](/germany/ja/events/cologne-carnival-2026-27-guide/) · [ドイツの2027年の催し](/germany/ja/events/germany-events-2027/)
 
-主催者、市、観光局の情報を2026年12月15日に確認しました。写真は過去の行事と街並みです。撮影年は写真ごとに記載しています。
+開催情報は2026年12月26日に確認しました。写真は過去の行事や街並みの記録です。

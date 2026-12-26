@@ -241,7 +241,6 @@
     }
   },
   "/germany/ja/events/cologne-carnival-2026-27-guide/": {
-    "map": "/assets/images/events/cologne-carnival-2026-27-guide-guide-map-v2.webp",
     "sources": [
       "https://koelnerkarneval.de/zuege/wieverfastelovendszoch",
       "https://de.wikipedia.org/wiki/Severinstorburg",
@@ -257,11 +256,12 @@
       "衣装と掛け声-そして-ケルシュ": "kölle-alaaf-と-王子-農夫-乙女の三人組",
       "行く前に知っておきたいこと": "出発前に決めること-休み-帰り道-持ち物",
       "誰に向いている": "2027年のケルン-どの日に何を見る",
-      "参考情報-2026年11月9日参照": "出発前に決めること-休み-帰り道-持ち物"
-    }
+      "参考情報-2026年11月9日参照": "出発前に決めること-休み-帰り道-持ち物",
+      "地図にある三つの場所の読み方": "街の見どころと会場マップ"
+    },
+    "destinationLinks": true
   },
   "/germany/ja/events/duesseldorf-carnival-2026-27-guide/": {
-    "map": "/assets/images/events/duesseldorf-carnival-2026-27-guide-guide-map-v2.webp",
     "sources": [
       "https://www.helau.cc/de/pages/zugweg",
       "https://www.openstreetmap.org/#map=18/51.215648/6.782598",
@@ -277,7 +277,8 @@
       "行く前に知っておきたいこと": "旧市街のガラス容器禁止と-当日の移動",
       "誰に向いている": "家族で出かける週末-行列を見る土曜-仮装して歩く日曜",
       "参考情報-2026年10月31日参照": "旧市街のガラス容器禁止と-当日の移動"
-    }
+    },
+    "destinationLinks": true
   },
   "/germany/ja/living/hamburg-weekend-trip/": {
     "map": "/assets/images/living/hamburg-weekend-trip-guide-map-v2.webp",
@@ -429,6 +430,7 @@
       "https://www.openstreetmap.org/way/1021614099"
     ],
     "aliases": {
+      "3-ルールモント-12月26-27日は営業-クリスマスセールは24日まで": "3-ルールモント-12月26-27日は営業-新セールは2月14日まで",
       "まず結論-冬セールが始まる日と-避けたい日": "まず結論-12月26-27日に開くのはルールモント",
       "あなたはどのケース-行き先を3か所から選ぶ": "あなたはどのケース-靴-調理器具-日曜の買い物",
       "商品と価格-アウトレットの広告を見るときの比較材料": "1-オホトルプ-靴を試すなら-箱のラベルまで見る",

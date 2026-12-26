@@ -36,14 +36,14 @@ related_articles: ["nrw-christmas-markets-after-christmas-2026","cologne-christm
 city: "デュッセルドルフ"
 location: "ライン川沿い・旧市街・ケーニヒスアレー・シャドー通り周辺"
 event_date: "2026-11-19〜2026-12-30"
-next_review: "2026-12-23"
+next_review: "2026-12-30"
 published_at: "2026-06-12"
 tags: ["クリスマスマーケット", "デュッセルドルフ", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 updated_at: "2026-12-06"
-last_verified: "2026-12-06"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/christmas-markets-duesseldorf/"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
 image: "/assets/img/events/duesseldorf-christmas-markets-real-20261206.webp"
@@ -53,6 +53,8 @@ image_credit: "Düsseldorf Tourismus"
 ---
 
 # デュッセルドルフのクリスマスマーケット完全ガイド
+
+6つのマーケットの最終日は12月30日です。31日以降は、観覧車やスケートリンクの営業日を見て屋台も開いていると思い込まないようにしましょう。買い物が目的なら30日まで、年明けに滑りたい人はKö on Iceの時間表を確認してください。
 
 デュッセルドルフのクリスマスマーケットは、ライン川沿いから旧市街、買い物街まで、6つのマーケットを徒歩で巡れる冬の催しです。2026年は11月19日〜12月30日に開催され、マーケットの散策は無料。初めてなら旧市街と川沿い、子ども連れならメルヘンマーケットとケーボーゲンを軸に、地図・実写真・モデルコースから行き先を選べます。
 
@@ -295,15 +297,13 @@ image_credit: "Düsseldorf Tourismus"
 
 出店例：[②のライベクーヘン](https://www.visitduesseldorf.de/attraktionen/reibekuchen-1cef9d2205)、[④のキンダープンシュ](https://www.visitduesseldorf.de/attraktionen/gluehwein-82c1b0231a)、[②のフラムラックス](https://www.visitduesseldorf.de/attraktionen/flammlachs-4b55ffe8ed)。ほかの定番は[クリスマスマーケットの屋台グルメ](/germany/ja/events/columns/christmas-market-food-guide/)も参考にしてください。
 
-:::article-card christmas-market-food-guide
-
 ### 屋台での注文・支払い
 
 **Pfand（プファント）はカップの保証金。** 飲み物代とは別にいったん払い、指定の方法で返却すると戻る仕組みです。例えば「飲み物5 €＋保証金4 €」という仮の料金なら、最初に払うのは9 €、返却後の負担は5 €です。この数字は計算例で、2026年の各屋台の実売価格ではありません。持ち帰りの可否と返却先も注文時に確認しましょう。
 
 屋台で使うドイツ語：**Kann ich mit Karte zahlen?**（カードで払えますか？）／ **Wie viel Pfand kostet der Becher?**（カップの保証金はいくらですか？）／ **Wo ist die Toilette?**（トイレはどこですか？）
 
-:::article-card christmas-market-phrases
+[屋台の注文・支払い・カップ返却を音声付きで練習する](/germany/ja/learn-german/christmas-market-phrases/)
 
 ### 1人分の予算
 

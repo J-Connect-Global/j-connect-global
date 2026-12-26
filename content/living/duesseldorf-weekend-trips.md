@@ -262,7 +262,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### アーネム（Arnhem）
 
-野外博物館でオランダ各地の家屋や農場をたどる。午前は園内図から興味のある家を二つ選び、午後は園内トラムの運行日に合わせて遠い展示へ。
+野外博物館で家屋と農場を見学。園内図で家を二つ選び、遠い展示へは運行日のトラムで。
 
 :::market-venue-gallery
 ![アーネムの野外博物館にあるベールタの農家](/assets/images/living/t022-arnhem.webp "アーネムの野外博物館にあるベールタの農家（2014年撮影）")
@@ -273,10 +273,10 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![フェルウェの製紙水車（2014年撮影）](/assets/images/living/weekend-travel-11-07.webp "フェルウェの製紙水車（2014年撮影）")
 :::
 
-- **オランダ・片道**　車 1時間15分～1時間40分。鉄道・バス Arnhem Centraalまで1時間15分～1時間50分。園へはさらに市バス3番。
-- **おすすめの季節・子連れ**　冬の特別期は2027年1月10日まで。1月11日〜2月12日は全園休園。再開後の閑散期は歴史的建物の内部を見られず、園内トラムも休止。入園日と公開範囲を先に確認。
-- **現地予算と予約**　大人1人1日€30～55。公式Ticket shopで訪問日を選択。駅からはOpenluchtmuseum停留所下車。
-- **現地の目印**　Nederlands Openluchtmuseum, Hoeferlaan 4, Arnhem。[施設・観光局の公式案内](https://www.openluchtmuseum.nl/nl/openingstijden) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Nederlands%20Openluchtmuseum%2C%20Hoeferlaan%204%2C%20Arnhem%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **オランダ・片道**　車 1時間15分～1時間40分。RE19直通はArnhem Centraalまで約1時間50分。園へは市バス3番、降車後約450m。
+- **おすすめの季節・子連れ**　冬期は2027年1月10日まで。大晦日は全館17時まで、元日と1月11日〜2月12日は休園。再開後の閑散期は建物内部とトラムは休止。
+- **現地予算と予約**　大人1日€30～55。公式サイトで日付指定。停留所はOpenluchtmuseum。
+- **現地の目印**　Nederlands Openluchtmuseum, Hoeferlaan 4, Arnhem。[施設・観光局の公式案内](https://www.openluchtmuseum.nl/nl/openingstijden) ／ [RE19時刻表（12月26日確認）](https://www.vias-online.de/wp-content/uploads/sites/5/2026/12/NRN_RE19_Kundenfahrplan_13_12_2026_12_06_2027.pdf) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Nederlands%20Openluchtmuseum%2C%20Hoeferlaan%204%2C%20Arnhem%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### マーストリヒト（Maastricht）
 
@@ -299,7 +299,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ハッセルト（Hasselt）
 
-日本庭園で池の鯉、滝、鐘を順に見て、昼は庭園でピクニック。午後は市中心部のGrote Marktへ。車なら庭園を最初の目的地にすると往復の市内移動を減らせる。
+開園期は日本庭園の鯉の池、滝、鐘を巡ってからGrote Marktへ。車なら庭園を先に。休園中は駅から旧市街を抜け、Kolonel DusartpleinのWinterlandへ（2027年1月3日まで）。
 
 :::market-venue-gallery
 ![ハッセルトの日本庭園](/assets/images/living/t022-hasselt.webp "ハッセルトの日本庭園（2026年撮影）")
@@ -313,9 +313,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ベルギー・片道**　車 1時間30分〜2時間。鉄道・バス 3時間45分〜4時間45分。ケルン・リエージュ経由でHasselt駅、庭園までの市内移動は別。
-- **おすすめの季節・子連れ**　桜を楽しむ春、葉の色が変わる秋。観光局は園内をベビーカー向けと案内。池の縁では手をつなぎ、ベンチを折り返し地点に。
+- **おすすめの季節・子連れ**　春は桜、秋は紅葉。園内はベビーカーで回れ、池の縁では手をつなぐ。Winterlandは入場無料、スケートなどは有料。市場は2026年12月31日と最終日1月3日は18時まで、元日は12時から。
 - **現地予算と予約**　大人1人1日€20〜40。観光局の大人参考料金は€7。2026年11月1日〜2027年3月1日は休園案内がある。開園日と催事はリンク内の庭園公式で確認。
-- **現地の目印**　日本庭園、Gouverneur Verwilghensingel 15, 3500 Hasselt。[施設・観光局の公式案内](https://www.visitlimburg.be/en/what-to-do/japanese-garden-hasselt) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%AC%E5%BA%AD%E5%9C%92%E3%80%81Gouverneur%20Verwilghensingel%2015%2C%203500%20Hasselt%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
+- **現地の目印**　日本庭園、Gouverneur Verwilghensingel 15, 3500 Hasselt。[施設・観光局の公式案内](https://www.visitlimburg.be/en/what-to-do/japanese-garden-hasselt) ／ [Winterland日程（2026-12-26確認）](https://www.winterland.be/nl/info/faq) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%AC%E5%BA%AD%E5%9C%92%E3%80%81Gouverneur%20Verwilghensingel%2015%2C%203500%20Hasselt%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ### ルーヴェン（Leuven）
 

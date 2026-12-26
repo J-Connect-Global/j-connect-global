@@ -4112,7 +4112,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-10-31",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-26",
     "tags": [
       "医師",
@@ -4158,6 +4158,18 @@
       {
         "title": "連邦保健省の健康情報：電子就労不能証明",
         "url": "https://gesund.bund.de/die-elektronische-arbeitsunfaehigkeitsbescheinigung-eau"
+      },
+      {
+        "title": "116117｜予約仲介でコードなしで申し込める診療科",
+        "url": "https://www.116117.de/de/terminservice.php"
+      },
+      {
+        "title": "KV Nordrhein｜診療所検索",
+        "url": "https://patienten.kvno.de/praxissuche"
+      },
+      {
+        "title": "全国保険医協会（KBV）｜保険証と電子の代替証明",
+        "url": "https://www.kbv.de/praxis/praxisfuehrung/egk"
       }
     ],
     "disclaimer_type": "medical",

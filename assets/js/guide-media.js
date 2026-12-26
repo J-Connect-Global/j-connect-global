@@ -71,7 +71,7 @@
       tab.setAttribute('aria-controls', panels[i].id);
       tab.addEventListener('click', () => activate(i));
       tab.addEventListener('keydown', event => {
-        const to = { ArrowRight: 1 - i, ArrowLeft: 1 - i, Home: 0, End: 1 }[event.key];
+        const to = { ArrowRight: 1 - i, ArrowLeft: 1 - i, Home: cologneWalk ? 1 : 0, End: cologneWalk ? 0 : 1 }[event.key];
         if (to === undefined) return;
         event.preventDefault();
         tabs[to].focus();
@@ -88,7 +88,35 @@
       // Third-party maps are requested only after the visitor selects this view.
       if (index && !frameBox.firstChild) loadStop();
     }
-    activate(0);
+    const cologneWalk = mapPath.endsWith('/cologne-city-guide-guide-map-v2.webp') && stops.length === 7;
+    if (cologneWalk) {
+      // Keep the overview local until the reader requests an external map.
+      const routes = make('div', 'guide-map-links', panels[1]);
+      panels[1].prepend(routes);
+      const addWalk = (first, last, label) => {
+        const url = new URL('https://www.google.com/maps/dir/');
+        url.search = new URLSearchParams({
+          api: '1',
+          travelmode: 'walking',
+          origin: stops[first].query,
+          destination: stops[last].query,
+          waypoints: stops.slice(first + 1, last).map(stop => stop.query).join('|')
+        });
+        const link = make('a', '', routes, label);
+        link.href = url.href;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+      };
+      addWalk(0, 3, en ? '①–④ Station to Fischmarkt on foot' : '①〜④ 中央駅から魚市場まで歩く');
+      addWalk(3, 6, en ? '④–⑦ Via Museum Ludwig to Deutz' : '④〜⑦ 美術館と橋を経てドイツ地区へ');
+      const open = make('button', '', frameBox, en ? 'Show the selected stop on Google Maps' : '選んだ地点をGoogle マップで表示');
+      open.type = 'button';
+      open.addEventListener('click', loadStop);
+      external.href = stops[0].href;
+      panels[1].insertBefore(links, frameBox);
+      bar.prepend(tabs[1]);
+    }
+    activate(cologneWalk ? 1 : 0);
   }
 
   // Every image is already in the Markdown and the bilingual HTML. No separate

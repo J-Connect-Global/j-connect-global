@@ -5770,15 +5770,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-11",
-      "next_review_due": "2026-12-18"
+      "reviewed_by": "J-Connect編集部（連邦参議院議決0738/26、連邦政府の成立案内、連邦官報2026 I 第423号を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "title": "ドイツの住宅手当改正案を連邦議会が可決｜暖房費加算を維持、2027年1月の定期改定は見送り",
     "category": "住まい",
-    "summary": "ドイツ連邦議会は2026年12月11日、住宅手当（Wohngeld）の改正案を可決しました。採択文は暖房費加算を維持し、2027年1月1日の定期改定を一度見送ります。連邦参議院の同意と公布が残っています。",
+    "summary": "ドイツの住宅手当（Wohngeld）の改正法は2026年12月23日に公布され、2027年1月1日に施行されます。暖房費加算は維持され、2027年1月の定期改定は一度見送られます。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-26",
     "tags": [
       "住宅手当",
       "Wohngeld",

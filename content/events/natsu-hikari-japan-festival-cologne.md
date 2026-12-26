@@ -7,10 +7,10 @@ city: "Köln"
 location: "Carlswerk Victoria & Club Volta Köln"
 event_date: "2026-08-22 09:00-21:00"
 published_at: "2026-06-29"
-updated_at: "2026-08-30"
-last_verified: "2026-07-19"
-next_review: "2026-08-20"
-summary: "ケルンのNATSU HIKARI 2026を、アニメ、音楽、茶、食、マーケットが同居する現代の日本文化イベントとして紹介。二つの会場が作る雰囲気と文化の交わりを読み解きます。"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-06-24"
+summary: "2026年のNATSU HIKARIケルン会場を振り返り、主催者が発表した2027年7月24日の開催と、会場・体験企画を確認する手順を紹介します。"
 tags: ["日本文化", "ケルン", "アニメ", "音楽", "茶文化", "文化交流"]
 status: "published"
 published: true
@@ -20,11 +20,18 @@ image: "/assets/img/events/natsu-hikari-editorial-v2.webp"
 image_alt: "工業建築のホールでライブ、フード、マーケットを楽しむ日本文化フェスティバルの編集イラスト"
 image_caption: "編集イラスト。実際の会場写真や当日のプログラムを再現したものではありません。"
 image_credit: "AI-generated editorial illustration / J-Connect"
+official_sources:
+  - title: "NATSU HIKARI Japan Festival Köln"
+    url: "https://www.dreamlight-labs.com/de/festival/hikari-japan-festival-koln"
+  - title: "NATSU HIKARI主催者の2027年開催一覧"
+    url: "https://www.dreamlight-labs.com/de/concerts/69a5cdf90252284bb9ff564e"
 ---
 
 # NATSU HIKARI Japan Festival Köln 2026｜ケルンで交わる日本文化
 
-この記事は、ケルンで企画されたNATSU HIKARI 2026を、チケットの比較だけでなく、アニメ、音楽、茶、食、マーケットが同じ日に交わる現代の日本文化イベントとして紹介します。日本文化に関心がある人や、ドイツで日本がどう表現されるかを見たい人向けです。伝統とポップカルチャーが並ぶことで、どんな発見や違和感が生まれるのかを考えられます。
+ケルンのNATSU HIKARI 2026は、アニメ、音楽、茶、食、マーケットを二つの会場に組み合わせた企画でした。ここでは2026年版のプログラムを振り返り、次に参加する人が確かめたい点を整理します。
+
+主催者は2027年7月24日のケルン開催をCarlswerk Victoriaで案内しています。2026年版で使われたClub Volta、終了時間、講座の予約条件は当時の情報です。2027年の会場名・入場券に含まれる範囲・追加予約の有無を確認してから予定を立てましょう。
 
 ## 2026年版で案内された内容
 
@@ -46,9 +53,9 @@ image_credit: "AI-generated editorial illustration / J-Connect"
 伝統とポップカルチャーを「本物」と「軽いもの」に分けるのではなく、それぞれ誰が実践し、どのようにドイツの観客へ伝えているかを見ると、文化が現在進行形で翻訳される様子が分かります。
 
 :::article-info
-**当日の回り方**
+**2026年版で案内された時間帯**
 
-終了時刻が早い場所から回ります。公式表示に「全体21:00終了」と「コンサート21:00開始・70分」が併存するため、夜まで残る人は主催者確認後に帰路を決めてください。
+2026年の公式案内では、イベント全体の終了とコンサートの開始がともに21:00と掲載されていました。夜の企画に参加する場合は、入場券を買う前にコンサートの実際の終了予定時刻を確認すると帰りの交通を選びやすくなります。
 
 | 時刻 | 予定 |
 | --- | --- |
@@ -58,7 +65,7 @@ image_credit: "AI-generated editorial illustration / J-Connect"
 | 夕方 | Carlswerk食事・ステージ |
 | 21:00 | Secret Concert終了時刻を要確認 |
 
-J-Connect作成の案内図。2026年版の公式発表を基にした編集内容です。
+2026年版の公式プログラムに基づく時間帯の整理。
 :::
 
 ## 体験企画では所作の意味を見る

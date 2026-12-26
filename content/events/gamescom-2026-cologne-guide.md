@@ -7,10 +7,10 @@ city: "Köln"
 location: "Koelnmesse"
 event_date: "2026-08-26〜2026-08-30"
 published_at: "2026-08-01"
-updated_at: "2026-08-30"
-last_verified: "2026-08-01"
-next_review: "2026-08-24"
-summary: "2026年8月26〜30日のgamescomを、新作試遊だけでなく、開発者、配信者、コスプレ、インディー作品、国際的なファン文化が集まる場として紹介。初参加で見たい文化的な層を解説します。"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-07-26"
+summary: "ケルンのgamescom 2026を振り返り、インディー作品・コスプレ・子連れでの見方と、2027年の一般入場日を確認する手順を紹介します。"
 tags: ["gamescom", "ケルン", "ゲーム文化", "ゲーム開発", "インディーゲーム", "ファン文化"]
 status: "published"
 published: true
@@ -21,7 +21,7 @@ image_caption: "AI生成の編集イメージ。実際のgamescom会場、出展
 image_credit: "AI-generated editorial image / J-Connect"
 related_articles: ["natsu-hikari-japan-festival-cologne", "family-weekend-events-nrw"]
 official_sources:
-  - title: "gamescom 2026 公式サイト"
+  - title: "gamescom 公式サイト"
     url: "https://www.gamescom.global/en/"
   - title: "gamescom 来場者情報"
     url: "https://www.gamescom.global/en/info/visitors"
@@ -31,22 +31,28 @@ official_sources:
     url: "https://www.gamescom.global/en/info/visitors/youth-protection"
   - title: "gamescom 鉄道アクセス"
     url: "https://www.gamescom.global/en/info/arrival/arrival-by-train"
+  - title: "gamescom主催者の2026年開催結果"
+    url: "https://www.gamescom.global/en/gamescom-2026-more-international-than-ever"
+  - title: "gamescom 2027の全体日程・一般来場日"
+    url: "https://www.gamescom.global/en/info"
 ---
 
 # gamescom 2026ケルン｜ゲーム文化・開発者・ファンが交わる5日間
 
-この記事は、2026年8月26〜30日にケルンで開かれるgamescomを、人気作を試遊するだけの巨大展示会ではなく、ゲームを作る人、遊ぶ人、語る人が世界から集まる文化イベントとして紹介します。ゲームが好きな人はもちろん、デジタル文化や創作産業に関心がある人向けです。会場のどの層を見ると、発売前の宣伝を越えた面白さに出会えるかが分かります。
+2026年8月26〜30日のgamescomを振り返ります。主催者の開催報告では、131か国から36万8,000人が来場しました。大手の試遊とあわせて、小規模な開発者の作品、コスプレ、ゲームを作る仕事に目を向けると、次回の訪問で見たいものを絞りやすくなります。
 
-## 開催概要
+2027年は関連企画を含む全体日程が8月23〜29日で、一般来場は8月26〜29日。8月25日は業界・メディア向けの日です。宿や列車を予約する前に、同行者全員が入れる日を主催者の一般来場案内で選び、券種・入場時間・年齢条件を確認してください。
+
+## 2026年の開催概要
 
 | 項目 | 内容 |
 | --- | --- |
 | 会期 | 2026年8月26〜30日 |
-| 前夜企画 | 8月25日にオープニング配信イベントを予定 |
+| 前夜企画 | 8月25日のオープニング企画 |
 | 会場 | ケルン見本市会場 |
 | 来場条件 | 券種、入場日、年齢条件を公式販売画面で確認 |
 
-一般来場日と業界・メディア向けの時間は同じではありません。参加する人は、自分の券で入れる日と時間だけを公式画面で確かめます。
+表は2026年の開催情報です。次回の一般入場日は、上の2027年案内から確認できます。
 
 ## gamescomは何が集まる場所？
 

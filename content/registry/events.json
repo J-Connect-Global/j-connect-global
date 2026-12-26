@@ -568,14 +568,14 @@
     "image_url": "/assets/img/placeholders/jconnect-default-card.webp",
     "image_alt": "工業建築のホールでライブ、フード、マーケットを楽しむ日本文化フェスティバルの編集イラスト",
     "category": "日本文化",
-    "summary": "ケルンのNATSU HIKARI 2026を、アニメ、音楽、茶、食、マーケットが同居する現代の日本文化イベントとして紹介。二つの会場が作る雰囲気と文化の交わりを読み解きます。",
+    "summary": "2026年のNATSU HIKARIケルン会場を振り返り、主催者が発表した2027年7月24日の開催と、会場・体験企画を確認する手順を紹介します。",
     "url": "/germany/ja/events/natsu-hikari-japan-festival-cologne/",
     "markdown_path": "/content/events/natsu-hikari-japan-festival-cologne.md",
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-07-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "日本文化",
       "ケルン",
@@ -598,6 +598,10 @@
       {
         "title": "NATSU HIKARI Japan Festival Köln",
         "url": "https://www.dreamlight-labs.com/de/festival/hikari-japan-festival-koln"
+      },
+      {
+        "title": "NATSU HIKARI主催者の2027年開催一覧",
+        "url": "https://www.dreamlight-labs.com/de/concerts/69a5cdf90252284bb9ff564e"
       }
     ],
     "disclaimer_type": "event",
@@ -607,8 +611,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-19",
-      "next_review_due": "2026-08-20"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-24"
     },
     "image": "/assets/img/events/natsu-hikari-editorial-v2.webp"
   },
@@ -622,14 +626,14 @@
     "image_caption": "AI生成の編集イメージ。実際のgamescom会場、出展内容、来場者を撮影したものではありません。",
     "image_credit": "AI-generated editorial image / J-Connect",
     "category": "遊び・スポーツ・家族",
-    "summary": "2026年8月26〜30日のgamescomを、新作試遊だけでなく、開発者、配信者、コスプレ、インディー作品、国際的なファン文化が集まる場として紹介。初参加で見たい文化的な層を解説します。",
+    "summary": "ケルンのgamescom 2026を振り返り、インディー作品・コスプレ・子連れでの見方と、2027年の一般入場日を確認する手順を紹介します。",
     "url": "/germany/ja/events/gamescom-2026-cologne-guide/",
     "markdown_path": "/content/events/gamescom-2026-cologne-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-08-01",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "gamescom",
       "ケルン",
@@ -650,7 +654,7 @@
     "official_url": "https://www.gamescom.global/en/",
     "official_sources": [
       {
-        "title": "gamescom 2026 公式サイト",
+        "title": "gamescom 公式サイト",
         "url": "https://www.gamescom.global/en/"
       },
       {
@@ -668,6 +672,14 @@
       {
         "title": "gamescom 鉄道アクセス",
         "url": "https://www.gamescom.global/en/info/arrival/arrival-by-train"
+      },
+      {
+        "title": "gamescom主催者の2026年開催結果",
+        "url": "https://www.gamescom.global/en/gamescom-2026-more-international-than-ever"
+      },
+      {
+        "title": "gamescom 2027の全体日程・一般来場日",
+        "url": "https://www.gamescom.global/en/info"
       }
     ],
     "disclaimer_type": "event",
@@ -678,8 +690,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-01",
-      "next_review_due": "2026-08-24"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-07-26"
     }
   },
   {
@@ -692,14 +704,14 @@
     "image_caption": "AI生成の編集イメージ。実際のEKŌ-Haus、講師、行事を撮影・再現したものではありません。",
     "image_credit": "AI-generated editorial image / J-Connect",
     "category": "日本文化",
-    "summary": "デュッセルドルフのEKŌ-Hausで2026年秋に行われる展覧会、茶、着物、書、仏教行事を紹介。文化施設と寺院が同居する場所で、所作・信仰・学びをどう見るかを解説します。",
+    "summary": "恵光ハウスの2026年秋の展示・茶会・仏教行事を振り返り、冬季休館明けの見学と2027年の茶会を申し込む手順を紹介します。",
     "url": "/germany/ja/events/eko-haus-autumn-2026/",
     "markdown_path": "/content/events/eko-haus-autumn-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "EKŌ-Haus",
       "デュッセルドルフ",
@@ -734,7 +746,19 @@
       },
       {
         "title": "EKŌ-Haus 見学・開館情報",
-        "url": "https://eko-haus.de/en/visit/"
+        "url": "https://eko-haus.de/en/about-us/visitor-information/"
+      },
+      {
+        "title": "恵光ハウスの開館・冬季休館",
+        "url": "https://eko-haus.de/en/"
+      },
+      {
+        "title": "2027年1月23日の椅子席茶会の満席情報",
+        "url": "https://eko-haus.de/en/eventmanager/2027-01-23_tea-ceremony-on-chairs/"
+      },
+      {
+        "title": "2027年2月20日の椅子席茶会と申込み",
+        "url": "https://eko-haus.de/en/eventmanager/2027-02-20_tea-ceremony-on-chairs/"
       }
     ],
     "disclaimer_type": "event",
@@ -745,8 +769,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-09-08"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-02-15"
     }
   },
   {

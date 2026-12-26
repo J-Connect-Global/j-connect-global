@@ -38,6 +38,8 @@ jobs:
             sudo apt-get update -qq
             sudo apt-get install -y --no-install-recommends ffmpeg
           fi
+          # Same inventory baseline used by the production build.
+          git fetch --no-tags --depth=1 origin ba0b8f29abed1f0bd99ff508779990b1c3704270
           git -C .cached-audio rev-parse HEAD
           python3 scripts/german-audio.py publish --store .cached-audio --allow-missing-required
           for film in assets/video/*.mp4; do

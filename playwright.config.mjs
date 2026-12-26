@@ -20,6 +20,7 @@ export default defineConfig({
   use: {
     baseURL,
     browserName: "chromium",
+    ...(process.env.JCONNECT_LOCAL_CHROMIUM ? { launchOptions: { executablePath: process.env.JCONNECT_LOCAL_CHROMIUM } } : {}),
     locale: "ja-JP",
     timezoneId: "Europe/Berlin",
     trace: "retain-on-failure",

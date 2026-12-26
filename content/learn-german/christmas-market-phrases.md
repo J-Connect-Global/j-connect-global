@@ -9,7 +9,7 @@ status: "published"
 published: true
 published_at: "2026-12-06"
 updated_at: "2026-12-24"
-last_verified: "2026-12-06"
+last_verified: "2026-12-26"
 next_review: "2027-11-01"
 tags: ["クリスマスマーケット","グリューワイン","Pfand","屋台グルメ","買い物","A1","A2","B1"]
 canonical_url: "/germany/ja/learn-german/christmas-market-phrases/"
@@ -505,6 +505,8 @@ Pfand はカップ返却時に戻る預かり金です。ケルン大聖堂前�
 A1　冒頭の12文から5つ選び、飲み物と個数を替えて注文。店員役は質問を一つ返します。
 
 A2　2杯注文し、預かり金と返却先を聞いて、カップを1個だけ返します。
+
+ケルン大聖堂前の2026年の案内で答え合わせをしてみましょう。グリューワインは1杯5ユーロ、預かり金は1個5ユーロ。2杯で20ユーロ支払い、1個だけ返すと5ユーロが戻ります。返す方を指して「Diese Tasse möchte ich zurückgeben, die andere behalte ich.」（このカップは返して、もう一つは持ち帰ります）と伝えてみてください。
 
 B1　友人を誘い、待ち合わせと食事制限に合う料理を相談。最後に市場の感想を1分間話します。
 

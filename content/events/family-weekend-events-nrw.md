@@ -168,14 +168,16 @@ official_sources:
 
 読み聞かせでは、めくる直前の一瞬に注目。絵が変わるのを待って息を止める子もいれば、次の場面を先に言ってしまう子もいます。児童劇なら同じ場面で役者はどんな顔をするでしょう。帰りの電車で登場人物を一人ずつ受け持って、好きなせりふを家の言葉で言ってみてください。
 
-市の児童向けカレンダーには分館の催しも並びます。たとえば2026年12月19日（土）の掲載内容は次のとおりです。いずれも無料・事前登録制で、別の週の開催や空席を示すものではありません。
+中央図書館KAP1では、2027年1月にフランス語と英語の親子向けの回があります。言語と対象年齢が違うので、希望する回を選んでから申し込みましょう。日程と参加条件は2026年12月26日に確認しました。
 
-| 12月19日の掲載例 | 年齢と内容 | 集合先 |
+| 2027年1月の日程 | 年齢と内容 | 集合先 |
 | --- | --- | --- |
-| 10時　Geschichtenzeit | 4歳から。紙芝居または絵本の上映後にお絵描きや工作 | エラー分館。Gertrudisplatz 16–18 |
-| 14時　Tales for Tots | 生後12〜36か月と付き添い。英語の歌とお話。きょうだい同伴可 | 中央図書館KAP1の児童エリア、Lesehöhle |
+| 1月16日（土）14時　Geschichtenzeit | 3歳から。フランス語の読み聞かせ | 中央図書館KAP1の児童エリア、Lesehöhle |
+| 1月23日（土）14時　Tales for Tots | 生後12〜36か月と付き添い。英語の歌とお話。きょうだい同伴可 | 中央図書館KAP1の児童エリア、Lesehöhle |
 
-個別のページの「Anmeldung」（申し込み）から各回の登録先を確認します。上の例ではエラー分館と中央図書館で窓口が異なります。会場を変えるときは、予約先も変わるか見てください。
+どちらも児童エリアのLesehöhleに集合し、事前申し込みが必要です。各回の公式ページの「Anmeldung」で登録先を確認してください。空席がなければ、開館時間を確認して親子で本を選ぶだけの訪問にも切り替えられます。
+
+[1月16日の公式案内・申し込み](https://www.duesseldorf.de/stadtbuechereien/veranstaltungen/veranstaltungsdetails/newsdetail/16012027-geschichtenzeit-in-anderen-sprachen-ab-3-jahren) · [1月23日の公式案内・申し込み](https://www.duesseldorf.de/stadtbuechereien/veranstaltungen/kinderveranstaltungen/kinderveranstaltungdetails/newsdetail/23012027-tales-for-tots)
 
 [児童向けの日程と各回の予約先](https://www.duesseldorf.de/stadtbuechereien/standorte/zentralbibliothek/kinderbibliothek) · [中央図書館の館内案内](https://www.duesseldorf.de/stadtbuechereien/standorte/zentralbibliothek) · [KAP1のエレベーターと設備](https://www.duesseldorf.de/b-info/konrad-adenauer-platz-1)
 

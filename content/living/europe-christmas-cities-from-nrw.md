@@ -8,8 +8,8 @@ published: true
 status: "published"
 published_at: "2026-11-29"
 updated_at: "2026-11-29"
-last_verified: "2026-11-29"
-next_review: "2026-12-07"
+last_verified: "2026-12-26"
+next_review: "2026-12-30"
 canonical_url: "/germany/ja/living/europe-christmas-cities-from-nrw/"
 tags: ["クリスマス", "ヨーロッパ旅行", "子連れ", "NRW発"]
 image: "/assets/img/living/europe-christmas-cities-from-nrw.webp"
@@ -45,6 +45,10 @@ official_sources:
 **日程の決め方。** 12月23日までなら3都市とも選べます。24日夜に着く場合、ストラスブールはツリーを、マーストリヒトは翌日11時からの屋台を目的に。12月28日～1月3日に屋台とスケートを両方楽しむならブルージュです。以下の散策順は編集部が提案するモデルコースです。
 
 ## マーストリヒト｜広場ひとつで観覧車も買い物も
+
+マーストリヒトのフライトホフ広場は12月27日が最終日です。帰る前にMagische Cashcardの残高を確認してください。主催者によると、払い戻しは2027年1月7日まで申請でき、手数料は1クレジットです。少額なら会場で使い切る場合と比べてみましょう。
+
+[主催者の会期と残高払い戻し案内](https://www.magischmaastrichtvrijthof.nl/plan-je-bezoek)
 
 マース川を渡って旧市街に入ると、フライトホフ（Vrijthof）に教会の塔と観覧車が並びます。目的地をこの広場ひとつに絞れば、家族がスケートと買い物に分かれても合流しやすく、帰りも同じ橋を渡って駅へ戻れます。
 

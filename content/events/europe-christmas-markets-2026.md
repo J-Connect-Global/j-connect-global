@@ -9,14 +9,14 @@ related_articles: ["germany-christmas-markets-2026", "europe-christmas-cities-fr
 city: "ヨーロッパ各地"
 location: "9か国・20都市"
 event_date: "2026-11-13〜2027-01-06"
-next_review: "2026-12-18"
+next_review: "2026-12-30"
 tags: ["クリスマスマーケット", "ヨーロッパ旅行", "2026年12月", "NRW"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-12-14"
 updated_at: "2026-12-14"
-last_verified: "2026-12-14"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/europe-christmas-markets-2026/"
 image: "/assets/img/living/europe-christmas-cities-from-nrw.webp"
 image_alt: "ブルージュの歴史的な建物に囲まれたクリスマスマーケット（2017年）"
@@ -68,6 +68,10 @@ official_sources:
 ---
 
 # ヨーロッパのクリスマスマーケット2026｜20都市の地図と開催日程
+
+12月28〜30日にNRWから日帰りするなら、マーストリヒトのフライトホフ広場はすでに会期後です。ファルケンブルフの市営洞窟（Gemeentegrot）は30日が最終日です。洞窟は複数あるため、予約画面の名前と入口を照合し、空き枠を確認してから電車を選んでください。
+
+[市営洞窟の会期と入場案内](https://www.kerstmarktgemeentegrot.nl/en/information/information/)
 
 NRWから日帰りならファルケンブルフの洞窟か、マーストリヒトのフライトホフ広場。1泊ならストラスブール、ブルージュ、ブリュッセルも候補です。年明けに屋台を楽しみたいならプラハ旧市街やコペンハーゲンのチボリなど、1月まで会期のある会場から選べます。
 

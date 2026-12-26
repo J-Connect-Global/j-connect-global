@@ -1,0 +1,125 @@
+name: Live Atlas and Armenia article check
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-atlas-armenia-20261226.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-atlas-armenia:
+    if: github.head_ref == 'qa/live-atlas-armenia-20261226' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned Chromium test dependency
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+      - name: Exercise the published Atlas and Armenia guides
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          
+          const origin = 'https://j-connect-global.com';
+          const manifest = async () => {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
+              { cache: 'no-store', signal: AbortSignal.timeout(20000) });
+            assert.equal(response.status, 200);
+            const sha = (await response.json()).commit_sha;
+            assert.match(sha, /^[a-f0-9]{40}$/);
+            return sha;
+          };
+          const before = await manifest();
+          const browser = await chromium.launch();
+          const results = [];
+          try {
+            for (const article of ['atlas', 'armenia']) for (const lang of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+              const page = await browser.newPage({ viewport: { width, height: 900 } });
+              try {
+                page.setDefaultTimeout(10000);
+                await page.addInitScript(() => window === window.top && localStorage.setItem('jconnect_cookie_consent', 'denied'));
+                const errors = [], earlyMaps = [];
+                page.on('pageerror', error => errors.push(error.message));
+                page.on('request', request => {
+                  const url = new URL(request.url());
+                  if (url.hostname === 'maps.googleapis.com' || url.hostname === 'maps.google.com' ||
+                      url.hostname === 'www.google.com' && url.pathname.startsWith('/maps')) {
+                    earlyMaps.push(url.origin + url.pathname);
+                  }
+                });
+                const path = '/germany/' + lang + (article === 'atlas' ?
+                  '/events/germany-christmas-markets-2026/' : '/living/armenia-travel-guide/');
+                const response = await page.goto(origin + path + '?qa=' + Date.now(),
+                  { waitUntil: 'domcontentloaded', timeout: 30000 });
+                assert.equal(response.status(), 200);
+                assert.equal(new URL(page.url()).pathname, path);
+                assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), origin + path);
+                const body = page.locator('.article-body');
+                await body.waitFor();
+                let photos;
+                if (article === 'atlas') {
+                  const text = lang === 'ja' ? '屋台で食べたい料理や菓子を写真から選ぶ' : 'Choose market snacks and sweets from the photo guide';
+                  const food = body.getByRole('link', { name: text, exact: true });
+                  await food.scrollIntoViewIfNeeded();
+                  assert.equal(await food.getAttribute('href'), '/germany/' + lang + '/events/columns/christmas-market-food-guide/');
+                  const map = body.locator('.christmas-atlas-map-panel svg');
+                  assert.equal(await map.count(), 1);
+                  await map.scrollIntoViewIfNeeded();
+                  const markerLinks = map.locator('a[href^="#"]');
+                  assert((await markerLinks.count()) >= 12);
+                  const first = markerLinks.first();
+                  const target = await first.getAttribute('href');
+                  assert(await page.evaluate(h => Boolean(document.getElementById(decodeURIComponent(h.slice(1)))), target));
+                  const firstPhoto = body.locator('a.article-inline-image-zoom').first();
+                  photos = [firstPhoto];
+                } else {
+                  const heading = body.getByRole('heading', { name: lang === 'ja' ?
+                    'ガルニとゲガルド｜異なる建築文化を見比べる' : 'Garni and Geghard: Two different architectural traditions', exact: true });
+                  await heading.waitFor();
+                  photos = ['armenia-garni-temple-2019', 'armenia-geghard-monastery-2014'].map(id =>
+                    body.locator('a.article-inline-image-zoom[href="/assets/images/living/' + id + '.webp"]'));
+                  for (const photo of photos) {
+                    const via = photo.locator('xpath=ancestor::figure[1]//figcaption');
+                    assert((await via.innerText()).trim().length > 15);
+                  }
+                }
+                for (const photo of photos) {
+                  const img = photo.locator('img');
+                  await img.scrollIntoViewIfNeeded();
+                  assert(await img.evaluate(async node => { await node.decode(); return node.naturalWidth > 0; }));
+                  await photo.click();
+                  const dialog = page.locator('#jc-article-image-dialog[open]');
+                  await dialog.waitFor();
+                  assert(await dialog.locator('img').evaluate(async node => { await node.decode(); return node.naturalWidth > 0; }));
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({ state: 'hidden' });
+                }
+                assert(await page.evaluate(w => document.documentElement.scrollWidth <= w + 2, width));
+                assert.deepEqual(errors, []);
+                assert.deepEqual(earlyMaps, []);
+                results.push({ article, lang, width, testedPhotos: photos.length, overflow: 0, errors: 0, earlyMaps: 0 });
+                console.log(JSON.stringify(results.at(-1)));
+              } finally {
+                await page.close();
+              }
+            }
+          } finally {
+            await browser.close();
+          }
+          const after = await manifest();
+          assert.equal(after, before, 'Production changed during the test');
+          assert.equal(results.length, 12);
+          console.log(JSON.stringify({deployment:before,cases:results}));
+          JS

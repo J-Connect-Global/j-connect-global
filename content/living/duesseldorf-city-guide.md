@@ -202,6 +202,8 @@ image_caption: "ブルク広場の城塔と聖ランベルトゥス教会｜J-Co
 
 ハインリヒ・ハイネ・アレー駅から中央駅へは、通常、中央駅行きのU78などが使えます。[ラインバーンの路線図（PDF）](https://cdn.rheinbahn.de/76026075ae63185f/562ad923fc8f/Duesseldorf_Barrierefrei.pdf)で「Steinstraße/Königsallee」「Oststraße」「Düsseldorf Hbf」の順を確認しておくと、進行方向を見分けられます。
 
+**大晦日・元日の帰り**　2026年12月31日と2027年1月1日は⑥の船舶博物館が休館。雨なら昼食後に④で切り上げ、ハインリヒ・ハイネ・アレー駅から中央駅へ。晴れなら⑥の川辺まで歩けます。12月31日は土曜、1月1日は日曜ダイヤが基本です。[ラインバーンの年末年始ダイヤ](https://www.rheinbahn.de/fahren/verbindungen/weihnachten)で帰りの日時を指定してください。
+
 **確認手順**　前日に、行きたい店と博物館の休みを照合します。昼食を優先するなら、並んだ場合にどこで散歩を切り上げるかも決めておきます。
 
 **確認手順**　当日は列車の運行情報を確認。段差を避ける場合は[ラインバーンのバリアフリー案内](https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit)で乗車駅と降車駅の設備を確認します。

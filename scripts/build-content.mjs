@@ -1,3 +1,4 @@
+import { carnivalGuide, renderCarnival } from './carnival-guides.mjs';
 import { getTravelAtlas, renderTravelAtlas } from './travel-atlases.mjs';
 import fs from 'node:fs';
 import { imageInfo } from './image-asset-budget.mjs';
@@ -504,7 +505,7 @@ function renderArticlePage(type, item, bodyHtml, allItems, marketAppendix) {
   const learnToolLinks = type === 'learn-german';
   const compactHeader = COMPACT_CHRISTMAS_GUIDES.has(item.slug);
   const nationalChristmasAtlas = getChristmasAtlas(item.slug)?.map === 'germany';
-  const christmasVisit = christmasCities.has(item.slug) || nationalChristmasAtlas;
+  const christmasVisit = christmasCities.has(item.slug) || nationalChristmasAtlas || carnivalGuide(item.slug);
   const compactCssVersion = item.slug === 'frankfurt-christmas-market-2026-guide' ? '20261206-frankfurt' : item.slug === 'dresden-striezelmarkt-2026-guide' ? '20261206-dresden' : '20261206-berlin-aachen-rich';
   const primaryHeroMedia = shouldRenderArticleHeroFigure(item)
     ? renderArticleHeroFigure(item)
@@ -529,7 +530,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${(bodyHtml.includes('article-editorial-photo-credit') || (item.content_type === 'news' && bodyHtml.includes('article-editorial-photo-gallery'))) ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}${bodyHtml.includes('class="reader-guide ') ? '\n  <link rel="stylesheet" href="/assets/css/news-reader-guide.css">' : ''}
   ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css?v=20261214-photo-credits">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${christmasVisit || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=${nationalChristmasAtlas ? '20261214-card-views' : christmasCities.has(item.slug) ? '20261214-city-parity' : '20261214-atlas-sources'}">` : ''}${christmasCities.has(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-city-guide.css">' : ''}${[COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-details.css?v=20261214-inline-audio">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${carnivalGuide(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/carnival-guides.css">' : ''}${christmasVisit || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=${nationalChristmasAtlas ? '20261214-card-views' : christmasCities.has(item.slug) ? '20261214-city-parity' : '20261214-atlas-sources'}">` : ''}${christmasCities.has(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-city-guide.css">' : ''}${[COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-details.css?v=20261214-inline-audio">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) || getTravelAtlas(item.slug) ? `\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css${nationalChristmasAtlas ? '?v=20261214-card-views' : ''}">` : ''}${getTravelAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/travel-atlas.css">' : ''}
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -781,6 +782,9 @@ function shouldRenderArticleHeroFigure(item) {
 }
 
 function renderArticleExtraScripts(type, item) {
+  if (carnivalGuide(item.slug)) {
+    return '<script src="/assets/js/cologne-market-visit.js?v=20261214-city-parity" defer></script>\n<script src="/assets/js/carnival-guides.js" defer></script>';
+  }
   if ([COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug)) {
     return '<script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n<script src="/assets/js/cologne-market-visit.js?v=20261214-city-parity" defer></script>';
   }
@@ -1228,7 +1232,7 @@ function markdownToHtml(markdown, context) {
       continue;
     }
 
-    if ((christmasCities.has(context.item.slug) || context.item.slug === 'duesseldorf-weekend-trips') && [':::market-venue-gallery', ':::cologne-venue-gallery'].includes(trimmed)) {
+    if ((carnivalGuide(context.item.slug) || christmasCities.has(context.item.slug) || context.item.slug === 'duesseldorf-weekend-trips') && [':::market-venue-gallery', ':::cologne-venue-gallery'].includes(trimmed)) {
       const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
       if (end < 0) throw new Error(`Unclosed venue gallery in ${context.item.slug}.`);
       const photos = lines.slice(index + 1, end).filter(line => line.trim()).map(line => parseInlineArticleImage(line.trim()));
@@ -1342,6 +1346,16 @@ ${indent(routes.join('\n'), 2)}
       const illustration = markdownToHtml(lines.slice(index + 1, end).join('\n'), context);
       html.push(renderMarketMap(illustration, christmasCities.get(context.item.slug)));
       index = end + 1;
+      continue;
+    }
+
+    if (trimmed === ':::carnival-map') {
+      const guide = carnivalGuide(context.item.slug);
+      if (!guide) throw new Error('Missing carnival map for ' + context.item.slug);
+      html.push(renderCarnival(guide, {
+        escape: escapeAttribute, imageAttributes: renderArticleImageAttributes, photoCredit: renderArticlePhotoCredit
+      }));
+      index += 1;
       continue;
     }
 
@@ -2104,6 +2118,7 @@ function isBlockStart(lines, index) {
     || /^\s*\d+\.\s+/.test(lines[index])
     || [':::article-info',':::choices',':::questions'].includes(trimmed)
     || trimmed === ':::photo-gallery'
+    || trimmed === ':::carnival-map'
     || trimmed === ':::travel-atlas-map'
     || /^:::(?:article-cards? |market-(?:schedule|map|faq)$)/.test(trimmed)
     || isBirdGridStart(lines, index)
@@ -2809,7 +2824,7 @@ function updateHub(type, items, events) {
     .filter(item => item.published && item.hub_visible));
   published.sort(compareListingDates);
   const cards = published
-    .map(item => renderLivingHubCard(item, item.type === 'living' && bySlug.get(item.slug)).replace(/^[ \t]+/gm, ''))
+    .map(item => renderLivingHubCard(item, item.type === 'living' && bySlug.get(item.slug)).replace(/>\s+</g, '><'))
     .join('\n\n');
 
   const html = readText(hubPath);
@@ -3228,11 +3243,11 @@ function catalogueCredits(items, features) {
   return lines.join('\n');
 }
 
-// Use the search preview and a single error handler per grid.
+// Living already styles .life-media img. Avoid a redundant class for every card on the combined list.
 function renderCatalogueMedia(item, feature, living = false) {
   const { src, alt, ai } = catalogueImage(item, feature);
   const frame = living ? 'life-media' : 'article-card-media';
-  return `<div class="${frame} card-media"><img class="article-card-image" src="${escapeAttribute(src)}" alt="${escapeAttribute(alt)}"${contentImageDimensionAttributes(src, 'article-card-image')} loading="lazy"${living && ai ? ' data-ai' : ''}></div>`;
+  return `<div class="${frame} card-media"><img ${living ? '' : 'class="article-card-image" '}src="${escapeAttribute(src)}" alt="${escapeAttribute(alt)}"${contentImageDimensionAttributes(src, 'article-card-image')} loading="lazy"${living && ai ? ' data-ai' : ''}></div>`;
 }
 
 function renderLivingHubCard(item, feature) {

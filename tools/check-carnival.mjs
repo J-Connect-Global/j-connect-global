@@ -34,6 +34,16 @@ async function check(context, path, width) {
     if (response?.status() !== 200 || new URL(page.url()).pathname !== path) throw Error('HTTP ' + response?.status() + ' at ' + page.url());
     if (await page.locator('html').getAttribute('lang') !== path.split('/')[2]) error('Wrong language');
     const gallery = page.locator('[data-article-gallery]');
+    if (path.endsWith('/nrw-carnival-2027/')) await test('filter', async () => {
+      const filters = page.locator('.ks-filter button');
+      const cards = page.locator('.ks-cities .ks-point:visible');
+      const totals = [7,1,1,6,2,3,5,7,3];
+      if (await filters.count() !== totals.length) throw Error('Missing date controls');
+      for (const i of [1,2,3,4,5,6,7,8,0]) {
+        await click(filters.nth(i));
+        if (await cards.count() !== totals[i]) throw Error('Wrong count for date ' + i);
+      }
+    });
     report.galleries = await gallery.count();
     if (!report.galleries) error('Missing [data-article-gallery]');
     for (let i=0; i<report.galleries; ++i) {

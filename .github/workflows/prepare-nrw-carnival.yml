@@ -19,7 +19,7 @@ jobs:
         run: |
           if ! test -f assets/images/events/karneval-2027/festival.webp; then
             command -v convert || (sudo apt-get update -qq && sudo apt-get install -y imagemagick)
-            convert tools/karneval-art.png -strip -quality 83 assets/images/events/karneval-2027/festival.webp
+            convert tools/karneval-art.png -resize '1440x1440>' -strip -quality 83 assets/images/events/karneval-2027/festival.webp
           fi
       - name: Generate the static editions
         run: |

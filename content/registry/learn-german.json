@@ -1501,7 +1501,7 @@
     "status": "published",
     "published_at": "2026-12-06",
     "updated_at": "2026-12-24",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-26",
     "tags": ["クリスマスマーケット", "グリューワイン", "Pfand", "屋台グルメ", "買い物", "A1", "A2", "B1"],
     "home_visible": false,
     "home_order": 1,
@@ -1536,9 +1536,9 @@
     "related_articles": ["cafe-restaurant-phrases", "christmas-new-year-greetings", "travel-german-phrases", "shopping-phrases"],
     "related_living_guides": [],
     "review": {
-      "status": "needs_review",
-      "reviewed_by": "AI-assisted editorial draft; independent review pending",
-      "last_reviewed_at": "2026-12-06",
+      "status": "reviewed",
+      "reviewed_by": "J-Connect AI editorial review: Cologne organiser voucher and mug return terms, German phrases, 12 quiz answers and bilingual A2 exercise",
+      "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-11-01"
     },
     "image": "/assets/img/learn-german/christmas-market-phrases-munich.webp",

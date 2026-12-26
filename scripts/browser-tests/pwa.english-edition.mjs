@@ -11,7 +11,8 @@ const devices = [
   { platform: "ios", ua: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15) AppleWebKit/605.1.15 Version/18.0 Safari/605.1.15", os: "MacIntel", touch: 5, hint: false, device: "mobile" },
   { platform: "mac", ua: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15) AppleWebKit/605.1.15 Version/18.0 Safari/605.1.15", os: "MacIntel", touch: 0, hint: false, device: "desktop" },
   { platform: "desktop", ua: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36", os: "Win32", touch: 0, hint: false, device: "desktop" },
-  { platform: "mobile", ua: "Mock mobile browser", os: "Linux", touch: 1, hint: true, device: "mobile" }
+  { platform: "mobile", ua: "Mock mobile browser", os: "Linux", touch: 1, hint: true, device: "mobile" },
+  { platform: "android", ua: "Mozilla/5.0 (Linux; Android 15; Pixel Tablet) AppleWebKit/537.36 Chrome/131.0 Safari/537.36", os: "Linux armv8l", touch: 5, hint: false, device: "mobile" }
 ];
 
 async function mockDevice(page, device, webInstall = false) {
@@ -34,6 +35,14 @@ async function mockDevice(page, device, webInstall = false) {
 }
 
 for (const [locale, title, mobile, desktop, myTitle, offlineTitle] of locales) {
+  test.describe(`${locale}: installation without device detection`, () => {
+    test.use({ javaScriptEnabled: false });
+    test("keeps both manual installation choices", async ({ page }) => {
+      await page.goto(`/germany/${locale}/`);
+      const install = page.getByRole("region", {name: title});
+      await expect(install.locator("summary:visible")).toHaveText([mobile, desktop]);
+    });
+  });
   test(`${locale}: installable portal and safe offline fallback`, async ({ page, context, request }) => {
     const base = `/germany/${locale}/`;
     await page.goto(base);
@@ -42,6 +51,9 @@ for (const [locale, title, mobile, desktop, myTitle, offlineTitle] of locales) {
     await expect(page.locator(".home-intro-copy, .jc-pwa-install")).toHaveCount(0);
     await expect(page.locator(".home-intro h1")).toHaveText("J-Connect Germany");
     await expect(install.locator("summary")).toHaveText([mobile, desktop]);
+    await expect(install).toHaveAttribute("data-platform", /^(android|ios|mobile|mac|desktop)$/);
+    const mobileDevice = /^(android|ios|mobile)$/.test(await install.getAttribute("data-platform"));
+    await expect(install.locator("summary:visible")).toHaveText(mobileDevice ? [mobile] : [mobile, desktop]);
     const film = page.locator(".home-intro .home-brand-film");
     await expect(film).toBeVisible();
     const headerBox = await page.locator(".home-intro").boundingBox();
@@ -121,7 +133,19 @@ for (const [locale, title, mobile, desktop, myTitle, offlineTitle] of locales) {
       const own = install.locator(`[data-pwa-device="${device.device}"]`);
       const other = install.locator(`[data-pwa-device="${device.device === "mobile" ? "desktop" : "mobile"}"]`);
       await expect(install).toHaveAttribute("data-platform", device.platform);
-      await expect(install.locator("summary")).toHaveText([mobile, desktop]);
+      await expect(install.locator("summary:visible")).toHaveText(device.device === "mobile" ? [mobile] : [mobile, desktop]);
+      await expect(own).toBeVisible();
+      if (device.device === "mobile") {
+        await expect(other).toBeHidden();
+        await expect(install.getByText(desktop, {exact: true})).toBeHidden();
+        if (page.viewportSize().width <= 700) {
+          const regionBox = await install.boundingBox();
+          const ownBox = await own.boundingBox();
+          expect(Math.abs(regionBox.width - ownBox.width)).toBeLessThan(2);
+        }
+      } else {
+        await expect(other).toBeVisible();
+      }
       await own.locator("summary").click();
       await expect(own).toHaveAttribute("open", "");
       await expect(own.locator("[data-guide]:visible")).toHaveCount(1);
@@ -130,13 +154,16 @@ for (const [locale, title, mobile, desktop, myTitle, offlineTitle] of locales) {
       const bounds = await own.locator(".jc-pwa-guide").boundingBox();
       expect(bounds.x).toBeGreaterThanOrEqual(0);
       expect(bounds.x + bounds.width).toBeLessThanOrEqual(page.viewportSize().width + 1);
-      await other.locator("summary").click();
-      await expect(own).not.toHaveAttribute("open", "");
-      await expect(other.locator("[data-guide]:visible")).toHaveCount(1);
-      await expect(other.locator("[data-other]")).toBeVisible();
-      await other.locator("summary").press("Escape");
-      await expect(other).not.toHaveAttribute("open", "");
-      await expect(other.locator("summary")).toBeFocused();
+      if (device.device === "desktop") {
+        await other.locator("summary").click();
+        await expect(own).not.toHaveAttribute("open", "");
+        await expect(other.locator("[data-guide]:visible")).toHaveCount(1);
+        await expect(other.locator("[data-other]")).toBeVisible();
+      }
+      const active = device.device === "mobile" ? own : other;
+      await active.locator("summary").press("Escape");
+      await expect(active).not.toHaveAttribute("open", "");
+      await expect(active.locator("summary")).toBeFocused();
     });
   }
 
@@ -153,8 +180,12 @@ for (const [locale, title, mobile, desktop, myTitle, offlineTitle] of locales) {
       });
       const own = page.locator(`.jc-pwa-home [data-pwa-device="${device.device}"]`);
       const other = page.locator(`.jc-pwa-home [data-pwa-device="${device.device === "mobile" ? "desktop" : "mobile"}"]`);
-      await other.locator("summary").click();
-      await expect(other.locator("[data-other]")).toBeVisible();
+      if (device.device === "desktop") {
+        await other.locator("summary").click();
+        await expect(other.locator("[data-other]")).toBeVisible();
+      } else {
+        await expect(other).toBeHidden();
+      }
       expect(await page.evaluate(() => window.__pwaPromptCalls)).toBe(0);
       await own.locator("summary").click();
       await expect.poll(() => page.evaluate(() => window.__pwaPromptCalls)).toBe(1);

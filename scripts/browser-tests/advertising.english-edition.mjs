@@ -20,6 +20,8 @@ for(const lang of ['ja','en']){
     expect(rect.width).toBeLessThanOrEqual(page.viewportSize().width<768?320:728);
     await ad.locator('a').click();
     await expect(page).toHaveURL(new RegExp(base+'/advertising/'));
+    await expect(page.locator('script[src="/assets/js/site-identity.js"]')).toHaveCount(1);
+    expect(await page.evaluate(()=>window.JCONNECT_SITE_IDENTITY?.serviceName)).toBe('J-Connect Germany');
     await expect(page.locator('h1')).toBeVisible();
     await expect(page.locator('.ad-plan')).toHaveCount(3);
     await expect(page.locator('.ad-inquiry')).toHaveAttribute('href',base+'/contact/');

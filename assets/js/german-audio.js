@@ -79,6 +79,7 @@
 
   window.JCGermanAudio = {
     play, stop, setRate, available: (text, own = false) => nativeSpeech() || Boolean(text && clip(text, own)),
+    hasClip: (text, own = false) => Boolean(text && clip(text, own)),
     hasClips: Object.keys(catalogue).length > 0
   };
   window.addEventListener('pagehide', stop);

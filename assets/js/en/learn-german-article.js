@@ -80,10 +80,10 @@
     status.setAttribute('aria-live', 'polite');
     document.body.append(status);
     let statusTimer;
-    function announce(message) {
+    function announce(message, duration = 2500) {
       clearTimeout(statusTimer);
       status.textContent = message;
-      statusTimer = setTimeout(() => { status.textContent = ''; }, 2500);
+      statusTimer = setTimeout(() => { status.textContent = ''; }, duration);
     }
     function button(label, symbol, iconOnly = false) {
       const control = document.createElement('button');
@@ -186,6 +186,8 @@
           return;
         }
         stopReading();
+        clearTimeout(statusTimer);
+        status.textContent = '';
         const token = generation;
         const entries = typeof texts === 'function' ? texts() : texts;
         activeControl = control;
@@ -199,13 +201,18 @@
           const entry = entries[index];
           setActiveTurn(typeof entry === 'string' ? null : entry.turn);
           const phrase = typeof entry === 'string' ? entry : entry.text;
+          const own = typeof entry !== 'string' && entry.own;
           audio.play(phrase, {
-            own: typeof entry !== 'string' && entry.own,
+            own,
             ended: () => speak(index + 1),
             failed: () => {
               if (token !== generation) return;
               stopReading();
-              announce("Unable to play the audio.");
+              const hasRecording = audio.hasClip?.(phrase, own);
+              const message = hasRecording === false
+                ? "This example does not have a recording yet. Enable German text-to-speech on your device and try again."
+                : "Unable to play the audio. Check your connection or your device’s audio settings.";
+              announce(message, 6000);
             }
           });
         }

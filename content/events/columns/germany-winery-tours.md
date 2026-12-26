@@ -10,14 +10,14 @@ city: "ドイツ西部"
 area: "アール・モーゼル・ラインガウ・プファルツ"
 location: "ドイツの4つのワイン産地"
 event_date: "通年・収穫体験は秋"
-next_review: "2026-12-20"
+next_review: "2026-12-30"
 tags: ["ワイナリー巡り", "ワイン街道", "試飲", "収穫体験", "デュッセルドルフ発", "ワイン祭り"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
 updated_at: "2026-12-15"
-last_verified: "2026-12-15"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/columns/germany-winery-tours/"
 official_url: "https://www.deutscheweine.de/regionen"
 official_sources:
@@ -103,6 +103,10 @@ image_credit: "Carsten Steger / Wikimedia Commons / CC BY-SA 4.0"
 ---
 
 # ドイツのワイナリー巡り｜デュッセルドルフ発、4産地の試飲・見学・収穫体験
+
+マイショスで見学を選ぶときは、Kellerführung（蔵の案内）とWeinprobe（試飲会）を区別してください。醸造組合の蔵の案内にはワイン1杯が含まれます。複数のワインを飲み比べたい場合は、試飲会の本数と終了時刻を見てから帰りの列車を決めると安心です。
+
+[醸造組合の蔵見学と試飲会の違い](https://www.wg-mayschoss.de/Weinproben/)
 
 ブライで小さな支線に乗り換えると、列車はモーゼル川の上、車が走る道のもう一段上を渡っていきます。窓の外の急斜面を眺めているうちに、もう終点。ここでリースリングを飲むなら、さっきの車窓に見えたような畑で、どうやってブドウを摘むのか聞いてみたくなります。
 

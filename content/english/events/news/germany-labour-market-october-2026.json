@@ -89,7 +89,6 @@
   "連邦雇用庁：求人検索": "Federal Employment Agency: Job search",
   "法令：社会法典第3編第38条（求職登録）": "Book III of the Social Code, section 38: Registering as a jobseeker",
   "法令：社会法典第3編第141条（失業登録）": "Book III of the Social Code, section 141: Registering as unemployed",
-  "<small>確認日：2026年11月5日。統計は連邦雇用庁の2026年10月公表資料に基づきます。</small>": "<small>Checked on 5 November 2026. Figures come from the Federal Employment Agency's October 2026 release.</small>",
   "本記事は日本語の生活解説です。速報や公式発表の代わりにはなりません。制度、交通、健康、安全に関わる判断は、自治体・交通機関・医療機関などの公式情報を確認してください。": "This article is a general explanation for Japanese residents. It is not a substitute for official announcements or updates. Decisions regarding policies, transportation, health, or safety should be based on official information from local authorities, transport providers, or medical institutions.",
   "公式情報を確認する": "Verify official information",
   "連邦雇用庁：2026年10月の労働市場（10月30日）": "Federal Employment Agency: Labour market in October 2026, 30 October",
@@ -98,5 +97,7 @@
   "連邦雇用庁：失業登録": "Federal Employment Agency: Registering as unemployed",
   "関連記事": "Related articles",
   "ドイツの失業者306.1万人｜2026年8月雇用統計を仕事探しにどう読む？": "3.061 million unemployed in Germany: what the August 2026 figures mean for jobseekers",
-  "ドイツの失業手当（Arbeitslosengeld）｜もらえる条件・金額・期間と、仕事が終わる前の届け出": "Unemployment benefit in Germany: eligibility, amount, duration and registering before your job ends"
+  "ドイツの失業手当（Arbeitslosengeld）｜もらえる条件・金額・期間と、仕事が終わる前の届け出": "Unemployment benefit in Germany: eligibility, amount, duration and registering before your job ends",
+  "追記（2026年12月26日）。11月の登録失業者は293万6,000人、失業率は6.2％でした。10月より1万9,000人減りましたが、季節調整後は9,000人増えました。求人を比べるときも、同じ地域と職種を選び、季節調整の有無をそろえてください。": "Update, 26 December 2026. In November, 2,936,000 people were registered as unemployed, a rate of 6.2%. The count fell by 19,000 from October but rose by 9,000 after seasonal adjustment. When comparing vacancies, keep the region, occupation and treatment of seasonal effects consistent.",
+  "連邦雇用庁の11月の労働市場統計": "Federal Employment Agency report for November"
 }

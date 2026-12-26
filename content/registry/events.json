@@ -988,14 +988,14 @@
     "content_type": "news",
     "source_type": "manual",
     "area": "ドイツ / EU",
-    "summary": "EUの人工知能規則による透明性義務が2026年8月2日から適用。AIチャット、生成画像・音声、ディープフェイクで利用者がどんな表示を見かけるのか、表示が保証しないことも含めて解説します。",
+    "summary": "EUのAI透明性ルールを、AIチャット・生成コンテンツ・ディープフェイクの事例で説明。2026年12月2日に終わった限定猶予と、任意のEU表示アイコンの見方も整理します。",
     "url": "/germany/ja/events/news/eu-ai-act-transparency-august-2026/",
     "markdown_path": "/content/events/news/eu-ai-act-transparency-august-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "EU人工知能規則",
       "生成AI",
@@ -1034,6 +1034,10 @@
       {
         "title": "ドイツ連邦政府：2026年8月の新制度",
         "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2448548"
+      },
+      {
+        "title": "欧州委員会｜AI生成・改変コンテンツの任意表示アイコン",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1045,8 +1049,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-10-01"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-26"
     }
   },
   {

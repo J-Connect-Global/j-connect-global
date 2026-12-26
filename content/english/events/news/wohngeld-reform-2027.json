@@ -134,13 +134,13 @@
   "2027年1月の改定を一度だけ見送る案": "Proposal to skip the January 2027 adjustment once",
   "定期改定": "Scheduled adjustment",
   "ドイツの住宅手当改正案を連邦議会が可決｜暖房費加算を維持、2027年1月の定期改定は見送り": "Bundestag passes housing benefit reform: heating component stays, January 2027 adjustment suspended",
-  "ドイツ連邦議会は2026年12月11日、住宅手当（Wohngeld）の改正案を可決しました。採択文は暖房費加算を維持し、2027年1月1日の定期改定を一度見送ります。連邦参議院の同意と公布が残っています。": "On December 11, 2026, the Bundestag passed a reform of Germany’s housing benefit (Wohngeld). The adopted text keeps the heating-cost component and skips the regular adjustment due January 1, 2027. Bundesrat consent and official publication are still pending.",
+  "ドイツの住宅手当（Wohngeld）の改正法は2026年12月23日に公布され、2027年1月1日に施行されます。暖房費加算は維持され、2027年1月の定期改定は一度見送られます。": "Germany published its housing benefit reform on 23 December 2026. The law takes effect on 1 January 2027, retains the heating component of Wohngeld and skips the scheduled January 2027 adjustment.",
   "連邦議会が可決した内容": "What the Bundestag passed",
   "12月9日に住宅委員会が修正をまとめ、12月11日の本会議で連邦議会が修正版を可決しました。採択文は議会資料21/9694の右欄です。政府原案にあった暖房費加算の半減と支給額の計算式変更は削除されました。": "The housing committee agreed on amendments on December 9, and the Bundestag passed the amended bill on December 11. The adopted text is in the right-hand column of parliamentary paper 21/9694. It drops the original proposals to halve the heating-cost component and change the payment formula.",
   "**住宅手当法の採択内容**": "Housing benefit provisions passed by the Bundestag",
   "今後の手続きと支給への影響": "What happens next and what it means for payments",
-  "採択文の第3条は2027年1月1日を施行日としています。12月11日時点では連邦参議院の同意と連邦官報での公布が残っています。採択文では、政府原案にあった一般経過規定（第42e条）も削除されました。個別の支給や更新についてはお手元の決定通知を確認し、自治体の住宅手当窓口にお問い合わせください。": "Article 3 of the adopted text specifies January 1, 2027 as the effective date. As of December 11, the Bundesrat still needs to give its consent, and the law still needs to be published in the Federal Law Gazette. The adopted text also drops the general transitional provision (Section 42e) proposed by the government. For questions about your payment or renewal, check your benefit notice and contact your local housing benefit office.",
-  "2026年12月11日更新。連邦議会の採決と採択文を確認し、暖房費加算と定期改定の記述を更新しました。": "Updated December 11, 2026. We checked the Bundestag vote and the adopted text and updated the sections on the heating-cost component and the regular adjustment.",
+  "連邦参議院は12月18日に同意し、12月23日付の連邦官報に改正法が掲載されました（2026年版第I部第423号）。第3条で定めた施行日は2027年1月1日です。定期改定の見送りと、各世帯の支給期間の満了は別の話です。決定通知の Bewilligungszeitraum で支給終了月を確認し、更新の提出時期を自治体に尋ねてください。": "The Bundesrat gave its consent on 18 December. The law was published on 23 December in the Federal Law Gazette (2026, Part I, No. 423). Article 3 sets 1 January 2027 as the effective date. The pause in the regular adjustment is separate from the end of your award period. Look for Bewilligungszeitraum on your notice and ask your local office when to submit a renewal.",
+  "2026年12月26日追記。連邦参議院の同意と改正法の公布を確認し、施行日と更新時の確認事項を補いました。": "Updated 26 December 2026 to reflect Bundesrat consent, publication of the law, its effective date and what to check before renewal.",
   "連邦議会：12月11日の本会議と採決結果": "Bundestag: December 11 plenary debate and vote result",
   "連邦議会資料21/9694：採択文（対照表右欄、PDF）": "Parliamentary paper 21/9694: adopted text (right-hand column, PDF)",
   "連邦議会資料21/8284：政府原案（PDF）": "Parliamentary paper 21/8284: original government bill (PDF)",
@@ -151,5 +151,7 @@
   "採択文の内容": "What the adopted text says",
   "現行の加算を維持（住宅手当法第12条第6項）": "Keeps the current heating-cost component (Section 12(6) of the Housing Benefit Act)",
   "2027年1月1日の改定を一度見送る（第43条第11項）": "Skips the January 1, 2027 adjustment once (Section 43(11))",
-  "所得の確認で定額控除を使うなど、事務手続きを簡素化": "Simplifies administration, including by using standard deductions when assessing income"
+  "所得の確認で定額控除を使うなど、事務手続きを簡素化": "Simplifies administration, including by using standard deductions when assessing income",
+  "連邦参議院の12月18日の議決（PDF）": "Bundesrat decision of 18 December (PDF)",
+  "連邦政府の住宅手当改正の解説": "Federal government guide to the reform"
 }

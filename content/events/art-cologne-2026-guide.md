@@ -7,10 +7,10 @@ city: "Köln"
 location: "Koelnmesse"
 event_date: "2026-11-05〜2026-11-08"
 published_at: "2026-08-29"
-updated_at: "2026-10-19"
-last_verified: "2026-10-19"
-next_review: "2026-11-09"
-summary: "2026年11月5〜8日のART COLOGNEを、購入予定のない人にも開かれた現代美術の観察場所として紹介。美術館との違い、ギャラリーの選択、価格と評価、作品との対話を解説します。"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-08-31"
+summary: "2026年のART COLOGNEを振り返り、2027年10月28〜31日の次回日程と、購入予定がない人でも作品と展示を楽しむ回り方を案内します。"
 tags: ["ART COLOGNE", "ケルン", "現代美術", "アートフェア", "ギャラリー", "美術市場"]
 status: "published"
 published: true
@@ -26,13 +26,15 @@ official_sources:
     url: "https://www.artcologne.com/"
   - title: "ART COLOGNE：日程・開場時間"
     url: "https://www.artcologne.de/fuer-besucher/termine-oeffnungszeiten/"
-  - title: "ART COLOGNE：2026年チケット"
+  - title: "ART COLOGNE：チケット販売の案内"
     url: "https://www.artcologne.de/fuer-besucher/tickets/tickets-kaufen/"
 ---
 
 # ART COLOGNE 2026｜作品・ギャラリー・市場をどう見る？
 
-この記事は、2026年11月5〜8日のART COLOGNEを、作品を買う人だけの商談会ではなく、現代美術がどのように選ばれ、紹介され、値段を持つのかを見られる場所として紹介します。美術に詳しくない人や、購入予定なしで初めて訪れる人向けです。美術館との違いを知り、作品、ギャラリー、観客の関係を楽しむ見方が分かります。
+2026年11月5〜8日のART COLOGNEを振り返ります。作品を買う予定がなくても、誰を紹介するか、何を並べるか、価格をどう伝えるかというギャラリーの選択に注目すると、展示の意図が見えてきます。
+
+第60回のART COLOGNEは2027年10月28〜31日です。主催者はチケット販売サイトを2027年秋に公開予定と案内しています。宿や交通を先に押さえる場合は、変更できる予約を選び、一般入場日と開場時間が出た段階で行く日を決めましょう。2026年の券種・時間は当時の記録です。
 
 ## 2026年の開催概要
 

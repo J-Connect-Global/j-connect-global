@@ -7,10 +7,10 @@ city: "Bonn"
 location: "Beethovenhalleほかボン市内各会場"
 event_date: "2026-09-03〜2026-10-03"
 published_at: "2026-08-01"
-updated_at: "2026-08-30"
-last_verified: "2026-08-29"
-next_review: "2026-09-01"
-summary: "2026年9月3日〜10月3日のベートーヴェン音楽祭を、生誕地ボンと作曲家の遺産、現代音楽・屋外公演・家族企画との対話から紹介。クラシック初心者の入口も案内します。"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-03-11"
+summary: "2026年のベートーヴェン音楽祭を振り返り、ボンで2027年に開かれる春企画と秋の本祭の違い、初めての公演の選び方を案内します。"
 tags: ["ベートーヴェン音楽祭", "ボン", "クラシック", "現代音楽", "家族向け", "NRW"]
 status: "published"
 published: true
@@ -21,19 +21,23 @@ image_caption: "AI生成の編集イメージ。実際のBeethovenfest会場、�
 image_credit: "AI-generated editorial image / J-Connect"
 related_articles: ["bonn-japanese-film-festival", "family-weekend-events-nrw"]
 official_sources:
-  - title: "Beethovenfest Bonn 2026"
+  - title: "Beethovenfest Bonn 公式サイト"
     url: "https://www.beethovenfest.de/en/"
-  - title: "Beethovenfest 2026 プログラム"
+  - title: "Beethovenfest 公演・チケット検索"
     url: "https://www.beethovenfest.de/en/programm-tickets"
   - title: "Beethovenfest チケット情報"
     url: "https://www.beethovenfest.de/en/ticketinfos"
   - title: "Beethovenfest バリアフリー情報"
     url: "https://www.beethovenfest.de/en/barrierefreiheit"
+  - title: "Beethoven Frühling 2027の公式プログラム"
+    url: "https://www.beethovenfest.de/de/beethoven-fruehling"
 ---
 
 # ベートーヴェン音楽祭ボン2026｜生誕の街で音楽を聴き直す1か月
 
-この記事は、2026年9月3日〜10月3日のベートーヴェン音楽祭を、有名な作曲家の名曲を並べる催しではなく、生誕地ボンがその遺産を現代へ問い直す一か月として紹介します。クラシック初心者、家族、普段コンサートへ行かない人にも向く企画の選び方を説明します。会場、演奏形式、他ジャンルとの組合せから、何を聴くと面白いかが分かります。
+2026年9月3日〜10月3日のベートーヴェン音楽祭を振り返ります。作曲家の生誕地ボンで、会場、編成、他ジャンルとの組合せを手がかりに、初めてでも聴きやすい公演を選ぶ方法を紹介します。
+
+2027年の春企画「Beethoven Frühling」は3月18日〜4月4日で、すでに前売りが始まっています。秋のBeethovenfest Bonnは9月2日〜10月2日で、前売り開始は4月29日。春に行ける人は今の公演一覧から会場と所要時間を選び、秋に行く人は発売日を控えておくと、別の企画の券を買う間違いを防げます。
 
 ## ボンとベートーヴェン
 

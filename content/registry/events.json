@@ -845,14 +845,14 @@
     "image_caption": "AI生成の編集イメージ。実際のBeethovenfest会場、出演者、公演を撮影・再現したものではありません。",
     "image_credit": "AI-generated editorial image / J-Connect",
     "category": "芸術・文化",
-    "summary": "2026年9月3日〜10月3日のベートーヴェン音楽祭を、生誕地ボンと作曲家の遺産、現代音楽・屋外公演・家族企画との対話から紹介。クラシック初心者の入口も案内します。",
+    "summary": "2026年のベートーヴェン音楽祭を振り返り、ボンで2027年に開かれる春企画と秋の本祭の違い、初めての公演の選び方を案内します。",
     "url": "/germany/ja/events/beethovenfest-bonn-2026-guide/",
     "markdown_path": "/content/events/beethovenfest-bonn-2026-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "ベートーヴェン音楽祭",
       "ボン",
@@ -873,11 +873,11 @@
     "official_url": "https://www.beethovenfest.de/en/",
     "official_sources": [
       {
-        "title": "Beethovenfest Bonn 2026",
+        "title": "Beethovenfest Bonn 公式サイト",
         "url": "https://www.beethovenfest.de/en/"
       },
       {
-        "title": "Beethovenfest 2026 プログラム",
+        "title": "Beethovenfest 公演・チケット検索",
         "url": "https://www.beethovenfest.de/en/programm-tickets"
       },
       {
@@ -887,6 +887,10 @@
       {
         "title": "Beethovenfest バリアフリー情報",
         "url": "https://www.beethovenfest.de/en/barrierefreiheit"
+      },
+      {
+        "title": "Beethoven Frühling 2027の公式プログラム",
+        "url": "https://www.beethovenfest.de/de/beethoven-fruehling"
       }
     ],
     "disclaimer_type": "event",
@@ -897,8 +901,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-09-01"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-11"
     }
   },
   {
@@ -1820,14 +1824,14 @@
     "image_credit": "AI-generated editorial image / J-Connect",
     "category": "遊び・スポーツ・家族",
     "content_type": "event",
-    "summary": "2026年10月4日のケルンマラソンを、市民ランナーの挑戦、沿道の応援、街路が一日だけ共有空間になる都市文化として紹介。走らない人にも見える大会の魅力を解説します。",
+    "summary": "2026年のケルンマラソンを振り返り、2027年10月3日の開催、ハーフの完売、走る人・応援する人の準備を案内します。",
     "url": "/germany/ja/events/cologne-marathon-2026-guide/",
     "markdown_path": "/content/events/cologne-marathon-2026-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-11-29",
-    "last_verified": "2026-08-29",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "ケルンマラソン",
       "ケルン",
@@ -1858,6 +1862,10 @@
       {
         "title": "Generali Köln Marathon：申込案内",
         "url": "https://generali-koeln-marathon.de/en/registration/"
+      },
+      {
+        "title": "2027年ハーフマラソンの満枠発表",
+        "url": "https://generali-koeln-marathon.de/halbmarathon-ausgebucht-in-nur-vier-tagen/"
       }
     ],
     "disclaimer_type": "event",
@@ -1868,8 +1876,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-10-03"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-26"
     }
   },
   {
@@ -1949,14 +1957,14 @@
     "image_credit": "AI-generated editorial image / J-Connect",
     "category": "芸術・文化",
     "content_type": "event",
-    "summary": "2026年11月5〜8日のART COLOGNEを、購入予定のない人にも開かれた現代美術の観察場所として紹介。美術館との違い、ギャラリーの選択、価格と評価、作品との対話を解説します。",
+    "summary": "2026年のART COLOGNEを振り返り、2027年10月28〜31日の次回日程と、購入予定がない人でも作品と展示を楽しむ回り方を案内します。",
     "url": "/germany/ja/events/art-cologne-2026-guide/",
     "markdown_path": "/content/events/art-cologne-2026-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-10-19",
-    "last_verified": "2026-10-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "ART COLOGNE",
       "ケルン",
@@ -1985,7 +1993,7 @@
         "url": "https://www.artcologne.de/fuer-besucher/termine-oeffnungszeiten/"
       },
       {
-        "title": "ART COLOGNE：2026年チケット",
+        "title": "ART COLOGNE：チケット販売の案内",
         "url": "https://www.artcologne.de/fuer-besucher/tickets/tickets-kaufen/"
       }
     ],
@@ -1997,8 +2005,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-19",
-      "next_review_due": "2026-11-09"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-08-31"
     }
   },
   {

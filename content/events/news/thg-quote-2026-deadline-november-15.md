@@ -168,6 +168,8 @@ image_credit: "J-Connect"
 
 純電気自動車の定額推計の対象ではありません。車検証上の車両区分と、環境庁・申請事業者の条件を確認してください。
 
+車を買い替えた年は、[車両登録の書類一覧](/germany/ja/living/buying-registering-car-germany/)を手がかりに、新旧それぞれの登録日と申請先を別々に記録しておくと、問い合わせの際に混同せずに済みます。
+
 ## 公式情報・参考ソース
 
 - [環境庁：38番目の連邦排出規制令に基づく電気自動車の電力申告（2026年10月30日更新）](https://www.umweltbundesamt.de/themen/verkehr/kraftstoffe-antriebe/vollzug-38-bimschv-anrechnung-von-strom-fuer)

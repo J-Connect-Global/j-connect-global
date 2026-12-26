@@ -87,6 +87,8 @@ NRW州は、州建築法の第3次改正を「BauCode NRW」と呼び、建築�
 
 光、騒音、工事車両、境界など具体的な影響を見ます。制度への賛否だけでなく、計画図と自治体の正式手続きに基づいて確認します。
 
+改装中の部屋を内見するなら、[NRW州の建築法改正の説明](https://www.land.nrw/pressemitteilung/baucode-nrw-drittes-update-zur-landesbauordnung-macht-bauen-einfacher-schneller)と物件の完成予定を区別し、[内見時の確認項目](/germany/ja/living/rent-apartment-germany/)に「いつから実際に入居できるか」を加えましょう。
+
 ## まとめ
 
 今回の改正は、既存建物を住宅として使いやすくし、申請を電子化する方向です。住宅不足への選択肢は広がりますが、安全基準、所有関係、借主保護まで消えるわけではありません。一般の住民は、専門的な申請一覧ではなく、自分の住戸・契約・生活へ何が変わるかを確認してください。

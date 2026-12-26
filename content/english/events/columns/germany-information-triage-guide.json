@@ -128,5 +128,10 @@
   "原文に明記／原文にない／窓口に確認する質問を分ける。": "Separate what is explicit, what is absent, and questions for the authority.",
   "共有しないもの": "Do not provide",
   "個人の番号、住所、署名、医療・口座情報。": "Personal numbers, addresses, signatures, health or bank details.",
-  "回答に出典があっても、リンクそのものを開き、該当の原文が本当にその内容を述べているか確かめてください。引用符内の文章や数字を特に確認し、AIの補足説明を法的な根拠と取り違えないようにします。": "Even if the answer includes sources, open the links and check whether the actual passage supports the claim. Pay special attention to quoted words and numbers, and do not confuse AI’s commentary with legal authority."
+  "回答に出典があっても、リンクそのものを開き、該当の原文が本当にその内容を述べているか確かめてください。引用符内の文章や数字を特に確認し、AIの補足説明を法的な根拠と取り違えないようにします。": "Even if the answer includes sources, open the links and check whether the actual passage supports the claim. Pay special attention to quoted words and numbers, and do not confuse AI’s commentary with legal authority.",
+  "練習には": "Pick one item from the ",
+  "連邦政府の9月の変更一覧": "federal September roundup",
+  "から一項目を選び、": ". Use the ",
+  "ドイツ語ニュースの読み方": "German news reading guide",
+  "に沿って、発表日と実際に変わる日を別々に抜き出してみましょう。": " to identify the announcement date and the effective date separately."
 }

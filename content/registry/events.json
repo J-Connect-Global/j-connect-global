@@ -461,8 +461,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-28",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-07-06",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "熱波",
       "夏",
@@ -481,7 +481,16 @@
     "location": "",
     "event_date": "随時確認",
     "official_url": "",
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "ドイツ連邦保健ポータルの熱中症と救急対応（2026年12月26日確認）",
+        "url": "https://gesund.bund.de/hitze-und-gesundheit"
+      },
+      {
+        "title": "連邦公衆衛生研究所の暑さ対策（2026年12月26日確認）",
+        "url": "https://www.klima-mensch-gesundheit.de/hitzeschutz/empfehlungen-bei-hitze/"
+      }
+    ],
     "disclaimer_type": "news_explainer",
     "related_articles": [
       "flu-covid-vaccination-2026-27",
@@ -490,9 +499,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-06",
-      "next_review_due": "2026-12-28"
+      "reviewed_by": "J-Connect編集部（連邦保健ポータル・BIÖGで熱射病の救急対応と日常の暑さ対策を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-05-01"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },
@@ -512,8 +521,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-28",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-07-06",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "ワールドカップ",
       "サッカー",
@@ -532,14 +541,23 @@
     "location": "",
     "event_date": "随時確認",
     "official_url": "",
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "FIFAの2026年大会日程・結果（2026年12月26日確認）",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicosa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+      },
+      {
+        "title": "ドイツ連邦環境省の屋外観戦に関する特例と有効期間（2026年12月26日確認）",
+        "url": "https://www.bundesumweltministerium.de/gesetz/verordnung-ueber-den-laermschutz-bei-oeffentlichen-fernsehdarbietungen-im-freien-ueber-die-fussball-weltmeisterschaft-der-maenner-2026"
+      }
+    ],
     "disclaimer_type": "news_explainer",
     "related_articles": [],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-07-06",
-      "next_review_due": "2026-12-28"
+      "reviewed_by": "J-Connect編集部（FIFAの開催日程と連邦環境省の騒音特例の終了日を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-05-01"
     },
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
   },

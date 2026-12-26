@@ -130,6 +130,8 @@ official_sources:
 
 ミニジョブの雇用主負担だけでは、本人自身の健康保険加入は成立しません。自分の加入経路を保険者に確認してください。
 
+在学中に仕事を選ぶなら、[学生アルバイトとWerkstudentの比較](/germany/ja/living/werkstudent-student-jobs-germany/)を開き、講義期間と休暇中の勤務予定を別々に書いてから雇用主に相談しましょう。
+
 ## 公式情報（2026年11月2日確認）
 
 - [連邦労働社会省：第5次最低賃金調整令](https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/fuenfte-mindestlohnanpassungsverordnung-milov5.html)

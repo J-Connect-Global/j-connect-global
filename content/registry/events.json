@@ -9162,8 +9162,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-23",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-07",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "ノイス",
       "クリスマスマーケット",
@@ -9227,9 +9227,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（2026-12-07、ノイス市12月4日更新・ZIN主催者情報・終了済み会場を再照合）",
-      "last_reviewed_at": "2026-12-07",
-      "next_review_due": "2026-12-18"
+      "reviewed_by": "J-Connect編集部（AI補助、ノイス市の全5会場の日程・通常営業時間とWetthalle最終日を再照合。祝日は当日確認）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "image": "/assets/img/events/neuss-muensterplatz-market-2007-hero.webp",
     "image_url": "/assets/img/events/neuss-muensterplatz-market-2007-hero.webp",

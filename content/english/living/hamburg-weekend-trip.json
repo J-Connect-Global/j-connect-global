@@ -181,7 +181,6 @@
   "予約と乗車券｜フェリーで往復する場合の選び方": "Bookings and tickets for a return trip by ferry",
   "確認手順": "Check before you go",
   "プラザの券はオンラインか現地で購入できます。大ホールを見たい場合は Concert Hall Tour を選んでください。Plaza Tour ではホールに入りません。集合場所は正面入口から入って右手、大きなエスカレーター脇の地上階チケットショップです。階段を避ける場合は without stairs とある見学枠を探しましょう。": "Buy Plaza tickets online or on site. To see the Grand Hall, choose the Concert Hall Tour. The Plaza Tour stays outside the halls. Meet at the ground-floor ticket shop on the right as you enter, beside the main escalator. Look for a tour marked “without stairs” if needed.",
-  "62番はハンブルク運輸連合（hvv）の運賃で利用でき、ドイチュラントチケットも有効です。観光クルーズは別売りです。朝、hvvの経路検索に乗船区間を入れ、往路と復路をそれぞれ検索します。2026年11月2日から冬ダイヤに変わっています。": "Ferry 62 takes local hvv tickets and the Deutschlandticket. Sightseeing cruises charge separately. On the morning you travel, check both directions in the hvv planner. The winter timetable took effect on 2 November 2026.",
   "手元の券・人数": "Ticket or party",
   "Hamburg ABの通常運賃": "Standard Hamburg AB fare",
   "使い方": "How it works",
@@ -194,9 +193,7 @@
   "グループ券": "Group ticket",
   "16.40ユーロ": "€16.40",
   "年齢を問わず5人まで一緒に移動。": "Up to five people of any age travelling together.",
-  "たとえば大人3人が地下鉄もフェリーも使う日なら、1日券を3枚買うと24.60ユーロ。グループ券1枚なら16.40ユーロです。表は2026年12月15日確認の通常運賃で、hvvアプリやオンラインショップでの割引前の金額です。": "For example, three adults spending the day on the U-Bahn and ferries would pay €24.60 for three day tickets or €16.40 for one group ticket. These are standard fares checked on 15 December 2026, before hvv app or online shop discounts.",
   "ハンブルクの公共フェリーから、造船所、コンテナ施設、住宅地が並ぶエルベ川を見る乗客": "Passengers on a Hamburg public ferry looking out at shipyards, container facilities and homes along the Elbe",
-  "公共の船から、観光景観と現在も動く産業港を同時に見る。AI生成の編集イメージ。実際の現地写真ではありません。": "From a public ferry, the city skyline and the working port share the same view. AI-generated editorial illustration, not a photograph taken on location.",
   "桟橋では降りる人が先です。自転車の人は歩行者の後に乗ります。船内では入口と階段に立ち止まらず、満員なら次の便へ。潮位によっては乗船用のスロープの勾配が6％を超えるため、車いすや歩行器を利用する場合は当日の状況も確認してください。": "Let passengers off first. Cyclists board after pedestrians. Keep entrances and stairs clear, and wait for the next ferry if one is full. Tides can make ramps steeper than 6%, so check conditions on the day if you use a wheelchair or walking frame.",
   "列車の運行情報は": "For departure boards, see our ",
   "鉄道旅行ガイド": "rail travel guide",
@@ -206,5 +203,13 @@
   "まとめ": "A final look across the river",
   "帰りにもう一度、港を見渡してみてください。初日に橋の上から見た小さな三角屋根の下にも、対岸のコンテナ船の上にも、荷を吊り上げる仕組みがあります。運ぶ物の大きさが変わると、街の輪郭まで変わる。その違いが見える二日間です。": "Take one last look across the river. Think of the little gables above the canal doors and the great arms of the container cranes. Both were built to lift cargo out of boats. In Hamburg you can see how the size of a load changed the shape of the city.",
   "ハンブルク中央駅から南西の倉庫街へ。翌日は港の船着き場と、その西側の公園を訪ねる": "From Hamburg station head southwest to the warehouse district. On the second day, visit the landing stages and the park to the west.",
-  "緑の①〜⑤は初日。茶色の⑥⑦は翌日、陸から港を眺める区間です。62番の航路は図外。点線は見学順です。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。": "Green marks day one (1–5). Brown shows two viewpoints on land (6–7) for day two. Dashes show the order of stops, not the route of ferry 62. Schematic by J-Connect, not to scale. Locations © OpenStreetMap contributors."
+  "緑の①〜⑤は初日。茶色の⑥⑦は翌日、陸から港を眺める区間です。62番の航路は図外。点線は見学順です。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。": "Green marks day one (1–5). Brown shows two viewpoints on land (6–7) for day two. Dashes show the order of stops, not the route of ferry 62. Schematic by J-Connect, not to scale. Locations © OpenStreetMap contributors.",
+  "62番はハンブルク運輸連合（hvv）の運賃で利用でき、ドイチュラントチケットも有効です。観光クルーズは別売りです。12月24日と31日は特別ダイヤなので、乗船日を指定して行きと帰りを別々に検索しましょう。": "Ferry 62 takes standard hvv tickets, including the Deutschlandticket. Sightseeing cruises use separate tickets. On 24 and 31 December a special timetable applies, so enter your actual travel date and look up the outward and return sailings separately.",
+  "たとえば大人3人で地下鉄とフェリーに乗る日なら、大人1日券3枚で24.60ユーロ、グループ券なら16.40ユーロ。表の大人運賃は2027年1月1日以降も同額です。この日からhvvのオンライン購入7％割引は終了し、子ども用片道券は1.70ユーロ、子ども用1日券は3.40ユーロになります。": "For three adults taking the U-Bahn and ferry on the same day, three adult day tickets cost €24.60 and a group day ticket costs €16.40. The adult fares in the table stay the same from 1 January 2027. On that date hvv ends its 7% online discount, and the child single rises to €1.70 and the child day ticket to €3.40.",
+  "62番の船から見た旧アルトナ・フェリー乗り場。エルベ川に朝霧がかかる2024年10月の実景です。": "The former Altona ferry terminal seen from ferry 62 on a misty morning in October 2024.",
+  "HADAGのフェリー運航案内": "HADAG ferry operating information",
+  "hvvの2027年運賃改定": "hvv fare changes for 2027",
+  "エルベ川の霧を背景にしたハンブルクの旧アルトナ・フェリー乗り場": "The former Altona ferry terminal in mist along the Elbe in Hamburg",
+  "最終更新: 2026-12-24": "Last updated: 24 December 2026",
+  "／ 作者：Minderbinder ／ 利用条件：": " / Creator: Minderbinder / Licence: "
 }

@@ -7,7 +7,7 @@ summary: "不在票を持ってDHLのロッカーへ行ったら画面がない�
 status: "published"
 published: true
 published_at: "2026-10-19"
-updated_at: "2026-12-15"
+updated_at: "2026-12-26"
 last_verified: "2026-12-15"
 next_review: "2027-01-19"
 canonical_url: "/germany/ja/living/dhl-packstation-guide/"
@@ -20,6 +20,8 @@ related_articles: ["dhl-delivered-but-not-received", "germany-pfand-return-guide
 official_sources:
   - title: "DHL：Packstationでの受取・保管期限"
     url: "https://www.dhl.de/de/privatkunden/hilfe-kundenservice/packstation/empfangen.html"
+  - title: "DHL：再配達の条件・申し込み"
+    url: "https://www.dhl.de/nochmal-zustellen"
   - title: "DHL：登録・本人確認・端末の有効化"
     url: "https://www.dhl.de/de/privatkunden/pakete-empfangen/an-einem-abholort-empfangen/packstation/packstation-registrierung.html"
   - title: "DHL：宛先の書き方と受取の流れ"
@@ -85,6 +87,16 @@ PackstationはDHLの宅配ロッカーです。どのコードを用意するか
 金曜日が入庫日なら、その金曜日が1日目です。7暦日なら翌週の木曜日、9暦日なら翌週の土曜日が最終日にあたります。店舗（Filiale）に預けられた場合は7営業日で、数え方が変わります。
 
 暦日は土日も数えます。通常の保管期間の延長はできず、期限を過ぎると差出人へ返送されるため、**自分の通知に出ている受取期限を優先して**早めに取りに行きます。店舗での保管日数と混同しないでください。
+
+### 年末年始の受取期限と再配達
+
+2026年12月24日に入庫した場合、7日目は12月30日、9日目は2027年1月1日です。ロッカーの保管期限は祝日も数えます。通知に表示された期限を優先し、建物や敷地内にあるロッカーは立ち入れる時間も確認してください。
+
+自宅に届かずロッカーへ移された対象の荷物は、DHLに保管期限の2日前まで、元の配達先への再配達を1回申し込めます。DHLによると通常は申込から2営業日以内です。通知上の期限が1月1日なら、12月30日までが申込の目安です。
+
+最初からロッカーを指定した荷物、配達前に自分で転送した荷物、小型小包（Päckchen）、書状・商品郵便、一部の国際便は再配達の対象外です。対象かどうかはDHLの通知と申込画面で確認してください。保管期限と再配達条件は2026年12月26日に確認しました。
+
+[DHLの再配達対象・申し込み](https://www.dhl.de/nochmal-zustellen)
 
 ## コードが出ない・扉が開かないとき
 

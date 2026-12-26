@@ -9,7 +9,7 @@ summary: "エレバンを拠点にアルメニアの修道院、湖、食文化�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-02"
+updated_at: "2026-12-23"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/armenia-travel-guide/"
@@ -18,12 +18,14 @@ image_alt: "エレバンのブルーモスクの青いドーム"
 image_caption: "エレバンのブルーモスクの青いドーム｜J-Connect編集部撮影"
 related_articles: ["turkey-travel-guide", "georgia-travel-guide", "duesseldorf-weekend-trips", "iran-culture-guide"]
 official_sources:
+  - title: "アルメニア外務省：年間の査証免除日数"
+    url: "https://www.mfa.am/en/visafreelist"
   - title: "日本外務省：入国条件（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/m/mbimmigration_199.html"
   - title: "日本外務省：危険情報（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_199.html"
   - title: "ドイツ外務省：安全・帰国書類（2026年12月2日確認）"
-    url: "https://www.auswaertiges-amt.de/de/service/laender/armenien-node/armeniensicherheit-201872"
+    url: "https://www.auswaertiges-amt.de/de/reiseundsicherheit/armeniensicherheit-201872"
   - title: "Eurowings：ドイツ〜アルメニア（2026年12月2日確認）"
     url: "https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/nach/AM.html"
   - title: "アルメニア観光局：近郊の見どころ（2026年12月2日確認）"
@@ -40,7 +42,7 @@ official_sources:
 
 アルメニアは、首都エレバンを拠点に石造りの修道院、山の景色、ラヴァシュや郷土料理を組み合わせたい人に向く旅先です。ドイツからの短期旅行なら4〜6日を出発点にし、国境近くの危険地域を避けて訪問先を選びます。日本の旅券での入国だけでなく、ドイツへ戻るための書類まで確認して計画しましょう。
 
-掲載写真は編集部が過去に撮影した記録です。施設・道路・景観の現況とは異なる場合があります。
+編集部の写真に加え、撮影者と出典を明記した写真を掲載しています。施設や道路、景観は撮影当時と異なる場合があります。
 
 
 ## 位置関係と基本ルート
@@ -48,6 +50,13 @@ official_sources:
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
 ![主な拠点の位置関係](/assets/images/living/armenia-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
+
+| 地図の番号・地点 | 旅程での使い方 |
+| --- | --- |
+| [① セヴァン湖](https://www.google.com/maps/search/?api=1&query=Sevanavank+Armenia) | エレバンからの別の日帰り候補 |
+| [② エレバン](https://www.google.com/maps/search/?api=1&query=Republic+Square+Yerevan) | 連泊の拠点 |
+| [③ ガルニ](https://www.google.com/maps/search/?api=1&query=Garni+Temple+Armenia) | ゲガルドと組み合わせる建築見学 |
+| [④ ゲガルド](https://www.google.com/maps/search/?api=1&query=Geghard+Monastery) | 岩を掘り込んだ建築を見学 |
 
 ## まず結論｜エレバン連泊で近郊を選ぶ
 
@@ -57,7 +66,13 @@ official_sources:
 | 5〜6日 | 上記＋セヴァン湖西岸周辺 | 高地の気温差、具体的な道路の安全を確認 |
 | 7日以上 | 文化施設・郷土料理をゆっくり | 日数が増えても危険地域へ広げない |
 
-**アゼルバイジャンとの国境周辺は日本外務省のレベル4。シュニク州全域などはレベル2です。** 首都と同じ条件ではありません。タテヴなど南部の有名観光地を、古い周遊コースからそのまま旅程へ入れないでください。
+日本外務省は、ナヒチェバン自治共和国側も含むアゼルバイジャンとの国境周辺をレベル4としています。シュニク州と、アララト・ゲガルクニク・ヴァヨツ・ゾル・タヴシュ各州のレベル4地域に接する地域にはレベル2が示されています。両区分が重なる場合は地図で個別に照合し、より厳しい勧告に従ってください。南部の観光地を古い旅行記からそのまま旅程に入れないでください。
+
+## 入国とドイツへの帰路｜仮滞在証明書は特に注意
+
+日本国籍で観光する場合、査証なしで滞在できるのは年間通算180日までです。一方、**ドイツの在留資格があることと、アルメニアから問題なく帰国便に乗れることは別です。** ドイツ外務省は、Fiktionsbescheinigung（仮滞在証明書）だけではアルメニアからドイツへ出国できず、有効なカード型滞在許可証が必要とする注意を掲載しています。延長申請中の人は航空券の購入前に、自分の書類について関係当局と航空会社へ確認してください。
+
+アゼルバイジャンやトルコとの陸路移動も、地図上の道路があることを根拠に計画しません。国境の開放状況、入国資格、危険地域は別々に確認する必要があります。家族の国籍が異なる場合は一人ずつ条件を調べ、子どもの同行書類も用意します。
 
 ## ドイツからの空路｜空港コードEVNで探す
 
@@ -83,27 +98,43 @@ NRW在住ならDUSだけに絞らずCGN、FRAなども比較し、航空券と�
 
 [ガルニ神殿](https://www.google.com/maps/search/?api=1&query=Garni+Temple+Armenia)・[ゲガルド修道院](https://www.google.com/maps/search/?api=1&query=Geghard+Monastery)
 
+:::photo-gallery
+![石の基壇の上に列柱が立つガルニ神殿](/assets/images/living/armenia-garni-temple-2019.webp "ガルニ神殿の列柱と基壇（2019年撮影）")
+![緑の斜面と岩壁に囲まれたゲガルド修道院](/assets/images/living/armenia-geghard-monastery-2014.webp "谷の岩壁に囲まれたゲガルド修道院の外観（2014年撮影）")
+:::
+
+### アルメニアで撮影した石造文化と地形
+
+写真はアルメニアで撮影した石造文化と地形の記録です。キャプションで場所を特定していない写真を、神殿や修道院の特定箇所の写真として扱っていません。
+
+:::photo-gallery
 ![木々に囲まれた険しい岩壁](/assets/images/living/armenia-editorial-025.webp "木々に囲まれた険しい岩壁。アルメニアで撮影（撮影：J-Connect編集部）")
-
 ![石の台にともる細いろうそく](/assets/images/living/armenia-editorial-027.webp "石の台にともる細いろうそく。アルメニアで撮影（撮影：J-Connect編集部）")
-
 ![石造空間に刻まれた装飾的な十字架](/assets/images/living/armenia-editorial-028.webp "石造空間に刻まれた装飾的な十字架。アルメニアで撮影（撮影：J-Connect編集部）")
-
 ![岩壁に彫られた複数の十字架](/assets/images/living/armenia-editorial-029.webp "岩壁に彫られた複数の十字架。アルメニアで撮影（撮影：J-Connect編集部）")
-
 ![縦方向の柱状節理が見える岩壁](/assets/images/living/armenia-editorial-040.webp "縦方向の柱状節理が見える岩壁。アルメニアで撮影（撮影：J-Connect編集部）")
+:::
+
+### ガルニで神殿以外に何を見る？
+
+ガルニの史跡は神殿だけでなく、城壁や王の浴場跡も含みます。公式案内は、浴場に温度の異なる部屋と床のモザイクが残ると説明しています。神殿の写真を撮ったあと、敷地内で見学できる範囲の城壁と浴場を探すと、崖の上に築かれた場所の使われ方が見えてきます。
+
+現地に60〜90分ほど取るのは編集上の計画例です。エレバンからの往復とゲガルドの見学時間は別に考え、送迎車を手配する場合は待ち時間を両施設で分けて確認してください。料金・開館・立入範囲は訪問日の運営案内を確認します。
+
+[ガルニ史跡の運営者：所在地と見学案内](https://monuments.am/en/preservations/13)
 
 ## セヴァン湖｜「湖一周」を前提にしない
 
 セヴァン湖は、首都とは違う高地の景観を知る候補です。セヴァナヴァンク周辺から湖を望む行程など、目的を一つに絞ると日帰りでも組み立てやすくなります。湖畔では風が冷たく感じられることがあるため、夏でも羽織るものを用意します。
 
-湖があるゲガルクニク州の中でも国境との位置関係で危険度が変わります。単純な「州名で安全」「湖は全部安全」という判断は避け、往復する道路を日本・ドイツ両外務省の警戒地域と照合してください。東岸を含む一周ドライブを自動的に組み込むことは勧めません。
+セヴァン湖の東側を通る周遊を計画する前に、往路と復路を日本とドイツの両外務省の警戒情報に照らしてください。ドイツ外務省はM14やヴァルデニス以東のM11などの通行に警告を出しています。警告対象の道路を含むルートは避けてください。
 
 [セヴァナヴァンクの位置](https://www.google.com/maps/search/?api=1&query=Sevanavank+Armenia)
 
+:::photo-gallery
 ![緑の平原の向こうにかすむ山並み](/assets/images/living/armenia-editorial-001.webp "緑の平原の向こうにかすむ山並み。アルメニアで撮影（撮影：J-Connect編集部）")
-
 ![木々の間を流れる岩の多い小川](/assets/images/living/armenia-editorial-035.webp "木々の間を流れる岩の多い小川。アルメニアで撮影（撮影：J-Connect編集部）")
+:::
 
 ## 食文化｜ラヴァシュ、香草、煮込み、甘い焼き菓子
 
@@ -117,11 +148,11 @@ NRW在住ならDUSだけに絞らずCGN、FRAなども比較し、航空券と�
 
 野菜、香草、ナッツ、乳製品を使う料理も多く、アレルギーがあれば料理名だけで判断せず材料を尋ねます。市場で買った肉や乳製品、植物などをドイツへ持ち帰る際は税関規則を確認してください。食文化を楽しむことと輸入できることは別です。
 
+:::photo-gallery
 ![屋台に並ぶ果実の加工品と串状の菓子](/assets/images/living/armenia-editorial-022.webp "屋台に並ぶ果実の加工品と串状の菓子。アルメニアで撮影（撮影：J-Connect編集部）")
-
 ![色鮮やかなドライフルーツ](/assets/images/living/armenia-editorial-023.webp "色鮮やかなドライフルーツ。アルメニアで撮影（撮影：J-Connect編集部）")
-
 ![皿に盛られたゆでザリガニ](/assets/images/living/armenia-editorial-036.webp "皿に盛られたゆでザリガニ。アルメニアで撮影（撮影：J-Connect編集部）")
+:::
 
 ## 5日間のモデルコースと現地の足
 
@@ -155,19 +186,15 @@ NRW在住ならDUSだけに絞らずCGN、FRAなども比較し、航空券と�
 
 アルメニアとドイツは1992年に外交関係を樹立しました。現在は貿易や開発協力に加え、DAADの学術交流、ドイツ考古学研究所、Goethe-Institutなどによる文化・教育活動があります。古い修道院を訪れる旅に、現代の都市文化や教育交流という視点を加えると、国を過去の遺産だけで捉えずに済みます。
 
-## 入国とドイツへの帰路｜仮滞在証明書は特に注意
-
-日本外務省は、日本国籍者の観光等180日以内の短期滞在を査証免除と案内しています。一方、**ドイツの在留資格があることと、アルメニアから問題なく帰国便に乗れることは別です。** ドイツ外務省は、Fiktionsbescheinigung（仮滞在証明書）だけではアルメニアからドイツへ出国できず、有効なカード型滞在許可証が必要とする注意を掲載しています。延長申請中の人は航空券の購入前に、自分の書類について関係当局と航空会社へ確認してください。
-
-アゼルバイジャンやトルコとの陸路移動も、地図上の道路があることを根拠に計画しません。国境の開放状況、入国資格、危険地域は別々に確認する必要があります。家族の国籍が異なる場合は一人ずつ条件を調べ、子どもの同行書類も用意します。
-
 ## 公式情報・確認日
 
-下記は2026年12月2日確認。安全勧告と国境運用は出発直前にも確認してください。
+入国条件・日本外務省の危険区分・ドイツ大使館の帰路書類案内は2026年12月23日に再確認しました。その他の資料は2026年12月2日確認です。安全勧告と国境運用は出発直前にも確認してください。
 
+- [アルメニア外務省：年間の査証免除日数](https://www.mfa.am/en/visafreelist)
 - [日本外務省：入国条件](https://www.anzen.mofa.go.jp/m/mbimmigration_199.html)
 - [日本外務省：危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_199.html)
-- [ドイツ外務省：安全・帰国書類](https://www.auswaertiges-amt.de/de/service/laender/armenien-node/armeniensicherheit-201872)
+- [ドイツ外務省：安全・帰国書類](https://www.auswaertiges-amt.de/de/reiseundsicherheit/armeniensicherheit-201872)
+- [ドイツ大使館：帰路の滞在書類と安全情報](https://eriwan.diplo.de/am-de/themen/reise-sicherheit)
 - [Eurowings：ドイツ〜アルメニア](https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/nach/AM.html)
 - [アルメニア観光局：近郊の見どころ](https://armenia.travel/articles/short-sweet-3-4-day-itinerary-for-first-time-visitors/)
 - [UNESCO：ゲガルド修道院](https://whc.unesco.org/en/list/960/)

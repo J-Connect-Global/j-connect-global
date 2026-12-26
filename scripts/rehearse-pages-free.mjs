@@ -40,6 +40,9 @@ const catalog = await read(base+'catalog.js');
 const clips = JSON.parse(catalog.match(/^window\.JCGermanClips = (.*);$/m)[1]);
 assert(ids.length > 0);
 assert.deepEqual([...new Set(Object.values(clips))].sort(), ids);
+// Wrangler may ignore Range. Limit a whole-pack response on a cache miss
+// to 64 KiB, except for a single recording that is itself larger.
+const packLimit = 64 * 1024;
 const groups = new Map();
 for (const id of ids) {
   const key = id.slice(0,2);
@@ -47,9 +50,14 @@ for (const id of ids) {
   groups.get(key).push(id);
 }
 const index = {};
-let packs=0, biggest=0;
+let packs=0, biggest=0, maxOverfetch=0, largestSharedPack=0, standalone=0;
 async function save(batch) {
   const data = Buffer.concat(batch.map(item=>item.data));
+  if (batch.length===1) standalone++;
+  else {
+    assert(data.length<=packLimit);
+    largestSharedPack=Math.max(largestSharedPack,data.length);
+  }
   const pack = hash(data).slice(0,32)+'.bin';
   await writeFile(join(site,base,pack), data, {flag:'wx'});
   const check = await readFile(join(site,base,pack));
@@ -57,6 +65,7 @@ async function save(batch) {
   for (const item of batch) {
     // Every slice must be exactly the original clip before removing the temporary copy.
     assert(check.subarray(i,i+item.data.length).equals(item.data));
+    maxOverfetch=Math.max(maxOverfetch,check.length-item.data.length);
     index[item.id] = [pack, i, item.data.length];
     i+=item.data.length;
     await unlink(join(site,base,item.id+'.mp3'));
@@ -70,7 +79,7 @@ for (const group of groups.values()) {
   for (const id of group) {
     const data = await readFile(join(site,base,id+'.mp3'));
     assert(data.length>0 && data.length<=mib);
-    if (size+data.length>mib) {
+    if (batch.length && size+data.length>packLimit) {
       await save(batch);
       batch=[]; size=0;
     }
@@ -80,6 +89,7 @@ for (const group of groups.values()) {
   if (batch.length) await save(batch);
 }
 assert.equal(Object.keys(index).length, ids.length);
+assert(maxOverfetch<packLimit);
 await writeFile(join(site,base,'catalog.js'), catalog+'\nwindow.JCPackIndex='+JSON.stringify(index)+';\n');
 
 // Only replace the temporary player. Keep cancellation, speed, and native speech fallback.
@@ -123,7 +133,7 @@ for (const path of after) {
   }
 }
 assert.equal(JSON.parse(await read('assets/data/advertising.json')).config.campaigns.length,0);
-console.log(JSON.stringify({before:before.length,after:after.length,clips:ids.length,packs,biggest,max,total,videos,html:after.filter(p=>p.endsWith('.html')).length,allClipSlicesIdentical:true}));
+console.log(JSON.stringify({before:before.length,after:after.length,clips:ids.length,packs,biggest,largestSharedPack,standalone,maxOverfetch,max,total,videos,html:after.filter(p=>p.endsWith('.html')).length,allClipSlicesIdentical:true}));
 execFileSync(process.execPath,['scripts/validate-production-seo.mjs','--site-dir',site],{stdio:'inherit'});
 
 // Fulfill locally from the candidate. No production, analytics, email, or TTS calls.
@@ -275,6 +285,7 @@ async function rehearseHttp() {
         assert.equal(response.status,200);
         assert(data.equals(original));
       }
+      if(path.endsWith('.bin')) assert(data.length-length<packLimit,'Excessive fallback download');
       console.log('Local Pages media',path.split('.').at(-1),type,response.status,'requested',length,'received',data.length);
     }
     for(const v of videos) await segment(v.path,v.bytes-4096,4096);

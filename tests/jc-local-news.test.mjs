@@ -100,3 +100,17 @@ for (const en of [false, true]) {
     assert.ok(Object.values(window.JCNews.source).every(url=>url.startsWith('https://www.duesseldorf.de/')));
   });
 }
+
+test('public housing and resident services can return in a later meeting',()=>{
+  const rows=extractAgenda(agenda.replace('Gebühren des\nStandesamtes','Mietspiegel').replace('Abfall für','Bürgerbüro für'));
+  assert.deepEqual(rows.slice(0,2).map(r=>r.topic),['housing','citizen']);
+  const next=rows.map(r=>({...r,meeting:'2027-01-21'}));
+  assert.equal(compareAgenda(next,rows).changes[0].change,'follow-up');
+});
+test('local title similarity accepts clear leads only',()=>{
+  const read=title=>extractAgenda(meeting+'\nTagesordnung öffentlicher Teil\n1 RAT/001/2026 '+title);
+  assert.equal(read('Neue Buslinien – Änderung ab Januar')[0].topic,'transit');
+  assert.equal(read('Öffnungszeiten der Bürgerdienste im Januar')[0].topic,'citizen');
+  assert.deepEqual(read('Änderung im Januar'),[]);
+  assert.deepEqual(read('Änderung Buslinien Abholung Wertstofftonnen'),[]);
+});

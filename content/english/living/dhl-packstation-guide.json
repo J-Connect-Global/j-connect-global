@@ -175,5 +175,11 @@
   "機械にスマホがつながらない": "Your phone will not connect",
   "扉が開かなかった": "The door did not open",
   "買い物中に使えるひと言": "German phrases for shopping",
-  "DHLの案内を2026年12月15日に確認。最終的な受取場所と期限は、荷物ごとの最新の通知でご確認ください。": "DHL guidance checked on 15 December 2026. Use the latest notification for your parcel’s collection point and deadline."
+  "DHLの案内を2026年12月15日に確認。最終的な受取場所と期限は、荷物ごとの最新の通知でご確認ください。": "DHL guidance checked on 15 December 2026. Use the latest notification for your parcel’s collection point and deadline.",
+  "年末年始の受取期限と再配達": "Holiday collection deadlines and redelivery",
+  "2026年12月24日に入庫した場合、7日目は12月30日、9日目は2027年1月1日です。ロッカーの保管期限は祝日も数えます。通知に表示された期限を優先し、建物や敷地内にあるロッカーは立ち入れる時間も確認してください。": "If a parcel reaches the locker on 24 December 2026, day seven is 30 December and day nine is 1 January 2027. Public holidays count towards the locker deadline. Follow the date in your notification and check when you can enter the building or premises if the locker is inside.",
+  "自宅に届かずロッカーへ移された対象の荷物は、DHLに保管期限の2日前まで、元の配達先への再配達を1回申し込めます。DHLによると通常は申込から2営業日以内です。通知上の期限が1月1日なら、12月30日までが申込の目安です。": "For an eligible parcel moved to a locker after a failed home delivery, DHL accepts one redelivery request to the original address up to two days before the collection deadline. DHL says redelivery normally takes place within two working days of the request. If your notification shows 1 January as the deadline, use 30 December as the last day to request redelivery.",
+  "最初からロッカーを指定した荷物、配達前に自分で転送した荷物、小型小包（Päckchen）、書状・商品郵便、一部の国際便は再配達の対象外です。対象かどうかはDHLの通知と申込画面で確認してください。保管期限と再配達条件は2026年12月26日に確認しました。": "Redelivery excludes parcels initially addressed to a locker, parcels you redirected before delivery, small packets (Päckchen), letters, merchandise mail and some international shipments. Check your DHL notification and the request form for eligibility. Collection deadlines and redelivery conditions were checked on 26 December 2026.",
+  "DHLの再配達対象・申し込み": "DHL redelivery eligibility and request form",
+  "DHL：再配達の条件・申し込み": "DHL: Redelivery conditions and request form"
 }

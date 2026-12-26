@@ -14,7 +14,7 @@ tags: ["日本映画", "映画文化", "ボン", "字幕上映", "大学", "文�
 status: "published"
 published: true
 canonical_url: "/germany/ja/events/bonn-japanese-film-festival/"
-official_url: "https://www.bonnerkinemathek.de/programm/"
+official_url: ""
 official_sources:
   - title: "ボン・キネマテークの上映案内"
     url: "https://www.bonnerkinemathek.de/programm/"

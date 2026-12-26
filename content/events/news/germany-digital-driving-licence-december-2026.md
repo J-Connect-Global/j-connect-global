@@ -23,14 +23,14 @@ city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
 event_date: "2026-12-16 利用開始"
-next_review: "2026-12-17"
+next_review: "2027-01-09"
 tags: ["運転免許証", "交通・車", "デジタル化", "i-Kfz"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-12-16"
 updated_at: "2026-12-16"
-last_verified: "2026-12-16"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/news/germany-digital-driving-licence-december-2026/"
 official_url: "https://www.bmv.de/SharedDocs/DE/Artikel/K/digitaler-fuehrerschein.html"
 image: "/assets/img/living/drivers-license-japan-germany.webp"
@@ -40,6 +40,10 @@ image_credit: "J-Connect"
 ---
 
 # ドイツのデジタル運転免許証、12月16日から利用開始｜i-Kfzアプリの使い方
+
+デュッセルドルフからオランダへ車で日帰りする場合も、国境を越えます。出発前にカード式の運転免許証を携帯し、渡航先で追加書類が必要かを確認してください。ドイツ国内でアプリによる提示ができることと、外国で認められることは別です。
+
+[連邦交通省のデジタル免許証案内](https://www.bmv.de/SharedDocs/DE/Artikel/K/digitaler-fuehrerschein.html)
 
 ドイツのデジタル運転免許証が2026年12月16日から利用可能になりました。連邦交通省の公式案内によると、i-Kfzアプリに免許情報を登録し、ドイツ国内の交通検査でカード免許証の代わりに提示できます。当面は別途、身分証または旅券の携帯が必要です。カード版との違いと、日本の免許証を持つ方の注意点を整理します。
 
@@ -104,3 +108,5 @@ image_credit: "J-Connect"
 スマートフォンの電池が切れそうなときは？~カード版を携帯して出発します。~デジタル版を設定した後もカードは有効です。画面を開けない場合に備え、長距離移動では特に確認しましょう。
 仕事で運転する場合も使える？~業務運転も対象です。~旅客運送の許可証など、免許証とは別に必要な書類は引き続き現物を携帯します。
 :::
+
+日本の免許証を持っている場合は、[連邦交通省のアプリ案内](https://www.bmv.de/SharedDocs/DE/Artikel/K/digitaler-fuehrerschein.html)を読む前に、[日本の免許証からの切り替え手順](/germany/ja/living/drivers-license-japan-germany/)で自分の免許証の発行国と現在の手続き段階を確認してください。

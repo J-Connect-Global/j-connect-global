@@ -1,6 +1,6 @@
 {
-  "ドイツGDPは2026年4〜6月期に0.2％増｜暮らしと仕事への意味 | J-Connect Germany": "Germany's GDP grew 0.2% in the second quarter of 2026: what it means for jobs and households | J-Connect Germany",
-  "ドイツの2026年第2四半期実質GDPは前期比0.2％増。小幅なプラスを好景気と即断せず、仕事、賃金、家計、求人とどう結び付けて読むかを一般の生活者向けに解説します。": "Germany's real GDP rose 0.2% from the previous quarter in the first estimate for April to June 2026. How to read that figure alongside wages, vacancies and household costs.",
+  "ドイツの2026年4〜6月期GDP、速報の0.2％増から0.3％増に改定｜暮らしと仕事への意味 | J-Connect Germany": "German GDP growth in Q2 2026 revised from 0.2% to 0.3%: what it means for jobs and households | J-Connect Germany",
+  "ドイツの2026年第2四半期実質GDPは速報で前期比0.2％増、詳細発表で0.3％増。小幅なプラスを好景気と即断せず、仕事、賃金、家計、求人とどう結び付けて読むかを一般の生活者向けに解説します。": "Germany's real GDP rose 0.2% from the previous quarter in the first estimate for April to June 2026. How to read that figure alongside wages, vacancies and household costs.",
   "ドイツの工場で産業機械の生産と輸出準備を進める作業員": "Workers at a German factory producing industrial machinery and preparing it for export",
   "ドイツGDP": "German GDP",
   "ドイツ経済": "German economy",
@@ -8,7 +8,7 @@
   "家計": "Household budget",
   "雇用": "Employment",
   "暮らし": "Daily life",
-  "ドイツGDPは2026年4〜6月期に0.2％増｜暮らしと仕事への意味": "German GDP grew 0.2% in the second quarter of 2026: what it means for everyday life and work",
+  "ドイツの2026年4〜6月期GDP、速報の0.2％増から0.3％増に改定｜暮らしと仕事への意味": "German GDP growth in Q2 2026 revised from 0.2% to 0.3%: what it means for everyday life and work",
   "仕事": "Employment",
   "公開: 2026-08-08": "Published: 2026-08-08",
   "最終更新: 2026-08-30": "Last updated: 2026-08-30",
@@ -67,7 +67,6 @@
   "AI生成の編集イメージ。商品、帳票、数値は架空です。": "AI-generated editorial illustration. The products, documents and figures are fictional.",
   "転職や給与交渉をGDPの数字だけで決める必要はありません。求人票の数、応募への反応、企業の採用理由、契約期間、自分の技能への需要のほうが直接的です。面接では「景気は良いですか」と広く聞くより、この職種を今採用する理由や、今後一年の仕事量を尋ねると実態が見えます。": "For a job change or pay negotiation, vacancies, responses to applications, contract length and demand for your skills are more direct indicators than GDP. In an interview, ask why the employer is filling this particular role and how much work it expects over the next year.",
   "現在の仕事に不安がある人も、0.2％という一つの数字から退職や大きな買い物を急がないでください。会社からの説明、労働時間、受注、組織変更など自分に近い情報と合わせて判断します。": "If your job feels uncertain, take account of company announcements, working hours, orders and organisational changes before deciding to resign or make a major purchase.",
-  "速報値は後から改定されることがあります。次の詳細発表では、家計消費、投資、輸出入の内訳と過去値の改定を確認します。その後も、GDPを単独で追うのではなく、失業、求人、消費者物価、実質賃金の動きと並べると、暮らしとの距離が分かります。": "Preliminary figures can change. The detailed release breaks down consumption, investment, imports and exports and identifies revisions to earlier quarters. Compare subsequent GDP data with unemployment, job openings, consumer prices and real wages to see what the changes mean for households.",
   "2026年4〜6月期の0.2％増は、ドイツ経済が前期よりわずかに拡大したことを示す速報値です。好景気の宣言でも、各家庭の収入予測でもありません。国全体の方向を知る材料として受け止め、仕事は業界と求人、家計は賃金と物価という、より身近な数字で判断してください。": "The initial 0.2% estimate for April to June described a small expansion from the previous quarter. Use it to understand the national direction, then look at sector-specific hiring for job decisions and wages and prices for household budgets.",
   "本記事は公表済みの速報値を一般向けに解説したものです。統計は改定される可能性があり、個別の雇用・投資・家計判断を保証するものではありません。": "This article explains the published preliminary estimate. Statistics may be revised, and an aggregate figure cannot predict an individual's employment, investment or household finances.",
   "本記事は日本語の生活解説です。速報や公式発表の代わりにはなりません。制度、交通、健康、安全に関わる判断は、自治体・交通機関・医療機関などの公式情報を確認してください。": "This article is a general explanation for Japanese residents. It is not a substitute for official announcements or updates. Decisions regarding policies, transportation, health, or safety should be based on official information from local authorities, transport providers, or medical institutions.",
@@ -78,5 +77,13 @@
   "関連記事": "Related articles",
   "ドイツの失業者が300万人台に｜2026年7月統計の正しい読み方": "Germany’s unemployment count passes three million: how to read the July 2026 figures",
   "ドイツ企業の手続き負担は売上高の約7％との調査｜暮らしへの影響": "Survey estimates administrative costs for German companies at around 7% of revenue: what that could mean for households",
-  "ドイツの輸入物価は2026年6月に6.1％上昇｜家計の値段にどう届く？": "Germany's import prices rose 6.1% in June 2026 | How does this affect household costs?"
+  "ドイツの輸入物価は2026年6月に6.1％上昇｜家計の値段にどう届く？": "Germany's import prices rose 6.1% in June 2026 | How does this affect household costs?",
+  "例えば、": "In the ",
+  "連邦統計局の国民経済計算": "Destatis national accounts",
+  "で実質GDPを見るときは、比較対象が前期か前年同期かを確認しましょう。": ", check whether real GDP is compared with the previous quarter or the same quarter a year earlier. Matching periods also matters when ",
+  "消費者物価の読み方": "reading consumer prices",
+  "と同じく、比較期間をそろえるのが第一歩です。": ".",
+  "発表日が違う数字を比べるときは、比較対象の四半期と調整方法が同じかを確かめましょう。家計への影響をみるには、GDPに加えて失業、求人、消費者物価、実質賃金の動きも役立ちます。": "When comparing releases, check the reference quarter and the adjustments used. To assess household conditions, read GDP alongside unemployment, vacancies, consumer prices and real wages.",
+  "7月30日の速報では前期比0.2％増でしたが、8月25日の詳細発表では0.3％増に改定されました。差は0.1ポイントです。以下の表は速報時点の数字で、9月30日の訂正は国民所得の計算に関するものです。": "The 30 July flash estimate put quarterly growth at 0.2%. The detailed release on 25 August revised it to 0.3%, a difference of 0.1 percentage points. The table below records the flash figures. The correction dated 30 September concerned the calculation of national income.",
+  "連邦統計局の第2四半期詳細発表と訂正箇所": "Destatis detailed second-quarter release and correction"
 }

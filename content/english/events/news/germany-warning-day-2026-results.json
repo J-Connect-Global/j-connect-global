@@ -63,7 +63,6 @@
   "連邦の警報ポータル": "Germany's federal warning portal",
   "でも確認できます。SNSで共有された画像を見る場合も、元の公的情報に戻り、地域と発表時刻を確かめることが大切です。別の町の古い警報が、今の自分に届いた警報と同じとは限りません。": ". If you see a screenshot on social media, check its area and issue time against the original. It could be an older alert or one for another town.",
   "通知が見えなくなった時に、どの公式ページを見るかを一つ知っておくだけでも、突然の音に驚いた後の見通しが変わります。音で気づき、内容を読み、その後の更新を追う。その流れを知ることが、訓練の体験を暮らしへつなげます。": "Bookmark an official source so you can find the instructions again if a notification disappears. The drill lets you practise the sequence: notice the signal, read the message and follow updates.",
-  "今回の住民向け調査について、当局は9月17日までの回答募集を案内しました。回答募集の期限は過ぎています。今後は当局が公表する調査結果や次回の案内を確認できます。今回の速報的な評価と、後日の調査結果を区別して読む必要があります。": "The authorities accepted survey responses until 17 September. The response period has ended. Consult the authorities for survey results and details of future drills, distinguishing the initial operational assessment from later findings about people's experiences.",
   "自分の経験を振り返るなら、どこにいて、どの手段で気づいたかを思い出すだけでも役立ちます。「スマホが鳴らなかった」という一つの出来事から、全国の仕組み全体が失敗したとも、自分の端末が必ず故障しているとも断定できません。端末の対応状況、設定、その時の利用状態など、確かめる対象を分けられます。": "Think back to where you were and which channel first caught your attention. A silent phone alone cannot establish that the national system failed or that your handset is defective. Device compatibility, settings and whether the phone was in use are separate things you can check.",
   "全国警報訓練は、技術が作動するかを確かめると同時に、住民が警報と接点を持つ日です。聞いたことのない音を一度経験し、その後の情報をどこで読むか知る。その経験が、普段は意識しない公共の仕組みを、自分の暮らしに近いものにします。": "Warning day tests equipment and gives residents a chance to experience an unfamiliar signal. Knowing where to find the message afterwards makes the system easier to use in daily life.",
   "掲載写真は過去の警報表示や機器の資料写真です。実際の災害発生を伝えるものでも、2026年の訓練当日の写真でもありません。今後の評価は、発表時期と対象を確かめながら": "The photographs show equipment and warning messages from earlier years. They do not depict an actual disaster or the 2026 exercise. Check publication dates and the scope of any subsequent assessment in",
@@ -81,5 +80,11 @@
   "関連記事": "Related articles",
   "ドイツ生活の情報疲れを減らす｜公式情報・経験談・AIの役割": "Finding reliable information in Germany: official guidance, personal experience and AI",
   "2026年9月からドイツで変わること｜表示・税相談・駅の飲酒ルール": "What changes in Germany in September 2026? Labelling, tax advice and alcohol rules at stations",
-  "ドイツの8月物価は2.9％上昇｜食費とエネルギーで違う家計の実感": "German inflation reached 2.9% in August. Why food and energy tell different stories"
+  "ドイツの8月物価は2.9％上昇｜食費とエネルギーで違う家計の実感": "German inflation reached 2.9% in August. Why food and energy tell different stories",
+  "訓練の通知を教材にするなら、": "To practise with a past drill message, use the ",
+  "ドイツ語ニュースの読み方": "German news reading guide",
+  "を使って、地名、対象時刻、行動を促す動詞の順に印を付けてみてください。": " to mark the place, the time and the verb telling you what to do.",
+  "2026年の調査の回答期限は9月17日でした。次回は開催日とアンケートの締め切りを分けて確認してください。": "The response deadline for the 2026 survey was 17 September. Check the survey deadline separately from the next exercise date.",
+  "次回の全国警報訓練は2027年9月9日です。前回、家族の端末で受信状況が違った場合は、同じ場所にいたか、どの端末でどの通知を受け取ったかを記録しておくと、次回に比較できます。実際の警報が届いたら、まず本文で対象地域と行動指示を確認してください。": "The next nationwide warning day is 9 September 2027. If household members received different alerts last time, note where each person was and which device received which message. For an actual warning, first read the area covered and the instructions in the message.",
+  "連邦市民保護・災害救援庁の次回日程": "BBK warning day schedule"
 }

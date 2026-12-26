@@ -142,7 +142,7 @@
     if (!main) return;
     const hadTabindex = main.hasAttribute("tabindex");
     if (!hadTabindex) main.setAttribute("tabindex", "-1");
-    main.focus();
+    main.focus({preventScroll: true});
     if (!hadTabindex) {
       main.addEventListener("blur", function () {
         main.removeAttribute("tabindex");

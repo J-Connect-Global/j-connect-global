@@ -70,5 +70,10 @@
   "途中で終わる便も含む本数です。終点と乗り継ぎを一緒に確認しましょう。": "That count includes short workings. Check both the terminus and onward connection.",
   "路線図のHVZとは？": "What does HVZ mean?",
   "朝と午後から夕方の混雑時間帯を指します。RE 9Sはこの時間帯の増発便です。": "It means peak hours in the morning and from afternoon into early evening. RE 9S adds capacity during these periods.",
-  "DB公式路線図・代行バスの運行間隔と延長日程（PDF）": "DB route diagram, frequencies and extension dates (PDF)"
+  "DB公式路線図・代行バスの運行間隔と延長日程（PDF）": "DB route diagram, frequencies and extension dates (PDF)",
+  "出発前に": "Look up the line in ",
+  "NRWの運行情報": "NRW service updates",
+  "で路線番号を検索し、代行バスの降車場所から次のホームまでの時間を見込みましょう。長距離列車に乗り継ぐなら": " and allow time to walk from the replacement bus stop to the platform. For onward travel, check ",
+  "DBのダイヤ変更": "DB timetable changes",
+  "も確認してください。": " too."
 }

@@ -23,7 +23,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-09-18"
-updated_at: "2026-09-18"
+updated_at: "2026-12-26"
 last_verified: "2026-09-17"
 canonical_url: "/germany/ja/events/columns/germany-autumn-forest-walk/"
 official_url: "https://www.waldwissen.net/de/lebensraum-wald/baeume-und-waldpflanzen/herbstlliche-laubverfaerbung"
@@ -72,6 +72,14 @@ image_credit: "Alexander Grams / CC BY-SA 4.0 / Wikimedia Commons"
 二人で歩くなら、会話を続けても、しばらく話さなくても構いません。同じものを見ながら歩けるので、向かい合って何かを話し続ける時間とは異なる過ごし方になります。子どもとなら「きれいな葉を集める」だけでなく、形や色を見比べる楽しみもあります。保護区域の決まりがある場所では、自然物を動かさずその場で観察できます。
 
 写真を残すなら、毎回少し違う構図を探すだけでなく、同じ場所から撮ってみる方法もあります。先週の写真と並べて初めて気づく変化もあるでしょう。撮影を義務にせず、変化が気になった時だけ残せば十分です。
+
+落ち葉が動いたら、まず足を止めてみる。鳥の色が見えなくても、地面を跳ねたか、幹を上ったかは覚えておけます。
+
+[木の幹や地面で見かける野鳥](/germany/ja/living/germany-wild-birds-guide/)
+
+次に歩く場所を選ぶなら、晴れた日に遠くまで行ける場所より、曇った日にも戻りたくなる近さを目安にしてみてください。
+
+[NRWの公園や湖、森を比べる](/germany/ja/living/nrw-nature-relax-guide/)
 
 ## ドイツの森は、暮らしのすぐ隣にもある
 

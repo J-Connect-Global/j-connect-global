@@ -8,8 +8,8 @@ location: "Carlswerk Victoria & Club Volta Köln"
 event_date: "2026-08-22 09:00-21:00"
 published_at: "2026-06-29"
 updated_at: "2026-08-30"
-last_verified: "2026-07-19"
-next_review: "2026-08-20"
+last_verified: "2026-12-26"
+next_review: "2027-03-01"
 summary: "ケルンのNATSU HIKARI 2026を、アニメ、音楽、茶、食、マーケットが同居する現代の日本文化イベントとして紹介。二つの会場が作る雰囲気と文化の交わりを読み解きます。"
 tags: ["日本文化", "ケルン", "アニメ", "音楽", "茶文化", "文化交流"]
 status: "published"
@@ -23,6 +23,10 @@ image_credit: "AI-generated editorial illustration / J-Connect"
 ---
 
 # NATSU HIKARI Japan Festival Köln 2026｜ケルンで交わる日本文化
+
+8月22日のケルン会場の記録です。2026年は会場ごとに終了時刻が異なり、物販はClub Voltaが17時、Carlswerk Victoriaが21時まででした。次回は目当ての店がどちらの建物にあるかを先に調べ、帰りに寄れるかをその店の終了時刻から逆算しましょう。
+
+[2026年の会場別案内](https://www.dreamlight-labs.com/de/festival/hikari-japan-festival-koln)
 
 この記事は、ケルンで企画されたNATSU HIKARI 2026を、チケットの比較だけでなく、アニメ、音楽、茶、食、マーケットが同じ日に交わる現代の日本文化イベントとして紹介します。日本文化に関心がある人や、ドイツで日本がどう表現されるかを見たい人向けです。伝統とポップカルチャーが並ぶことで、どんな発見や違和感が生まれるのかを考えられます。
 
@@ -86,6 +90,8 @@ J-Connect作成の案内図。2026年版の公式発表を基にした編集内�
 長く続く祭りには定番がありますが、新しい催しは主催者と来場者が形式を作る途中にあります。プログラムの幅は魅力である一方、時間や参加条件が分かりにくい場合もあります。そこは宣伝の言葉だけでなく、実際に何がどの会場で行われるかを確認する必要があります。
 
 参加者の声や次回の改善が積み重なれば、ケルンに日本文化イベントの新しい居場所が育つ可能性があります。
+
+次回の予定を立てるなら、[主催者の開催案内](https://www.dreamlight-labs.com/de/festival/hikari-japan-festival-koln)で年と会場名を確認してから、[ケルンの散策ルート](/germany/ja/living/cologne-city-guide/)のどこで会場へ向かうか決めましょう。
 
 ## まとめ
 

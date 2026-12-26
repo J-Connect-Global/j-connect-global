@@ -8,7 +8,7 @@ summary: "半日ならケルン旧市街の川辺、一日ならバハラッハ�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-15"
+updated_at: "2026-12-24"
 last_verified: "2026-12-15"
 next_review: "2027-04-02"
 canonical_url: "/germany/ja/living/rhine-river-relax-guide/"
@@ -121,7 +121,7 @@ image: "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp"
 | 昼過ぎ | ⑤で昼食と散策。⑥へは市場の塔を目印に。 | ④から⑥に直行すれば徒歩約10分。寄り道や迂回の時間は別です。 |
 | 15:50 | ④発、RB26の25432列車。 | Köln Hbf着は18:02。川辺から駅に戻る時間を取っておきます。 |
 
-この例で現地は約3時間45分。工事や運休を反映した乗車日の検索が先です。2026年12月15日の確認時には、12月20日朝までの一部運休や、2027年1月8日夜〜19日夜のケルン周辺の工事が案内されています。直通便がない日は乗り継ぎも含めて滞在時間を計算し直してください。
+この例で現地は約3時間45分。工事や運休を反映した乗車日の検索が先です。ケルン周辺では2027年1月8日夜〜19日夜の工事が案内されています（12月15日発表確認）。直通便がない日は乗り継ぎも含めて滞在時間を計算し直してください。
 
 :::photo-gallery
 ![バハラッハで二つの通りが交わる角の木組みの館](/assets/images/living/t005-altes-haus.webp "⑤ アルテス・ハウス。二つの通りから見比べたい角の家。2014年撮影。")
@@ -164,11 +164,11 @@ image: "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp"
 ![貨物船とザンクト・ゴアールスハウゼンの町の上に見えるカッツ城](/assets/images/editorial/rhine-katz-castle.webp "⑧の町を見下ろすカッツ城。対岸のザンクト・ゴアール側からの眺め。2020年撮影。")
 :::
 
-冬の具体例を一つ。[KDの中部ライン冬季便](https://www.k-d.com/produkt/winterfahrplan-mittelrhein/)（2026年10月19日〜2027年4月2日）は最少催行人数が条件です。[実際の運航日](https://www.k-d.com/2026/11/winterfahrplan/)と乗船区間の販売を確認できたら、バハラッハでの昼食の代わりに、次の片道乗船を検討できます。
+冬の具体例を一つ。[KDの中部ライン冬季便](https://www.k-d.com/produkt/winterfahrplan-mittelrhein/)（2026年10月19日〜2027年4月2日）は最少催行人数が条件です。12月24日に確認した[KDの運航日一覧](https://www.k-d.com/2026/11/winterfahrplan/)で、確認日後に掲載されていたのは2027年1月21日です。この便はバハラッハに寄港しません。別の日にバハラッハを訪ねるなら④を発着する左岸のRB26往復を基本にし、船は希望区間が販売されてから旅程に加えましょう。
 
-左岸のまま帰りたいなら、⑦の町の桟橋を12:10に出て、上流のビンゲンに14:45に着く便があります。ローレライは進行方向左手。下船後はBingen (Rhein) Stadt駅まで徒歩約5分、Bingen (Rhein) Hbfなら約20分。列車の検索結果にある駅名の最後まで読んでから歩き出しましょう。
+1月21日に左岸を上流へ戻るなら、⑦の町の桟橋を12:10に出てビンゲン14:45着。ローレライは進行方向左手です。下船後はBingen (Rhein) Stadt駅まで徒歩約5分、Bingen (Rhein) Hbfなら約20分。帰りの列車がどちらの駅に停まるかを見てから歩き出します。
 
-反対向きならビンゲン10:15発、ザンクト・ゴアール11:30着、ザンクト・ゴアールスハウゼン11:40着。同じ区間でも流れに乗ると所要時間が違います。ケルンから朝の乗船に間に合う列車がなければ、上り便と比べてみてください。
+下流へはビンゲン10:15発、左岸の⑦ザンクト・ゴアール11:30着、対岸の⑧ザンクト・ゴアールスハウゼン11:40着。ローレライを見る向きと、降りたあとの帰路の岸を先に決めると、どちら向きに乗るか選びやすくなります。
 
 ## 城、石垣、貨物船｜いま見えている風景の由来
 
@@ -185,7 +185,7 @@ image: "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp"
 
 ## 出発前に｜運休や川沿いの通行止めがあったら
 
-![列車の走るライン川の岸辺で経路を確かめる二人](/assets/images/living/rhine-regional-train-walk-editorial-v1.webp "川沿いに線路があっても、帰りの列車が停まる駅はどこか、下船前に確かめておきましょう。AI生成の編集イメージ。実際の現地写真ではありません。")
+![バハラッハの対岸を走る貨物列車と、中部ラインの川岸](/assets/images/living/rhine-bacharach-right-bank-freight-2015.webp "バハラッハから見たライン川右岸。写真の貨物列車と、④に停まる左岸のRB26は岸が異なります。2015年6月撮影。")
 
 **確認手順**　前日に[RB26の変更情報](https://www.mittelrheinbahn.de/de/strecken/linien-fahrplaene/linie/rb-26)で往復の列車を確認。乗降の介助が必要な場合は[鉄道会社の案内](https://www.mittelrheinbahn.de/de/tickets/informationen-rund-ums-ticket/barrierefreies-reisen)で事前連絡の方法も調べておきます。
 

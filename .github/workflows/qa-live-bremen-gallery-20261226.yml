@@ -49,7 +49,9 @@ jobs:
               const response = await page.goto(origin + '/germany/' + lang + '/living/bremen-weekend-trip/',
                 {waitUntil:'domcontentloaded'});
               assert.equal(response.status(), 200);
-              const galleries = await page.locator('.article-body .article-editorial-photo-gallery').all();
+              const initialized = page.locator('.article-body [data-guide-gallery].is-gallery-ready');
+              await initialized.nth(5).waitFor({state:'attached'});
+              const galleries = await initialized.all();
               assert.equal(galleries.length, 6);
               let opened = 0, advanced = 0;
               for (const gallery of galleries) {
@@ -62,12 +64,10 @@ jobs:
                 opened++;
                 const nextButton = dialog.getByRole('button',
                   {name:lang === 'ja' ? '次の写真' : 'Next photo', exact:true});
-                if (await nextButton.isVisible()) {
-                  await nextButton.click();
-                  const next = await image.evaluate(async img => {await img.decode();return img.src;});
-                  assert.notEqual(first,next);
-                  advanced++;
-                }
+                await nextButton.click();
+                const next = await image.evaluate(async img => {await img.decode();return img.src;});
+                assert.notEqual(first,next);
+                advanced++;
                 await dialog.locator('.jc-article-lightbox-close').click();
                 await dialog.waitFor({state:'hidden'});
               }

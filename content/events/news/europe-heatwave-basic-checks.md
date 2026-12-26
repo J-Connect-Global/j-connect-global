@@ -73,7 +73,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 短時間でも子どもやペットを駐車した車に残しません。車内は急速に高温になります。散歩では路面温度と日陰を見て、時間をずらし、水を用意します。
 
-家族で備えるときは、[公的機関の暑さ対策](https://www.klima-mensch-gesundheit.de/hitzeschutz/empfehlungen-bei-hitze/)を一緒に読み、[ドイツ語で症状を伝える例文](/germany/ja/learn-german/hospital-phrases/)を使って、いつから具合が悪いかを伝える練習をしておきましょう。
+家族で備えるときは、[公的機関の暑さ対策](https://www.klima-mensch-gesundheit.de/hitzeschutz/empfehlungen-bei-hitze/)を一緒に読み、[受診時の症状の伝え方](/germany/ja/learn-german/hospital-phrases/)を参考に、症状が始まった時刻とその後の変化をメモしておきましょう。
 
 ## まとめ
 

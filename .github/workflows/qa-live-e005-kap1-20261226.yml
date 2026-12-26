@@ -109,14 +109,16 @@ jobs:
                       const sessions = page.locator('.article-body table').filter({hasText:'Tales for Tots'});
                       assert.equal(await sessions.count(),1,'The KAP1 readings table must exist');
                       assert.match(await sessions.innerText(),lang==='ja'?/1月16日.*1月23日/s:/16 January.*23 January/s);
+                      const locationPrefix = page.url();
                       for(const suffix of ['16012027-geschichtenzeit-in-anderen-sprachen-ab-3-jahren','23012027-tales-for-tots']) {
-                        const exact = await page.locator('.article-body a').evaluateAll((links,suffix)=>links.filter(a=>new URL(a.href).pathname.replace(/\/$/,'').endsWith(suffix)).length,suffix);
-                        assert.equal(exact,1,'Missing direct city booking link: '+suffix);
+                        const candidates = await page.locator('.article-body a').evaluateAll(links=>links.map(a=>[a.textContent.trim(),a.getAttribute('href')]).filter(([label,href])=>/January listing|公式案内・申し込み|tales-for-tots|geschichtenzeit-in-anderen/.test(label+' '+href)));
+                        const exact = candidates.filter(([,href])=>{if(!href)return false;const url = new URL(href,locationPrefix);return url.hostname==='www.duesseldorf.de' && decodeURIComponent(url.pathname).replace(/\/$/,'').endsWith(suffix);}).length;
+                        assert.equal(exact,1,'Missing direct city booking link: '+suffix+'; rendered links: '+JSON.stringify(candidates));
                       }
                       const launch = page.locator('img[src*="nrw-family-weekends-kap-01"]').first().locator('..').locator('..');
                       await launch.waitFor({state:'attached',timeout:8000});
                       assert.equal(await launch.evaluate(el=>el.tagName),'A','The KAP1 photo must have an enlargement link');
-                      const source = await launch.getAttribute('href');
+                      const source = new URL(await launch.getAttribute('href'),page.url()).pathname;
                       const popupPending = page.waitForEvent('popup',{timeout:9000}).catch(()=>null);
                       await launch.click({timeout:8000});
                       const dialog = page.locator('#jc-article-image-dialog[open]');

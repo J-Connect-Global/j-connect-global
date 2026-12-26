@@ -98,10 +98,11 @@ DBは2027年ダイヤで、ドイツと欧州の都市を結ぶ国際長距離�
 
 今回の発表は、全国的には接続拡充と価格据え置き・値下げの話題を含みます。一方、NRW―ベルリンのように長くなる区間もあります。ニュースの見出しではなく、自分の出発日と経路に落とし込んで確認することが大切です。
 
+家族で首都へ向かうなら、[ベルリンの週末プラン](/germany/ja/living/berlin-weekend-trip/)から初日に予約が必要な場所を抜き出し、到着が遅れても回れる順番に組み替えてみましょう。
+
 ## 写真の出典
 
 - [ケルンのICEの資料写真](https://commons.wikimedia.org/wiki/File:ICE_3_K%C3%B6ln-Deutz_2015-11-02.JPG) — Rolf Heinrich, Köln / [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。
 - [アントワープ中央駅](https://commons.wikimedia.org/wiki/File:Antwerpen_Centraal_Station_2023-05-16.jpg) — Renée Kools / [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)。
 
 写真は縦横比を保って縮小し、WebPへ変換しています。
-

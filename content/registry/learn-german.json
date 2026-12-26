@@ -1176,7 +1176,12 @@
     "level": ["A1", "A2"],
     "skill": ["speaking", "listening"],
     "duration": ["10min"],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "DB公式の運休・遅延案内",
+        "url": "https://www.bahn.de/faq/zugausfall-verspaetung"
+      }
+    ],
     "disclaimer_type": "language_learning",
     "related_articles": ["appointment-phrase", "telephone-phrases", "shopping-phrases"],
     "related_living_guides": ["germany-train-travel-guide"],

@@ -11,6 +11,11 @@ published_at: "2026-06-07"
 updated_at: "2026-12-10"
 last_verified: "2026-12-10"
 next_review: "2027-03-10"
+official_sources:
+  - title: "連邦登録法：入居後の住民登録"
+    url: "https://www.gesetze-im-internet.de/bmg/BJNR108410013.html"
+  - title: "ドイツ滞在令第41条：日本国籍者等の入国後申請"
+    url: "https://www.gesetze-im-internet.de/aufenthv/__41.html"
 canonical_url: "/germany/ja/living/germany-first-30-days/"
 related_articles: ["anmeldung-guide","health-insurance-guide","bank-account-germany","tax-id-steuernummer-steuerklasse","residence-permit-renewal-germany","moving-checklist-germany"]
 image_caption: "AI生成の編集イメージ。ドイツの新居で荷物を広げ新生活を始める夫婦。"

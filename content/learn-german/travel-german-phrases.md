@@ -11,6 +11,9 @@ published: true
 published_at: "2026-07-19"
 updated_at: "2026-12-23"
 last_verified: "2026-07-19"
+official_sources:
+  - title: "DB公式の運休・遅延案内"
+    url: "https://www.bahn.de/faq/zugausfall-verspaetung"
 canonical_url: "/germany/ja/learn-german/travel-german-phrases/"
 image: "/assets/img/learn-german/travel-german-phrases.webp"
 image_alt: "ホテルの受付で地図を指して道を尋ねる旅行者"

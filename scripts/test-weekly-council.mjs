@@ -89,3 +89,9 @@ test('NRW form notice checks only public issuer PDFs and treats ambiguity as una
   assert.equal(report.form.status,'compare-required');
   assert.equal(calls,1);
 });
+test('annex link loss is independent of changes to the main form',async()=>{
+  const report={};
+  const page='<a href="/sites/default/files/2026-09/Antrag%20auf%20Elterngeld.pdf"></a><a href="/sites/default/files/2024-03/Gewinnermittlung%20nach%20Geburt%20BEEG%20NRW%20Stand%20April%202024.pdf"></a>';
+  await checkBlankForm(report,async u=>Buffer.from(u.endsWith('.pdf')?'%PDF-new':page));
+  assert.deepEqual(report.annexes.map(a=>a.status),['compare-required','link-missing','link-missing','link-missing']);
+});

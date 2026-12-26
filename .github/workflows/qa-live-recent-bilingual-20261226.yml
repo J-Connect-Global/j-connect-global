@@ -1,0 +1,56 @@
+name: Live bilingual deployment audit
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-recent-bilingual-20261226.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-bilingual-publication:
+    if: github.head_ref == 'qa/live-recent-bilingual-20261226' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Confirm the public service returns the approved bilingual HTML
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { createHash } from 'node:crypto';
+          
+          const origin = 'https://j-connect-global.com';
+          const expected = "5d70418439dc9f301aa805948e577f09d3647ca7";
+          const files = [{"path":"/germany/en/events/aachen-christmas-market-2026-guide/","sha":"fa084a5ebf5cd3a71acedaf2cd9ae5fdc9cd52a0"},{"path":"/germany/en/events/berlin-christmas-markets-2026-guide/","sha":"a5ef7c9ffa74c410d22ab60a87f09db688d005bc"},{"path":"/germany/en/events/christmas-markets-duesseldorf/","sha":"cf9904a34a46881cdea3ab49167ae69c179ea77f"},{"path":"/germany/en/events/cologne-christmas-markets-2026-guide/","sha":"6be52b90828fe459b3f3c1a7c813369d34fe5839"},{"path":"/germany/en/events/columns/germany-winery-tours/","sha":"e3af9fc54f5c8fa721cad1c6061aa7977628a616"},{"path":"/germany/en/events/dresden-striezelmarkt-2026-guide/","sha":"725c622f5c5758fbc12ea5d11a10f31a804e4ec4"},{"path":"/germany/en/events/europe-christmas-markets-2026/","sha":"861bf87cb6c2d89692bcda3d12cd82e1653b7c34"},{"path":"/germany/en/events/frankfurt-christmas-market-2026-guide/","sha":"881d6773a02a4ab1d807ee342afd022edd72b707"},{"path":"/germany/en/events/germany-christmas-markets-2026/","sha":"e6903060a918e0c269d9f9ee0bdf1cf856a4e035"},{"path":"/germany/en/events/hamburg-christmas-markets-2026-guide/","sha":"a768311c4093b0699edc139e8055473864ab73f3"},{"path":"/germany/en/events/munich-christmas-markets-2026-guide/","sha":"6797fc54aaf56c8f2f899dedc9f70c70e3b0cfe4"},{"path":"/germany/en/events/news/afd-first-state-premier-saxony-anhalt-2026/","sha":"782a799a71eacdf9afc9a2b89713a97e07cacbec"},{"path":"/germany/en/events/news/baucode-nrw-september-2026/","sha":"f2d4cc95e89c849c5d4ee0f45f57ac311693783b"},{"path":"/germany/en/events/news/building-modernisation-law-germany-2026/","sha":"597e61e888ed95559777538a19ec21569191d264"},{"path":"/germany/en/events/news/cologne-antwerp-direct-ice-2026/","sha":"27a036a0c9e57e7d111305e6c96d7ea82aa2daf1"},{"path":"/germany/en/events/news/eu-ai-act-transparency-august-2026/","sha":"e40fdecab1893d6d19de4eda810e7053c8fa37b4"},{"path":"/germany/en/events/news/eu-packaging-regulation-august-2026/","sha":"07e402d6506814b2d00c604d6f1ca10a98680228"},{"path":"/germany/en/events/news/eu-right-to-repair-2026-germany/","sha":"e34a0eacff7c8291ed7925c6f053d38a2156a077"},{"path":"/germany/en/events/news/euro-7-germany-2026/","sha":"01fb64fa812ee1fc9d6b198dee2c8883480ed3aa"},{"path":"/germany/en/events/news/europe-protests-mofa-october-2026/","sha":"4ce163531788e76f3b45ce17ef34764c1848e47f"},{"path":"/germany/en/events/news/ganztag-primary-school-nrw-2026/","sha":"76df2882c48b926fa6096082a481a0b1185da6a3"},{"path":"/germany/en/events/news/germany-digital-driving-licence-december-2026/","sha":"16e4bafebc7f29bba4f548120f92832ef70bb796"},{"path":"/germany/en/events/news/germany-september-2026-changes/","sha":"9e9c2ffb5e88d854ba37eeeb5f1d92ad6158c626"},{"path":"/germany/en/events/news/germany-warning-day-2026-results/","sha":"01bb6748eeb70ccf89a85111e9d3ab9bddca2c94"},{"path":"/germany/en/events/news/rhine-low-water-august-2026/","sha":"a7ff82b9c72fd220f4b0168d43b97b6896556fc1"},{"path":"/germany/en/events/news/rundfunkbeitrag-meldedatenabgleich-2026/","sha":"9297bbaa94b18f17d9e4688a3dd3e5f3e3f1a797"},{"path":"/germany/en/events/news/sugar-drink-tax-germany-2027/","sha":"6657cc650688bb70778208b56db3e6d3a582d601"},{"path":"/germany/en/events/news/thg-quote-2026-deadline-november-15/","sha":"73b903fb879ca9c834972ea764bf009a9ef3caa7"},{"path":"/germany/en/events/nuremberg-christkindlesmarkt-2026-guide/","sha":"c545325b6939fd8fe9e60b87f0c19846861dfdf6"},{"path":"/germany/en/events/stuttgart-christmas-market-2026-guide/","sha":"ac7a3fc3375d7565df29fd524436cc2c738dd828"},{"path":"/germany/en/learn-german/christmas-new-year-greetings/","sha":"23a41b98d1d6c37ef0188bd283ba5e7b80270b9c"},{"path":"/germany/en/living/aachen-day-trip/","sha":"3db107fb9625013047d2df330d74bd267a4426fc"},{"path":"/germany/en/living/christmas-gifts-germany/","sha":"5b0a30180b24b66813efd1305699ca2b9cf14884"},{"path":"/germany/en/living/dm-rossmann-winter-essentials/","sha":"2d8c9191e6833752a28dbb9720ed9b0f613b8eff"},{"path":"/germany/en/living/europe-christmas-cities-from-nrw/","sha":"d4db5e5f97386c6a09ba11889619e569c939fa4b"},{"path":"/germany/en/living/germany-supermarket-frozen-food/","sha":"ac7d628c482baf677dd466cda705d152705b8476"},{"path":"/germany/en/living/germany-supermarket-wine/","sha":"8cb43eafdeb3f9526fd67879330b8eca4431ed9a"},{"path":"/germany/en/living/minijob-grenze-2027/","sha":"facff8ef86c17827b749353056750a56af1d0efa"},{"path":"/germany/ja/events/aachen-christmas-market-2026-guide/","sha":"bd06ea0a3872e088b9163aca2cf8b0ccb32b3c87"},{"path":"/germany/ja/events/berlin-christmas-markets-2026-guide/","sha":"c6b52432b844814e45fd4905db88dd6f2c3019ae"},{"path":"/germany/ja/events/christmas-markets-duesseldorf/","sha":"122bd0fad01fbf587828736736a76e6988c595d5"},{"path":"/germany/ja/events/cologne-christmas-markets-2026-guide/","sha":"50633ba5028fe114e1595132ebfbe5e29885c875"},{"path":"/germany/ja/events/columns/germany-winery-tours/","sha":"744e601762b4b6e3b75df2f819276ed05c38c620"},{"path":"/germany/ja/events/dresden-striezelmarkt-2026-guide/","sha":"d495384965852a19855ece27dab1a2fb49cdf1cd"},{"path":"/germany/ja/events/europe-christmas-markets-2026/","sha":"2e3a98ddb372d7acf81a05ec9dd9567658b9ae3d"},{"path":"/germany/ja/events/frankfurt-christmas-market-2026-guide/","sha":"24c0d02c0ff825a6070dca3872277c98dff28ede"},{"path":"/germany/ja/events/germany-christmas-markets-2026/","sha":"d16a18b76588ec3fa2a76ac5658653b32d833fb1"},{"path":"/germany/ja/events/hamburg-christmas-markets-2026-guide/","sha":"c71a13a65d13669d109f72dcb16e3854939f8bb1"},{"path":"/germany/ja/events/munich-christmas-markets-2026-guide/","sha":"cf850e7bffd98ab7b8334e849558ada648cb5c55"},{"path":"/germany/ja/events/news/afd-first-state-premier-saxony-anhalt-2026/","sha":"f6d83b6ff2fdacd6bbdb49769b8242352986c0e9"},{"path":"/germany/ja/events/news/baucode-nrw-september-2026/","sha":"dd4e50ce51043a4e327e0327854823e0de74d91d"},{"path":"/germany/ja/events/news/building-modernisation-law-germany-2026/","sha":"21761285f2a1b7783d85791591b2534cf063ece4"},{"path":"/germany/ja/events/news/cologne-antwerp-direct-ice-2026/","sha":"9a5506abc4f0395f75d62f8085d832f3ace0620d"},{"path":"/germany/ja/events/news/eu-ai-act-transparency-august-2026/","sha":"63172a8b962520d5907a0df8c4332c392ea946d5"},{"path":"/germany/ja/events/news/eu-packaging-regulation-august-2026/","sha":"387978878d33ad07f2cebc679e087285617eaeed"},{"path":"/germany/ja/events/news/eu-right-to-repair-2026-germany/","sha":"a02808b607a764fb9100ae2b978bc60eaacad573"},{"path":"/germany/ja/events/news/euro-7-germany-2026/","sha":"3b6ce45ae8aa94309f9597d5c818116559d9fd40"},{"path":"/germany/ja/events/news/europe-protests-mofa-october-2026/","sha":"89b53d4030dc3d04160be2133304b0b8ef669acd"},{"path":"/germany/ja/events/news/ganztag-primary-school-nrw-2026/","sha":"7710445eeba4ace72976f199f3f44b16efd9f0b1"},{"path":"/germany/ja/events/news/germany-digital-driving-licence-december-2026/","sha":"e8caae18cf9d6add30c8e180eb34beda7037cea1"},{"path":"/germany/ja/events/news/germany-september-2026-changes/","sha":"b69443f07a48da77141efa4a3beca8468d70ff3a"},{"path":"/germany/ja/events/news/germany-warning-day-2026-results/","sha":"6f548b78d1301521763f5012365a8528981228c6"},{"path":"/germany/ja/events/news/rhine-low-water-august-2026/","sha":"16a4821b03629a35e00446bd0d24bc4d47e6e0d9"},{"path":"/germany/ja/events/news/rundfunkbeitrag-meldedatenabgleich-2026/","sha":"534ebb668674d90672978c53f5e158562c38d0c8"},{"path":"/germany/ja/events/news/sugar-drink-tax-germany-2027/","sha":"a2e91378ac068496f309abcdec4c6dc5c087e00b"},{"path":"/germany/ja/events/news/thg-quote-2026-deadline-november-15/","sha":"a085b81928ff47a59f491b3fc48028da840f6b05"},{"path":"/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/","sha":"e84f92d81bbdc8482a8993dad4b705bd2c5fb3f0"},{"path":"/germany/ja/events/stuttgart-christmas-market-2026-guide/","sha":"4eff37697cf78851eecac0ed8db94387b24df92c"},{"path":"/germany/ja/learn-german/christmas-new-year-greetings/","sha":"440f7ee3704e156aa90ab5ee39aa130fa9c3a380"},{"path":"/germany/ja/living/aachen-day-trip/","sha":"59bbc796e3a5743613e900454eac9548eafc3257"},{"path":"/germany/ja/living/christmas-gifts-germany/","sha":"c5e849141fe4dfb0e379ee17e841bba74905f4df"},{"path":"/germany/ja/living/dm-rossmann-winter-essentials/","sha":"4473eaaf23d51fcdc73d9db226506266e48bdebf"},{"path":"/germany/ja/living/europe-christmas-cities-from-nrw/","sha":"258caa556c5135efeaab26876924c1b3c23e1692"},{"path":"/germany/ja/living/germany-supermarket-frozen-food/","sha":"fd107f527339be9cb2f912ccc7603351166512f1"},{"path":"/germany/ja/living/germany-supermarket-wine/","sha":"e999509211e6f469c811f9e87b4512b983e0635c"},{"path":"/germany/ja/living/minijob-grenze-2027/","sha":"0b15eafba1115a9aa30cb93d9ecea9c476af12e8"}];
+          const request = path => fetch(origin + path + '?qa=' + Date.now(),
+            { cache: 'no-store', signal: AbortSignal.timeout(20000), redirect: 'manual' });
+          const manifest = async () => {
+            const r = await request('/deployment-manifest.json');
+            assert.equal(r.status, 200);
+            return (await r.json()).commit_sha;
+          };
+          assert.equal(await manifest(), expected, 'Production start SHA differs');
+          const differences = [];
+          for (let i = 0; i < files.length; i += 4) {
+            const group = await Promise.allSettled(files.slice(i, i + 4).map(async item => {
+              const response = await request(item.path);
+              assert.equal(response.status, 200, item.path);
+              assert.match(response.headers.get('content-type') || '', /text\/html/, item.path);
+              const bytes = Buffer.from(await response.arrayBuffer());
+              const sha = createHash('sha1').update('blob ' + bytes.length).update(Buffer.from([0])).update(bytes).digest('hex');
+              return [item.path, item.sha, sha];
+            }));
+            for (const record of group) {
+              if (record.status === 'rejected') differences.push(String(record.reason));
+              else if (record.value[1] !== record.value[2]) differences.push(record.value);
+            }
+          }
+          assert.equal(await manifest(), expected, 'Production changed during the audit');
+          console.log(JSON.stringify({deployment:expected, pages:files.length, exact:files.length-differences.length, differences}));
+          assert.deepEqual(differences, []);
+                    JS

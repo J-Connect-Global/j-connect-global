@@ -10333,14 +10333,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式資料照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-18"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-11-15"
     },
     "title": "ドイツと日本のクリスマスの違い｜24〜26日の祝日、食卓、贈り物を比べる",
     "category": "季節・文化",
     "summary": "ドイツの25・26日は祝日。日本のクリスマスケーキやチキン、ドイツのイブの食事、プレゼントを開ける時刻を比べ、NRWでの買い物や日独の家族で予定を合わせる方法を紹介します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/columns/german-japanese-christmas-traditions/",
     "tags": [
       "ドイツと日本",
@@ -10362,44 +10362,45 @@
     "official_url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/",
     "official_sources": [
       {
-        "title": "NRW州の日曜・祝日法（第2条）（2026年11月29日確認）",
+        "title": "NRW州の日曜・祝日法（第2条）（2026年12月26日確認）",
         "url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
       },
       {
-        "title": "店舗営業時間法（第4条）（2026年11月29日確認）",
+        "title": "店舗営業時間法（第4条）（2026年12月26日確認）",
         "url": "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/"
       },
       {
-        "title": "内閣府「国民の祝日」（2026年11月29日確認）",
+        "title": "内閣府「国民の祝日」（2026年12月26日確認）",
         "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
       },
       {
-        "title": "deutschland.deのクリスマスの習慣（2026年11月29日確認）",
+        "title": "deutschland.deのクリスマスの習慣（2026年12月26日確認）",
         "url": "https://www.deutschland.de/en/topic/life/how-germany-celebrates-christmas"
       },
       {
-        "title": "ドイツの家庭料理3例（2026年11月29日確認）",
+        "title": "ドイツの家庭料理3例（2026年12月26日確認）",
         "url": "https://www.deutschland.de/de/topic/leben/weihnachtsessen-aus-deutschland-drei-traditionsgerichte"
       },
       {
-        "title": "日本政府観光局による日本のクリスマス紹介（ドイツ語）（2026年11月29日確認）",
+        "title": "日本政府観光局による日本のクリスマス紹介（ドイツ語）（2026年12月26日確認）",
         "url": "https://www.japan.travel/en/de/story/weihnachten-in-japan/"
       },
       {
-        "title": "不二家の沿革（2026年11月29日確認）",
+        "title": "不二家の沿革（2026年12月26日確認）",
         "url": "https://www.fujiya-peko.co.jp/company/about/history/"
       },
       {
-        "title": "日本KFCの沿革（PDF）（2026年11月29日確認）",
+        "title": "日本KFCの沿革（PDF）（2026年12月26日確認）",
         "url": "https://japan.kfc.co.jp/cmr/KFCreport2025_ALL.pdf"
       },
       {
-        "title": "日本KFCの2026年商品・価格の発表（2026年11月29日確認）",
+        "title": "日本KFCの2026年商品・価格の発表（2026年12月26日確認）",
         "url": "https://prtimes.jp/main/html/rd/p/000000500.000032088.html"
       }
     ],
     "image": "/assets/img/events/german-japanese-christmas-traditions.webp",
-    "image_alt": "いちごと火を灯したろうそくを飾った日本のクリスマスケーキ"
+    "image_alt": "いちごと火を灯したろうそくを飾った日本のクリスマスケーキ",
+    "next_review": "2027-11-15"
   },
   {
     "id": "E043",

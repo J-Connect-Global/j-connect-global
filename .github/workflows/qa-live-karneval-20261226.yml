@@ -1,0 +1,168 @@
+name: Carnival production browser verification
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-karneval-20261226.yml'
+permissions:
+  contents: read
+jobs:
+  verify-production:
+    if: github.head_ref == 'qa/live-karneval-20261226'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - name: Check published maps and themes
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          
+          const origin = 'https://j-connect-global.com';
+          const expected = "0ed7230358e086f524e13eb8b25a8159bd50772d";
+          const slugs = ["aachen-carnival-2026-27-guide","bonn-carnival-2026-27-guide","cologne-carnival-2026-27-guide","dortmund-carnival-2026-27-guide","duesseldorf-carnival-2026-27-guide","moenchengladbach-carnival-2026-27-guide","muenster-carnival-2026-27-guide","nrw-carnival-2027"];
+          const maps = [
+            { aachen: 4 }, { beuel: 4, bonn: 2 }, { cologne: 5 }, { dortmund: 4 },
+            { duesseldorf: 5, kids: 3 }, { moenchengladbach: 4 }, { muenster: 4 }, { nrw: 7 }
+          ];
+          const manifest = async () => {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(), { cache: 'no-store' });
+            assert.equal(response.status, 200);
+            assert.equal((await response.json()).commit_sha, expected, 'Production SHA');
+          };
+          
+          function renderedDetails() {
+            const panel = document.querySelector('.article-body .ks-panel');
+            const luminance = ([r,g,b]) => [r,g,b].map(n => n / 255).map(n => n <= 0.04045 ? n / 12.92 : ((n + 0.055) / 1.055) ** 2.4)
+              .reduce((sum, n, i) => sum + n * [0.2126,0.7152,0.0722][i], 0);
+            const rgba = color => color.match(/[\d.]+/g).map(Number);
+            const contrast = element => {
+              let background = [255,255,255];
+              const colors = [];
+              for (let node = element; node; node = node.parentElement) colors.unshift(rgba(getComputedStyle(node).backgroundColor));
+              for (const [r,g,b,a = 1] of colors) background = [r,g,b].map((n,i) => n * a + background[i] * (1-a));
+              const a = luminance(rgba(getComputedStyle(element).color)) + 0.05;
+              const b = luminance(background) + 0.05;
+              return Math.max(a,b) / Math.min(a,b);
+            };
+            const labels = [...document.querySelectorAll('.ks-title span, .ks-title strong, .ks-notes p, .ks-key a, .ks-panel small, .ks-name strong, .ks-meta span, .ks-copy p, .ks-links a, .ks-filter button')].filter(el => el.getClientRects().length && el.textContent.trim());
+            const maps = [...panel.querySelectorAll('.ks-map')].map(map => {
+              const svg = map.querySelector('svg');
+              const box = svg.getBoundingClientRect();
+              const pins = [...svg.querySelectorAll('a[href^="#"]')];
+              return {
+                sheet: map.dataset.sheet,
+                viewport: [box.width, box.height],
+                image: svg.querySelector('image')?.getAttribute('href'),
+                pins: pins.length,
+                outside: pins.filter(pin => {
+                  const rect = pin.getBoundingClientRect();
+                  const x = rect.x + rect.width / 2;
+                  const y = rect.y + rect.height / 2;
+                  return rect.width < 5 || x < box.left || x > box.right || y < box.top || y > box.bottom;
+                }).map(pin => pin.getAttribute('aria-label')),
+                targets: pins.every(pin => {
+                  const target = document.querySelector(pin.getAttribute('href'));
+                  return target && target.classList.contains('ks-point') && !target.hidden;
+                })
+              };
+            });
+            return { theme: document.documentElement.dataset.theme, lang: document.documentElement.lang, maps, lowContrast: labels.map(el => [el.textContent.trim().slice(0,90),contrast(el)]).filter(x => x[1] < 4.5) };
+          }
+          
+          const browser = await chromium.launch();
+          const failures = [];
+          let passed = 0;
+          const testedImages = new Set();
+          
+          async function testPage(lang, slug, requiredMaps, width, theme) {
+            const context = await browser.newContext({ viewport: { width, height: 900 }, colorScheme: theme });
+            const page = await context.newPage();
+            const url = origin + '/germany/' + lang + '/events/' + slug + '/';
+            try {
+              const result = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
+              assert.equal(result?.status(), 200);
+              await page.locator('.ks-tools').first().waitFor({ state: 'visible', timeout: 6000 });
+              const details = await page.evaluate(renderedDetails);
+              assert.equal(details.theme, theme);
+              assert.equal(details.lang, lang);
+              assert.deepEqual(Object.fromEntries(details.maps.map(map => [map.sheet,map.pins])), requiredMaps);
+              for (const {sheet, image, viewport, outside, targets} of details.maps) {
+                assert.ok(viewport.every(n => n > 150), sheet + ' map sizing');
+                assert.deepEqual(outside, [], sheet + ' pins outside the map');
+                assert.ok(targets, sheet + ' missing or hidden pin destinations');
+                assert.match(image, /^\/assets\/images\/events\/karneval-2027\/maps\/[^/]+\.webp$/);
+                if (!testedImages.has(image)) {
+                  const loaded = await page.evaluate(async url => {
+                    const image = new Image();
+                    image.src = url;
+                    await image.decode();
+                    return image.naturalWidth;
+                  }, image);
+                  assert.ok(loaded > 150, sheet + ' map background failed to load');
+                  testedImages.add(image);
+                }
+              }
+              assert.deepEqual(details.lowContrast, [], 'Map or venue text below 4.5:1 contrast');
+          
+              for (const sheet of Object.keys(requiredMaps)) {
+                const map = page.locator('.ks-map[data-sheet="' + sheet + '"]');
+                const svg = map.locator('svg');
+                const initial = await svg.getAttribute('viewBox');
+                await map.locator('.ks-plus').click();
+                await page.waitForFunction(([sheet,viewBox]) => document.querySelector('[data-sheet="' + sheet + '"] svg').getAttribute('viewBox') !== viewBox, [sheet,initial]);
+                if (width >= 768) {
+                  const zoomed = await svg.getAttribute('viewBox');
+                  await svg.press('ArrowLeft');
+                  await page.waitForFunction(([sheet,viewBox]) => document.querySelector('[data-sheet="' + sheet + '"] svg').getAttribute('viewBox') !== viewBox, [sheet,zoomed]);
+                }
+                await map.locator('.ks-home').click();
+                await page.waitForFunction(([sheet,viewBox]) => document.querySelector('[data-sheet="' + sheet + '"] svg').getAttribute('viewBox') === viewBox, [sheet,initial]);
+              }
+              if (slug === 'nrw-carnival-2027') {
+                await page.locator('.ks-filter button').nth(1).click();
+                assert.equal(await page.locator('.ks-cities .ks-point:visible').count(), 1);
+                const pin = page.locator('.ks-map[data-sheet="nrw"] a[href="#ks-2"]');
+                await pin.press('Enter');
+                await page.waitForURL(/#ks-2$/);
+                assert.equal(await page.locator('.ks-cities .ks-point:visible').count(), 7);
+              } else {
+                const pin = page.locator('.ks-map a[href^="#ks-"]').first();
+                const hash = await pin.getAttribute('href');
+                await pin.press('Enter');
+                await page.waitForURL(url + hash);
+                assert.ok(await page.locator(hash).isVisible());
+              }
+              console.log('PASS', lang, slug, width, theme);
+              passed++;
+            } catch (error) {
+              failures.push([lang, slug, width, theme, error.message].join(' | '));
+              console.error(failures.at(-1));
+            } finally {
+              await context.close();
+            }
+          }
+          
+          try {
+            await manifest();
+            const cases = slugs.flatMap((slug, index) => ['ja', 'en'].flatMap(lang =>
+              [390,768,1440].flatMap(width => ['light','dark'].map(theme => [lang,slug,maps[index],width,theme]))));
+            for (let index = 0; index < cases.length; index += 4) {
+              await Promise.all(cases.slice(index,index+4).map(test => testPage(...test)));
+            }
+            await manifest();
+            console.log(passed + '/' + cases.length + ' production scenarios passed. ' + testedImages.size + ' map assets decoded.');
+            assert.deepEqual(failures, []);
+          } finally {
+            await browser.close();
+          }
+          JS

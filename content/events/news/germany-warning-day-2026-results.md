@@ -17,14 +17,14 @@ city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
 event_date: "2026-09-10 全国警報訓練"
-next_review: "2026-10-18"
+next_review: "2027-01-09"
 tags: ["全国警報訓練", "防災", "スマートフォン", "サイレン", "公共サービス", "ドイツ生活"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-09-18"
 updated_at: "2026-09-18"
-last_verified: "2026-09-17"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/news/germany-warning-day-2026-results/"
 official_url: "https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-10-bundesweiter-warntag.html"
 image: "/assets/img/events/germany-warning-day-2026-results.webp"
@@ -34,6 +34,10 @@ image_credit: "Ampelseite / CC BY-SA 4.0 / Wikimedia Commons"
 ---
 
 # 全国警報訓練2026、当局は良好と評価｜スマホが鳴った後に知っておきたいこと
+
+次回の全国警報訓練は2027年9月9日です。前回、家族の端末で受信状況が違った場合は、同じ場所にいたか、どの端末でどの通知を受け取ったかを記録しておくと、次回に比較できます。実際の警報が届いたら、まず本文で対象地域と行動指示を確認してください。
+
+[連邦市民保護・災害救援庁の次回日程](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Bundesweiter-Warntag/bundesweiter-warntag_node.html)
 
 9月10日に行われたドイツの全国警報訓練について、連邦市民保護・災害救援庁は最初の評価を良好と発表しました。スマートフォンの音やサイレンに驚いた人、逆に何も受け取らなかった人もいるでしょう。この記事では、当局の発表とその限界を整理し、ドイツの警報が複数の手段で届く仕組みを、一般の住民向けに説明します。
 
@@ -80,7 +84,7 @@ image_credit: "Ampelseite / CC BY-SA 4.0 / Wikimedia Commons"
 
 ## 届かなかった時の経験も、改善材料になる
 
-今回の住民向け調査について、当局は9月17日までの回答募集を案内しました。回答募集の期限は過ぎています。今後は当局が公表する調査結果や次回の案内を確認できます。今回の速報的な評価と、後日の調査結果を区別して読む必要があります。
+2026年の調査の回答期限は9月17日でした。次回は開催日とアンケートの締め切りを分けて確認してください。
 
 自分の経験を振り返るなら、どこにいて、どの手段で気づいたかを思い出すだけでも役立ちます。「スマホが鳴らなかった」という一つの出来事から、全国の仕組み全体が失敗したとも、自分の端末が必ず故障しているとも断定できません。端末の対応状況、設定、その時の利用状態など、確かめる対象を分けられます。
 

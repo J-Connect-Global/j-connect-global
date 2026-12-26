@@ -9,8 +9,8 @@ status: "published"
 published: true
 published_at: "2026-06-27"
 updated_at: "2026-12-23"
-last_verified: "2026-12-15"
-next_review: "2026-12-21"
+last_verified: "2026-12-26"
+next_review: "2026-12-30"
 canonical_url: "/germany/ja/living/aachen-day-trip/"
 related_articles: ["cologne-city-guide", "germany-therme-spa-guide", "aachen-christmas-market-2026-guide", "germany-train-travel-guide"]
 official_sources:
@@ -68,6 +68,10 @@ image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
 ---
 
 # アーヘン日帰り観光｜大聖堂の見学時間から組み立てる旧市街の歩き方
+
+日曜の見学時間は通常13時から17時30分までで、最終入場は17時15分です。例えば16時45分に市庁舎前に着いたら、大聖堂に先に向かうと入場まで30分の余裕があります。行事による変更がないか、当日の特別時間も確認してください。
+
+[大聖堂の見学時間と最終入場](https://www.aachenerdom.de/oeffnungszeiten/)
 
 日曜日の朝、アーヘンの大聖堂の扉が開いていても、観光で入れるのは通常13時からです。午前中に着いたら、隣の広場を横切って市庁舎の階段から振り返ってみてください。大きな丸屋根の脇に、壁のほとんどが窓になった建物が延びています。午後の見学で、二つの屋根の下にどんな空間があるのかを確かめましょう。
 

@@ -36,14 +36,14 @@ related_articles: ["nrw-christmas-markets-after-christmas-2026","cologne-christm
 city: "デュッセルドルフ"
 location: "ライン川沿い・旧市街・ケーニヒスアレー・シャドー通り周辺"
 event_date: "2026-11-19〜2026-12-30"
-next_review: "2026-12-23"
+next_review: "2026-12-30"
 published_at: "2026-06-12"
 tags: ["クリスマスマーケット", "デュッセルドルフ", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 updated_at: "2026-12-06"
-last_verified: "2026-12-06"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/christmas-markets-duesseldorf/"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
 image: "/assets/img/events/duesseldorf-christmas-markets-real-20261206.webp"
@@ -53,6 +53,8 @@ image_credit: "Düsseldorf Tourismus"
 ---
 
 # デュッセルドルフのクリスマスマーケット完全ガイド
+
+6つのマーケットの最終日は12月30日です。31日以降は、観覧車やスケートリンクの営業日を見て屋台も開いていると思い込まないようにしましょう。買い物が目的なら30日まで、年明けに滑りたい人はKö on Iceの時間表を確認してください。
 
 デュッセルドルフのクリスマスマーケットは、ライン川沿いから旧市街、買い物街まで、6つのマーケットを徒歩で巡れる冬の催しです。2026年は11月19日〜12月30日に開催され、マーケットの散策は無料。初めてなら旧市街と川沿い、子ども連れならメルヘンマーケットとケーボーゲンを軸に、地図・実写真・モデルコースから行き先を選べます。
 

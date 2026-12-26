@@ -9,8 +9,8 @@ status: "published"
 published: true
 published_at: "2026-11-29"
 updated_at: "2026-11-29"
-last_verified: "2026-11-29"
-next_review: "2026-12-09"
+last_verified: "2026-12-26"
+next_review: "2027-01-09"
 canonical_url: "/germany/ja/living/christmas-gifts-germany/"
 article_standard: "2026-11"
 image: "/assets/img/living/christmas-gifts-germany.webp"
@@ -56,6 +56,10 @@ official_sources:
 ---
 
 # ドイツで買いたいクリスマスプレゼント15選｜5・10・25ユーロで選ぶ手土産と家族への贈り物
+
+年明けに職場で渡すなら、カレンダーのように開ける日が決まっている品は候補から外し、配る人数から必要な箱数を計算します。8個入りを12人に1個ずつ配るには2箱必要です。掲載価格の1箱4.70ユーロなら合計9.40ユーロで、4個余ります。
+
+[ニーダーエッガーの容量と表示価格](https://shop.niederegger.de/de/Marzipan-Klassiker-Vollmilch/140153)
 
 職場のプレゼント交換で上限が5ユーロなら、8個入りのマジパンチョコが4.70ユーロ。10ユーロ以内で家族に贈るなら、食後すぐ遊べるサイコロゲームが9.49ユーロです。贈る相手と渡す日を決めたら、次の表から商品名を開くと、売り場で見分けるための実物写真と仕様を確認できます。
 

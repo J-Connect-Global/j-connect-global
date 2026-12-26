@@ -312,5 +312,8 @@
   "はい、合っています。ありがとうございます。": "Yes, that is right. Thank you.",
   "最終更新: 2026-12-23": "Last updated: 23 December 2026",
   "電話番号を聞き返す練習として、最後の3桁が4、5、6の場合を想定してみます。": "To practise reading a number back, imagine that its last three digits are four, five and six.",
-  "最後の3桁は4、5、6で合っていますか。": "Are the last three digits four, five, six?"
+  "最後の3桁は4、5、6で合っていますか。": "Are the last three digits four, five, six?",
+  "時刻や日付の一部だけが曖昧なら、その部分に絞って聞き直します。16日か17日かが聞き取れなかった場合は、次のように候補を示して確認しましょう。答えが返ってきたら、月と時刻を含めて復唱します。": "If you missed just one part of a date or time, ask about that detail. Here is how to check whether the other person said the 16th or the 17th. Once they answer, repeat the full date and time, including the month.",
+  "Meinen Sie den sechzehnten oder den siebzehnten?": "Meinen Sie den sechzehnten oder den siebzehnten?",
+  "16日ですか、それとも17日ですか？": "Do you mean the 16th or the 17th?"
 }

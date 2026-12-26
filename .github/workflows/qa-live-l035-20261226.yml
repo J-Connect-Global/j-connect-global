@@ -60,7 +60,7 @@ jobs:
                     const parser = new DOMParser();
                     const expected = parser.parseFromString(local, 'text/html').querySelector('.article-body');
                     const served = parser.parseFromString(html, 'text/html').querySelector('.article-body');
-                    const actual = document.querySelector('.article-body');
+                    const actual = document.querySelector('.reader-pilot');
                     const norm = node => node?.textContent?.replace(/\s+/gu, ' ').trim();
                     const paragraphs = [...expected.querySelectorAll('p')].map(norm).filter(p => p.length >= 24);
                     return {
@@ -72,6 +72,7 @@ jobs:
                   assert(text.total > 8);
                   console.log(JSON.stringify({lang,width,deployed,...text}));
                   assert.deepEqual(text.missingInResponse, [], 'Server article paragraphs differ from the committed version');
+                  assert.deepEqual(text.missingAfterScripts, [], 'Rendered reader is missing article or source-note text');
                   const phrases = lang === 'ja'
                     ? ['紙の代替証明を発行できるか', '紹介コードなしで申し込めるのは', 'KV Nordrheinの診療所検索']
                     : ['ask the insurer for a paper certificate', 'appointment without a referral code', 'KV Nordrhein’s practice finder'];

@@ -4658,14 +4658,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-10"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-02"
     },
     "title": "ドイツの年越し2026–27｜デュッセルドルフ・ケルンの大晦日イベント、花火規制とSilvesterの過ごし方",
     "category": "季節・文化",
-    "summary": "2026年12月31日のデュッセルドルフとケルンで、第九、ライン川の年越し船、大聖堂のライトアップを比較。公演時刻・料金と最新の花火禁止区域、家で楽しむラクレット、年越し番組、ドイツ語の挨拶も紹介します。",
+    "summary": "2026年12月31日のデュッセルドルフとケルンで、公演の販売状況、WDRの無料配信、大聖堂のライトアップ、花火禁止区域と帰りの交通を確認。家で楽しむSilvesterも紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "大晦日",
       "シルベスター",
@@ -4676,7 +4676,7 @@
       "デュッセルドルフ",
       "ケルン"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "germany-events-2027",
       "germany-public-holidays-by-state",
@@ -4736,11 +4736,23 @@
       {
         "title": "NDR｜Dinner for One の番組表",
         "url": "https://www.ndr.de/fernsehen/programm/epg/Dinner-for-One-oder-Der-90-Geburtstag,sendung64956.html"
+      },
+      {
+        "title": "デュッセルドルフ市｜2026/27年の旧市街の花火禁止区域と交通規制",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt"
+      },
+      {
+        "title": "Rheinbahn｜年末年始の運行情報",
+        "url": "https://www.rheinbahn.de/Fahrplan_Weihnachten_Silvester_Neujahr"
+      },
+      {
+        "title": "KVB｜年末年始の運行情報",
+        "url": "https://www.kvb.koeln/aktuelles/weihnachten.html"
       }
     ],
     "image": "/assets/img/events/germany-silvester-fireworks-rules-photo-20261202.webp",
     "image_alt": "川沿いのヨーロッパの街の夜空を彩る大晦日の花火のイメージ",
-    "next_review": "2026-12-10",
+    "next_review": "2027-01-02",
     "image_caption": "AI生成の編集イメージ。川沿いのヨーロッパの街の夜空を彩る大晦日の花火のイメージ。",
     "image_credit": "J-Connect"
   },

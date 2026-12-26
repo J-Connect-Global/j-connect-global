@@ -64,9 +64,9 @@ image: "/assets/img/learn-german/christmas-new-year-greetings.webp"
 | --- | --- | --- |
 | だれにでも | Danke, gleichfalls! | ありがとう、あなたも。 |
 | だれにでも | Danke, ebenfalls! | ありがとう、あなたも。 |
-| Sieで話す相手 | Danke, Ihnen auch! | ありがとうございます、あなたも。 |
-| duで話す相手 | Danke, dir auch! | ありがとう、あなたもね。 |
-| 複数の相手 | Danke, euch auch! | ありがとう、みんなもね。 |
+| Sieで話す相手（1人でも複数でも） | Danke, Ihnen auch! | ありがとうございます、あなたも。 |
+| duで話す1人 | Danke, dir auch! | ありがとう、あなたもね。 |
+| ihrで話す親しい複数の相手 | Danke, euch auch! | ありがとう、みんなもね。 |
 
 店員に「Schöne Feiertage!」と言われたら、「Danke, Ihnen auch!」と返せば十分です。
 

@@ -4488,7 +4488,7 @@
       "通販",
       "受け取り"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "dhl-delivered-but-not-received",
       "germany-pfand-return-guide",
@@ -4498,6 +4498,10 @@
       {
         "title": "DHL：Packstationでの受取・保管期限",
         "url": "https://www.dhl.de/de/privatkunden/hilfe-kundenservice/packstation/empfangen.html"
+      },
+      {
+        "title": "DHL：再配達の条件・申し込み",
+        "url": "https://www.dhl.de/nochmal-zustellen"
       },
       {
         "title": "DHL：登録・本人確認・端末の有効化",

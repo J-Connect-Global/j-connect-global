@@ -3708,7 +3708,16 @@
       "residence-permit-renewal-germany",
       "moving-checklist-germany"
     ],
-    "official_sources": [],
+    "official_sources": [
+      {
+        "title": "連邦登録法：入居後の住民登録",
+        "url": "https://www.gesetze-im-internet.de/bmg/BJNR108410013.html"
+      },
+      {
+        "title": "ドイツ滞在令第41条：日本国籍者等の入国後申請",
+        "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+      }
+    ],
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
@@ -3866,7 +3875,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-05",
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-08-30",
     "tags": [
       "野鳥",
@@ -5007,15 +5016,15 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (AI-assisted; official sources checked, no immigration-law review)",
-      "last_reviewed_at": "2026-11-15",
-      "next_review_due": "2026-11-29"
+      "reviewed_by": "J-Connect AI editorial review: official EU status, FAQ, residence documents, fee and age exemptions",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-03"
     },
     "title": "ドイツ入国のEES・ETIASとは？2026年の日本人旅行者・在住者向けガイド",
     "category": "行政・滞在",
-    "summary": "EESは2026年4月10日に全面運用。ETIASは2026年11月15日現在、EU公式ページで申請受付前です。公式トップページは2026年第4四半期の開始予定を示していますが、具体的な開始日は未公表です。日本人短期旅行者とドイツ在住者の対応を分けて説明します。",
+    "summary": "EESは2026年4月10日に全面運用。ETIASは2026年12月26日現在、EU公式ページで申請受付前です。具体的な開始日はEUの運用状況ページで確認してください。日本人短期旅行者とドイツ在住者の対応を分けて説明します。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-15",
+    "last_verified": "2026-12-26",
     "next_review": "2026-11-29",
     "canonical_url": "/germany/ja/living/ees-etias-germany-japan-travel-2026/",
     "tags": [
@@ -5035,7 +5044,7 @@
     ],
     "official_sources": [
       {
-        "title": "EU公式：ETIAS開始予定時期（2026年第4四半期）",
+        "title": "EU公式：ETIASの運用状況と最新のお知らせ",
         "url": "https://travel-europe.europa.eu/etias"
       },
       {

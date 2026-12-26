@@ -237,7 +237,7 @@ Kitaや学校の先生へは、子どもの名前を入れて「Danke, dass Mia 
 :::questions
 1．12月24日、パン屋の店員に「Schöne Feiertage!」と言われました。どう返しますか？~Danke, Ihnen auch!~「ありがとうございます。あなたも」。お店でSieを使う相手にはIhnen。どちらの呼び方か迷ったらDanke, gleichfalls!も使えます。
 2．12月29日、今年最後に会う同僚に「よいお年を」と伝えます。どう言いますか？~Guten Rutsch! Bis nächstes Jahr!~「よいお年を。また来年！」。年内の別れ際なら、短くGuten Rutsch!だけでも自然です。
-3．1月4日、仕事始めにチームへ短く新年のメッセージを送ります。Ich wünsche ___ ein frohes neues Jahr!~Ich wünsche euch ein frohes neues Jahr!~普段duで話す複数の相手にはeuch、Sieで話す相手にはIhnenです。年が明けたらGuten Rutschから新年のあいさつに切り替えます。
+3．1月4日、普段は一人ひとりにduで話すチーム全員に、新年のメッセージを送ります。Ich wünsche ___ ein frohes neues Jahr!~Ich wünsche euch ein frohes neues Jahr!~チーム全員にはihrで話すので、この文では与格のeuchを入れます。複数でもSieで話す取引先に送るなら、Ich wünsche Ihnen ein frohes neues Jahr! です。
 4．12月の同報メールで、クリスマスを祝うか分からない相手にもよい休暇を願います。どんな一文を添えますか？~Ich wünsche Ihnen erholsame Feiertage.~「ゆっくり休める祝日をお過ごしください」。Feiertageなら、どの行事を祝うかを前提にせずに伝えられます。
 :::
 

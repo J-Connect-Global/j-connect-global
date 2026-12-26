@@ -99,10 +99,10 @@ image: "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.w
 ライン川を挟んで市街地と西側の住宅地が広がり、市内だけでも50地区があります。日本人街は中央駅と市中心部の間、Immermannstraße周辺。日本語の書店や食材店が点在し、渡独直後に日本の食材や生活情報を探すときに便利です。一方で、日々の生活では住居と職場、保育園・学校、スーパーとの位置関係がもっと重要になることがあります。
 
 :::photo-gallery
-![デュッセルドルフ中央駅の駅舎](/assets/images/living/duesseldorf-central-station-winter-editorial-photo.webp "中央駅は通勤・空港移動・近郊からのアクセスを考える際の基点｜J-Connect編集部撮影")
+![デュッセルドルフ中央駅の駅舎](/assets/images/living/duesseldorf-central-station-winter-editorial-photo.webp "中央駅は通勤・空港移動・近郊からのアクセスを考える際の基点（撮影：J-Connect編集部）")
 ![日本語とドイツ語で表示されたインマーマン通りの標識](/assets/images/living/t001-immermann-sign-2021.webp "日本人街のインマーマン通り。2021年撮影。")
-![ケーニヒスアレーの運河と並木](/assets/images/living/duesseldorf-koenigsallee-canal-editorial-photo.webp "中心部のケーニヒスアレー。買い物や市街地への移動を考える目印｜J-Connect編集部撮影")
-![ライン川沿いの遊歩道](/assets/images/living/duesseldorf-rhine-promenade-editorial-photo.webp "ライン河岸の遊歩道。平日と週末の過ごし方も住居選びの材料になる｜J-Connect編集部撮影")
+![ケーニヒスアレーの運河と並木](/assets/images/living/duesseldorf-koenigsallee-canal-editorial-photo.webp "中心部のケーニヒスアレー。買い物や市街地への移動を考える目印（撮影：J-Connect編集部）")
+![ライン川沿いの遊歩道](/assets/images/living/duesseldorf-rhine-promenade-editorial-photo.webp "ライン河岸の遊歩道。平日と週末の過ごし方も住居選びの材料になる（撮影：J-Connect編集部）")
 :::
 
 地域の正式な範囲は市の地区案内、実際の移動は公共交通の路線図で確認できます。以下の比較は住まい探しの視点を整理した編集部のモデルで、家賃・治安・通勤時間を地区単位で保証するものではありません。
@@ -491,7 +491,7 @@ image: "/assets/images/living/duesseldorf-rhine-rheinturm-view-editorial-photo.w
 
 ## 日本とのつながり｜領事手続き・交流・休日
 
-![旧市街の城塔と聖ランベルトゥス教会](/assets/images/living/duesseldorf-schlossturm-lambertus-editorial-photo.webp "旧市街の川辺。生活が落ち着いたら、市街地の散歩も取り入れたい｜J-Connect編集部撮影")
+![旧市街の城塔と聖ランベルトゥス教会](/assets/images/living/duesseldorf-schlossturm-lambertus-editorial-photo.webp "旧市街の川辺。生活が落ち着いたら、市街地の散歩も取り入れたい（撮影：J-Connect編集部）")
 
 日本人が外国に住居等を定めて3か月以上滞在する場合、在留届の提出が必要です。ドイツで住所・連絡先・家族の状況が変わったら、管轄の日本の在外公館の案内を確認してください。在留届はドイツの住民登録や滞在許可を代替する手続きではありません。
 

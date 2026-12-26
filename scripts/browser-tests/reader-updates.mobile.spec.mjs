@@ -110,11 +110,15 @@ for (const lang of ['ja', 'en']) {
     await date.fill('2026-12-31');
     await planner.getByRole('button', { name: en ? 'Arriving at 20:00?' : '20時到着なら？', exact:true }).click();
     await expect(planner.locator('.jcp-ok')).toHaveCount(1);
+    await expect(planner.locator("a[href^=\"#\"]").first()).toBeVisible();
+    await planner.getByRole('button',{name:/最初に閉まる|closes first/}).click();
+    await expect(planner).toContainText(en?'1 hour after arrival':'到着から1時間');
     await expect(planner.locator('.jcp-ok')).toContainText(en ? 'Heumarkt' : 'ホイマルクト');
     await follow();
 
     await openRoute(page, base + registration + '#visit-planner');
     await date.fill('2026-12-28');
+    await expect(planner.locator('a[href*="bonn.de"]')).toHaveCount(1);
     await expect(planner.locator('.jcp-card').first()).toContainText(en ? 'All nine centres are closed' : '9窓口とも休業');
     await planner.getByRole('button', { name: en ? /4 Jan 2027/ : /1月4日/ }).click();
     await expect(date).toHaveValue('2027-01-04');
@@ -140,12 +144,15 @@ for (const lang of ['ja','en']) {
     const base='/germany/'+lang+'/';
     await openRoute(page,base+'living/travel/#photo-search');
     const photos=page.locator('#photo-search');
+    await photos.locator('input').fill(lang==='ja'?'ゾウ':'elephants');
+    await expect(photos.locator('.jcu-photos a')).toHaveCount(2);
     await photos.locator('input').fill(lang==='ja'?'木組み':'timber');
     await expect(photos.locator('.jcu-photos a[href*="strasbourg-weekend-trip"]')).toHaveCount(1);
     await openRoute(page,base+'living/elterngeld-guide-germany/#form-changes');
     await page.locator('#form-changes').getByRole('button',{name:'ab 01.09.2021'}).click();
     await expect(page.locator('#form-changes')).toContainText('GdB');
     await openRoute(page,base+'community/#access-reports');
+    await expect(page.locator('#access-reports a[href*="jcVisit=dus-"]')).toHaveCount(2);
     const report=page.locator('#access-reports a[href*="jcVisit=port-yes"]');
     await report.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
     await report.click();

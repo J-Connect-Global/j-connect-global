@@ -146,13 +146,13 @@ export function reportDay(site,date,today,trip) {
   if(!Number.isFinite(time)||new Date(time).toISOString().slice(0,10)!==date ||
       date>today || Date.parse(today)-time>90*86400000) return false;
   const key=site==='heumarkt' ? 'heu' : site;
-  return !trip || trip(date,'cologne').some(row=>row.key===key && row.status==='match');
+  return !trip || trip(date,site==='dus'?'family':'cologne').some(row=>row.key===key && row.status==='match');
 }
 export function countReports(items, visible, today, trip) {
   const counts = new Map(), seen = new Set();
   for (const row of items) {
     if(!row || !visible(row,false)) continue;
-    const match = String(row.body||'').match(/(?:^|\n)\[JC-ACCESS (port|dom|heumarkt) (\d{4}-\d\d-\d\d) (yes|no)\](?:\r?\n|$)/);
+    const match = String(row.body||'').match(/(?:^|\n)\[JC-ACCESS (port|dom|heumarkt|dus) (\d{4}-\d\d-\d\d) (yes|no)\](?:\r?\n|$)/);
     if(!match || !row.id || seen.has(row.id)) continue;
     const [,site,date,answer] = match;
     if(!reportDay(site,date,today,trip)) continue;
@@ -162,4 +162,16 @@ export function countReports(items, visible, today, trip) {
     counts.set(site,total);
   }
   return counts;
+}
+
+// Nearest-neighbour retrieval over the article's own published FAQ. The query
+// is generated from planner choices only. Never send or store a visit profile.
+export function suggestQuestions(headings,context) {
+  const tokens=text=>new Set((text.normalize('NFKC').toLowerCase().match(/[a-z0-9]+|[ぁ-ヿ一-龥]+/gu)||[])
+    .flatMap(w=>/^[a-z0-9]/.test(w)?[w]:Array.from(w.slice(1),(_,i)=>w.slice(i,i+2))));
+  const query=tokens(context);
+  const docs=headings.map(tokens);
+  const weight=term=>1+Math.log((1+docs.length)/(1+docs.filter(doc=>doc.has(term)).length));
+  return docs.map((doc,i)=>({i,score:[...doc].reduce((sum,w)=>sum+(query.has(w)?weight(w):0),0)/Math.sqrt(doc.size||1)}))
+    .filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,2).map(x=>x.i);
 }

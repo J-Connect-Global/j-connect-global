@@ -20,8 +20,34 @@ const categories = [
   ['transit', /mobilität|stadtbahn|straßenbahn|verkehr|radweg|radwege/i, '交通', 'Transport'],
   ['family', /schule|kita\b|kindertages|elternbeitr/i, '教育・子育て', 'Schools and childcare'],
   ['utilities', /abwasser|entwässerung|straßenreinigung/i, '下水道・道路清掃', 'Wastewater and street cleaning'],
+  ['housing', /wohnungsbau|wohnraum|mietspiegel|sozialwohnung/i, '住宅・家賃', 'Housing and rents'],
+  ['citizen', /bürgerbüro|bürgeramt|einwohnermelde|ausländerbehörde/i, '市民窓口・外国人局', 'Resident services and immigration office'],
   ['culture', /theater|museum|bibliothek|kultur/i, '文化', 'Culture']
 ];
+
+// Conservative nearest-example classifier for short public titles outside
+// the exact vocabulary. Leave ambiguous cases out of the weekly shortlist.
+const examples=[
+  ['housing','Bezahlbare Wohnungen schaffen'],['housing','Förderung von Mietwohnungen'],
+  ['citizen','Öffnungszeiten der Bürgerdienste'],['citizen','Termine im Einwohnermeldeamt'],
+  ['family','Betreuung in Kindergärten'],['family','Ausbau der Ganztagsbetreuung'],
+  ['transit','Sperrung von Straßen'],['transit','Änderung der Buslinien'],
+  ['waste','Entsorgung von Sperrmüll'],['waste','Abholung der Wertstofftonnen']
+];
+function words(text){
+  return new Set((text.toLowerCase().match(/[a-zäöüß]{4,}/g)||[]).filter(w=>!['eine','einer','eines','sowie','durch'].includes(w)));
+}
+const prototypes=examples.map(([topic,text])=>[topic,words(text)]);
+function closestTopic(title){
+  const tokens=words(title);
+  const hits=prototypes.map(([topic,sample])=>{
+    const shared=[...sample].filter(w=>tokens.has(w)).length;
+    return {topic,score:shared>=2?shared/Math.sqrt(tokens.size*sample.size):0};
+  }).sort((a,b)=>b.score-a.score);
+  const best=hits[0];
+  if(best.score<0.6||hits.some(h=>h.topic!==best.topic&&best.score-h.score<0.12))return;
+  return categories.find(([key])=>key===best.topic);
+}
 
 function validDate(dd, mm, yyyy) {
   const iso = yyyy + '-' + mm + '-' + dd;
@@ -93,7 +119,7 @@ export function extractAgenda(text, meta = {}) {
   const entries = [];
   for (const row of rows) {
     const title = row.title.trim();
-    const category = categories.find(([, pattern]) => pattern.test(title));
+    const category = categories.find(([, pattern]) => pattern.test(title)) || closestTopic(title);
     if (!category || !title) continue;
     entries.push({
       meeting, top: row.top, file: row.file, title: title.slice(0, 480), url: meta.url || null,
@@ -111,12 +137,14 @@ export function compareAgenda(rows, previous = []) {
   const changes = [];
   for (const item of snapshot) {
     const before = old.get(id(item));
-    if (before && item.title === before.title && item.status === before.status) continue;
+    if (before && item.title === before.title && item.status === before.status && item.topic === before.topic) continue;
     const baseId = item.file.split('/').slice(0, 3).join('/');
     const revision = [...previous, ...snapshot].some(row =>
       row.meeting === item.meeting && row.file.split('/').slice(0, 3).join('/') === baseId &&
       Number(row.file.split('/')[3] || 0) < Number(item.file.split('/')[3] || 0));
-    changes.push({ ...item, change: before ? 'changed' : revision ? 'revision' : 'new' });
+    const followUp = previous.some(row => row.meeting < item.meeting &&
+      row.file.split('/').slice(0, 3).join('/') === baseId);
+    changes.push({ ...item, change: before ? 'changed' : revision ? 'revision' : followUp ? 'follow-up' : 'new' });
   }
   return { reviewOnly: true, source: notices, snapshot, changes };
 }

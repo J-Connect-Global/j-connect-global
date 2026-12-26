@@ -39,3 +39,75 @@
 :root[data-theme="dark"] .jc-pwa-install summary { color: #dce8ff; }
 @media (max-width: 520px) { .jc-pwa-actions { grid-column: 1 / -1; } }
 @media (display-mode: standalone) { .jc-pwa-install { display: none; } }
+
+/* Home: two compact installation controls next to the existing film action. */
+.jc-primary-landing .home-intro.jc-opening {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  padding-block: 10px 12px;
+}
+.home-editorial .jc-pwa-home-heading {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.jc-pwa-home {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.jc-pwa-home[hidden], .jc-pwa-home [hidden] { display: none; }
+.jc-pwa-home details { min-width: 0; }
+.jc-pwa-home summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 42px;
+  padding: 8px 14px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: .88rem;
+  font-weight: 750;
+  line-height: 1.4;
+  color: var(--home-ink, #101e3e);
+  cursor: pointer;
+  list-style: none;
+}
+.jc-pwa-home summary::-webkit-details-marker { display: none; }
+.jc-pwa-home summary:hover, .jc-pwa-home details[open] summary {
+  background: var(--home-wash, #f4f7fa);
+}
+.jc-pwa-guide {
+  position: absolute;
+  z-index: 20;
+  inset-inline-end: 0;
+  top: calc(100% + 6px);
+  width: min(28rem, 100%);
+  padding: 14px;
+  border: 1px solid var(--home-rule, #dce1e8);
+  border-radius: 12px;
+  background: var(--home-paper, #fff);
+  color: var(--home-ink, #101e3e);
+  box-shadow: 0 8px 24px #0002;
+  font-size: .85rem;
+  line-height: 1.55;
+}
+.home-editorial .jc-pwa-guide p + p { margin-top: 8px; }
+.jc-pwa-home [role="status"] { font-size: .8rem; }
+@media (max-width: 700px) {
+  .jc-primary-landing .home-intro.jc-opening { gap: 6px; padding-block: 8px 10px; }
+  .jc-pwa-home { flex: 1 1 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .jc-pwa-home summary { min-height: 44px; padding: 6px 8px; font-size: .8rem; }
+  .jc-pwa-home [role="status"] { grid-column: 1 / -1; }
+}
+@media (display-mode: standalone) { .jc-pwa-home { display: none; } }

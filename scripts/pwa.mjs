@@ -11,7 +11,12 @@ export const pwaTranslations = Object.freeze({
   "インストール方法": "How to install",
   "Chromeの右上の ⋮ メニューから「ホーム画面に追加」または「アプリをインストール」を選び、確定してください。": "In Chrome, open the ⋮ menu, choose Add to home screen or Install app, and confirm.",
   "Safariの共有メニューで「ホーム画面に追加」を選択します。「Webアプリとして開く」があれば有効にして「追加」を押してください。": "In Safari, open Share, choose Add to Home Screen, enable Open as Web App if offered, and tap Add.",
-  "ホーム画面からJ-Connectを開けます。": "J-Connect is ready to open from your home screen."
+  "ホーム画面からJ-Connectを開けます。": "J-Connect is ready to open from your home screen.",
+  "アプリのダウンロード": "Download J-Connect",
+  "スマホアプリ版をダウンロード": "Download mobile app",
+  "デスクトップ版をダウンロード": "Download desktop app",
+  "Chromeのアドレスバーのインストールアイコン、またはメニューの「このページをアプリとしてインストール」を選びます。Edgeではアプリのメニューから、MacのSafariでは「ファイル」→「Dockに追加」から追加できます。": "In Chrome, use the install icon in the address bar or the Install page as app menu. In Edge, use the Apps menu; in Safari on Mac, choose File → Add to Dock.",
+  "インストール完了": "App installed"
 });
 
 function installPanel(locale) {
@@ -32,6 +37,32 @@ function installPanel(locale) {
   </div>
   <p data-pwa-installed role="status" hidden>${done}</p>
 </section>`;
+}
+
+
+function homeInstallPanel(locale) {
+  const label = japanese => locale === "ja" ? japanese : pwaTranslations[japanese];
+  const android = label("Chromeの右上の ⋮ メニューから「ホーム画面に追加」または「アプリをインストール」を選び、確定してください。");
+  const ios = label("Safariの共有メニューで「ホーム画面に追加」を選択します。「Webアプリとして開く」があれば有効にして「追加」を押してください。");
+  const desktop = label("Chromeのアドレスバーのインストールアイコン、またはメニューの「このページをアプリとしてインストール」を選びます。Edgeではアプリのメニューから、MacのSafariでは「ファイル」→「Dockに追加」から追加できます。");
+  return `<div class="jc-pwa-home" role="region" aria-label="${label("アプリのダウンロード")}">
+    <details data-pwa-device="mobile">
+      <summary>${label("スマホアプリ版をダウンロード")}</summary>
+      <div class="jc-pwa-guide"><p><strong>Android</strong> ${android}</p><p><strong>iPhone</strong> ${ios}</p></div>
+    </details>
+    <details data-pwa-device="desktop">
+      <summary>${label("デスクトップ版をダウンロード")}</summary>
+      <div class="jc-pwa-guide"><p><strong>Windows / Mac</strong> ${desktop}</p></div>
+    </details>
+    <span data-pwa-installed role="status" hidden>${label("インストール完了")}</span>
+  </div>`;
+}
+
+function compactHomeHeader(markup, locale) {
+  // Retain a meaningful, accessible page heading without occupying the hero area.
+  const copy = /<div class="home-intro-copy">[\s\S]*?<\/div>/;
+  if (!copy.test(markup)) throw new Error("Missing home intro copy: " + locale);
+  return markup.replace(copy, '<h1 class="jc-pwa-home-heading">J-Connect Germany</h1>\n    ' + homeInstallPanel(locale));
 }
 
 // Add install metadata after the bilingual editions have been rendered. This
@@ -69,14 +100,16 @@ export async function publishPwa(siteDir) {
       const metadata = [
         `<link rel="manifest" href="${base}app.webmanifest">`,
         `<link rel="apple-touch-icon" href="${icon}favicon.png">`,
-        '<link rel="stylesheet" href="/assets/css/jc-pwa.css">',
-        '<script src="/assets/js/jc-pwa.js" defer></script>'
+        `<link rel="stylesheet" href="/assets/css/jc-pwa.css${entry === "index.html" ? "?v=20261224-compact-home" : ""}">`,
+        `<script src="/assets/js/${entry === "index.html" ? "jc-pwa-home.js?v=20261224-compact-home" : "jc-pwa.js"}" defer></script>`
       ].join("\n  ");
       if (!html.includes("</head>")) throw new Error("Missing PWA entry point head: " + file);
       const header = /<header class="(?:home-intro|jcr-my-header)[^"]*">[\s\S]*?<\/header>/;
       if (!header.test(html)) throw new Error("Missing PWA entry point header: " + file);
       const page = html.replace("</head>", "  " + metadata + "\n</head>")
-        .replace(header, markup => markup + "\n" + installPanel(locale));
+        .replace(header, markup => entry === "index.html"
+          ? compactHomeHeader(markup, locale)
+          : markup + "\n" + installPanel(locale));
       await writeFile(file, page);
     }
   }

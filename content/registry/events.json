@@ -4385,15 +4385,15 @@
     "disclaimer_type": "editorial_column",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-20"
+      "reviewed_by": "J-Connect編集部（醸造組合の蔵見学と試飲会の違い）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "title": "ドイツのワイナリー巡り｜デュッセルドルフ発、4産地の試飲・見学・収穫体験",
     "category": "季節・文化",
     "summary": "予約なしの木樽蔵はアール、英語で試すリースリングはモーゼル。ラインガウでは修道院から歩いてセラーへ、プファルツでは街道の町で地下蔵へ。デュッセルドルフから列車で訪ねる4産地の料金、集合場所、帰りの便を比べます。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "tags": [
       "ワイナリー巡り",
       "ワイン街道",
@@ -9770,15 +9770,15 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（公式資料照合）",
-      "last_reviewed_at": "2026-12-14",
-      "next_review_due": "2026-12-18"
+      "reviewed_by": "J-Connect編集部（市営洞窟の会期と入場案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "title": "ヨーロッパのクリスマスマーケット2026｜20都市の地図と開催日程",
     "category": "季節イベント",
     "summary": "フランス、オーストリア、チェコ、ベネルクス、スイス、北欧など欧州20都市のクリスマスマーケットを番号付き地図・実写真・公式日程で比較。洞窟の市やスケート、年末年始の行き先も紹介。",
     "published_at": "2026-12-14",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/europe-christmas-markets-2026/",
     "tags": [
       "クリスマスマーケット",

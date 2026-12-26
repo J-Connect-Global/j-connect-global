@@ -624,7 +624,7 @@
     "status": "published",
     "published_at": "2026-06-27",
     "updated_at": "2026-12-23",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "tags": [
       "アーヘン",
       "日帰り旅行",
@@ -733,9 +733,9 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-21"
+      "reviewed_by": "J-Connect編集部（大聖堂の見学時間と最終入場）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "image_alt": "アーヘン大聖堂の外観",
     "image_caption": "旧市街から見たアーヘン大聖堂｜J-Connect編集部撮影",
@@ -9416,9 +9416,9 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-07"
+      "reviewed_by": "J-Connect編集部（主催者の会期と残高払い戻し案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "published": true,
     "title": "クリスマスに訪れたいヨーロッパの街3選｜マーストリヒト・ストラスブール・ブルージュ",
@@ -9426,7 +9426,7 @@
     "summary": "12月25日も屋台が開く街、年始までスケートができる街は？ 2026年の開催日、点灯、料金、駅からのアクセス、子どもの休憩場所を比べ、デュッセルドルフ発の日帰りと1泊のコースを紹介します。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/living/europe-christmas-cities-from-nrw/",
     "tags": [
       "クリスマス",

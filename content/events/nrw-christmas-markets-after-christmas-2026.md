@@ -133,6 +133,10 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 16時ごろに港へ。川沿いの風が冷たい日は旧市街だけで切り上げても十分です。大晦日は港が20時、ホイマルクトも21時で閉まるので、カウントダウンまで屋台で過ごす計画には向きません。
 
+大晦日の帰りは、ドイツァー橋（Deutzer Brücke）を通る車の経路に注意。ケルン市は2026年12月31日20時ごろからホイマルクト方面を自動車通行止めにし、混雑時は歩行者・自転車も規制する予定です。KVBの路面電車は大晦日に土曜ダイヤと深夜運行、元日は日曜ダイヤです。午前0時を過ぎて出発するなら、1月1日を指定して宿までの接続を見ておきましょう。
+
+[ケルン市の大晦日の交通規制](https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester) · [KVBの年末年始ダイヤ（12月26日確認）](https://www.kvb.koeln/aktuelles/weihnachten.html)
+
 :::photo-gallery
 ![港の屋台の先に見えるマラコフ塔（2015年撮影）。](/assets/images/events/cologne-gallery-harbour-market-and-tower.webp "港の屋台の先に見えるマラコフ塔（2015年撮影）。")
 ![ライン川沿いに並ぶ屋台と大観覧車。](/assets/images/events/cologne-gallery-harbour-4381874.webp "ライン川沿いに並ぶ屋台と大観覧車。")

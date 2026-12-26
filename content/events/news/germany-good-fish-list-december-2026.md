@@ -23,7 +23,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-12-16"
-updated_at: "2026-12-16"
+updated_at: "2026-12-26"
 last_verified: "2026-12-16"
 canonical_url: "/germany/ja/events/news/germany-good-fish-list-december-2026/"
 official_url: "https://www.vzhh.de/guter-fisch-liste"
@@ -69,6 +69,8 @@ image_credit: "Raysonho @ Open Grid Scheduler / Grid Engine · CC0 1.0"
 3. 漁具（Fanggerät）または養殖方法を確認する。不明なら販売店に聞くか、情報が明確な商品を選ぶ。
 
 商品が推奨条件を満たすか迷ったときは、下記の最新版を店頭で開いて照合しましょう。表示に必要な情報がない製品もあるので、無理に適合と判断しないことが大切です。
+
+冷凍の魚スティックや切り身では、[冷凍食品ガイドの魚の章](/germany/ja/living/germany-supermarket-frozen-food/#魚の主菜-衣の言葉と箱の中の本数を確かめる)で、衣・本数・原材料の表示を実際の箱の写真と比べられます。対面で聞くなら、記事末の魚売場の質問に加え、[買い物で使うドイツ語](/germany/ja/learn-german/shopping-phrases/)の品物を探す表現を使うと、店員に表示を見せながら相談できます。
 
 ## 同じ「サケ」でも答えが変わるラベル例
 

@@ -28,7 +28,7 @@ jobs:
           import { chromium } from '@playwright/test';
           
           const origin = 'https://j-connect-global.com';
-          const expected = "0ed7230358e086f524e13eb8b25a8159bd50772d";
+          const expected = "14ba49137335c49c23706fc0b75e45d41fc69bf6";
           const slugs = ["aachen-carnival-2026-27-guide","bonn-carnival-2026-27-guide","cologne-carnival-2026-27-guide","dortmund-carnival-2026-27-guide","duesseldorf-carnival-2026-27-guide","moenchengladbach-carnival-2026-27-guide","muenster-carnival-2026-27-guide","nrw-carnival-2027"];
           const maps = [
             { aachen: 4 }, { beuel: 4, bonn: 2 }, { cologne: 5 }, { dortmund: 4 },
@@ -37,7 +37,7 @@ jobs:
           const manifest = async () => {
             const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(), { cache: 'no-store' });
             assert.equal(response.status, 200);
-            assert.equal((await response.json()).commit_sha, expected, 'Production SHA');
+            return (await response.json()).commit_sha;
           };
           
           function renderedDetails() {
@@ -92,6 +92,11 @@ jobs:
               const result = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
               assert.equal(result?.status(), 200);
               await page.locator('.ks-tools').first().waitFor({ state: 'visible', timeout: 6000 });
+              if (theme === 'dark') {
+                const toggle = page.locator('[data-theme-toggle]:visible').first();
+                if (await page.locator('html').getAttribute('data-theme') !== 'dark') await toggle.click();
+                await page.waitForFunction(() => document.documentElement.dataset.theme === 'dark');
+              }
               const details = await page.evaluate(renderedDetails);
               assert.equal(details.theme, theme);
               assert.equal(details.lang, lang);
@@ -153,13 +158,36 @@ jobs:
           }
           
           try {
-            await manifest();
+            let sha;
+            for (let attempt = 0; attempt < 36; attempt++) {
+              sha = await manifest();
+              if (sha === expected) break;
+              await new Promise(resolve => setTimeout(resolve, 5000));
+            }
+            assert.equal(sha, expected, 'Production SHA');
+            for (const lang of ['ja', 'en']) {
+              const page = await browser.newPage({ viewport: { width: 390, height: 900 } });
+              try {
+                const home = await page.goto(origin + '/germany/' + lang + '/', { waitUntil: 'domcontentloaded' });
+                assert.equal(home?.status(), 200);
+                const news = await page.locator('.home-news-item').evaluateAll(nodes =>
+                  nodes.map(node => new URL(node.href).pathname.split('/').filter(Boolean).at(-1)));
+                assert.deepEqual(news, ['germany-fireworks-cleanup-levy-2027','tax-refund-2022-deadline-december-2026','germany-january-2027-changes']);
+                for (const part of ['germany-bread-guide','duesseldorf-weekend-trips','nrw-carnival-2027']) {
+                  assert.equal(await page.locator('.home-featured a[href$="/' + part + '/"]').count(), 1);
+                }
+                assert.equal(await page.locator('a.home-banner[href$="/nrw-family-day-trips/"]').count(), 1);
+                console.log('PASS production home', lang, news);
+              } finally {
+                await page.close();
+              }
+            }
             const cases = slugs.flatMap((slug, index) => ['ja', 'en'].flatMap(lang =>
               [390,768,1440].flatMap(width => ['light','dark'].map(theme => [lang,slug,maps[index],width,theme]))));
             for (let index = 0; index < cases.length; index += 4) {
               await Promise.all(cases.slice(index,index+4).map(test => testPage(...test)));
             }
-            await manifest();
+            assert.equal(await manifest(), expected, 'Production SHA after checks');
             console.log(passed + '/' + cases.length + ' production scenarios passed. ' + testedImages.size + ' map assets decoded.');
             assert.deepEqual(failures, []);
           } finally {

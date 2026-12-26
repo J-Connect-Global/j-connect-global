@@ -3258,15 +3258,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-26",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect編集部（連邦参議院の決議（2026年11月20日、PDF））",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "title": "【2027年】ドイツの健康保険料は上がる？ 追加保険料率「平均2.9%据え置き」の意味と乗り換え方",
     "category": "医療・健康",
     "summary": "ドイツ連邦保健省は2027年の公的医療保険の平均追加保険料率を2.9%と正式に定めました。実際に払う率は加入先の保険組合が決めます。負担差の計算例、値上げ時の特別解約権、乗り換え手順を整理します。",
     "published_at": "2026-10-26",
-    "last_verified": "2026-10-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "健康保険",
       "公的医療保険",
@@ -5399,15 +5399,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2026-11-15"
+      "reviewed_by": "J-Connect編集部（連邦統計局の9月訂正値・11月確報と連邦政府の燃料税案内を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-15"
     },
-    "title": "ドイツの9月物価は3.3％上昇｜2023年12月以来の高さ、エネルギーが14.9％上昇",
+    "title": "ドイツの9月物価は3.3％上昇｜2023年12月以来の高さ、エネルギーが15.1％上昇",
     "category": "お金・税金",
-    "summary": "ドイツの2026年9月の消費者物価は前年同月比3.3％上昇し、2023年12月以来の高い伸びになりました。主な原因は暖房用灯油やガソリンなどのエネルギーで、前年比14.9％の上昇です。一方、食品は0.4％とほぼ横ばい。10月から始まった燃料税の一時的な引き下げとあわせて、家計への影響を整理します。",
+    "summary": "ドイツの2026年9月の消費者物価は前年同月比3.3％上昇し、2023年12月以来の高い伸びになりました。主な原因は暖房用灯油やガソリンなどのエネルギーで、前年比15.1％の上昇です。一方、食品は0.4％とほぼ横ばい。10月から始まった燃料税の一時的な引き下げとあわせて、家計への影響を整理します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "物価",
       "インフレ",
@@ -5691,15 +5691,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect編集部（連邦議会の採決と修正内容（2026年12月17日））",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "title": "家具付き・短期・インデックス賃貸のルールが変わる？｜ドイツの賃貸法改正案、連邦議会で公聴会",
     "category": "住まい",
     "summary": "ドイツ政府の賃貸法改正案「賃貸法II」について、連邦議会の法務委員会が2026年10月14日に公聴会を開きました。家具付き物件の家具代の明示、短期賃貸は原則6か月まで、物価に連動するインデックス賃料の上昇を抑える仕組みなどが柱です。駐在や留学で家具付き物件を借りることが多い日本人にも関係する内容を整理します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "賃貸",
       "家具付き物件",
@@ -5720,7 +5720,7 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026-10-14 連邦議会で公聴会（法案は審議中）",
+    "event_date": "2026-12-17 連邦議会が修正案を可決",
     "official_url": "https://www.bmjv.de/SharedDocs/Pressemitteilungen/DE/2026/0429_Miete_II.html",
     "official_sources": [
       {
@@ -6081,15 +6081,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect編集部（連邦共同委員会の病欠証明の条件）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "title": "ドイツで病気で仕事を休むときのルール｜電話での診断書は廃止の方針、子どもの看病休暇は年15日",
     "category": "仕事",
     "summary": "ドイツでは、病気で仕事を休むとき、まず会社に連絡し、多くの場合は4日目から医師の診断書が必要です。診断書は今は電子で保険組合に送られます。政府の連立与党は、電話で出せる診断書をやめ、1日目から診断書を必要にする方針を決めましたが、2026年10月時点では今のルールが続いています。子どもの看病で休めるのは、親1人につき子ども1人あたり年15日です。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "病欠",
       "診断書",
@@ -8856,16 +8856,16 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-12-11"
+      "reviewed_by": "J-Connect編集部（連邦統計局の9月訂正と10月・11月確報を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-15"
     },
     "title": "ドイツの物価は2026年10月に2.8％上昇｜確報で確認、9月から鈍化",
     "category": "お金・税金",
     "summary": "連邦統計局が2026年11月17日に訂正した10月の確報では、消費者物価は前年比2.8％上昇、前月比0.1％低下。9月の3.3％から鈍化し、エネルギーは前年比12.7％上昇、食品・エネルギーを除く指数は2.1％でした。家計で確認すべき点を整理します。",
     "published_at": "2026-11-07",
     "updated_at": "2026-11-21",
-    "last_verified": "2026-11-21",
+    "last_verified": "2026-12-26",
     "tags": [
       "物価",
       "インフレ",
@@ -8923,16 +8923,16 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-05",
-      "next_review_due": "2026-11-30"
+      "reviewed_by": "J-Connect編集部（連邦雇用庁の10月・11月発表と社会法典第3編第38条・第141条を照合）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-29"
     },
     "title": "ドイツの失業率は2026年10月に6.3％｜登録失業者295.5万人、季節調整後は増加",
     "category": "仕事",
     "summary": "連邦雇用庁の2026年10月統計では、登録失業者は295万5,000人、失業率は6.3％でした。前月比4万人減でも、季節調整後は4,000人増、前年同月比では4万4,000人増です。求人と広義の雇用不足指標を分け、求職者が地域・職種の状況を確認する方法を整理します。",
     "published_at": "2026-11-07",
     "updated_at": "2026-11-05",
-    "last_verified": "2026-11-05",
+    "last_verified": "2026-12-26",
     "tags": [
       "ドイツ雇用",
       "失業率",

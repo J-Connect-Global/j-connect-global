@@ -130,8 +130,13 @@ for (const city of cities) {
 
       const expectedLinks = [`/germany/${edition}/events/columns/christmas-market-food-guide/`,
         `/germany/${edition}/learn-german/christmas-market-phrases/`];
-      const cardLinks = await cards.evaluateAll(links => links.map(link => link.getAttribute('href')));
-      for (const href of expectedLinks) expect(cardLinks).toContain(href);
+      for (const href of expectedLinks) {
+        const inlineLink = body.locator(`p > a[href="${href}"]`);
+        await expect(inlineLink).toHaveCount(1);
+        await expect(inlineLink).toBeVisible();
+        await expect(inlineLink).toHaveAccessibleName(/\S+/);
+        expect((await page.request.get(href)).ok()).toBe(true);
+      }
       for (const card of await cards.all()) {
         const image = card.locator('img');
         await image.scrollIntoViewIfNeeded();

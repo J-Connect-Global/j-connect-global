@@ -15,7 +15,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
-updated_at: "2026-12-14"
+updated_at: "2026-12-26"
 last_verified: "2026-12-14"
 canonical_url: "/germany/ja/events/columns/christmas-market-food-guide/"
 official_url: "https://www.koelnerweihnachtsmarkt.com/"
@@ -246,7 +246,7 @@ official_sources:
 | ![白いアウグストゥスマルクトの文字と冬景色が入ったマグ](/assets/images/events/christmas-food/dresden-augustusmarkt-mug-2025.webp "ドレスデンのアウグストゥスマルクトのマグ（2025年1月撮影）。") | Dresden | ドレスデン｜アウグストゥスマルクト | 白い会場名と冬景色 | 半透明のマグに会場名と白い木々が入り、中の赤いグリューワインが透けて見えます。 |
 | ![金色の模様が入ったすりガラスのグリューワイン用マグ](/assets/images/events/christmas-food/berlin-christmas-market-mug-2024.webp "ベルリンのクリスマスマーケット（2024年公開の写真）。") | Berlin | ベルリンのクリスマスマーケット | すりガラスに金色の模様 | すりガラスの側面に金色の模様と容量の目盛りが入っています。 |
 
-:::article-card gluehwein-christmas-market-guide
+[グリューワインの白・赤や、アルコールなしの選択肢を比べる](/germany/ja/events/columns/gluehwein-christmas-market-guide/)
 
 ## 注文のドイツ語とカップの保証金
 
@@ -268,9 +268,7 @@ Wie hoch ist das Pfand pro Tasse? | カップ1個の保証金はいくらです�
 Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ | f4795bb9271c7e616de2cc40201cf7d4
 :::
 
-注文やカップの返却は、音声付きの実践会話で練習できます。
-
-:::article-card christmas-market-phrases
+[屋台での注文とカップ返却を、ドイツ語の音声付き会話で練習する](/germany/ja/learn-german/christmas-market-phrases/)
 
 ## 食べ歩き予算の参考例
 

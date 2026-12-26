@@ -173,18 +173,27 @@ jobs:
                 const news = await page.locator('.home-news-item').evaluateAll(nodes =>
                   nodes.map(node => new URL(node.href).pathname.split('/').filter(Boolean).at(-1)));
                 assert.deepEqual(news, ['germany-fireworks-cleanup-levy-2027','tax-refund-2022-deadline-december-2026','germany-january-2027-changes']);
-                for (const part of ['germany-bread-guide','duesseldorf-weekend-trips','nrw-carnival-2027']) {
-                  assert.equal(await page.locator('.home-featured a[href$="/' + part + '/"]').count(), 1);
-                }
-                assert.equal(await page.locator('a.home-banner[href$="/nrw-family-day-trips/"]').count(), 1);
+                const cards = await page.evaluate(html => {
+                  const part = html.match(/<!--[^>]*home-featured[^>]*-->[\s\S]*?<!--[^>]*home-featured[^>]*-->/i)?.[0] ?? '';
+                  const content = new DOMParser().parseFromString(part, 'text/html');
+                  return [...content.querySelectorAll('a.home-card')].map(link => link.getAttribute('href').split('/').filter(Boolean).at(-1));
+                }, await home.text());
+                assert.deepEqual(cards, ['germany-bread-guide','duesseldorf-weekend-trips','nrw-carnival-2027']);
+                assert.ok(await page.locator('a.home-banner[href$="/nrw-family-day-trips/"]').first().isVisible());
                 console.log('PASS production home', lang, news);
                 const article = await page.goto(origin + '/germany/' + lang + '/events/stuttgart-christmas-market-2026-guide/', { waitUntil: 'domcontentloaded' });
                 assert.equal(article?.status(), 200);
-                const paragraph = page.locator('.article-body p').filter({ has: page.locator('a[href="https://www.flohmarkt-karlsplatz.de/service/aktuell/"]') });
+                const paragraph = page.locator('.article-body p').filter({
+                  has: page.locator('a[href="https://www.flohmarkt-karlsplatz.de/service/aktuell/"]'),
+                  hasText: lang === 'ja' ? '2027年1月2日' : '2 January 2027'
+                });
                 assert.equal(await paragraph.count(), 1);
                 const detail = await paragraph.textContent();
                 assert.match(detail, lang === 'ja' ? /2027年1月2日.*8:00〜16:00/ : /2 January 2027.*08:00–16:00/);
                 console.log('PASS production E031 Karlsplatz notice', lang);
+              } catch (error) {
+                failures.push(lang + ' homepage or E031: ' + error.message);
+                console.error(failures.at(-1));
               } finally {
                 await page.close();
               }

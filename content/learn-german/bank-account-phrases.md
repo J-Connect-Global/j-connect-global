@@ -7,12 +7,12 @@ summary: "銀行口座開設、必要書類、手数料、本人確認、カー�
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-06-20"
+last_verified: "2026-12-26"
 tags: ["銀行口座","本人確認","A1"]
 canonical_url: "/germany/ja/learn-german/bank-account-phrases/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-12-23"
-official_sources: [{"title":"Verbraucherzentrale：Goldene Regeln für sicheres Onlinebanking（2026年12月2日確認）","url":"https://www.verbraucherzentrale.de/sites/default/files/2021-12/smsu_modul_4_risiken_im_netz_2112.pdf#page=33"}]
+updated_at: "2026-12-26"
+official_sources: [{"title":"Verbraucherzentrale：Goldene Regeln für sicheres Onlinebanking（2026年12月2日確認）","url":"https://www.verbraucherzentrale.de/sites/default/files/2021-12/smsu_modul_4_risiken_im_netz_2112.pdf#page=33"},{"title":"Verbraucherzentrale：Girokarte紛失時に銀行と警察へ連絡する手順","url":"https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/bankkarte-verloren-immer-bei-bank-und-polizei-sperren-lassen-97101"}]
 ---
 
 # ドイツの銀行口座開設で使うドイツ語｜本人確認・手数料・カード・オンラインバンキング
@@ -128,6 +128,14 @@ official_sources: [{"title":"Verbraucherzentrale：Goldene Regeln für sicheres 
 | Wie kann ich eine unklare Abbuchung melden? | 不明な引き落としをどう報告できますか。 |
 
 カードの紛失や不審な取引は、銀行が案内する公式の連絡先やアプリで速やかに相談してください。消費者センターも、PINやTANなどの認証情報を第三者に伝えないよう案内しています。メールの文例にも認証情報は記入せず、[安全なオンラインバンキングの案内](https://www.verbraucherzentrale.de/sites/default/files/2021-12/smsu_modul_4_risiken_im_netz_2112.pdf#page=33)を参考にしてください。
+
+カードの利用停止を急ぐ場合は、銀行が案内する公式窓口でカードの種類を伝えます。Girokarteを紛失したときは、銀行での停止に加え、署名による口座引き落としへの対処も警察に相談してください。
+
+*Ich habe meine Girokarte verloren. Bitte sperren Sie die Karte.*
+
+Girokarteを紛失しました。カードを停止してください。
+
+[Verbraucherzentrale：Girokarte紛失時に銀行と警察へ連絡する手順](https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/bankkarte-verloren-immer-bei-bank-und-polizei-sperren-lassen-97101)
 
 ## 会話例3：オンラインバンキングにログインできない
 

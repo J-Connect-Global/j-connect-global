@@ -15,19 +15,13 @@ jobs:
         with:
           node-version: 24
       - run: npm ci
-      - name: Prepare local carnival photography
+      - name: Optimise festival background
         run: |
-          if test -f tools/prepare-carnival-photos.mjs; then
+          if ! test -f assets/images/events/karneval-2027/festival.webp; then
             command -v convert || (sudo apt-get update -qq && sudo apt-get install -y imagemagick)
-            node tools/prepare-carnival-photos.mjs
-            git add -- assets/images/events/karneval-2027
-            if ! git diff --cached --quiet; then
-              git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m 'Prepare local WebP photos for the NRW guides'
-              git push origin HEAD:refs/heads/build/nrw-karneval-2027-1226
-            fi
+            convert tools/karneval-art.png -strip -quality 83 assets/images/events/karneval-2027/festival.webp
           fi
       - name: Generate the static editions
-        if: hashFiles('content/events/nrw-carnival-2027.md') != ''
         run: |
           npm run build || { node scripts/build-english.mjs --missing; exit 1; }
       - name: Record regenerated pages on preparation branch only
@@ -38,5 +32,14 @@ jobs:
             git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m 'Generate bilingual carnival guides and public listings'
             git push origin HEAD:refs/heads/build/nrw-karneval-2027-1226
           fi
-      - run: npm run validate
-        if: hashFiles('content/events/nrw-carnival-2027.md') != ''
+      - name: Check both editions at three viewport widths
+        run: |
+          npx playwright install chromium
+          node tools/check-carnival.mjs
+      - name: Validate new pages
+        if: always()
+        run: |
+          node scripts/validate-editorial-content.mjs
+          node scripts/validate-article-photo-credits.mjs
+          node scripts/validate-content.mjs
+          node scripts/validate-article-images.mjs

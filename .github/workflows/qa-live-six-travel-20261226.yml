@@ -1,0 +1,122 @@
+name: Live checks for six travel guides
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-six-travel-20261226.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-six-travel:
+    if: github.head_ref == 'qa/live-six-travel-20261226'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned Chromium test dependency
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+      - name: Verify six updated travel guides in both languages
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          
+          const origin = 'https://j-connect-global.com';
+          const manifest = async () => {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
+              {cache: 'no-store', signal: AbortSignal.timeout(20000)});
+            assert.equal(response.status, 200);
+            const value = (await response.json()).commit_sha;
+            assert.match(value, /^[a-f0-9]{40}$/);
+            return value;
+          };
+          const articles = [
+            {slug:'amsterdam-weekend-trip',ja:'12月31日は21時に消灯',en:'switch off at 21:00 on 31 December'},
+            {slug:'brussels-weekend-trip',ja:'2027年1月3日は18時に閉まります',en:'Winter Wonders in Brussels closes at 18:00'},
+            {slug:'cologne-family-trip',ja:'13時30分に入園と窓口販売が終了',en:'admits its last visitors at 13:30'},
+            {slug:'london-weekend-trip',ja:'ウェスト・ドレイトンとレディングの間が運休',en:'Elizabeth line trains will not run between West Drayton and Reading'},
+            {slug:'paris-weekend-trip',ja:'2026年12月31日は17時閉館',en:'The Louvre closes at 17:00 on 31 December 2026'},
+            {slug:'strasbourg-weekend-trip',ja:'ショーウィンドーのイルミネーションは1月6日まで',en:'the street and shop window lights through 6 January'}
+          ];
+          const before = await manifest();
+          const browser = await chromium.launch();
+          const results = [];
+          try {
+            for (const article of articles) for (const lang of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+              const page = await browser.newPage({viewport: {width, height: 900}});
+              page.setDefaultTimeout(10000);
+              const errors = [], mapRequests = [];
+              page.on('pageerror', error => errors.push(error.message));
+              page.on('request', request => {
+                const url = new URL(request.url());
+                if (url.hostname === 'maps.googleapis.com' || url.hostname === 'maps.google.com' ||
+                    url.hostname === 'www.google.com' && url.pathname.startsWith('/maps')) {
+                  mapRequests.push(url.origin + url.pathname);
+                }
+              });
+              const path = '/germany/' + lang + '/living/' + article.slug + '/';
+              const response = await page.goto(origin + path, {waitUntil:'domcontentloaded',timeout:30000});
+              assert.equal(response.status(), 200);
+              assert.equal(new URL(page.url()).pathname,path);
+              assert.equal(await page.locator('html').getAttribute('lang'),lang);
+              const content = page.locator('.article-body');
+              assert((await content.textContent()).includes(article[lang]), path + ' change not found');
+              const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
+              assert.equal(new URL(canonical,origin).pathname,path);
+              const imgs = await page.locator('.article-hero-image, .article-body img').evaluateAll(async elements => {
+                for (const img of elements) img.loading = 'eager';
+                await Promise.all(elements.map(async img => {
+                  for (let attempt=0; attempt<3 && !img.naturalWidth; attempt++) {
+                    try { await img.decode(); } catch {}
+                    if (!img.naturalWidth) await new Promise(resolve => setTimeout(resolve,200));
+                  }
+                }));
+                return elements.map(img=>({src:img.currentSrc,width:img.naturalWidth}));
+              });
+              assert(imgs.length>2, path + ' images missing');
+              assert.deepEqual(imgs.filter(img=>!img.width),[]);
+              const toc = page.locator('.article-mobile-toc summary');
+              if (await toc.isVisible()) await toc.click();
+              const link = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+              const hash = await link.getAttribute('href');
+              await link.click();
+              assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(hash));
+              assert(await page.evaluate(value=>document.getElementById(decodeURIComponent(value.slice(1)))!==null,hash));
+              const zoom = content.locator('a.article-inline-image-zoom').filter({visible:true}).first();
+              await zoom.click();
+              const dialog = page.locator('#jc-article-image-dialog[open]');
+              const image = dialog.locator('img');
+              const first = await image.evaluate(async img => {await img.decode(); return img.src;});
+              let nextImage = false;
+              const next = dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+              if (await next.isVisible() && await next.isEnabled()) {
+                await next.click();
+                assert.notEqual(await image.evaluate(async img=>{await img.decode();return img.src;}),first);
+                nextImage = true;
+              }
+              await dialog.locator('.jc-article-lightbox-close').click();
+              await dialog.waitFor({state:'hidden'});
+              assert(await page.evaluate(()=>document.documentElement.scrollWidth) <= width);
+              assert.deepEqual(errors,[]);
+              assert.deepEqual(mapRequests,[]);
+              results.push({path,lang,width,images:imgs.length,toc:true,zoom:true,nextImage,overflow:0,errors:0,earlyMaps:0});
+              console.log(JSON.stringify(results.at(-1)));
+              await page.close();
+            }
+          } finally {
+            await browser.close();
+          }
+          assert.equal(await manifest(),before,'The production deployment changed during testing.');
+          assert.equal(results.length,36);
+          console.log(JSON.stringify({deployment:before,cases:results}));
+          JS

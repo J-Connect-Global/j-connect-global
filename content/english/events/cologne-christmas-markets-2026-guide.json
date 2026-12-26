@@ -2,7 +2,7 @@
   "MediaPark公式案内": "MediaPark’s official information",
   "ケルンのクリスマスマーケット完全ガイド | J-Connect Germany": "Cologne Christmas markets: complete guide | J-Connect Germany",
   "ケルンのクリスマスマーケット2026を9会場比較。大聖堂前、天使の市場、旧市街、港の営業時間・地図・モデルコース・予算・子連れ情報と、2027年1月までの開催会場を紹介。": "Compare nine Cologne Christmas market venues in 2026, with opening hours, maps, itineraries, budgets, family tips and markets continuing into January 2027.",
-  "ケルンのクリスマスマーケット完全ガイド": "Cologne Christmas markets: complete guide",
+  "ケルンのクリスマスマーケット完全ガイド": "Cologne Christmas Markets: Complete Guide",
   "最終更新: 2026-12-04": "Updated: 4 December 2026",
   "日程: 2026-11-13〜2027-01-10": "Dates: 13 November 2026–10 January 2027",
   "目次（13項目）": "Contents (13 sections)",
@@ -17,7 +17,7 @@
   "混雑対策・防寒・子連れの実用情報": "Crowds, winter clothing and family tips",
   "よくある質問（FAQ）": "Frequently asked questions",
   "次に行きたい街・関連記事": "More cities and related guides",
-  "2026年のケルンでは11月13日〜12月23日を中心に、各所でクリスマスマーケットが開催されます。大聖堂前は11月16日開幕。初めてなら中央駅から大聖堂前、旧市街、天使の市場への徒歩ルートがおすすめです。クリスマス後も港は2027年1月3日、ホイマルクトは1月10日まで楽しめます（12月24・25日は休業）。": "Cologne’s Christmas markets mainly run from 13 November to 23 December 2026. The cathedral market opens on 16 November. For a first visit, walk from the main station to the cathedral, Old Town and Angels’ Market. The harbour market continues until 3 January 2027 and Heumarkt until 10 January, both closed 24 and 25 December.",
+  "2026年は11月13日から各地で開幕。大聖堂前の市は11月16日〜12月23日で終了しました。": "The first markets opened on 13 November 2026. The cathedral market ran from 16 November to 23 December.",
   "2026年12月4日：主催者・観光局の公式案内を確認。": "Organiser and tourist board information checked on 4 December 2026.",
   "当日の臨時休業や特別プログラムも公式サイトでご確認ください。": "Check official sites for last-minute closures and special programmes.",
   "開催期間": "Dates",
@@ -536,7 +536,6 @@
   "／ 作者：Martin van Baal ／ 利用条件：": " / Author: Martin van Baal / Licence: ",
   "／ 作者：Chabe01 ／ 利用条件：": " / Author: Chabe01 / Licence: ",
   "地図の位置データ": "Map location data",
-  "ケルンのクリスマスマーケット完全ガイド": "Cologne Christmas Markets: Complete Guide",
   "ケルンのクリスマスマーケット2026": "Cologne Christmas Markets 2026",
   "The Lovers Passportによる現地映像（2026年11月29日公開）。旧市街のスケートリンク、大聖堂前、港の観覧車などを紹介しています。": "On-location footage by The Lovers Passport, published 29 November 2026. See the Old Town ice rink, cathedral market and harbour Ferris wheel.",
   "ケルンのクリスマスマーケット9会場のGoogle マップ": "Google map of all nine Cologne Christmas markets",
@@ -550,7 +549,7 @@
   "⑨ 追加会場：HEAVENUE": "⑨ Additional venue: HEAVENUE",
   "⑨ HEAVENUE（Friesenplatz）": "⑨ HEAVENUE (Friesenplatz)",
   "⑨ HEAVENUE": "⑨ HEAVENUE",
-  "大聖堂前は12月23日まで。港マーケットとホイマルクトは12月24・25日に休業し、26日に再開します。": "The cathedral market runs until 23 December. The harbour market and Heumarkt close on 24 and 25 December and reopen on 26 December.",
+  "港は2027年1月3日、ホイマルクトは1月10日まで。両会場とも12月24・25日は休業し、26日に再開します。": "The harbour market runs through 3 January 2027 and Heumarkt through 10 January. Both close on 24 and 25 December and reopen on 26 December.",
   "主な会場はライン川の西岸に集中しています。中央駅から南に旧市街と港、西にノイマルクトとルドルフ広場があります。地図の番号は本文と共通で、Google マップには⑨ HEAVENUEを含む9会場を掲載しています。": "Most venues are on the west bank of the Rhine. The Old Town and harbour are south of the main station, and Neumarkt and Rudolfplatz are to the west. Map numbers match the guide. Google Maps shows all nine venues, including ⑨ HEAVENUE.",
   "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。正確な経路は各会場の見出しにある地図アイコンから確認できます。": "AI-generated illustrated map with approximate scale and locations. Use the map icon beside each venue heading for directions.",
   "🧒 子連れ": "🧒 Families",
@@ -759,5 +758,6 @@
   "キャンディーケーンの飾りが並ぶニコラウス村のステージ": "The Nikolausdorf stage decorated with candy canes",
   "ニコラウス村の屋台に並ぶ焼き栗": "Roasted chestnuts at a Nikolausdorf stall",
   "青い光に照らされたシュタットガルテンの屋外ステージ": "The outdoor stage at Stadtgarten under blue lights",
-  "電飾のツリーのそばに掛かるシュタットガルテンの看板": "The Stadtgarten sign beside a decorated tree"
+  "電飾のツリーのそばに掛かるシュタットガルテンの看板": "The Stadtgarten sign beside a decorated tree",
+  "年末にケルン中央駅から向かうなら、地図でHeumarktを選びましょう。隣のAlter Marktと会期が異なります。": "If you arrive at Cologne Central Station after Christmas, select Heumarkt on the map. Its dates differ from those of nearby Alter Markt."
 }

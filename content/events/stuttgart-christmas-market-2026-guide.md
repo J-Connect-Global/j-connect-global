@@ -44,14 +44,14 @@ related_articles: ["christmas-market-phrases", "christmas-market-food-guide", "g
 city: "シュトゥットガルト"
 location: "マルクト広場、シラー広場、シュロス広場、カール広場"
 event_date: "2026-11-25〜2026-12-23"
-next_review: "2026-12-12"
+next_review: "2026-12-30"
 tags: ["クリスマスマーケット", "シュトゥットガルト", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
 updated_at: "2026-12-06"
-last_verified: "2026-12-06"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/stuttgart-christmas-market-2026-guide/"
 official_url: "https://www.stuttgarter-weihnachtsmarkt.de/"
 image: "/assets/img/events/stuttgart-rooftops-real-20261206.webp"
@@ -61,6 +61,8 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 ---
 
 # シュトゥットガルトのクリスマスマーケット完全ガイド
+
+4つの広場の市は12月23日に終了しました。年末に大観覧車を目当てに訪れるときは、屋台の時刻表とは別に乗車時間を確認します。12月31日は17時まで、元日は14時からなので、同じ時刻の待ち合わせでも乗れる時間が変わります。
 
 シュトゥットガルトのクリスマスマーケットは、精巧な屋根飾りと、宮殿・教会に囲まれた4つの広場を楽しめる冬の市です。2026年は11月25日（水）〜12月23日（水）に開催され、散策は無料。初めてなら①マルクト広場と②シラー広場、子ども連れなら③シュロス広場、古い道具やアクセサリーを探すなら④カール広場を軸にすると、好みに合った半日を組み立てられます。
 

@@ -1,0 +1,27 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="jc-csrf" content="__CSRF__"><title>J-Connect | 広告管理</title><link rel="stylesheet" href="/admin.css"><script defer src="/admin.js"></script></head><body>
+<header><div class="brand">J-Connect <span>広告運用</span></div><p>非公開 · ローカル管理</p></header>
+<main><div class="toolbar"><h1>広告契約・掲載管理</h1><button id="backup">非公開バックアップ</button><button id="public-export">配信用候補を出力</button></div><p id="status" role="status">読み込み中…</p>
+<div class="stats"><div>契約・相談<strong id="count">—</strong></div><div>請求済・未入金<strong id="outstanding">—</strong></div><div>更新期限30日以内<strong id="renewals">—</strong></div></div>
+<section><div class="toolbar"><h2>契約・請求の台帳</h2><button id="new">新規追加</button></div><div class="table-wrap"><table><thead><tr><th>取引先</th><th>種類</th><th>状態</th><th>掲載期間</th><th>金額</th><th>請求</th><th>更新期限</th><th>操作</th></tr></thead><tbody id="contracts"></tbody></table></div></section>
+<section id="editor" hidden><h2>契約を編集</h2><form id="form"><div class="fields">
+<label>キャンペーンID (英数字・ハイフン)<input name="id" required pattern="[a-z0-9][a-z0-9-]{0,79}"></label>
+<label>広告主・取引先<input name="advertiser" required maxlength="250"></label>
+<label>連絡先（非公開）<input name="contact" maxlength="250"></label>
+<label>種類<select name="kind"><option value="banner">バナー</option><option value="pr-article">PR記事</option></select></label>
+<label>契約状態<select name="status"><option value="inquiry">相談</option><option value="draft">見積</option><option value="agreed">合意</option><option value="active">掲載中</option><option value="paused">停止</option><option value="ended">終了</option></select></label>
+<label>金額 EUR<input name="amount" type="number" step=".01" min="0" required></label>
+<label>開始日<input name="start" type="date" required></label><label>終了日（含む）<input name="end" type="date" required></label>
+<label>更新連絡日<input name="renewal" type="date"></label>
+<label>請求書番号<input name="invoiceNumber" maxlength="80"></label>
+<label>請求状態<select name="invoiceStatus"><option value="not-issued">未発行</option><option value="issued">発行済</option><option value="paid">入金済</option><option value="overdue">期限超過</option><option value="cancelled">取消</option></select></label>
+<label>非公開メモ<textarea name="note" maxlength="2000"></textarea></label>
+</div><fieldset id="banner-settings"><legend>公開候補の配信設定（バナーのみ）</legend><p class="muted">ここでの保存は公開ではありません。配信用JSON出力、素材確認、運営者署名、CIを経て公開します。UTCの開始・終了日時は明示入力してください。</p><label><input type="checkbox" name="campaignEnabled">配信候補を設定する</label>
+<label><input type="checkbox" name="list">子育て一覧</label>
+<label>個別記事を選ぶ（複数選択可）<select id="slugs" name="articleSlugs" multiple size="7"></select></label>
+<div class="fields"><label>開始 UTC<input name="startsAt" placeholder="2027-01-01T00:00:00Z"></label><label>終了 UTC（排他的）<input name="endsAt" placeholder="2027-04-01T00:00:00Z"></label></div>
+<div class="fields creative"><fieldset><legend><label><input type="checkbox" name="ja">日本語</label></legend><label>PC画像パス<input name="jaDesktop" placeholder="/assets/img/advertising/...webp"></label><label>スマホ画像パス<input name="jaMobile"></label><label>代替テキスト<input name="jaAlt"></label><label>HTTPSリンク先<input name="jaUrl"></label></fieldset>
+<fieldset><legend><label><input type="checkbox" name="en">英語</label></legend><label>PC画像パス<input name="enDesktop"></label><label>スマホ画像パス<input name="enMobile"></label><label>代替テキスト<input name="enAlt"></label><label>HTTPSリンク先<input name="enUrl"></label></fieldset></div></fieldset>
+<div class="toolbar"><button type="submit">台帳に保存</button><button type="button" id="cancel">取消</button></div></form></section>
+<section><h2>契約更新・掲載終了</h2><ul id="alerts"></ul><p class="muted">掲載は署名済み配信設定の終了時刻で停止します。請求や更新の送信は自動実行しません。</p></section>
+<section><div class="toolbar"><h2>広告実績（同意済みGA4の集計値）</h2><label>集計CSVを読み込む<input type="file" id="metrics" accept=".csv,text/csv"></label></div><p class="muted">CSV列：campaign,placement,language,start,end,impressions,clicks。重複期間の集計を混ぜないでください。同意率に左右され、全PVを表しません。</p><div class="table-wrap"><table><thead><tr><th>キャンペーン</th><th>掲載位置</th><th>言語</th><th>表示</th><th>クリック</th><th>CTR</th></tr></thead><tbody id="reports"></tbody></table></div></section>
+</main></body></html>

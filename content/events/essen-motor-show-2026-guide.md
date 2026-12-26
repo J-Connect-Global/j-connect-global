@@ -6,6 +6,12 @@ category: "遊び・スポーツ・家族"
 title: "エッセン・モーターショー2026｜改造車、レースカー、旧車がそろうドイツの車好きの祭典"
 summary: "2026年のエッセン・モーターショーを、改造車・レースカー・旧車の展示とともに振り返ります。主催者が発表した2027年12月4〜12日の会期と、12月3日のプレビュー、入場券の確認先も紹介します。"
 official_sources:
+  - title: "エッセン・モーターショー主催者：2026年の会場構成と開場時間"
+    url: "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-das-grosse-festival-der-automobilen-leidenschaft-2302"
+  - title: "エッセン見本市：公共交通でのアクセス"
+    url: "https://www.messe-essen.de/besuchen/anreise"
+  - title: "エッセン・モーターショー主催者：2025年の開催報告"
+    url: "https://www.essen-motorshow.de/press/press-texts/detail-ems/over-200000-visitors-celebrate-the-entire-world-of-automobiles-2193"
   - title: "エッセン・モーターショー主催者：2026年の開催報告と2027年の日程"
     url: "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-zehn-tage-im-zeichen-der-autoliebe-2330"
   - title: "エッセン・モーターショー主催者：2026年の前売り料金の発表"
@@ -24,14 +30,14 @@ related_articles: ["germany-autobahn-speed-limit", "ruhr-coal-mining-history", "
 city: "エッセン"
 location: "エッセン見本市会場"
 event_date: "2026-11-27〜2026-12-06"
-next_review: "2026-11-26"
+next_review: "2027-09-01"
 tags: ["エッセン", "車", "モータースポーツ", "見本市", "2026年11月", "2026年12月"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
 updated_at: "2026-12-26"
-last_verified: "2026-10-30"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/essen-motor-show-2026-guide/"
 official_url: "https://www.essen-motorshow.de/"
 image: "/assets/img/events/essen-motor-show-2026-guide.webp"
@@ -50,13 +56,13 @@ image_credit: "J-Connect"
 
 会場には、エンジンや足回りの部品、ホイール、塗装やカスタマイズの技術を扱う店が並び、手を加えた車を持ち込む人や、部品を探しに来る人もいます。ドイツでは、走行に関わる多くの改造に、検査機関の確認と登録が必要です。厳しい決まりの中で、それぞれが自分の一台を仕上げていく。その積み重ねが、この見本市の熱気を支えています。
 
-2024年には56回目を迎えており、半世紀以上続く催しです。2025年は10日間で20万人を超える来場者を集めたと主催者は発表しています。
+半世紀以上続く催しで、2025年の10日間には20万人を超える来場者を集めたと主催者は発表しています。
 
 ![モーターショーのクラシックな車両のホイールと展示風景のイメージ](/assets/images/events/essen-motor-show-2026-guide-scene-20261202.webp "AI生成の編集イメージ。モーターショーのクラシックな車両のホイールと展示風景のイメージ。")
 
 ## レースとともに育った催し
 
-主催者は「この見本市とモータースポーツは、タイヤとホイールのような関係」と表現しています。会場では、さまざまなレースで走った車両が展示され、2026年は第8ホールにレースチームが集まる予定です。女性ドライバーだけで構成されたチームなど、多様な顔ぶれも紹介されています。
+主催者の2026年の案内では、第3・第8ホールがモータースポーツの主なエリアでした。サーキットレース、ラリー、往年のレース車などの展示が並ぶ構成で、関心のある分野に合わせて回り方を変えられました。
 
 ドイツの速度無制限区間で知られるアウトバーンや、国際的なサーキットの存在を考えると、この国で車と速さがどう結びついてきたかが見えてきます。その背景は[アウトバーンの速度制限のコラム](/germany/ja/events/columns/germany-autobahn-speed-limit/)で紹介しています。
 
@@ -99,7 +105,7 @@ image_credit: "J-Connect"
 
 上の料金・時間は2026年の記録です。2027年の券種、プレビューデー、入場条件は、次の欄の公式入場券ページで確認してください。
 
-見本市会場には、エッセン中央駅から地下鉄で乗り換えなしで行けます。週末は混み合うため、展示をじっくり見たいなら平日が向いています。
+エッセン中央駅から公共交通で向かうなら、エッセン見本市のアクセス案内で地下鉄U11を確認してください。入口によって最寄り駅が異なるので、訪れたいホールと利用する駅を一緒に確認すると歩きやすくなります。
 
 :::article-info
 **エッセン・モーターショー2026の開場時間**

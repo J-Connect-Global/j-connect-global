@@ -2429,6 +2429,14 @@
       {
         "title": "ドイツ・ユネスコ委員会：ラインラントの聖マルティンの伝統",
         "url": "https://www.unesco.de/staette/martinstradition-im-rheinland/"
+      },
+      {
+        "title": "LVRのラインラント方言辞典：Weckmann",
+        "url": "https://dat-portal.lvr.de/woerterbuch?page=275"
+      },
+      {
+        "title": "メヒャーニヒ市：コメルン野外博物館",
+        "url": "https://www.mechernich.de/tourismus-und-freizeit/erlebenswert/lvr-freilichtmuseum-kommern"
       }
     ],
     "related_articles": [
@@ -2453,7 +2461,7 @@
     "source_type": "manual",
     "published_at": "2026-09-18",
     "updated_at": "2026-12-26",
-    "last_verified": "2026-10-19",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/kommern-saint-martin-2026-guide/",
     "official_url": "https://www.lvr.de/kultur/aktuelles/veranstaltungen/",
     "image": "/assets/img/events/kommern-saint-martin-2026-guide-photo-20261202.webp",
@@ -2472,8 +2480,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-19",
-      "next_review_due": "2026-11-09"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-09-01"
     }
   },
   {
@@ -7231,6 +7239,18 @@
       {
         "title": "エッセン・モーターショー主催者：2026年の前売り料金の発表",
         "url": "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-das-festival-fuer-autofans-nimmt-fahrt-auf-2201"
+      },
+      {
+        "title": "エッセン・モーターショー主催者：2026年の会場構成と開場時間",
+        "url": "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-das-grosse-festival-der-automobilen-leidenschaft-2302"
+      },
+      {
+        "title": "エッセン見本市：公共交通でのアクセス",
+        "url": "https://www.messe-essen.de/besuchen/anreise"
+      },
+      {
+        "title": "エッセン・モーターショー主催者：2025年の開催報告",
+        "url": "https://www.essen-motorshow.de/press/press-texts/detail-ems/over-200000-visitors-celebrate-the-entire-world-of-automobiles-2193"
       }
     ],
     "related_articles": [
@@ -7256,7 +7276,7 @@
     "source_type": "manual",
     "published_at": "2026-10-30",
     "updated_at": "2026-12-26",
-    "last_verified": "2026-10-30",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/essen-motor-show-2026-guide/",
     "official_url": "https://www.essen-motorshow.de/",
     "image": "/assets/img/events/essen-motor-show-2026-guide.webp",
@@ -7275,8 +7295,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-30",
-      "next_review_due": "2026-11-26"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-09-01"
     },
     "home_badge_date": "2026-11-27",
     "home_badge_label": "プレビューデー"
@@ -9060,7 +9080,7 @@
     "status": "published",
     "published_at": "2026-11-21",
     "updated_at": "2026-12-26",
-    "last_verified": "2026-11-21",
+    "last_verified": "2026-12-26",
     "tags": [
       "デュッセルドルフ",
       "ごみ削減",
@@ -9118,8 +9138,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（2026-11-21、デュッセルドルフ市・AWISTA・キャンペーン公式案内を照合）",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-11-24"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image": "/assets/images/events/duesseldorf-waste-reduction-week-2026-hero.webp",
     "image_url": "/assets/images/events/duesseldorf-waste-reduction-week-2026-hero.webp",

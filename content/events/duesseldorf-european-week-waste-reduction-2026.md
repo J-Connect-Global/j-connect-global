@@ -9,8 +9,8 @@ location: "Südpark、zentrum plus、AWO Adventsmarkt、KAP1、Bilk地区図書�
 event_date: "2026-11-19〜2026-11-30"
 published_at: "2026-11-21"
 updated_at: "2026-12-26"
-last_verified: "2026-11-21"
-next_review: "2026-11-24"
+last_verified: "2026-12-26"
+next_review: "2027-06-26"
 summary: "デュッセルドルフの欧州ごみ削減週間2026の開催案内を記録し、KAP1のRepair Café、図書館展示、体験ブースを紹介。現在参加できる修理カフェは主催者の日程から探せます。"
 tags: ["デュッセルドルフ", "ごみ削減", "欧州ごみ削減週間", "Repair Café", "リユース", "2026年11月"]
 status: "published"
@@ -41,8 +41,8 @@ official_sources:
 review:
   status: "reviewed"
   reviewed_by: "J-Connect編集部（2026-11-21、デュッセルドルフ市・AWISTA・キャンペーン公式案内を照合）"
-  last_reviewed_at: "2026-11-21"
-  next_review_due: "2026-11-24"
+  last_reviewed_at: "2026-12-26"
+  next_review_due: "2027-06-26"
 disclaimer_type: "event"
 ---
 

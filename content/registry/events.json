@@ -1396,14 +1396,14 @@
     "content_type": "news",
     "source_type": "manual",
     "area": "ドイツ / EU",
-    "summary": "EUの包装・包装廃棄物規則が2026年8月12日から一般適用。すべてが同日に変わるわけではない点を押さえ、表示、過剰包装、再使用、詰め替え、オンライン注文への影響を消費者向けに解説します。",
+    "summary": "EUの包装規則を、宅配箱・分別・持ち帰り容器から解説。ドイツの現行ルールと、持参容器・店の再使用容器に関するEUの2027・2028年の期限を整理します。",
     "url": "/germany/ja/events/news/eu-packaging-regulation-august-2026/",
     "markdown_path": "/content/events/news/eu-packaging-regulation-august-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "EU包装規則",
       "包装廃棄物",
@@ -1434,6 +1434,14 @@
       {
         "title": "欧州委員会：PPWR適用に関する2026年ガイダンス",
         "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A52026XC03084"
+      },
+      {
+        "title": "ドイツ包装実施法60条｜持ち帰り用の再使用容器",
+        "url": "https://www.gesetze-im-internet.de/verpackdg/__60.html"
+      },
+      {
+        "title": "ドイツ包装実施法61条｜小規模店などの条件",
+        "url": "https://www.gesetze-im-internet.de/verpackdg/__61.html"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1445,8 +1453,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-11-15"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-02-05"
     }
   },
   {

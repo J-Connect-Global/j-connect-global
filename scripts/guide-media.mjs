@@ -26,7 +26,9 @@ export function guideMedia(html, url) {
   const hasVenueStyles = guide.map || guide.atlas || guide.destinationLinks;
   if (hasVenueStyles) html = html.replaceAll('class="article-heading-with-map"', 'class="venue-heading article-heading-with-map"');
   const styles = ['cologne-venue-gallery', ...(hasVenueStyles ? ['cologne-market-visit', 'christmas-guide-venues'] : []), 'guide-media'];
-  const links = styles.map(name => `  <link rel="stylesheet" href="/assets/css/${name}.css">`).join('\n');
+  const links = styles
+    .filter(name => !html.includes('href="/assets/css/' + name + '.css?') && !html.includes('href="/assets/css/' + name + '.css"'))
+    .map(name => `  <link rel="stylesheet" href="/assets/css/${name}.css">`).join('\n');
   // Use the same apostrophe entity as the photo credit catalogue for author names.
   return html.replaceAll('&#039;', '&#39;').replace('</head>', `${links}
   <script defer src="/assets/js/guide-media.js" data-guide-media="${guide.googleMap === false ? '' : guide.atlas ? 'travel-atlas' : guide.map || ''}"${myMapsAttribute}></script>

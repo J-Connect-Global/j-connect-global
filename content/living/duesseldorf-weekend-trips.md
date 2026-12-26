@@ -67,7 +67,7 @@ official_sources:
 
 ### エッセン｜ツォルフェアアイン炭鉱
 
-赤い巻上塔を目印に第12立坑へ。旧選炭場のビジターセンターで地図を入手し、外観を歩くかRuhr Museumで炭鉱と地域の暮らしをたどる。
+赤い巻上塔を目印に第12立坑へ。晴れた日は旧選炭場の案内所で地図を取り、屋外を散策。雨の日は同じ建物のRuhr Museum常設展に1時間半〜2時間を見ておく。
 
 :::market-venue-gallery
 ![エッセンのツォルフェアイン炭鉱第12立坑の入口](/assets/images/events/c023-zollverein-xii-2013.webp "エッセンのツォルフェアイン炭鉱第12立坑の入口（2013年撮影）")
@@ -79,10 +79,10 @@ official_sources:
 ![ビジターセンターへの赤いエスカレーター（2026年撮影）](/assets/images/living/weekend-travel-01-08.webp "ビジターセンターへの赤いエスカレーター（2026年撮影）")
 :::
 
-- **ドイツ・片道**　車 35分〜1時間。鉄道・バス 1〜1時間30分。Essen方面からトラムでZollvereinへ。
-- **おすすめの季節・子連れ**　12月24・25・31日はRuhr Museumも案内所も休館。雨なら別日に。屋外だけなら第12立坑一帯で折り返す。
-- **現地予算と予約**　大人1人1日€15〜45。屋外敷地は無料。産業施設内部のガイドは公式サイトのFührungenで言語・年齢・集合場所を選ぶ。
-- **現地の目印**　Zeche Zollverein・Ehrenhof入口、Gelsenkirchener Straße、Essen。[施設・観光局の公式案内](https://www.zollverein.de/news/oeffnungszeiten-waehrend-der-feiertage-auf-dem-unesco-welterbe-zollverein/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Zeche%20Zollverein%E3%83%BBEhrenhof%E5%85%A5%E5%8F%A3%E3%80%81Gelsenkirchener%20Stra%C3%9Fe%E3%80%81Essen%20%E3%83%89%E3%82%A4%E3%83%84)
+- **ドイツ・片道**　車 35分〜1時間。公共交通 1〜1時間30分。エッセン方面からトラム107番でZollverein、旧選炭場に近い停留所ならバス183番でKohlenwäsche。
+- **おすすめの季節・子連れ**　Ruhr Museumと案内所は通常10〜18時、12月24・25・31日は休館。閉館日は第12立坑付近の屋外を中心に。
+- **現地予算と予約**　大人1人1日€15〜45。屋外は無料。常設展・屋上の券は大人€10、18歳未満は無料。産業施設内部のガイドは言語・年齢・集合場所を確認。
+- **現地の目印**　Zeche Zollverein・Ehrenhof入口、Gelsenkirchener Straße、Essen。[施設・観光局の公式案内](https://www.zollverein.de/news/oeffnungszeiten-waehrend-der-feiertage-auf-dem-unesco-welterbe-zollverein/) ／ [ルール博物館の開館・料金](https://ruhrmuseum.de/besuch/informationen) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Zeche%20Zollverein%E3%83%BBEhrenhof%E5%85%A5%E5%8F%A3%E3%80%81Gelsenkirchener%20Stra%C3%9Fe%E3%80%81Essen%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### ゾーリンゲン｜ブルク城
 
@@ -165,7 +165,7 @@ official_sources:
 
 ### ケーニヒスヴィンター｜ドラッヘンフェルス
 
-登山鉄道で山頂側に上り、蛇行するライン川を眺める。中間駅でドラッヘンブルク城に立ち寄るなら下りの最終列車を先に決める。
+山頂の展望台を先に。登山鉄道は通常、山麓を毎時00分・30分、山頂を15分・45分に出る。冬に中間駅で城へ寄るなら、城の開館と下りの最終便を先に照合。
 
 :::market-venue-gallery
 ![展望広場から見下ろすライン川と左手のバート・ホンネフ](/assets/images/living/nrw-winter-drachenfels-01.webp "展望広場から見下ろすライン川と左手のバート・ホンネフ。眺望の参考（2022年5月）")
@@ -179,9 +179,9 @@ official_sources:
 :::
 
 - **ドイツ・片道**　車 50分〜1時間25分。鉄道・バス 1時間20分〜2時間。Bonn Hbfから市電66番などでKönigswinterへ、山麓駅まで別途徒歩。
-- **おすすめの季節・子連れ**　登山鉄道は12月21〜31日運休。2027年1月1日と1〜2月の土日は11〜18時。運休日は旧市街とライン川岸へ。ベビーカーの積載条件を確認。
-- **現地予算と予約**　大人1人1日€30〜55。2026年通常運賃は登山鉄道往復が大人€14、4〜13歳€7。公式Ticketsまたは山麓駅。城の入場を含む券は別商品。
-- **現地の目印**　Drachenfelsbahn山麓駅、Drachenfelsstraße 53、Königswinter。[施設・観光局の公式案内](https://www.drachenfelsbahn.de/preise) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Drachenfelsbahn%E5%B1%B1%E9%BA%93%E9%A7%85%E3%80%81Drachenfelsstra%C3%9Fe%2053%E3%80%81K%C3%B6nigswinter%20%E3%83%89%E3%82%A4%E3%83%84)
+- **おすすめの季節・子連れ**　登山鉄道は2026年12月21〜31日運休。元日と2027年1〜2月の土日は11〜18時、通常の平日は12〜17時。運休日は旧市街とライン川岸へ。ベビーカーはサイズ・重量条件を確認。
+- **現地予算と予約**　大人1人1日€30〜55。公表の往復運賃は大人€14、4〜13歳€7。大人2人・同年齢の子ども2人の家族往復券は€35で窓口販売。2027年の城とのセット券は訪問日で確認。
+- **現地の目印**　Drachenfelsbahn山麓駅、Drachenfelsstraße 53、Königswinter。[施設・観光局の公式案内](https://www.drachenfelsbahn.de/preise) ／ [登山鉄道の時刻表](https://www.drachenfelsbahn.de/fahrplan) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Drachenfelsbahn%E5%B1%B1%E9%BA%93%E9%A7%85%E3%80%81Drachenfelsstra%C3%9Fe%2053%E3%80%81K%C3%B6nigswinter%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### ミュンスター｜アー湖と自然史博物館
 
@@ -222,7 +222,7 @@ official_sources:
 
 ### フェンロー（Venlo）
 
-駅の向かいのリンブルフ博物館で州の歴史に触れ、昼食後にMarktの市庁舎からマース河岸まで歩く。帰りの買い物は駅へ戻る途中にまとめる。
+駅前のリンブルフ博物館から市庁舎を経てマース河岸へ。12月31日は16時閉館、2027年1月1日は休館。元日は旧市街と河岸を歩く。
 
 :::market-venue-gallery
 ![フェンローの歴史ある市庁舎](/assets/images/living/t022-venlo.webp "フェンローの歴史ある市庁舎（2019年撮影）")
@@ -238,11 +238,11 @@ official_sources:
 - **オランダ・片道**　車 40分～1時間。鉄道・バス 約1時間10分～1時間25分。RE13でVenloへ。
 - **おすすめの季節・子連れ**　通年。雨の日にも。昼寝や天候に合わせ、河岸の散歩だけを省ける。駅と博物館の間で長く歩かずに済む。
 - **現地予算と予約**　大人1人1日€30～50。公式の日時選択から購入。大人€17.50、4～17歳€8、0～3歳無料。
-- **現地の目印**　Limburgs Museum, Keulsepoort 5, Venlo。[施設・観光局の公式案内](https://www.limburgsmuseum.nl/en/tickets-and-admission/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Limburgs%20Museum%2C%20Keulsepoort%205%2C%20Venlo%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **現地の目印**　Limburgs Museum, Keulsepoort 5, Venlo。[施設・観光局の公式案内](https://www.limburgsmuseum.nl/en/tickets-and-admission/) ／ [年末年始の開館時間](https://www.limburgsmuseum.nl/openingstijden/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Limburgs%20Museum%2C%20Keulsepoort%205%2C%20Venlo%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### ナイメーヘン（Nijmegen）
 
-Valkhofparkの高台からワール川を眺め、護岸へ下りてDe Basteiへ。川の歴史を見た後、Waalkadeから行き交う貨物船を見ると展示が実景につながる。
+Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで貨物船を眺める。12月31日は15時閉館、元日は休館。遅く着いたら川岸散歩へ。
 
 :::market-venue-gallery
 ![ナイメーヘンのワール川に架かる橋](/assets/images/living/t022-nijmegen.webp "ナイメーヘンのワール川に架かる橋（2010年撮影）")
@@ -258,7 +258,7 @@ Valkhofparkの高台からワール川を眺め、護岸へ下りてDe Basteiへ
 - **オランダ・片道**　車 1時間10分～1時間35分。鉄道・バス 1時間45分～2時間30分。Arnhemで乗換。
 - **おすすめの季節・子連れ**　春～秋。雨なら川の博物館へ。高台と川岸に高低差あり。公式案内はVeerpoortの階段の代わりにカジノ横の屋外エレベーターを案内。
 - **現地予算と予約**　大人1人1日€25～50。公園と川沿いは自由散策。博物館の入口は川沿いの大通りから一本入ったLange Baan。公式のPlan your visitから入館案内へ。
-- **現地の目印**　Museum De Bastei, Lange Baan 4, Nijmegen。[施設・観光局の公式案内](https://www.debastei.nl/en/plan-your-visit/getting-here) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Museum%20De%20Bastei%2C%20Lange%20Baan%204%2C%20Nijmegen%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **現地の目印**　Museum De Bastei, Lange Baan 4, Nijmegen。[施設・観光局の公式案内](https://www.debastei.nl/en/plan-your-visit/getting-here) ／ [年末年始の開館時間](https://www.debastei.nl/nl/plan-je-bezoek/openingstijden) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Museum%20De%20Bastei%2C%20Lange%20Baan%204%2C%20Nijmegen%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### アーネム（Arnhem）
 

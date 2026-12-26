@@ -7,7 +7,7 @@ city: "欧州各地"
 location: "アルプス・湖岸・海岸・歴史都市・北欧・田園"
 event_date: "各大会の開催日は比較表を参照"
 published_at: "2026-11-29"
-updated_at: "2026-11-30"
+updated_at: "2026-12-24"
 last_verified: "2026-11-29"
 next_review: "2027-02-01"
 summary: "ユングフラウ、ツェルマットから地中海、白夜の北欧まで32大会を比較。2027年の日程、参加費、標高差、途中関門、デュッセルドルフからの行き方と家族の応援場所を、大会公式情報から選べます。"
@@ -392,6 +392,14 @@ Datasportの「LGT Alpin-Marathon Bendern-Malbun」が個人フル。2026年は�
 **家族の応援**　沿道を移動しづらい家族には、フルのルートが3度通るRudolfplatzが便利。ゴール直後は選手専用なので、再会は一般に開放されるNeumarktへ。前日10月2日には大聖堂横のRoncalliplatzで小学生のランも予定。
 
 [大会公式・申込・ゼッケン配送](https://generali-koeln-marathon.de/wettbewerbe/marathon/) ／ [距離別の応援ポイント](https://generali-koeln-marathon.de/strecken/) ／ [2027年の日程とキッズラン](https://generali-koeln-marathon.de/anmeldung-startet-am-25-november-um-1111-uhr/)
+
+### NRW発の日帰りは、ゼッケンの受取方法から決める
+
+**4月18日のデュッセルドルフ**　日曜の朝だけに出発するなら、前日までにアリーナでゼッケンを受け取れるかを先に確認。代理人でも、主催者のメールにあるQRコードで受け取れます。自分で土曜に取りに行くなら、11時からの子ども種目と同じ日に。通常受付は4月4日まで。追加受付の開始は、フルマラソンの要項では4月7日10:00、FAQでは4月5日と案内が異なります。通常受付を過ぎたら申込ページで空きを確認してください。追加受付には通常料金に€25が加わります。
+
+**10月3日のケルン**　金・土曜にEXPOへ寄れない場合は、8月31日までにドイツ国内の配送先を指定して€25でゼッケンを受け取る方法があります。日曜はKöln Messe/Deutzで降り、応援はRudolfplatz、再会はNeumarktと一か所ずつ決めておくと、家族が選手と一緒にスタートやゴールの混雑に入る必要がありません。
+
+[デュッセルドルフ主催者FAQ](https://www.uniper-duesseldorfmarathon.de/faq) ／ [ケルン主催者のマラソン要項](https://generali-koeln-marathon.de/wettbewerbe/marathon/)
 
 ### ローママラソン
 

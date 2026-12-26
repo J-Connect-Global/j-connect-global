@@ -22,6 +22,8 @@ permissions:
 jobs:
   validate-content:
     runs-on: ubuntu-latest
+    env:
+      AD_APPROVAL_PUBLIC_KEY: ${{ vars.AD_APPROVAL_PUBLIC_KEY }}
 
     steps:
       - name: Checkout repository

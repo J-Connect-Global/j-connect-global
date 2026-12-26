@@ -7,9 +7,9 @@ summary: "ブリュールの遊園地、ミュンスターの動物園、ハン�
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-12-15"
-last_verified: "2026-12-15"
-next_review: "2026-12-23"
+updated_at: "2026-12-23"
+last_verified: "2026-12-23"
+next_review: "2026-12-30"
 canonical_url: "/germany/ja/living/germany-new-year-family-trips/"
 tags: ["年末年始", "家族旅行", "冬休み", "元日"]
 image: "/assets/img/living/germany-new-year-family-trips.webp"
@@ -48,6 +48,14 @@ official_sources:
     url: "https://www.miniatur-wunderland.de/wunderland-entdecken/welten/hamburg"
   - title: "www.miniatur-wunderland.de｜クヌッフィンゲンの街と消防車"
     url: "https://www.miniatur-wunderland.de/wunderland-entdecken/welten/knuffingen"
+  - title: "www.phantasialand.de｜冬の子ども向け設備"
+    url: "https://www.phantasialand.de/de/themenpark/wintertraum/kindertraum/"
+  - title: "www.phantasialand.de｜チケットとベビーカーの規定"
+    url: "https://www.phantasialand.de/de/themenpark/informationen-und-anreise/"
+  - title: "www.allwetterzoo.de｜家族連れとバリアフリー"
+    url: "https://www.allwetterzoo.de/de/zoo-erleben/familienausflug-in-nrw/"
+  - title: "www.miniatur-wunderland.de｜子ども向けサービス"
+    url: "https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/service/"
 ---
 
 # ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、日帰り・宿泊の3プラン
@@ -66,6 +74,8 @@ official_sources:
 
 地図の番号はそれぞれ別の旅行先です。1泊なら、ブリュールでは遊んだ後に、ミュンスターでは遊ぶ前日に泊まると、短い営業時間を無理なく使えます。
 
+未就学児となら、移動や入園時間を柔軟に調整できるミュンスターが候補。身長制限のある乗り物を楽しめる子どもとなら、年末のブリュールで夕方のイルミネーションを。寒さや雨を避けて長く屋内で過ごしたい家族には、時間指定券を先に取ったハンブルクが向きます。
+
 NRW州の学校のクリスマス休暇は2026年12月23日（水）から2027年1月6日（水）まで。クリスマスに出かける場合、遊園地は24・25日休園、26日は11〜20時。動物園は24日が大晦日と同じ短縮営業、25・26日が元日と同じ通常の冬時間です。模型の博物館は3日とも開館します。表は通常入場の案内で、年越しの特別プログラムや食事は別に予約が必要な場合があります。
 
 [NRW州の学校休暇](https://bass.schule.nrw/191.htm) · [遊園地カレンダー](https://www.phantasialand.de/de/themenpark/oeffnungszeiten/) · [動物園の特別営業時間](https://www.allwetterzoo.de/de/besuch-planen/oeffnungszeiten-anfahrt/) · [ミニチュア・ワンダーランドの日別営業時間](https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/)
@@ -73,6 +83,8 @@ NRW州の学校のクリスマス休暇は2026年12月23日（水）から2027�
 ## 1. ブリュールとケルン｜遊園地の明かりをゆっくり見るなら30日 [Google マップ](https://www.google.com/maps/search/?api=1&query=50.8%2C6.87944444)
 
 :::photo-gallery
+![冬のイルミネーションに包まれた広場と青く照らされた氷上のエリア（2024年11月）](/assets/images/living/new-year-trips-bruehl-winter-ice.webp "冬のイルミネーションに包まれた広場と青く照らされた氷上のエリア（2024年11月）")
+![夕闇に浮かぶタロンの岩山とレール（2024年11月）](/assets/images/living/new-year-trips-bruehl-winter-taron.webp "夕闇に浮かぶタロンの岩山とレール（2024年11月）")
 ![冬の装飾がない時期のベルリン地区。回転ブランコの噴水（2019年）](/assets/images/living/new-year-trips-bruehl-01.webp "冬の装飾がない時期のベルリン地区。回転ブランコの噴水（2019年）")
 ![メキシコ地区の水路。急流を下るチアパスの水しぶきが道のそばまで上がる（2019年）](/assets/images/living/new-year-trips-bruehl-02.webp "メキシコ地区の水路。急流を下るチアパスの水しぶきが道のそばまで上がる（2019年）")
 ![塔の屋根が目印のファンタジー地区。広場から池の方へ下る道が見える（2019年）](/assets/images/living/new-year-trips-bruehl-03.webp "塔の屋根が目印のファンタジー地区。広場から池の方へ下る道が見える（2019年）")
@@ -83,9 +95,11 @@ NRW州の学校のクリスマス休暇は2026年12月23日（水）から2027�
 ![ミステリー地区の上空から見た岩山とレール。奥に高い塔が立つ（2019年）](/assets/images/living/new-year-trips-bruehl-08.webp "ミステリー地区の上空から見た岩山とレール。奥に高い塔が立つ（2019年）")
 :::
 
-大きな回転ブランコが噴水の上を飛ぶベルリン地区。最初の写真と冒頭の雪景色を見比べると、同じ乗り物を囲む広場の表情が冬にどう変わるかが分かります。子どもと一緒に昼間に目印を一つ決めて、夕方、明かりがともったらもう一度その場所に戻ってみましょう。
+2024年11月の冬の実景では、青い光に包まれた広場の雪化粧した木々と、夜のタロンの岩山が印象的です。3枚目の暖かい季節の回転ブランコの写真と冒頭の冬景色を見比べると、同じベルリン地区の広場でも季節で雰囲気が変わることが分かります。夕方の散歩を旅程に残し、閉園までの時間をすべて乗り物の列に使わないのがおすすめです。
 
 冬のイベント「Wintertraum」は2027年1月24日まで。12月27〜30日は11〜20時で、大晦日より日暮れの後に2時間長く遊べます。年明けは1月1日と12・13日が休園。日付指定の公式ショップで家族分の入園料を比べてから、列車や宿を決めましょう。
+
+チケットは日付指定で公式オンライン販売のみ。当日も16時まで在庫があれば購入できますが、通常は先に家族全員分を確保しましょう。ショー「Magic Symphony」は通常19時50分頃のため、18時閉園の大晦日に同じ時刻で見られるとは限りません。園内モニターで当日の時間を確認してください。
 
 ### シャトルの乗り場は駅前広場を抜けた先
 
@@ -98,6 +112,12 @@ NRW州の学校のクリスマス休暇は2026年12月23日（水）から2027�
 晴れていればベルリン地区でスケートを。冷たい雨なら、屋内で遊べる「Maus au Chocolat」を候補に、利用条件を先に確認します。90cm未満は乗れず、90〜120cmの子どもには大人の同伴が必要です。水の乗り物はチアパスが冬の営業対象ですが、River Quest、Wakobato、Wözl’s Wassertreter は冬季休止。雨脚が強ければ点灯まで待たずに、ケルンの宿で着替えて早めの夕食に切り替えてもよいでしょう。
 
 1泊するなら、30日にケルンの宿へ荷物を預けて入園し、31日は駅の近くで昼食をとって帰るのが気楽です。大晦日に遊ぶ場合は、夕食の予約時刻から列車とシャトルを逆算し、当日の帰りの便を往路の停留所で確認。閉園の18時まで並ぶと間に合わないなら、最後の乗り物の代わりに広場を一周して出口へ。元日はケルンの川沿いを短く歩く程度にしましょう。
+
+### 乳幼児と訪れる場合
+
+ベビーカーは取っ手などを含め長105・幅75・高125cm以内。荷物運搬専用のベビーカーやワゴンは持ち込めません。ゲストサービス横には授乳・休憩室があり、おむつ替えもできます。大人が交代で乗り物を楽しむ Baby Switch は乗り場で確認。子どもの身長を測ってもらえるサービスもあります。園で迷わないよう、施設の場所は入園直後に確認しましょう。
+
+[家族向けの設備・身長制限](https://www.phantasialand.de/de/themenpark/wintertraum/kindertraum/) · [チケット・ベビーカーの規定](https://www.phantasialand.de/de/themenpark/informationen-und-anreise/)
 
 [冬の乗り物とチケット](https://www.phantasialand.de/de/themenpark/wintertraum/) · [乗り場図・時刻表・駐車場](https://www.phantasialand.de/de/themenpark/informationen-und-anreise/anfahrt-und-shuttlebus/) · [Maus au Chocolat の利用条件](https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/maus-au-chocolat/) · [子連れで歩くケルン](/germany/ja/living/cologne-family-trip/)
 
@@ -139,6 +159,10 @@ Münster (Westf) Hbf から市バス14番で「Zoo/LWL-Naturkundemuseum」へ。
 
 大人2人と子ども1人の「Familientageskarte GROSS」に、子どもを1人追加すると13.50ユーロ。駐車料は24時間5ユーロです。どちらの人数でも窓口よりオンラインが9ユーロ安く、当日券売機で買っても窓口より5ユーロ安くなります。
 
+3歳未満は無料。大人2人と3歳未満の子だけなら、オンラインの大人券2枚は47.80ユーロです。大人1人と3〜14歳の子2人なら小家族券37.40ユーロ＋追加子ども券13.50ユーロ＝50.90ユーロ。園内はほぼ平坦で、ベビーカーで各飼育エリアに行けます。ワゴンの持ち込み・貸し出しも可能。車いすの利用者は受付で段差の少ない経路を確認してください。
+
+[家族での来園案内](https://www.allwetterzoo.de/de/zoo-erleben/familienausflug-in-nrw/) · [バリアフリー案内](https://www.allwetterzoo.de/de/besuch-planen/barrierefreiheit/)
+
 [営業時間とアクセス](https://www.allwetterzoo.de/de/besuch-planen/oeffnungszeiten-anfahrt/) · [メランティ熱帯館](https://www.allwetterzoo.de/de/zoo-entdecken/tierwelten/merantihalle/) · [家族券と駐車料](https://www.allwetterzoo.de/de/besuch-planen/tickets-preise/) · [市バスの年末年始ダイヤ](https://www.stadtwerke-muenster.de/hilfe/mobilitaet/unser-fahrplan-zum-jahreswechsel)
 
 ## 3. ハンブルク｜模型空港の離陸を間近で見る2泊3日 [Google マップ](https://www.google.com/maps/search/?api=1&query=53.54385%2C9.989303)
@@ -165,6 +189,12 @@ Münster (Westf) Hbf から市バス14番で「Zoo/LWL-Naturkundemuseum」へ。
 
 入館料は大人22ユーロ、15歳以下13ユーロ。親または祖父母と一緒の身長1m未満の子どもは無料です。ちょうど1mなら、ブリュールのシャトルは無料でも、ここでは子ども料金がかかります。大人2人と身長1mの子ども1人なら合計57ユーロです。
 
+小さな子と長時間見学する場合は、館内のおむつ替え室とビストロの休憩に合わせて模型の見学順を決めると便利です。公式案内ではおむつ・おしり拭きを無料で利用でき、ビストロ奥には離乳食用の電子レンジと授乳できる場所があります。
+
+[元日の予約ページ](https://www.miniatur-wunderland.de/tickets/booking/2027-01-01)
+
+[館内の子ども向けサービス](https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/service/)
+
 入口は倉庫街の Kehrwieder 2。地下鉄なら Baumwall 駅、バスなら6番の「Auf dem Sande/Speicherstadt」が目印です。24時間営業の Parkhaus Speicherstadt（Am Sandtorkai 6）は車高制限1.95m。屋根に荷物を載せた車はルーフボックスも含めた高さを確認しておきましょう。
 
 | 元日に入館する場合 | 晴れていれば | 冷たい雨や強風なら |
@@ -187,4 +217,4 @@ Münster (Westf) Hbf から市バス14番で「Zoo/LWL-Naturkundemuseum」へ。
 
 [NRW州の年末の買い物と交通](/germany/ja/living/nrw-christmas-opening-hours-2026/) · [ドイツの列車旅行](/germany/ja/living/germany-train-travel-guide/) · [デュッセルドルフとケルンでの年越し](/germany/ja/events/columns/germany-silvester-fireworks-rules/)
 
-施設、交通事業者、NRW州の公式案内を2026年12月15日に確認しました。時刻は現地時間です。入場枠の空き、列車と宿の料金、遊園地の入園料は予約時にご確認ください。写真は過去の撮影で、冬以外の季節のものも含みます。
+主要施設の営業・料金・家族向け設備、シャトルとミュンスター市バスの年末年始案内を2026年12月23日に再確認しました。時刻は現地時間です。入場枠の空き、列車と宿の料金、遊園地の入園料は予約時にご確認ください。写真は過去の撮影で、冬以外の季節のものも含みます。

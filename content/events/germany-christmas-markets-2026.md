@@ -9,14 +9,14 @@ related_articles: ["europe-christmas-markets-2026", "christmas-market-food-guide
 city: "ドイツ各地"
 location: "主要16会場"
 event_date: "2026-11-16〜2027-01-10"
-next_review: "2026-12-18"
+next_review: "2026-12-30"
 tags: ["クリスマスマーケット", "ドイツ旅行", "2026年12月", "NRW"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
 updated_at: "2026-12-14"
-last_verified: "2026-12-14"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/germany-christmas-markets-2026/"
 image: "/assets/img/events/germany-christmas-markets-heidelberg-press.webp"
 image_alt: "青い夕空の下、ハイデルベルク旧市街の広場に灯りのともった屋台が並ぶ"
@@ -99,6 +99,8 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 
 # ドイツのクリスマスマーケット2026｜主要16会場の地図・日程・楽しみ方
 
+12月26日以降に屋台を目当てに出かけるなら、都市名に加えて広場の名前も確認しましょう。デュッセルドルフの主要6会場は12月30日まで。ケルンでは大聖堂前の市は終了していますが、ホイマルクトは1月10日までです。年明けの予定には会場別の休業日も書き添えてください。
+
 デュッセルドルフからの日帰りなら、駅を降りてすぐ見どころがあるケルン、大聖堂と名物菓子のアーヘン、近場で短く回れるノイス。泊まりなら、木工のドレスデン、屋台料理のニュルンベルク、街並みのローテンブルクが候補です。12月26日以降は、都市名よりも開いている会場名から旅程を組みましょう。
 
 :::article-info
@@ -135,7 +137,8 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 
 デュッセルドルフはブルク広場の観覧車、シュトゥットガルトはシュロスプラッツの観覧車。ニュルンベルクなら子ども市の回転木馬、ハンブルクなら市庁舎前の空飛ぶサンタ、ケルンなら大聖堂前のステージがおすすめです。子ども連れでは、メインの体験を一つに絞り、その前後に食事や休憩を組むと回りやすくなります。
 
-:::article-cards nrw-ice-rinks-winter-2026-27 nrw-christmas-market-day-trips-2026
+- [NRWで子どもと行けるスケート場を探す](/germany/ja/events/nrw-ice-rinks-winter-2026-27/)
+- [子どもと回りやすい日帰りマーケットを比較する](/germany/ja/events/nrw-christmas-market-day-trips-2026/)
 
 ### 屋台グルメ・甘いもの・グリューワイン
 
@@ -147,7 +150,9 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 
 その街らしい一品なら、アーヘンのプリンテン、ニュルンベルクの小さな焼きソーセージ、フランクフルトのアーモンド菓子ベートマンヒェン、ドレスデンのシュトレン。グリューワインは、屋台で使うワインやスパイス、カップの絵柄も違います。ノンアルコールの温かい飲み物なら「Kinderpunsch」が目印です。
 
-:::article-cards christmas-market-food-guide gluehwein-christmas-market-guide german-stollen-guide
+- [屋台で食べたい料理や菓子を写真から選ぶ](/germany/ja/events/columns/christmas-market-food-guide/)
+- [グリューワインの種類とボトル表示を読む](/germany/ja/events/columns/gluehwein-christmas-market-guide/)
+- [シュトレンの種類と買い方を比べる](/germany/ja/events/columns/german-stollen-guide/)
 
 ### オーナメント・手仕事・市の歴史
 
@@ -157,19 +162,22 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 
 ドレスデン市の資料によると、シュトリーツェルマルクトの始まりは1434年に開かれた1日限りの肉の市。名前の「Striezel」には、シュトレンを指した古い呼び名が残ります。ニュルンベルクの市が文献に登場するのは1628年。ハンブルクでは1839年、ヴィヒェルンが車輪にろうそくを並べ、子どもたちとクリスマスまでの日を数えました。今よく見る4本のアドベントクランツの原型です。
 
-:::article-cards german-christmas-pyramid-erzgebirge advent-wreath-calendar-origin christmas-tree-origin-germany
+- [木製のクリスマスピラミッドが回る仕組みを知る](/germany/ja/events/columns/german-christmas-pyramid-erzgebirge/)
+- [アドベントのリースとカレンダーの違いを知る](/germany/ja/events/columns/advent-wreath-calendar-origin/)
+- [ドイツのクリスマスツリーの由来をたどる](/germany/ja/events/columns/christmas-tree-origin-germany/)
 
 ### 写真・混雑・予算
 
 夕暮れに撮るなら明るいうちに会場を一周し、大聖堂や市庁舎が見える位置を探します。ベビーカーで回る日は比較的歩きやすい時間に入り、トイレと暖まれる場所を先に確認。食事と飲み物に加え、乗り物、貸靴、カップの預かり金（Pfand）を見込んでおくと支払いが読みやすくなります。カップは返却先を屋台で確認し、返すまで預かり金の札を取っておきましょう。
 
-:::article-cards christmas-market-phrases nrw-christmas-opening-hours-2026
+- [屋台の注文とカップ返却をドイツ語で練習する](/germany/ja/learn-german/christmas-market-phrases/)
+- [NRWの年末の買い物・薬局・交通を確認する](/germany/ja/living/nrw-christmas-opening-hours-2026/)
 
 ## 12月24日以降・年末年始
 
 12月24日午後に着くなら、ドレスデン・ニュルンベルク・ミュンヘンの代表会場は14時で終了。26日以降はデュッセルドルフの旧市街（12/30まで）、ベルリンのジャンダルメンマルクト（12/31まで）、ケルンのホイマルクト（1/10まで）や港（1/3まで）が候補です。ケルンのホイマルクトと港は12/24・25休業。ノイスはミュンスター広場の市が12/23まで、アム・コンヴェントの別会場は1/6までです。
 
-:::article-cards christmas-eve-in-germany
+- [クリスマスイブの礼拝・贈り物・招待への準備を知る](/germany/ja/events/columns/christmas-eve-in-germany/)
 
 ## よくある質問
 
@@ -188,4 +196,4 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 
 ストラスブールの木組みの街、ファルケンブルフの洞窟、ブルージュのスケートリンクなど、ドイツから足を延ばせる行き先を別記事で地図と日程から比較できます。
 
-:::article-cards europe-christmas-markets-2026
+- [ドイツから行けるヨーロッパのマーケットを地図と日程で比較する](/germany/ja/events/europe-christmas-markets-2026/)

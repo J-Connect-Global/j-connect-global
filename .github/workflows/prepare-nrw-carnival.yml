@@ -36,6 +36,8 @@ jobs:
         run: |
           npx playwright install chromium
           node tools/check-carnival.mjs
+      - name: Check existing featured cards and consent-only category analytics
+        run: npx playwright test --workers=2 --grep "Consented living card CTR|the Dresden feature|mobile Home has no overflow|article analytics stays off"
       - name: Validate new pages
         if: always()
         run: |

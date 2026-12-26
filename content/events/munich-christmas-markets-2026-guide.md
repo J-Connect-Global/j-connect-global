@@ -42,14 +42,14 @@ related_articles: ["munich-weekend-trip", "christmas-market-phrases", "nuremberg
 city: "ミュンヘン"
 location: "マリエン広場、Petersplatz、レジデンツほか市内7会場"
 event_date: "2026-11-20〜2026-12-24"
-next_review: "2026-12-12"
+next_review: "2027-09-01"
 tags: ["クリスマスマーケット", "ミュンヘン", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
 updated_at: "2026-12-06"
-last_verified: "2026-12-06"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/munich-christmas-markets-2026-guide/"
 official_url: "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz"
 image: "/assets/img/events/munich-christmas-market-hero-20261206.webp"
@@ -59,6 +59,8 @@ image_credit: "Tanja Wolff（CC BY-SA 4.0）"
 ---
 
 # ミュンヘンのクリスマスマーケット完全ガイド
+
+マリエン広場の市は12月24日で終了しました。年末にツリーの写真を撮りに行くときは、ツリーが広場に残っていても、屋台で買い物ができる期間は終わっていることにご注意ください。工芸品探しが目的なら次回の会期を確認しましょう。
 
 初めてなら、市庁舎のツリーを見上げる①マリエン広場と、降誕の人形を選ぶ②クリッペ市へ。宮殿の中庭や中世風の屋台まで歩くなら③④を加え、音楽と食事をゆっくり楽しむ⑤トールウッド、作家の作品を探す⑦シュヴァービングは地下鉄で訪ねる別コースにすると、無理なく回れます。
 

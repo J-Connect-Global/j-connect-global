@@ -73,5 +73,10 @@
   "大家から証明書が届かないときは？": "What if the confirmation has not arrived?",
   "「入居証明書を発行していただけますか」。発行を断られた場合や期限内に受け取れない場合は、第19条に従い速やかに登録当局へ知らせます。": "Could you issue the housing confirmation? If it is refused or cannot be obtained on time, notify the registration authority without delay under section 19.",
   "申請後に何を保存する？": "What should I save after applying?",
-  "送信時の受付画面と、市が処理した後の登録確認書を区別します。確認書をダウンロードし、住所と氏名を確認してください。": "The submission receipt and final registration confirmation are different. Download the latter after processing and check your name and address."
+  "送信時の受付画面と、市が処理した後の登録確認書を区別します。確認書をダウンロードし、住所と氏名を確認してください。": "The submission receipt and final registration confirmation are different. Download the latter after processing and check your name and address.",
+  "手元の書類は": "Compare the ",
+  "オンライン住民登録の公式窓口": "official online registration portal",
+  "と": " with the ",
+  "住民登録の持ち物一覧": "address registration checklist",
+  "を見比べ、オンラインで入力する情報と窓口に持参する原本に分けて準備しましょう。": ". Separate information to enter online from originals to bring to an appointment."
 }

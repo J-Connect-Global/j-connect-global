@@ -530,7 +530,7 @@ ${indent(ogMeta, 2)}
   <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/standard-article-header.css?v=20261208-wrap">${(bodyHtml.includes('article-editorial-photo-credit') || (item.content_type === 'news' && bodyHtml.includes('article-editorial-photo-gallery'))) ? '\n  <link rel="stylesheet" href="/assets/css/article-editorial-photos.css">' : ''}${bodyHtml.includes('article-info-block') || /<img[^>]+src="[^"]+\.svg"/.test(bodyHtml) ? '\n  <link rel="stylesheet" href="/assets/css/article-info.css">' : ''}${bodyHtml.includes('class="reader-guide ') ? '\n  <link rel="stylesheet" href="/assets/css/news-reader-guide.css">' : ''}
   ${bodyHtml.includes('article-food-grid') ? '<link rel="stylesheet" href="/assets/css/article-food-grid.css?v=20261214-photo-credits">\n  ' : ''}<link rel="stylesheet" href="/assets/css/cookie-consent.css">${compactHeader ? `\n  <link rel="stylesheet" href="/assets/css/${item.slug === COLOGNE_MARKET_GUIDE ? 'christmas-guide-venues.css' : `cologne-guide.css?v=${compactCssVersion}`}">` : ''}
-  <link rel="stylesheet" href="/assets/css/social-share.css">${carnivalGuide(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/carnival-guides.css">' : ''}${christmasVisit || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=${nationalChristmasAtlas ? '20261214-card-views' : christmasCities.has(item.slug) ? '20261214-city-parity' : '20261214-atlas-sources'}">` : ''}${christmasCities.has(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-city-guide.css">' : ''}${[COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-details.css?v=20261214-inline-audio">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
+  <link rel="stylesheet" href="/assets/css/social-share.css">${carnivalGuide(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/carnival-guides.css?v=20261226-route">' : ''}${christmasVisit || item.slug === CHRISTMAS_FOOD_GUIDE ? `\n  <link rel="stylesheet" href="/assets/css/cologne-market-visit.css?v=${nationalChristmasAtlas ? '20261214-card-views' : christmasCities.has(item.slug) ? '20261214-city-parity' : '20261214-atlas-sources'}">` : ''}${christmasCities.has(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/christmas-city-guide.css">' : ''}${[COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/cologne-market-details.css?v=20261214-inline-audio">' : ''}${interactiveLearn ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-article.css?v=20261203-roleplay">' : ''}${photoRoleplay ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-roleplay.css?v=20261203-practice-variants">' : ''}${learnToolLinks ? '\n  <link rel="stylesheet" href="/assets/css/learn-german-tool-links.css">' : ''}
   <link rel="stylesheet" href="/assets/css/illustrated-guide.css?v=20261208-sidebar-toc">${getChristmasAtlas(item.slug) || getTravelAtlas(item.slug) ? `\n  <link rel="stylesheet" href="/assets/css/christmas-atlas.css${nationalChristmasAtlas ? '?v=20261214-card-views' : ''}">` : ''}${getTravelAtlas(item.slug) ? '\n  <link rel="stylesheet" href="/assets/css/travel-atlas.css">' : ''}
   <link rel="stylesheet" href="/assets/css/article-layout-pilot.css?v=20261211-reader-layout">${christmasFilm ? '\n  <link rel="stylesheet" href="/assets/css/film-modal.css">' : ''}
 <script src="/assets/js/cookie-consent.js" defer></script>
@@ -783,7 +783,7 @@ function shouldRenderArticleHeroFigure(item) {
 
 function renderArticleExtraScripts(type, item) {
   if (carnivalGuide(item.slug)) {
-    return '<script src="/assets/js/cologne-market-visit.js?v=20261214-city-parity" defer></script>\n<script src="/assets/js/carnival-guides.js" defer></script>';
+    return '<script src="/assets/js/cologne-market-visit.js?v=20261214-city-parity" defer></script>\n<script src="/assets/js/carnival-guides.js?v=20261226-route" defer></script>';
   }
   if ([COLOGNE_MARKET_GUIDE, CHRISTMAS_FOOD_GUIDE].includes(item.slug)) {
     return '<script src="/assets/js/german-audio.js?v=20261203-roleplay" defer></script>\n<script src="/assets/js/cologne-market-visit.js?v=20261214-city-parity" defer></script>';
@@ -3596,17 +3596,18 @@ function updateHome(datasets) {
   }
 
   const seasonal = selection('events', config.seasonal);
-  const rhine = selection('living', config.rhine);
+  const weekend = selection('living', config.weekend);
   const travel = selection('living', config.travel);
   const bread = selection('living', config.bread);
   const event = selection('events', config.event);
-  const news = homeNewsItems(datasets.events, 3).map((item) => {
+  const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(new Date());
+  const news = selectFrontPageNews(datasets.events, config.newsWindows, today, 3).map((item) => {
     const entry = { item, src: getArticleImageSrc(item, 'events'), alt: getArticleImageAlt(item) };
-    const date = getPreferredHomeDateValue(item).slice(0, 10);
+    const date = listingDate(item);
     const credit = externalCredit(entry.src, item.image_credit || item.image_caption || '');
     return withPhotoCredit(`<a class="home-news-item" href="${escapeAttribute(item.url)}">
       <span class="home-news-media">${image(entry, '(max-width: 700px) 23vw, 128px')}</span>
-      <span><strong>${escapeHtml(item.title)}</strong><time datetime="${escapeAttribute(date)}">${escapeHtml(date.replaceAll('-', '.'))}</time></span>
+      <span><strong>${escapeHtml(item.title)}</strong><time datetime="${escapeAttribute(date)}">${escapeHtml(date.replaceAll('-', '.'))}${date !== item.published_at ? ' <span>更新</span>' : ''}</time></span>
     </a>`, credit, 'news');
   });
   const seasonalFilm = seasonal && isChristmasFilmArticle(seasonal.item);
@@ -3615,7 +3616,7 @@ function updateHome(datasets) {
     'home-seasonal': seasonalFilm ? `<div class="home-seasonal-film">${seasonalBanner}\n  ${renderChristmasFilmTrigger()}\n</div>` : seasonalBanner,
     'home-seasonal-film-dialog': seasonalFilm ? renderChristmasFilmDialog() : '',
     'home-news': news.join('\n'),
-    'home-featured': [bread, rhine, event].map(card).filter(Boolean).join('\n'),
+    'home-featured': [bread, weekend, event].map(card).filter(Boolean).join('\n'),
     'home-living': config.living.map((slot) => card(selection('living', slot))).filter(Boolean).join('\n'),
     'home-travel': photoLink(travel, false),
     'home-learn-german': config.language.map((slot) => card(selection('learn-german', slot))).filter(Boolean).join('\n')
@@ -3624,6 +3625,21 @@ function updateHome(datasets) {
     html = replaceMarkedContent(html, marker, content, 4, () => { throw new Error('Missing Home panel: ' + marker); });
   }
   writeText(homePath, html);
+}
+
+function selectFrontPageNews(items, windows, today, limit) {
+  // A correction to an old story must not reset its publication date.
+  const schedule = new Map(windows.map(slot => [slot.slug, slot]));
+  const eligible = items.filter(item => {
+    const date = String(item.published_at || '').slice(0, 10);
+    if (!item.published || item.content_type !== 'news' || !date || date > today) return false;
+    const slot = schedule.get(item.slug);
+    if (slot) return slot.from <= today && today <= slot.through;
+    return Date.parse(today) - Date.parse(date) <= 30 * 86400000;
+  });
+  const rank = item => schedule.get(item.slug)?.from || item.published_at.slice(0, 10);
+  const position = item => schedule.has(item.slug) ? windows.indexOf(schedule.get(item.slug)) : windows.length;
+  return eligible.sort((a, b) => rank(b).localeCompare(rank(a)) || position(a) - position(b)).slice(0, limit);
 }
 
 function homeNewsItems(items, limit) {

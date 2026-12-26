@@ -36,6 +36,7 @@ assert.throws(()=>validateConfig({...candidate,campaigns:[{...demo,id:42}]},slug
 assert.throws(()=>validateConfig({...candidate,campaigns:[{...demo,creatives:{ja:{...demo.creatives.ja,url:'https://127.0.0.1/'}}}]},slugs));
 await assert.rejects(requireAdvertisingApproval(candidate),/blocked/);
 assert.equal(mayMeasure({origin:'https://j-connect-global.com',consent:'accepted',adConsent:'accepted',gaLoaded:true,visible:true,ad:{type:'paid'}}),true);
+assert.equal(mayMeasure({origin:'https://j-connect-global.com',consent:'accepted',adConsent:'accepted',gaLoaded:true,visible:true,ownerOptOut:true,ad:{type:'paid'}}),false);
 assert.equal(mayMeasure({origin:'https://preview.example.com',consent:'accepted',adConsent:'accepted',gaLoaded:true,visible:true,ad:{type:'paid'}}),false);
 assert.equal(mayMeasure({origin:'https://j-connect-global.com',consent:'denied',adConsent:'accepted',gaLoaded:true,visible:true,ad:{type:'paid'}}),false);
 assert.equal(mayMeasure({origin:'https://j-connect-global.com',consent:'accepted',gaLoaded:true,visible:true,ad:{type:'paid'}}),false);

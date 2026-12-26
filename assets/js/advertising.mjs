@@ -10,7 +10,7 @@ const key = ad=>[ad.id, ad.slot, location.pathname].join('|');
 function allowed(ad) {
   try {
     return mayMeasure({origin:location.origin,consent:localStorage.getItem('jconnect_cookie_consent'),adConsent:localStorage.getItem('jconnect_ad_metrics_consent_v1'),
-      gaLoaded:window.JCONNECT_GA_LOADED,visible:document.visibilityState==='visible',ad}) && typeof window.gtag==='function';
+      gaLoaded:window.JCONNECT_GA_LOADED,ownerOptOut:localStorage.getItem('jconnect_analytics_optout')==='true',visible:document.visibilityState==='visible',ad}) && typeof window.gtag==='function';
   } catch { return false; }
 }
 function record(kind, ad) {

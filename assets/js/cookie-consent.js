@@ -1,12 +1,28 @@
-// ===============================
+
 // J-Connect Cookie Consent
-// ===============================
+
 
 (function () {
   const GA_MEASUREMENT_ID = "G-BSKBFKQY19";
   const STORAGE_KEY = "jconnect_cookie_consent"; // accepted / denied
   const LEGACY_STORAGE_KEY = "ng_cookie_consent";
   const AD_METRICS_KEY = "jconnect_ad_metrics_consent_v1";
+  const OWNER_OPTOUT_KEY = "jconnect_analytics_optout";
+
+  // Browser-local opt-out; preserve the existing consent.
+  const url = new URL(location.href);
+  const choice = url.searchParams.get("jc_analytics");
+  let analyticsOptOut = choice === "off";
+  try {
+    if (choice === "off") localStorage.setItem(OWNER_OPTOUT_KEY, "true");
+    if (choice === "on") localStorage.removeItem(OWNER_OPTOUT_KEY);
+    analyticsOptOut = localStorage.getItem(OWNER_OPTOUT_KEY) === "true";
+    if (choice === "off" || choice === "on") {
+      url.searchParams.delete("jc_analytics");
+      history.replaceState(history.state, "", url);
+    }
+  } catch (_) {}
+  if (analyticsOptOut) window["ga-disable-" + GA_MEASUREMENT_ID] = true;
   const IS_GERMANY_JA_PAGE = location.pathname === "/germany/ja" || location.pathname.indexOf("/germany/ja/") === 0;
 
   const isEditorialPage = () => /^\/germany\/(?:ja|en)\/(?:living|events)(?:\/|$)/.test(location.pathname)
@@ -23,10 +39,10 @@
     analytics_storage: "denied"
   });
 
-  // -------------------------------
   // GA4 Loader（同意後のみ実行）
-  // -------------------------------
+
   function loadGA() {
+    if (analyticsOptOut) return;
     if (!IS_GERMANY_JA_PAGE && !isEditorialPage()) return;
     if (/^\/germany\/(?:ja|en)\/my(?:\/|$)/.test(location.pathname)) return;
 
@@ -86,9 +102,8 @@
     return consent;
   }
 
-  // -------------------------------
   // UI生成
-  // -------------------------------
+
   function createBanner() {
     const focusReturnTarget = document.activeElement instanceof HTMLElement
       && document.activeElement !== document.body
@@ -182,9 +197,8 @@
     }
   }
 
-  // -------------------------------
   // 初期処理
-  // -------------------------------
+
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initCookieConsent);
   } else {

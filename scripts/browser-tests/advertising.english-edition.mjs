@@ -55,3 +55,43 @@ test('paid creative uses responsive assets, sponsored link and no preview analyt
   const events=await page.evaluate(()=>window.dataLayer?.filter(e=>e[0]==='event'&&String(e[1]).startsWith('jc_ad_'))||[]);
   expect(events).toHaveLength(0);
 });
+
+test('owner opt-out blocks paid ad metrics even with fresh consent and a loaded GA stub',async({page})=>{
+  const {readFile}=await import('node:fs/promises');
+  const origin='https://j-connect-global.com', now=Date.now();
+  const desktop='/assets/img/advertising/owner-test-desktop.png',mobile='/assets/img/advertising/owner-test-mobile.png';
+  const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jMRcAAAAASUVORK5CYII=','base64');
+  const config={schemaVersion:1,familySlugs:['nrw-family-day-trips'],config:{schemaVersion:1,house:{enabled:false,list:false,articleSlugs:[]},approval:null,campaigns:[{id:'owner-test',enabled:true,languages:['ja'],list:true,articleSlugs:['nrw-family-day-trips'],startsAt:new Date(now-300000).toISOString(),endsAt:new Date(now+300000).toISOString(),creatives:{ja:{desktop,mobile,alt:'広告テスト',url:'https://example.com/offer'}}}]}};
+  // Use only intercepted synthetic content at the production origin; never send real traffic or GA events.
+  await page.route(origin+'/**',async r=>{
+    const pathname=new URL(r.request().url()).pathname;
+    if(pathname==='/germany/ja/living/')return r.fulfill({contentType:'text/html',body:'<!doctype html><html lang="ja"><head><meta name="viewport" content="width=device-width,initial-scale=1"><script src="/assets/js/cookie-consent.js"></script><script type="module" src="/assets/js/advertising.mjs"></script></head><body><main data-living-hub><div data-living-hub><form></form></div></main></body></html>'});
+    if(pathname==='/assets/data/advertising.json')return r.fulfill({json:config});
+    if(pathname===desktop||pathname===mobile)return r.fulfill({contentType:'image/png',body:png});
+    if(['/assets/js/advertising.mjs','/assets/js/advertising-policy.mjs','/assets/js/cookie-consent.js','/assets/css/advertising.css'].includes(pathname))return r.fulfill({contentType:pathname.endsWith('.css')?'text/css':'text/javascript',body:await readFile('.'+pathname,'utf8')});
+    return r.abort();
+  });
+  async function activate(choice){
+    await page.goto(origin+'/germany/ja/living/'+category+'&jc_analytics='+choice);
+    const ad=page.locator('.jc-ad--paid');await expect(ad).toBeVisible();
+    expect(await page.evaluate(()=>localStorage.getItem('jconnect_analytics_optout'))).toBe(choice==='off'?'true':null);
+    if(choice==='off')expect(await page.evaluate(()=>window['ga-disable-G-BSKBFKQY19'])).toBe(true);
+    await page.evaluate(()=>{
+      localStorage.setItem('jconnect_cookie_consent','accepted');localStorage.setItem('jconnect_ad_metrics_consent_v1','accepted');
+      window.JCONNECT_GA_LOADED=true;window.__adTestEvents=[];
+      window.gtag=(...args)=>{if(args[0]==='event'&&String(args[1]).startsWith('jc_ad_'))window.__adTestEvents.push(args[1]);};
+    });
+    await ad.scrollIntoViewIfNeeded();
+    await expect.poll(()=>ad.locator('img').evaluate(i=>i.complete&&i.naturalWidth>0)).toBe(true);
+    await page.evaluate(()=>window.dispatchEvent(new Event('scroll')));
+    await ad.locator('a').evaluate(a=>a.addEventListener('click',e=>e.preventDefault()));
+    return ad;
+  }
+  let ad=await activate('off');
+  await page.waitForTimeout(1250);await ad.locator('a').click();
+  expect(await page.evaluate(()=>window.__adTestEvents)).toEqual([]);
+  ad=await activate('on');
+  await expect.poll(()=>page.evaluate(()=>window.__adTestEvents)).toEqual(['jc_ad_impression']);
+  await ad.locator('a').click();await ad.locator('a').click();
+  expect(await page.evaluate(()=>window.__adTestEvents)).toEqual(['jc_ad_impression','jc_ad_click']);
+});

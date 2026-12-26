@@ -78,6 +78,6 @@ export function resolveAd(config, route, now = Date.now()) {
   if (config.house.enabled && fits(config.house)) return {type:'house', id:'house', ...route};
   return null;
 }
-export function mayMeasure({origin, consent, adConsent, gaLoaded, visible, ad}) {
-  return origin === AD_ORIGIN && consent === 'accepted' && adConsent === 'accepted' && gaLoaded === true && visible === true && ad?.type === 'paid';
+export function mayMeasure({origin, consent, adConsent, gaLoaded, visible, ownerOptOut = false, ad}) {
+  return ownerOptOut === false && origin === AD_ORIGIN && consent === 'accepted' && adConsent === 'accepted' && gaLoaded === true && visible === true && ad?.type === 'paid';
 }

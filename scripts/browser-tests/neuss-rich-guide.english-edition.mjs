@@ -44,14 +44,19 @@ for (const edition of ['ja','en']) {
     for(const title of (edition==='ja'?['会場別ガイド','モデルコース','よくある質問','食べ物・飲み物']:['Venue-by-venue','itineraries','Frequently asked','Food and drink']))expect(text).toContain(title);
     if(edition==='en') {
       expect(text).toContain('weekends only');
-      expect(text).toContain('The final dates at ⑤ are 19–20 December.');
+      expect(text).toContain('From 26 December, only ② is still within its advertised season.');
+      expect(text).toContain('⑤ on 20 December.');
       expect(text).toContain('21–23 December');
       expect(text).not.toContain('Sunday 6 December is the final day');
     } else {
-      expect(text).toContain('⑤の最後の開催は12月19〜20日です。');
+      expect(text).toContain('12月26日以降、開催期間内なのは②だけです。');
+      expect(text).toContain('⑤は12月20日に終了しました。');
       expect(text).toContain('12月21〜23日');
       expect(text).not.toContain('12月6日（日）は④北部のニコラウス市の最終日です');
     }
+    const circus = main.locator('a[href="https://neusser-weihnachtscircus.de/"]');
+    await expect(circus).toHaveCount(1);
+    await expect(circus.locator('xpath=..')).toContainText('16:00');
     const zoom=main.locator('a.article-inline-image-zoom[href="/assets/images/events/neuss-muensterplatz-market-2007.webp"]');
     await expect(zoom).toHaveAttribute('aria-haspopup','dialog');
     await zoom.click();

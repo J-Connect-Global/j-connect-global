@@ -3039,7 +3039,7 @@
     "status": "published",
     "published_at": "2026-03-10",
     "updated_at": "2026-11-07",
-    "last_verified": "2026-11-07",
+    "last_verified": "2026-12-26",
     "tags": [
       "放送負担金",
       "引っ越し",
@@ -3100,9 +3100,9 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-07",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect編集部（Beitragsservice・料金と照会回答）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "image_caption": "AI生成の編集イメージ。テレビのあるドイツのリビングで放送負担金関連の通知を確認する夫婦。",
     "image_credit": "J-Connect",
@@ -3315,7 +3315,7 @@
     "status": "published",
     "published_at": "2026-06-12",
     "updated_at": "2026-10-17",
-    "last_verified": "2026-08-31",
+    "last_verified": "2026-12-26",
     "tags": [
       "税金",
       "税務識別番号",
@@ -3360,9 +3360,9 @@
     "disclaimer_type": "tax",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-31",
-      "next_review_due": "2026-11-30"
+      "reviewed_by": "J-Connect編集部（BZSt・個人識別番号）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-26"
     },
     "image_caption": "AI生成の編集イメージ。新しく届いた税務関連の通知書と給与明細を確認する会社員。",
     "image_alt": "新しく届いた税務関連の通知書と給与明細を確認する会社員",
@@ -4007,7 +4007,7 @@
     "status": "published",
     "published_at": "2026-08-02",
     "updated_at": "2026-10-31",
-    "last_verified": "2026-08-30",
+    "last_verified": "2026-12-26",
     "tags": [
       "滞在許可",
       "更新",
@@ -4065,9 +4065,9 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-30",
-      "next_review_due": "2026-11-30"
+      "reviewed_by": "J-Connect編集部（AufenthG §81・ベルリン州証明案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-26"
     },
     "image_alt": "ドイツの滞在許可に関する書類を自宅で整理する日本人の住民",
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
@@ -4111,18 +4111,6 @@
     ],
     "official_sources": [
       {
-        "title": "KV Nordrhein｜診療所検索",
-        "url": "https://patienten.kvno.de/praxissuche"
-      },
-      {
-        "title": "116117｜予約仲介と紹介コード",
-        "url": "https://www.116117.de/de/terminservice.php"
-      },
-      {
-        "title": "全国保険医協会（KBV）｜健康保険証と代替の保険証明",
-        "url": "https://www.kbv.de/praxis/praxisfuehrung/egk"
-      },
-      {
         "title": "連邦保健省の健康情報：医師の選び方と予約",
         "url": "https://gesund.bund.de/en/arztwahl-und-terminsuche"
       },
@@ -4141,18 +4129,29 @@
       {
         "title": "連邦保健省の健康情報：電子就労不能証明",
         "url": "https://gesund.bund.de/die-elektronische-arbeitsunfaehigkeitsbescheinigung-eau"
+      },
+      {
+        "title": "116117｜予約仲介でコードなしで申し込める診療科",
+        "url": "https://www.116117.de/de/terminservice.php"
+      },
+      {
+        "title": "KV Nordrhein｜診療所検索",
+        "url": "https://patienten.kvno.de/praxissuche"
+      },
+      {
+        "title": "全国保険医協会（KBV）｜保険証と電子の代替証明",
+        "url": "https://www.kbv.de/praxis/praxisfuehrung/egk"
       }
     ],
     "disclaimer_type": "medical",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
+      "reviewed_by": "J-Connect編集部（116117・予約と時間外診療）",
       "last_reviewed_at": "2026-12-26",
-      "next_review_due": "2027-03-26"
+      "next_review_due": "2027-01-26"
     },
     "image_alt": "ドイツの診療所で受付に健康保険証を提示する日本人の患者",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。",
-    "next_review": "2027-03-26"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
   },
   {
     "id": "L036",
@@ -4166,7 +4165,7 @@
     "status": "published",
     "published_at": "2026-08-01",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-30",
+    "last_verified": "2026-12-26",
     "tags": [
       "電気契約",
       "インターネット",
@@ -4214,9 +4213,9 @@
     "disclaimer_type": "consumer_contract",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-30",
-      "next_review_due": "2026-12-01"
+      "reviewed_by": "J-Connect編集部（Bundesnetzagentur・電力切替と解約期限）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-26"
     },
     "image_alt": "ドイツの新居で電気メーターと契約書を確認する日本人の夫婦",
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
@@ -8007,16 +8006,16 @@
     "disclaimer_type": "employment",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-04",
-      "next_review_due": "2026-11-18"
+      "reviewed_by": "J-Connect編集部（SGB II §§7, 9, 22・連邦雇用庁）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "title": "ドイツの求職者向け基礎保障とは？旧Bürgergeldからの変更と申請方法【2026年】",
     "category": "仕事",
     "summary": "2026年7月1日から旧Bürgergeldは新しい求職者向け基礎保障へ移行しました。対象条件、失業手当との違い、Jobcenterでの申請、外国籍の人が確認すべき在留資格上の注意点を、連邦政府・連邦雇用エージェンシー・法律の一次情報で整理します。",
     "published_at": "2026-11-07",
     "updated_at": "2026-11-07",
-    "last_verified": "2026-11-04",
+    "last_verified": "2026-12-26",
     "tags": [
       "Grundsicherungsgeld",
       "Bürgergeld",
@@ -8101,16 +8100,16 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-04",
-      "next_review_due": "2026-11-18"
+      "reviewed_by": "J-Connect編集部（WoGG §§22, 26・連邦官報2026 I 第423号）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-04"
     },
     "title": "ドイツの住宅手当（Wohngeld）とは？対象・申請方法・必要書類【2026年】",
     "category": "住まい",
     "summary": "ドイツの住宅手当は、家賃または自己所有住宅の負担を支える給付です。世帯人数・収入・対象家賃・自治体の家賃区分で決まる仕組み、申請先、必要書類、申請月からの支給、求職者向け基礎保障との併用制限を2026年の現行ルールに沿って解説します。",
     "published_at": "2026-11-07",
     "updated_at": "2026-12-02",
-    "last_verified": "2026-11-04",
+    "last_verified": "2026-12-26",
     "tags": [
       "Wohngeld",
       "住宅手当",

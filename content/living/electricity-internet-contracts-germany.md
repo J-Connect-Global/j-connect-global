@@ -9,8 +9,8 @@ status: "published"
 published: true
 published_at: "2026-08-01"
 updated_at: "2026-08-30"
-last_verified: "2026-08-30"
-next_review: "2026-12-01"
+last_verified: "2026-12-26"
+next_review: "2027-01-26"
 canonical_url: "/germany/ja/living/electricity-internet-contracts-germany/"
 image_alt: "ドイツの新居で電気メーターと契約書を確認する日本人の夫婦"
 related_articles: ["moving-checklist-germany", "rent-apartment-germany", "anmeldung-guide", "rundfunkbeitrag-guide", "utilities-internet-contract-phrases", "germany-heating-ventilation-mold-guide"]
@@ -31,6 +31,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 # ドイツで電気・インターネットを契約する方法｜入居から解約まで
 
 ドイツの賃貸住宅では、家賃を払えば電気とインターネットが自動的に自分名義になるとは限りません。この記事は、新居へ入る人が、何が家賃に含まれ、何を自分で契約し、退去時にどう止めるのかを把握するための案内です。読み終えると、入居日の記録から料金比較、開通、引っ越しまでを一つの流れで整理できます。
+
+旧契約の終了日が3月31日なら、新会社のメールで「申込受付日」と「Lieferbeginn（供給開始日）」を見分けます。4月1日からの供給を希望したのに確定日が4月15日なら、間の14日間を誰がどの料金で供給するか、切り替え前に確認してください。
 
 ## 最初に分けるのは「住居の費用」と「個人の契約」
 

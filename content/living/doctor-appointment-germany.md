@@ -10,17 +10,11 @@ published: true
 published_at: "2026-08-01"
 updated_at: "2026-12-26"
 last_verified: "2026-12-26"
-next_review: "2027-03-26"
+next_review: "2027-01-26"
 canonical_url: "/germany/ja/living/doctor-appointment-germany/"
 image_alt: "ドイツの診療所で受付に健康保険証を提示する日本人の患者"
 related_articles: ["health-insurance-guide", "pregnancy-birth-germany", "germany-first-30-days", "epa-guide-germany", "japanese-speaking-doctors-germany", "dentist-germany-guide", "christmas-holiday-medical-care-germany"]
 official_sources:
-  - title: "KV Nordrhein｜診療所検索"
-    url: "https://patienten.kvno.de/praxissuche"
-  - title: "116117｜予約仲介と紹介コード"
-    url: "https://www.116117.de/de/terminservice.php"
-  - title: "全国保険医協会（KBV）｜健康保険証と代替の保険証明"
-    url: "https://www.kbv.de/praxis/praxisfuehrung/egk"
   - title: "連邦保健省の健康情報：医師の選び方と予約"
     url: "https://gesund.bund.de/en/arztwahl-und-terminsuche"
   - title: "116117：患者サービス・医師検索・時間外診療"
@@ -31,12 +25,20 @@ official_sources:
     url: "https://www.bundesgesundheitsministerium.de/e-rezept"
   - title: "連邦保健省の健康情報：電子就労不能証明"
     url: "https://gesund.bund.de/die-elektronische-arbeitsunfaehigkeitsbescheinigung-eau"
+  - title: "116117｜予約仲介でコードなしで申し込める診療科"
+    url: "https://www.116117.de/de/terminservice.php"
+  - title: "KV Nordrhein｜診療所検索"
+    url: "https://patienten.kvno.de/praxissuche"
+  - title: "全国保険医協会（KBV）｜保険証と電子の代替証明"
+    url: "https://www.kbv.de/praxis/praxisfuehrung/egk"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
 # ドイツで医師の予約を取る方法｜かかりつけ医の探し方・夜間は116117・救急は112
 
 ドイツで体調を崩したときは、症状の緊急度と診療時間によって相談先が変わります。この記事は、ドイツで暮らす日本語話者が「まずどこへ連絡するか」を判断し、医師探し、予約、受診、処方までの流れをつかむための案内です。読み終えると、かかりつけ医、専門医、時間外診療、救急を使い分けられるようになります。
+
+紹介状を受け取ったら、受付を離れる前に「Brauche ich für die Terminvermittlung über die 116117 einen Vermittlungscode?」（116117で予約を取るには仲介コードが必要ですか）と確認しましょう。必要なら、紹介状のどこにコードが記載されているかもその場で聞けます。
 
 > **緊急時：** 意識障害、強い胸痛、重い呼吸困難、大量出血、重大な事故など、命や重い後遺症に関わる可能性がある場合は **112** へ連絡してください。この記事を読んで自己判断を続けないでください。
 
@@ -66,15 +68,13 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 「ドイツでは必ず紹介状が必要」「紹介状さえあればすぐ診てもらえる」のどちらも正確ではありません。候補の診療所を見つけたら、紹介状の要否、新規患者の受け付け、保険の種類、最短の予約日を確認します。
 
-公的保険で116117の予約仲介を使う場合、専門医の診療科によっては紹介状の予約コード（Vermittlungscode）が必要です。かかりつけ医、眼科、婦人科、小児科の予約や、心理療法の初回相談はコードなしで申し込めます。診療所へ直接申し込む場合や、かかりつけ医を経由する保険契約では条件が異なるため、受付か保険会社に確認しましょう。
-
-[116117｜予約仲介と紹介コード](https://www.116117.de/de/terminservice.php)
+公的保険で116117の予約仲介を使うとき、紹介コードなしで申し込めるのは、かかりつけ医、眼科、婦人科、小児科と心理療法の初回相談です。それ以外の専門医は、医師が発行した予約仲介コードの有無を確認してください。診療所に直接申し込むときは、受付の案内に従います。
 
 ## 医師の探し方
 
-ドイツの診療所を探すときは、116117の医師検索や、デュッセルドルフ・ケルンなど北ライン地域ではKV Nordrheinの診療所検索が使えます。郵便番号と診療分野で絞り、対応言語やバリアフリーの条件も確認します。検索結果に出ても、新規患者を受け付けているかは診療所に直接尋ねてください。
+最初に使いやすいのは、連邦保健省の医師検索と、全国共通の患者サービス **116117** です。郵便番号、診療分野、対応言語、バリアフリーなどで候補を絞れます。加入中の健康保険会社が独自の検索・予約支援を提供していることもあります。
 
-[KV Nordrhein｜診療所検索](https://patienten.kvno.de/praxissuche)
+デュッセルドルフやケルンなど北ライン地域では、KV Nordrheinの診療所検索でも候補を探せます。住所や診療科で絞り、対応言語と新規患者の受け付けは診療所に確認しましょう。
 
 候補が決まったら、地図アプリだけでなく診療所の公式サイトを見ます。確認したいのは、次の四点です。
 
@@ -89,15 +89,11 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 予約では長い説明より、判断に必要な情報を短くまとめる方が伝わります。
 
-:::article-info
-**電話の前に用意すること**
-
 1. 初診か再診か
 2. 公的保険か民間保険か
 3. 主な症状と始まった時期
 4. 症状の強さや急な悪化の有無
 5. 紹介状や予約コードの有無
-:::
 
 電話やメールで使う表現は、[病院予約で使う言葉](/germany/ja/learn-german/hospital-phrases/)にまとめています。予約前に日本語で五項目を書き出し、必要な部分だけ翻訳すると、症状の伝え漏れを減らせます。
 
@@ -111,13 +107,15 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 基本は、電子健康保険証、身分証明書、紹介状が必要ならその原本です。加えて、服用中の薬、アレルギー、過去の検査結果、症状が始まった日を一枚にまとめると診察が進みやすくなります。
 
-公的保険のカードが未着・紛失などで手元にない場合は、保険会社に代替証明（Ersatzbescheinigung）を頼みましょう。電子送付を使える場合は、診療所が指定する受取先を確認してから依頼します。紙で受け付ける場合もあるため、受診前に受付へ提示方法を聞いておくと安心です。
+:::article-info
+**保険証を提示できないとき**
 
-民間保険の場合は、予約時に民間保険で受診することを伝え、当日の持ち物と請求書の受け取り方を確認します。
+公的保険なら、受診前に保険会社へ代替証明（Ersatzbescheinigung）を依頼します。電子送付を使う場合は、診療所のKIMアドレスを受付で確認し、保険会社のアプリや窓口から送ってもらいます。診療所が代理で取り寄せる扱いは任意なので、受付に確認してください。
 
-[全国保険医協会（KBV）｜健康保険証と代替の保険証明](https://www.kbv.de/praxis/praxisfuehrung/egk)
+民間保険なら、予約時に民間保険で受診することを伝え、当日の持ち物と請求書の受け取り方を確認します。
+:::
 
-保険の加入条件や費用は[健康保険の選び方](/germany/ja/living/health-insurance-guide/)で確認できます。
+[公的保険と民間保険の選び方](/germany/ja/living/health-insurance-guide/)
 
 ## 診察中に確認したいこと
 

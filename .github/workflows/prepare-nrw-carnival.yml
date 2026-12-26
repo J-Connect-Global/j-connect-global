@@ -1,47 +1,24 @@
-name: Prepare NRW carnival article files
+name: Check live NRW carnival in both languages
 on:
   push:
     branches: [build/nrw-karneval-2027-1226]
 permissions:
-  contents: write
+  contents: read
 jobs:
-  generate:
+  check:
     if: github.repository == 'J-Connect-Global/j-connect-global'
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
       - run: npm ci
-      - name: Optimise festival background
-        run: |
-          if ! test -f assets/images/events/karneval-2027/festival.webp; then
-            command -v convert || (sudo apt-get update -qq && sudo apt-get install -y imagemagick)
-            convert tools/karneval-art.png -resize '1440x1440>' -strip -quality 83 assets/images/events/karneval-2027/festival.webp
-          fi
-      - name: Generate the static editions
-        run: |
-          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
-      - name: Record regenerated pages on preparation branch only
-        run: |
-          git add -- content assets germany sitemap.xml llms.txt index.html
-          git status --short
-          if ! git diff --cached --quiet; then
-            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m 'Generate bilingual carnival guides and public listings'
-            git push origin HEAD:refs/heads/build/nrw-karneval-2027-1226
-          fi
-      - name: Check both editions at three viewport widths
-        run: |
-          npx playwright install chromium
-          node tools/check-carnival.mjs
-      - name: Check existing featured cards and consent-only category analytics
-        run: npx playwright test --workers=2 --grep "Consented living card CTR|the Dresden feature|mobile Home has no overflow|article analytics stays off"
-      - name: Validate new pages
-        if: always()
-        run: |
-          node scripts/validate-editorial-content.mjs
-          node scripts/validate-article-photo-credits.mjs
-          node scripts/validate-content.mjs
-          node scripts/validate-article-images.mjs
+      - run: npx playwright install chromium
+      - name: Check production with Chromium at three viewport widths
+        run: node tools/check-carnival.mjs
+        env:
+          LIVE_ORIGIN: https://j-connect-global.com

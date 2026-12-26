@@ -33,6 +33,32 @@ async function check(context, path, width) {
     const response = await page.goto(origin + path, {waitUntil:'domcontentloaded',timeout:25000});
     if (response?.status() !== 200 || new URL(page.url()).pathname !== path) throw Error('HTTP ' + response?.status() + ' at ' + page.url());
     if (await page.locator('html').getAttribute('lang') !== path.split('/')[2]) error('Wrong language');
+    const lang = path.split('/')[2], base = '/germany/' + lang + '/events/';
+    const desired = base + slugs[0] + '/';
+    await test('published links and images', async () => {
+      const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
+      if(canonical !== origin + path) throw Error('Wrong canonical ' + canonical);
+      const artwork = await page.locator('.ks-art').evaluate(el=>getComputedStyle(el).backgroundImage);
+      if(!artwork.includes('/karneval-2027/festival.webp')) throw Error('Artwork missing');
+      if (path === desired) {
+        const links = await page.locator('.ks-cities a.ks-read').evaluateAll(as=>as.map(a=>a.pathname));
+        if (links.length!==7 || slugs.slice(1).some(s=>!links.includes(base+s+'/'))) throw Error('City navigation ' + links.join(' '));
+      } else if(!await page.locator('a[href="'+desired+'"]').count()) throw Error('No return link');
+      if (width===1440) {
+        const og = await page.locator('meta[property="og:image"]').getAttribute('content');
+        if(!og.startsWith(origin + '/assets/')) throw Error('Social card is off site ' + og);
+        const cover = await context.request.get(og, {maxRedirects:0});
+        if(!cover.ok() || !(cover.headers()['content-type']||'').includes('image/')) throw Error('Social card missing '+og);
+        if (path===desired) {
+          const pic = await context.request.get(origin + '/assets/images/events/karneval-2027/festival.webp',{maxRedirects:0});
+          if(!pic.ok() || !(pic.headers()['content-type']||'').includes('image/')) throw Error('Festival art missing');
+          for (const landing of ['/germany/'+lang+'/',base]) {
+            const response = await context.request.get(origin + landing,{maxRedirects:0});
+            if(!response.ok() || !(await response.text()).includes(desired)) throw Error('Check listing '+landing);
+          }
+        }
+      }
+    });
     const gallery = page.locator('[data-article-gallery]');
     if (path.endsWith('/nrw-carnival-2027/')) await test('filter', async () => {
       const filters = page.locator('.ks-filter button');
@@ -67,11 +93,16 @@ async function check(context, path, width) {
       await click(page.locator('#cologne-map-google-tab'));
       await frame.waitFor({state:'visible'});
       if (!/^https:\/\//.test(await frame.getAttribute('src') || '')) error('Google map iframe has no HTTPS source');
+      const point = page.locator('[data-ks-select]');
+      const previous = await frame.getAttribute('src');
+      await point.selectOption({index:1});
+      const next = await frame.getAttribute('src');
+      if (previous===next || new URL(next).searchParams.get('q') !== await point.inputValue()) throw Error('Point switch failed');
       await click(page.locator('#cologne-map-illustration-tab'));
       await page.locator('#cologne-map-illustration').waitFor({state:'visible'});
       if (await frame.isVisible()) error('Google iframe still visible after switching back');
     });
-    if (width === 1440 && path.includes('/cologne-')) await test('lightbox', async () => {
+    if (width === 1440 || width === 390) await test('lightbox', async () => {
       const thumb = gallery.first().locator('.cologne-gallery-previews a.article-inline-image-zoom').first();
       await click(thumb);
       const dialog = page.locator('#jc-article-image-dialog[open]');
@@ -136,7 +167,7 @@ try {
     await context.close();
   }));
   console.log(JSON.stringify({origin,pages:jobs.length,widths:sizes.map(s=>s[0]),passed,failed:failures.length,lightboxes}));
-  if (failures.length || lightboxes !== 2 || passed !== jobs.length * sizes.length) process.exitCode = 1;
+  if (failures.length || lightboxes !== 32 || passed !== jobs.length * sizes.length) process.exitCode = 1;
 } finally {
   await browser?.close();
   server?.kill();

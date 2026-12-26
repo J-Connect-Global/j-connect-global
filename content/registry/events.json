@@ -1062,14 +1062,14 @@
     "content_type": "news",
     "source_type": "manual",
     "area": "ドイツ / EU",
-    "summary": "EUの修理促進ルールが2026年7月31日から適用。無料修理の制度ではない点、販売店への法定請求とメーカーへの有料修理の違い、見積り・データ保護・買替え判断を消費者向けに解説します。",
+    "summary": "EUの修理促進指令を受けたドイツのルールを解説。販売店への請求とメーカー修理の違い、購入日の経過規定、時効期間の一度限りの延長を確認できます。",
     "url": "/germany/ja/events/news/eu-right-to-repair-2026-germany/",
     "markdown_path": "/content/events/news/eu-right-to-repair-2026-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "修理",
       "家電",
@@ -1106,8 +1106,24 @@
         "url": "https://eur-lex.europa.eu/EN/legal-content/summary/common-rules-promoting-the-repair-of-goods-and-amending-related-eu-legislation.html"
       },
       {
-        "title": "ドイツ連邦政府：2026年8月の新制度",
-        "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2448548"
+        "title": "ドイツ連邦政府｜修理促進法の概要",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/reparieren-statt-wegwerfen-2415530"
+      },
+      {
+        "title": "ドイツ民法施行法229条72節｜購入契約への経過規定",
+        "url": "https://www.gesetze-im-internet.de/bgbeg/art_229__72.html"
+      },
+      {
+        "title": "ドイツ民法475e条5項｜修理による時効期間の延長",
+        "url": "https://www.gesetze-im-internet.de/bgb/__475e.html"
+      },
+      {
+        "title": "ドイツ民法479a条｜メーカー修理の対象",
+        "url": "https://www.gesetze-im-internet.de/bgb/__479a.html"
+      },
+      {
+        "title": "ドイツ民法479b条｜メーカーの修理義務",
+        "url": "https://www.gesetze-im-internet.de/bgb/__479b.html"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1118,8 +1134,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-11-01"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-03-26"
     }
   },
   {

@@ -1,6 +1,5 @@
 {
   "EUの修理促進ルールが2026年7月から適用｜家電・スマホで何が変わる？ | J-Connect Germany": "EU right to repair from July 2026: what changes for appliances and smartphones in Germany? | J-Connect Germany",
-  "EUの修理促進ルールが2026年7月31日から適用。無料修理の制度ではない点、販売店への法定請求とメーカーへの有料修理の違い、見積り・データ保護・買替え判断を消費者向けに解説します。": "EU repair rules apply from 31 July 2026. Learn when to contact the seller about a defect, when manufacturers can charge for repairs, what to ask before accepting a quote and how to protect your data.",
   "修理工房でスマートフォンと小型家電の修理方法を相談する利用者": "A customer discussing repairs to a smartphone and a small appliance at a workshop",
   "修理": "Repairs",
   "家電": "Household appliances",
@@ -23,9 +22,7 @@
   "修理と買替えをどう比べる？": "How to compare repair and replacement",
   "修理を断られたら": "If a repair is refused",
   "まとめ": "Summary",
-  "この記事は、2026年7月31日から適用されたEUの修理促進ルールを、家電やスマートフォンが壊れた消費者向けに説明します。すべての製品を無料・無期限で直してもらえる制度ではありません。購入時からの不具合を販売店へ申し出る場合と、保証期間後にメーカーへ有料修理を頼む場合を区別し、修理か買替えかを考える材料が分かります。": "EU rules promoting repair apply from 31 July 2026. If a phone or appliance breaks, the first question is whether you have a legal claim against the seller for a defect or are asking a manufacturer for an out-of-warranty repair. The rules do not provide free repairs for every product indefinitely. Here is how to work out which route fits and whether repair makes sense.",
   "壊れた製品をすぐ捨てるのではなく、修理の条件と価格を知り、現実的な選択肢にしやすくすることが目的です。対象製品では、メーカーによる修理サービスや代表的な価格の情報提供、一定期間の部品確保などが関係します。": "The aim is to make repair a practical alternative to discarding a product by making terms and prices clearer. For covered products, requirements can include manufacturer repair services, indicative prices and the availability of spare parts for a specified period.",
-  "また、法定保証の対象となる不具合で、交換ではなく修理を選んだ場合、一定条件で保証期間が一年延びる仕組みがあります。ただし、製品、購入日、故障原因、修理可能性で扱いが変わります。": "For eligible purchases, choosing repair for a defect covered by the statutory guarantee can extend the seller's liability period once by a year. The purchase date, product, cause of the fault and feasibility of repair all matter.",
   "状況": "Situation",
   "主な連絡先": "Who to contact",
   "費用の考え方": "Who pays?",
@@ -39,7 +36,6 @@
   "故障状態を記録し、見積りを受けてから修理か交換かを決める流れ": "Documenting a fault and obtaining an estimate before deciding on repair or replacement",
   "AI生成の編集イメージ。製品、見積書、工具は架空で、無料修理や特定メーカーの対応を保証するものではありません。": "AI-generated editorial illustration. The products, estimate and tools are fictional and do not establish eligibility for a free repair or a particular manufacturer's terms.",
   "身の回りのすべての物ではなく、EUの製品別ルールで修理可能性の要件がある製品群が中心です。スマートフォン、タブレット、洗濯機、食器洗い機、冷蔵庫、ディスプレイ、掃除機などが例として関係します。": "The manufacturer repair duty chiefly concerns products already subject to product-specific EU repairability requirements. Examples include smartphones, tablets, washing machines, dishwashers, refrigerators, displays and vacuum cleaners.",
-  "同じ種類でも、部品を提供する期間や修理対象は製品ごとに異なります。「家電だから十年間必ず直せる」と一律に判断せず、型番でメーカーの修理案内を確認します。": "Even within a product category, spare-part availability periods and the repairs covered can vary. Look up the manufacturer's information for the exact model before assuming a product can be repaired for a particular number of years.",
   "診断料と、修理しない場合にも請求される費用": "Diagnostic fees, including charges if you decline the repair",
   "部品、作業、送料を含む総額": "Total cost including parts, labour and shipping",
   "修理予定期間と代替機の有無": "Expected turnaround and availability of a loan device",
@@ -80,5 +76,15 @@
   "ドイツの携帯電話・SIMの選び方｜プリペイドと契約プラン、本人確認、解約のルール": "How to choose a mobile phone and SIM card in Germany｜Prepaid vs. contract plans, identity verification, and cancellation rules",
   "修理を依頼するなら、": "Photograph the model label and find your receipt before checking the product category in the ",
   "欧州委員会の修理指令の解説": "European Commission’s repair directive guide",
-  "で製品の種類を調べる前に、型番ラベルの写真と購入時の明細を用意しましょう。修理窓口にも同じ情報を伝えられます。": ". You can give the same details to a repair shop."
+  "で製品の種類を調べる前に、型番ラベルの写真と購入時の明細を用意しましょう。修理窓口にも同じ情報を伝えられます。": ". You can give the same details to a repair shop.",
+  "ドイツで家電やスマートフォンが壊れたら、まず購入日と故障の原因を確認します。販売店に商品の不具合を申し出る場合と、法定の不具合に関する請求権がないときにメーカーへ修理を頼む場合では、使う制度が異なります。EUの修理促進指令を受けたドイツの条文を基に、連絡先と見積りの確認項目を整理します。": "If an appliance or phone breaks in Germany, start with the purchase date and the cause of the fault. The rules for making a defect claim against the seller differ from the rules for requesting a repair from the manufacturer when you have no statutory remedies for the defect. This guide uses the German provisions implementing the EU repair directive to explain whom to contact and what to check on a quote.",
+  "ドイツでは、販売店が民法439条に基づく追完として修理を行う場合、民法475e条5項により不具合に関する請求権の当初の時効期間が一度だけ12か月延びます。延長されるのは当初の時効期間です。修理日を起点に保証が何度でも延びるわけではありません。2026年7月31日より前の契約に関する販売店への請求は、民法施行法229条72節の経過規定に従います。": "If a German seller remedies a defect by repairing the goods under section 439 of the Civil Code, section 475e(5) extends the original limitation period for defect claims by twelve months, once only. The extension adds time to the original period. It does not restart a warranty on every repair date. Seller claims arising from contracts concluded before 31 July 2026 follow the transitional provision in article 229, section 72 of the Introductory Act to the Civil Code.",
+  "メーカーの修理義務は、ドイツ民法479a・479b条の条件を満たす製品で、EUの製品別ルールが修理可能性の確保を求める範囲・期間に限られます。実際に修理できない場合や法令上できない場合は義務の対象外です。対象の場合も合理的な料金がかかることがあります。型番を伝え、対象部品・見積額・納期を確認してください。": "The manufacturer’s duty under sections 479a and 479b of the German Civil Code applies to qualifying goods within the scope and period covered by product-specific EU repairability requirements. It does not apply if repair is impossible in practice or prohibited by law. A reasonable charge can apply even to eligible goods. Give the manufacturer the model number and ask about parts, the quote and expected turnaround.",
+  "EUの修理促進指令を受けたドイツのルールを解説。販売店への請求とメーカー修理の違い、購入日の経過規定、時効期間の一度限りの延長を確認できます。": "How Germany applies the EU repair directive: when to contact the seller or the manufacturer, what the purchase date changes, and how the one-time extension of the limitation period works.",
+  "最終更新: 2026-12-26": "Last updated: 26 December 2026",
+  "ドイツ連邦政府｜修理促進法の概要": "German federal government: overview of the repair law",
+  "ドイツ民法施行法229条72節｜購入契約への経過規定": "Introductory Act to the Civil Code, article 229 section 72: transitional rules for sales contracts",
+  "ドイツ民法475e条5項｜修理による時効期間の延長": "German Civil Code section 475e(5): extension of the limitation period after repair",
+  "ドイツ民法479a条｜メーカー修理の対象": "German Civil Code section 479a: scope of manufacturer repairs",
+  "ドイツ民法479b条｜メーカーの修理義務": "German Civil Code section 479b: manufacturer’s repair obligation"
 }

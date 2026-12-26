@@ -4708,6 +4708,18 @@
     "official_url": "https://www.duesseldorf.de/stadtrecht/3/32/2023",
     "official_sources": [
       {
+        "title": "デュッセルドルフ市｜2026/27年の旧市街の花火禁止区域と交通規制",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt"
+      },
+      {
+        "title": "Rheinbahn｜年末年始の運行情報",
+        "url": "https://www.rheinbahn.de/Fahrplan_Weihnachten_Silvester_Neujahr"
+      },
+      {
+        "title": "KVB｜年末年始の運行情報",
+        "url": "https://www.kvb.koeln/aktuelles/weihnachten.html"
+      },
+      {
         "title": "爆発物法 第1施行令（1. SprengV）第20条（年齢制限）",
         "url": "https://www.gesetze-im-internet.de/sprengv_1/__20.html"
       },
@@ -4754,18 +4766,6 @@
       {
         "title": "NDR｜Dinner for One の番組表",
         "url": "https://www.ndr.de/fernsehen/programm/epg/Dinner-for-One-oder-Der-90-Geburtstag,sendung64956.html"
-      },
-      {
-        "title": "デュッセルドルフ市｜2026/27年の旧市街の花火禁止区域と交通規制",
-        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt"
-      },
-      {
-        "title": "Rheinbahn｜年末年始の運行情報",
-        "url": "https://www.rheinbahn.de/Fahrplan_Weihnachten_Silvester_Neujahr"
-      },
-      {
-        "title": "KVB｜年末年始の運行情報",
-        "url": "https://www.kvb.koeln/aktuelles/weihnachten.html"
       }
     ],
     "image": "/assets/img/events/germany-silvester-fireworks-rules-photo-20261202.webp",

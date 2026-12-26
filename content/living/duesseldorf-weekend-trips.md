@@ -343,7 +343,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ルール湖｜シュヴァメナウエル桟橋
 
-初日はHeimbachの町、翌日はダム湖へ。SchwammenauelからRurbergへ船で渡り、対岸で散策する場合は戻りの船がある日を選ぶ。
+初日はHeimbachの町、翌日はダム湖へ。冬は船が休みなので、シュヴァメナウエル側から湖を眺める。
 
 :::market-venue-gallery
 ![シュヴァメナウエル桟橋に停泊するルール湖の遊覧船](/assets/images/living/t022-rursee.webp "シュヴァメナウエル桟橋に停泊するルール湖の遊覧船（2021年撮影）")
@@ -357,9 +357,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ドイツ・片道**　車 1時間25分〜2時間。鉄道・バス 2時間45分〜4時間。DürenからHeimbachへ、桟橋まで季節バスなどを接続。
-- **おすすめの季節・子連れ**　遊覧船運航期の晩春〜初秋。幼児連れは岸に上がらず往復する案も。風が強いデッキでは防寒着、下船時には桟橋と陸の段差を確認。
-- **現地予算と予約**　大人1人1日€25〜55。運航会社のFahrplan・Fahrpreiseで桟橋と営業日を照合。2026年はSchwammenauel–Rurberg片道€10.40、往復€16（大人）。
-- **現地の目印**　Schwammenauel 12、52396 Heimbach/Eifel。[施設・観光局の公式案内](https://www.rursee-schifffahrt.de/anleger-und-haltestellen/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Schwammenauel%2012%E3%80%8152396%20Heimbach/Eifel%20%E3%83%89%E3%82%A4%E3%83%84)
+- **おすすめの季節・子連れ**　遊覧船は2027年3月20日再開予定。対岸で降りるなら帰りの便を先に確認。幼児連れは船だけで往復する案も。
+- **現地予算と予約**　大人1日€25〜55が目安。片道€10.40・往復€16は2026年の例。2027年は乗船日と料金を運航会社で確認。
+- **現地の目印**　Schwammenauel 12、52396 Heimbach/Eifel。[遊覧船の時刻（12月26日確認）](https://www.rursee-schifffahrt.de/fahrplan-schiffe/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Schwammenauel%2012%E3%80%8152396%20Heimbach/Eifel%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### ヴィアシェム｜森のエルツ城
 

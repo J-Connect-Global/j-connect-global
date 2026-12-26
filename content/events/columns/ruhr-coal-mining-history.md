@@ -51,7 +51,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-26"
 last_verified: "2026-12-15"
 canonical_url: "/germany/ja/events/columns/ruhr-coal-mining-history/"
 official_url: "https://www.unesco.de/staette/industriekomplex-zeche-zollverein-in-essen/"
@@ -133,6 +133,14 @@ image_credit: "J-Connect"
 | ① エッセン｜ツォルフェアアイン | 炭鉱の建物と、旧選炭場に入るルール博物館。 | 路面電車107番「Zollverein」下車。 |
 | ② ボットロップ｜ハニエルのボタ山 | 採掘で出た岩が山になった場所。坂道を歩ける日に。 | 十字架の道の登り口はFernewaldstraßeとBirkhahnwegの交差点付近。 |
 | ③ ボーフム｜ドイツ鉱山博物館 | 移設した緑の櫓と地下の模擬坑道。 | U35「Deutsches Bergbau-Museum」下車。来館者入口はEuropaplatz 1。 |
+
+二つの街を回るなら、午後の見学先の最終入場から逆算します。駅から入口まで歩く時間も引いて、何時の列車までなら間に合うかを決めておきます。
+
+[列車の種類と乗り換えを確認する](/germany/ja/living/germany-train-travel-guide/)
+
+乗り換えを一つ逃した場合も検索してみましょう。次の便では坑道の受付に間に合わないなら、地下を見たい日にボーフムを先に回る理由になります。
+
+[列車の遅れがほかの路線に広がる理由](/germany/ja/events/columns/deutsche-bahn-delays-why/)
 
 ## ① エッセン｜石炭が通った道を下る [Google マップ](https://www.google.com/maps/search/?api=1&query=51.4865%2C7.04408)
 

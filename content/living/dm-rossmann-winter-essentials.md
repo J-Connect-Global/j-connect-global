@@ -8,8 +8,8 @@ status: "published"
 published: true
 published_at: "2026-11-29"
 updated_at: "2026-12-15"
-last_verified: "2026-12-15"
-next_review: "2026-12-23"
+last_verified: "2026-12-26"
+next_review: "2027-01-09"
 canonical_url: "/germany/ja/living/dm-rossmann-winter-essentials/"
 article_standard: "2026-11"
 tags: ["dm", "Rossmann", "冬の買い物", "ハンドクリーム", "リップクリーム", "カイロ"]
@@ -49,6 +49,10 @@ official_sources:
 ---
 
 # ドイツのdm・Rossmannで買う冬のおすすめ8品｜ハンドクリーム、リップ、充電式カイロ
+
+店頭で似たチューブを見分けるなら、商品名のUreaとUltra Sensitiveを確認してから、裏面の成分欄でParfumを探します。dmの商品番号1578748と3046806をメモしておけば、棚の値札とスマートフォンの商品ページを突き合わせられます。
+
+[dmのUltra Sensitive商品情報](https://www.dm.de/p/d/3046806/balea-med-handcreme-ultra-sensitive)
 
 駅へ向かう途中、ポケットに入れるリップと職場で使うハンドクリームを一度に買いたい。ドイツのドラッグストアで「Sensitive」と書かれた青いリップを見つけても、無香料が希望なら一度、台紙を裏返してみてください。
 

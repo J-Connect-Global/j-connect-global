@@ -105,7 +105,7 @@ official_sources:
 
 ### 2. デュッセルドルフのカーニバル｜仮装する日と山車を見る日 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.225808%2C6.772028)
 
-2月4日（木）11時11分、市庁舎に女性たちが乗り込むアルトヴァイバーで街のお祭りが本格化します。親子で行列を見るなら6日（土）14時の子ども・青少年の行列。自分たちも仮装して歩くなら7日（日）11時からのケーニヒスアレーへ。どちらも無料で、10日（水）の灰の水曜日にはカーニバルの季節が終わります。
+2月4日（木）11時11分、市庁舎に女性たちが乗り込むアルトヴァイバーで街のお祭りが本格化します。6日（土）の子ども・青少年の行列は、主催委員会の専用経路図ではブルク広場を正午に出発、総合日程では14時からと案内されています（12月26日確認）。先頭から見たい場合は正午前の到着を目安にし、出発前に専用経路図の最新情報を確認してください。7日（日）11時からは仮装してケーニヒスアレーを歩けます。どちらも無料で、10日（水）の灰の水曜日にシーズンが終わります。
 
 風刺の山車が目当てなら8日（月）のローゼンモンタークです。市庁舎前の観覧席は77〜111ユーロで、10時15分から入場、席は自由席です。委員会が掲げる12時30分は行事の案内時刻。自分の目の前に先頭の山車が着く時刻は、観覧場所で変わります。
 
@@ -113,7 +113,7 @@ official_sources:
 
 [LVR：車いす観覧席の対象と申込](https://www.lvr.de/lvr/engagement/karneval-fuer-alle/karten-fuer-menschen-im-rollstuhl/)
 
-[市庁舎前の観覧席](https://www.helau.cc/de/ticketshop/events/31-d7c742-rosenmontag-tribune-2027) · [デュッセルドルフの順路と旧市街の規制](/germany/ja/events/duesseldorf-carnival-2026-27-guide/) · [ケルンの行列と見比べる](/germany/ja/events/cologne-carnival-2026-27-guide/)
+[市庁舎前の観覧席](https://www.helau.cc/de/ticketshop/events/31-d7c742-rosenmontag-tribune-2027) · [デュッセルドルフの順路と旧市街の規制](/germany/ja/events/duesseldorf-carnival-2026-27-guide/) · [子どもパレードの公式経路図](https://www.helau.cc/de/pages/informationen-kinder-jugendumzug) · [日程・地図でNRWの7都市を比較](/germany/ja/events/nrw-carnival-2027/)
 
 ### 3. ライプツィヒ・ブックフェア｜早割の翌日に朗読会の発表が始まる [Google マップ](https://www.google.com/maps/search/?api=1&query=51.396667%2C12.402778)
 

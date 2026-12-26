@@ -1,0 +1,32 @@
+/* One reserved, contextual advertising slot. No sticky, floating or interstitial placements. */
+.jc-ad { display:block; box-sizing:border-box; max-width:100%; margin:14px auto 16px; text-align:center; clear:both; min-width:0; }
+.jc-ad[hidden] { display:none !important; }
+.jc-ad__label { display:block; font-size:11px; line-height:1.35; color:var(--text-muted,#687586); margin:0 0 4px; text-align:left; }
+.jc-ad__link { display:block; max-width:728px; margin:auto; color:inherit; border-radius:8px; overflow:hidden; }
+.jc-ad__link:focus-visible { outline:3px solid #536bd5; outline-offset:3px; }
+.jc-ad__link picture,.jc-ad__link img { display:block; width:100%; height:auto; }
+.jc-ad__link img { aspect-ratio:728 / 90; object-fit:contain; background:#f1f5f9; }
+.jc-ad--house { max-width:728px; }
+.jc-ad--house .jc-ad__link { display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:58px; box-sizing:border-box; padding:10px 16px; border:1px dashed #93a8c0; color:#173751; background:#eef4fb; text-decoration:none; text-align:left; font-size:14px; }
+.jc-ad--house .jc-ad__copy { display:grid; gap:3px; line-height:1.4; }
+.jc-ad--house small { color:#415b74; font-size:12px; }
+.jc-ad--house .jc-ad__cta { font-weight:700; color:#185a9a; flex-shrink:0; }
+.jc-ad--paid { width:min(100%,728px); }
+.jc-ad-guide { width:min(100% - 32px, 980px); margin:32px auto 56px; line-height:1.65; }
+.jc-ad-guide h1 { margin:0 0 10px; }
+.jc-ad-guide h2 { margin:30px 0 12px; }
+.jc-ad-guide .ad-guide-pricing { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr)); gap:12px; }
+.jc-ad-guide .ad-plan { border:1px solid #c6d3e2; border-radius:10px; padding:16px; }
+.jc-ad-guide .ad-plan h3 { margin:0 0 8px; font-size:17px; }
+.jc-ad-guide .ad-price { font-size:23px; font-weight:700; display:block; margin-bottom:5px; }
+.jc-ad-guide .ad-plan p { margin:6px 0; }
+.jc-ad-guide .ad-inquiry { display:inline-block; padding:10px 18px; border-radius:8px; background:#185a9a; color:white; font-weight:700; }
+@media(max-width:767px) {
+  .jc-ad--paid,.jc-ad--house { width:min(100%,320px); }
+  .jc-ad__link img { aspect-ratio:320 / 100; }
+  .jc-ad--house .jc-ad__link { min-height:74px; gap:8px; padding:10px; }
+  .jc-ad--house .jc-ad__cta { font-size:12px; }
+}
+@media(prefers-color-scheme:dark) { .jc-ad__label { color:inherit; } }
+[data-theme="dark"] .jc-ad--house .jc-ad__link { background:#1b3249; color:#e7f1fc; border-color:#91adca; }
+[data-theme="dark"] .jc-ad--house small,[data-theme="dark"] .jc-ad--house .jc-ad__cta { color:#b9daf7; }

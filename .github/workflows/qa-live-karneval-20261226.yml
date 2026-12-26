@@ -10,7 +10,7 @@ jobs:
   verify-production:
     if: github.head_ref == 'qa/live-karneval-20261226'
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 22
     steps:
       - uses: actions/checkout@v6
         with:
@@ -28,7 +28,7 @@ jobs:
           import { chromium } from '@playwright/test';
           
           const origin = 'https://j-connect-global.com';
-          const expected = "14ba49137335c49c23706fc0b75e45d41fc69bf6";
+          const expected = "2bbd810c3510265a97d8fd4cf8c9f8c6e95991d7";
           const slugs = ["aachen-carnival-2026-27-guide","bonn-carnival-2026-27-guide","cologne-carnival-2026-27-guide","dortmund-carnival-2026-27-guide","duesseldorf-carnival-2026-27-guide","moenchengladbach-carnival-2026-27-guide","muenster-carnival-2026-27-guide","nrw-carnival-2027"];
           const maps = [
             { aachen: 4 }, { beuel: 4, bonn: 2 }, { cologne: 5 }, { dortmund: 4 },
@@ -159,7 +159,7 @@ jobs:
           
           try {
             let sha;
-            for (let attempt = 0; attempt < 36; attempt++) {
+            for (let attempt = 0; attempt < 108; attempt++) {
               sha = await manifest();
               if (sha === expected) break;
               await new Promise(resolve => setTimeout(resolve, 5000));
@@ -178,6 +178,13 @@ jobs:
                 }
                 assert.equal(await page.locator('a.home-banner[href$="/nrw-family-day-trips/"]').count(), 1);
                 console.log('PASS production home', lang, news);
+                const article = await page.goto(origin + '/germany/' + lang + '/events/stuttgart-christmas-market-2026-guide/', { waitUntil: 'domcontentloaded' });
+                assert.equal(article?.status(), 200);
+                const paragraph = page.locator('.article-body p').filter({ has: page.locator('a[href="https://www.flohmarkt-karlsplatz.de/service/aktuell/"]') });
+                assert.equal(await paragraph.count(), 1);
+                const detail = await paragraph.textContent();
+                assert.match(detail, lang === 'ja' ? /2027年1月2日.*8:00〜16:00/ : /2 January 2027.*08:00–16:00/);
+                console.log('PASS production E031 Karlsplatz notice', lang);
               } finally {
                 await page.close();
               }

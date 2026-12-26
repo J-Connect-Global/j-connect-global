@@ -9251,15 +9251,15 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（各施設の収穫案内・料金告知と照合）",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-20"
+      "reviewed_by": "J-Connect編集部（AI補助、Dahmenのシーズン終了とGut Clarenhofの冬期営業を再確認。収穫期料金は過去の記録）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-31"
     },
     "title": "デュッセルドルフ発・NRWのフルーツ狩りと花摘み｜親子で選ぶ農園体験9選",
     "category": "家族・子育て",
     "summary": "いちご2.5kgを家族で摘むといくら？ 畑の入口、最低収穫量、車なしで行ける場所を比較。りんごの指定日や花摘み、かぼちゃ彫り、果樹園のジュース販売も紹介します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/living/nrw-fruit-picking-guide/",
     "tags": [
       "フルーツ狩り",
@@ -9269,7 +9269,7 @@
       "デュッセルドルフ",
       "NRW"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "duesseldorf-family-trip",
       "nrw-nature-relax-guide",

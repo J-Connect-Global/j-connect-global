@@ -1896,13 +1896,13 @@
     "image_credit": "Matti Blume / CC BY-SA 4.0 / Wikimedia Commons",
     "category": "芸術・文化",
     "content_type": "event",
-    "summary": "フランクフルト・ブックフェア2026の一般公開は10月9〜11日。ゲスト国チェコの「海辺の国」というテーマ、翻訳や絵本の面白さを、日本語の読者にも楽しめる視点で案内します。",
+    "summary": "終了したフランクフルト・ブックフェア2026を、ゲスト国チェコの「海辺の国」、翻訳、絵本の視点から振り返ります。次回の会期と、来場前に確認したい公式情報も案内します。",
     "url": "/germany/ja/events/frankfurt-book-fair-2026-guide/",
     "markdown_path": "/content/events/frankfurt-book-fair-2026-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-10-19",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-10-19",
     "tags": [
       "フランクフルト",
@@ -1924,7 +1924,7 @@
     "official_url": "https://www.buchmesse.de/besuchen",
     "official_sources": [
       {
-        "title": "ブックフェア主催者：来場日・一般公開時間",
+        "title": "ブックフェア主催者：2027年の来場案内",
         "url": "https://www.buchmesse.de/besuchen"
       },
       {
@@ -8136,7 +8136,7 @@
     "url": "/germany/ja/events/nrw-christmas-market-day-trips-2026/",
     "markdown_path": "/content/events/nrw-christmas-market-day-trips-2026.md",
     "canonical_url": "/germany/ja/events/nrw-christmas-market-day-trips-2026/",
-    "image_url": "/assets/img/events/nrw-christmas-market-day-trips-2026.webp",
+    "image_url": "/assets/images/living/cologne-harbour-christmas-market.webp",
     "published": true,
     "status": "published",
     "home_visible": true,
@@ -8148,14 +8148,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-07"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "title": "NRWの子連れクリスマスマーケット2026｜デュッセルドルフ・ケルン発、近場と日帰り7会場",
     "category": "季節行事",
-    "summary": "赤ちゃんと行きやすいケルン港、工作を楽しむモンシャウ、ニコラウスに会えるメローデ城など7会場を比較。2026年の開催日、家族料金、ベビーカーで使える出口、おむつ替え室、駐車場とシャトルを紹介します。",
+    "summary": "NRWとオランダ南部のクリスマスマーケット7会場を比較。クリスマス後に開く4つの行き先の最終日、ベビーカーで使える出口、おむつ替え室、洞窟の家族料金を確認できます。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "クリスマスマーケット",
       "日帰り旅行",
@@ -8165,7 +8165,7 @@
       "2026年12月",
       "アドベント"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "aachen-christmas-market-2026-guide",
       "cologne-christmas-markets-2026-guide",
@@ -8180,6 +8180,14 @@
     "event_date": "2026-11-13〜2027-01-03",
     "official_url": "",
     "official_sources": [
+      {
+        "title": "ケルン港の開催期間",
+        "url": "https://hafen-weihnachtsmarkt.de/de"
+      },
+      {
+        "title": "デュッセルドルフの祝日営業時間",
+        "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq"
+      },
       {
         "title": "ケルン港の子ども向け企画",
         "url": "https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten"
@@ -8241,10 +8249,10 @@
         "url": "https://www.visitmaastricht.com/nl/doen/events/magisch-maastricht/kerstmarkt"
       }
     ],
-    "image": "/assets/img/events/nrw-christmas-market-day-trips-2026-photo-20261202.webp",
-    "image_alt": "ドイツの木組みの家が並ぶ冬の旧市街と明かりに包まれたクリスマスマーケット",
-    "image_caption": "AI生成の編集イメージ。ドイツの木組みの家が並ぶ冬の旧市街と明かりに包まれたクリスマスマーケット。",
-    "image_credit": "J-Connect"
+    "image": "/assets/images/living/cologne-harbour-christmas-market.webp",
+    "image_alt": "ケルンのチョコレート博物館前、水辺に白い屋根の屋台が並ぶクリスマスマーケット",
+    "image_caption": "ケルン港のクリスマスマーケットを見渡す。2021年11月20日撮影。2026年の設備や屋台配置は本文の公式会場図を参照。",
+    "image_credit": "Jorge Franganillo"
   },
   {
     "slug": "nrw-ice-rinks-winter-2026-27",
@@ -11037,7 +11045,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-12-16",
-    "updated_at": "2026-12-16",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-16",
     "canonical_url": "/germany/ja/events/news/germany-good-fish-list-december-2026/",
     "official_url": "https://www.vzhh.de/guter-fisch-liste",
@@ -11577,7 +11585,7 @@
     "content_type": "news",
     "category": "文化",
     "title": "クリスマスイブを誰かと過ごす｜ケルンの地域カフェとミュールハイムの劇場が開く午後",
-    "summary": "2026年12月24日、ケルンの地域カフェとミュールハイムの劇場が14時から交流の場を開きます。定員・参加方法の違い、初めて訪れる人が気をつけたいこと、26日以降の選択肢を紹介します。",
+    "summary": "2026年12月24日にケルンの地域カフェとミュールハイムの劇場が案内した交流企画を振り返り、年末と年明けに別の催しを探すときの確認事項を紹介します。",
     "official_sources": [
       {
         "title": "Theater an der Ruhr｜24日のホワイエ開放、無料入場と事前連絡（2026年12月24日確認）",
@@ -11643,7 +11651,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-12-24",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-24",
     "canonical_url": "/germany/ja/events/news/nrw-christmas-together-2026/",
     "official_url": "https://www.theateranderruhr.de/de/kalender/stuecke/11119-alle-jahre-wieder-dieses-jahr-zusammen",

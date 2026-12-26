@@ -76,8 +76,7 @@ jobs:
               if (id === 'G024') {
                 const notice = article.locator('a[href="' + courseURL + '"]');
                 assert.equal(await notice.count(), 1);
-                const paragraph = article.locator('p').filter({ has: notice });
-                const guidance = await paragraph.textContent();
+                const guidance = await notice.evaluate(anchor => anchor.closest('p')?.textContent ?? '');
                 assert.match(guidance, lang === 'ja' ? /郵便番号/ : /postcode|postal code/i);
               }
               console.log('PASS', id, lang, width);

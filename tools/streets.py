@@ -6,7 +6,7 @@ boxes={'koeln':[('cologne','6.929,50.915,6.972,50.951'),('bonn','7.076,50.728,7.
 Path('tools/streets').mkdir(parents=True,exist_ok=True)
 def process(region):
  url='https://download.geofabrik.de/europe/germany/nordrhein-westfalen/'+region+'-regbez-latest.osm.pbf'
- path='/tmp/'+region+'.osm.pbf'
+ path='/tmp/region-'+region+'.osm.pbf'
  sp.run(['curl','-sSfL','--retry','2','--max-time','210','-o',path,url],check=True)
  print(region,os.path.getsize(path),flush=True)
  for id,bbox in boxes[region]:
@@ -31,5 +31,5 @@ def capabilities():
   r=ur.urlopen(base+'GetMap&LAYERS=de_basemapde_web_raster_farbe&STYLES=&CRS=EPSG:3857&BBOX=752000,6590000,756000,6594000&WIDTH=512&HEIGHT=512&FORMAT=image/png',timeout=40).read();print('test',len(r),r[:75],flush=True)
  except Exception as e: print(e)
 with cf.ThreadPoolExecutor(4) as pool:
- for job in cf.as_completed([pool.submit(capabilities)]+[pool.submit(process,k) for k in boxes]):
+ for job in cf.as_completed([pool.submit(process,k) for k in ('muenster','duesseldorf')]):
   if job.exception():print('Problem:',job.exception())

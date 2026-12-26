@@ -19,3 +19,7 @@ jobs:
             git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m 'Extract street references from Geofabrik OSM data (ODbL 1.0)'
             git push origin HEAD:refs/heads/build/karneval-routes-2027-1226
           fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci && npx playwright install chromium && node tools/tourism.mjs

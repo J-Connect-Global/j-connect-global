@@ -1,0 +1,131 @@
+name: Live checks for Essen and Drachenfels
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-t022-essen-drachenfels-20261226.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-essen-drachenfels:
+    if: github.head_ref == 'qa/live-t022-essen-drachenfels-20261226'
+    runs-on: ubuntu-latest
+    timeout-minutes: 11
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned Chromium test dependency
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+      - name: Exercise Essen and Drachenfels in both languages
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+
+          const origin = 'https://j-connect-global.com';
+          const manifest = async () => {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
+              {cache: 'no-store', signal: AbortSignal.timeout(20000)});
+            assert.equal(response.status, 200);
+            const value = (await response.json()).commit_sha;
+            assert.match(value, /^[a-f0-9]{40}$/);
+            return value;
+          };
+          const livePage = origin + '/germany/en/living/duesseldorf-weekend-trips/';
+          const publishedText = 'Two adults and two children in that age band pay €35';
+          let before;
+          for (let attempt = 0; attempt < 37; attempt++) {
+            const response = await fetch(livePage + '?qa=' + Date.now(),
+              {cache: 'no-store', signal: AbortSignal.timeout(15000)});
+            if (response.ok && (await response.text()).includes(publishedText)) {
+              before = await manifest();
+              break;
+            }
+            await new Promise(resolve => setTimeout(resolve, 9000));
+          }
+          assert(before, 'Updated article is not visible on the public URL.');
+          const browser = await chromium.launch();
+          const results = [];
+          try {
+            for (const lang of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+              const page = await browser.newPage({viewport: {width, height: 900}});
+              page.setDefaultTimeout(10000);
+              const errors = [], mapRequests = [];
+              page.on('pageerror', error => errors.push(error.message));
+              page.on('request', request => {
+                const url = new URL(request.url());
+                if (url.hostname === 'maps.googleapis.com' || url.hostname === 'maps.google.com' ||
+                    url.hostname === 'www.google.com' && url.pathname.startsWith('/maps')) {
+                  mapRequests.push(url.origin + url.pathname);
+                }
+              });
+              const path = '/germany/' + lang + '/living/duesseldorf-weekend-trips/';
+              const response = await page.goto(origin + path, {waitUntil:'domcontentloaded',timeout:30000});
+              assert.equal(response.status(), 200);
+              assert.equal(new URL(page.url()).pathname,path);
+              assert.equal(await page.locator('html').getAttribute('lang'),lang);
+              const text = await page.locator('.article-body').textContent();
+              for (const phrase of lang==='ja'
+                ? ['家族往復券は€35', 'トラム107番', '12〜17時']
+                : [publishedText, 'tram 107', 'Regular weekdays: 12:00–17:00']) {
+                assert(text.includes(phrase), phrase);
+              }
+              const hero = page.locator('.article-hero-image');
+              assert(await hero.evaluate(async img => { await img.decode(); return img.naturalWidth; }));
+              const toc = page.locator('.article-mobile-toc summary');
+              if (await toc.isVisible()) await toc.click();
+              const link = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+              const hash = await link.getAttribute('href');
+              await link.click();
+              assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(hash));
+              assert(await page.evaluate(value=>document.getElementById(decodeURIComponent(value.slice(1)))!==null,hash));
+              const groups = await page.locator('.article-body [data-article-gallery]').all();
+              assert(groups.length >= 6);
+              let imageCount = 1;
+              for (const index of [0, 5]) {
+                const group = groups[index];
+                assert((await group.getAttribute('data-article-gallery')).endsWith(':' + index));
+                await group.scrollIntoViewIfNeeded();
+                await group.locator('a.article-inline-image-zoom').nth(1).waitFor({state:'attached'});
+                const images = await group.locator('img').evaluateAll(async elements =>
+                  Promise.all(elements.map(async img => {
+                    img.loading = 'eager';
+                    await img.decode();
+                    return img.naturalWidth;
+                  })));
+                assert(images.length >= 2 && images.every(Boolean));
+                imageCount += images.length;
+                await group.locator('a.article-inline-image-zoom').first().click();
+                const dialog = page.locator('#jc-article-image-dialog[open]');
+                const image = dialog.locator('img');
+                const first = await image.evaluate(async img=>{await img.decode();return img.src;});
+                await dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true}).click();
+                const next = await image.evaluate(async img=>{await img.decode();return img.src;});
+                assert.notEqual(first,next);
+                await dialog.locator('.jc-article-lightbox-close').click();
+                await dialog.waitFor({state:'hidden'});
+              }
+              const scrollWidth = await page.evaluate(()=>document.documentElement.scrollWidth);
+              assert(scrollWidth <= width);
+              assert.deepEqual(errors,[]);
+              assert.deepEqual(mapRequests,[]);
+              results.push({lang,width,images:imageCount,galleries:2,toc:true,overflow:0,errors:0,earlyMaps:0});
+              console.log(JSON.stringify(results.at(-1)));
+              await page.close();
+            }
+          } finally {
+            await browser.close();
+          }
+          assert.equal(await manifest(),before,'The production deployment changed during testing.');
+          assert.equal(results.length,6);
+          console.log(JSON.stringify({deployment:before,cases:results}));
+          JS

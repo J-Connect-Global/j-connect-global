@@ -130,5 +130,7 @@
   "欧州委員会：EU税関改革と取扱手数料": "European Commission: EU customs reform and handling fees",
   "EU規則2026/2108：第20条・取扱手数料": "EU Regulation 2026/2108: Article 20 – Handling fees",
   "EU委任規則2026/2152：取扱手数料の金額": "EU Delegated Regulation 2026/2152: Amount of handling fees",
-  "ドイツ税関：郵便・通販荷物と贈り物の案内": "German Customs Authority: Guide on postal and e-commerce parcels and gifts"
+  "ドイツ税関：郵便・通販荷物と贈り物の案内": "German Customs Authority: Guide on postal and e-commerce parcels and gifts",
+  "配達時に請求を受けたら、注文画面の支払い明細と配送会社の請求書を並べてみましょう。関税（Zoll）、輸入消費税（Einfuhrumsatzsteuer）、事業者の立替手数料（Auslagepauschale）を別々に確認します。合計額が似ていても、同じ項目を二度払ったかどうかは内訳を比べないと分かりません。": "If payment is requested on delivery, compare the checkout receipt with the carrier’s invoice. Check customs duty (Zoll), import VAT (Einfuhrumsatzsteuer) and any carrier disbursement charge (Auslagepauschale) separately. Similar totals alone cannot show whether you paid the same charge twice.",
+  "欧州委員会の関税・取扱手数料の説明": "European Commission guidance on duty and handling fees"
 }

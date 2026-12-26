@@ -205,5 +205,7 @@
   "DHL：個人向け税関情報（CN22/CN23）": "DHL: Private-customer customs information and CN22/CN23",
   "DHL：国別の禁止・制限品リスト（英語PDF、2026年9月版）": "DHL: Country restrictions (English PDF, September 2026)",
   "Deutsche Post：国際郵便の手紙・はがき料金": "Deutsche Post: International letters and postcards",
-  "ドイツ税関：EU域外への郵便物の手続き": "German customs: Postal shipments outside the EU"
+  "ドイツ税関：EU域外への郵便物の手続き": "German customs: Postal shipments outside the EU",
+  "2026年のクリスマス向け差出期限はすべて過ぎました。これから日本へ送るなら、梱包後の重さと一番厚い部分を測ってから料金を比べてください。例えば厚さ4cmの箱は、重さが2kg以内でも厚さ3cmまでのPäckchen XSには入りません。追跡が必要ならPaketの条件も確認しましょう。": "The Christmas 2026 posting deadlines have passed. For a shipment to Japan, weigh the packed parcel and measure its thickest point. A box 4 cm thick exceeds the 3 cm limit for Päckchen XS even if it weighs less than 2 kg. If you need tracking, compare the Paket options as well.",
+  "DHLの日本向けサイズ・料金表": "DHL sizes and prices for Japan"
 }

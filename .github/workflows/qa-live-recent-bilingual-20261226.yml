@@ -68,4 +68,4 @@ jobs:
           assert.equal(await manifest(), expected, 'Production changed during the audit');
           console.log(JSON.stringify({deployment:expected, pages:files.length, exact:files.length-differences.length, transformed, differences}));
           assert.deepEqual(differences, []);
-                    JS
+          JS

@@ -134,7 +134,7 @@ image_url: "/assets/img/events/germany-january-2027-changes-cover-v2.webp"
 ### チェックポイント
 
 - 定期契約は、購入した交通事業者からの案内で継続条件を確認してください。解約する場合は各交通事業者の締め切りを確認しましょう。
-- Deutsche Bahn（DB）の既存契約の同意期限は2026年11月30日でした。DBのFAQによると、期限までに同意せず解約となった契約は12月31日まで再有効化できます。10月15日以降の購入者は別の同意が不要とされています。購入先の契約状態を確認してください。関連情報は「[Deutschlandticketは2027年66.80ユーロへ｜DB利用者は11月30日までに確認](/germany/ja/events/news/deutschlandticket-2027-price-consent/)」で解説しています。
+- DBの既存契約で11月30日の同意期限を逃しても、解約日が2026年12月31日なら、同日までにAbo-PortalまたはDB Navigatorで「Abo reaktivieren」を選び、表示が「aktiv」に変わったことを確認してください。解約日を過ぎてから利用を再開する場合は、DB Navigatorまたはbahn.deで新規契約が必要です。10月15日以降にDBで申し込んだ人は別途同意する必要はありません。ほかの事業者で購入した場合は購入先で確認してください。関連情報は「[ドイツチケットの値上げとDB契約の再開手順](/germany/ja/events/news/deutschlandticket-2027-price-consent/)」で解説しています。
 - 会社のジョブチケット（Jobticket）経由で利用している方は、自己負担額が変わるか人事部に確認を。
 
 ## 4. 社会保険料の「算定上限」が上がる（高所得者ほど負担増）

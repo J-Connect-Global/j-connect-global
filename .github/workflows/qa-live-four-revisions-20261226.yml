@@ -1,0 +1,150 @@
+name: Live editorial article checks
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-four-revisions-20261226.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-seasonal:
+    if: github.head_ref == 'qa/live-four-revisions-20261226'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned Chromium dependency
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+      - name: Check production pages and reader controls
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { chromium } from '@playwright/test';
+
+          const origin = 'https://j-connect-global.com';
+          const expected = "fb28a6f34ac16184e111ec6a1b204c3ca4055886";
+          const slugs = ["learn-german/christmas-new-year-greetings/","events/columns/deutsche-bahn-delays-why/","events/news/germany-gdp-q2-2026/","events/news/germany-inflation-july-2026/"];
+          async function manifest() {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
+              {cache:'no-store', signal:AbortSignal.timeout(20000)});
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          }
+          let before;
+          for (let attempt = 0; attempt < 75; attempt++) {
+            try { before = await manifest(); } catch { before = null; }
+            if (before === expected) break;
+            await new Promise(resolve => setTimeout(resolve, 8000));
+          }
+          assert.equal(before, expected, 'Unexpected production deployment');
+          const browser = await chromium.launch();
+          const outcomes = [];
+          try {
+            await Promise.all(['ja','en'].map(async lang => {
+              for (const width of [390,768,1440]) {
+                const context = await browser.newContext({viewport:{width,height:900}});
+                try {
+                  for (const slug of slugs) {
+                    const path = '/germany/' + lang + '/' + slug;
+                    const page = await context.newPage();
+                    const item = {lang,width,slug};
+                    const errors = [], maps = [];
+                    page.on('pageerror', e => errors.push(e.message));
+                    page.on('request', r => {
+                      const u = new URL(r.url());
+                      if (u.hostname === 'maps.googleapis.com' || u.hostname === 'maps.google.com' ||
+                        u.hostname === 'www.google.com' && u.pathname.startsWith('/maps')) maps.push(u.pathname);
+                    });
+                    try {
+                      const local = await readFile('.' + path + 'index.html','utf8');
+                      const response = await page.goto(origin + path,{waitUntil:'domcontentloaded',timeout:30000});
+                      assert.equal(response.status(),200);
+                      assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                      assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),origin+path);
+                      const visible = await page.evaluate(local => {
+                        const expected = new DOMParser().parseFromString(local,'text/html');
+                        const text = node => node?.textContent?.replace(/\s+/g,' ').trim();
+                        const body = document.querySelector('.article-body');
+                        const original = expected.querySelector('.article-body');
+                        if (!body || !original) return null;
+                        const actualText = text(body);
+                        const sample = [...original.querySelectorAll('p')].map(text).filter(s=>s.length>=35);
+                        return {titleEqual:text(document.querySelector('h1')) === text(expected.querySelector('h1')),
+                          descriptionEqual:document.querySelector('meta[name="description"]')?.content === expected.querySelector('meta[name="description"]')?.content,
+                          checked:sample.filter(s=>actualText.includes(s)).length,total:sample.length};
+                      },local);
+                      assert(visible?.titleEqual && visible.descriptionEqual && visible.checked >= Math.max(1,visible.total-2),JSON.stringify(visible));
+                      item.paragraphs = visible.checked;
+                      const imgs = page.locator('.article-hero-image, .article-body img').filter({visible:true});
+                      const imageResult = await imgs.evaluateAll(async all => {
+                        const sample = all.filter((img,i) => i<2 || i===all.length-1);
+                        return Promise.all(sample.map(async img => {
+                          img.loading='eager';
+                          await img.decode();
+                          return img.naturalWidth;
+                        }));
+                      });
+                      assert(imageResult.length && imageResult.every(Boolean),'Representative image failed');
+                      item.images = imageResult.length;
+                      const summary = page.locator('.article-mobile-toc summary');
+                      if (await summary.isVisible()) await summary.click();
+                      const link = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                      item.toc = await link.isVisible();
+                      if (item.toc) {
+                        const hash = await link.getAttribute('href');
+                        await link.click({timeout:8000});
+                        assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(hash));
+                      }
+                      const group = page.locator('.article-body [data-article-gallery]').first();
+                      item.gallery = await group.count() > 0;
+                      if (item.gallery) {
+                        const photos = group.locator('a.article-inline-image-zoom').filter({visible:true});
+                        await photos.first().click({timeout:8000});
+                        const dialog = page.locator('#jc-article-image-dialog[open]');
+                        const image = dialog.locator('img');
+                        const first = await image.evaluate(async img=>{await img.decode();return img.src;});
+                        const advance = dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+                        item.next = await advance.isVisible();
+                        if (item.next) {
+                          await advance.click({timeout:8000});
+                          const after = await image.evaluate(async img=>{await img.decode();return img.src;});
+                          assert.notEqual(after,first);
+                        }
+                        await dialog.locator('.jc-article-lightbox-close').click({timeout:8000});
+                        await dialog.waitFor({state:'hidden',timeout:8000});
+                      }
+                      assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
+                      assert.deepEqual(errors,[]);
+                      assert.deepEqual(maps,[]);
+                      item.ok=true;
+                    } catch (error) {
+                      item.ok=false;
+                      item.error=String(error).slice(0,700);
+                    } finally {
+                      outcomes.push(item);
+                      console.log(JSON.stringify(item));
+                      await page.close();
+                    }
+                  }
+                } finally { await context.close(); }
+              }
+            }));
+          } finally { await browser.close(); }
+          assert.equal(await manifest(), before,'Production deployment changed during testing');
+          assert.equal(outcomes.length, slugs.length * 6);
+          console.log(JSON.stringify({deployment:before,cases:outcomes.length,
+            passed:outcomes.filter(x=>x.ok).length, images:outcomes.filter(x=>x.ok).reduce((a,x)=>a+x.images,0),
+            gallery:outcomes.filter(x=>x.ok && x.gallery).length, next:outcomes.filter(x=>x.ok && x.next).length}));
+          assert(outcomes.every(x=>x.ok),'One or more cases require investigation');
+          JS

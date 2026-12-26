@@ -222,7 +222,7 @@ official_sources:
 
 ### フェンロー（Venlo）
 
-駅の向かいのリンブルフ博物館で州の歴史に触れ、昼食後にMarktの市庁舎からマース河岸まで歩く。帰りの買い物は駅へ戻る途中にまとめる。
+駅前のリンブルフ博物館から市庁舎を経てマース河岸へ。12月31日は16時閉館、2027年1月1日は休館。元日は旧市街と河岸を歩く。
 
 :::market-venue-gallery
 ![フェンローの歴史ある市庁舎](/assets/images/living/t022-venlo.webp "フェンローの歴史ある市庁舎（2019年撮影）")
@@ -238,11 +238,11 @@ official_sources:
 - **オランダ・片道**　車 40分～1時間。鉄道・バス 約1時間10分～1時間25分。RE13でVenloへ。
 - **おすすめの季節・子連れ**　通年。雨の日にも。昼寝や天候に合わせ、河岸の散歩だけを省ける。駅と博物館の間で長く歩かずに済む。
 - **現地予算と予約**　大人1人1日€30～50。公式の日時選択から購入。大人€17.50、4～17歳€8、0～3歳無料。
-- **現地の目印**　Limburgs Museum, Keulsepoort 5, Venlo。[施設・観光局の公式案内](https://www.limburgsmuseum.nl/en/tickets-and-admission/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Limburgs%20Museum%2C%20Keulsepoort%205%2C%20Venlo%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **現地の目印**　Limburgs Museum, Keulsepoort 5, Venlo。[施設・観光局の公式案内](https://www.limburgsmuseum.nl/en/tickets-and-admission/) ／ [年末年始の開館時間](https://www.limburgsmuseum.nl/openingstijden/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Limburgs%20Museum%2C%20Keulsepoort%205%2C%20Venlo%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### ナイメーヘン（Nijmegen）
 
-Valkhofparkの高台からワール川を眺め、護岸へ下りてDe Basteiへ。川の歴史を見た後、Waalkadeから行き交う貨物船を見ると展示が実景につながる。
+Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで貨物船を眺める。12月31日は15時閉館、元日は休館。遅く着いたら川岸散歩へ。
 
 :::market-venue-gallery
 ![ナイメーヘンのワール川に架かる橋](/assets/images/living/t022-nijmegen.webp "ナイメーヘンのワール川に架かる橋（2010年撮影）")
@@ -258,7 +258,7 @@ Valkhofparkの高台からワール川を眺め、護岸へ下りてDe Basteiへ
 - **オランダ・片道**　車 1時間10分～1時間35分。鉄道・バス 1時間45分～2時間30分。Arnhemで乗換。
 - **おすすめの季節・子連れ**　春～秋。雨なら川の博物館へ。高台と川岸に高低差あり。公式案内はVeerpoortの階段の代わりにカジノ横の屋外エレベーターを案内。
 - **現地予算と予約**　大人1人1日€25～50。公園と川沿いは自由散策。博物館の入口は川沿いの大通りから一本入ったLange Baan。公式のPlan your visitから入館案内へ。
-- **現地の目印**　Museum De Bastei, Lange Baan 4, Nijmegen。[施設・観光局の公式案内](https://www.debastei.nl/en/plan-your-visit/getting-here) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Museum%20De%20Bastei%2C%20Lange%20Baan%204%2C%20Nijmegen%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **現地の目印**　Museum De Bastei, Lange Baan 4, Nijmegen。[施設・観光局の公式案内](https://www.debastei.nl/en/plan-your-visit/getting-here) ／ [年末年始の開館時間](https://www.debastei.nl/nl/plan-je-bezoek/openingstijden) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Museum%20De%20Bastei%2C%20Lange%20Baan%204%2C%20Nijmegen%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### アーネム（Arnhem）
 

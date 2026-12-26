@@ -81,6 +81,8 @@ official_sources:
 
 一か月の統計だけを見て食品や燃料を大量に買う、すべての輸入品が6.1％上がると計算する、前年同月比と前月比を都合よく使い分ける、といった判断は避けます。生活への影響を知るには、輸入物価の後に公表される生産者物価と消費者物価、自分の請求書を順に見る必要があります。
 
+電気代が気になるときは、[輸出入物価の統計表](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Einfuhrpreisindex-Ausfuhrpreisindex/Tabellen/Ausfuhrpreise-Einfuhrpreise-TermsOfTrade.html)と[11月の電力価格の例](/germany/ja/events/news/germany-import-prices-november-2026/)を並べ、輸入時点の価格と家庭の請求額を別の欄に書くと、どの段階の値動きかが見えてきます。
+
 ## まとめ
 
 輸入物価6.1％上昇は、ドイツが海外から買う物や原材料の平均価格が一年前より高いことを示します。スーパーや光熱費が同じ率で、同じ日に上がるという知らせではありません。エネルギー、家電、食品など自分の支出項目ごとに、契約と実際の価格を確認するための早い手掛かりとして使ってください。

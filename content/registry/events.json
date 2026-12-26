@@ -2437,6 +2437,18 @@
     "summary": "2026年11月8日、コメルン野外博物館で聖マルティンの行列。ランタン、マントを分ける物語、人形型のパンから、ラインラントで受け継がれる秋の文化を読み解きます。",
     "official_sources": [
       {
+        "title": "LVRのラインラント方言辞典：Weckmann",
+        "url": "https://dat-portal.lvr.de/woerterbuch?page=275"
+      },
+      {
+        "title": "メヒャーニヒ市：コメルン野外博物館",
+        "url": "https://www.mechernich.de/tourismus-und-freizeit/erlebenswert/lvr-freilichtmuseum-kommern"
+      },
+      {
+        "title": "メヒャーニヒ市：2026年の聖マルティン行列一覧",
+        "url": "https://www.mechernich.de/detail/martinszuege-im-stadtgebiet-mechernich-1"
+      },
+      {
         "title": "コメルン野外博物館：2026年11月8日の聖マルティン行列",
         "url": "https://www.lvr.de/kultur/aktuelles/veranstaltungen/"
       },
@@ -2466,8 +2478,8 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-09-18",
-    "updated_at": "2026-10-19",
-    "last_verified": "2026-10-19",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/kommern-saint-martin-2026-guide/",
     "official_url": "https://www.lvr.de/kultur/aktuelles/veranstaltungen/",
     "image": "/assets/img/events/kommern-saint-martin-2026-guide-photo-20261202.webp",
@@ -2486,8 +2498,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-19",
-      "next_review_due": "2026-11-09"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-09-01"
     }
   },
   {
@@ -4676,14 +4688,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-10"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-02"
     },
     "title": "ドイツの年越し2026–27｜デュッセルドルフ・ケルンの大晦日イベント、花火規制とSilvesterの過ごし方",
     "category": "季節・文化",
-    "summary": "2026年12月31日のデュッセルドルフとケルンで、第九、ライン川の年越し船、大聖堂のライトアップを比較。公演時刻・料金と最新の花火禁止区域、家で楽しむラクレット、年越し番組、ドイツ語の挨拶も紹介します。",
+    "summary": "2026年12月31日のデュッセルドルフとケルンで、公演の販売状況、WDRの無料配信、大聖堂のライトアップ、花火禁止区域と帰りの交通を確認。家で楽しむSilvesterも紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "大晦日",
       "シルベスター",
@@ -4694,7 +4706,7 @@
       "デュッセルドルフ",
       "ケルン"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "germany-events-2027",
       "germany-public-holidays-by-state",
@@ -4707,6 +4719,18 @@
     "event_date": "2026-12-31 大晦日",
     "official_url": "https://www.duesseldorf.de/stadtrecht/3/32/2023",
     "official_sources": [
+      {
+        "title": "デュッセルドルフ市｜2026/27年の旧市街の花火禁止区域と交通規制",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt"
+      },
+      {
+        "title": "Rheinbahn｜年末年始の運行情報",
+        "url": "https://www.rheinbahn.de/Fahrplan_Weihnachten_Silvester_Neujahr"
+      },
+      {
+        "title": "KVB｜年末年始の運行情報",
+        "url": "https://www.kvb.koeln/aktuelles/weihnachten.html"
+      },
       {
         "title": "爆発物法 第1施行令（1. SprengV）第20条（年齢制限）",
         "url": "https://www.gesetze-im-internet.de/sprengv_1/__20.html"
@@ -4758,7 +4782,7 @@
     ],
     "image": "/assets/img/events/germany-silvester-fireworks-rules-photo-20261202.webp",
     "image_alt": "川沿いのヨーロッパの街の夜空を彩る大晦日の花火のイメージ",
-    "next_review": "2026-12-10",
+    "next_review": "2027-01-02",
     "image_caption": "AI生成の編集イメージ。川沿いのヨーロッパの街の夜空を彩る大晦日の花火のイメージ。",
     "image_credit": "J-Connect"
   },
@@ -7216,8 +7240,28 @@
     "content_type": "event",
     "category": "遊び・スポーツ・家族",
     "title": "エッセン・モーターショー2026｜改造車、レースカー、旧車がそろうドイツの車好きの祭典",
-    "summary": "2026年11月28日〜12月6日（11月27日はプレビューデー）、エッセン見本市会場で開かれるエッセン・モーターショーを紹介。改造車やレースカー、旧車の展示の見どころ、ドイツの車文化との関係、開場時間と入場券を整理します。",
+    "summary": "2026年のエッセン・モーターショーを、改造車・レースカー・旧車の展示とともに振り返ります。主催者が発表した2027年12月4〜12日の会期と、12月3日のプレビュー、入場券の確認先も紹介します。",
     "official_sources": [
+      {
+        "title": "エッセン・モーターショー主催者：2026年の会場構成と開場時間",
+        "url": "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-das-grosse-festival-der-automobilen-leidenschaft-2302"
+      },
+      {
+        "title": "エッセン見本市：公共交通でのアクセス",
+        "url": "https://www.messe-essen.de/besuchen/anreise"
+      },
+      {
+        "title": "エッセン・モーターショー主催者：2025年の開催報告",
+        "url": "https://www.essen-motorshow.de/press/press-texts/detail-ems/over-200000-visitors-celebrate-the-entire-world-of-automobiles-2193"
+      },
+      {
+        "title": "エッセン・モーターショー主催者：2026年の開催報告と2027年の日程",
+        "url": "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-zehn-tage-im-zeichen-der-autoliebe-2330"
+      },
+      {
+        "title": "エッセン・モーターショー主催者：2026年の前売り料金の発表",
+        "url": "https://www.essen-motorshow.de/presse/pressetexte/detail-ems/essen-motor-show-2026-das-festival-fuer-autofans-nimmt-fahrt-auf-2201"
+      },
       {
         "title": "エッセン・モーターショー公式サイト：入場券",
         "url": "https://www.essen-motorshow.de/tickets/index-6.html"
@@ -7261,8 +7305,8 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-10-30",
-    "last_verified": "2026-10-30",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/essen-motor-show-2026-guide/",
     "official_url": "https://www.essen-motorshow.de/",
     "image": "/assets/img/events/essen-motor-show-2026-guide.webp",
@@ -7281,8 +7325,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-30",
-      "next_review_due": "2026-11-26"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-09-01"
     },
     "home_badge_date": "2026-11-27",
     "home_badge_label": "プレビューデー"
@@ -8243,14 +8287,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial (operators’ official hours and prices, NRW school calendar; 26 Dec closing time unconfirmed)",
-      "last_reviewed_at": "2026-12-22",
-      "next_review_due": "2026-12-24"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-05"
     },
     "title": "NRWのアイスリンク2026/27｜デュッセルドルフ・ケルン・エッセンの期間と料金",
     "category": "遊び・スポーツ・家族",
-    "summary": "3会場で12月25日に滑れるのはデュッセルドルフだけ。2027年元日は3会場とも営業予定（デュッセルドルフは13〜19時）。祝日の営業時間、子ども料金、家族4人の貸し靴込みの総額を比べます。",
+    "summary": "大みそかに滑れるのはデュッセルドルフとケルン。元日は3会場が営業予定です。冬休みの滑走時間と、子どもを含む家族4人の貸し靴込み料金を比べます。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-12-22",
+    "last_verified": "2026-12-26",
     "tags": [
       "スケート",
       "家族向け",
@@ -8261,7 +8305,7 @@
       "2026年12月",
       "2027年1月"
     ],
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "christmas-markets-duesseldorf",
       "cologne-christmas-markets-2026-guide",
@@ -8341,7 +8385,7 @@
     "image_alt": "冬の街の屋外スケートリンクで家族が滑る様子",
     "image_caption": "AI生成の編集イメージ。実際の会場・人物を撮影したものではありません。",
     "image_credit": "J-Connect編集部（AI生成画像）",
-    "next_review": "2026-12-24"
+    "next_review": "2027-01-05"
   },
   {
     "slug": "munich-christmas-markets-2026-guide",
@@ -9059,14 +9103,14 @@
     "title": "デュッセルドルフの欧州ごみ削減週間2026｜日程・会場・Repair Café・図書館展示",
     "slug": "duesseldorf-european-week-waste-reduction-2026",
     "category": "地域イベント",
-    "summary": "2026年11月19〜30日にデュッセルドルフで行われるごみ削減週間の催しを、日付・会場・参加条件で整理。Südparkの体験ブース、プラスチック削減の講演、リサイクルクイズ、KAP1のRepair Caféと図書館展示を紹介します。",
+    "summary": "デュッセルドルフの欧州ごみ削減週間2026の開催案内を記録し、KAP1のRepair Café、図書館展示、体験ブースを紹介。現在参加できる修理カフェは主催者の日程から探せます。",
     "url": "/germany/ja/events/duesseldorf-european-week-waste-reduction-2026/",
     "markdown_path": "/content/events/duesseldorf-european-week-waste-reduction-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-11-21",
-    "updated_at": "2026-11-21",
-    "last_verified": "2026-11-21",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "デュッセルドルフ",
       "ごみ削減",
@@ -9086,6 +9130,10 @@
     "event_date": "2026-11-19〜2026-11-30",
     "official_url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/europaeische-woche-der-abfallvermeidung-vom-19-bis-zum-30-november",
     "official_sources": [
+      {
+        "title": "GarageLab：デュッセルドルフのRepair Caféと次回案内",
+        "url": "https://garage-lab.de/repair-cafe-duesseldorf/"
+      },
       {
         "title": "デュッセルドルフ市：欧州ごみ削減週間の市内プログラム（2026年11月12日）",
         "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/europaeische-woche-der-abfallvermeidung-vom-19-bis-zum-30-november"
@@ -9119,9 +9167,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（2026-11-21、デュッセルドルフ市・AWISTA・キャンペーン公式案内を照合）",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-11-24"
+      "reviewed_by": "J-Connect Global editorial",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-06-26"
     },
     "image": "/assets/images/events/duesseldorf-waste-reduction-week-2026-hero.webp",
     "image_url": "/assets/images/events/duesseldorf-waste-reduction-week-2026-hero.webp",
@@ -9228,8 +9276,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-25",
-    "updated_at": "2026-11-25",
-    "last_verified": "2026-11-25",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
     "tags": [
       "クリスマス",
       "電飾",
@@ -9248,6 +9296,10 @@
     "event_date": "2026-11-24〜2027-01-06",
     "official_url": "https://www.feuerwehrverband.de/zehn-tipps-des-deutschen-feuerwehrverbandes-fuer-ein-sicheres-weihnachtsfest/",
     "official_sources": [
+      {
+        "title": "EU公式 Your Europe：CE表示と製造者の責任",
+        "url": "https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/indexamp_en.htm"
+      },
       {
         "title": "ドイツ消防協会：クリスマスの安全対策（2025年12月17日）",
         "url": "https://www.feuerwehrverband.de/zehn-tipps-des-deutschen-feuerwehrverbandes-fuer-ein-sicheres-weihnachtsfest/"
@@ -9274,14 +9326,15 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（消防協会・VDE・消費者センター・ミュンスター市の公式情報照合）",
-      "last_reviewed_at": "2026-11-25",
-      "next_review_due": "2026-12-15"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-10-15"
     },
     "image": "/assets/img/events/christmas-lights-candles-safety-germany.webp",
     "image_caption": "AI生成の編集イメージ。実際の家庭を撮影したものではありません。",
     "image_credit": "J-Connect編集部（AI生成画像）",
     "content_type": "event",
-    "home_order": 0
+    "home_order": 0,
+    "next_review": "2027-10-15"
   },
   {
     "id": "C034",
@@ -9919,7 +9972,7 @@
       "クリスマスのお菓子",
       "レープクーヘン"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "german-christmas-dinner",
       "christmas-market-food-guide",
@@ -10020,7 +10073,7 @@
       "ケルン",
       "デュッセルドルフ"
     ],
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "germany-christmas-markets-2026",
       "christmas-market-phrases",
@@ -10195,21 +10248,21 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式資料照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-18"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-11-15"
     },
     "title": "ドイツのクリスマス料理｜イブのポテトサラダと祝日のガチョウ、家庭の献立と買い物",
     "category": "季節・文化",
     "summary": "ドイツの家庭でクリスマスに何を食べる？ 24日のポテトサラダ、25・26日のガチョウと紫キャベツ、野菜のラクレットを、2人分の材料や食材のドイツ語名、スーパーとNRWの直売価格とともに紹介します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/columns/german-christmas-dinner/",
     "tags": [
       "クリスマス料理",
       "ドイツの家庭料理",
       "食材"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "german-christmas-supermarket-sweets",
       "christmas-eve-in-germany",
@@ -10223,40 +10276,45 @@
     "official_url": "https://www.stiftshof-ramrath.de/kontakt-bestellung/",
     "official_sources": [
       {
-        "title": "予約フォーム（2026年11月29日確認）",
+        "title": "ドイツ経済研究所：2025年のポテトサラダの価格比較",
+        "url": "https://www.iwkoeln.de/presse/iw-nachrichten/christoph-schroeder-jan-wendt-kartoffelsalat-ist-im-schnitt-guenstiger-geworden.html"
+      },
+      {
+        "title": "予約フォーム（2026年12月26日確認）",
         "url": "https://www.stiftshof-ramrath.de/kontakt-bestellung/"
       },
       {
-        "title": "ドイツ食品連盟｜イブと祝日の食事調査（2022年）（2026年11月29日確認）",
+        "title": "ドイツ食品連盟｜イブと祝日の食事調査（2022年）（2026年12月26日確認）",
         "url": "https://www.lebensmittelverband.de/de/presse/pressemitteilungen/pm-20221207-die-deutschen-essen-an-heiligabend-kartoffelsalat-mit-wuerstchen"
       },
       {
-        "title": "Kerrygold｜ガチョウのもも肉・紫キャベツ・団子（2026年11月29日確認）",
+        "title": "Kerrygold｜ガチョウのもも肉・紫キャベツ・団子（2026年12月26日確認）",
         "url": "https://www.kerrygold.de/rezepte/gaensekeulen-mit-apfelrotkohl-und-kartoffelkloessen/"
       },
       {
-        "title": "ALDI SÜD｜リンゴ入り紫キャベツ煮（2026年11月29日確認）",
+        "title": "ALDI SÜD｜リンゴ入り紫キャベツ煮（2026年12月26日確認）",
         "url": "https://www.aldi-sued.de/produkt/nur-nur-natur-bio-apfelrotkohl-520-g-000000000586762001"
       },
       {
-        "title": "EDEKA｜野菜のラクレット（2026年11月29日確認）",
+        "title": "EDEKA｜野菜のラクレット（2026年12月26日確認）",
         "url": "https://www.edeka.de/rezeptwelt/rezepte/gemuese-raclette/"
       },
       {
-        "title": "Der Gänsepeter｜直売店と価格表（2026年11月29日確認）",
+        "title": "Der Gänsepeter｜直売店と価格表（2026年12月26日確認）",
         "url": "https://www.stiftshof-ramrath.de/unser-hofladen/"
       },
       {
-        "title": "Der Gänsepeter｜2026/27秋冬の価格表（PDF）（2026年11月29日確認）",
+        "title": "Der Gänsepeter｜2026/27秋冬の価格表（PDF）（2026年12月26日確認）",
         "url": "https://sac748263c4018983.jimcontent.com/download/version/1764063468/module/16747361422/name/Preisliste%2BEndkunden%2BHerbst%2BWinter%2Bab%2BKW%2B48.pdf"
       },
       {
-        "title": "連邦リスク評価研究所｜鶏肉などの加熱（2026年11月29日確認）",
+        "title": "連邦リスク評価研究所｜鶏肉などの加熱（2026年12月26日確認）",
         "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/campylobacter-der-durchfall-erreger-findet-sich-oft-auf-gefluegelfleisch/"
       }
     ],
     "image": "/assets/img/events/german-christmas-dinner.webp",
-    "image_alt": "ガチョウの脚のローストに団子と紫キャベツを添えた一皿"
+    "image_alt": "ガチョウの脚のローストに団子と紫キャベツを添えた一皿",
+    "next_review": "2027-11-15"
   },
   {
     "id": "C-XMAS-EVE",
@@ -10351,14 +10409,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式資料照合）",
-      "last_reviewed_at": "2026-11-29",
-      "next_review_due": "2026-12-18"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-11-15"
     },
     "title": "ドイツと日本のクリスマスの違い｜24〜26日の祝日、食卓、贈り物を比べる",
     "category": "季節・文化",
     "summary": "ドイツの25・26日は祝日。日本のクリスマスケーキやチキン、ドイツのイブの食事、プレゼントを開ける時刻を比べ、NRWでの買い物や日独の家族で予定を合わせる方法を紹介します。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-11-29",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/columns/german-japanese-christmas-traditions/",
     "tags": [
       "ドイツと日本",
@@ -10366,7 +10424,7 @@
       "祝日",
       "食文化"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-26",
     "related_articles": [
       "christmas-eve-in-germany",
       "german-christmas-dinner",
@@ -10380,44 +10438,45 @@
     "official_url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/",
     "official_sources": [
       {
-        "title": "NRW州の日曜・祝日法（第2条）（2026年11月29日確認）",
+        "title": "NRW州の日曜・祝日法（第2条）（2026年12月26日確認）",
         "url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
       },
       {
-        "title": "店舗営業時間法（第4条）（2026年11月29日確認）",
+        "title": "店舗営業時間法（第4条）（2026年12月26日確認）",
         "url": "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/"
       },
       {
-        "title": "内閣府「国民の祝日」（2026年11月29日確認）",
+        "title": "内閣府「国民の祝日」（2026年12月26日確認）",
         "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
       },
       {
-        "title": "deutschland.deのクリスマスの習慣（2026年11月29日確認）",
+        "title": "deutschland.deのクリスマスの習慣（2026年12月26日確認）",
         "url": "https://www.deutschland.de/en/topic/life/how-germany-celebrates-christmas"
       },
       {
-        "title": "ドイツの家庭料理3例（2026年11月29日確認）",
+        "title": "ドイツの家庭料理3例（2026年12月26日確認）",
         "url": "https://www.deutschland.de/de/topic/leben/weihnachtsessen-aus-deutschland-drei-traditionsgerichte"
       },
       {
-        "title": "日本政府観光局による日本のクリスマス紹介（ドイツ語）（2026年11月29日確認）",
+        "title": "日本政府観光局による日本のクリスマス紹介（ドイツ語）（2026年12月26日確認）",
         "url": "https://www.japan.travel/en/de/story/weihnachten-in-japan/"
       },
       {
-        "title": "不二家の沿革（2026年11月29日確認）",
+        "title": "不二家の沿革（2026年12月26日確認）",
         "url": "https://www.fujiya-peko.co.jp/company/about/history/"
       },
       {
-        "title": "日本KFCの沿革（PDF）（2026年11月29日確認）",
+        "title": "日本KFCの沿革（PDF）（2026年12月26日確認）",
         "url": "https://japan.kfc.co.jp/cmr/KFCreport2025_ALL.pdf"
       },
       {
-        "title": "日本KFCの2026年商品・価格の発表（2026年11月29日確認）",
+        "title": "日本KFCの2026年商品・価格の発表（2026年12月26日確認）",
         "url": "https://prtimes.jp/main/html/rd/p/000000500.000032088.html"
       }
     ],
     "image": "/assets/img/events/german-japanese-christmas-traditions.webp",
-    "image_alt": "いちごと火を灯したろうそくを飾った日本のクリスマスケーキ"
+    "image_alt": "いちごと火を灯したろうそくを飾った日本のクリスマスケーキ",
+    "next_review": "2027-11-15"
   },
   {
     "id": "E043",

@@ -9480,8 +9480,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-21"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-08"
     },
     "published": true,
     "title": "デュッセルドルフ発・冬の絶景日帰り4選｜ライン川の展望台、アイフェルの湖、雪の高原へ",
@@ -9489,7 +9489,7 @@
     "summary": "NRWで冬景色を楽しむ4コース。デュイスブルクの工場夜景、ドラッヘンフェルスの登山鉄道、アイフェル国立公園の湖、カーラー・アステンを、交通・駐車場・費用・子どもと歩く距離で比較します。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/living/nrw-winter-scenic-day-trips/",
     "tags": [
       "冬の日帰り",
@@ -9520,6 +9520,18 @@
       {
         "title": "www.winterberg.de｜山の紹介",
         "url": "https://www.winterberg.de/poi-detail/der-kahle-asten-5455"
+      },
+      {
+        "title": "デュイスブルク北景観公園｜年末年始の休館・特別点灯",
+        "url": "https://www.landschaftspark.de/news/offnungszeiten-im-dezember-2026/"
+      },
+      {
+        "title": "アイフェル国立公園｜ケルメターのレンジャー散策",
+        "url": "https://www.nationalpark-eifel.de/de/nationalpark-erleben/gefuehrte-wanderungen/ranger-touren/detail/Rangertour-Wilder-Kermeter-7G/"
+      },
+      {
+        "title": "ヴィンターベルク観光局｜カーラー・アステンのライブカメラ",
+        "url": "https://www.winterberg.de/service-kontakt/wetter-webcams/"
       }
     ],
     "image": "/assets/img/living/nrw-winter-scenic-day-trips.webp",
@@ -10351,7 +10363,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-year-end-sale-shopping/",
     "tags": [
@@ -10467,9 +10479,9 @@
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
-    "next_review": "2026-12-23",
+    "updated_at": "2026-12-26",
+    "last_verified": "2026-12-26",
+    "next_review": "2027-01-15",
     "canonical_url": "/germany/ja/living/dm-action-year-end-cleaning/",
     "article_standard": "2026-11",
     "tags": [
@@ -10502,8 +10514,8 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（公式の商品情報・価格・店舗案内を照合）",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-23"
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-15"
     },
     "official_sources": [
       {

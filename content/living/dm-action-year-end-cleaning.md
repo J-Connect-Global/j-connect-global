@@ -7,9 +7,9 @@ summary: "浴室の水垢、窓の拭き筋、食器の洗い物に、今ある�
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-12-15"
-last_verified: "2026-12-15"
-next_review: "2026-12-23"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-01-15"
 canonical_url: "/germany/ja/living/dm-action-year-end-cleaning/"
 article_standard: "2026-11"
 tags: ["大掃除", "dm", "Action", "水垢", "窓掃除", "日用品"]
@@ -77,7 +77,9 @@ official_sources:
 
 ## あなたはどのケース？｜売り場で見分ける7品
 
-2026年12月15日にドイツの各社公式サイトで確認した価格です。商品名を押すと公式写真と仕様が開きます。冒頭のイラストは道具の使い分けを示す一例です。実際の形やセットの中身は、下の品番と店頭の表示で照合してください。価格と在庫は店舗や時期で変わります。
+2026年12月26日にドイツの各社公式サイトで確認した価格です。商品名を押すと公式写真と仕様が開きます。冒頭のイラストは道具の使い分けを示す一例です。実際の形やセットの中身は、下の品番と店頭の表示で照合してください。価格と在庫は店舗や時期で変わります。
+
+伸縮式ワイパーを店頭で探すときは、棚札の品番3216858と、クロス2枚・スプレーボトル付きの表示を確認してください。すでに水切りと布があるなら、窓1枚を水だけで試してから買い足すものを決めると、店の表示価格が変わっても必要な出費を見積もれます。
 
 ### Actionで探す道具3点
 
@@ -180,13 +182,13 @@ dmのシャドウ通り店（Schadowstraße 64–66）は通常、月〜土曜8�
 
 ## 公式情報・参考ソース
 
-- [Spargo Mikrofasertücher](https://www.action.com/de-de/p/102235/spargo-mikrofasertucher/)（2026年12月15日確認）
-- [C&C Teleskop-Fensterabzieher](https://www.action.com/de-de/p/3216858/c-c-teleskop-fensterabzieher/)（2026年12月15日確認）
-- [Fugenbürste](https://www.action.com/de-de/p/2581914/fugenburste/)（2026年12月15日確認）
-- [Denkmit Badreiniger](https://www.dm.de/p/d/3157659/denkmit-badreiniger)（2026年12月15日確認）
-- [Denkmit Glasreiniger mit Glanzschutz-Formel](https://www.dm.de/p/d/1427532/denkmit-glasreiniger-mit-glanzschutz-formel)（2026年12月15日確認）
-- [Denkmit Spülmittel Ultra Sensitive](https://www.dm.de/p/d/1158670/denkmit-spuelmittel-ultra-sensitive)（2026年12月15日確認）
-- [Denkmit Spülmittel Ultra Pro Climate](https://www.dm.de/p/d/1299311/denkmit-spuelmittel-ultra-pro-climate)（2026年12月15日確認）
+- [Spargo Mikrofasertücher](https://www.action.com/de-de/p/102235/spargo-mikrofasertucher/)（2026年12月26日確認）
+- [C&C Teleskop-Fensterabzieher](https://www.action.com/de-de/p/3216858/c-c-teleskop-fensterabzieher/)（2026年12月26日確認）
+- [Fugenbürste](https://www.action.com/de-de/p/2581914/fugenburste/)（2026年12月26日確認）
+- [Denkmit Badreiniger](https://www.dm.de/p/d/3157659/denkmit-badreiniger)（2026年12月26日確認）
+- [Denkmit Glasreiniger mit Glanzschutz-Formel](https://www.dm.de/p/d/1427532/denkmit-glasreiniger-mit-glanzschutz-formel)（2026年12月26日確認）
+- [Denkmit Spülmittel Ultra Sensitive](https://www.dm.de/p/d/1158670/denkmit-spuelmittel-ultra-sensitive)（2026年12月26日確認）
+- [Denkmit Spülmittel Ultra Pro Climate](https://www.dm.de/p/d/1299311/denkmit-spuelmittel-ultra-pro-climate)（2026年12月26日確認）
 - [ドイツ消費者センター｜日常の掃除道具と窓の拭き方](https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/umweltfreundliche-putzmittel-vier-mittel-reichen-fuer-den-hausputz-12742)（2026年12月15日確認）
 - [ドイツ消費者センター｜家庭の洗剤と混用の注意（PDF）](https://www.verbraucherzentrale.de/media/21069/download#page=4)（2026年12月15日確認）
 - [ドイツ連邦リスク評価研究所｜子どもの誤飲事故と家庭用品の保管（PDF）](https://mobil.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf)（2026年12月15日確認）

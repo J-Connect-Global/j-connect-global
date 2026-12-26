@@ -27,6 +27,10 @@ for (const lang of ['ja', 'en']) {
 
   test(`${lang} keeps the source anchor and dated references on the outlet guide`, async ({ page }) => {
     await openRoute(page, `/germany/${lang}/living/nrw-winter-outlet-shopping/`);
+    const oldId = '3-ルールモント-12月26-27日は営業-クリスマスセールは24日まで';
+    const currentId = '3-ルールモント-12月26-27日は営業-新セールは2月14日まで';
+    await expect(page.locator(`[id="${oldId}"]`)).toHaveCount(1);
+    await expect(page.locator(`h2[id="${currentId}"] .article-anchor-alias[id="${oldId}"]`)).toHaveCount(1);
     const sources = page.locator('.reader-related-footer + .reader-sources');
     await expect(sources.locator('h2[id="公式情報-参考ソース"]')).toBeVisible();
     await expect(sources.locator('a[href*="ochtrup"]').first()).toBeVisible();

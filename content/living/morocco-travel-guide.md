@@ -9,7 +9,7 @@ summary: "ドイツからモロッコへ。マラケシュ、歴史都市、ア�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-02"
+updated_at: "2026-12-23"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/morocco-travel-guide/"
@@ -21,7 +21,7 @@ official_sources:
   - title: "日本外務省（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_124.html"
   - title: "ドイツ外務省（2026年12月2日確認）"
-    url: "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080"
+    url: "https://www.auswaertiges-amt.de/de/reiseundsicherheit/marokkosicherheit-224080"
   - title: "Eurowings（2026年12月2日確認）"
     url: "https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/DUS/nach/MA/RAK.html"
   - title: "観光局マラケシュ（2026年12月2日確認）"
@@ -30,8 +30,8 @@ official_sources:
     url: "https://www.visitmorocco.com/en/travel/fez"
   - title: "食文化（2026年12月2日確認）"
     url: "https://www.visitmorocco.com/en/travel-info/food-drinks"
-  - title: "ONCF（2026年12月2日確認）"
-    url: "https://www.oncf-voyages.ma/media/static/ar/images/Marrakech-fes.pdf"
+  - title: "ONCF（2026年9月14日からの時刻表）"
+    url: "https://www.oncf-voyages.ma/media/static/fr/images/Marrakech-Fes.pdf"
   - title: "独モロッコ関係（2026年12月2日確認）"
     url: "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/bilaterale-beziehungen/224064"
 ---
@@ -42,15 +42,36 @@ official_sources:
 
 ## 位置関係と基本ルート
 
-掲載写真は編集部が過去に撮影した記録です。施設・道路・景観の現況とは異なる場合があります。
+編集部の写真に加え、撮影者と出典を明記した写真を掲載しています。施設や道路、景観は撮影当時と異なる場合があります。
 
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
 ![主な拠点の位置関係](/assets/images/living/morocco-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
+| 地図の番号・地点 | 旅程での使い方 |
+| --- | --- |
+| [① フェズ](https://www.google.com/maps/search/?api=1&query=Bab+Bou+Jeloud+Fes) | 工房や旧市街の街歩き |
+| [② マラケシュ](https://www.google.com/maps/search/?api=1&query=Jemaa+el-Fnaa) | 広場・スーク・中庭を歩く拠点 |
+| [③ アイット・ベン・ハドゥ](https://www.google.com/maps/search/?api=1&query=Ait+Ben+Haddou) | 山越えで訪れる集落 |
+| [④ メルズーガ](https://www.google.com/maps/search/?api=1&query=Merzouga+Morocco) | 砂丘方面を訪れる場合の目印 |
+
+## 日数と目的で選ぶ旅程
+
+短い旅は一都市に泊まり、移動日を増やさずに旧市街と食を楽しむと組み立てやすくなります。下表の日数は計画の目安です。到着・出発時刻を引いた実質の滞在時間で判断してください。
+
+| 日数 | 組み方の例 | 判断のポイント |
+| --- | --- | --- |
+| 4〜5日 | マラケシュまたはフェズに連泊 | 到着空港と旧市街への移動を基準に一都市を選ぶ |
+| 7〜9日 | マラケシュ＋フェズ、途中で移動日 | 毎日観光する前提にしない |
+| 10日以上 | 二都市＋ガイド付き山・砂漠 | 移動日と悪天候の余白を確保 |
+
+## 航空券を買う前に確認する書類
+
+日本国籍で観光する場合、90日以内の滞在には査証が不要です。日本旅券は少なくとも滞在最終日まで有効である必要があります。入国後90日以内に失効する場合は入国を拒否される可能性があるため、日本外務省は渡航前の更新を勧めています。同行者は各自の旅券に応じた入国条件と、ドイツに戻るための書類を確認してください。ドイツ外務省は、ドローンの持ち込みは禁止と案内しています。
+
 ## ドイツからの便と空港
 
-マラケシュ・メナラ空港（RAK）は南部の旅、フェズ・サイス空港（FEZ）は古都周辺、カサブランカ・ムハンマド5世空港（CMN）は広域の接続を考える際の玄関口です。Eurowingsはデュッセルドルフ〜マラケシュの販売案内を掲載していますが、確認時のページには直行頻度の表示に不整合があり、週何便と固定して紹介できません。希望日の検索結果で直行・乗継、運航会社、預け荷物を確認してください。
+マラケシュ・メナラ空港（RAK）は南部の旅、フェズ・サイス空港（FEZ）は古都周辺、カサブランカ・ムハンマド5世空港（CMN）は広域の接続に便利です。Eurowingsはデュッセルドルフ〜マラケシュ線を案内しています。希望日で直行・乗継、運航会社、預け荷物を確認してください。
 
 往復空港を一つに固定すると、最後に長距離で戻る旅程になりがちです。マラケシュ着・別都市発の周遊券が取れるかを調べ、追加航空運賃と戻る交通費・宿泊費を比べます。NRWの空港名ではデュッセルドルフ（DUS）とヴェーツェ（NRN）を取り違えないことも大切です。
 
@@ -58,13 +79,29 @@ official_sources:
 
 赤みを帯びた壁、スークの路地、ジャマ・エル・フナ広場が街の印象をつくります。中庭を持つリヤドは建築を身近に感じられる宿泊形式ですが、車が入口まで入れない場合もあるため、最初の到着時の迎えを宿へ確認します。写真映えだけで宿を選ばず、夜の帰路、階段、空調も比べましょう。[マラケシュ旧市街](https://www.google.com/maps/search/?api=1&query=Medina+Marrakech)・[ジャマ・エル・フナ](https://www.google.com/maps/search/?api=1&query=Jemaa+el-Fnaa)
 
+![夕暮れのジャマ・エル・フナ広場に照明をともす屋台](/assets/images/living/morocco-jemaa-el-fnaa-2024.webp "屋台に明かりがともるジャマ・エル・フナ広場（マラケシュ、2024年撮影）")
+
 広場や市場では、人を撮る前に了承を得ます。「案内は無料」と声を掛けられても、ついていく必要はありません。道が分からなくなったときは、宿に連絡するか、信頼できる店・施設で確認する方が落ち着いて判断できます。
+
+### マラケシュで中庭か庭園を選ぶ
+
+旧市街の街歩きに組み合わせるならバイア宮殿、日陰の庭園を別の半日で楽しむならマジョレル庭園が候補です。宮殿では複数の中庭を歩きながら、床や壁のタイル、木彫、ステンドグラスの使い方を見比べられます。
+
+バイア宮殿は文化省の案内で9:00〜17:00。外国籍の非居住者の料金欄は大人100 MAD、7〜13歳50 MADです（2026年12月23日確認）。宮殿内に45〜90分を見込むのは編集部の行程例です。当日の入場枠と自分の料金区分は予約画面で確認してください。
+
+マジョレル庭園は公式サイトがオンライン購入を案内しています。庭園と博物館の券種・入場枠を選ぶ際は、訪問日の公式予約画面を確認してください。
+
+[モロッコ文化省：バイア宮殿の開館・料金](https://e-services.minculture.gov.ma/fr/tickets/palais-bahia) · [マジョレル庭園の公式案内](https://www.jardinmajorelle.com/en/)
 
 ## フェズ｜職人の町をゆっくり読む
 
 フェズのメディナには、狭い路地、工房、商店が集まり、暮らしと仕事が隣り合っています。入口となるブー・ジュルード門やネジャーリン博物館を位置の手がかりにすると、単に歩き回るより街を理解しやすくなります。宗教施設は外観を見られても入場できるとは限らないため、現地の規則を確認します。[ブー・ジュルード門](https://www.google.com/maps/search/?api=1&query=Bab+Bou+Jeloud+Fes)・[ネジャーリン博物館](https://www.google.com/maps/search/?api=1&query=Nejjarine+Museum+Fes)
 
+![青い装飾タイルがアーチを囲むフェズ旧市街のブー・ジュルード門](/assets/images/living/morocco-bab-bou-jeloud-2024.webp "フェズ旧市街の目印になるブー・ジュルード門（2024年撮影）")
+
 革の染色場などは作業の場所でもあります。見学・写真・販売の条件を先に確かめ、働く人を展示物のように扱わない配慮が必要です。古い建物の段差が多いので、歩きやすい靴と休憩場所も計画に入れましょう。
+
+マラケシュの旧市街に午前中から入れる日なら、市場の路地と広場を一つの散策にまとめ、午後は中庭のある施設や宿で休む時間を残せます。フェズでは、まず門を集合地点に決め、工房や博物館を一つの目的にすると、入り組んだ路地でも行程を調整しやすくなります。
 
 ## 山と砂漠｜短い旅行に無理に加えない
 
@@ -72,17 +109,17 @@ official_sources:
 
 ドイツ外務省はアルジェリア国境周辺と西サハラへの旅行を強く控えるよう案内し、山岳・砂漠の活動には登録された土地勘のあるガイドとグループを勧めています。自由な単独オフロード走行は旅程に含めません。冬の山越え、雨による道路状況、朝晩の寒暖差も確認します。
 
+:::photo-gallery
 ![乾燥した山々と斜面を曲がる舗装道路](/assets/images/living/morocco-editorial-014.webp "モロッコの山岳道路（2024年撮影）（撮影：J-Connect編集部）")
-
 ![川と橋の向こうに広がる土色の家並み](/assets/images/living/morocco-editorial-023.webp "アイット・ベン・ハドゥ周辺の川と集落（2024年撮影）（撮影：J-Connect編集部）")
-
 ![赤い岩山の麓に広がるヤシの緑](/assets/images/living/morocco-editorial-031.webp "モロッコの岩山とヤシ林（2024年撮影）（撮影：J-Connect編集部）")
+:::
 
+:::photo-gallery
 ![青空の下に波打つ砂丘と車輪の跡](/assets/images/living/morocco-editorial-035.webp "モロッコの砂丘の風景（2024年撮影）（撮影：J-Connect編集部）")
-
 ![斜光に照らされた砂丘の尾根と足跡](/assets/images/living/morocco-editorial-067.webp "夕方の砂丘の尾根。モロッコで撮影（2024年撮影）（撮影：J-Connect編集部）")
-
 ![夕日に染まる砂丘と遠くまで続く砂漠](/assets/images/living/morocco-editorial-077.webp "モロッコの砂丘から見た夕景（2024年撮影）（撮影：J-Connect編集部）")
+:::
 
 ## 食文化を旅のテーマにする
 
@@ -90,19 +127,13 @@ official_sources:
 
 料理名が同じでも内容は店によって違うので、ナッツ、乳製品、卵、肉の種類は注文時に確認します。メニューに写真がなくても、具材と調理法を一つずつ尋ねる方が、自分に合う食事を選びやすくなります。
 
+:::photo-gallery
 ![魚料理と肉・野菜の串焼きを盛った皿](/assets/images/living/morocco-editorial-011.webp "モロッコで撮影した魚料理と串焼きの食卓（2024年撮影）（撮影：J-Connect編集部）")
-
 ![トマト色のソースと卵が入った土鍋料理](/assets/images/living/morocco-editorial-017.webp "モロッコで撮影したタジン鍋の料理（2024年撮影）（撮影：J-Connect編集部）")
-
 ![鶏肉とレモンを盛ったタジン鍋](/assets/images/living/morocco-editorial-030.webp "モロッコで撮影した鶏肉のタジン料理（2024年撮影）（撮影：J-Connect編集部）")
+:::
 
 ## 日数・季節・鉄道と予算
-
-| 日数 | 組み方の例 | 判断のポイント |
-| --- | --- | --- |
-| 4〜5日 | マラケシュ連泊 | 広場・市場・建築・食事を中心にする |
-| 7〜9日 | マラケシュ＋フェズ、途中で移動日 | 毎日観光する前提にしない |
-| 10日以上 | 二都市＋ガイド付き山・砂漠 | 移動日と悪天候の余白を確保 |
 
 観光局はマラケシュとフェズの街歩きに3〜5月・9〜11月を案内しています。夏の内陸は暑く、冬も朝晩には防寒が必要です。ONCFの公式時刻表にはマラケシュ〜カサブランカ〜ラバト〜フェズの列車が掲載されているので、鉄道沿いの都市を組み合わせると旅程を整理しやすくなります。実際のダイヤは乗車日で検索してください。
 
@@ -110,28 +141,27 @@ official_sources:
 
 ![夜の川沿いに続く街灯と遊歩道](/assets/images/living/morocco-editorial-137.webp "モロッコの水辺の夕景（2024年撮影）（撮影：J-Connect編集部）")
 
-## 入国条件とドイツとの関係
-
-日本国籍の90日以内の短期滞在は査証不要と日本外務省が案内しています。旅券の有効期間、復路とドイツへ戻るための書類を確認してください。ドローンの個人持込みは禁止とされているため、撮影目的でも持参しません。
+## 文化交流と現代の産業
 
 ドイツとの関係では、産業・職業教育、気候・エネルギー、大学交流、文化財保存が重要です。観光の裏側にある雇用や水・エネルギーにも目を向けると、旧市街と現代の産業が同じ国でどう結びついているかを理解する助けになります。
 
 ## 写真で見る風景と暮らし
 
+:::photo-gallery
 ![コウノトリが巣を構える装飾的な塔](/assets/images/living/morocco-editorial-108.webp "モロッコで撮影した塔とコウノトリ（2024年撮影）（撮影：J-Connect編集部）")
-
 ![木々に囲まれた石積みの遺跡](/assets/images/living/morocco-editorial-120.webp "モロッコで撮影した遺跡の石積み（2024年撮影）（撮影：J-Connect編集部）")
+:::
 
 ## 公式情報・確認日
 
-以下は2026年12月2日確認。
+日本外務省の渡航基礎データ、ドイツ外務省の安全・通関案内、モロッコ観光局の両都市の案内は2026年12月23日再確認。その他の資料は2026年12月2日確認です。
 - [日本外務省](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_124.html)
-- [ドイツ外務省](https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080)
+- [ドイツ外務省](https://www.auswaertiges-amt.de/de/reiseundsicherheit/marokkosicherheit-224080)
 - [Eurowings](https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/DUS/nach/MA/RAK.html)
 - [観光局マラケシュ](https://www.visitmorocco.com/en/travel/marrakesh)
 - [観光局フェズ](https://www.visitmorocco.com/en/travel/fez)
 - [食文化](https://www.visitmorocco.com/en/travel-info/food-drinks)
-- [ONCF](https://www.oncf-voyages.ma/media/static/ar/images/Marrakech-fes.pdf)
+- [ONCF](https://www.oncf-voyages.ma/media/static/fr/images/Marrakech-Fes.pdf)
 - [独モロッコ関係](https://www.auswaertiges-amt.de/de/service/laender/marokko-node/bilaterale-beziehungen/224064)
 
 ## まとめ

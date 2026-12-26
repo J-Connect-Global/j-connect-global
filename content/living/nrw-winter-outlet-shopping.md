@@ -7,9 +7,9 @@ summary: "12月26・27日に開くのは3施設のどこか。デュッセルド
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-12-15"
-last_verified: "2026-12-15"
-next_review: "2026-12-22"
+updated_at: "2026-12-26"
+last_verified: "2026-12-24"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/nrw-winter-outlet-shopping/"
 article_standard: "2026-11"
 tags: ["アウトレット", "冬セール", "デュッセルドルフ", "オホトルプ", "ルールモント"]
@@ -29,8 +29,6 @@ official_sources:
     url: "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/services/"
   - title: "オホトルプ｜adidasの対象商品と最終価格の表示"
     url: "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/angebote/adidas_8.12.-10.01"
-  - title: "オホトルプ｜adidasの購入特典と期間"
-    url: "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachtliches-extra-bei-adidas/"
   - title: "バート・ミュンスターアイフェル｜祝日・短縮営業"
     url: "https://www.cityoutletbadmuenstereifel.com/besuch-planen/oeffnungszeiten/"
   - title: "バート・ミュンスターアイフェル｜鉄道・駐車場の案内"
@@ -44,17 +42,19 @@ official_sources:
   - title: "同施設｜WMF店舗番号と住所"
     url: "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/"
   - title: "同施設｜WMFのフライパン2点セット"
-    url: "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-pfannenset-2-teilig-4/"
+    url: "https://www.cityoutletbadmuenstereifel.com/en/catalog/wmf/mfw-pan-set-2-piece-4/"
   - title: "同施設｜WMF Perfection 670の12月開始分"
-    url: "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-perfection-670-4/"
+    url: "https://www.cityoutletbadmuenstereifel.com/en/catalog/wmf/wmf-perfection-670-4/"
   - title: "同施設｜終了済みのWMF Perfection 670の11月分"
     url: "https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-perfection-670-3/"
   - title: "同施設｜Camel Activeの点数別割引"
     url: "https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/early-winter-sale/"
+  - title: "同施設｜Camel Activeの新しいセール"
+    url: "https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/sale-22/"
   - title: "ルールモント｜日付別の営業時間、車と鉄道での行き方"
     url: "https://www.mcarthurglen.com/de/Outlets/nl/designer-outlet-roermond/directions/"
-  - title: "ルールモント｜クリスマスセールの期間と対象"
-    url: "https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/whats-on/christmas-sale/"
+  - title: "ルールモント｜12月26日開始のセールと対象"
+    url: "https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/whats-on/sale/"
   - title: "ルールモント｜ブランド別の割引条件"
     url: "https://www.mcarthurglen.com/de/outlets/nl/designer-outlet-roermond/angebote/"
   - title: "ルールモント｜通常駐車場の料金"
@@ -86,8 +86,11 @@ official_sources:
 | 28〜30日（月〜水） | 10〜21時 | 通常10〜19時 | 9〜22時 |
 | 31日（木） | 10〜15時 | 10〜14時 | 9〜17時 |
 | 2027年1月1日（金） | 休業 | 年明けの営業表を確認 | 休業 |
+| 2027年1月2日（土） | 10〜21時 | 通常土曜10〜19時。個別店を確認 | 9〜22時 |
 
 ②の祝日一覧は確認時点で2026年分までです。出発前に[①の年末営業](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachten/)、[②の特別営業時間](https://www.cityoutletbadmuenstereifel.com/besuch-planen/oeffnungszeiten/)、[③の日別営業時間](https://www.mcarthurglen.com/de/Outlets/nl/designer-outlet-roermond/directions/)で来店日を照合してください。
+
+12月26・27日にドイツ側が休みなら③、年明けに待てるなら1月2日の①と③を比べられます。①は冬セール期間内、③も12月26日から2027年2月14日までの新しいセール期間内です。③のクリスマスセールは12月24日で終了しました。施設の営業時間と各店舗の割引条件・対象商品は別々に確認してください。②は2027年の特別営業時間を確認できなかったため、通常の土曜時間を目安に、目当ての店舗へ確認してください。
 
 ## あなたはどのケース？｜靴、調理器具、日曜の買い物
 
@@ -112,7 +115,7 @@ Designer Outlet OchtrupはLaurenzstraße 55, 48607 Ochtrup。[施設の交通案
 
 施設のクリスマス案内では、冬セールは12月10日から2027年1月9日まで。対象品のアウトレット価格からさらに最大50％引きです。12月11日の夜間営業と当日用の託児案内は終了しています。
 
-ブランドごとの日付は別です。[adidasの追加割引](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/angebote/adidas_8.12.-10.01)は12月8日〜1月10日、対象品が最大30％引き。「Endpreis wie ausgezeichnet」とあれば、表示額がすでに最終価格です。[200ユーロ以上の購入特典](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachtliches-extra-bei-adidas/)は12月24日まで、在庫限りで1会計につき一つです。
+ブランドごとの日付は別です。[adidasの追加割引](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/angebote/adidas_8.12.-10.01)は12月8日〜1月10日、対象品が最大30％引き。「Endpreis wie ausgezeichnet」とあれば、表示額がすでに最終価格です。
 
 ![白いアッパーに黒い3本線とガムソールのadidas Samba OGの参考写真](/assets/images/living/winter-outlets-adidas-samba-og.webp "Samba OGの一例（2024年10月）。店頭在庫や割引対象は品番ごとに要確認")
 
@@ -129,7 +132,7 @@ City Outlet Bad Münstereifelでは、通りを歩いて一店ずつ回ります
 
 駅側からなら、先に[Jack Wolfskin（Wertherstraße 67、30番店）](https://www.cityoutletbadmuenstereifel.com/katalog/jack-wolfskin/)で上着を試し、南へ歩いて[WMF（Orchheimer Straße 16、20番店）](https://www.cityoutletbadmuenstereifel.com/katalog/wmf/)へ。台所用品を先に買うと、箱を抱えて試着室を探すことになります。鉄道で持ち帰る大きさか迷うなら、会計前に箱を見せてもらいましょう。
 
-上着の売り場にある[最大70％引き](https://www.cityoutletbadmuenstereifel.com/katalog/jack-wolfskin/sale-20/)は、メーカー希望小売価格（UVP）が基準。12月31日までで他の割引との併用はできません。①の最大50％と比べるには、同じ品番で支払額をそろえて見ます。
+上着の売り場にある[最大70％引き](https://www.cityoutletbadmuenstereifel.com/katalog/jack-wolfskin/sale-20/)は、メーカー希望小売価格（UVP）が基準。12月31日までで他の割引との併用はできません。1月2日にはこの特典は期限外です。①の最大50％と比べるには、同じ品番で支払額をそろえて見ます。
 
 値札に「Angebot abgelaufen」とあれば、その特売は終了です。WMFの全自動コーヒーマシンを例に、同じ店の新旧の案内を並べてみましょう。
 
@@ -137,17 +140,17 @@ City Outlet Bad Münstereifelでは、通りを歩いて一店ずつ回ります
 | --- | --- | --- |
 | Perfection 670（11月17〜30日） | 666ユーロ | 終了。今の予算には使わない |
 | Perfection 670（12月4日〜2027年1月31日） | 699ユーロ | 11月との差は33ユーロ。型番と付属品も確認 |
-| フライパン2点（12月4〜31日） | 59.99ユーロ | どちらも28cm。ステンレス製1点と焦げ付き防止加工1点 |
+| フライパン2点（12月4〜31日） | 59.99ユーロ | どちらも28cm。ステンレス製1点と焦げ付き防止加工1点。1月2日は期限外 |
 
-同じ型番でも、[11月の終了告知](https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-perfection-670-3/)と[12月開始の案内](https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-perfection-670-4/)では値段が違います。[フライパンの組み合わせ](https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-pfannenset-2-teilig-4/)も、28cmを二つ置けるか、使うコンロやふたに合うかまで考えると、必要な買い物かどうかが見えてきます。
+同じ型番でも、[11月の終了告知](https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-perfection-670-3/)と[12月開始の案内](https://www.cityoutletbadmuenstereifel.com/en/catalog/wmf/wmf-perfection-670-4/)では値段が違います。[フライパンの組み合わせ](https://www.cityoutletbadmuenstereifel.com/en/catalog/wmf/mfw-pan-set-2-piece-4/)も、28cmを二つ置けるか、使うコンロやふたに合うかまで考えると、必要な買い物かどうかが見えてきます。
 
-## ③ ルールモント｜12月26・27日は営業、クリスマスセールは24日まで [Google マップ](https://www.google.com/maps/search/?api=1&query=51.200453%2C5.990022)
+## ③ ルールモント｜12月26・27日は営業、新セールは2月14日まで [Google マップ](https://www.google.com/maps/search/?api=1&query=51.200453%2C5.990022)
 
 ![ルールモントのカゼルネ広場から見たレンガ造りの入口と中央の通路](/assets/images/living/l584-roermond-kazerneplein.webp "Kazerneplein側から見た入口（2011年5月）。店舗や看板は撮影当時のもの")
 
 Designer Outlet RoermondはオランダのStadsweide 2, 6041 TD Roermond。[施設の案内](https://www.mcarthurglen.com/de/Outlets/nl/designer-outlet-roermond/directions/)では、車ならデュッセルドルフから約45分、徒歩ならルールモント駅から約15分です。渋滞や入庫待ち、荷物を持った帰りは余裕をみましょう。
 
-26・27日は9〜22時と長く開きますが、対象ブランドのアウトレット価格からさらに最大30％引きという[クリスマスセール](https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/whats-on/christmas-sale/)は12月4〜24日です。26日以降に行くなら、[ブランド別の特典](https://www.mcarthurglen.com/de/outlets/nl/designer-outlet-roermond/angebote/)で来店日が期間に入っているものを探してください。
+26・27日は9〜22時と長く開きます。12月24日でクリスマスセールは終了しましたが、12月26日から2027年2月14日まで[新しいセール](https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/whats-on/sale/)が開催されます。公式案内では参加ブランドのアウトレット価格からさらに最大50％引きです。全店舗・商品に適用されるわけではないため、[ブランド別の特典](https://www.mcarthurglen.com/de/outlets/nl/designer-outlet-roermond/angebote/)で来店日の条件を確認してください。
 
 車で行くなら、[通常駐車場は1日7ユーロ](https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/services/)です。鉄道で行く場合は[ドイツ鉄道](https://www.bahn.de/service/fahrplaene/)と[オランダ鉄道](https://www.ns.nl/en)で、国境を越えて戻る区間の運賃と接続まで確認します。
 
@@ -170,7 +173,7 @@ Designer Outlet RoermondはオランダのStadsweide 2, 6041 TD Roermond。[施�
 ## 落とし穴｜割引の基準、まとめ買い、贈り物の交換
 
 - 同じ「最大」でも基準が違います。仮に希望小売価格が100ユーロで70％引きなら30ユーロ。アウトレット価格60ユーロからさらに50％引きでも30ユーロです。
-- [②のCamel Active](https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/early-winter-sale/)では12月14〜21日、値下げ済みの品を2点買うと20％引き、3点なら30％引き。仮に各50ユーロなら2点で80ユーロ、3点で105ユーロ。追加の1点に25ユーロ払う計算です。
+- [②のCamel Active](https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/early-winter-sale/)の12月14〜21日の点数別割引は終了しました。12月21日から2027年1月11日までは[別のセール](https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/sale-22/)で、公式案内では全商品20％、一部商品30％引きです。割引基準や併用可否は店頭で確認してください。旧特典を仮定した計算例では、各50ユーロで2点が20％引き、3点が30％引きなら、2点で80ユーロ、3点で105ユーロ。追加の1点には25ユーロを払います。
 - [ドイツ消費者センターの案内](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498)によると、ドイツの店頭で買った不具合のない商品の自己都合交換は店の対応次第です。贈り物は交換期限、別店舗での可否、必要な控えを会計前に確認。③はオランダの店舗なので購入店に条件を尋ねます。
 
 ## そのまま使えるドイツ語
@@ -187,25 +190,25 @@ Designer Outlet RoermondはオランダのStadsweide 2, 6041 TD Roermond。[施�
 
 ## 公式情報・参考ソース
 
-- [オホトルプ｜冬セールと年末年始の営業時間](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachten/)（2026年12月15日確認）
+- [オホトルプ｜冬セールと年末年始の営業時間](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachten/)（2026年12月26日確認）
 - [オホトルプ｜駅からの歩き方、通常の営業時間](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/plane-deinen-besuch/)（2026年12月15日確認）
 - [オホトルプ｜駐車場とサービス](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/services/)（2026年12月15日確認）
-- [オホトルプ｜adidasの対象商品と最終価格の表示](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/angebote/adidas_8.12.-10.01)（2026年12月15日確認）
-- [オホトルプ｜adidasの購入特典と期間](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachtliches-extra-bei-adidas/)（2026年12月15日確認）
-- [バート・ミュンスターアイフェル｜祝日・短縮営業](https://www.cityoutletbadmuenstereifel.com/besuch-planen/oeffnungszeiten/)（2026年12月15日確認）
+- [オホトルプ｜adidasの対象商品と最終価格の表示](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/angebote/adidas_8.12.-10.01)（2026年12月26日確認）
+- [バート・ミュンスターアイフェル｜祝日・短縮営業](https://www.cityoutletbadmuenstereifel.com/besuch-planen/oeffnungszeiten/)（2026年12月26日確認）
 - [バート・ミュンスターアイフェル｜鉄道・駐車場の案内](https://www.cityoutletbadmuenstereifel.com/besuch-planen/anfahrt/)（2026年12月15日確認）
 - [バート・ミュンスターアイフェル｜開催中の特売一覧](https://www.cityoutletbadmuenstereifel.com/angebote/)（2026年12月15日確認）
 - [同施設｜Jack Wolfskinの住所](https://www.cityoutletbadmuenstereifel.com/katalog/jack-wolfskin/)（2026年12月15日確認）
-- [同施設｜Jack Wolfskinのメーカー希望小売価格からの値引き](https://www.cityoutletbadmuenstereifel.com/katalog/jack-wolfskin/sale-20/)（2026年12月15日確認）
+- [同施設｜Jack Wolfskinのメーカー希望小売価格からの値引き](https://www.cityoutletbadmuenstereifel.com/katalog/jack-wolfskin/sale-20/)（2026年12月26日確認）
 - [同施設｜WMF店舗番号と住所](https://www.cityoutletbadmuenstereifel.com/katalog/wmf/)（2026年12月15日確認）
-- [同施設｜WMFのフライパン2点セット](https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-pfannenset-2-teilig-4/)（2026年12月15日確認）
-- [同施設｜WMF Perfection 670の12月開始分](https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-perfection-670-4/)（2026年12月15日確認）
-- [同施設｜終了済みのWMF Perfection 670の11月分](https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-perfection-670-3/)（2026年12月15日確認）
-- [同施設｜Camel Activeの点数別割引](https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/early-winter-sale/)（2026年12月15日確認）
+- [同施設｜WMFのフライパン2点セット](https://www.cityoutletbadmuenstereifel.com/en/catalog/wmf/mfw-pan-set-2-piece-4/)（2026年12月26日確認）
+- [同施設｜WMF Perfection 670の12月開始分](https://www.cityoutletbadmuenstereifel.com/en/catalog/wmf/wmf-perfection-670-4/)（2026年12月26日確認）
+- [同施設｜終了済みのWMF Perfection 670の11月分](https://www.cityoutletbadmuenstereifel.com/katalog/wmf/wmf-perfection-670-3/)（2026年12月26日確認）
+- [同施設｜Camel Activeの点数別割引](https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/early-winter-sale/)（2026年12月26日確認）
+- [同施設｜Camel Activeの新しいセール](https://www.cityoutletbadmuenstereifel.com/katalog/camel-active/sale-22/)（2026年12月26日確認）
 - [ルールモント｜日付別の営業時間、車と鉄道での行き方](https://www.mcarthurglen.com/de/Outlets/nl/designer-outlet-roermond/directions/)（2026年12月15日確認）
-- [ルールモント｜クリスマスセールの期間と対象](https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/whats-on/christmas-sale/)（2026年12月15日確認）
+- [ルールモント｜12月26日開始のセールと対象](https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/whats-on/sale/)（2026年12月26日確認）
 - [ルールモント｜ブランド別の割引条件](https://www.mcarthurglen.com/de/outlets/nl/designer-outlet-roermond/angebote/)（2026年12月15日確認）
-- [ルールモント｜通常駐車場の料金](https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/services/)（2026年12月15日確認）
+- [ルールモント｜通常駐車場の料金](https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/services/)（2026年12月26日確認）
 - [ドイツ鉄道｜日付・目的駅別の乗り継ぎ](https://www.bahn.de/service/fahrplaene/)（2026年12月15日確認）
 - [オランダ鉄道｜運賃と運行状況](https://www.ns.nl/en)（2026年12月15日確認）
 - [ドイツ消費者センター｜贈り物の店頭交換と不具合の違い](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498)（2026年12月15日確認）

@@ -299,7 +299,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ハッセルト（Hasselt）
 
-日本庭園で池の鯉、滝、鐘を順に見て、昼は庭園でピクニック。午後は市中心部のGrote Marktへ。車なら庭園を最初の目的地にすると往復の市内移動を減らせる。
+開園期は日本庭園の鯉の池、滝、鐘を巡ってからGrote Marktへ。車なら庭園を先に。休園中は駅から旧市街を抜け、Kolonel DusartpleinのWinterlandへ（2027年1月3日まで）。
 
 :::market-venue-gallery
 ![ハッセルトの日本庭園](/assets/images/living/t022-hasselt.webp "ハッセルトの日本庭園（2026年撮影）")
@@ -313,9 +313,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ベルギー・片道**　車 1時間30分〜2時間。鉄道・バス 3時間45分〜4時間45分。ケルン・リエージュ経由でHasselt駅、庭園までの市内移動は別。
-- **おすすめの季節・子連れ**　桜を楽しむ春、葉の色が変わる秋。観光局は園内をベビーカー向けと案内。池の縁では手をつなぎ、ベンチを折り返し地点に。
+- **おすすめの季節・子連れ**　春は桜、秋は紅葉。園内はベビーカーで回れ、池の縁では手をつなぐ。Winterlandは入場無料、スケートなどは有料。市場は2026年12月31日と最終日1月3日は18時まで、元日は12時から。
 - **現地予算と予約**　大人1人1日€20〜40。観光局の大人参考料金は€7。2026年11月1日〜2027年3月1日は休園案内がある。開園日と催事はリンク内の庭園公式で確認。
-- **現地の目印**　日本庭園、Gouverneur Verwilghensingel 15, 3500 Hasselt。[施設・観光局の公式案内](https://www.visitlimburg.be/en/what-to-do/japanese-garden-hasselt) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%AC%E5%BA%AD%E5%9C%92%E3%80%81Gouverneur%20Verwilghensingel%2015%2C%203500%20Hasselt%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
+- **現地の目印**　日本庭園、Gouverneur Verwilghensingel 15, 3500 Hasselt。[施設・観光局の公式案内](https://www.visitlimburg.be/en/what-to-do/japanese-garden-hasselt) ／ [Winterland日程（2026-12-26確認）](https://www.winterland.be/nl/info/faq) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%AC%E5%BA%AD%E5%9C%92%E3%80%81Gouverneur%20Verwilghensingel%2015%2C%203500%20Hasselt%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ### ルーヴェン（Leuven）
 

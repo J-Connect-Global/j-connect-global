@@ -62,7 +62,7 @@ image_credit: "J-Connect"
 
 *Ich kann die App nicht nutzen. Können Sie mir eine Ersatzbescheinigung auf Papier ausstellen?*
 
-「アプリが使えません。紙の代替証明書を発行していただけますか？」。こちらは保険者への質問です。受診日に間に合うか、受け取り方も確認しましょう。
+「アプリが使えません。紙の代替証明書を発行していただけますか？」。こちらは保険者への質問です。受診日に間に合うか、受け取り方も確認しましょう。電子証明を依頼したあと、診療所に「Ist die Ersatzbescheinigung bei Ihnen angekommen?（代替証明書はそちらに届きましたか？）」と聞く練習をしておくと、受診前に受領を確認できます。
 
 [ドイツ連邦保険医協会（KBV）の保険証と代替証明の案内](https://www.kbv.de/praxis/praxisfuehrung/egk)
 

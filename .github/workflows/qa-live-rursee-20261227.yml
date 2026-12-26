@@ -122,7 +122,7 @@ jobs:
                       const targetPhoto = rurseesection ? 't022-rursee' : 'hamburg-route62-altona-fog-2024';
                       const launch = textBody.locator('a.article-inline-image-zoom[href*="'+targetPhoto+'"]').first();
                       await launch.scrollIntoViewIfNeeded();
-                      if (rurseesection) await textBody.locator('.is-gallery-ready[data-article-gallery]').filter({has:launch}).waitFor({state:'visible',timeout:12000});
+                      if (rurseesection) await page.locator('[data-article-gallery="duesseldorf-weekend-trips-venue-galleries:14"].is-gallery-ready').waitFor({state:'visible',timeout:12000});
                       const source = new URL(await launch.getAttribute('href'),page.url()).pathname;
                       await launch.click({timeout:8000});
                       const dialog = page.locator('#jc-article-image-dialog[open]');

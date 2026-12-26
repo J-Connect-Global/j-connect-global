@@ -7,7 +7,7 @@
     "/germany/ja/events/news/", "/germany/ja/events/columns/",
     "/germany/ja/learn-german/resources/"
   ]);
-  const thumbnailSelector = "img.home-card-image, img.article-card-image, img.edition-hero-image, img.search-result-image, .jcr-result img";
+  const thumbnailSelector = "img.home-card-image, img.article-card-image, [data-living-card] .life-media img, img.edition-hero-image, img.search-result-image, .jcr-result img";
   const headingSelector = "[data-news-card] h3, [data-living-card] h3";
   const targetSelector = thumbnailSelector + ", " + headingSelector;
   const seen = new Set();

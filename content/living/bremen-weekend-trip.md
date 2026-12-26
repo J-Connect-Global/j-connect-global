@@ -233,6 +233,10 @@ image_credit: "Wickler / Wikimedia Commons / CC BY-SA 3.0"
 
 **確認手順**　帰りは交通事業者BSAGの経路検索に、旧市街側の「Domsheide」と駅の「Hauptbahnhof」を入力し、当日の乗り場と所要時間を見ます。乗車予定の列車から逆算し、⑦を見学する余裕がなければ①へ直行しましょう。
 
+**市内の切符**　旧市街から駅へ1回だけ乗るなら、経路検索で短距離券（KurzstreckenTicket）が出る便かを確認。ブレーメン市内の大人普通片道券は3.40ユーロ、1人用1日券は9.50ユーロです。2027年1月1日からは3.50ユーロと9.80ユーロ。普通片道券を3枚買うより1日券が安く、6〜14歳は1日券1枚につき3人まで追加料金なしで同伴できます。
+
+[VBNの片道券・短距離券](https://www.vbn.de/tickets/einzeltickets) ／ [VBNの1日券](https://www.vbn.de/tickets/tagestickets)
+
 列車の運行情報は[鉄道旅行ガイド](/germany/ja/living/germany-train-travel-guide/#公式アプリを-切符売り場-だけにしない)、駅で乗り場や遅延について尋ねるときは[旅行で使うドイツ語](/germany/ja/learn-german/travel-german-phrases/#駅でホーム-乗換-遅延を確認する)を参考にしてください。
 
 ## まとめ

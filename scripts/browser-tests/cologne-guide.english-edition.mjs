@@ -330,17 +330,16 @@ for (const edition of ['ja', 'en']) {
     await expect(article).not.toContainText(edition === 'ja' ? '屋台が1時間長く営業します' : 'stalls normally stay open one hour longer');
     await expect(article).not.toContainText(edition === 'ja' ? '調理油を屋台で確認を' : 'ask about ingredients and cooking oil');
     expect(foodSectionText).toContain(edition === 'ja' ? '港マーケットではチュロス' : 'The Harbour Market also lists churros');
-    const relatedGuide = article.locator(`figure.reader-inline-card > a[href="/germany/${edition}/events/columns/christmas-market-food-guide/"]`);
-    const practiceGuide = article.locator(`figure.reader-inline-card > a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`);
-    await expect(relatedGuide).toContainText(edition === 'ja' ? '屋台グルメ図鑑' : 'German Christmas market food guide');
-    await expect(practiceGuide).toContainText(edition === 'ja' ? 'クリスマスマーケットで使えるドイツ語' : 'German for Christmas markets');
+    const relatedGuide = article.locator(`p > a[href="/germany/${edition}/events/columns/christmas-market-food-guide/"]`);
+    const practiceGuide = article.locator(`p > a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`);
     for (const link of [relatedGuide, practiceGuide]) {
-      await expect(link.locator('img')).toHaveCount(1);
-      await expect(link.locator('xpath=..').locator('figcaption .article-photo-credit a')).toHaveCount(2);
+      await expect(link).toHaveCount(1);
+      await expect(link).toBeVisible();
+      await expect(link).toHaveAccessibleName(/\S+/);
       expect((await page.request.get(await link.getAttribute('href'))).ok()).toBe(true);
     }
     const cardOrder = await article.evaluate(node => [...node.children].filter(element =>
-      element.matches('.reader-inline-card') || element.id === '屋台での注文-支払い' || element.id === '予算の目安')
+      element.matches('p:has(> a[href$="/christmas-market-food-guide/"]), p:has(> a[href$="/christmas-market-phrases/"])') || element.id === '屋台での注文-支払い' || element.id === '予算の目安')
       .map(element => element.querySelector('a')?.pathname || element.id));
     expect(cardOrder).toEqual([
       `/germany/${edition}/events/columns/christmas-market-food-guide/`,

@@ -19368,6 +19368,19 @@
         "/assets/images/events/karneval-2027/aachen-09-768w.webp",
         "/assets/images/events/karneval-2027/aachen-09-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Theater-an-der-Ruhr-2016.jpg",
+      "author": "Tuxyso",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/muelheim-theater-an-der-ruhr-2016.webp",
+        "/assets/images/events/muelheim-theater-an-der-ruhr-2016-768w.webp",
+        "/assets/images/events/muelheim-theater-an-der-ruhr-2016-480w.webp"
+      ]
     }
   ]
 }

@@ -59,5 +59,14 @@
   "音声・字幕の言語、上映時間、予約の要否、上映後企画の有無を確認します。大学や小規模会場では無料でも席数に限りがある場合があります。アクセシビリティが必要な人は、字幕、車いす席、段差、音声補助を会場へ尋ねてください。": "Check the audio and subtitle languages, running time, booking requirements and any post-screening event. Even a free university screening can fill up. If you have accessibility requirements, ask about captions, wheelchair spaces, steps and assistive listening equipment.",
   "夜の細かな帰宅計画を記事の主役にはしませんが、ケルンなど別都市の上映へ行く場合は、終了時刻と最終的な帰路だけは確認します。": "For an evening screening in another city, such as Cologne, check when the programme ends and how you will get home.",
   "ボンで日本映画を見る価値は、日本語の作品を海外で再生することだけではありません。誰が選び、どんな字幕で、どの観客と見るかによって、作品の意味が新しく開かれます。一本を「日本の紹介」として消費せず、その時代、作り手、翻訳、観客の反応まで見ると、映画イベントは文化交流の場になります。": "In Bonn, the curator, the subtitles and the people sitting around you all become part of the experience of watching a Japanese film. Notice which moment draws a response, and take that observation into the conversation afterwards. A screening can tell you something about both the place the film came from and the place where you saw it.",
-  "上映日、言語、字幕、料金、予約条件は企画ごとに変わります。映画館、大学、主催団体の最新案内を確認してください。": "Dates, audio and subtitle languages, prices and booking conditions vary. Check the latest listing from the cinema, university or organiser."
+  "上映日、言語、字幕、料金、予約条件は企画ごとに変わります。映画館、大学、主催団体の最新案内を確認してください。": "Dates, audio and subtitle languages, prices and booking conditions vary. Check the latest listing from the cinema, university or organiser.",
+  "まずボン・キネマテークの上映一覧から作品を開き、会場、開始時刻、音声と字幕の説明を確認します。2025年12月にボンで上映された『東京ゴッドファーザーズ』は OmeU 表記で、作品ページに日本語音声・英語字幕と明記されていました。": "Start with the Bonner Kinemathek’s programme. Open the film listing to check the venue, start time, spoken language and subtitles. The December 2025 Bonn screening of Tokyo Godfathers was labelled OmeU, and the listing confirmed Japanese audio with English subtitles.",
+  "OmU は字幕付きの原語版という意味です。字幕の言語まで表記されていない場合は、「Welche Untertitelsprache hat die Vorstellung?」（この上映の字幕は何語ですか）と会場に聞けます。": "OmU means the film is shown in its original language with subtitles. If the subtitle language is unclear, ask the cinema, “Welche Untertitelsprache hat die Vorstellung?” (What language are the subtitles in for this screening?)",
+  "ボンで日程が合わなければ、ケルン日本文化会館のカレンダーで Film の企画を探します。デュッセルドルフの特集も候補にするなら、先に会場別の予約方法を見ておくと選びやすくなります。": "If the Bonn dates do not work, look for film events in the Japan Foundation Cologne calendar. If you also consider the Düsseldorf festival, check how booking works at each venue before choosing a screening.",
+  "夜の上映後は、会場を出られる時刻で帰りの経路を検索します。トークまで残る日は、最後に乗れる列車を一つ保存しておきましょう。": "For an evening screening, plan your return from the time you can leave the venue. If you stay for the discussion, save the last train you can take.",
+  "ボン・キネマテークの上映案内": "Bonner Kinemathek programme",
+  "ボン・キネマテークの『東京ゴッドファーザーズ』上映記録": "Bonner Kinemathek’s Tokyo Godfathers screening record",
+  "ケルン日本文化会館の催しカレンダー": "Japan Foundation Cologne event calendar",
+  "デュッセルドルフ日本映画祭の予約・会場": "Booking and venues for Düsseldorf’s Japanese film festival",
+  "列車の種類と乗り換えを確認": "Train types and connections"
 }

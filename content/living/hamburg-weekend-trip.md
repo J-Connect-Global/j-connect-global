@@ -188,7 +188,7 @@ image_credit: "Tony Webster / Wikimedia Commons / CC BY 2.0"
 
 2日目の朝は、緑の丸屋根の塔を目印に船着き場へ。港めぐりの観光船を意味する Hafenrundfahrt と、公共交通のフェリー Fähre が同じ一帯から出ます。公共フェリー62番は行き先表示 Finkenwerder を確認。通常はBrücke 3ですが、日付によって桟橋が変わります。
 
-**冬の乗り場と年末ダイヤ**　hvvの[62番の時刻表（PDF）](https://www.hvv.de/resource/blob/146504/caf0847d0f44b3af4e62bdd93e399242/hvv_linienfahrplan_F62.pdf)では2027年2月14日〜3月21日、⑥の発着はBrücke 1（1番桟橋）です。大晦日は[HADAGの特別ダイヤ案内](https://hadag.de/de/linien/)に従い、hvvの乗換検索で実際に乗る日時と帰りの便を確認します。
+**冬の乗り場と年末ダイヤ**　hvvの[62番の時刻表（PDF）（2026年12月26日確認）](https://www.hvv.de/resource/blob/146504/caf0847d0f44b3af4e62bdd93e399242/hvv_linienfahrplan_F62.pdf)では2027年2月14日〜3月21日、⑥の発着はBrücke 1（1番桟橋）です。大晦日は[HADAGの特別ダイヤ案内（2026年12月26日確認）](https://hadag.de/de/linien/)に従い、hvvの乗換検索で実際に乗る日時と帰りの便を確認します。
 
 船が岸を離れたら、川の両側を見比べましょう。北岸では魚市場の競り場の建物やドックランドのオフィスビルが近づき、対岸にはブローム・ウント・フォスの造船所のドックが見えます。大きな船が来ていない時間も、岸に沿ってどこまでドックが延びているのかを追うと、その規模が分かります。
 

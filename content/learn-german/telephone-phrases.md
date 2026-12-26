@@ -7,8 +7,8 @@ summary: "ドイツ語の電話で、名乗る、用件を伝える、担当者�
 status: "published"
 published: true
 published_at: "2026-06-20"
-updated_at: "2026-12-23"
-last_verified: "2026-08-01"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
 tags: ["電話", "予約", "聞き返し", "留守番電話", "A1", "A2"]
 canonical_url: "/germany/ja/learn-german/telephone-phrases/"
 image_alt: "自宅で笑顔で電話をかける日本人女性"
@@ -169,6 +169,12 @@ DINが2022年に公開した仕事・行政向けの綴り用語表では、都�
 > つまり8月6日木曜日、14時30分ですね。合っていますか。
 
 曜日、日付、時刻を3つとも言うと取り違えを減らせます。
+
+時刻や日付の一部だけが曖昧なら、その部分に絞って聞き直します。16日か17日かが聞き取れなかった場合は、次のように候補を示して確認しましょう。答えが返ってきたら、月と時刻を含めて復唱します。
+
+*Meinen Sie den sechzehnten oder den siebzehnten?*
+
+16日ですか、それとも17日ですか？
 
 ## 予約を取る・確認・変更する
 

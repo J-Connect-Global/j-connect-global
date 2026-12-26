@@ -230,6 +230,8 @@ Mit freundlichen Grüßen
 * 役所で説明が速いときは、遠慮せずに「ゆっくり」「書いてください」「メールで確認してください」と頼みましょう。
 * 必要書類や予約方法は都市ごとに異なります。予約前に自治体公式サイトで最新情報を確認してください。
 
+予約する前に[デュッセルドルフ市の住民登録案内](https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show)で必要書類を一つ選び、「Brauche ich das im Original?（原本が必要ですか）」と尋ねてみましょう。次は das を書類名に置き換えます。
+
 ## 関連記事
 
 * [住民登録 Anmeldung の完全ガイド](/germany/ja/living/anmeldung-guide/)

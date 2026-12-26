@@ -905,55 +905,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-12-26",
     "last_verified": "2026-12-26",
-    "tags": [
-      "DW",
-      "Nicos Weg",
-      "無料教材"
-    ],
+    "tags": ["DW", "Nicos Weg", "無料教材"],
     "home_visible": false,
     "home_order": 210,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/dw-nicos-weg-guide/",
-    "situation": [
-      "shopping",
-      "phone",
-      "medical",
-      "administration"
-    ],
-    "goal": [
-      "daily-life",
-      "new-arrival"
-    ],
-    "level": [
-      "A1",
-      "A2",
-      "B1"
-    ],
-    "skill": [
-      "listening",
-      "reading"
-    ],
-    "duration": [
-      "15min"
-    ],
-    "resource_skills": [
-      "listening",
-      "reading"
-    ],
-    "resource_format": [
-      "video",
-      "website"
-    ],
-    "resource_level": [
-      "A1",
-      "A2",
-      "B1"
-    ],
-    "resource_price_type": [
-      "free"
-    ],
+    "situation": ["shopping", "phone", "medical", "administration"],
+    "goal": ["daily-life", "new-arrival"],
+    "level": ["A1", "A2", "B1"],
+    "skill": ["listening", "reading"],
+    "duration": ["15min"],
+    "resource_skills": ["listening", "reading"],
+    "resource_format": ["video", "website"],
+    "resource_level": ["A1", "A2", "B1"],
+    "resource_price_type": ["free"],
     "official_sources": [
       {
         "title": "DW Learn German",
@@ -965,13 +932,7 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "shopping-phrases",
-      "telephone-phrases",
-      "appointment-phrase",
-      "a1-daily-life-german-route",
-      "b1-daily-life-german-route"
-    ],
+    "related_articles": ["shopping-phrases", "telephone-phrases", "appointment-phrase", "a1-daily-life-german-route", "b1-daily-life-german-route"],
     "related_living_guides": [],
     "review": {
       "status": "reviewed",
@@ -998,52 +959,22 @@
     "published_at": "2026-06-20",
     "updated_at": "2026-12-26",
     "last_verified": "2026-12-26",
-    "tags": [
-      "Duolingo",
-      "アプリ",
-      "A1"
-    ],
+    "tags": ["Duolingo", "アプリ", "A1"],
     "home_visible": false,
     "home_order": 220,
     "hub_visible": true,
     "search_visible": true,
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/learn-german/duolingo-german-guide/",
-    "situation": [
-      "shopping",
-      "phone"
-    ],
-    "goal": [
-      "daily-life",
-      "new-arrival"
-    ],
-    "level": [
-      "A1",
-      "A2"
-    ],
-    "skill": [
-      "reading",
-      "writing",
-      "listening"
-    ],
-    "duration": [
-      "5min"
-    ],
-    "resource_skills": [
-      "reading",
-      "writing",
-      "listening"
-    ],
-    "resource_format": [
-      "app"
-    ],
-    "resource_level": [
-      "A1",
-      "A2"
-    ],
-    "resource_price_type": [
-      "freemium"
-    ],
+    "situation": ["shopping", "phone"],
+    "goal": ["daily-life", "new-arrival"],
+    "level": ["A1", "A2"],
+    "skill": ["reading", "writing", "listening"],
+    "duration": ["5min"],
+    "resource_skills": ["reading", "writing", "listening"],
+    "resource_format": ["app"],
+    "resource_level": ["A1", "A2"],
+    "resource_price_type": ["freemium"],
     "official_sources": [
       {
         "title": "Duolingo German course",
@@ -1059,12 +990,7 @@
       }
     ],
     "disclaimer_type": "language_learning",
-    "related_articles": [
-      "shopping-phrases",
-      "appointment-phrase",
-      "a1-daily-life-german-route",
-      "arrival-german-learning-route"
-    ],
+    "related_articles": ["shopping-phrases", "appointment-phrase", "a1-daily-life-german-route", "arrival-german-learning-route"],
     "related_living_guides": [],
     "review": {
       "status": "reviewed",

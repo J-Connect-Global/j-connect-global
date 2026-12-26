@@ -43,6 +43,18 @@ for (const slug of representativeRoutes) {
     await expect(page.locator(".article-sidebar")).toBeHidden();
     await expect(page.locator(".article-mobile-toc")).toBeVisible();
 
+    if (slug === "cologne-city-guide") {
+      const maps = page.getByRole("tablist", { name: "地図の表示切替", exact: true });
+      const google = maps.getByRole("tab", { name: "Google マップ", exact: true });
+      const illustrated = maps.getByRole("tab", { name: "イラストマップ", exact: true });
+      await expect(google).toHaveAttribute("aria-selected", "true");
+      await expect(page.getByRole("combobox", { name: "地図で見る地点" }).locator("option")).toHaveCount(7);
+      await expect(page.locator(".guide-map iframe")).toHaveCount(0);
+      await illustrated.click();
+      await expect(illustrated).toHaveAttribute("aria-selected", "true");
+      await expect(page.locator(".guide-map iframe")).toHaveCount(0);
+    }
+
     const media = routeMedia(slug, page.viewportSize()?.width || 360);
     const routeImage = page.locator(`img[src="${media.locatorSrc}"]`);
     await routeImage.scrollIntoViewIfNeeded();

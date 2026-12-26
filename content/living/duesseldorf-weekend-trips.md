@@ -293,9 +293,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **オランダ・片道**　車 1時間15分～1時間45分。鉄道・バス 2時間30分～3時間30分。Aachen経由など。
-- **おすすめの季節・子連れ**　春・秋。冬は書店とカフェを軸に。書店と広場を中心にすると歩く距離を調整しやすい。ベビーカーなら旧市街の石畳に余裕を見ておく。
+- **おすすめの季節・子連れ**　冬は書店とカフェを軸に。2026年のVrijthofの市場は12月27日まで。28日以降は橋と川沿いへ。旧市街の石畳はベビーカーでゆっくり。
 - **現地予算と予約**　大人1人1日€15～35。通常の買い物・街歩きは個人予約不要。講演やイベントに参加する場合は書店の催事案内へ。
-- **現地の目印**　Boekhandel Dominicanen, Dominicanerkerkstraat 1, Maastricht。[施設・観光局の公式案内](https://www.boekhandeldominicanen.nl/contact/adres-en-routebeschrijving) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Boekhandel%20Dominicanen%2C%20Dominicanerkerkstraat%201%2C%20Maastricht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **現地の目印**　Boekhandel Dominicanen, Dominicanerkerkstraat 1, Maastricht。[施設・観光局の公式案内](https://www.boekhandeldominicanen.nl/contact/adres-en-routebeschrijving) ／ [Vrijthofの開催日](https://www.visitmaastricht.com/en/agenda/1586559747/christmas-market-2) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Boekhandel%20Dominicanen%2C%20Dominicanerkerkstraat%201%2C%20Maastricht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### ハッセルト（Hasselt）
 
@@ -333,9 +333,9 @@ Leuven駅からBondgenotenlaanを歩いて市庁舎前のGrote Marktへ。昼食
 :::
 
 - **ベルギー・片道**　車 2〜2時間45分。鉄道・バス 2時間20分〜3時間40分。Liège-Guilleminsで国内ICへ乗換。
-- **おすすめの季節・子連れ**　春〜秋の散歩日和。石畳は小径車輪が揺れやすい。現在も人が暮らすため、走って遊ぶ休憩は会院の外で。
+- **おすすめの季節・子連れ**　石畳は小さな車輪が揺れやすく、会院は住宅地です。2026年12月31日は無料の植物園を会院より先に（16時閉園）。元日は植物園が休園のため会院の散策を中心に。
 - **現地予算と予約**　大人1人1日€15〜35。敷地の個人散策は無料。歴史を詳しく聞きたい人はKU Leuvenの週末ガイドを予約できる（一般€15）。
-- **現地の目印**　大ベギン会院、Groot Begijnhof, 3000 Leuven。[施設・観光局の公式案内](https://www.kuleuven.be/heritage/buildings-and-monuments/grand-beguinage/visit) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E3%83%99%E3%82%AE%E3%83%B3%E4%BC%9A%E9%99%A2%E3%80%81Groot%20Begijnhof%2C%203000%20Leuven%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
+- **現地の目印**　大ベギン会院、Groot Begijnhof, 3000 Leuven。[施設・観光局の公式案内](https://www.kuleuven.be/heritage/buildings-and-monuments/grand-beguinage/visit) ／ [植物園の開園日](https://www.visitleuven.be/en/contact/kruidtuin?start_date=1798412400) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E3%83%99%E3%82%AE%E3%83%B3%E4%BC%9A%E9%99%A2%E3%80%81Groot%20Begijnhof%2C%203000%20Leuven%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ## 1泊2日で行く15か所
 

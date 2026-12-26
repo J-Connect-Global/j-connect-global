@@ -8,9 +8,9 @@ summary: "ブリュッセルを、ギルドの広場、職人街、多言語社�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
-last_verified: "2026-07-19"
-next_review: "2026-10-15"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/brussels-weekend-trip/"
 related_articles: ["paris-weekend-trip","london-weekend-trip","cologne-city-guide"]
 official_sources:
@@ -30,6 +30,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ブリュッセルの中央広場（グラン・プラス）は、豪華なギルドハウスに囲まれた、ヨーロッパでも指折りの広場です。この記事では、中央駅から広場、サブロン地区、マロル地区へ歩く週末のルートを紹介します。丘の上と下で違う街の顔や、EUの首都になった背景にも触れます。
 
 ## 位置関係と基本ルート
+
+ブリュッセルの冬の催しは、2026年12月31日と最終日の2027年1月3日は18時に閉まります。夕方に着いたら、まず公式地図で目当ての屋台を一つ選びましょう。会場ごとに時間の違う催しは、当日のプログラムで確認できます。
+
+[会場地図と営業時間](https://www.winterwonders.be/en/practical-info) · [日別プログラム](https://www.winterwonders.be/en)
 
 ![Bruxelles-CentralからMont des Arts、Grand-Place、Galeries Royalesを巡る観光案内図](/assets/images/living/brussels-weekend-trip-guide-map-v2.webp "ブリュッセル中心部の徒歩ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 

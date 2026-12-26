@@ -8,9 +8,9 @@ summary: "子連れでケルンへ。ライン公園の遊び場、動物園の�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-15"
-last_verified: "2026-12-15"
-next_review: "2026-12-18"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-01-01"
 canonical_url: "/germany/ja/living/cologne-family-trip/"
 related_articles: ["duesseldorf-family-trip", "cologne-city-guide", "nrw-nature-relax-guide"]
 image: "/assets/img/living/cologne-family-trip.webp"
@@ -76,6 +76,10 @@ official_sources:
 市立博物館は展示替えに伴う臨時休館にもご注意ください。2026年12月15日に確認した公式案内には「15・16日」と「16・17日」の両方の記載があります。16日は休館。15日と17日は、開館を確認できるまで雨の日の行き先に組み込まないほうが安心です。
 
 ## 位置関係と基本ルート
+
+2026年12月31日にケルン動物園へ行くなら、午前のうちに好きな動物を一つ見に行きましょう。大みそかは9時開園、13時30分に入園と窓口販売が終了し、14時に閉園します。昼食後の到着になりそうなら、移動時間を引いて園内で過ごせる時間を確かめてください。
+
+[ケルン動物園の開園時間](https://koelnerzoo.de/besuch/) · [ケルン市博物館の開館日](https://www.koelnisches-stadtmuseum.de/besuchen/oeffnungszeiten/)
 
 ![ライン川東岸の①ライン公園、西岸の②動物園と③市立博物館、中央駅と大聖堂の位置関係](/assets/images/living/cologne-family-trip-guide-map-v2.webp "①だけがライン川の東岸。中央駅から③へは川を渡りません。編集部作成の概略図（縮尺不同）。地点データ © OpenStreetMap contributors。")
 

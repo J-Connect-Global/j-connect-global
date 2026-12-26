@@ -7,11 +7,11 @@ summary: "Kitaの送迎、食事、睡眠、体調不良、欠席、小児科の
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-06-20"
+last_verified: "2026-12-26"
 tags: ["子育て","Kita","A1"]
 canonical_url: "/germany/ja/learn-german/parenting-phrases/"
 image_caption: "AI生成の編集イメージ。ドイツの保育施設で保育者と会話する日本人の親子。"
-updated_at: "2026-12-02"
+updated_at: "2026-12-26"
 image: "/assets/img/learn-german/parenting-phrases.webp"
 image_alt: "ドイツの保育施設で保育者と会話する日本人の親子"
 image_credit: "J-Connect"
@@ -133,6 +133,22 @@ image_credit: "J-Connect"
 | 保護者 | Vielen Dank. Können Sie mir Datum und Uhrzeit bitte noch einmal sagen? | ありがとうございます。日時をもう一度教えていただけますか。 |
 
 電話の質問への答え方や症状の言い分けは、[病院・小児科のドイツ語完全ガイド](/germany/ja/learn-german/hospital-phrases/)で詳しく学べます。
+
+## 健診を受けたことだけを園に伝えるには
+
+園から Bitte bringen Sie einen Nachweis über die Teilnahme an der U-Untersuchung mit. と言われました。求められたのは、健診の結果でしょうか、受けたことの証明でしょうか。
+
+手掛かりは Teilnahme（参加）です。黄色い健診手帳には結果を記録するページと、受診したことを示す取り外し可能なカードがあります。手帳を丸ごと渡す前に、必要な範囲を確認できます。
+
+*Reicht es, wenn ich Ihnen die Teilnahmekarte aus dem Gelben Heft zeige?*
+
+「黄色い健診手帳の受診記録カードをお見せすれば十分ですか？」
+
+*Für welche Untersuchung brauchen Sie den Nachweis?*
+
+「どの健診の証明が必要ですか？」。返答で聞いたUの後の番号を、カードの欄と照らし合わせましょう。
+
+[連邦公衆衛生研究所（BIÖG）の黄色い健診手帳の案内](https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/das-gelbe-heft)
 
 ## 保育者と面談するときの質問
 

@@ -7,11 +7,11 @@ summary: "保険加入、保険証、家族保険、補償、書類提出のド�
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-06-20"
+last_verified: "2026-12-26"
 tags: ["健康保険","保険証","A1"]
 canonical_url: "/germany/ja/learn-german/health-insurance-phrases/"
 image_caption: "AI生成の編集イメージ。健康保険の手続きについて相談窓口の職員と会話する人。"
-updated_at: "2026-12-02"
+updated_at: "2026-12-26"
 image: "/assets/img/learn-german/health-insurance-phrases.webp"
 image_alt: "健康保険の手続きについて相談窓口の職員と会話する人"
 image_credit: "J-Connect"
@@ -49,6 +49,22 @@ image_credit: "J-Connect"
 | 自分 | Nein. Ich habe demnächst einen Arzttermin. Welchen Nachweis kann ich bis dahin verwenden? | いいえ。近いうちに受診予約があります。それまでにどの証明書を使えますか。 |
 
 子どもや家族の保険証について尋ねる際は、誰の手続きかを最初に伝え、保険者の本人確認の案内に従います。
+
+## 保険証をなくしたら、受付と保険者にどう聞く？
+
+公的健康保険のカードを紛失し、明日受診するという設定です。受付で Ersatzbescheinigung と言われたら、再発行されるカードのことでしょうか。
+
+ここで必要なのは、保険に加入していることをカードの代わりに示す証明書です。まず受付に、保険者のアプリから電子証明を依頼するための送付先を聞きます。
+
+*Welche KIM-Adresse soll ich in der App meiner Krankenkasse auswählen?*
+
+「保険者のアプリで、どのKIMアドレスを選べばよいですか？」。KIMは医療機関などが使う安全な通信の仕組みです。
+
+*Ich kann die App nicht nutzen. Können Sie mir eine Ersatzbescheinigung auf Papier ausstellen?*
+
+「アプリが使えません。紙の代替証明書を発行していただけますか？」。こちらは保険者への質問です。受診日に間に合うか、受け取り方も確認しましょう。
+
+[ドイツ連邦保険医協会（KBV）の保険証と代替証明の案内](https://www.kbv.de/praxis/praxisfuehrung/egk)
 
 ## 加入・勤務先・証明書を確認する
 

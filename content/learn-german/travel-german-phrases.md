@@ -11,6 +11,9 @@ published: true
 published_at: "2026-07-19"
 updated_at: "2026-12-23"
 last_verified: "2026-07-19"
+official_sources:
+  - title: "DB公式の運休・遅延案内"
+    url: "https://www.bahn.de/faq/zugausfall-verspaetung"
 canonical_url: "/germany/ja/learn-german/travel-german-phrases/"
 image: "/assets/img/learn-german/travel-german-phrases.webp"
 image_alt: "ホテルの受付で地図を指して道を尋ねる旅行者"
@@ -52,7 +55,7 @@ DB Navigatorの経路を開いて `Meinen Sie diese Verbindung?`（この経路�
 | 別経路 | Welche Verbindung kann ich stattdessen nehmen? | 代わりにどの接続を使えますか | `Alternative`、列車番号、乗換駅 |
 | 番線変更 | Ist das Gleis geändert worden? | 番線は変更されましたか | `Gleiswechsel`、新しい番線 |
 
-返答が早いときは、`Können Sie mir das bitte in der App zeigen?`（アプリ上で示してもらえますか）と頼み、表示された列車番号と時刻を保存します。
+返答が早いときは、*Können Sie mir das bitte in der App zeigen?*（アプリ上で示してもらえますか）と頼み、表示された列車番号と時刻を保存します。
 
 代替の列車を案内されたら、番線だけでなく手元の切符で乗れるかも確認します。切符の条件は種類によって異なるため、経路が表示されたことだけで利用できるとは限りません。
 
@@ -89,7 +92,7 @@ DB Navigatorの経路を開いて `Meinen Sie diese Verbindung?`（この経路�
 | 出発後 | Können wir das Gepäck nach dem Check-out noch hier lassen? | チェックアウト後も荷物を置けますか | 回収時刻、`bis`、受取票 |
 | 受取場所 | Wo können wir das Gepäck später abholen? | 後でどこで受け取れますか | `Rezeption`、`Abholschein` |
 
-予約名を示して `Die Reservierung läuft auf den Namen ...`（予約名は…です）と言い、回収締切とフロント営業時間を確認します。
+予約名を示して *Die Reservierung läuft auf den Namen ...*（予約名は…です）と言い、回収締切とフロント営業時間を確認します。
 
 ホテルでの到着・滞在に使える表現も覚えておきましょう。
 
@@ -157,7 +160,7 @@ DB Navigatorの経路を開いて `Meinen Sie diese Verbindung?`（この経路�
 
 ## ゆっくり話してもらう・書いてもらう
 
-- `Können Sie bitte etwas langsamer sprechen?`（もう少しゆっくり話していただけますか）
+- *Können Sie bitte etwas langsamer sprechen?*（もう少しゆっくり話していただけますか）
 - `Können Sie das bitte wiederholen?`（もう一度言っていただけますか）
 - `Können Sie das bitte aufschreiben?`（書いていただけますか）
 - `Können Sie mir das auf der Karte zeigen?`（地図上で示していただけますか）

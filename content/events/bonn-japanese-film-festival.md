@@ -7,13 +7,21 @@ city: "Bonn"
 location: "Bonn 周辺の映画館・文化施設"
 event_date: "上映企画により異なる"
 published_at: "2026-06-12"
-last_verified: "2026-07-06"
+last_verified: "2026-12-26"
+updated_at: "2026-12-26"
 summary: "ボンの映画館、大学、文化施設で出会える日本映画を、作品の時代・地域・作家性、字幕、上映後トークから深く楽しむガイド。単発上映や特集を見つける情報源も紹介します。"
 tags: ["日本映画", "映画文化", "ボン", "字幕上映", "大学", "文化交流"]
 status: "published"
 published: true
 canonical_url: "/germany/ja/events/bonn-japanese-film-festival/"
 official_url: ""
+official_sources:
+  - title: "ボン・キネマテークの上映案内"
+    url: "https://www.bonnerkinemathek.de/programm/"
+  - title: "ボン・キネマテークの『東京ゴッドファーザーズ』上映記録"
+    url: "https://www.bonnerkinemathek.de/programm/tokyo-godfathers-2/"
+  - title: "ケルン日本文化会館の催しカレンダー"
+    url: "https://co.jpf.go.jp/veranstaltungen/kalender/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
@@ -59,13 +67,15 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## どこで見つける？
 
-- ボン大学の国際交流・日本関連イベント
-- 芸術系映画館の特集プログラム
-- 一般映画館の限定上映
-- 市や文化施設のイベントカレンダー
-- ケルン、デュッセルドルフを含むNRWの映画祭
+まずボン・キネマテークの上映一覧から作品を開き、会場、開始時刻、音声と字幕の説明を確認します。2025年12月にボンで上映された『東京ゴッドファーザーズ』は OmeU 表記で、作品ページに日本語音声・英語字幕と明記されていました。
 
-検索語を大量に覚える必要はありません。お気に入りの映画館と大学のイベントページを月に一度見るほうが、単発企画を継続して見つけやすくなります。
+[ボン・キネマテークの上映案内](https://www.bonnerkinemathek.de/programm/) ／ [ボン・キネマテークの『東京ゴッドファーザーズ』上映記録](https://www.bonnerkinemathek.de/programm/tokyo-godfathers-2/)
+
+OmU は字幕付きの原語版という意味です。字幕の言語まで表記されていない場合は、「Welche Untertitelsprache hat die Vorstellung?」（この上映の字幕は何語ですか）と会場に聞けます。
+
+ボンで日程が合わなければ、ケルン日本文化会館のカレンダーで Film の企画を探します。デュッセルドルフの特集も候補にするなら、先に会場別の予約方法を見ておくと選びやすくなります。
+
+[ケルン日本文化会館の催しカレンダー](https://co.jpf.go.jp/veranstaltungen/kalender/) ／ [デュッセルドルフ日本映画祭の予約・会場](/germany/ja/events/duesseldorf-eyes-on-japan-2027/)
 
 ![ライン地域の鉄道と徒歩を組み合わせ、文化イベントへ向かうイメージ](/assets/images/living/rhine-regional-train-walk-editorial-v1.webp "AI生成の編集イメージ。実際の上映会、時刻、運行状況を示すものではありません。")
 
@@ -73,7 +83,9 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 音声・字幕の言語、上映時間、予約の要否、上映後企画の有無を確認します。大学や小規模会場では無料でも席数に限りがある場合があります。アクセシビリティが必要な人は、字幕、車いす席、段差、音声補助を会場へ尋ねてください。
 
-夜の細かな帰宅計画を記事の主役にはしませんが、ケルンなど別都市の上映へ行く場合は、終了時刻と最終的な帰路だけは確認します。
+夜の上映後は、会場を出られる時刻で帰りの経路を検索します。トークまで残る日は、最後に乗れる列車を一つ保存しておきましょう。
+
+[列車の種類と乗り換えを確認](/germany/ja/living/germany-train-travel-guide/)
 
 ## まとめ
 

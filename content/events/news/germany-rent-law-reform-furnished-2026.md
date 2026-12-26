@@ -3,8 +3,8 @@ slug: "germany-rent-law-reform-furnished-2026"
 id: "N030"
 content_type: "news"
 category: "住まい"
-title: "家具付き・短期・インデックス賃貸のルールが変わる？｜ドイツの賃貸法改正案、連邦議会で公聴会"
-summary: "ドイツ政府の賃貸法改正案「賃貸法II」について、連邦議会の法務委員会が2026年10月14日に公聴会を開きました。家具付き物件の家具代の明示、短期賃貸は原則6か月まで、物価に連動するインデックス賃料の上昇を抑える仕組みなどが柱です。駐在や留学で家具付き物件を借りることが多い日本人にも関係する内容を整理します。"
+title: "ドイツの賃貸法改正案を連邦議会が可決｜家具付き・短期・インデックス賃料"
+summary: "ドイツ連邦議会は2026年12月17日、家具付き住宅、短期賃貸、インデックス賃料を扱う改正案を修正可決しました。議決で示された対象地域と、契約前に確認する施行日・経過措置を整理します。"
 official_sources:
   - title: "連邦司法・消費者保護省：賃貸法改正案を閣議決定（2026年4月29日）"
     url: "https://www.bmjv.de/SharedDocs/Pressemitteilungen/DE/2026/0429_Miete_II.html"
@@ -16,6 +16,8 @@ official_sources:
     url: "https://www.bundestag.de/dokumente/textarchiv/2026/kw42-pa-recht-mieten-1221718"
   - title: "連邦議会：賃貸法の改正案への賛否"
     url: "https://www.bundestag.de/presse/hib/kurzmeldungen-1224894"
+  - title: "連邦議会の採決と修正内容（2026年12月17日）"
+    url: "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302"
 related_articles: ["rent-apartment-germany", "building-modernisation-law-germany-2026", "germany-inflation-september-2026", "wohngeld-reform-2027", "snow-ice-clearing-duty-germany"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -27,7 +29,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-26"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/news/germany-rent-law-reform-furnished-2026/"
 official_url: "https://www.bmjv.de/SharedDocs/Pressemitteilungen/DE/2026/0429_Miete_II.html"
@@ -37,9 +39,9 @@ image_caption: "AI生成の編集イメージ。家具付き賃貸住宅のリ�
 image_credit: "J-Connect"
 ---
 
-# 家具付き・短期・インデックス賃貸のルールが変わる？｜ドイツの賃貸法改正案、連邦議会で公聴会
+# ドイツの賃貸法改正案を連邦議会が可決｜家具付き・短期・インデックス賃料
 
-ドイツ政府がまとめた賃貸法の改正案「賃貸法II（Mietrecht II）」について、連邦議会の法務委員会が2026年10月14日に公聴会を開きました。家具付きの物件、期間を決めた短期の賃貸、物価に連動する「インデックス賃料」のルールを見直す内容です。
+ドイツ連邦議会は2026年12月17日、賃貸法の改正案「賃貸法II（Mietrecht II）」を修正可決しました。家具付き住宅、短期賃貸、インデックス賃料が主な対象です。以下では、10月の公聴会で検討された政府案と12月の採決で示された変更点を区別して説明します。
 
 12月17日、連邦議会は修正案を可決しました。インデックス賃料の引き上げ制限について、議会が示した対象は、州が地域の比較家賃までの引き上げに低い上限（Kappungsgrenze）を設定した地域です。契約の住所が対象か、州の指定を確認してください。
 

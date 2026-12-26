@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Köln zu Fuß · J-Connect</name>
+    <Placemark>
+      <name>① Köln Hauptbahnhof</name>
+      <Point><coordinates>6.9590705,50.9427839,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Kölner Dom</name>
+      <Point><coordinates>6.9581112,50.941307,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Alter Markt</name>
+      <Point><coordinates>6.9600567,50.9385973,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Fischmarkt</name>
+      <Point><coordinates>6.9625628,50.9388008,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Museum Ludwig</name>
+      <Point><coordinates>6.9600217,50.9408347,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑥ Hohenzollernbrücke</name>
+      <Point><coordinates>6.9657044,50.9414395,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑦ Rheinboulevard</name>
+      <Point><coordinates>6.9684433,50.9392002,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

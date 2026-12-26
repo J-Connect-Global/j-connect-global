@@ -9,14 +9,14 @@ related_articles: ["europe-christmas-markets-2026", "christmas-market-food-guide
 city: "ドイツ各地"
 location: "主要16会場"
 event_date: "2026-11-16〜2027-01-10"
-next_review: "2026-12-18"
+next_review: "2026-12-30"
 tags: ["クリスマスマーケット", "ドイツ旅行", "2026年12月", "NRW"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
 updated_at: "2026-12-14"
-last_verified: "2026-12-14"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/germany-christmas-markets-2026/"
 image: "/assets/img/events/germany-christmas-markets-heidelberg-press.webp"
 image_alt: "青い夕空の下、ハイデルベルク旧市街の広場に灯りのともった屋台が並ぶ"
@@ -98,6 +98,8 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 ---
 
 # ドイツのクリスマスマーケット2026｜主要16会場の地図・日程・楽しみ方
+
+12月26日以降に屋台を目当てに出かけるなら、都市名に加えて広場の名前も確認しましょう。デュッセルドルフの主要6会場は12月30日まで。ケルンでは大聖堂前の市は終了していますが、ホイマルクトは1月10日までです。年明けの予定には会場別の休業日も書き添えてください。
 
 デュッセルドルフからの日帰りなら、駅を降りてすぐ見どころがあるケルン、大聖堂と名物菓子のアーヘン、近場で短く回れるノイス。泊まりなら、木工のドレスデン、屋台料理のニュルンベルク、街並みのローテンブルクが候補です。12月26日以降は、都市名よりも開いている会場名から旅程を組みましょう。
 

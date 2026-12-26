@@ -46,14 +46,14 @@ related_articles: ["berlin-weekend-trip", "christmas-market-phrases", "dresden-s
 city: "ベルリン"
 location: "ジャンダルメンマルクト、シャルロッテンブルク宮殿前、赤の市庁舎前、記念教会前、クルトゥーアブラウエライ"
 event_date: "2026-11-13〜2027-01-03"
-next_review: "2026-12-23"
+next_review: "2026-12-30"
 tags: ["クリスマスマーケット", "ベルリン", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
 updated_at: "2026-12-06"
-last_verified: "2026-12-06"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/berlin-christmas-markets-2026-guide/"
 official_url: "https://www.visitberlin.de/de/weihnachtsmaerkte-berlin"
 image: "/assets/img/events/berlin-christmas-markets-real-20261206.webp"
@@ -63,6 +63,8 @@ image_credit: "Leonhard Lenz"
 ---
 
 # ベルリンのクリスマスマーケット完全ガイド
+
+12月31日は赤の市庁舎前の③ベルリナー・ヴァイナハツツァイトが休業です。観覧車やネプトゥーンの噴水周りのスケートを目当てに行くなら別の日を選んでください。最終日の2027年1月3日は12時から20時までの短縮営業です。
 
 ベルリンのクリスマスマーケットは、宮殿のライトアップ、白い工芸テント、観覧車、北欧の中庭と、会場ごとに楽しみ方が変わります。初めてなら中心部の①ジャンダルメンマルクトと③赤の市庁舎前、宮殿観光なら西側の②と④、北欧の食なら⑤ルチア市を選ぶと計画しやすくなります。5会場は市内に離れているため、公共交通を使って1日に1〜2会場をゆっくり回るのがおすすめです。
 

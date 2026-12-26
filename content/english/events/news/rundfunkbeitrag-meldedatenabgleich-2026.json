@@ -29,7 +29,6 @@
   "照合の基準日は": "The reference date for the check is",
   "2026年11月8日": "8 November 2026",
   "です。住民登録をしている成人全員について、自治体の情報と放送負担金事務局の登録情報が照合されます。": ". Municipal registration data for all registered adults are compared with the contribution service's records.",
-  "手紙は全員に届くわけではありません。既存の支払い住戸に結び付けられない人へ、12月14日ごろから順次送られる予定です。": "Letters are due to go out in stages from around 14 December to people whom the service cannot match to a home with a registered contribution account.",
   "同じ住戸で家族や同居人がすでに支払っているなら、通常はその人の": "If a family member or housemate already pays for the same dwelling, you will normally need to provide their",
   "支払者番号（Beitragsnummer）": "contribution account number (Beitragsnummer)",
   "を回答します。人数分の負担金を新たに払う制度ではありません。": ". The contribution is charged per dwelling.",
@@ -40,7 +39,6 @@
   "11月9日〜12月8日（予定）": "9 November to 8 December, scheduled",
   "約7,300万件のデータを段階的に事務局へ送信": "Around 73 million records are sent to the service in stages",
   "2026年12月14日ごろ": "Around 14 December 2026",
-  "対象者へ確認書面を順次発送する予定": "Letters are due to start going out in batches",
   "データ送信後、最長12か月": "Up to 12 months after data transfer",
   "手紙の発送・照合を順次進める期間の目安": "Indicative period for processing checks and sending enquiries",
   "発表日は": "The announcement was issued on",
@@ -103,5 +101,9 @@
   "ドイツの引っ越しチェックリスト｜退去・入居・住所変更の順番": "Moving home in Germany: moving out, moving in and updating your address",
   "同居人がすでに支払っているなら、": "If a housemate already pays, check the ",
   "放送負担金の世帯別手続き": "household broadcasting fee guide",
-  "を開き、届いた手紙の照会番号と同居人の支払番号を別々に控えてください。": ". Record the letter’s reference number separately from your housemate’s contribution number."
+  "を開き、届いた手紙の照会番号と同居人の支払番号を別々に控えてください。": ". Record the letter’s reference number separately from your housemate’s contribution number.",
+  "事務局は、登録済みの住戸に結び付けられない人に12月中旬から順次照会する日程を公表しました。": "The service announced a phased mailing from mid-December to people it could not match to a registered home.",
+  "確認書面の発送開始の目安。個別の回答期限は手紙で確認": "Indicative start of the mailing. Check your letter for your own deadline.",
+  "照会状を受け取ったら、まず宛名、対象住所、回答期限を確認します。同居人が支払っている場合、自分宛ての手紙のAktenzeichenと、支払っている人のBeitragsnummerを取り違えないようにしてください。回答を送ったら確認画面を保存しておきましょう。": "If a letter arrives, check the addressee, the address being queried and the response deadline. If a flatmate pays, keep the Aktenzeichen on your letter separate from the payer’s Beitragsnummer. Save the confirmation after replying.",
+  "放送負担金事務局の回答フォーム一覧": "Contribution service response forms"
 }

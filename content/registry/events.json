@@ -87,7 +87,7 @@
     "status": "published",
     "published_at": "2026-06-12",
     "updated_at": "2026-12-06",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-26",
     "tags": [
       "クリスマスマーケット",
       "デュッセルドルフ",
@@ -173,9 +173,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect editorial: official 2026 venue hours, attraction prices and holiday exceptions, photo rights, map numbering and bilingual layout",
-      "last_reviewed_at": "2026-12-06",
-      "next_review_due": "2026-12-23"
+      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "content_type": "event",
     "next_review": "2026-12-23",
@@ -921,7 +921,7 @@
     "status": "published",
     "published_at": "2026-08-01",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "全日保育",
       "小学校",
@@ -970,9 +970,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-09-15"
+      "reviewed_by": "J-Connect編集部（NRW州教育省の小学校全日保育案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -995,7 +995,7 @@
     "status": "published",
     "published_at": "2026-08-01",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "EU人工知能規則",
       "生成AI",
@@ -1044,9 +1044,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-10-01"
+      "reviewed_by": "J-Connect編集部（欧州委員会のAI法第50条ガイドライン）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -1069,7 +1069,7 @@
     "status": "published",
     "published_at": "2026-08-01",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "修理",
       "家電",
@@ -1117,9 +1117,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-11-01"
+      "reviewed_by": "J-Connect編集部（ドイツ民法施行法第229条第72節の経過規定）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -1142,7 +1142,7 @@
     "status": "published",
     "published_at": "2026-08-01",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "暖房",
       "建物近代化法",
@@ -1182,9 +1182,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-12-05"
+      "reviewed_by": "J-Connect編集部（連邦政府の暖房制度改正の案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -1329,7 +1329,7 @@
     "status": "published",
     "published_at": "2026-08-08",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "ライン川",
       "低水位",
@@ -1378,9 +1378,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-08-15"
+      "reviewed_by": "J-Connect編集部（カウプ観測所の水位・流量表示）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -1403,7 +1403,7 @@
     "status": "published",
     "published_at": "2026-08-08",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-08",
+    "last_verified": "2026-12-26",
     "tags": [
       "EU包装規則",
       "包装廃棄物",
@@ -1444,9 +1444,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-08",
-      "next_review_due": "2026-11-15"
+      "reviewed_by": "J-Connect編集部（欧州委員会の包装と包装廃棄物の解説）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -2021,7 +2021,7 @@
     "status": "published",
     "published_at": "2026-08-29",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "2026年9月",
       "制度変更",
@@ -2054,9 +2054,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-10-01"
+      "reviewed_by": "J-Connect編集部（ドイツ鉄道の全駅への拡大に関する発表）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -2079,7 +2079,7 @@
     "status": "published",
     "published_at": "2026-08-29",
     "updated_at": "2026-08-30",
-    "last_verified": "2026-08-29",
+    "last_verified": "2026-12-26",
     "tags": [
       "NRW",
       "建築ルール",
@@ -2111,9 +2111,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-08-29",
-      "next_review_due": "2026-10-01"
+      "reviewed_by": "J-Connect編集部（NRW州建築法の9月1日施行版）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -2601,7 +2601,7 @@
     "source_type": "manual",
     "published_at": "2026-09-18",
     "updated_at": "2026-09-18",
-    "last_verified": "2026-09-17",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/cologne-antwerp-direct-ice-2026/",
     "official_url": "https://www.b-europe.com/EN/Trains/ICE",
     "image": "/assets/img/events/cologne-antwerp-direct-ice-2026.webp",
@@ -2619,9 +2619,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-09-17",
-      "next_review_due": "2026-10-18"
+      "reviewed_by": "J-Connect編集部（ベルギー国鉄のICE路線案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -2668,7 +2668,7 @@
     "source_type": "manual",
     "published_at": "2026-09-18",
     "updated_at": "2026-09-18",
-    "last_verified": "2026-09-17",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/germany-warning-day-2026-results/",
     "official_url": "https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-10-bundesweiter-warntag.html",
     "image": "/assets/img/events/germany-warning-day-2026-results.webp",
@@ -2686,9 +2686,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-09-17",
-      "next_review_due": "2026-10-18"
+      "reviewed_by": "J-Connect編集部（連邦市民保護・災害救援庁の次回日程）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -3219,7 +3219,7 @@
     "source_type": "manual",
     "published_at": "2026-10-21",
     "updated_at": "2026-12-02",
-    "last_verified": "2026-10-21",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/europe-protests-mofa-october-2026/",
     "official_url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C052.html",
     "url": "/germany/ja/events/news/europe-protests-mofa-october-2026/",
@@ -3232,9 +3232,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-21",
-      "next_review_due": "2026-10-30"
+      "reviewed_by": "J-Connect編集部（外務省の10月21日付広域情報）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "image": "/assets/img/events/europe-protests-mofa-october-2026.webp",
     "image_alt": "ヨーロッパの都市広場でプラカードを持つ人々の集会のイメージ",
@@ -4385,15 +4385,15 @@
     "disclaimer_type": "editorial_column",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2026-12-20"
+      "reviewed_by": "J-Connect編集部（醸造組合の蔵見学と試飲会の違い）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "title": "ドイツのワイナリー巡り｜デュッセルドルフ発、4産地の試飲・見学・収穫体験",
     "category": "季節・文化",
     "summary": "予約なしの木樽蔵はアール、英語で試すリースリングはモーゼル。ラインガウでは修道院から歩いてセラーへ、プファルツでは街道の町で地下蔵へ。デュッセルドルフから列車で訪ねる4産地の料金、集合場所、帰りの便を比べます。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-26",
     "tags": [
       "ワイナリー巡り",
       "ワイン街道",
@@ -5470,15 +5470,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-03",
-      "next_review_due": "2026-12-15"
+      "reviewed_by": "J-Connect編集部（連邦参議院の決議688/26（PDF））",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "title": "ドイツの砂糖入り飲料税、連邦議会が可決｜2028年1月から1リットル25〜35セントの予定",
     "category": "暮らし・買い物",
     "summary": "連邦議会は2026年11月27日、砂糖を加えた飲料への課税を可決しました。開始予定は2028年1月1日。100mlあたりの糖類が5g、7g、9gに達するごとに税額が変わります。対象商品と家計への影響を紹介します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-12-03",
+    "last_verified": "2026-12-26",
     "tags": [
       "砂糖入り飲料税",
       "砂糖税",
@@ -6828,7 +6828,7 @@
     "source_type": "manual",
     "published_at": "2026-10-30",
     "updated_at": "2026-12-14",
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/cologne-christmas-markets-2026-guide/",
     "official_url": "https://www.koelnerweihnachtsmarkt.com/de/",
     "image": "/assets/img/events/cologne-christmas-markets-real-20261205.webp",
@@ -6846,9 +6846,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-04",
-      "next_review_due": "2026-12-23"
+      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "meta_title": "ケルンのクリスマスマーケット完全ガイド｜2026年の日程・会場マップ・回り方"
   },
@@ -7011,7 +7011,7 @@
     "source_type": "manual",
     "published_at": "2026-10-30",
     "updated_at": "2026-12-06",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/aachen-christmas-market-2026-guide/",
     "official_url": "https://aachenweihnachtsmarkt.de/",
     "image": "/assets/img/events/aachen-katschhof-market-2026-hero.webp",
@@ -7029,9 +7029,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部：主催者・観光局・市・ASEAG・各施設の2026年情報と、歴史・文化の一次資料、写真の権利・撮影年を照合",
-      "last_reviewed_at": "2026-12-06",
-      "next_review_due": "2026-12-12"
+      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-09-01"
     }
   },
   {
@@ -7116,7 +7116,7 @@
     "source_type": "manual",
     "published_at": "2026-10-30",
     "updated_at": "2026-12-23",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/",
     "official_url": "https://www.christkindlesmarkt.de/",
     "image": "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206.webp",
@@ -7134,9 +7134,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect editorial — 2026 venue schedules, programme, transport works and historical source checked; photo review recorded separately",
-      "last_reviewed_at": "2026-12-06",
-      "next_review_due": "2026-12-23"
+      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     }
   },
   {
@@ -7767,9 +7767,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-06",
-      "next_review_due": "2026-12-23"
+      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-09-01"
     },
     "published": true,
     "title": "フランクフルトのクリスマスマーケット完全ガイド",
@@ -7777,7 +7777,7 @@
     "summary": "フランクフルトのクリスマスマーケット2026は11月23日〜12月22日。6エリアの写真と地図、営業時間、名物ベートマンヒェン、金管演奏、Rosa Weihnacht、Mainkaiの工作・無料船上プログラム、空港・中央駅からの行き方を紹介します。",
     "status": "published",
     "published_at": "2026-11-01",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/frankfurt-christmas-market-2026-guide/",
     "tags": [
       "クリスマスマーケット",
@@ -7872,9 +7872,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial: 2026 official sources, four venues, photo rights and bilingual guide review",
-      "last_reviewed_at": "2026-12-06",
-      "next_review_due": "2026-12-12"
+      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "published": true,
     "title": "シュトゥットガルトのクリスマスマーケット完全ガイド",
@@ -7882,7 +7882,7 @@
     "summary": "シュトゥットガルトのクリスマスマーケットを、屋根飾りの実写真と4広場の地図で紹介。2026年11月25日〜12月23日の営業時間、骨董市、子どもの乗り物と飾り付け体験、郷土料理、徒歩コース、年末年始の観覧車まで案内します。",
     "status": "published",
     "published_at": "2026-11-01",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/stuttgart-christmas-market-2026-guide/",
     "tags": [
       "クリスマスマーケット",
@@ -7997,9 +7997,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-06",
-      "next_review_due": "2026-12-23"
+      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "published": true,
     "title": "ドレスデンのクリスマスマーケット完全ガイド",
@@ -8007,7 +8007,7 @@
     "summary": "2026年のドレスデンのクリスマスマーケット5会場を実写真と地図で紹介。シュトリーツェルマルクト、シュトレンと伝統工芸、営業時間・休業日・料金、徒歩コース、年末年始の営業をまとめました。",
     "status": "published",
     "published_at": "2026-11-01",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/dresden-striezelmarkt-2026-guide/",
     "tags": [
       "クリスマスマーケット",
@@ -8357,9 +8357,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial — 2026 official schedules, experiences, venue-specific photo rights and bilingual December guide",
-      "last_reviewed_at": "2026-12-06",
-      "next_review_due": "2026-12-12"
+      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-09-01"
     },
     "published": true,
     "status": "published",
@@ -8367,7 +8367,7 @@
     "category": "季節行事",
     "summary": "ミュンヘンのクリスマスマーケット2026を7会場の実写真と番号地図で紹介。マリエン広場・クリッペ市・レジデンツ・中世市場・Tollwood・Pink Christmas・Schwabingの営業時間、料理、徒歩と地下鉄のモデルコース、トラム予約、子連れの注意をまとめました。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/munich-christmas-markets-2026-guide/",
     "tags": [
       "クリスマスマーケット",
@@ -8478,9 +8478,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial — 2026年12月6日に5会場の会期・例外日・料金・催し・公共交通を原典照合",
-      "last_reviewed_at": "2026-12-06",
-      "next_review_due": "2026-12-23"
+      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "published": true,
     "status": "published",
@@ -8488,7 +8488,7 @@
     "category": "季節行事",
     "summary": "ベルリンのクリスマスマーケット2026を5会場の実写真と番号付き地図で比較。ジャンダルメンマルクト、宮殿前、赤の市庁舎、記念教会、ルチア市の会期・料金・北欧料理と、公共交通で回るモデルコース、クリスマス後の営業を案内。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/berlin-christmas-markets-2026-guide/",
     "tags": [
       "クリスマスマーケット",
@@ -8606,9 +8606,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-06",
-      "next_review_due": "2026-12-07"
+      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-09-01"
     },
     "published": true,
     "status": "published",
@@ -8616,7 +8616,7 @@
     "category": "季節行事",
     "summary": "ハンブルクのクリスマスマーケット2026を地図①〜⑤の番号順に紹介。市庁舎前の空飛ぶサンタ、アルスター湖畔、サンタ・パウリ、聖ペトリ教会前、フレートインゼルの開催日・営業時間・写真・食べ物・交通・家族向けコースをまとめました。",
     "published_at": "2026-11-01",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/hamburg-christmas-markets-2026-guide/",
     "tags": [
       "クリスマスマーケット",
@@ -8701,7 +8701,7 @@
     "status": "published",
     "published_at": "2026-11-07",
     "updated_at": "2026-11-22",
-    "last_verified": "2026-11-21",
+    "last_verified": "2026-12-26",
     "next_review": "2026-11-09",
     "tags": [
       "放送負担金",
@@ -8747,9 +8747,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-21",
-      "next_review_due": "2026-12-14"
+      "reviewed_by": "J-Connect編集部（放送負担金事務局の回答フォーム一覧）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "content_type": "news",
     "city": "ドイツ全土",
@@ -8775,7 +8775,7 @@
     "status": "published",
     "published_at": "2026-11-07",
     "updated_at": "2026-11-22",
-    "last_verified": "2026-11-07",
+    "last_verified": "2026-12-26",
     "next_review": "2026-11-29",
     "tags": [
       "Euro 7",
@@ -8813,9 +8813,9 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-07",
-      "next_review_due": "2026-11-29"
+      "reviewed_by": "J-Connect編集部（EU規則2024/1257の適用日）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "content_type": "news",
     "city": "ドイツ全土",
@@ -8996,16 +8996,16 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (owner approval 2026-11-07; official sources checked)",
-      "last_reviewed_at": "2026-11-05",
-      "next_review_due": "2026-11-10"
+      "reviewed_by": "J-Connect編集部（連邦環境庁の申請処理状況）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     },
     "title": "ドイツのTHG-Quote 2026｜電気自動車の申告期限は11月15日（日）、休日扱いと手数料",
     "category": "交通・車",
     "summary": "ドイツで登録した純電気自動車の2026年分THG-Quoteは、非公開充電の定額推計について法令上の基準日が11月15日です。2026年は日曜日に当たるため、行政手続の一般的な期限延長規定が適用されるかを区別し、公共充電の翌年2月28日、環境庁手数料、仲介事業者の受付期限を整理します。",
     "published_at": "2026-11-07",
     "updated_at": "2026-11-05",
-    "last_verified": "2026-11-05",
+    "last_verified": "2026-12-26",
     "tags": [
       "THG-Quote",
       "電気自動車",
@@ -9600,15 +9600,15 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（公式資料照合）",
-      "last_reviewed_at": "2026-12-14",
-      "next_review_due": "2026-12-18"
+      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "title": "ドイツのクリスマスマーケット2026｜主要16会場の地図・日程・楽しみ方",
     "category": "季節イベント",
     "summary": "2026年のドイツのクリスマスマーケット主要16会場を、番号付き地図・実写真・公式日程で比較。NRWからの日帰り、スケートや観覧車、屋台の名物、クリスマス後に開く会場も選べます。",
     "published_at": "2026-11-29",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/germany-christmas-markets-2026/",
     "tags": [
       "クリスマスマーケット",
@@ -9770,15 +9770,15 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（公式資料照合）",
-      "last_reviewed_at": "2026-12-14",
-      "next_review_due": "2026-12-18"
+      "reviewed_by": "J-Connect編集部（市営洞窟の会期と入場案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2026-12-30"
     },
     "title": "ヨーロッパのクリスマスマーケット2026｜20都市の地図と開催日程",
     "category": "季節イベント",
     "summary": "フランス、オーストリア、チェコ、ベネルクス、スイス、北欧など欧州20都市のクリスマスマーケットを番号付き地図・実写真・公式日程で比較。洞窟の市やスケート、年末年始の行き先も紹介。",
     "published_at": "2026-12-14",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/europe-christmas-markets-2026/",
     "tags": [
       "クリスマスマーケット",
@@ -10804,7 +10804,7 @@
     "source_type": "manual",
     "published_at": "2026-12-09",
     "updated_at": "2026-12-09",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/afd-first-state-premier-saxony-anhalt-2026/",
     "official_url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
     "image": "/assets/img/events/afd-first-state-premier-saxony-anhalt-2026.webp",
@@ -10821,9 +10821,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial (state parliament and current federal legal sources checked 2026-12-09; political proposals attributed to reporting; no individual legal advice)",
-      "last_reviewed_at": "2026-12-09",
-      "next_review_due": "2026-12-16"
+      "reviewed_by": "J-Connect編集部（州議会の選出・宣誓記録）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {
@@ -10880,7 +10880,7 @@
     "source_type": "manual",
     "published_at": "2026-12-16",
     "updated_at": "2026-12-16",
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/germany-digital-driving-licence-december-2026/",
     "official_url": "https://www.bmv.de/SharedDocs/DE/Artikel/K/digitaler-fuehrerschein.html",
     "image": "/assets/img/living/drivers-license-japan-germany.webp",
@@ -10897,9 +10897,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect editorial (official sources checked 2026-12-16; dated news explainer)",
-      "last_reviewed_at": "2026-12-16",
-      "next_review_due": "2026-12-17"
+      "reviewed_by": "J-Connect編集部（連邦交通省のデジタル免許証案内）",
+      "last_reviewed_at": "2026-12-26",
+      "next_review_due": "2027-01-09"
     }
   },
   {

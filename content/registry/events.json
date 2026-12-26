@@ -2870,7 +2870,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-19",
-    "updated_at": "2026-12-21",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-21",
     "canonical_url": "/germany/ja/events/news/deutschlandticket-2027-price-consent/",
     "official_url": "https://www.bahn.de/faq/kuendigung",
@@ -2946,7 +2946,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-19",
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-12",
     "canonical_url": "/germany/ja/events/news/db-2027-timetable-family-ticket/",
     "official_url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065322",
@@ -11466,7 +11466,7 @@
     "official_sources": [
       {
         "title": "ドイツ連邦統計局｜11月の輸入・輸出物価、12月23日発表（第455号）（2026年12月23日確認）",
-        "url": "https://www.destatis.de/EN/Press/2026/12/PE26_455_614.html"
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html"
       },
       {
         "title": "ドイツ連邦統計局｜11月の消費者物価、12月10日発表（第429号）（2026年12月23日確認）",
@@ -11509,10 +11509,10 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-12-23",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-23",
     "canonical_url": "/germany/ja/events/news/germany-import-prices-november-2026/",
-    "official_url": "https://www.destatis.de/EN/Press/2026/12/PE26_455_614.html",
+    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html",
     "image": "/assets/images/living/hamburg-burchardkai-cargo-2023.webp",
     "image_alt": "夕暮れのハンブルク港に並ぶコンテナ船とクレーン",
     "image_caption": "ハンブルク港のコンテナ埠頭、ブルヒャルトカイ（Burchardkai）に並ぶ貨物船。2023年の資料写真。",

@@ -82,5 +82,12 @@
   "長距離のみの往復99.99ユーロを人数で割ると、条件を満たす家族5人なら約20ユーロ、大人1人と子ども1人の2人なら約50ユーロです。通常の早割で子どもが無料同行できる条件や、BahnCard割引などと比べ、検索結果の総額で判断してください。商品名だけで常に最安とは限りません。": "Dividing the €99.99 long-distance-only return fare gives about €20 per person for an eligible family of five, or €50 for one adult and one child. Compare the total with other fares, including any BahnCard discounts and the usual arrangements for children travelling free. The family ticket is not always the cheapest option.",
   "長距離列車だけなら往復99.99ユーロ・片道59.99ユーロです。長距離区間に加えて近郊鉄道（SPNV）を同じ予約に含める場合は往復143.99ユーロ・片道81.99ユーロで、往復の差額は44ユーロです。近郊鉄道だけの旅行にはこの家族券を利用できません。購入時は出発駅から目的駅までの経路、近郊鉄道の有無と合計金額を確認してください。料金は2026年12月12日にDB公式商品ページで確認しました。": "Long-distance trains alone cost €99.99 return or €59.99 one way. If regional rail (SPNV) is included in the same booking alongside the long-distance journey, the fare is €143.99 return or €81.99 one way, a €44 difference for a return. The ticket is not available for regional-only journeys. When booking, check the full route, whether it includes regional rail, and the total price. Prices were checked on DB's official product page on 12 December 2026.",
   "Deutsche Bahn：家族券の商品案内・近郊鉄道を含めた場合の料金（2026年12月12日確認）": "Deutsche Bahn: family ticket product details and fares including regional rail (checked 12 December 2026)",
-  "最終更新: 2026-12-12": "Last updated: 2026-12-12"
+  "最終更新: 2026-12-12": "Last updated: 2026-12-12",
+  "DBの家族券には販売枠があり、混み合う列車で買えない場合があります。DBの案内では出発日の2日前まで購入できるため、候補の列車で早めに空席と合計金額を見ておきましょう（2026年12月26日、公式商品ページ確認）。有人窓口も選べます。": "DB allocates a limited number of family tickets, and busy trains may be excluded. DB says tickets can be bought until two days before departure, so check availability and the total fare early for the trains you are considering (official product page checked 26 December 2026). Staffed ticket offices also sell the ticket.",
+  "帰りの接続も、予定日と目的駅を入れて": "Enter the date and destination station for your return journey too. Our guide to ",
+  "ドイツ鉄道のアプリ・乗換案内": "DB’s app and train connections",
+  "で確認できます。地域列車の区間に既存の定期券を使うなら、購入前に利用区間と": " explains where to check. If you are using an existing pass for a regional leg, check the routes it covers and ",
+  "Deutschlandticketの2027年切替条件": "the 2027 Deutschlandticket transition rules",
+  "をそれぞれ確認してください。": " before you pay.",
+  "最終更新: 2026-12-26": "Last updated: 26 December 2026"
 }

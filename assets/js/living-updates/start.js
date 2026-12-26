@@ -1,4 +1,4 @@
-import {articlePath, valid, storeFor, changes, nextSeason, councilStamp, normalizeBaseline, feeDifferences, withSections, changedSections} from './state.js';
+import {suggestQuestions, articlePath, valid, storeFor, changes, nextSeason, councilStamp, normalizeBaseline, feeDifferences, withSections, changedSections} from './state.js';
 
 const route = articlePath(location.pathname.replace(/index\.html$/,''));
 const en = document.documentElement.lang === 'en';
@@ -94,6 +94,12 @@ async function myUpdates(){
   const suggestions=el('div',undefined,'jcu-row'), results=el('div');
   root.prepend(help);root.append(results,suggestions);
   const names=[t('日付','Dates'),t('時刻','Times'),t('金額','Prices'),t('予約・販売','Bookings'),t('本文・見出し','Text or title')];
+  const refresh=button(t('変更を再確認','Check for updates'),()=>{
+    catalogPromise=null;
+    sectionsPromise=null;
+    render();
+  });
+  root.insertBefore(refresh,results);
   let serial=0, owner;
   async function render(){
     const n=++serial;
@@ -183,6 +189,13 @@ async function myUpdates(){
     }
     if(n!==serial)return;
     list.prepend(...urgent,...revised);
+    if(updated){
+      const alert=el('p',urgent.length?
+        t('予定に影響する変更が'+urgent.length+'件あります。日時を再確認してください。',urgent.length+' saved visit(s) affected. Check the dates and times.'):
+        t('フォロー中の更新が'+updated+'件あります。',updated+' followed update(s).'),'jcu-status');
+      alert.setAttribute('role','status');
+      list.prepend(alert);
+    }
     results.replaceChildren(list);
     suggestions.replaceChildren(choices);
     if(choices.childElementCount)suggestions.prepend(el('strong',t('テーマ・ブックマークから選ぶ','Choose a topic or bookmark')));
@@ -201,7 +214,7 @@ async function myUpdates(){
   }
   window.addEventListener('jcr-personal-changed',render);
   window.addEventListener('storage',e=>{if(!e.key||e.key==='jcr:owner'||e.key.endsWith('reader-updates-v1'))render();});
-  window.addEventListener('pageshow',e=>{if(e.persisted)render();});
+  window.addEventListener('pageshow',e=>{if(e.persisted)refresh.click();});
   await render();
 }
 async function init(){
@@ -227,7 +240,27 @@ async function init(){
     const card=el('div');root.append(card);
     const note=status(root);
     await import('./plan.js');
-    window.JCPlan.mount(card,{en,mode:move?'move':'trip',onFollow:followHandler(note)});
+    const questions=[...body.querySelectorAll('h2[id],h3[id]')].filter(h=>/[？?]$/.test(h.textContent.trim()));
+    const next=el('div',undefined,'jcu-row');
+    root.append(next);
+    function onContext({day,family,stroller,late}){
+      next.replaceChildren();
+      if(!day||!questions.length)return;
+      const terms=[
+        family||stroller?'子ども 赤ちゃん 連れ ベビーカー babies children stroller family':'',
+        day.startsWith('2027-01')?'年始 何日 January':'',
+        /^2026-12-2[45]$/.test(day)?'12月24 25日 営業 Christmas December 24 25':'',
+        late?'夜 閉場 日帰り evening closing day trip':'',
+        '入場料 現金 cash admission'
+      ];
+      const indices=suggestQuestions(questions.map(h=>h.textContent),terms.join(' '));
+      if(indices.length)next.append(el('strong',t('この条件でよくある質問','Questions for this visit')));
+      for(const i of indices){
+        const h=questions[i];
+        next.append(link(h.textContent.trim(),'#'+encodeURIComponent(h.id)));
+      }
+    }
+    window.JCPlan.mount(card,{en,mode:move?'move':'trip',onFollow:followHandler(note),onContext});
     if(trip)root.append(link(t('ベビーカーでの入口情報・現地報告','Stroller access and local reports'),base+'community/#access-reports'));
   }
   if(!move && /^events\//.test(route)){

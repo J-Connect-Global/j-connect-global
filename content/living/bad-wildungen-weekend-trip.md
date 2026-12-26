@@ -186,6 +186,10 @@ official_sources:
 
 大晦日に行くなら、正午に閉まる④飲泉ホールを午前に回り、午後にリンクへ。元日はリンクが休みなので、旧市街を散策してから12時に開く⑤城を候補にできます。館内はガイド付きのみのため、先に元日の回を確認してから丘へ向かいましょう。
 
+鉄道・地域バスで帰る場合、NVVの年末年始案内では、RB39などの地域列車と520番など30番以上のバスは原則として2026年12月31日が土曜、2027年1月1日が日曜・祝日のダイヤです。市内1番はこの一律案内の対象外なので、乗車日の検索で個別に確認してください。⑤城を選ぶ元日は、先に帰りの列車と①駅までの移動手段を決め、その時刻に間に合う見学回を選びます。
+
+[NVVの年末年始ダイヤ（2026年12月26日確認）](https://www.nvv.de/presse/detail/fahrplaene-fuer-die-festtage-so-sind-busse-und-bahnen-rund-um-weihnachten-silvester-und-neujahr-unterwegs-zusaetzliches-fahrtangebot-in-der-nacht-zum-1-januar)
+
 [市のアイスリンク案内・貸靴条件](https://www.bad-wildungen.de/events/bad-wildunger-eis-zeit-2/) · [観光案内所の年末年始の営業時間](https://www.bad-wildungen.de/oeffnungszeiten-der-touristinformation/)
 
 市内の宿泊客は通常、保養地税（Kurbeitrag）に含まれる[ゲストカード](https://www.bad-wildungen.de/informieren/gaestekarte/)を宿で受け取れます。初泊から対象で、市内バス（StadtBus）の定期路線、④鉱泉博物館、町の楽団の保養コンサートが追加料金なし。⑤城は割引です。520番などの地域バスや鉄道にも使えるとは限りません。

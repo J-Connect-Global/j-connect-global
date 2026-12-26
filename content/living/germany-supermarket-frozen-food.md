@@ -9,8 +9,8 @@ status: "published"
 published: true
 published_at: "2026-11-29"
 updated_at: "2026-12-15"
-last_verified: "2026-12-15"
-next_review: "2026-12-21"
+last_verified: "2026-12-26"
+next_review: "2027-01-09"
 canonical_url: "/germany/ja/living/germany-supermarket-frozen-food/"
 article_standard: "2026-11"
 image: "/assets/img/living/germany-supermarket-frozen-food/cover.webp"
@@ -53,6 +53,10 @@ official_sources:
 ---
 
 # ドイツのスーパーで買えるおすすめ冷凍食品10選｜和食に使える野菜から魚・アイスまで
+
+冷凍ほうれん草の袋にあるgehacktは「刻んだ」、in Portionenは「小分け」という意味で、味付けを示す言葉ではありません。和風の汁物に加えるなら、まずRahmの有無を見てから原材料欄を読み、最後に袋の加熱方法を確認しましょう。
+
+[REWEの刻みほうれん草の表示例](https://www.rewe.de/shop/p/rewe-beste-wahl-junger-spinat-450g/157118)
 
 みそ汁の青みにほうれん草を少し。冷凍ケースを開けると、緑のパッケージが二つ並んでいて、どちらも450gです。片方はだしの味を残したまま青みを足せて、もう片方は、それだけでじゃがいもにかけるクリームソースになります。
 

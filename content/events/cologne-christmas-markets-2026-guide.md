@@ -64,14 +64,14 @@ related_articles: ["nrw-christmas-markets-after-christmas-2026","christmas-post-
 city: "ケルン"
 location: "大聖堂前のロンカリ広場、ノイマルクト、旧市街ほか"
 event_date: "2026-11-13〜2027-01-10"
-next_review: "2026-12-23"
+next_review: "2026-12-30"
 tags: ["クリスマスマーケット", "ケルン", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
 updated_at: "2026-12-14"
-last_verified: "2026-12-04"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/cologne-christmas-markets-2026-guide/"
 official_url: "https://www.koelnerweihnachtsmarkt.com/de/"
 image: "/assets/img/events/cologne-christmas-markets-real-20261205.webp"
@@ -82,13 +82,15 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 # ケルンのクリスマスマーケット完全ガイド
 
-2026年のケルンでは11月13日〜12月23日を中心に、各所でクリスマスマーケットが開催されます。大聖堂前は11月16日開幕。初めてなら中央駅から大聖堂前、旧市街、天使の市場への徒歩ルートがおすすめです。クリスマス後も港は2027年1月3日、ホイマルクトは1月10日まで楽しめます（12月24・25日は休業）。
+年末にケルン中央駅から向かうなら、地図でHeumarktを選びましょう。隣のAlter Marktと会期が異なります。
+
+2026年は11月13日から各地で開幕。大聖堂前の市は11月16日〜12月23日で終了しました。
 
 **2026年12月4日：主催者・観光局の公式案内を確認。** 当日の臨時休業や特別プログラムも公式サイトでご確認ください。
 
 ## 2026年の開催日程・営業時間早見表
 
-大聖堂前は12月23日まで。港マーケットとホイマルクトは12月24・25日に休業し、26日に再開します。
+港は2027年1月3日、ホイマルクトは1月10日まで。両会場とも12月24・25日は休業し、26日に再開します。
 
 :::cologne-market-schedule
 | 会場 | 開催期間 | 通常営業時間・例外 | 地図 |

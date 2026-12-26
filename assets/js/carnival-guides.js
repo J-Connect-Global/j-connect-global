@@ -1,33 +1,164 @@
-// The standard Cologne tab controller only displays the panel. Wait for a
-// reader to choose Google Maps before sending a request to Google.
+// Maps are served locally. Distances, labels and chevrons are in screen pixels.
 (() => {
   const panel = document.querySelector('.ks-panel');
   if (!panel) return;
-  const select = panel.querySelector('[data-ks-select]');
-  const container = panel.querySelector('[data-ks-frame]');
-  const link = panel.querySelector('[data-ks-link]');
-  const tab = panel.querySelector('#cologne-map-google-tab');
-  function show() {
-    const coords = select.value;
-    if (container.dataset.point === coords) return;
-    const frame = document.createElement('iframe');
-    const url = new URL('https://www.google.com/maps');
-    url.searchParams.set('q', coords);
-    url.searchParams.set('z', '15');
-    url.searchParams.set('hl', document.documentElement.lang);
-    url.searchParams.set('output', 'embed');
-    frame.title = 'Google Maps · ' + select.selectedOptions[0].textContent;
-    frame.referrerPolicy = 'no-referrer';
-    frame.allowFullscreen = true;
-    frame.src = url.href;
-    link.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(coords);
-    container.replaceChildren(frame);
-    container.dataset.point = coords;
+  const en = document.documentElement.lang === 'en';
+  const ns = 'http://www.w3.org/2000/svg';
+  function draw(parent, tag, attrs, value) {
+    const node = document.createElementNS(ns,tag);
+    for (const [k,v] of Object.entries(attrs)) node.setAttribute(k,v);
+    if (value !== undefined) node.textContent = value;
+    parent.append(node);
+    return node;
   }
-  select.addEventListener('change', show);
-  new MutationObserver(() => {
-    if (tab.getAttribute('aria-selected') === 'true') show();
-  }).observe(tab, {attributes:true, attributeFilter:['aria-selected']});
+  const clamp = (x,lo,hi) => Math.min(hi, Math.max(x,lo));
+  const measure = document.createElement('canvas').getContext('2d');
+  for (const map of panel.querySelectorAll('.ks-map')) {
+    const svg = map.querySelector('svg');
+    const {width: W, height: H} = svg.viewBox.baseVal;
+    const tools = map.querySelector('.ks-tools');
+    const marks = svg.querySelector('.ks-marks');
+    const paths = [...svg.querySelectorAll('.ks-line')];
+    const pins = [...svg.querySelectorAll('a')];
+    const minus = tools.querySelector('.ks-minus');
+    const plus = tools.querySelector('.ks-plus');
+    let zoom = 1, cx = W/2, cy = H/2, drag, frame;
+    tools.hidden = false;
+    const anchors = pins.map((pin,i)=>({
+      pin, x:+pin.dataset.x, y:+pin.dataset.y, name:pin.dataset.name,
+      number:pin.getAttribute('href').slice(4)
+    }));
+    const traces = paths.map(p=>{
+      const length = p.getTotalLength(), samples=[];
+      for(let d=0; d<length; d+=8) samples.push(p.getPointAtLength(d));
+      return {p,length,samples};
+    });
+    function repaint() {
+      const w = svg.clientWidth, h = svg.clientHeight;
+      if (!w || !h) return;
+      const scale = w*zoom/W;
+      const x0 = cx-W/(2*zoom), y0 = cy-H/(2*zoom);
+      const screen = p=>[(p.x-x0)*scale, (p.y-y0)*scale];
+      const world = (x,y)=>'translate('+(x0+x/scale)+' '+(y0+y/scale)+') scale('+1/scale+')';
+      svg.setAttribute('viewBox',[x0,y0,W/zoom,H/zoom].join(' '));
+      plus.disabled = zoom >= 4;
+      minus.disabled = zoom <= 1;
+      map.classList.toggle('ks-zoomed',zoom>1);
+      marks.replaceChildren();
+      const compact = w < 475;
+      const radius = compact ? 12 : 14;
+      const font = compact ? 11 : 13;
+      const pts = anchors.map(screen);
+      const occupied = [[w-tools.offsetWidth-16,0,w,tools.offsetHeight+16]];
+      const dots = traces.flatMap(t=>t.samples.map(screen));
+      function inBox([l,t,r,b],[x,y],pad=0) {return x>=l-pad && x<=r+pad && y>=t-pad && y<=b+pad;}
+      function place(x,y,width,height,offsets) {
+        let best, cost = Infinity;
+        for(const [dx,dy] of offsets) {
+          const left=clamp(x+dx,4,w-width-4), top=clamp(y+dy,4,h-height-4);
+          const box=[left,top,left+width,top+height];
+          let score=Math.abs(dx+width/2)+Math.abs(dy+height/2);
+          for (const [l,t,r,b] of occupied) {
+            if (l<box[2]+3 && r>left-3 && t<box[3]+3 && b>top-3) score+=20000;
+          }
+          for(const pt of pts) if(inBox(box,pt,4)) score+=200;
+          for(const pt of dots) if(inBox(box,pt,3)) score+=6;
+          if(score<cost){best=box;cost=score;}
+        }
+        occupied.push(best);
+        return best;
+      }
+      function leader(parent,x,y,box,color) {
+        const [l,t,r,b]=box;
+        const u=clamp(x,l+5,r-5), v=clamp(y,t+5,b-5);
+        if(Math.hypot(u-x,v-y)<8) return;
+        for(const [stroke,size] of [['white',4],[color,1.8]])
+          draw(parent,'line',{x1:0,y1:0,x2:u-x,y2:v-y,stroke,'stroke-width':size});
+        draw(parent,'circle',{r:3.5,stroke:'white','stroke-width':1.4,fill:color});
+      }
+      const offsets=(width,height,distances)=>distances.flatMap(gap=>[
+        [gap,-height/2],[-width-gap,-height/2],[-width/2,-height-gap],[-width/2,gap],
+        [gap,-height-gap],[-width-gap,-height-gap],[gap,gap],[-width-gap,gap]
+      ]);
+      for (const {p,length} of traces) {
+        const step=compact?43:61;
+        for(let distance=step*.6; distance<length*scale-12; distance+=step) {
+          const pos = n=>screen(p.getPointAtLength((distance+n)/scale));
+          const [x,y]=pos(0),[a,b]=pos(-7),[c,d]=pos(7);
+          if(Math.hypot(c-a,d-b)<11) continue;
+          const angle=Math.atan2(d-b,c-a)*180/Math.PI;
+          draw(marks,'path',{d:'M-6 -7 L8 0 L-6 7 L-3 0Z',fill:'#fff',
+            stroke:p.classList.contains('ks-branch')?'#5c2e90':'#b30632','stroke-width':1.8,
+            transform:world(x,y)+' rotate('+angle+')'});
+        }
+      }
+      if (traces.length) {
+        const {p,length} = traces[0];
+        for (const start of [true,false]) {
+          const [x,y]=screen(p.getPointAtLength(start?0:length));
+          if (x<0 || y<0 || x>w || y>h) continue;
+          const value=start?(en?'START':'出発'):(en?'END':'解散');
+          const color=start?'#006548':'#941137';
+          const width=en && start?56:44, height=22;
+          const box=place(x,y,width,height,offsets(width,height,[10,32,55]));
+          const g=draw(marks,'g',{transform:world(x,y)});
+          leader(g,x,y,box,color);
+          draw(g,'rect',{x:box[0]-x,y:box[1]-y,width,height,rx:5,fill:color,stroke:'#fff','stroke-width':2});
+          draw(g,'text',{x:box[0]-x+width/2,y:box[1]-y+15,'text-anchor':'middle',fill:'white','font-size':12},value);
+        }
+      }
+      measure.font='bold '+font+'px Arial';
+      anchors.forEach(({pin,name,number},i)=>{
+        const [x,y]=pts[i];
+        pin.setAttribute('transform',world(x,y));
+        pin.replaceChildren();
+        const off=x<-2 || x>w+2 || y<-2 || y>h+2;
+        if(off) {
+          draw(pin,'circle',{r:radius,fill:'#132f51'});
+          return;
+        }
+        const label=!compact || map.dataset.sheet==='nrw' || zoom>1.3;
+        const width=radius*2+(label?Math.ceil(measure.measureText(name).width)+10:0);
+        const box=place(x,y,width,radius*2,offsets(width,radius*2,[6,24,44,68]));
+        const [l,t]=box;
+        leader(pin,x,y,box,'#133259');
+        const g=draw(pin,'g',{transform:'translate('+(l-x)+' '+(t-y)+')'});
+        draw(g,'rect',{x:-1,y:-1,width:width+2,height:radius*2+2,rx:radius+1,fill:'white',stroke:'#16395e','stroke-width':1.5});
+        draw(g,'circle',{cx:radius,cy:radius,r:radius,fill:'#122f54'});
+        draw(g,'text',{x:radius,y:radius+5,'text-anchor':'middle','font-size':14,fill:'white'},number);
+        if(label)draw(g,'text',{x:radius*2+4,y:radius+font*.35,'font-size':font,fill:'#112e52'},name);
+      });
+    }
+    function view(z,x=cx,y=cy){
+      zoom=clamp(z,1,4);
+      cx=clamp(x,W/(2*zoom),W-W/(2*zoom));
+      cy=clamp(y,H/(2*zoom),H-H/(2*zoom));
+      cancelAnimationFrame(frame);
+      frame=requestAnimationFrame(repaint);
+    }
+    plus.addEventListener('click',()=>view(zoom*1.6));
+    minus.addEventListener('click',()=>view(zoom/1.6));
+    tools.querySelector('.ks-home').addEventListener('click',()=>view(1));
+    svg.addEventListener('keydown',e=>{
+      const delta={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+      if (!delta || zoom===1) return;
+      e.preventDefault();
+      view(zoom,cx+delta[0]*W/zoom/6,cy+delta[1]*H/zoom/6);
+    });
+    svg.addEventListener('pointerdown',e=>{
+      if(zoom===1 || e.target.closest('a') || e.button!==0) return;
+      svg.setPointerCapture(e.pointerId);
+      drag={x:e.clientX,y:e.clientY,cx,cy,id:e.pointerId};
+    });
+    svg.addEventListener('pointermove',e=>{
+      if (drag?.id!==e.pointerId) return;
+      const f=W/(zoom*svg.clientWidth);
+      view(zoom,drag.cx+(drag.x-e.clientX)*f,drag.cy+(drag.y-e.clientY)*f);
+    });
+    svg.addEventListener('lostpointercapture',()=>{drag=undefined;});
+    new ResizeObserver(()=>view(zoom)).observe(svg);
+    repaint();
+  }
   const grid = panel.nextElementSibling;
   if (grid?.classList.contains('ks-cities')) {
     const english = document.documentElement.lang === 'en';
@@ -65,10 +196,7 @@
     controls.append(count);
     grid.before(controls);
     filter(0);
-    panel.querySelectorAll('.ks-map a').forEach(pin=>pin.addEventListener('click',()=>filter(0)));
+    panel.querySelectorAll('a[href^="#ks-"]').forEach(pin=>pin.addEventListener('click',()=>filter(0)));
     window.addEventListener('hashchange',()=>{if (location.hash.startsWith('#ks-')) filter(0);});
   }
-  panel.querySelectorAll('.ks-map a').forEach((pin, index) => {
-    pin.addEventListener('click', () => { select.selectedIndex = index; });
-  });
 })();

@@ -22,5 +22,12 @@ jobs:
             git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m 'Generate bilingual parade pages'
             git push origin HEAD:refs/heads/build/karneval-routes-2027-1226
           fi
+      - run: npx playwright install chromium
+      - run: |
+          export PORT=4287
+          node scripts/browser-tests/static-server.mjs &
+          sleep 1
+          SHOTS=1 node tools/test-parades.mjs
+          node tools/test-parades.mjs
       - run: node scripts/validate-editorial-content.mjs && node scripts/validate-content.mjs && node scripts/validate-article-images.mjs
         if: always()

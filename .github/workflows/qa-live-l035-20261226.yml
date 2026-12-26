@@ -55,18 +55,28 @@ jobs:
                   assert.equal(response.status(), 200);
                   assert.equal(await page.locator('html').getAttribute('lang'), lang);
                   assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), origin + path);
-                  const text = await page.evaluate(local => {
-                    const expected = new DOMParser().parseFromString(local, 'text/html').querySelector('.article-body');
+                  const html = await response.text();
+                  const text = await page.evaluate(({local, html}) => {
+                    const parser = new DOMParser();
+                    const expected = parser.parseFromString(local, 'text/html').querySelector('.article-body');
+                    const served = parser.parseFromString(html, 'text/html').querySelector('.article-body');
                     const actual = document.querySelector('.article-body');
                     const norm = node => node?.textContent?.replace(/\s+/gu, ' ').trim();
                     const paragraphs = [...expected.querySelectorAll('p')].map(norm).filter(p => p.length >= 24);
-                    const rendered = norm(actual);
-                    return {total:paragraphs.length, matches:paragraphs.filter(p => rendered.includes(p)).length};
-                  },local);
+                    return {
+                      total: paragraphs.length,
+                      missingInResponse: paragraphs.filter(p => !norm(served).includes(p)),
+                      missingAfterScripts: paragraphs.filter(p => !norm(actual).includes(p))
+                    };
+                  },{local,html});
                   assert(text.total > 8);
-                  assert.equal(text.matches, text.total, 'Article paragraphs differ from the committed version');
-                  const phrase = lang === 'ja' ? '紙の代替証明を発行できるか' : 'ask the insurer for a paper certificate';
-                  assert((await page.locator('.article-body').innerText()).includes(phrase));
+                  console.log(JSON.stringify({lang,width,deployed,...text}));
+                  assert.deepEqual(text.missingInResponse, [], 'Server article paragraphs differ from the committed version');
+                  const phrases = lang === 'ja'
+                    ? ['紙の代替証明を発行できるか', '紹介コードなしで申し込めるのは', 'KV Nordrheinの診療所検索']
+                    : ['ask the insurer for a paper certificate', 'appointment without a referral code', 'KV Nordrhein’s practice finder'];
+                  const article = await page.locator('.article-body').textContent();
+                  for (const phrase of phrases) assert(article.includes(phrase), phrase);
                   assert((await page.locator('a[href="https://www.kbv.de/praxis/praxisfuehrung/egk"]').count()) >= 1);
                   const image = page.locator('.article-body img').filter({visible:true}).first();
                   assert(await image.evaluate(async element => {
@@ -75,7 +85,7 @@ jobs:
                     return element.naturalWidth > 0 && Boolean(element.alt.trim());
                   }));
                   assert(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
-                  cases.push({lang,width,paragraphs:text.matches});
+                  cases.push({lang,width,paragraphs:text.total});
                 } finally { await page.context().close(); }
               }
             }

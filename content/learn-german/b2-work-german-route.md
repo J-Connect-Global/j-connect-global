@@ -7,11 +7,11 @@ summary: "B1からB2を目指す人と、すでにB2で働く人へ。日程変�
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-07-16"
+last_verified: "2026-12-26"
 tags: ["B2","仕事","職場"]
 canonical_url: "/germany/ja/learn-german/b2-work-german-route/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-12-15"
+updated_at: "2026-12-26"
 ---
 
 # B2で仕事に使うドイツ語ルート
@@ -97,9 +97,11 @@ updated_at: "2026-12-15"
 - [ZDFでドイツ語リスニングを鍛える方法](/germany/ja/learn-german/zdf-listening-german-guide/)
 - [Tandemとは？ドイツ語会話練習に使える言語交換アプリ](/germany/ja/learn-german/tandem-language-exchange-guide/)
 - [VHSとは？ドイツで通える市民講座のドイツ語コース](/germany/ja/learn-german/vhs-german-course-guide/)
-- [Goethe-Institut B2試験の練習教材（2026年12月15日確認）](https://www.goethe.de/ins/de/de/prf/gzb2/ue9.html)
+- [Goethe-Institut B2試験の練習教材（2026年12月26日確認）](https://www.goethe.de/ins/de/de/prf/gzb2/ue9.html)
 
 聞く力はZDF、会話の量は言語交換、体系的な学習は講座で補いましょう。試験を受ける人は公式練習教材の4技能を確認し、職種ごとに必要な資格や語学条件は雇用主や認定機関に確認してください。
+
+成人向けB2モデル問題の話す練習を見たら、職場の例に戻り、水曜の午前中も空いていないと言われた場面を練習しましょう。資料を誰がいつ送るかと、打ち合わせをいつ開くかを分けて、最後に決まったことを短いメールにまとめます。
 
 ## 関連する生活ガイド
 

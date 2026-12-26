@@ -83,5 +83,7 @@
   "カウプ観測所の基準情報": "Kaub gauge",
   "で地点名を確認し、": " and find your sailing segment in the ",
   "ライン川の日帰りプラン": "Rhine day trip guide",
-  "から乗船予定の区間を地図で探しましょう。運航会社に問い合わせるときは乗り場と出発時刻を伝えてください。": ". Give the operator your boarding point and departure time when asking about a sailing."
+  "から乗船予定の区間を地図で探しましょう。運航会社に問い合わせるときは乗り場と出発時刻を伝えてください。": ". Give the operator your boarding point and departure time when asking about a sailing.",
+  "ライン川で同じ日に二つの数値を見つけたら、観測所名、観測日時、単位を先に見てください。水位（Wasserstand）はcm、流量（Abfluss）は毎秒の立方メートルで表示されます。遊覧船に乗れるかは、観測値と別に乗船区間の運航案内で確認します。": "If you find two figures for the Rhine on the same day, compare the station name, timestamp and unit first. Wasserstand is the gauge reading in centimetres. Abfluss measures flow in cubic metres per second. For a cruise, check service notices for your particular stretch of river.",
+  "カウプ観測所の水位・流量表示": "Kaub gauge readings and discharge"
 }

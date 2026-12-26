@@ -107,6 +107,14 @@ image_credit: "Schrapers~commonswiki / CC BY 4.0 / Wikimedia Commons"
 
 次回に初めて行くなら、試したい作品を一つ決め、遊び方が異なる予備候補も選んでおくと、満席のときに動きやすくなります。会場では、説明書の言語とカードに長文があるかをそれぞれ確認してから購入を決めましょう。
 
+他の街から朝の開場に合わせて移動するなら、まずエッセン中央駅での乗り換えと、帰りに乗れる便を確認します。
+
+[列車と乗り換えを確認する](/germany/ja/living/germany-train-travel-guide/)
+
+エッセンに泊まれるなら、見本市とは別の日にツォルフェアアインを訪ねると、同じ街の違う一面を見られます。
+
+[ツォルフェアアインの見学先を調べる](/germany/ja/events/columns/ruhr-coal-mining-history/)
+
 ## 写真の出典
 
 - 主画像：[エッセンのボードゲーム見本市のホールと来場者](https://commons.wikimedia.org/wiki/File:Spiel_Essen.jpg) — Schrapers~commonswiki / [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)。

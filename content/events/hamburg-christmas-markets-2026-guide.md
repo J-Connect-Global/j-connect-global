@@ -242,7 +242,7 @@ Michaelisbrücke付近の運河沿いにある、こぢんまりした会場で�
 
 提供確認：[①主催者の飲食紹介](https://www.hamburger-weihnachtsmarkt.com/) ／ [②主催者の屋台一覧](https://www.weisserzauber-jungfernstieg.de/) ／ [②市の料理紹介](https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-jungfernstieg-301080)
 
-:::article-card christmas-market-food-guide
+[屋台の料理・菓子・温かい飲み物の選び方](/germany/ja/events/columns/christmas-market-food-guide/)
 
 ### 屋台での注文・支払い
 
@@ -251,8 +251,6 @@ Michaelisbrücke付近の運河沿いにある、こぢんまりした会場で�
 屋台で使うドイツ語：**Kann ich mit Karte zahlen?**（カードで払えますか？）／ **Wie viel Pfand kostet der Becher?**（カップの保証金はいくらですか？）／ **Ist das alkoholfrei?**（ノンアルコールですか？）
 
 注文、カップ返却、お土産選びの会話は、[関連記事：クリスマスマーケットで使えるドイツ語](/germany/ja/learn-german/christmas-market-phrases/)で音声と一緒に練習できます。
-
-:::article-card christmas-market-phrases
 
 ### 1人分の予算
 

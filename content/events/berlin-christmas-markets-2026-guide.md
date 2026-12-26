@@ -272,7 +272,7 @@ image_credit: "Leonhard Lenz"
 | ![植物性の北欧風ミートボールのイラスト](/assets/images/events/berlin-food-vegane-koettbullar-ai-20261206.webp) | Vegane Köttbullar | 植物性の北欧風ミートボール | Froindlichstが販売する、肉を使わない小さな丸い料理。 |
 | ![フィンランド風ワッフルのイラスト](/assets/images/events/berlin-food-finnische-waffel-ai-20261206.webp) | Waffeln finnischer Art | フィンランド風ワッフル | 公式に「フィンランド風」と案内される、甘い焼き菓子。 |
 
-:::article-card christmas-market-food-guide
+[屋台の料理・菓子・温かい飲み物の選び方](/germany/ja/events/columns/christmas-market-food-guide/)
 
 ### 屋台での注文・支払い
 
@@ -286,7 +286,7 @@ image_credit: "Leonhard Lenz"
 | Kann ich mit Karte zahlen? | カードで払えますか？ |
 | Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ |
 
-:::article-card christmas-market-phrases
+[屋台の注文・支払い・カップ返却を音声付きで練習する](/germany/ja/learn-german/christmas-market-phrases/)
 
 ### 1人分の予算
 

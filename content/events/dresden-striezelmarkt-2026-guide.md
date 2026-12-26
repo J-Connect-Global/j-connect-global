@@ -275,7 +275,7 @@ Dresden Hbfから北へ歩いて入り、そのまま①へ向かいやすい位
 
 プルスニッツの香辛料菓子**Pulsnitzer Pfefferkuchen**も①で探したい名物です。土産には、金色のシール付きのシュトレン、木工品、マグカップが候補。持ち帰る食品の原材料や保存方法、壊れやすい飾りの包装を確かめましょう。
 
-:::article-card christmas-market-food-guide
+[屋台の料理・菓子・温かい飲み物の選び方](/germany/ja/events/columns/christmas-market-food-guide/)
 
 ### 屋台での注文・支払い
 
@@ -297,7 +297,7 @@ Dresden Hbfから北へ歩いて入り、そのまま①へ向かいやすい位
 | Kann ich mit Karte zahlen? | カードで払えますか？ |
 | Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ |
 
-:::article-card christmas-market-phrases
+[屋台の注文・支払い・カップ返却を音声付きで練習する](/germany/ja/learn-german/christmas-market-phrases/)
 
 ### 1人分の予算
 

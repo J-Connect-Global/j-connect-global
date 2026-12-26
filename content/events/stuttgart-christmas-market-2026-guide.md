@@ -223,7 +223,7 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 
 温かいノンアルコールのパンチは[2026年の公式A–Z資料](https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/2026/Pinfos/26_11_20_Stuttgarter_Weihnachtsmarkt_A-Z.pdf)にも案内されています。もう一品食べるなら、②S6のレンズ豆とシュペッツレ、③Schl15のディンネデも候補。ディンネデは薄くのばした生地にサワークリームなどをのせて焼くパンで、チーズと玉ねぎ、じゃがいもなどの種類があります。ベジタリアン向けの料理もありますが、同じ料理名でも具材は違うため、アレルゲンや食事制限は店頭で確認してください。屋台記号のMは①、Sは②、Schlは③です。Kはキルヒ通りを表し、④カール広場の記号ではありません。
 
-:::article-card christmas-market-food-guide
+[屋台の料理・菓子・温かい飲み物の選び方](/germany/ja/events/columns/christmas-market-food-guide/)
 
 ### 屋台での注文・支払い
 
@@ -232,8 +232,6 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 屋台で使うドイツ語：**Kann ich mit Karte zahlen?**（カードで払えますか？）／ **Wie viel Pfand kostet der Becher?**（カップの保証金はいくらですか？）／ **Ist das alkoholfrei?**（これはノンアルコールですか？）
 
 **関連記事：** [クリスマスマーケットのドイツ語フレーズ・会話集](/germany/ja/learn-german/christmas-market-phrases/)では、注文、保証金の返却、買い物、子どもの乗り物で使う言葉を音声付きで確認できます。
-
-:::article-card christmas-market-phrases
 
 ### 1人分の予算
 

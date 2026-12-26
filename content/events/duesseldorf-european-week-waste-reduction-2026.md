@@ -8,10 +8,10 @@ city: "デュッセルドルフ"
 location: "Südpark、zentrum plus、AWO Adventsmarkt、KAP1、Bilk地区図書館"
 event_date: "2026-11-19〜2026-11-30"
 published_at: "2026-11-21"
-updated_at: "2026-11-21"
-last_verified: "2026-11-21"
-next_review: "2026-11-24"
-summary: "2026年11月19〜30日にデュッセルドルフで行われるごみ削減週間の催しを、日付・会場・参加条件で整理。Südparkの体験ブース、プラスチック削減の講演、リサイクルクイズ、KAP1のRepair Caféと図書館展示を紹介します。"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-06-26"
+summary: "デュッセルドルフの欧州ごみ削減週間2026の開催案内を記録し、KAP1のRepair Café、図書館展示、体験ブースを紹介。現在参加できる修理カフェは主催者の日程から探せます。"
 tags: ["デュッセルドルフ", "ごみ削減", "欧州ごみ削減週間", "Repair Café", "リユース", "2026年11月"]
 status: "published"
 published: true
@@ -24,6 +24,8 @@ image_caption: "AI生成の編集イメージ。地域の修理カフェで家�
 image_credit: "J-Connect"
 related_articles: ["germany-waste-sorting-guide", "duesseldorf-city-guide", "germany-pfand-return-guide"]
 official_sources:
+  - title: "GarageLab：デュッセルドルフのRepair Caféと次回案内"
+    url: "https://garage-lab.de/repair-cafe-duesseldorf/"
   - title: "デュッセルドルフ市：欧州ごみ削減週間の市内プログラム（2026年11月12日）"
     url: "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/europaeische-woche-der-abfallvermeidung-vom-19-bis-zum-30-november"
   - title: "AWISTA Kommunal：欧州ごみ削減週間のイベント案内（2026年11月16日）"
@@ -38,23 +40,29 @@ official_sources:
     url: "https://www.duesseldorf.de/stadtbuechereien"
 review:
   status: "reviewed"
-  reviewed_by: "J-Connect編集部（2026-11-21、デュッセルドルフ市・AWISTA・キャンペーン公式案内を照合）"
-  last_reviewed_at: "2026-11-21"
-  next_review_due: "2026-11-24"
+  reviewed_by: "J-Connect Global editorial"
+  last_reviewed_at: "2026-12-26"
+  next_review_due: "2027-06-26"
 disclaimer_type: "event"
 ---
 
 # デュッセルドルフの欧州ごみ削減週間2026｜日程・会場・Repair Café・図書館展示
 
-デュッセルドルフでは2026年11月19日から30日まで、市内独自のプログラムとして欧州ごみ削減週間に合わせた催しが続きます。国際キャンペーンの期間である11月21〜29日より3日長く、Südparkの体験ブース、プラスチック削減の講演、リサイクルクイズ、Repair Café、図書館展示が予定されています。この記事では、11月21日以降の日程と会場、無料・予約不要などの条件を整理します。
+2026年のデュッセルドルフ市内プログラムは11月19〜30日で終了しました。市の開催案内には、Südparkの体験ブース、リサイクルクイズ、KAP1のRepair Caféや図書館展示が掲載されました。当時の会場と参加条件を記録し、次に修理を相談したい人には主催者の最新案内を紹介します。
 
 ![11月21日から28日までの主な催しを日付順に並べたオリジナル図解](/assets/images/events/duesseldorf-waste-reduction-week-2026-schedule.svg "参加できる催しの日付を示すJ-Connectのオリジナル図解。")
+
+## 次のRepair Caféを探す
+
+2026年11月28日のKAP1の催しは終了しました。家電や自転車などを持ち込む前に、GarageLabの「Nächster Termin」で次回の会場と日程を読み、「Hinweise zum Ablauf und zu Ihrem Besuch」で受付方法や修理できるものを確認しましょう。
+
+[GarageLabのRepair Caféと次回案内](https://garage-lab.de/repair-cafe-duesseldorf/)
 
 ## 2026年の開催期間：市内プログラムは11月19〜30日
 
 欧州ごみ削減週間の2026年のテーマは「資源を大切にし、意識して選ぶ」です。AWISTAの案内ではキャンペーン期間は11月21日（土）から29日（日）までですが、デュッセルドルフ市のプログラムは11月19日（木）から30日（月）までで、国内の通常期間より3日長く設定されています。
 
-市の発表には、すでに終了した11月19日の料理イベントとPFAS講演も含まれています。以下では、11月21日以降に参加できる催しと、期間中に見られる展示に絞りました。
+市の発表には、11月19日の料理イベントとPFAS講演も含まれていました。以下の表は11月21日以降に市が案内した催しの記録です。
 
 ## 11月21日以降の催し
 
@@ -70,7 +78,7 @@ disclaimer_type: "event"
 
 11月21日は、SüdparkのVHS-Biogartenで、持続可能な消費を分かりやすく示す「持続可能性のピラミッド」が紹介されます。クイズや短いアンケートも予定されており、買い物のときに何を選ぶと資源を守れるのかを考える機会です。
 
-開催時間は12〜16時です。11月21日のこの催しは16時に終了する予定です。終了後は11月24日以降の催しをご覧ください。市の案内には個別の参加費や予約条件、会場の詳しい入口までは記載されていないため、出発前に公式案内を確認してください。
+この催しの告知時間は12〜16時でした。市の発表には参加費・予約条件や会場の詳しい入口の記載がありませんでした。
 
 ## 11月24日：日常生活でプラスチックを減らす講演
 
@@ -115,7 +123,7 @@ disclaimer_type: "event"
 2. **予約と費用：** 無料・予約不要と明記されているのは11月28日のRepair Café。ほかの催しは個別案内で確認する。
 3. **修理したい物：** Repair Caféに持参する前に、対象品目・大きさ・部品の扱いを主催者へ確認する。
 4. **図書館の開館時間：** 展示の開始・終了日は分かっていても、個別の開催時刻は公表されていない。
-5. **過去の催し：** 11月19日の料理イベントとPFAS講演は終了済み。これから参加できる日程と混同しない。
+5. **2026年の日程：** このページに記録した11月の催しはすべて終了済みです。
 
 ## 関連する生活ガイド
 

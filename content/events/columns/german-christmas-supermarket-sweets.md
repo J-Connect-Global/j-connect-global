@@ -9,14 +9,14 @@ related_articles: ["german-christmas-dinner", "christmas-market-food-guide", "ge
 city: "ドイツ各地"
 location: ""
 event_date: "アドベント・クリスマスの季節"
-next_review: "2026-12-18"
+next_review: "2027-01-02"
 tags: ["ドイツのスーパー", "クリスマスのお菓子", "レープクーヘン"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
-last_verified: "2026-11-29"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/columns/german-christmas-supermarket-sweets/"
 official_url: "https://www.rewe.de/shop/p/coppenrath-gewuerzspekulatius-600g/850510"
 image: "/assets/img/events/german-christmas-supermarket-sweets.webp"
@@ -101,11 +101,13 @@ official_sources:
 
 ## デュッセルドルフ中心部で買うなら
 
-**REWE Königsallee店**（Königsallee 60, 40212 Düsseldorf）は通常月〜土曜7:00〜22:00、日曜休み。2026年12月24日（木）は店舗公式案内で7:00〜14:00です。ドミノシュタイネや香辛料のクッキーは、商品ページの「Standort wählen」（店舗を選択）から住所を指定して探せます。[店舗公式情報](https://www.rewe.de/marktseite/duesseldorf/1940078/rewe-markt-koenigsallee-60/)。
+**REWE Königsallee店**（Königsallee 60, 40212 Düsseldorf）は12月31日は7:00〜16:00、元日は休業です。商品ページの「Standort wählen」でこの住所を選び、ドミノシュタイネや香辛料のクッキーの在庫を確認してください。[店舗公式情報](https://www.rewe.de/marktseite/duesseldorf/1940078/rewe-markt-koenigsallee-60/)。
 
-**dm Schadowstraße店**（Schadowstraße 64–66, 40212 Düsseldorf）は通常月〜土曜8:30〜21:00。商品ページの「dm-Markt wählen」から同じ住所を選び、店舗在庫と受け取り可否を確認できます。オンラインの「Lieferbar」（配送可）と店頭在庫は別です。[店舗公式情報](https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66)。
+**dm Schadowstraße店**（Schadowstraße 64–66, 40212 Düsseldorf）は12月31日は8:30〜18:00、元日は休業です。両店を回るなら16時に閉まるREWEを先に。dmの「Lieferbar」は配送可の意味です。店頭在庫は「dm-Markt wählen」で店舗を選んで確認します。[店舗公式情報](https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66)。
 
 ALDI SÜDで「Aktion」と付く商品は数量限定です。商品ページの「Verfügbarkeit in der Filiale prüfen」から行きたい支店を選びましょう。祝日前後の予定には[NRWのクリスマス営業時間ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)も使えます。
+
+掲載の価格と販売日は2026年の企画の記録です。年末以降に探すなら、チェーン全体の商品ページから最寄り店の在庫へ切り替えて確認してください。季節商品が売り切れていたら、手土産は包装されたシュトレン、コーヒーのお供は薄焼きで香辛料のきいたビスケットなど、用途と食感から選び直せます。
 
 ## 買う前によくある疑問
 

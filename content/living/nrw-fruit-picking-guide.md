@@ -8,9 +8,9 @@ summary: "いちご2.5kgを家族で摘むといくら？ 畑の入口、最低�
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-12-15"
-last_verified: "2026-12-15"
-next_review: "2026-12-20"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2026-12-31"
 canonical_url: "/germany/ja/living/nrw-fruit-picking-guide/"
 image: "/assets/img/living/nrw-fruit-picking-guide.webp"
 hero_image: "/assets/img/living/nrw-fruit-picking-guide.webp"
@@ -55,6 +55,12 @@ official_sources:
 いちごをひとつかみ摘んで帰るつもりが、家族の最低量を足すと約2.5kg。ラーティンゲンのBrachter Hofで、大人2人と子ども1人が2026年5月23日の条件で摘むと、約15ユーロです。週末の朝にどれだけ食べるか、残りをジャムにするか。持ち帰る量から決めると、畑選びがぐっと楽になります。
 
 少しだけ楽しむなら、夏は⑥フレッヒェンで好きな花を選ぶ日、冬は⑨エアクラートで果樹園のジュースを買う日も候補です。直売所はHofladen、畑に入って自分で摘める日はSelbstpflückeの案内を探してください。
+
+## 冬に農園へ行くなら、開催中の体験を選ぶ
+
+12月下旬は、摘み取りの日と、農園で別の催しを楽しめる日を分けて探すと予定が立てやすくなります。ノイス周辺のDahmenは2026年の摘み取りを終了し、次は2027年シーズンと案内しています。日付や料金は来季の告知を確認してください。 [Dahmenのシーズン案内](https://www.erdbeerhof-dahmen.de/)
+
+今年の冬休みに出かけるなら、⑥フレッヒェンのGut Clarenhofでは、2026年12月27〜30日の12〜21時に小規模のクリスマスマーケットが開きます。花摘みで使う畑ではなく、フレッヒェン直売所側の会場です。花を摘む目的なら夏の開催案内を待ち、冬は温かいものを食べて帰る短い外出として予定を立てられます。 [Gut Clarenhofの年末営業](https://gut-clarenhof.de/)
 
 ## 季節で選ぶ9か所｜畑に入れる日と必要な量
 
@@ -150,7 +156,7 @@ Dahmenでブルーベリーを目指す日は、ノイスのいちご畑から�
 
 ### 9. Erkrath市内で短時間なら｜Bruchhausenのりんごジュース [Google マップ](https://www.google.com/maps/search/?api=1&query=Bruchhauser+Stra%C3%9Fe+47-49%2C+40699+Erkrath)
 
-2026年の最終公開日は12月19日（土）9時30分〜13時。11月30日の告知には、果樹園のりんごジュースと蜂蜜の販売も載っています。訪問日が変わる場合は次の公開日を確かめてください。[12月19日の公式案内](https://www.naturschutzzentrum-bruchhausen.de/streuobstwiese_2025/)
+12月19日の公開日は終了しました。次回の公開日時と、りんごジュースや蜂蜜の販売の有無は、訪問前に自然保護センターの案内で確認してください。[12月19日の公式案内](https://www.naturschutzzentrum-bruchhausen.de/streuobstwiese_2025/)
 
 小さな子と果樹園の味を楽しみたい日に、**Naturschutzzentrum Bruchhausen（Bruchhauser Straße 47–49, 40699 Erkrath）** の公開日も候補です。地元の果樹草地にちなむりんごジュースを販売する日があり、2026年には春と秋に案内がありました。ここで紹介しているのは販売・環境学習の機会です。りんごを木から自分でもぐのが目的なら、上のKrämerの収穫日に合わせましょう。
 
@@ -197,4 +203,4 @@ Brachter Hofは大人と子どもの最低収穫量、Weegerのサワーチェ�
 
 農園カフェが目的の一つならFrechenの営業案内を、ErkrathならBruchhausenの公開日を確認。子どもが動ける屋内に切り替えたい場合は、デュッセルドルフの[北公園と水族館・自然博物館の家族向けガイド](/germany/ja/living/duesseldorf-family-trip/)に、天候に合わせた過ごし方があります。秋のグループ日程を決めるときには[NRWの学校休暇カレンダー](/germany/ja/living/nrw-school-holidays-2026-2027/)も使えます。
 
-農園の案内と料金は2026年12月15日に確認しました。2026年の日付と価格は当時の告知に基づきます。
+冬の営業と摘み取りの終了案内は2026年12月26日に再確認しました。農園の料金は12月15日に確認した2026年の記録です。来季の料金と開園日は各農園の発表をお待ちください。

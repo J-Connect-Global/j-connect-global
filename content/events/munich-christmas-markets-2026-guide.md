@@ -288,7 +288,7 @@ LGBTQ+コミュニティを中心に、家族、近隣の人、旅行者も迎�
 | ![砂糖をまとった筒状のバウムシュトリーツェル](/assets/images/events/munich-food-baumstriezel-ai-20261206.webp) | Baumstriezel | 筒形の焼き菓子パン | 棒に巻いた生地を回しながら焼く、外は香ばしく中が空洞のお菓子。 |
 | ![砂糖がけアーモンド](/assets/images/events/cologne-food-gebrannte-mandeln-ai-20261205.webp) | Gebrannte Mandeln | 砂糖がけアーモンド | 香ばしいアーモンドを、カリッとした砂糖の衣で包んだ甘い軽食。 |
 
-:::article-card christmas-market-food-guide
+[屋台の料理・菓子・温かい飲み物の選び方](/germany/ja/events/columns/christmas-market-food-guide/)
 
 ### 屋台での注文・支払い
 
@@ -305,8 +305,6 @@ LGBTQ+コミュニティを中心に、家族、近隣の人、旅行者も迎�
 | Einen Kinderpunsch, bitte. | キンダープンシュを1杯ください。 |
 | Kann ich mit Karte zahlen? | カードで払えますか？ |
 | Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ |
-
-:::article-card christmas-market-phrases
 
 ### 1人分の予算
 

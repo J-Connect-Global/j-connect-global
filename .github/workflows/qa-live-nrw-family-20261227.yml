@@ -1,0 +1,83 @@
+name: Verify the NRW family outings guide in production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-nrw-family-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.head_ref == 'qa/live-nrw-family-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - name: Check both editions at three widths
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+
+          const origin = 'https://j-connect-global.com';
+          const expected = '4df282fe523dacf11ede9de79db0c366da3fd7bd';
+          const manifest = async () => {
+            const response = await fetch(origin + '/deployment-manifest.json?verify=' + Date.now(), { cache: 'no-store' });
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          };
+          let live;
+          for (let attempt = 0; attempt < 190; attempt++) {
+            live = await manifest();
+            if (live === expected) break;
+            await new Promise(resolve => setTimeout(resolve, 5000));
+          }
+          assert.equal(live, expected, 'deployed commit');
+
+          const browser = await chromium.launch();
+          const cases = ['ja', 'en'].flatMap(lang => [390, 768, 1440].map(width => [lang, width]));
+          const official = [
+            'https://aquazoo-duesseldorf.de/besuchen',
+            'https://www.kunstsammlung.de/de/visit/opening-hours',
+            'https://www.dasa-dortmund.de/besuch',
+          ];
+          try {
+            for (const [lang, width] of cases) {
+              const page = await browser.newPage({ viewport: { width, height: 900 } });
+              try {
+                await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+                const url = origin + '/germany/' + lang + '/living/nrw-family-day-trips/';
+                const response = await page.goto(url + '?qa=' + expected.slice(0,8), { waitUntil: 'domcontentloaded', timeout: 25000 });
+                assert.equal(response.status(), 200);
+                assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);
+                const body = page.locator('.article-body');
+                const holiday = body.locator('p').filter({ hasText: lang === 'ja' ? '1月2日（土）なら' : 'On Saturday, 2 January, the Aquazoo' });
+                assert.equal(await holiday.count(), 1);
+                const text = await holiday.innerText();
+                for (const expected of lang === 'ja' ? ['12月31日','1月1日','アクアツォー','DASA','人数分の時間指定券'] : ['31 December','1 January','Aquazoo','DASA','timed ticket for everyone']) assert.ok(text.includes(expected), expected);
+                assert.deepEqual(await holiday.locator('a').evaluateAll(anchors => anchors.map(a => a.href)), official);
+                assert.ok(await body.locator('table').count() >= 3);
+                const media = page.locator('img.article-hero-image').first();
+                await media.scrollIntoViewIfNeeded();
+                await media.evaluate(image => image.decode());
+                assert.ok(await media.evaluate(image => image.naturalWidth > 0));
+                assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+                console.log('PASS', lang, width);
+              } finally {
+                await page.close();
+              }
+            }
+            assert.equal(await manifest(), expected, 'deployed commit after verification');
+            console.log(JSON.stringify({ sha: expected, verified: cases.length }));
+          } finally {
+            await browser.close();
+          }
+          JS

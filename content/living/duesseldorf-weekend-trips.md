@@ -403,7 +403,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ベルンカステル＝クース｜モーゼルのワイン産地
 
-初日はBernkastelのMarktplatzで木組みの町並みを見て、橋を渡りKuesのワインを味わう。翌朝は川岸からブドウ畑の斜面を眺める。
+初日は木組みのマルクト広場から橋を渡りクースへ。翌朝は対岸の川辺から旧市街とブドウ畑を眺める。
 
 :::market-venue-gallery
 ![ベルンカステル＝クースの歴史的なマルクト広場](/assets/images/living/t022-bernkas.webp "ベルンカステル＝クースの歴史的なマルクト広場（2022年撮影）")
@@ -415,10 +415,10 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![丘から見下ろす町並み（2018年撮影）](/assets/images/living/weekend-travel-18-09.webp "丘から見下ろす町並み（2018年撮影）")
 :::
 
-- **ドイツ・片道**　車 2〜2時間45分。鉄道・バス 3時間45分〜5時間。Koblenz経由Wittlich Hbf下車、路線バスで川沿いの町へ。
-- **おすすめの季節・子連れ**　初夏／収穫期の秋。ベビーカーなら急な畑道を外し、両岸を橋でつなぐ散歩に。試飲は運転しない夕方に組み込む。
-- **現地予算と予約**　大人1人1日€25〜65。畑のガイドや醸造所の試飲は観光案内所または生産者に人数・希望日時・子連れ可否を問い合わせる。
-- **現地の目印**　Marktplatz、54470 Bernkastel-Kues／対岸のKues地区。[施設・観光局の公式案内](https://www.bernkastel.de/bernkastel-kues/kues) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Marktplatz%E3%80%8154470%20Bernkastel-Kues%EF%BC%8F%E5%AF%BE%E5%B2%B8%E3%81%AEKues%E5%9C%B0%E5%8C%BA%20%E3%83%89%E3%82%A4%E3%83%84)
+- **ドイツ・片道**　車 2〜2時間45分。鉄道・バス 3時間45分〜5時間。Wittlich Hbfから301番が候補。VRTで往復を日付指定で検索。
+- **おすすめの季節・子連れ**　ベビーカーなら畑の坂を避けて川沿いへ。試飲は運転しない日に。
+- **現地予算と予約**　1日€25〜65。案内所はGestade 6で、1月2日〜3月7日の平日9:30〜15:00。試飲は生産者に子連れ可否を確認。
+- **現地の目印**　Marktplatz、54470 Bernkastel-Kues／対岸のKues地区。[施設・観光局の公式案内](https://www.bernkastel.de/tourist-information) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Marktplatz%E3%80%8154470%20Bernkastel-Kues%EF%BC%8F%E5%AF%BE%E5%B2%B8%E3%81%AEKues%E5%9C%B0%E5%8C%BA%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### デ・ホーヘ・フェルウェ国立公園（Otterlo）
 

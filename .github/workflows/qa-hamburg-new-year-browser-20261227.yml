@@ -60,7 +60,7 @@ jobs:
                   }
                   const summary = page.locator('.article-mobile-toc summary');
                   if (await summary.isVisible()) await summary.click();
-                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true,hasText:lang==='ja'?"位置関係と基本ルート":"Basic route"}).first();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true,hasText:lang==='ja'?"位置関係と基本ルート":"A two-day itinerary and map"}).first();
                   await toc.click({timeout:8000});
                   assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
                   const photoCounts = [];

@@ -10,8 +10,12 @@ jobs:
   collect-verified-photos:
     if: github.head_ref == 'qa/stuttgart-marktplatz-photos-20261227'
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
+      - name: Install the Ubuntu image conversion package
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends imagemagick
       - name: Download the verified Commons originals and make responsive WebP
         run: |
           set -euo pipefail

@@ -1,0 +1,117 @@
+name: Verify live N050 news
+
+on:
+  push:
+    branches: [qa/live-n050-heating-costs-20261227]
+    paths: [.github/workflows/qa-live-n050-heating-costs-20261227.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Prepare Chromium
+        run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify the deployed article, listings, photos and gallery
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { chromium } from '@playwright/test';
+
+          const origin = 'https://j-connect-global.com';
+          const slug = 'germany-heating-costs-renters-2027-outlook';
+          const expected = 'a35b6eec1fdec1a2977a50da9a5cfe43c3cff5a1';
+          async function deployedCommit() {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
+              {cache: 'no-store', signal: AbortSignal.timeout(20000)});
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          }
+          let initial;
+          for (let attempt = 0; attempt < 75; attempt++) {
+            try { initial = await deployedCommit(); } catch { initial = null; }
+            if (initial === expected) break;
+            await new Promise(resolve => setTimeout(resolve, 6000));
+          }
+          assert.equal(initial, expected, 'Unexpected production deployment');
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? { channel: process.env.JC_BROWSER_CHANNEL } : {});
+          try {
+            await Promise.all(['ja', 'en'].flatMap(locale => [390, 768, 1440].map(async width => {
+              const eventHub = '/germany/' + locale + '/events/';
+              const article = eventHub + 'news/' + slug + '/';
+              const context = await browser.newContext({ viewport: { width, height: 900 } });
+              await context.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+              try {
+                const page = await context.newPage();
+                const list = await page.goto(origin + eventHub + '?section=news#news', { waitUntil: 'domcontentloaded' });
+                assert.equal(list.status(), 200);
+                const link = page.locator('#newsGrid a[href="' + article + '"]').first();
+                await link.waitFor({ state: 'visible' });
+                const response = await page.goto(origin + article, { waitUntil: 'domcontentloaded' });
+                assert.equal(response.status(), 200);
+                assert.equal(await page.locator('html').getAttribute('lang'), locale);
+                assert.equal(await page.locator('head link[rel=canonical]').getAttribute('href'), origin + article);
+                const local = await readFile('.' + article + 'index.html', 'utf8');
+                assert(await page.evaluate(html => {
+                  const verified = new DOMParser().parseFromString(html, 'text/html');
+                  const norm = node => node?.textContent?.replace(/\s+/g,' ').trim();
+                  const cells = doc => [...doc.querySelectorAll('.article-body table :is(th,td)')].map(norm);
+                  return norm(document.querySelector('h1')) === norm(verified.querySelector('h1'))
+                    && JSON.stringify(cells(document)) === JSON.stringify(cells(verified))
+                    && document.querySelectorAll('.article-body table').length === 2;
+                }, local), 'Headline or data tables differ from the published commit');
+                for (const lang of ['ja', 'en']) {
+                  const alternate = 'head link[rel=alternate][hreflang=' + lang + ']';
+                  assert.equal(await page.locator(alternate).getAttribute('href'), origin + '/germany/' + lang + '/events/news/' + slug + '/');
+                }
+                const imgs = page.locator('.article-hero-image, .article-editorial-photo-gallery img');
+                assert.equal(await imgs.count(), 8);
+                const sizes = await imgs.evaluateAll(all => Promise.all(all.map(async img => {
+                  img.loading = 'eager';
+                  await img.decode();
+                  return {width: img.naturalWidth, alt: img.alt, fallback: img.classList.contains('is-fallback-image')};
+                })));
+                assert(sizes.every(img => img.width > 0 && img.alt && !img.fallback));
+                const zoom = page.locator('.article-body .article-inline-image-zoom');
+                assert.equal(await zoom.count(), 7);
+                const targets = await zoom.evaluateAll(links => links.map(link => link.href));
+                for (const image of targets) {
+                  const img = await context.request.get(image, { timeout: 15000 });
+                  assert.equal(img.status(), 200);
+                  assert.match(img.headers()['content-type'], /^image\//);
+                  assert((await img.body()).length > 1000);
+                }
+                await zoom.first().click();
+                const dialog = page.locator('#jc-article-image-dialog[open]');
+                await dialog.waitFor({state: 'visible'});
+                assert(await dialog.locator('img').evaluate(async img => { await img.decode(); return img.naturalWidth; }));
+                await page.keyboard.press('Escape');
+                await dialog.waitFor({state: 'hidden'});
+                assert(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
+                console.log(JSON.stringify({locale,width,billingTables:2,decodedImages:8,fullSizeImages:7,listing:true,gallery:true}));
+              } finally {
+                await context.close();
+              }
+            })));
+          } finally {
+            await browser.close();
+          }
+          assert.equal(await deployedCommit(), initial, 'Production changed during verification');
+          console.log(JSON.stringify({deployment: initial, languages: 2, widths: 3, caseCount: 6}));
+          JS

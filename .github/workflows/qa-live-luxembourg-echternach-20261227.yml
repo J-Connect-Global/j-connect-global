@@ -126,7 +126,6 @@ jobs:
                         assert(await lakePhoto.evaluate(async img => { img.loading='eager'; await img.decode(); return img.naturalWidth; }));
                         photo='/assets/images/living/t022-lux.webp';
                         nextPhoto='/assets/images/living/weekend-travel-26-05.webp';
-                        await page.locator('[data-article-gallery="duesseldorf-weekend-trips-venue-galleries:25"].is-gallery-ready').waitFor({state:'visible',timeout:12000});
                       } else {
                         assert(body.includes(lang==='ja'?'10:00〜18:00で入館無料':'10:00–18:00 with free admission'));
                         assert(body.includes(lang==='ja'?'12月31日は博物館が休館':'The museum is closed on 31 December'));
@@ -139,6 +138,9 @@ jobs:
                       for (const l of ['ja','en']) assert.equal(await page.locator('head link[rel="alternate"][hreflang="' + l + '"]').getAttribute('href'),live(l));
                       const launch = textBody.locator('a.article-inline-image-zoom[href="'+photo+'"]').first();
                       await launch.scrollIntoViewIfNeeded();
+                      if (weekend) {
+                        await page.locator('[data-article-gallery="duesseldorf-weekend-trips-venue-galleries:25"].is-gallery-ready').waitFor({state:'visible',timeout:12000});
+                      }
                       const source = new URL(await launch.getAttribute('href'),page.url()).pathname;
                       await launch.click({timeout:8000});
                       const dialog = page.locator('#jc-article-image-dialog[open]');

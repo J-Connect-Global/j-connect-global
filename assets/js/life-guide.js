@@ -52,7 +52,8 @@
     save.setAttribute('aria-label', english ? 'Save this article' : '記事を保存する');
     save.textContent = '☆';
     node.append(save);
-    const date = fields.updated || fields.published;
+    // The archive date is the original publication date, never a batch edit date.
+    const date = fields.published;
     const time = document.createElement('time');
     time.className = 'life-list-date';
     time.dateTime = date;

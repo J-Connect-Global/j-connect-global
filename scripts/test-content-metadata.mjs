@@ -79,3 +79,63 @@ assert.equal(headerNewsTopic({ title: '住宅手当改正案を連邦議会が�
 assert.equal(headerNewsTopic({ title: '住宅手当改正法が公布' }), 'admin');
 
 console.log('Content metadata synchronization and regression tests passed.');
+
+// Bulk editing and verification cannot turn old articles into new news.
+{
+  const { articleArchiveDate, newsArchiveDate, newsHasTopicDate } = await import('./article-archive-dates.mjs');
+  const summer = { content_type: 'news', slug: 'europe-heatwave-basic-checks', published_at: '2026-06-28', updated_at: '2026-12-27', last_verified: '2026-12-27' };
+  assert.equal(articleArchiveDate(summer), '2026-06-28');
+  assert.equal(newsArchiveDate(summer), '2026-06-28');
+  assert.equal(newsArchiveDate({ ...summer, published_at: '2026-08-01', updated_at: '2027-01-01' }), '2026-08-01');
+  assert.equal(newsArchiveDate({ ...summer, published_at: '' }), '');
+  const newMilestone = { content_type: 'news', slug: 'pflegeversicherung-reform-2027', published_at: '2026-10-29', source_updated_at: '2026-12-27' };
+  assert.equal(newsArchiveDate(newMilestone), '2026-12-18');
+  assert.equal(newsHasTopicDate(newMilestone), true);
+  assert.equal(articleArchiveDate(newMilestone), '2026-10-29');
+  assert.equal(newsArchiveDate({ ...newMilestone, source_updated_at: '2026-12-10' }), '2026-10-29');
+}
+
+// Audit the generated cards in both languages, not only the pure date helper.
+{
+  const { readFileSync } = await import('node:fs');
+  const { articleArchiveDate, newsArchiveDate } = await import('./article-archive-dates.mjs');
+  const read = relative => readFileSync(new URL('../' + relative, import.meta.url), 'utf8');
+  const entries = ['events', 'living', 'learn-german'].flatMap(type => JSON.parse(read('content/registry/' + type + '.json')));
+  const bySlug = new Map(entries.map(item => [item.slug, item]));
+  const lookup = card => {
+    const path = card.match(/href="\/germany\/(?:ja|en)\/(?:events|living|learn-german)\/(?:news\/|columns\/)?([^"/]+)\/"/)?.[1];
+    const item = bySlug.get(path);
+    assert.ok(item, 'Unknown article card: ' + path);
+    return item;
+  };
+  const descending = dates => dates.forEach((value, i) => {
+    if (i) assert.ok(dates[i - 1] >= value, 'Archive is not chronological: ' + dates[i - 1] + ' < ' + value);
+  });
+  const attribute = (card, name) => card.match(new RegExp(name + '="([^"]*)"'))?.[1];
+  for (const language of ['ja', 'en']) {
+    const dir = 'germany/' + language + '/';
+    const newsCards = [...read(dir + 'events/index.html').matchAll(/<article\b[^>]*\bdata-news-card\b[\s\S]*?<\/article>/g)].map(match => match[0]);
+    assert.ok(newsCards.length > 0);
+    const newsDates = newsCards.map(card => {
+      const date = newsArchiveDate(lookup(card));
+      assert.equal(attribute(card, 'data-news-date'), date);
+      assert.equal(attribute(card, 'datetime'), date);
+      return date;
+    });
+    descending(newsDates);
+    const livingCards = [...read(dir + 'living/index.html').matchAll(/<article\b[^>]*\bdata-living-card\b[\s\S]*?<\/article>/g)].map(match => match[0]);
+    assert.ok(livingCards.length > 0);
+    descending(livingCards.map(card => {
+      const date = articleArchiveDate(lookup(card));
+      assert.equal(attribute(card, 'data-published'), date);
+      return date;
+    }));
+    const phraseCards = [...read(dir + 'learn-german/index.html').matchAll(/<article\b[^>]*\bdata-learn-article-card\b[\s\S]*?<\/article>/g)].map(match => match[0]);
+    assert.ok(phraseCards.length > 0);
+    for (const card of phraseCards) assert.equal(attribute(card, 'datetime'), articleArchiveDate(lookup(card)));
+    const homeCards = [...read(dir + 'index.html').matchAll(/<a class="home-news-item" href="[^"]+">[\s\S]*?<\/a>/g)].map(match => match[0]);
+    assert.ok(homeCards.length > 0);
+    for (const card of homeCards) assert.equal(attribute(card, 'datetime'), newsArchiveDate(lookup(card)));
+  }
+  assert.match(read('assets/js/life-guide.js'), /const date = fields\.published;/);
+}

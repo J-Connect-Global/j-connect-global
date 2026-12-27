@@ -1,3 +1,4 @@
+import { articleArchiveDate, newsArchiveDate, newsHasTopicDate } from './article-archive-dates.mjs';
 import { carnivalGuide, renderCarnival } from './carnival-guides.mjs';
 import { getTravelAtlas, renderTravelAtlas } from './travel-atlases.mjs';
 import fs from 'node:fs';
@@ -2830,6 +2831,7 @@ function updateHub(type, items, events) {
   // Include legacy event records without a content_type, just like the event archive.
   const published = uniqueItems([...items, ...events.filter(item => item.content_type !== 'news')]
     .filter(item => item.published && item.hub_visible));
+  const creditRecords = [...published].sort(compareCreditDates);
   published.sort(compareListingDates);
   const cards = published
     .map(item => renderLivingHubCard(item, item.type === 'living' && bySlug.get(item.slug)).replace(/>\s+</g, '><'))
@@ -2844,7 +2846,8 @@ function updateHub(type, items, events) {
     0 // Avoid repeating outer indentation across the growing Living card inventory.
   );
 
-  const credits = catalogueCredits(published, bySlug);
+  // Credits keep their existing editorial-update order; article chronology is independent.
+  const credits = catalogueCredits(creditRecords, bySlug);
   writeText(hubPath, replaceMarkedContent(nextHtml, 'living-photo-credits', credits, 0));
 }
 
@@ -2972,6 +2975,7 @@ function updateEventsHub(items) {
   html = replaceMarkedDivContent(html, 'events-feature', /<div class="edition-row-list" id="event-feature">/,
     [featuredCard, renderEditionCredits(credits)].filter(Boolean).join('\n'), 0);
   const archive = items.filter(item => item.published && item.hub_visible).sort(compareListingDates);
+  const creditArchive = items.filter(item => item.published && item.hub_visible).sort(compareCreditDates);
   const eventCards = archive
     .filter(item => !['news', 'column'].includes(item.content_type))
     .map((item) => renderHubCard('events', item).replace(/^[ \t]+/gm, ''))
@@ -3007,9 +3011,9 @@ function updateEventsHub(items) {
   );
 
   for (const [section, records] of [
-    ['news', homeNewsItems(items, items.length)],
-    ['columns', archive.filter(item => item.content_type === 'column')],
-    ['events', archive.filter(item => !['news', 'column'].includes(item.content_type))]
+    ['news', homeNewsItems(items, items.length, true)],
+    ['columns', creditArchive.filter(item => item.content_type === 'column')],
+    ['events', creditArchive.filter(item => !['news', 'column'].includes(item.content_type))]
   ]) {
     html = replaceMarkedContent(html, section + '-photo-credits', catalogueCredits(records), 0);
   }
@@ -3215,6 +3219,10 @@ function listingDate(item) {
 }
 
 function compareListingDates(a, b) {
+  return compareDateDesc(articleArchiveDate(a), articleArchiveDate(b));
+}
+
+function compareCreditDates(a, b) {
   return compareDateDesc(listingDate(a), listingDate(b)) || compareDateDesc(a.published_at, b.published_at);
 }
 
@@ -3328,14 +3336,15 @@ function renderManualNewsHubCard(item) {
   const mediaClass = media ? ' card--has-media' : '';
   const topic = headerNewsTopic(item);
   const label = headerNewsLabels[topic] || 'その他';
-  const date = getPreferredHomeDateValue(item).slice(0, 10);
+  const date = newsArchiveDate(item);
+  const dateLabel = newsHasTopicDate(item) ? '出来事の日付' : '公開日';
 
   return `<article class="news-card manual-news-card${mediaClass}" data-news-card data-published="${escapeAttribute(item.published_at || '')}" data-news-topic="${escapeAttribute(topic)}" data-title="${escapeAttribute(item.title)}" data-search="${escapeAttribute(searchText)}" data-news-category="${escapeAttribute(newsFilters.category.join(' '))}" data-news-date="${escapeAttribute(date)}">
 ${media ? indent(media, 2) : ''}
   <div class="news-card__badges"><span>${escapeHtml(label)}</span></div>
   <h3><a class="news-card-link" href="${escapeAttribute(item.url)}">${escapeHtml(item.title)}</a></h3>
   <p>${escapeHtml(item.summary)}</p>
-  <div class="news-card__meta"><time datetime="${escapeAttribute(date)}">${escapeHtml(date)}</time></div>
+  <div class="news-card__meta"><time datetime="${escapeAttribute(date)}" title="${dateLabel}">${escapeHtml(date)}</time></div>
 </article>`;
 }
 
@@ -3504,7 +3513,7 @@ function renderLearnGermanPhraseHubCard(item) {
   ].join(' ');
   const media = renderCardMedia(item, 'learn-german');
   const attributes = `data-learn-article-card data-content-type="phrase" data-title="${escapeAttribute(item.title)}" data-summary="${escapeAttribute(item.summary)}" data-category="${escapeAttribute(item.category || '')}" data-tags="${escapeAttribute(item.tags.join(' '))}" data-situation="${escapeAttribute(toArray(item.situation).join(' '))}" data-goal="${escapeAttribute(toArray(item.goal).join(' '))}" data-level="${escapeAttribute(toArray(item.level).join(' '))}" data-skill="${escapeAttribute(toArray(item.skill).join(' '))}" data-duration="${escapeAttribute(toArray(item.duration).join(' '))}" data-search="${escapeAttribute(searchText)}" data-published="${escapeAttribute(item.published_at || '')}"`;
-  const date = (item.source_updated_at || item.published_at || "").slice(0, 10);
+  const date = articleArchiveDate(item);
   return renderLifeArticleCard(item, { attributes, media, title: item.title, summary: item.summary, save: 'data-learn-save', saveLabel: '記事を保存する', date });
 }
 
@@ -3611,11 +3620,12 @@ function updateHome(datasets) {
   const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(new Date());
   const news = selectFrontPageNews(datasets.events, config.newsWindows, today, 3).map((item) => {
     const entry = { item, src: getArticleImageSrc(item, 'events'), alt: getArticleImageAlt(item) };
-    const date = listingDate(item);
+    const date = newsArchiveDate(item);
+    const dateLabel = newsHasTopicDate(item) ? '出来事の日付' : '公開日';
     const credit = externalCredit(entry.src, item.image_credit || item.image_caption || '');
     return withPhotoCredit(`<a class="home-news-item" href="${escapeAttribute(item.url)}">
       <span class="home-news-media">${image(entry, '(max-width: 700px) 23vw, 128px')}</span>
-      <span><strong>${escapeHtml(item.title)}</strong><time datetime="${escapeAttribute(date)}">${escapeHtml(date.replaceAll('-', '.'))}${date !== item.published_at ? ' <span>更新</span>' : ''}</time></span>
+      <span><strong>${escapeHtml(item.title)}</strong><time datetime="${escapeAttribute(date)}" title="${dateLabel}">${escapeHtml(date.replaceAll('-', '.'))}</time></span>
     </a>`, credit, 'news');
   });
   const seasonalFilm = seasonal && isChristmasFilmArticle(seasonal.item);
@@ -3650,11 +3660,11 @@ function selectFrontPageNews(items, windows, today, limit) {
   return eligible.sort((a, b) => rank(b).localeCompare(rank(a)) || position(a) - position(b)).slice(0, limit);
 }
 
-function homeNewsItems(items, limit) {
+function homeNewsItems(items, limit, creditOrder = false) {
   return items
     .map((item, index) => ({ item, index }))
     .filter(({ item }) => item.published && item.content_type === 'news')
-    .sort(compareHomeItemEntries)
+    .sort(creditOrder ? compareHomeItemEntries : (a, b) => compareDateDesc(newsArchiveDate(a.item), newsArchiveDate(b.item)) || a.index - b.index)
     .slice(0, limit)
     .map(({ item }) => item);
 }

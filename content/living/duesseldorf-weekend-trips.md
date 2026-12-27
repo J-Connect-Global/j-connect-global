@@ -457,7 +457,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### デルフト（Delft）
 
-初日はMarktと旧市街の運河を巡り、翌日は中心部の南にあるRoyal Delftへ。街中の土産店で見た青い模様と工房の絵付けを見比べる。
+初日はマルクト広場と旧市街の運河へ。翌日はRoyal Delftで陶器の絵付けを見学。元日は工房博物館が休みなので、旧市街の散策を元日に回す。
 
 :::market-venue-gallery
 ![デルフトの運河と歴史的な建物、奥に見える塔](/assets/images/living/delft-canal-town-editorial-photo.webp "デルフト中心部の運河と街並み（2026年撮影）（撮影：J-Connect編集部）")
@@ -469,10 +469,10 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![東から見た夕暮れの街（2014年撮影）](/assets/images/living/weekend-travel-21-05.webp "東から見た夕暮れの街（2014年撮影）")
 :::
 
-- **オランダ・片道**　車 2時間40分～3時間30分。鉄道・バス 3時間10分～4時間。Utrecht Centraalで乗換。
-- **おすすめの季節・子連れ**　春～秋。工房見学は通年向き。絵付け体験を組み込むなら年齢条件と所要時間を予約画面で確認。駅から工房まではトラムやバスを使い、帰り道で歩く距離を減らせる。
-- **現地予算と予約**　大人1人1日€25～55。公式Book your ticketから購入。通常の見学は大人€17.50。体験は別枠で空きと料金を確認。
-- **現地の目印**　Royal Delft Museum, Rotterdamseweg 196, Delft。[施設・観光局の公式案内](https://museum.royaldelft.com/en/plan-your-visit/visitors-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Royal%20Delft%20Museum%2C%20Rotterdamseweg%20196%2C%20Delft%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **オランダ・片道**　車 2時間40分〜3時間30分。公共交通 3時間10分〜4時間。Utrecht Centraalで乗換。デルフト駅から工房へ徒歩15〜20分かトラム19番。
+- **おすすめの季節・子連れ**　運河散策は春〜秋、工房は通年向き。大晦日は16時閉館、最終入場15時。子連れの絵付け体験は対象年齢と所要時間を予約画面で確認。
+- **現地予算と予約**　1日€25〜55。見学は大人€17.50、7〜12歳€7.50、6歳以下無料（12月確認）。日本語の音声ガイド込み。絵付け体験は別枠で予約。
+- **現地の目印**　Royal Delft Museum, Rotterdamseweg 196, Delft。[施設・観光局の公式案内](https://museum.royaldelft.com/en/plan-your-visit/visitors-information/) ／ [駅からの行き方](https://museum.royaldelft.com/en/practical-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Royal%20Delft%20Museum%2C%20Rotterdamseweg%20196%2C%20Delft%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### ブリュッセル（Bruxelles / Brussel）
 

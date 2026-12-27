@@ -1,4 +1,4 @@
-name: Rebuild N028 N029 and N050 news guides
+name: Rebuild five news guide updates
 on:
   pull_request:
     types: [opened, synchronize]
@@ -37,7 +37,7 @@ jobs:
           allowed = {"sitemap.xml", "content/registry/events.json", "assets/data/search-index-en.json", "assets/data/search-index.json"}
           changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
           assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
-          assert {"germany/ja/events/news/altersvorsorgedepot-2027/index.html","germany/en/events/news/altersvorsorgedepot-2027/index.html","germany/ja/events/news/pflegeversicherung-reform-2027/index.html","germany/en/events/news/pflegeversicherung-reform-2027/index.html","germany/ja/events/news/germany-heating-costs-renters-2027-outlook/index.html","germany/en/events/news/germany-heating-costs-renters-2027-outlook/index.html"} <= set(changed), changed
+          assert {"germany/ja/events/news/altersvorsorgedepot-2027/index.html","germany/en/events/news/altersvorsorgedepot-2027/index.html","germany/ja/events/news/pflegeversicherung-reform-2027/index.html","germany/en/events/news/pflegeversicherung-reform-2027/index.html","germany/ja/events/news/germany-heating-costs-renters-2027-outlook/index.html","germany/en/events/news/germany-heating-costs-renters-2027-outlook/index.html","germany/ja/events/news/germany-rent-law-reform-furnished-2026/index.html","germany/en/events/news/germany-rent-law-reform-furnished-2026/index.html","germany/ja/events/news/nrw-christmas-together-2026/index.html","germany/en/events/news/nrw-christmas-together-2026/index.html"} <= set(changed), changed
           for path in changed:
               before = git('show', 'HEAD:' + path)
               after = Path(path).read_bytes()

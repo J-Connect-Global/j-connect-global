@@ -813,5 +813,11 @@
       "ノイス-絵画-洋裁-料理を講座番号で選ぶ": "ノイス-絵画-洋裁-料理を講座番号で探す",
       "ドイツ語はどのくらい必要-初回までの手順": "ドイツ語が不安でも申し込める-初回までの手順"
     }
+  },
+  "/germany/ja/living/amsterdam-weekend-trip/": {
+    "googleMap": false
+  },
+  "/germany/ja/living/strasbourg-weekend-trip/": {
+    "googleMap": false
   }
 }

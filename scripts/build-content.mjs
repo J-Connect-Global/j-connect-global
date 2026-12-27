@@ -1496,6 +1496,8 @@ ${indent(routes.join('\n'), 2)}
 }
 
 const INLINE_IMAGE_VARIANTS = Object.freeze({
+  '/assets/images/events/n050-gas-meter-2009.png': { width: 330, height: 247 },
+  '/assets/images/events/n050-heat-cost-allocator-2004.jpg': { width: 500, height: 667 },
   '/assets/images/living/dm-action-year-end-cleaning-dish-soap.webp': { width: 746, height: 497 },
   '/assets/images/learn-german/hospital-appointment-prep.webp': {
     small: '/assets/images/learn-german/hospital-appointment-prep-480.webp', width: 820, height: 461

@@ -112,7 +112,7 @@ image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
 
 EKŌ-Hausでは『仁太坊』の前に三味線の演奏が予定されています。会場の案内では18:00〜20:10、入場無料。12月28日から公式案内に記載された申込先へメールを送り、確認返信を受け取った方のみ参加できます。申込開始前に送る必要はありません。連絡先・申込条件は[EKŌ-Hausの公式ページ](https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/)で確認してください。
 
-メール申込の例：宛先は公式案内の bdk@eko-haus.de。件名は「Anmeldung Nitaboh am 19.01.2027」、本文には「Guten Tag, ich möchte mich für die Filmvorführung am 19. Januar anmelden. Wir sind zwei Personen. Bitte bestätigen Sie die Anmeldung. Vielen Dank.」などと、代表者の名前と参加人数を添えます。これは記入例で、人数などは自分の予定に合わせてください。返信がなければ予約済みとはみなさず、会場に確認しましょう。
+宛先は公式案内の bdk@eko-haus.de。申込メールには1月19日上映の作品名、代表者の氏名、実際の参加人数を記載してください。返信がなければ予約済みとはみなさず、会場に確認しましょう。メールの書き方は[予約のドイツ語フレーズ](/germany/ja/learn-german/appointment-phrase/)を参考にしてください。
 
 ## 会場とアクセス
 

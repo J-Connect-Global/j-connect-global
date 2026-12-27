@@ -19404,5 +19404,42 @@
         "/assets/images/events/n050-heat-cost-allocator-2004.jpg"
       ]
     }
+  ,
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Prague_September_2016-14.jpg",
+      "source_title": "Prague September 2016-14.jpg",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・JPEG再圧縮（同ライセンスで掲載）。",
+      "files": [
+        "/assets/images/living/prague-astronomical-clock-2016.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Charlesbridge,praha,czechia.jpg",
+      "source_title": "Charlesbridge,praha,czechia.jpg",
+      "author": "Andrzej19",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・JPEG再圧縮（同ライセンスで掲載）。",
+      "files": [
+        "/assets/images/living/prague-charles-bridge-2018.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tram_in_the_old_city_center,_Prague._Prague,_Czech_Republic,_Western_Europe._October_23,_2012.jpg",
+      "source_title": "Tram in the old city center, Prague. Prague, Czech Republic, Western Europe. October 23, 2012.jpg",
+      "author": "Mstyslav Chernov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・JPEG再圧縮（同ライセンスで掲載）。",
+      "files": [
+        "/assets/images/living/prague-mala-strana-tram-2012.jpg"
+      ]
+    }
   ]
 }

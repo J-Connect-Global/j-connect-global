@@ -9,7 +9,7 @@ summary: "全土レベル4の退避勧告を踏まえ、イランの都市・建
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-24"
+updated_at: "2026-12-27"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/iran-culture-guide/"
@@ -32,6 +32,8 @@ official_sources:
     url: "https://ich.unesco.org/en/RL/flatbread-making-and-sharing-culture-lavash-katyrma-jupka-yufka-01181"
   - title: "ワイマール古典財団（2026年12月2日確認）"
     url: "https://100schaetze.klassik-stiftung.de/objekt/object-id/0024/"
+  - title: "Encyclopaedia Iranica：ハーフェズの墓（2026年12月27日確認）"
+    url: "https://www.iranicaonline.org/articles/hafez-xiii/"
 ---
 
 # イランの歴史文化ガイド｜ペルセポリス、イスファハン、ヤズドを写真と地図で知る
@@ -41,11 +43,11 @@ official_sources:
 掲載写真は編集部が過去に撮影した記録です。施設・道路・景観の現況とは異なる場合があります。
 
 
-## 位置関係と基本ルート
+## 地図で都市・遺跡の位置関係を知る
 
-この図は記事で扱う地域の大まかな位置を整理したものです。各節の地図から、都市や遺跡がイランのどの地域にあるかを確認できます。
+地図の①イスファハン、②ヤズド、③ペルセポリス、④シーラーズは、都市や遺跡の位置関係を知るための目印です。④シーラーズには、後の節で紹介する詩人ハーフェズの墓があります。番号は旅行の順路ではなく、渡航・現地移動を勧めるものでもありません。
 
-![主な拠点の位置関係](/assets/images/living/iran-culture-guide-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
+![イランの都市と遺跡の位置関係](/assets/images/living/iran-culture-guide-route-overview.svg "都市・文化遺産の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
 ## 最初に｜文化を知ることと、今旅行することを分ける
 
@@ -147,6 +149,7 @@ official_sources:
 - [UNESCO（ヤズド）](https://whc.unesco.org/en/list/1544/)
 - [UNESCO（薄焼きパン文化）](https://ich.unesco.org/en/RL/flatbread-making-and-sharing-culture-lavash-katyrma-jupka-yufka-01181)
 - [ワイマール古典財団](https://100schaetze.klassik-stiftung.de/objekt/object-id/0024/)
+- [Encyclopaedia Iranica：ハーフェズの墓](https://www.iranicaonline.org/articles/hafez-xiii/)
 
 ## まとめ
 

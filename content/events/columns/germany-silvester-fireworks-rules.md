@@ -9,7 +9,7 @@ official_sources:
   - title: "デュッセルドルフ市｜2026/27年の旧市街の花火禁止区域と交通規制"
     url: "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt"
   - title: "Rheinbahn｜年末年始の運行情報"
-    url: "https://www.rheinbahn.de/Fahrplan_Weihnachten_Silvester_Neujahr"
+    url: "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
   - title: "KVB｜年末年始の運行情報"
     url: "https://www.kvb.koeln/aktuelles/weihnachten.html"
   - title: "爆発物法 第1施行令（1. SprengV）第20条（年齢制限）"
@@ -36,6 +36,14 @@ official_sources:
     url: "https://www.pasch-net.de/de/lernmaterial/kultur-musik/silvester-und-neujahr-in-dtl.html"
   - title: "NDR｜Dinner for One の番組表"
     url: "https://www.ndr.de/fernsehen/programm/epg/Dinner-for-One-oder-Der-90-Geburtstag,sendung64956.html"
+  - title: "ケルン市｜12月22日発表の大聖堂周辺の光の演出（12月27日確認）"
+    url: "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/gemeinsam-leuchten-zusammen-leben"
+  - title: "ケルン市｜2026/27年の花火規制・公式地図（12月27日確認）"
+    url: "https://www.stadt-koeln.de/artikel/65003/index.html"
+  - title: "ケルン市｜12月9日付F2花火の携帯・使用禁止の一般処分（12月27日確認）"
+    url: "https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2026/2026.12.09_0229-01_av_mitfuehrverbot_pyrotechnik.pdf"
+  - title: "ドイツ連邦環境庁｜花火と粒子状物質（12月17日更新・12月27日確認）"
+    url: "https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk"
 related_articles: ["germany-events-2027", "germany-public-holidays-by-state", "nrw-christmas-opening-hours-2026", "germany-new-year-family-trips", "christmas-new-year-greetings"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -47,7 +55,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/columns/germany-silvester-fireworks-rules/"
 official_url: "https://www.duesseldorf.de/stadtrecht/3/32/2023"
@@ -72,7 +80,7 @@ image_credit: "J-Connect"
 | デュッセルドルフで夕食前に第九を聴く | Tonhalle、19:00開演、20:30ごろ終演 | 完売（12月26日確認）。[主催者の公演詳細](https://www.heinersdorff-konzerte.de/de/konzerte/silvesterkonzert/1819) |
 | ケルンでオーケストラを聴く | Kölner Philharmonie、17:00開場、18:00開演、20:00ごろ終演 | 12〜97ユーロ、販売手数料込み。[公演・座席を選ぶ](https://www.koelner-philharmonie.de/de/konzerte/silvesterkonzert/9336) |
 | 食事と午前0時のライン川を楽しむ | デュッセルドルフ発着のKD年越し船、19:00乗船開始、20:00出航、翌1:00帰港予定、2:00終了 | 完売（12月26日確認）。[KDの乗船案内](https://www.k-d.com/produkt/all-inclusive-silvesterfahrt-duesseldorf/) |
-| 大聖堂周辺を歩く | ケルン大聖堂周辺を照らす市の計画。ステージや音楽プログラムはありません | 市は照明の個別の開始時刻を案内していません。[ケルン市の当年案内・区域図](https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/28812/index.html) |
+| 大聖堂周辺を歩く | 大聖堂周辺のローマ・ゲルマン博物館とDomhotelの外壁への光の投影。18:30〜翌1:00ごろ、午前0時に特別な演出 | ステージ・音楽プログラムはありません。[12月22日のケルン市の詳細発表](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/gemeinsam-leuchten-zusammen-leben) |
 
 ### 完売したデュッセルドルフの2件を確認する
 
@@ -86,7 +94,7 @@ image_credit: "J-Connect"
 
 ケルン中央駅から歩いて行けるフィルハーモニーは Bischofsgartenstraße 1, 50667 Köln。WDR交響楽団が『ばらの騎士』『くるみ割り人形』などを演奏します。休憩の予定は18時50分ごろ。子どもと行くなら、年齢やチケットの扱いを会場に問い合わせてから隣同士の席を選びましょう。
 
-乳幼児と自宅にいる家庭でも、同じ演奏を18時から[WDRのライブ配信・ラジオ（WDR 3）](https://www1.wdr.de/orchester-und-chor/sinfonieorchester/konzerte/termine/silvesterkonzert-148.html)で楽しめます。大聖堂のライトアップを選ぶ場合、市は混雑を予想しています。駅前での待ち合わせは、広場一帯を指定するより、混雑を離れた店や通りの名前を決めておく方が合流しやすくなります。
+乳幼児と自宅にいる家庭でも、同じ演奏を18時から[WDRのライブ配信・ラジオ（WDR 3）](https://www1.wdr.de/orchester-und-chor/sinfonieorchester/konzerte/termine/silvesterkonzert-148.html)で楽しめます。大聖堂周辺のライトアップは12月22日の市発表で18時30分〜翌1時ごろと判明しました。午前0時には特別な映像演出が予定されています。市は混雑を予想しているため、駅前での待ち合わせよりも、混雑を離れた場所で合流する計画がおすすめです。
 
 ![2009年撮影のフランクフルトの大晦日の花火の実写真](/assets/img/events/germany-silvester-fireworks-rules.webp "2009年1月1日撮影のフランクフルトの花火。2026年末の実際の規制・禁止区域を示す画像ではありません。")
 
@@ -101,7 +109,7 @@ image_credit: "J-Connect"
 | ケルン中央駅前広場、旧市街の一部、ドイツ地区（Deutz、ライン川右岸）の遊歩道の一部、ホーエンツォレルン橋・ドイツァー橋（Deutzer Brücke）・ゼヴェリン橋など | 12/31 18:00〜1/1 5:00 | 2026年の拡大区域。F2全般の携帯と使用を禁止 |
 | ケルンのライン川左岸、環状道路（Ringe）を含む内側 | 12/31・1/1の両日終日 | 音だけを出すF2爆竹の使用を禁止。上記の区域と時間が重なる場所では、より広い禁止が適用される |
 
-ケルンの川辺すべてが同じ条件というわけではありません。ホテルから駅まで橋を渡る場合も、[市発表の末尾「Feuerwerksverbotszone」PDF](https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/28812/index.html)を確認してください。花火が見える川岸と、市が時刻・場所を決めて開催する花火大会は別です。ケルン市が大聖堂前で案内しているのは照明の演出です。
+ケルンの川辺すべてが同じ条件というわけではありません。橋を渡る予定がある方は、[市の公式地図と規制案内](https://www.stadt-koeln.de/artikel/65003/index.html)で正確な区域を確認してください。法的な区域の詳細は、[12月9日付の一般処分（PDF）](https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2026/2026.12.09_0229-01_av_mitfuehrverbot_pyrotechnik.pdf)にも記載されています。ケルン市が大聖堂前で予定しているのは映像投影で、市主催の花火大会ではありません。
 
 ### 全国共通のルール｜買える日と使える日
 
@@ -133,11 +141,15 @@ image_credit: "J-Connect"
 
 1. **30日まで**に元日の朝食、夕食の材料、飲み物を用意。31日は店ごとに閉店時刻が異なります。元日は全国の祝日です。[NRWの年末の営業日](/germany/ja/living/nrw-christmas-opening-hours-2026/)と[ドイツの州別祝日](/germany/ja/events/columns/germany-public-holidays-by-state/)で日付を確認できます。
 2. **31日の日中**に帰りの経路を保存。年明けに帰る場合は検索日を「1月1日」に切り替え、駅まで歩く時間と乗り継ぎを入れましょう。デュッセルドルフは[Rheinbahn](https://www.rheinbahn.de/)、ケルンは[KVB](https://www.kvb.koeln/)の当日案内で迂回や運休も確認できます。
-3. **夜の外出前**に、子どもが音や人混みを嫌がった場合の帰り道を決めます。花火の煙が気になる方やペットと暮らす方は、自宅で窓を閉めて過ごす選択肢も。連邦環境庁によれば、国内では花火に伴う粒子状物質（PM10）約2,050トンの年間排出の大部分が大晦日の夜に集中します。[ドイツ連邦環境庁](https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk)
+3. **夜の外出前**に、子どもが音や人混みを嫌がった場合の帰り道を決めます。花火の煙が気になる方やペットと暮らす方は、自宅で窓を閉めて過ごす選択肢も。12月17日更新の連邦環境庁の資料によると、国内では花火に伴う粒子状物質（PM10）約2,170トンの年間排出の大部分が大晦日の夜に集中します。[ドイツ連邦環境庁](https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk)
 4. **元日の朝**に散歩するなら、路上に残った花火には触れず、お子さんにも拾わせないように。元日も家族で出かけたい方は[年末年始に遊べる3都市](/germany/ja/living/germany-new-year-family-trips/)、次の季節の旅行は[2027年に体験したいドイツのイベント12選](/germany/ja/events/germany-events-2027/)で選べます。
 
-12月31日は平日ですが、RheinbahnとKVBは土曜ダイヤを基本に案内しています。夜間の増発や迂回は路線ごとに異なります。日付を1月1日に切り替えて帰りを検索し、川を渡る予定なら徒歩区間も地図で確認してください。
+12月31日は平日ですが、RheinbahnとKVBは土曜ダイヤが基本です。翌1月1日は両社とも日曜ダイヤに切り替わります。年越し後の帰りは1月1日の日付で検索してください。
 
-[Rheinbahn｜年末年始の運行情報](https://www.rheinbahn.de/Fahrplan_Weihnachten_Silvester_Neujahr) · [KVB｜年末年始の運行情報](https://www.kvb.koeln/aktuelles/weihnachten.html)
+デュッセルドルフ：Rheinbahnは多くのバスで21時〜翌5時に特別ダイヤを予定しています。U76の夜間便はクレーフェルト（Rheinstraße）まで、U79はデュイスブルク方面に30分間隔で運行する案内です。
 
-**情報確認日：2026年12月26日。** デュッセルドルフは市の12月21日付案内、ケルンは市の当年案内と区域図を照合しました。完売表示と交通の案内は変更されることがあるため、出発前に最新情報を確認してください。
+ケルン：KVBの路面電車は夕方の15分間隔を翌2時15分ごろまで延長し、その後は夜間30分間隔の予定です。ドイツァー橋（Deutzer Brücke）は22時30分〜翌1時30分に閉鎖される可能性があり、閉鎖時は1・7・9番が分断されます。ライン川を渡る際は運行案内を確認し、3・4番（Neumarkt／Bf Deutz/Messeで乗り換え）も候補にしてください。
+
+[Rheinbahn｜年末年始の運行情報](https://www.rheinbahn.de/fahren/verbindungen/weihnachten) · [KVB｜年末年始の運行情報](https://www.kvb.koeln/aktuelles/weihnachten.html)
+
+**情報確認日：2026年12月26日。** デュッセルドルフは市の12月21日付案内、ケルンは市の当年案内と区域図を照合しました。12月27日にケルンの照明時刻、両市の交通、連邦環境庁の排出量を追加確認しました。完売表示と交通の案内は変更されることがあるため、出発前に最新情報を確認してください。

@@ -7,19 +7,19 @@ summary: "ZDFの動画や番組を、B1以上のリスニング練習として�
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-12-15"
+last_verified: "2026-12-27"
 tags: ["ZDF","リスニング","B1"]
 canonical_url: "/germany/ja/learn-german/zdf-listening-german-guide/"
 image_caption: "AI生成の編集イメージ。自宅のソファでタブレットからドイツ語のニュースを聴く学習者。"
 image: "/assets/img/learn-german/zdf-listening-german-guide.webp"
 image_alt: "自宅のソファでタブレットからドイツ語のニュースを聴く学習者"
 image_credit: "J-Connect"
-updated_at: "2026-12-15"
+updated_at: "2026-12-27"
 next_review: "2027-03-15"
 official_sources:
-  - title: "ZDF：動画の字幕・音声設定と検索フィルター（2026年12月15日確認）"
+  - title: "ZDF：動画の字幕・音声設定と検索フィルター（2026年12月27日確認）"
     url: "https://www.zdf.de/fragen-und-antworten-zdf-streaming-100"
-  - title: "ZDF：logo! ニュース（2026年12月15日確認）"
+  - title: "ZDF：logo! ニュース（2026年12月27日確認）"
     url: "https://www.zdf.de/magazine/logo-154"
 ---
 
@@ -37,7 +37,7 @@ official_sources:
 | 3回目 | 見ない | 要点を自分の一文にする |
 :::
 
-字幕も原稿もない場合は、2回目に確認する点を一つだけ決めます。ZDFの動画は、対応していればプレーヤーの言語設定からドイツ語字幕を有効にでき、一覧では字幕付き作品に絞り込めます。字幕の有無や公開期間は動画ごとに異なるため、再生前に表示を確認してください。
+字幕付きの動画を探すときは、ZDFの検索・一覧画面で「Filtern」を開き、字幕（Untertitel）を選んで「Anwenden」で適用します。作品の「UT」は字幕ありの目印です。再生後は「Spracheinstellung」から利用できる字幕を選びます。字幕の言語・公開期間は動画ごとに異なるため、再生前に確認してください。字幕も原稿もない場合は、2回目に確認する点を一つだけ決めましょう。
 
 ## これは何か
 
@@ -69,9 +69,14 @@ J-Connectの職場会話やメール記事で実用表現を確認し、ZDFで�
 
 ## 1本を3回に分けて聞く
 
-最初は字幕なしで30秒から90秒だけ再生し、「誰が話しているか」「話題は何か」だけを取ります。二回目はドイツ語字幕・原稿が利用できる場合だけ表示し、聞こえなかった固有名詞、数字、つなぎ言葉を三つまで確認します。三回目は字幕を閉じ、要点を自分の言葉で一文にします。
+15分と決めて練習します。最初の2分で30〜90秒の区間を選び、2〜5分は字幕なしで話題をつかみます。5〜9分は字幕や原稿があれば使い、固有名詞・数字・理由を三つまで確認。9〜12分はもう一度字幕なしで聞き、残り3分で一文の要約を声に出し、次の日に使いたい表現を一つだけメモします。
 
-分からない部分を何度も止めるより、最初に全体の流れを取る方が、実際の会話に近い練習になります。ニュース、子ども向け解説、短い特集など、テーマごとに話者・速度・専門語が違うため、最初は生活に近い短い動画を選びます。
+分からない部分を何度も止めるより、最初に全体の流れを取る練習を優先します。B1なら誰が何をするか、B2ならその理由と聞き手への影響まで説明できるかを目安にします。要約ができなかった日は、次回の区間を30秒に短くしましょう。
+
+練習例（編集部作成。ZDF番組の発言ではありません）：Morgen fahren die Züge wegen Bauarbeiten seltener. Fahrgäste sollen mehr Zeit einplanen.
+
+- B1の要約例：Es fahren weniger Züge, deshalb brauche ich mehr Zeit.（列車の本数が減るので、時間に余裕を持ちます。）
+- B2の要約例：Wegen Bauarbeiten ändert sich der Fahrplan vorübergehend. Reisende sollten daher mehr Zeit einplanen.（工事で時刻表が一時的に変わるため、利用者は時間に余裕を持つ必要があります。）
 
 ## 語彙を会話へ戻す
 
@@ -83,8 +88,8 @@ J-Connectの職場会話やメール記事で実用表現を確認し、ZDFで�
 
 タイトルだけで話題を想像でき、ドイツ語字幕の表示がある短いニュースや解説から始めます。ZDFの子ども向けニュース「logo!」は複雑な話題を平易に説明しますが、子ども向けであることと、学習者向け教材であることは同じではありません。語彙や速度が難しいときは、30秒に短くして構いません。
 
-- [ZDFの字幕・音声設定と検索フィルター（2026年12月15日確認）](https://www.zdf.de/fragen-und-antworten-zdf-streaming-100)
-- [ZDF「logo!」ニュース（2026年12月15日確認）](https://www.zdf.de/magazine/logo-154)
+- [ZDFの字幕・音声設定と検索フィルター（2026年12月27日確認）](https://www.zdf.de/fragen-und-antworten-zdf-streaming-100)
+- [ZDF「logo!」ニュース（2026年12月27日確認）](https://www.zdf.de/magazine/logo-154)
 
 ## 関連する実用フレーズ
 

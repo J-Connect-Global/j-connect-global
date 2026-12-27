@@ -8,7 +8,7 @@ summary: "ブリュッセルを、ギルドの広場、職人街、多言語社�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/brussels-weekend-trip/"
@@ -112,6 +112,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ![ジュ・ド・バル広場の古物市と教会の外観](/assets/images/living/brussels-jeu-de-balle-market-2013-commons.webp "マロル地区のジュ・ド・バル広場に立つ古物市（2013年撮影）。歴史写真であり現在の出店状況を表すものではありません。")
 
 市の観光案内も、この地区の古物店や市場、サブロンと異なる街の性格を紹介しています。骨董品だけでなく古い日用品や建物の店構えに注目すると、中心部の豪華な広場との対比がより分かりやすくなります。
+
+![ジュ・ド・バル広場に面する赤れんがのノートルダム・イマキュレ教会](/assets/images/living/brussels-marolles-2020.webp "広場の端に立つ教会。サブロンから坂を下って古物市へ向かうときの目印になります。2020年撮影。")
+
+サブロンから来たら、赤れんがの教会を目印にジュ・ド・バル広場へ。大みそかに冬の催しも回るなら、古物市の散策は先に済ませ、18時に閉まる屋台には夕方の早い時間に向かいます。
 
 - [Visit Brussels：サブロンとマロルの街歩き](https://www.visit.brussels/en/visitors/what-to-do/shopping-in-brussels/shopping-districts)
 

@@ -5580,14 +5580,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（連邦参議院の決議688/26（PDF））",
-      "last_reviewed_at": "2026-12-26",
+      "last_reviewed_at": "2026-12-27",
       "next_review_due": "2027-01-09"
     },
-    "title": "ドイツの砂糖入り飲料税、連邦議会が可決｜2028年1月から1リットル25〜35セントの予定",
+    "title": "ドイツの砂糖入り飲料税、連邦参議院も通過｜2028年1月から1リットル25〜35セントの予定",
     "category": "暮らし・買い物",
-    "summary": "連邦議会は2026年11月27日、砂糖を加えた飲料への課税を可決しました。開始予定は2028年1月1日。100mlあたりの糖類が5g、7g、9gに達するごとに税額が変わります。対象商品と家計への影響を紹介します。",
+    "summary": "砂糖入り飲料税を連邦議会が2026年11月27日に可決し、12月18日に連邦参議院も両院協議会の招集を求めないと決めました。課税開始予定日は2028年1月1日。税額の段階と対象外の飲料、店頭価格との違いを解説します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-27",
     "tags": [
       "砂糖入り飲料税",
       "砂糖税",
@@ -5597,7 +5597,7 @@
       "2028年",
       "ドイツ生活"
     ],
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "health-insurance-zusatzbeitrag-2027",
       "germany-inflation-september-2026",
@@ -5609,7 +5609,7 @@
     "official_url": "https://www.bundesregierung.de/breg-de/aktuelles/zuckergetraenkesteuer-2457018",
     "official_sources": [
       {
-        "title": "連邦政府：砂糖入り飲料税の対象と開始日（2026年11月27日）",
+        "title": "連邦政府：砂糖入り飲料税の対象と開始日（2026年12月18日）",
         "url": "https://www.bundesregierung.de/breg-de/aktuelles/zuckergetraenkesteuer-2457018"
       },
       {
@@ -5623,6 +5623,14 @@
       {
         "title": "連邦財務省：10月14日の当初案",
         "url": "https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/10/2026-10-14-gesetzentwurf-zuckergetraenkesteuer.html"
+      },
+      {
+        "title": "連邦参議院の決議688/26（PDF）",
+        "url": "https://dserver.bundestag.de/brd/2026/0688-26B.pdf"
+      },
+      {
+        "title": "連邦参議院：2027年予算関連法の議決概要（12月18日）",
+        "url": "https://bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
       }
     ],
     "image": "/assets/img/events/sugar-drink-tax-germany-2027.webp",
@@ -5905,14 +5913,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect編集部（連邦参議院議決0738/26、連邦政府の成立案内、連邦官報2026 I 第423号を照合）",
-      "last_reviewed_at": "2026-12-26",
+      "last_reviewed_at": "2026-12-27",
       "next_review_due": "2027-01-04"
     },
-    "title": "ドイツの住宅手当改正案を連邦議会が可決｜暖房費加算を維持、2027年1月の定期改定は見送り",
+    "title": "ドイツの住宅手当改正法が公布｜暖房費加算を維持、2027年1月の定期改定は見送り",
     "category": "住まい",
     "summary": "ドイツの住宅手当（Wohngeld）の改正法は2026年12月23日に公布され、2027年1月1日に施行されます。暖房費加算は維持され、2027年1月の定期改定は一度見送られます。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-27",
     "tags": [
       "住宅手当",
       "Wohngeld",
@@ -5923,7 +5931,7 @@
       "お金",
       "ドイツ生活"
     ],
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "wohngeld-antrag-germany-2026",
       "germany-rent-law-reform-furnished-2026",
@@ -5933,7 +5941,7 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026-12-11 連邦議会で可決",
+    "event_date": "2026-12-23 公布・2027-01-01 施行",
     "official_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714",
     "official_sources": [
       {
@@ -5951,6 +5959,14 @@
       {
         "title": "連邦議会：住宅手当法改正の審議経過（DIP）",
         "url": "https://dip.bundestag.de/vorgang/gesetz-zur-vereinfachung-und-fortentwicklung-des-wohngeldgesetzes/338373"
+      },
+      {
+        "title": "連邦参議院の12月18日の議決（PDF）",
+        "url": "https://dserver.bundestag.de/brd/2026/0738-26B.pdf"
+      },
+      {
+        "title": "連邦政府：住宅手当改正と手続き簡素化（12月18日）",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/neuordnung-wohngeld-2445796"
       }
     ],
     "image": "/assets/img/events/wohngeld-reform-2027.webp",

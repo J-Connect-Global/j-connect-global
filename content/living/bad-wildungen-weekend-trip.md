@@ -190,6 +190,10 @@ official_sources:
 
 [展覧会の公式案内（2026年12月27日確認）](https://www.goebel-hotels.com/goebel-aktuell/detail/kunstausstellung-bad-wildungen-augen-auf-quellenhof/)
 
+2027年1月1日に雨や凍結で城への坂道を避けたいなら、④飲泉ホールへ。バート・ヴィルドゥンゲンの保養楽団が14時30分〜16時に演奏し、入場は無料です。①駅からは520番の「Kurpark/Kurhaus」を通る便を探し、帰りの発車時刻も祝日指定で確認しておきましょう。
+
+[バート・ヴィルドゥンゲン市｜元日の演奏会（2026年12月27日確認）](https://www.bad-wildungen.de/events/musikalischer-jahresbeginn/)
+
 鉄道・地域バスで帰る場合、NVVの年末年始案内では、RB39などの地域列車と520番など30番以上のバスは原則として2026年12月31日が土曜、2027年1月1日が日曜・祝日のダイヤです。市内1番はこの一律案内の対象外なので、乗車日の検索で個別に確認してください。⑤城を選ぶ元日は、先に帰りの列車と①駅までの移動手段を決め、その時刻に間に合う見学回を選びます。
 
 [NVVの年末年始ダイヤ（2026年12月26日確認）](https://www.nvv.de/presse/detail/fahrplaene-fuer-die-festtage-so-sind-busse-und-bahnen-rund-um-weihnachten-silvester-und-neujahr-unterwegs-zusaetzliches-fahrtangebot-in-der-nacht-zum-1-januar)

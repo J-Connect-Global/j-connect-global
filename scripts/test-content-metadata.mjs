@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { headerNewsTopic } from './header-navigation.mjs';
 import { findMetadataRegressions } from './check-content-metadata-regression.mjs';
 import { mergeRegistryEntryFromFrontMatter, parseFrontMatter } from './sync-content-frontmatter.mjs';
 
@@ -72,5 +73,9 @@ assert.deepEqual(merged.official_sources, [
 ]);
 assert.equal(merged.review.last_reviewed_at, '2026-07-16');
 assert.equal(merged.review.next_review_due, '2027-07-16');
+
+// Publication of a housing-benefit reform must not move it out of the Rules filter.
+assert.equal(headerNewsTopic({ title: '住宅手当改正案を連邦議会が可決' }), 'admin');
+assert.equal(headerNewsTopic({ title: '住宅手当改正法が公布' }), 'admin');
 
 console.log('Content metadata synchronization and regression tests passed.');

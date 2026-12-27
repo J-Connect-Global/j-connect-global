@@ -23,7 +23,7 @@
 .ks-festival .ks-title strong {flex-basis:100%;text-shadow:0 1px 3px #07122e}
 .ks-festival .ks-layout {display:block}
 .ks-festival .ks-stage {
-  padding:0 8% 26%;position:relative;isolation:isolate;
+  padding:0 8% 32%;position:relative;isolation:isolate;
 }
 .ks-festival .ks-stage::before {
   content:"";position:absolute;inset:auto 0 0;width:100%;aspect-ratio:3/2;z-index:-1;pointer-events:none;
@@ -44,6 +44,6 @@
 .ks-festival .ks-notes .ks-key {flex-direction:row;gap:8px 15px}
 .ks-festival .ks-notes .ks-key a span {background:#a6113c;border-color:#ffc876}
 @media(max-width:729px) {
-  .ks-festival .ks-stage,.ks-festival .ks-portrait .ks-stage {padding:0 4% 27%}
+  .ks-festival .ks-stage,.ks-festival .ks-portrait .ks-stage {padding:0 4% 32%}
   .ks-festival .ks-title {padding:8% 3% 5%}
 }

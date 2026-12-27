@@ -1,4 +1,4 @@
-name: Prepare carnival photographs
+name: Rebuild bilingual carnival guides on current main
 on:
   push:
     branches: [build/karneval-spot-photos-1227]
@@ -14,7 +14,6 @@ jobs:
         with:
           node-version: 24
       - run: npm ci
-      - run: node tools/register-credits.mjs
       - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
       - run: |
           git add -- content assets germany scripts/build-content.mjs sitemap.xml llms.txt index.html
@@ -29,7 +28,6 @@ jobs:
           export PORT=4287
           node scripts/browser-tests/static-server.mjs &
           sleep 1
-          SHOTS=1 node tools/test-photos.mjs
           node tools/test-photos.mjs
       - run: npm run validate
         if: always()

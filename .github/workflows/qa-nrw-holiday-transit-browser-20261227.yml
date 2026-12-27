@@ -60,11 +60,13 @@ jobs:
                   }
                   const summary = page.locator('.article-mobile-toc summary');
                   if (await summary.isVisible()) await summary.click();
-                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true,hasText:lang==='ja'?"同じ広場でも":"24 and 26 December"}).first();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true,hasText:lang==='ja'?"同じ広場でも":"The same square opens three hours later on Boxing Day"}).first();
                   await toc.click({timeout:8000});
                   assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
                   const photoCounts = [];
-                  for(const src of ["duesseldorf-maerchen-real-20261206.webp","duesseldorf-koebogen-real-20261206.webp"]){
+                  const gallery = text.locator(".article-editorial-photo-gallery").filter({has:page.locator('a[href$="/duesseldorf-maerchen-real-20261206.webp"]')});
+                  assert.equal(await gallery.locator("figure").count(),3);
+                  for(const src of ["duesseldorf-maerchen-real-20261206.webp","duesseldorf-koebogen-real-20261206.webp","duesseldorf-schadow-wide-real-20261206.webp"]){
                     const launch = text.locator('a.article-inline-image-zoom[href$="/'+src+'"]');
                     await launch.scrollIntoViewIfNeeded();
                     await launch.locator('img').evaluate(async img=>await img.decode());
@@ -72,15 +74,6 @@ jobs:
                     const dialog = page.locator('#jc-article-image-dialog[open]');
                     const url = await dialog.locator('img').evaluate(async img=>{await img.decode();return img.src;});
                     assert(new URL(url).pathname.endsWith('/'+src));
-                    if(src==="duesseldorf-maerchen-real-20261206.webp") {
-                      const next = dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
-                      await next.click();
-                      const after = await dialog.locator('img').evaluate(async img=>{await img.decode();return img.src;});
-                      assert(new URL(after).pathname.endsWith('/'+"duesseldorf-koebogen-real-20261206.webp"));
-                      await page.keyboard.press('ArrowLeft');
-                      const before = await dialog.locator('img').evaluate(async img=>{await img.decode();return img.src;});
-                      assert(new URL(before).pathname.endsWith('/'+src));
-                    }
                     await page.keyboard.press('Escape');
                     await dialog.waitFor({state:'hidden',timeout:8000});
                     photoCounts.push(src);

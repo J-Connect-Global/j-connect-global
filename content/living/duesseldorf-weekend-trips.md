@@ -363,7 +363,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ヴィアシェム｜森のエルツ城
 
-到着日はモーゼル川沿いに泊まり、翌朝に森の谷に立つ城へ。駐車場から城の全景が見える道と城内見学を組み合わせる。
+翌朝、展望台から谷の城を見渡して城内へ。
 
 :::market-venue-gallery
 ![森に囲まれたエルツ城](/assets/images/living/t022-eltz.webp "森に囲まれたエルツ城（2016年撮影）")
@@ -376,10 +376,10 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![ハイキングコースからの眺め（2024年撮影）](/assets/images/living/weekend-travel-16-08.webp "ハイキングコースからの眺め（2024年撮影）")
 :::
 
-- **ドイツ・片道**　車 1時間40分〜2時間20分＋駐車場から徒歩。鉄道・バス 3〜4時間30分。Koblenz・Hatzenport経由、運行日に365番バスで城の駐車場へ。城門までは別。
-- **おすすめの季節・子連れ**　春の開城後〜秋。城内は階段が続く。歩き始めの子には抱っこひもが便利。森の往復を短くしたい人はシャトル運行を確認。
-- **現地予算と予約**　大人1人1日€30〜55。冬は城内閉鎖。公式案内では次期開城は2027年3月21日予定。見学日を決める前にÖffnungszeiten & Ticketsを確認。
-- **現地の目印**　Burg Eltz 1、56294 Wierschem。[施設・観光局の公式案内](https://burg-eltz.de/de/startseite) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Burg%20Eltz%201%E3%80%8156294%20Wierschem%20%E3%83%89%E3%82%A4%E3%83%84)
+- **ドイツ・片道**　車 約2時間、鉄道・バス 約3〜4時間半。VRMの独語時刻表ではハッツェンポルト発365番の城停留所行きは3月26日から。再開直後は車か予約タクシーを。
+- **おすすめの季節・子連れ**　駐車場1から徒歩かシャトル。見学は2時間半以上。城内は階段が多く、乳幼児は抱っこひもが便利。
+- **現地予算と予約**　1日€30〜55目安。城は2027年3月20日まで休館、21日再開予定。料金とシャトルは訪問日で確認。
+- **現地の目印**　Burg Eltz 1、56294 Wierschem。[施設・観光局の公式案内](https://burg-eltz.de/de/startseite) ／ [365番の2027年時刻表（PDF）](https://www.vrminfo.de/fileadmin/data/pdf/fahrplanbuecher/2027/faltplaene/365_FPL.pdf) ／ [滞在時間と階段のFAQ](https://burg-eltz.de/de/fragen-und-antwort) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Burg%20Eltz%201%E3%80%8156294%20Wierschem%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### コッヘム｜モーゼルの城下町
 

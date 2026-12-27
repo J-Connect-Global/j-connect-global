@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Amsterdam · J-Connect</name>
+    <description><![CDATA[<p>準備段階の本文番号と対応する候補地点です。These pins correspond to the numbered paragraph proposed in this draft; representative locations, not exact entrance locations or turn-by-turn directions. Actual My Maps import and publication verification pending.</p><p>Existing route-data coordinates recorded 2026-07-22; © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Other points checked 2026-12-27 against the linked coordinate sources. See the article for the actual itinerary; the museum alternatives need not all be visited.</p>]]></description>
+    <Placemark>
+      <name>① Amsterdam Centraal</name>
+      <description><![CDATA[<p>① アムステルダム中央駅 / Amsterdam Centraal</p><p><a href="https://j-connect-global.com/germany/ja/living/amsterdam-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/amsterdam-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English guide</a></p><p><a href="https://www.openstreetmap.org/node/4290854847">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>4.9005805,52.378901,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Dam Square</name>
+      <description><![CDATA[<p>② ダム広場 / Dam Square</p><p><a href="https://j-connect-global.com/germany/ja/living/amsterdam-weekend-trip/#1%E6%B3%8A2%E6%97%A5%E3%81%AE%E8%A1%8C%E7%A8%8B%E6%97%A9%E8%A6%8B%E8%A1%A8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/amsterdam-weekend-trip/#1%E6%B3%8A2%E6%97%A5%E3%81%AE%E8%A1%8C%E7%A8%8B%E6%97%A9%E8%A6%8B%E8%A1%A8">English guide</a></p><p><a href="https://mapcarta.com/26206444">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>4.89261,52.37312,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Canal Belt (representative point)</name>
+      <description><![CDATA[<p>③ 運河帯の目安地点 / Canal Belt (representative point)</p><p><a href="https://j-connect-global.com/germany/ja/living/amsterdam-weekend-trip/#%E9%81%8B%E6%B2%B3%E4%BD%8F%E5%AE%85%E3%81%AF%E6%AD%A3%E9%9D%A2%E3%81%A8%E5%AE%A4%E5%86%85%E3%81%AE%E9%81%95%E3%81%84%E3%82%92%E8%A6%8B%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/amsterdam-weekend-trip/#%E9%81%8B%E6%B2%B3%E4%BD%8F%E5%AE%85%E3%81%AF%E6%AD%A3%E9%9D%A2%E3%81%A8%E5%AE%A4%E5%86%85%E3%81%AE%E9%81%95%E3%81%84%E3%82%92%E8%A6%8B%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/way/222278733">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>4.8847268,52.371979,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Jordaan area</name>
+      <description><![CDATA[<p>④ ヨルダーン地区周辺 / Jordaan area</p><p><a href="https://j-connect-global.com/germany/ja/living/amsterdam-weekend-trip/#%E3%81%8B%E3%81%A4%E3%81%A6%E3%81%AE%E5%BA%B6%E6%B0%91%E8%A1%97%E3%81%A8%E7%8F%BE%E5%9C%A8%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/amsterdam-weekend-trip/#%E3%81%8B%E3%81%A4%E3%81%A6%E3%81%AE%E5%BA%B6%E6%B0%91%E8%A1%97%E3%81%A8%E7%8F%BE%E5%9C%A8%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/12011952">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>4.8810958,52.3754157,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Rijksmuseum (choose one museum)</name>
+      <description><![CDATA[<p>⑤ 国立美術館（一館を選ぶ） / Rijksmuseum (choose one museum)</p><p><a href="https://j-connect-global.com/germany/ja/living/amsterdam-weekend-trip/#%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%81%A7-%E9%BB%84%E9%87%91%E6%99%82%E4%BB%A3-%E3%82%92%E5%95%8F%E3%81%84%E7%9B%B4%E3%81%99">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/amsterdam-weekend-trip/#%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%81%A7-%E9%BB%84%E9%87%91%E6%99%82%E4%BB%A3-%E3%82%92%E5%95%8F%E3%81%84%E7%9B%B4%E3%81%99">English guide</a></p><p><a href="https://mapcarta.com/26115248">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>4.885,52.35986,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑥ Van Gogh Museum (choose one museum)</name>
+      <description><![CDATA[<p>⑥ ゴッホ美術館（一館を選ぶ） / Van Gogh Museum (choose one museum)</p><p><a href="https://j-connect-global.com/germany/ja/living/amsterdam-weekend-trip/#%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%81%A7-%E9%BB%84%E9%87%91%E6%99%82%E4%BB%A3-%E3%82%92%E5%95%8F%E3%81%84%E7%9B%B4%E3%81%99">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/amsterdam-weekend-trip/#%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%81%A7-%E9%BB%84%E9%87%91%E6%99%82%E4%BB%A3-%E3%82%92%E5%95%8F%E3%81%84%E7%9B%B4%E3%81%99">English guide</a></p><p><a href="https://mapcarta.com/26115250">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>4.88088,52.35854,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑦ Vondelpark area</name>
+      <description><![CDATA[<p>⑦ フォンデル公園周辺 / Vondelpark area</p><p><a href="https://j-connect-global.com/germany/ja/living/amsterdam-weekend-trip/#1%E6%B3%8A2%E6%97%A5%E3%81%AE%E8%A1%8C%E7%A8%8B%E6%97%A9%E8%A6%8B%E8%A1%A8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/amsterdam-weekend-trip/#1%E6%B3%8A2%E6%97%A5%E3%81%AE%E8%A1%8C%E7%A8%8B%E6%97%A9%E8%A6%8B%E8%A1%A8">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/17080648">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>4.864119,52.3571974,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

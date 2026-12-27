@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Strasbourg · J-Connect</name>
+    <description><![CDATA[<p>準備段階の本文番号と対応する候補地点です。These pins correspond to the numbered paragraph proposed in this draft; representative locations, not exact entrance locations or turn-by-turn directions. Actual My Maps import and publication verification pending.</p><p>Existing route-data coordinates recorded 2026-07-22; © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Other points checked 2026-12-27 against the linked coordinate sources. See the article for the actual itinerary; the museum alternatives need not all be visited.</p>]]></description>
+    <Placemark>
+      <name>① Gare de Strasbourg</name>
+      <description><![CDATA[<p>① ストラスブール中央駅 / Gare de Strasbourg</p><p><a href="https://j-connect-global.com/germany/ja/living/strasbourg-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/strasbourg-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English guide</a></p><p><a href="https://www.openstreetmap.org/node/3069229440">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>7.7339249,48.5852933,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Barrage Vauban</name>
+      <description><![CDATA[<p>② ヴォーバン堰 / Barrage Vauban</p><p><a href="https://j-connect-global.com/germany/ja/living/strasbourg-weekend-trip/#%E5%B7%9D%E3%81%8C%E8%81%B7%E4%BA%BA%E3%81%AE%E8%A1%97%E3%82%92%E3%81%A4%E3%81%8F%E3%81%A3%E3%81%9F">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/strasbourg-weekend-trip/#%E5%B7%9D%E3%81%8C%E8%81%B7%E4%BA%BA%E3%81%AE%E8%A1%97%E3%82%92%E3%81%A4%E3%81%8F%E3%81%A3%E3%81%9F">English guide</a></p><p><a href="https://mapcarta.com/fr/W40217747">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>7.738,48.5796,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Petite France area</name>
+      <description><![CDATA[<p>③ プティット・フランス周辺 / Petite France area</p><p><a href="https://j-connect-global.com/germany/ja/living/strasbourg-weekend-trip/#%E5%B7%9D%E3%81%8C%E8%81%B7%E4%BA%BA%E3%81%AE%E8%A1%97%E3%82%92%E3%81%A4%E3%81%8F%E3%81%A3%E3%81%9F">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/strasbourg-weekend-trip/#%E5%B7%9D%E3%81%8C%E8%81%B7%E4%BA%BA%E3%81%AE%E8%A1%97%E3%82%92%E3%81%A4%E3%81%8F%E3%81%A3%E3%81%9F">English guide</a></p><p><a href="https://www.openstreetmap.org/node/2597701571">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>7.7421809,48.5813647,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Place Kléber</name>
+      <description><![CDATA[<p>④ クレベール広場 / Place Kléber</p><p><a href="https://j-connect-global.com/germany/ja/living/strasbourg-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/strasbourg-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English guide</a></p><p><a href="https://mapcarta.com/38660010">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>7.74575,48.5835,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Strasbourg Cathedral area</name>
+      <description><![CDATA[<p>⑤ 大聖堂周辺 / Strasbourg Cathedral area</p><p><a href="https://j-connect-global.com/germany/ja/living/strasbourg-weekend-trip/#%E5%A4%A7%E8%81%96%E5%A0%82%E3%81%AF%E5%B8%82%E6%B0%91%E3%81%8C%E8%A6%8B%E4%B8%8A%E3%81%92%E3%81%9F%E5%AE%87%E5%AE%99">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/strasbourg-weekend-trip/#%E5%A4%A7%E8%81%96%E5%A0%82%E3%81%AF%E5%B8%82%E6%B0%91%E3%81%8C%E8%A6%8B%E4%B8%8A%E3%81%92%E3%81%9F%E5%AE%87%E5%AE%99">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/3541088">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>7.7510521,48.5818885,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑥ Ill riverside area</name>
+      <description><![CDATA[<p>⑥ イル川沿い周辺 / Ill riverside area</p><p><a href="https://j-connect-global.com/germany/ja/living/strasbourg-weekend-trip/#%E4%B8%80%E6%B3%8A%E4%BA%8C%E6%97%A5%E3%81%AA%E3%82%89-%E8%81%B7%E4%BA%BA%E8%A1%97%E3%81%A8%E5%9B%BD%E5%A2%83%E9%83%BD%E5%B8%82%E3%81%AB%E5%88%86%E3%81%91%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/strasbourg-weekend-trip/#%E4%B8%80%E6%B3%8A%E4%BA%8C%E6%97%A5%E3%81%AA%E3%82%89-%E8%81%B7%E4%BA%BA%E8%A1%97%E3%81%A8%E5%9B%BD%E5%A2%83%E9%83%BD%E5%B8%82%E3%81%AB%E5%88%86%E3%81%91%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/way/15806747">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>7.7536601,48.5806273,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑦ Place de la République</name>
+      <description><![CDATA[<p>⑦ レピュブリック広場 / Place de la République</p><p><a href="https://j-connect-global.com/germany/ja/living/strasbourg-weekend-trip/#%E6%89%80%E5%B1%9E%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8B%E3%81%9F%E3%81%B3-%E8%A1%97%E3%81%AF%E5%BB%BA%E3%81%A6%E8%B6%B3%E3%81%95%E3%82%8C%E3%81%9F">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/strasbourg-weekend-trip/#%E6%89%80%E5%B1%9E%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8B%E3%81%9F%E3%81%B3-%E8%A1%97%E3%81%AF%E5%BB%BA%E3%81%A6%E8%B6%B3%E3%81%95%E3%82%8C%E3%81%9F">English guide</a></p><p><a href="https://en.wikipedia.org/wiki/Place_de_la_R%C3%A9publique%2C_Strasbourg">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>7.75397,48.58721,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑧ European Parliament area (if time permits)</name>
+      <description><![CDATA[<p>⑧ 欧州議会周辺（時間に余裕がある場合） / European Parliament area (if time permits)</p><p><a href="https://j-connect-global.com/germany/ja/living/strasbourg-weekend-trip/#%E6%AC%A7%E5%B7%9E%E6%A9%9F%E9%96%A2%E3%81%AF%E5%92%8C%E8%A7%A3%E3%81%AE%E7%89%A9%E8%AA%9E%E3%81%AE%E4%B8%8A%E3%81%AB%E3%81%82%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/strasbourg-weekend-trip/#%E6%AC%A7%E5%B7%9E%E6%A9%9F%E9%96%A2%E3%81%AF%E5%92%8C%E8%A7%A3%E3%81%AE%E7%89%A9%E8%AA%9E%E3%81%AE%E4%B8%8A%E3%81%AB%E3%81%82%E3%82%8B">English guide</a></p><p><a href="https://mapcarta.com/fr/39530150">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>7.76929,48.59702,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

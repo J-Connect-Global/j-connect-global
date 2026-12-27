@@ -156,6 +156,10 @@ image_credit: "Tony Webster / Wikimedia Commons / CC BY 2.0"
 
 大人5.50ユーロ。通常は毎日10〜17時で、3〜10月の土・日曜と祝日は18時まで。12月24日は休館、12月25日と1月1日は正午に開きます。地下鉄U3のバウムヴァル（Baumwall）駅から徒歩約5分です。
 
+同じ倉庫街で子どもと模型を楽しむなら、ミニチュア・ワンダーランド（Kehrwieder 2、D棟）へ。2026年12月31日は7〜20時、2027年1月1日は10時〜翌1時。年末年始は待ち時間が長くなりやすいので、先に入場枠を確保すると次の見学を組みやすくなります。[ミニチュア館の営業日・予約（2026年12月27日確認）](https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/)
+
+通常券は大人€22、16歳未満€13。保護者同伴で身長1m未満の子どもは無料です。[入館料（2026年12月27日確認）](https://www.miniatur-wunderland.com/visiting/plan-your-visit/admission-fees)
+
 ## ⑤ エルプフィルハーモニー｜倉庫とガラスの間に上がる [Google マップ](https://www.google.com/maps/search/?api=1&query=53.5412491%2C9.9841054)
 
 :::photo-gallery

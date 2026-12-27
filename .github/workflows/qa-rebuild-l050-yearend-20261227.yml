@@ -1,4 +1,4 @@
-name: Rebuild L050 bilingual service charge deadline
+name: Rebuild L050 and L590 bilingual year-end guides
 on:
   pull_request:
     types: [opened, synchronize]
@@ -37,7 +37,7 @@ jobs:
           allowed = {"sitemap.xml", "content/registry/living.json", "assets/data/search-index-en.json", "assets/data/search-index.json"}
           changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
           assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
-          assert {"germany/ja/living/nebenkostenabrechnung-2025-deadline/index.html","germany/en/living/nebenkostenabrechnung-2025-deadline/index.html"} <= set(changed), changed
+          assert {"germany/ja/living/nebenkostenabrechnung-2025-deadline/index.html","germany/en/living/nebenkostenabrechnung-2025-deadline/index.html","germany/ja/living/christmas-tree-disposal-nrw/index.html","germany/en/living/christmas-tree-disposal-nrw/index.html"} <= set(changed), changed
           for path in changed:
               before = git('show', 'HEAD:' + path)
               after = Path(path).read_bytes()

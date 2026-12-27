@@ -61,16 +61,34 @@ jobs:
           import assert from 'node:assert/strict';
           const project=process.env.PROJECT;
           assert(/^jconnect-preview-[a-z0-9-]+$/.test(project),'Invalid preview project');
-          // Last verified advertising preview. Do not follow redirects, sign in, or log tokens.
-          for(const prefix of ['preview-1136','b48908b3']) {
-            const alias='https://'+prefix+'.'+project+'.pages.dev';
-            for (const path of ['/germany/ja/living/?category=家族・子育て','/germany/en/living/?category=家族・子育て','/germany/ja/living/nrw-family-day-trips/','/germany/en/living/nrw-family-day-trips/','/germany/ja/advertising/','/germany/en/advertising/','/assets/data/advertising.json']) {
-              const response=await fetch(alias+path,{redirect:'manual',signal:AbortSignal.timeout(15000)});
-              await response.body?.cancel();
-              const location=new URL(response.headers.get('location')||'/',alias);
-              console.log(prefix,path.split('?')[0],response.status);
-              assert([302,303,307].includes(response.status) && location.protocol==='https:' && location.hostname.endsWith('.cloudflareaccess.com') && location.pathname.startsWith('/cdn-cgi/access/login/'),'Preview Access challenge not verified');
+          // Branch and immutable deployment must challenge. The dedicated project
+          // hostname is separate: an absent route is not proof of an Access policy.
+          const paths=['/assets/data/advertising.json','/assets/js/advertising.mjs','/assets/css/advertising.css'];
+          for(const lang of ['ja','en']){
+            for(const route of ['living/?category=家族・子育て','living/nrw-family-day-trips/','advertising/']){
+              paths.push('/germany/'+lang+'/'+route);
             }
+          }
+          async function check(host,path){
+            const response=await fetch('https://'+host+path,{redirect:'manual',credentials:'omit',signal:AbortSignal.timeout(15000)});
+            await response.body?.cancel();
+            const location=new URL(response.headers.get('location')||'/','https://'+host);
+            const challenge=[302,303,307].includes(response.status) && location.protocol==='https:' &&
+              location.hostname.endsWith('.cloudflareaccess.com') && location.pathname.startsWith('/cdn-cgi/access/login/');
+            return {status:response.status,challenge};
+          }
+          const domain=project+'.pages.dev';
+          for(const prefix of ['preview-1136','b48908b3']){
+            for(const path of paths){
+              const {status,challenge}=await check(prefix+'.'+domain,path);
+              console.log(prefix,path.split('?')[0],status);
+              assert(challenge,'Preview Access challenge not verified');
+            }
+          }
+          for(const path of paths){
+            const {status,challenge}=await check(domain,path);
+            console.log('Dedicated project',path.split('?')[0],status,challenge?'Access':'no Access challenge');
+            assert(challenge || [401,403,404,410].includes(status),'Check dedicated project hostname before any migration');
           }
           NODE
   public-ads:
@@ -112,6 +130,13 @@ jobs:
           const data=await (await get('/assets/data/advertising.json')).json();
           assert.deepEqual(data.config.campaigns,[]);
           assert.equal(data.config.house.enabled,true);
+          assert.equal(data.config.house.list,true);
+          assert.deepEqual(data.config.house.articleSlugs,['nrw-family-day-trips']);
+          assert(data.familySlugs.includes('nrw-family-day-trips'));
+          for(const asset of ['assets/css/advertising.css','assets/js/advertising-policy.mjs']){
+            const expected=await readFile(asset,'utf8');
+            assert((await (await get('/'+asset)).text())===expected,'Production asset mismatch: '+asset);
+          }
           assert.equal(data.config.approval,null);
           const browser=await chromium.launch();
           try {

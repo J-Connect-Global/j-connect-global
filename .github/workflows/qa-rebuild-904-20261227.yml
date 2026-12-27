@@ -21,6 +21,9 @@ jobs:
           node-version: '24'
       - run: npm ci --ignore-scripts
       - run: npm run build
+      - name: Identify missing English text if the build fails
+        if: failure()
+        run: node scripts/build-english.mjs --missing
       - name: Record regenerated public files
         run: |
           python3 - <<'PY'

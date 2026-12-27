@@ -1,7 +1,7 @@
 name: Rebuild three travel guides with licensed photos
 on:
   pull_request:
-    types: [opened, synchronize]
+    types: [opened, reopened, synchronize]
     paths:
       - '.github/workflows/qa-rebuild-906-real-travel-photos-20261227.yml'
 permissions:

@@ -31,5 +31,5 @@ jobs:
           sleep 1
           SHOTS=1 node tools/test-photos.mjs
           node tools/test-photos.mjs
-      - run: node scripts/validate-editorial-content.mjs && node scripts/validate-content.mjs && node scripts/validate-article-images.mjs
+      - run: npm run validate
         if: always()

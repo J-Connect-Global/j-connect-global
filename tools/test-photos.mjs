@@ -137,7 +137,7 @@ async function check(context,{width,lang,city,i}) {
       await shot(page,cards.first(),city+'-'+width);
       if (width===1440 && i===1) await shot(page,cards.nth(3),city+'-4');
       if (width===390 && i===2) {
-        await cards.first().locator('details').evaluate(d=>d.open=true);
+        await cards.first().locator('details').evaluateAll(ds=>ds.forEach(d=>d.open=true));
         await shot(page,cards.first(),city+'-sources');
       }
     } else {
@@ -184,7 +184,7 @@ async function check(context,{width,lang,city,i}) {
             const full=new Image();full.src=a.href;await full.decode();
             return !!im.alt && im.naturalWidth>100 && !im.classList.contains('is-fallback-image') && full.naturalWidth>=im.naturalWidth && a.querySelector('span').innerText.trim().length>0;
           }));
-          return {paths:links.map(a=>a.pathname), valid:valid.length===2 && valid.every(Boolean) && credits.length===2 && credits.every(el=>el.querySelectorAll('a').length>=2),ja:/[ぁ-んァ-ン一-龠]/.test(c.innerText)};
+          return {paths:links.map(a=>a.pathname), valid:valid.length===2 && valid.every(Boolean) && credits.length===2 && c.querySelectorAll('figure figcaption .article-photo-credit').length===2 && credits.every(el=>el.querySelectorAll('a').length>=2),ja:/[ぁ-んァ-ン一-龠]/.test(c.innerText)};
         })));
         assert(data.every(o=>o.valid && o.ja===(lang==='ja')),'Card '+JSON.stringify(data.filter(o=>!o.valid||o.ja!==(lang==='ja'))));
         metrics.photos=new Set(data.flatMap(o=>o.paths)).size;

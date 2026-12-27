@@ -1,0 +1,98 @@
+name: Verify the integrated language guides in production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-language-integration-986-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-language-integration-986-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify the four released bilingual guides
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          const origin = 'https://j-connect-global.com';
+          const merge = '948a6d01d6fa25e3a7f459a8a174b9cffd46bd72';
+          async function manifest() {
+            const r = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+            assert(r.ok,'Live manifest is unavailable');
+            return (await r.json()).commit_sha;
+          }
+          async function accepted(sha) {
+            if (sha === merge) return true;
+            if (!/^[0-9a-f]{40}$/.test(sha||'')) return false;
+            const r = await fetch('https://api.github.com/repos/J-Connect-Global/j-connect-global/compare/'+merge+'...'+sha,{signal:AbortSignal.timeout(15000)});
+            if (!r.ok) return false;
+            const j = await r.json();
+            return j.behind_by===0 && Array.isArray(j.files) && j.files.length<300 &&
+              !j.files.some(f=>/appointment-phrase|kita-school-inquiry-phrases|landlord-housing-email-phrases|work-email-phrases|learn-route|article-reader/.test(f.filename));
+          }
+          let deployed;
+          for(let n=0;n<120;n++){
+            try{const sha=await manifest();if(await accepted(sha)){deployed=sha;break;}}catch{}
+            await new Promise(resolve=>setTimeout(resolve,7000));
+          }
+          assert(deployed,'Merge has not reached production');
+          console.log(JSON.stringify({deployment:deployed,contains:merge}));
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
+          const articles = {
+            'appointment-phrase': ['日付と時刻を聞き間違えないための確認','Double-check the date and time'],
+            'kita-school-inquiry-phrases': ['問い合わせ前に準備する情報','Details to prepare before you get in touch'],
+            'landlord-housing-email-phrases': ['故障・修理・不具合を伝える','Report faults and request repairs'],
+            'work-email-phrases': ['いま書きたいメールを選ぶ','Find the email you need now']
+          };
+          try {
+            for (const [slug, labels] of Object.entries(articles)) {
+              for (const lang of ['ja','en']) {
+                for (const width of [390,768,1440]) {
+                  const page = await browser.newPage({viewport:{width,height:900}});
+                  const errors = [];
+                  page.on('pageerror', error=>errors.push(error.message));
+                  try {
+                    const path = '/germany/'+lang+'/learn-german/'+slug+'/';
+                    const response = await page.goto(origin+path,{waitUntil:'domcontentloaded'});
+                    assert.equal(response.status(),200);
+                    assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                    assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),origin+path);
+                    const other = lang==='ja'?'en':'ja';
+                    assert.equal(await page.locator('link[rel=alternate][hreflang="'+other+'"]').getAttribute('href'),origin+path.replace('/'+lang+'/','/'+other+'/'));
+                    const title = labels[lang==='ja'?0:1];
+                    const summary = page.locator('.article-mobile-toc summary');
+                    if(await summary.isVisible()) await summary.click();
+                    const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true,hasText:title}).first();
+                    await toc.click({timeout:10000});
+                    assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
+                    const text = page.locator('.article-body');
+                    assert((await text.locator('table').count())>0);
+                    const hero = page.locator('.article-hero-image');
+                    await hero.evaluate(async img=>{await img.decode();if(!img.naturalWidth||!img.alt||img.classList.contains('is-fallback-image'))throw Error('Missing hero or alt');});
+                    assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
+                    assert.deepEqual(errors,[]);
+                    console.log(JSON.stringify({slug,lang,width,toc:true,images:1}));
+                  } finally { await page.close(); }
+                }
+              }
+            }
+          } finally { await browser.close(); }
+          assert.equal(await manifest(),deployed,'Production changed during verification');
+          JS

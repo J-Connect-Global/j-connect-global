@@ -1,0 +1,78 @@
+name: Rebuild bilingual weekend travel photo captions
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-rebuild-weekend-photo-captions-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/rebuild-weekend-photo-captions-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Check captions in both gallery assets
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json
+          for lang, alts in {
+              "ja": ["復元した水道と里程標の複製","復元された城門","明け方のアー湖と桟橋","朝焼けのアー湖に映る聖アントニウス教会","パラーデ通りの町並み"],
+              "en": ["Reconstructed aqueduct and replica milestone","Reconstructed city gate","Aasee and its pier at dawn","St Antony’s Church reflected in Aasee at sunrise","Buildings on De Parade"],
+          }.items():
+              src = Path(f"assets/data/duesseldorf-weekend-trips-venue-galleries-{lang}.json").read_text()
+              for alt in alts:
+                  assert alt in src, (lang, alt)
+              print("Five captions verified", lang)
+          PY
+      - name: Record regenerated public files
+        run: |
+          python3 - <<'PY'
+          import base64
+          import difflib
+          import json
+          import subprocess
+          from pathlib import Path
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          import re
+          allowed = {"assets/data/duesseldorf-weekend-trips-venue-galleries-ja.json", "assets/data/duesseldorf-weekend-trips-venue-galleries-en.json", "sitemap.xml", "content/registry/living.json", "assets/data/search-index-en.json", "assets/data/search-index.json"}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
+          assert {"assets/data/duesseldorf-weekend-trips-venue-galleries-ja.json", "assets/data/duesseldorf-weekend-trips-venue-galleries-en.json"} <= set(changed), changed
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('PIC_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('PIC_CHUNK', encoded[index:index + 3000])
+              print('PIC_END', path)
+          PY
+      - run: npm run validate

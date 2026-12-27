@@ -7,14 +7,14 @@ summary: "VHSのドイツ語コースを探す方法、レベル選び、料金�
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-06-28"
+last_verified: "2026-12-27"
 tags: ["VHS","講座","A1-B2","統合コース"]
 canonical_url: "/germany/ja/learn-german/vhs-german-course-guide/"
 image_caption: "AI生成の編集イメージ。ドイツの成人向け語学講座で会話を練習する参加者たち。"
 image: "/assets/img/learn-german/vhs-german-course-guide.webp"
 image_alt: "ドイツの成人向け語学講座で会話を練習する参加者たち"
 image_credit: "J-Connect"
-updated_at: "2026-12-15"
+updated_at: "2026-12-27"
 ---
 
 # VHSとは？ドイツで通える市民講座のドイツ語コース
@@ -230,6 +230,17 @@ VHSによっては、一般のドイツ語講座だけでなく、Integrationsku
 | Wo kann ich mich beraten lassen? | どこで相談できますか？ |
 
 統合コースが目的の場合は、一般のA1講座とは別枠の可能性があります。申し込み前に必ず確認してください。
+
+### 統合コースの検索結果が出ない場合
+
+BAMF-NAvIのFAQでは、統合コースの一覧には予定・実施中の講座が表示され、Kursorte（開講拠点）には現在講座がない施設も含まれると説明しています。会場住所と事務所住所が異なる場合もあるので、通学先を確認してください。
+
+見つからなければ検索半径を広げ、それでも候補がない場合は管轄の外国人局や移民相談窓口に問い合わせます。検索結果の表示だけでは空席・参加資格を確定できません。
+
+- Findet der Unterricht an dieser Adresse statt?（授業はこの住所で行われますか？）
+- Gibt es vor Kursbeginn einen Einstufungstest?（講座開始前にレベル分けテストがありますか？）
+
+BAMFの統合コース案内資料では、開講元が開始前にレベルを確認し、適切な講座・開始モジュールを判断すると説明しています。一般のVHS講座の手続きは開講元に確認してください。
 
 ## VHSと独学教材の組み合わせ方
 

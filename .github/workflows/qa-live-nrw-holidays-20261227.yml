@@ -135,11 +135,13 @@ jobs:
                         await page.locator('.article-body table').first().scrollIntoViewIfNeeded();
                       }
                       if(slug.includes('duesseldorf-city-guide')) {
-                        assert.equal(await page.locator('.article-body .article-editorial-photo-gallery').count(),5);
+                        await page.waitForFunction(()=>document.querySelectorAll('.article-body .guide-gallery.is-gallery-ready[data-article-gallery="inline"]').length===5, {timeout:15000});
+                        const actualGallery = await page.locator('.article-body .guide-gallery.is-gallery-ready[data-article-gallery="inline"] a.article-inline-image-zoom').evaluateAll(all=>[...new Set(all.map(a=>a.getAttribute('href')))].sort());
+                        assert.equal(actualGallery.length,22,'Inline gallery photo count');
                         const bodyText = await page.locator('.article-body').innerText();
                         assert(bodyText.includes('K20'));
                         assert(bodyText.includes('Rheinbahn') || bodyText.includes('ラインバーン'));
-                        const launch = page.locator('.article-body .article-editorial-photo-gallery a.article-inline-image-zoom').first();
+                        const launch = page.locator('.article-body .guide-gallery.is-gallery-ready[data-article-gallery="inline"] a.article-inline-image-zoom').first();
                         assert(await launch.count());
                         await launch.scrollIntoViewIfNeeded();
                         assert(await launch.locator('img').evaluate(async img=>{img.loading='eager';await img.decode();return img.naturalWidth;}));

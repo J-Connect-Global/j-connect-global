@@ -1,4 +1,4 @@
-name: Rebuild Prague article with licensed documentary photographs
+name: Rebuild three travel articles with licensed documentary photographs
 on:
   pull_request:
     types: [opened, synchronize]
@@ -37,7 +37,7 @@ jobs:
           allowed = {"sitemap.xml", "content/registry/living.json", "assets/data/search-index-en.json", "assets/data/search-index.json"}
           changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
           assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
-          assert {"germany/ja/living/prague-weekend-trip/index.html","germany/en/living/prague-weekend-trip/index.html"} <= set(changed), changed
+          assert {"germany/ja/living/prague-weekend-trip/index.html","germany/en/living/prague-weekend-trip/index.html","germany/ja/living/warsaw-weekend-trip/index.html","germany/en/living/warsaw-weekend-trip/index.html","germany/ja/living/krakow-weekend-trip/index.html","germany/en/living/krakow-weekend-trip/index.html"} <= set(changed), changed
           for path in changed:
               before = git('show', 'HEAD:' + path)
               after = Path(path).read_bytes()

@@ -8,7 +8,7 @@ summary: "ワルシャワを、破壊と再建、王都、蜂起、ユダヤ人�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/warsaw-weekend-trip/"
@@ -113,7 +113,7 @@ POLINは2026年12月26日は18時閉館です。年末に常設展を訪れる�
 
 ## ヴィスワ川で今のワルシャワへ戻る
 
-![ワルシャワのヴィスワ川沿いで、遊歩道、自然に近い岸、市街地を眺める人々](/assets/images/living/warsaw-vistula-promenade-editorial-v1.webp "重い歴史を学んだ後、川辺で現在の市民生活と自然の回復を見る。AI生成の編集イメージ。実際の現地写真ではありません。")
+![ヴィスワ川沿いの遊歩道と階段、対岸の緑地と斜張橋](/assets/images/living/warsaw-vistula-boulevards-2017.jpg "コペルニクス科学センターとシロンスク＝ドンブロフスキ橋の間の川沿いの遊歩道（2017年撮影）。")
 
 ヴィスワ川の両岸は性格が異なります。中心部側には遊歩道や文化施設が整備され、対岸には比較的自然に近い河岸が残ります。首都の中心で、開発された公共空間と生態系を同時に見られます。
 

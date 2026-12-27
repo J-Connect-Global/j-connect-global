@@ -8,7 +8,7 @@ summary: "半日ならケルン中央駅から大聖堂、旧市場、魚市場�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-15"
+updated_at: "2026-12-27"
 last_verified: "2026-12-15"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/cologne-city-guide/"
@@ -157,6 +157,8 @@ image_credit: "TeKappa / Wikimedia Commons / CC BY-SA 4.0"
 さらに時代をさかのぼると、この場所はライン川の中の島でした。2世紀には四つの倉庫が建ち、その基礎の上に後の教会が立っています。ローマの門から歩いてきた道の先で、今度は川で運んだ品を置いたと考えられる場所に出会うわけです。
 
 半日なら、魚市場の前から川沿いの緑地、ラインガルテン（Rheingarten）へ。川を右手に見て北へ歩き、鉄橋の手前で大聖堂と中央駅の方へ戻ります。時間があれば、次の二つから午後の行き先を選びましょう。
+
+![上空から見たケルン旧市街の魚市場と大聖マルティン教会](/assets/images/living/cologne-fischmarkt-aerial-2021.webp "川側から見た魚市場と大聖マルティン教会。④魚市場の色鮮やかな家並みと、⑥橋へ続く旧市街の屋根が見渡せます。2021年2月撮影。")
 
 ## ⑤ 屋内で過ごすならルートヴィヒ美術館 [Google マップ](https://www.google.com/maps/search/?api=1&query=50.9408347%2C6.9600217)
 

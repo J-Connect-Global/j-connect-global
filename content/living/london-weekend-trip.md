@@ -8,7 +8,7 @@ summary: "ロンドンを、王権、議会、帝国、公共文化、多民族�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/london-weekend-trip/"
@@ -89,6 +89,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 短い旅行では有名市場を複数回るより、宿や目的地に近い一地区で食事を選びます。料理名だけでなく、その地域にどのような人が暮らし、店がいつからあるかを知ると、「世界の料理がある街」という表現の背後に個人の移動と仕事が見えます。
 
 ## 地下鉄は巨大都市の距離感を変える
+
+![ロンドンのウェストミンスター駅の青い駅名標と階段入口](/assets/images/living/london-westminster-station-2020.webp "ウェストミンスター駅の地上入口。橋へ向かう日は、構内で出口の地上側を先に確認すると歩きやすくなります。2020年8月撮影。")
 
 ![ロンドン地下鉄の改札で、同じ決済カードを使って入退場する旅行者](/assets/images/living/london-contactless-gates-editorial-v1.webp "地下鉄と近郊鉄道の網が、離れた歴史地区を一つの都市体験へ結ぶ。AI生成の編集イメージ。実際の現地写真ではありません。")
 

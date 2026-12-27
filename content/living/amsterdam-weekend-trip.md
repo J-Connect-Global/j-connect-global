@@ -25,6 +25,8 @@ official_sources:
     url: "https://www.amsterdam.nl/en/traffic-transport/low-emission-zone/rules-exemptions/"
   - title: "Anne Frank House：公式チケット"
     url: "https://www.annefrank.org/en/museum/tickets/"
+  - title: "アンネ・フランクの家：発売日と売り切れ時の案内（2026年12月27日確認）"
+    url: "https://www.annefrank.org/en/museum/tickets/choose-your-ticket/"
   - title: "Rijksmuseum：公式チケット"
     url: "https://www.rijksmuseum.nl/en/tickets/articles"
   - title: "I amsterdam：自転車利用"
@@ -94,9 +96,12 @@ image_credit: "Fons Heijnsbroek / Wikimedia Commons / CC0 1.0"
 
 ![青空の下のアムステルダム国立美術館北側正面](/assets/images/living/amsterdam-rijksmuseum-north-facade-2023-commons.webp "国立美術館の北側正面（2023年撮影）。中央の塔とアーチから建物の規模を感じられます。")
 
-国立美術館の公式案内では、入館者全員が開始時刻を確保する必要があります。2026年12月15日確認時点の大人料金は25€、2027年から26.50€と案内されています。18歳以下は無料ですが、時間枠の予約要件は同じです。旅行日が決まったら最新の条件を確認してください。
+国立美術館は祝日も9:00〜17:00。大人は2026年中25ユーロ、2027年1月1日から26.50ユーロで、18歳以下は無料です。ゴッホ美術館は12月31日9:00〜17:00、1月1日11:00〜18:00。どちらも無料入館の対象者を含めて時間枠の予約が必要です。元日の朝から鑑賞したいなら国立美術館、昼前に着いて夕方まで過ごしたいならゴッホ美術館を候補にできます。
 
 - [国立美術館：開館時間・入館料金・予約](https://www.rijksmuseum.nl/en/visit/practical-info/opening-hours-and-prices)
+- [ゴッホ美術館：年末年始の開館時間と予約](https://www.vangoghmuseum.nl/en/visit/address-and-opening-hours)
+
+この2館の上記案内は2026年12月27日に公式情報で確認しました。
 
 
 ## かつての庶民街と現在の暮らし
@@ -127,7 +132,7 @@ image_credit: "Fons Heijnsbroek / Wikimedia Commons / CC0 1.0"
 
 ドイツから鉄道で向かう場合は、[鉄道旅行ガイドの国境を越える列車の確認方法](/germany/ja/living/germany-train-travel-guide/#切符は-乗る列車-と-自由度-で選ぶ)で、指定列車、途中駅、払い戻し条件を先に確認します。市内では銀行カードによる乗車と交通事業者の券を混同せず、同じ媒体で入場と出場を行います。
 
-**確認手順**：出発前に、訪れたい美術館を一館だけ公式サイトで選び、日時指定の要否と入場口を確認します。アンネ・フランクの家など予約が早く埋まる施設は、非公式な転売ページではなく施設公式から確認してください。
+**確認手順**：アンネ・フランクの家は公式サイトでのみ予約できます。毎週火曜の現地時間10時に6週間先の週のチケットをまとめて発売し、売り切れた日はキャンセル待ちがありません。12月31日は9:00〜17:00、1月1日は12:00〜22:00。枠が取れない場合は旧市街の運河を歩き、二日目の美術館から先に予約を決めましょう。
 
 **確認手順**：到着当日に交通事業者の案内で運休と支払方法を確認し、徒歩、自転車、路面電車のどれを使うか決めます。入口や乗り場を尋ねる言い方は[旅行で使うドイツ語の確認表現](/germany/ja/learn-german/travel-german-phrases/#予約-集合場所-入場口を確認する)から必要なものだけ準備できます。
 

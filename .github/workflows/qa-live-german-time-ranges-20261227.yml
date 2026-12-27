@@ -27,7 +27,7 @@ jobs:
           import { chromium } from '@playwright/test';
 
           const origin = 'https://j-connect-global.com';
-          const expected = '08fa2721c07ea011ff1180fabbffcba252a0f5a3';
+          const expected = 'dd554a7f829c6ae9ca93f5efd3cdcb55316c259a';
           const manifest = async () => {
             const response = await fetch(origin + '/deployment-manifest.json?verify=' + Date.now(), { cache: 'no-store' });
             assert.equal(response.status, 200);

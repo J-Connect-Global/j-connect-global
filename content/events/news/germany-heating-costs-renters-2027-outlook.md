@@ -8,8 +8,8 @@ summary: "12月26日、ドイツの消費者団体が来年のガス・暖房用
 official_sources:
   - title: "Deutschlandfunk｜暖房費の見通しと消費者団体の提案、12月26日報道（2026年12月27日確認）"
     url: "https://www.deutschlandfunk.de/verbraucherzentralen-warnen-auch-2027-wird-ein-teures-jahr-100.html"
-  - title: "dpa-AFX（comdirect掲載）｜ラモーナ・ポップ氏への取材、12月26日配信（2026年12月27日確認）"
-    url: "https://www.comdirect.de/inf/news/detail.html?CIF_Check=true&CODE_ARTICLE=7958683d532c7a68"
+  - title: "ドイツ通信社dpa（WEB.DE掲載）｜ラモーナ・ポップ氏への取材、12月26日配信（2026年12月27日確認）"
+    url: "https://web.de/magazine/wirtschaft/verbraucherzentralen-2027-teures-jahr-43087378"
   - title: "ドイツ暖房費令第7条｜中央暖房費の配分（2026年12月27日確認）"
     url: "https://www.gesetze-im-internet.de/heizkostenv/__7.html"
   - title: "ドイツ民法第560条｜共益費の前払いの調整（2026年12月27日確認）"

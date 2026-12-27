@@ -109,6 +109,8 @@ test('public housing and resident services can return in a later meeting',()=>{
 });
 test('local title similarity accepts clear leads only',()=>{
   const read=title=>extractAgenda(meeting+'\nTagesordnung öffentlicher Teil\n1 RAT/001/2026 '+title);
+  assert.equal(read('Termine zur Einbürgerung')[0].topic,'citizen');
+  assert.equal(read('Wohngeld für Familien')[0].topic,'housing');
   assert.equal(read('Neue Buslinien – Änderung ab Januar')[0].topic,'transit');
   assert.equal(read('Öffnungszeiten der Bürgerdienste im Januar')[0].topic,'citizen');
   assert.deepEqual(read('Änderung im Januar'),[]);

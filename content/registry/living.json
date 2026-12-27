@@ -4640,7 +4640,7 @@
     },
     "title": "ドイツでDHLの荷物が届かない｜配達済み・追跡が止まった時の問い合わせ先",
     "category": "暮らし・買い物",
-    "summary": "DHL Paketで配達済みなのに荷物がない場合の確認順序を解説。追跡の受取人・返送履歴、隣人・置き配・ロッカー、販売店への連絡、複数個口の一部未着、遅延との違いを整理します。",
+    "summary": "DHLで配達済みなのに荷物がないとき、追跡の受取人・返送・置き配を確認し、販売店やDHLへ連絡する順序を解説。追跡停止、破損・不足、郵便の紛争調停も紹介します。",
     "published_at": "2026-10-19",
     "last_verified": "2026-11-14",
     "canonical_url": "/germany/ja/living/dhl-delivered-but-not-received/",
@@ -4652,7 +4652,7 @@
       "未配達",
       "複数個口"
     ],
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "dhl-packstation-guide",
       "germany-first-30-days",
@@ -4678,6 +4678,14 @@
       {
         "title": "消費者センター：発送した荷物の紛失・調査依頼",
         "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/worauf-sie-achten-sollten-wenn-sie-ein-paket-verschicken-12323"
+      },
+      {
+        "title": "消費者センター：通販で注文した荷物が届かない場合（2026年12月27日確認）",
+        "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083"
+      },
+      {
+        "title": "連邦ネットワーク庁：郵便・荷物の紛争調停（2026年12月27日確認）",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/Schlichtung/Schlichtung_Post/artikel.html"
       }
     ],
     "image": "/assets/img/living/dhl-delivered-but-not-received.webp",

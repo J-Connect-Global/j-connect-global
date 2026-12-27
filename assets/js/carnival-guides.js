@@ -16,16 +16,38 @@
   note.hidden = true;
   const regional = panel.querySelector('[data-sheet="nrw"]');
   const standard = regional ? (en ? 'City map' : '7都市の地図') : (en ? 'Route map' : 'ルート地図');
+  let themeSheet, requested = 0;
+  function showMode(index) {
+    panel.classList.toggle('ks-festival',index===1);
+    note.hidden = index===0;
+    for (const [i,b] of [...modes.children].entries()) b.setAttribute('aria-pressed',String(i===index));
+  }
+  function choose(index) {
+    requested = index;
+    if (!index || themeSheet?.sheet) return showMode(index);
+    if (themeSheet) return;
+    modes.setAttribute('aria-busy','true');
+    themeSheet = document.createElement('link');
+    themeSheet.rel = 'stylesheet';
+    themeSheet.href = '/assets/css/carnival-festival.css?v=20261227';
+    themeSheet.onload = () => {
+      modes.removeAttribute('aria-busy');
+      showMode(requested);
+    };
+    themeSheet.onerror = () => {
+      modes.removeAttribute('aria-busy');
+      themeSheet.remove();
+      themeSheet = undefined;
+      showMode(0);
+    };
+    document.head.append(themeSheet);
+  }
   [standard, en ? 'Illustrated map' : 'イラスト地図'].forEach((label,i)=>{
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = label;
     button.setAttribute('aria-pressed',String(i===0));
-    button.addEventListener('click',()=>{
-      panel.classList.toggle('ks-festival',i===1);
-      note.hidden = i===0;
-      for(const b of modes.children) b.setAttribute('aria-pressed',String(b===button));
-    });
+    button.addEventListener('click',()=>choose(i));
     modes.append(button);
   });
   panel.prepend(modes);

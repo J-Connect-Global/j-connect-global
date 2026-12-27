@@ -70,12 +70,8 @@ async function shot(page,locator,key) {
 }
 
 function extent(el) {
-  const pins=[...el.querySelectorAll('a[href^="#ks-"]')].map(a=>a.getBoundingClientRect());
-  let span=0;
-  for(const a of pins) for(const b of pins) span=Math.max(span,Math.hypot((a.left+a.right-b.left-b.right)/2,(a.top+a.bottom-b.top-b.bottom)/2));
-  if(span>1) return span;
-  const line=el.querySelector('svg .ks-line') || el.querySelector('svg');
-  const box=line.getBoundingClientRect();
+  // Read the basemap itself. Labels move independently to avoid collisions on zoom.
+  const box=el.querySelector('svg image').getBoundingClientRect();
   return Math.hypot(box.width,box.height);
 }
 
@@ -105,9 +101,9 @@ async function checkMap(map,expected,route) {
     }
     return value;
   }
-  const zoom=await press('.ks-plus',v=>v>initial*1.02);
+  const zoom=await press('.ks-plus',v=>v>initial*1.55);
   const reset=await press('.ks-home',v=>Math.abs(v-initial)<1.5);
-  assert(initial>0 && zoom>initial*1.02 && Math.abs(reset-initial)<1.5,'Zoom/reset '+[initial,zoom,reset].join('/'));
+  assert(initial>0 && zoom>initial*1.55 && zoom<initial*1.65 && Math.abs(reset-initial)<1.5,'Zoom/reset '+[initial,zoom,reset].join('/'));
   return data.hashes.length;
 }
 
@@ -135,6 +131,7 @@ async function check(context,{width,lang,city,i}) {
         })]);
       });
       await page.locator('.ks-modes button').last().click();
+      await page.locator('.ks-panel.ks-festival').waitFor({timeout:4000});
       await page.evaluate(async () => {
         const im=new Image();im.src='/assets/images/events/karneval-2027/festival.webp';await im.decode();
         await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
@@ -228,7 +225,7 @@ async function check(context,{width,lang,city,i}) {
         const signature=await geometry();
         await maps.first().locator('.ks-plus').click();await settle();
         const zoom=await geometry();assert(zoom!==signature,'Zoom trigger');
-        await modes.last().focus();await page.keyboard.press('Enter');await settle();
+        await modes.last().focus();await page.keyboard.press('Enter');await page.locator('.ks-panel.ks-festival').waitFor({timeout:4000});await settle();
         assert(await geometry()===zoom,'Changed map when switching style');
         assert(await modes.last().getAttribute('aria-pressed')==='true' && await note.isVisible(),'Illustration credit or selection');
         assert((await modes.last().innerText()).includes(lang==='ja'?'イラスト':'Illustrated'),'Map button translation');

@@ -51,15 +51,15 @@ html[data-theme="dark"] :is(.ks-panel,.ks-places,.ks-filter) {
 .ks-panel .ks-key a {display:flex;align-items:center;gap:6px;font-size:.87rem;font-weight:700;line-height:1.2;color:var(--ks-ink)!important;text-decoration:none;overflow-wrap:anywhere}
 .ks-panel .ks-key a:is(:hover,:focus-visible) {text-decoration:underline}
 .ks-panel .ks-key a span {display:grid;place-items:center;flex:none;border-radius:50%;width:24px;height:24px;background:#122f54;border:1px solid #829aba;color:white!important;font:700 14px/1 Arial}
-.ks-panel small {display:block;color:var(--ks-muted)!important;font-size:.8rem;line-height:1.55;margin:.4rem 0;overflow-wrap:anywhere}
+.ks-panel small:not([hidden]) {display:block;color:var(--ks-muted)!important;font-size:.8rem;line-height:1.55;margin:.4rem 0;overflow-wrap:anywhere}
 .ks-panel small span {color:inherit!important}
 .ks-panel small a,.ks-panel .ks-source {color:var(--ks-link)!important;text-decoration:underline;text-underline-offset:3px}
 .ks-panel .ks-source {font-size:.87rem;font-weight:700}
 @media(min-width:730px) {
-  .ks-portrait .ks-layout {display:grid;grid-template-columns:minmax(0,1fr) min(31%,255px);align-items:center}
-  .ks-portrait .ks-notes {gap:18px}
-  .ks-portrait .ks-key {flex-direction:column;gap:12px}
-  .ks-portrait .ks-key a {font-size:.93rem}
+.ks-portrait .ks-layout {display:grid;grid-template-columns:minmax(0,1fr) min(31%,255px);align-items:center}
+.ks-portrait .ks-notes {gap:18px}
+.ks-portrait .ks-key {flex-direction:column;gap:12px}
+.ks-portrait .ks-key a {font-size:.93rem}
 }
 @media(max-width:520px) {
   .ks-title {padding:10px 12px}
@@ -97,14 +97,13 @@ html[data-theme="dark"] :is(.ks-panel,.ks-places,.ks-filter) {
 }
 .ks-cities .ks-point[hidden] {display:none!important}
 .ks-filter {display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:1rem}
-.ks-filter button {min-height:40px;padding:6px 12px;border:1px solid #aeb8c9;border-radius:22px;background:var(--ks-paper);color:var(--ks-ink)!important;font:inherit;font-weight:bold;font-size:.94rem;cursor:pointer}
-.ks-filter button:is(:hover,:focus-visible) {outline:2px solid #d78342;outline-offset:1px}
-.ks-filter button[aria-pressed="true"] {background:#a7113a!important;color:#fff!important;border-color:#a7113a}
+:is(.ks-filter,.ks-modes) button {min-height:40px;padding:6px 12px;border:1px solid #aeb8c9;border-radius:22px;background:var(--ks-paper);color:var(--ks-ink)!important;font:inherit;font-weight:bold;font-size:.94rem;cursor:pointer}
+:is(.ks-filter,.ks-modes) button:is(:hover,:focus-visible) {outline:2px solid #d78342;outline-offset:1px}
+:is(.ks-filter,.ks-modes) button[aria-pressed="true"] {background:#a7113a!important;color:#fff!important;border-color:#a7113a}
 .ks-filter [role="status"] {font-size:.87rem;font-weight:bold;margin-inline-start:5px}
 
 .ks-filter [role="status"] {color:var(--ks-ink)!important}
 
-/* Two independently zoomable photos for each location. Keep labels off the photos. */
 .ks-places .ks-point .ks-duo {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}
 .ks-places .ks-point a.ks-snap {
   display:block;margin:0;padding:0;position:relative;cursor:zoom-in;
@@ -115,80 +114,18 @@ html[data-theme="dark"] :is(.ks-panel,.ks-places,.ks-filter) {
   background:#081d41ce url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15l6 6M6 10h8M10 6v8'/%3E%3C/svg%3E") center/17px no-repeat;
 }
 .ks-places .ks-point a.ks-snap:is(:focus-visible,:hover) {outline:3px solid #ffce63;outline-offset:-3px;z-index:1}
-.ks-places .ks-point .ks-duo img.ks-preview {display:block;width:100%;height:auto;max-height:none;aspect-ratio:1.12;object-fit:cover;border-radius:0;margin:0}
+.ks-point .ks-duo img.ks-preview {display:block;width:100%;height:auto;max-height:none;aspect-ratio:1.12;object-fit:cover;border-radius:0;margin:0}
 .ks-places .ks-point .ks-snap span {display:block;padding:7px 4px;color:#fff!important;font-size:.81rem;font-weight:700;line-height:1.5;text-align:center;overflow-wrap:anywhere}
 .ks-places .ks-point .ks-pair figcaption details div {border-top:1px solid #536587;padding:.6em 0;line-height:1.65}
 .ks-places .ks-point .ks-pair figcaption strong {display:block;color:white!important}
 .ks-places .ks-point .ks-pair .article-photo-credit {display:block;margin:2px 0 0;font-size:inherit}
 .ks-places .ks-point .ks-pair .article-photo-credit a {text-decoration:underline}
-.ks-places .ks-point .ks-pair .article-photo-credit span {cursor:auto}
-.ks-places .ks-point .ks-duo img.ks-top {object-position:center top}
-.ks-places .ks-point .ks-duo img.ks-panorama {object-position:18% center}
+.ks-point .ks-duo img.ks-top {object-position:center top}
+.ks-point .ks-duo img.ks-panorama {object-position:18% center}
 .ks-places .ks-point .ks-duo figure {min-width:0;width:100%}
 .ks-places .ks-point .ks-duo figcaption {padding:5px 10px}
 .ks-places .ks-point .ks-duo :is(summary,details) {overflow-wrap:anywhere;white-space:normal}
-
-/* Keep the street map in one coordinate system in both views. */
-.ks-panel .ks-modes {
-  display:inline-flex;max-width:100%;margin:0 0 12px;padding:3px;gap:3px;
-  background:var(--ks-paper);border:1px solid var(--ks-edge);border-radius:13px;
-}
-.ks-panel .ks-modes button {
-  line-height:1.35;font-family:inherit;font-weight:700;font-size:.93rem;
-  border-radius:9px;padding:8px 15px;min-height:42px;border:0;cursor:pointer;margin:0;
-  color:var(--ks-ink)!important;background:transparent!important;
-}
-.ks-panel .ks-modes button[aria-pressed="true"] {color:#fff!important;background:#a6113c!important;box-shadow:0 2px 6px #0e224638}
-.ks-panel .ks-modes button:focus-visible {outline:3px solid var(--ks-link);outline-offset:3px}
-.ks-panel .ks-modes button:hover {text-decoration:underline;text-underline-offset:4px}
-.ks-panel .ks-illustration-credit[hidden] {display:none}
 .ks-stage {min-width:0;align-self:start}
-.ks-festival .ks-chart {
-  --ks-scene:url("/assets/images/events/karneval-2027/festival.webp");
-  border-color:#c0944b;
-  background:#132c57;
-}
-.ks-festival .ks-title {
-  padding:4.7% 7% 2.8%;justify-content:center;text-align:center;
-  background:linear-gradient(to bottom,transparent 5%,#1228530a 40%,#132c57),var(--ks-scene) center top / 100% auto no-repeat;
-  border:none;gap:9px 14px;
-}
-.ks-festival .ks-title span {
-  position:relative;display:inline-block;background:#102441;border:2px solid #ffdc92;
-  border-radius:6px;padding:.18em .65em;box-shadow:0 3px 6px #07122e80;
-  font-size:clamp(1.05rem,2vw,1.55rem);color:#fff0c1!important;
-}
-.ks-festival .ks-title span::before {
-  content:"";position:absolute;inset:17% -20px -10%;background:linear-gradient(90deg,#ac1238 0 17px,transparent 17px calc(100% - 17px),#ac1238 calc(100% - 17px));
-  clip-path:polygon(0 0,100% 0,98% 50%,100% 100%,0 100%,2% 50%);
-  z-index:0;pointer-events:none;
-}
-.ks-festival .ks-title span::after {content:" · KARNEVAL 2027";font-size:.85em}
-.ks-festival .ks-title strong {flex-basis:100%;text-shadow:0 1px 3px #07122e}
-.ks-festival .ks-layout {display:block}
-.ks-festival .ks-stage {
-  padding:0 8% 26%;position:relative;isolation:isolate;
-}
-.ks-festival .ks-stage::before {
-  content:"";position:absolute;inset:auto 0 0;width:100%;aspect-ratio:3/2;z-index:-1;pointer-events:none;
-  background:linear-gradient(#132c57,transparent 30%),var(--ks-scene) center bottom / 100% auto no-repeat;
-}
-.ks-festival .ks-portrait .ks-stage {padding-inline:13%}
-.ks-festival .ks-map {
-  border-radius:12px;box-shadow:0 0 0 2px #ffdf91,0 0 0 5px #8f183b,0 0 0 6px #ffdc88,0 8px 24px #06183280;
-  background:#fff3d4;
-}
-.ks-festival .ks-map svg image {filter:sepia(.14) saturate(1.32) contrast(1.04)}
-.ks-festival .ks-map svg a g rect {fill:#fff6da;stroke:#b07125;stroke-width:2}
-.ks-festival .ks-map svg a g circle {fill:#ad1039;stroke:#ffd581;stroke-width:1.6}
-.ks-festival .ks-map svg a:is(:hover,:focus-visible) g rect {stroke:#97032a;stroke-width:3;fill:#ffdc81}
-.ks-festival .ks-map svg a > g text + text {font-family:Georgia,serif}
-.ks-festival .ks-map .ks-line:not(.ks-branch) {stroke:#bf0c3c}
-.ks-festival .ks-notes {background:var(--ks-paper);border-top:3px solid #edc77d;padding:15px 18px;gap:10px}
-.ks-festival .ks-notes .ks-key {flex-direction:row;gap:8px 15px}
-.ks-festival .ks-notes .ks-key a span {background:#a6113c;border-color:#ffc876}
-@media(max-width:729px) {
-  .ks-festival .ks-stage,.ks-festival .ks-portrait .ks-stage {padding:0 4% 27%}
-  .ks-festival .ks-title {padding:8% 3% 5%}
-  .ks-panel .ks-modes button {font-size:.87rem;padding:8px 11px}
-}
+.ks-modes {display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.ks-modes button {border-radius:9px}
+.ks-illustration-credit[hidden] {display:none!important}

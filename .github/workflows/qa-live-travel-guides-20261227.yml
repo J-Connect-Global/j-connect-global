@@ -1,0 +1,197 @@
+name: Live editorial pending article checks
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-travel-guides-20261227.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-editorial:
+    if: github.head_ref == 'qa/live-travel-guides-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cbc4619c237efe2969d2d7258d7a33862dc96fe2
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Prepare the browser runner
+        run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            printf '%s\n' 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify published article pages at three viewport widths
+        env:
+          JC_REPO_READ_TOKEN: ${{ github.token }}
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { chromium } from '@playwright/test';
+
+          const baseline = 'cbc4619c237efe2969d2d7258d7a33862dc96fe2';
+          const origin = 'https://j-connect-global.com';
+          const targets = [["living/amsterdam-weekend-trip/",["/assets/images/living/amsterdam-canal-bicycles-night-2024.webp","/assets/images/living/amsterdam-prinsengracht-winter-2022.webp"]],["living/brussels-weekend-trip/",["/assets/images/living/brussels-marolles-2020.webp"]],["living/cologne-city-guide/",["/assets/images/living/cologne-fischmarkt-aerial-2021.webp"]],["living/cologne-family-trip/",["/assets/images/living/cologne-elephant-house-interior-2024.webp"]],["living/duesseldorf-family-trip/",["/assets/images/living/duesseldorf-nordpark-japanese-garden-2012.webp"]],["living/london-weekend-trip/",["/assets/images/living/london-westminster-station-2020.webp"]],["living/munich-weekend-trip/",["/assets/images/living/munich-isar-reichenbach-2024.webp"]],["living/paris-weekend-trip/",["/assets/images/living/paris-pont-neuf-evening-2019.webp"]],["living/strasbourg-weekend-trip/",["/assets/images/living/strasbourg-homme-de-fer-tram-stop-2022.webp","/assets/img/living/strasbourg-vauban.webp"]]];
+          const targetFiles = new Set(targets.flatMap(([slug]) => ['ja','en'].map(lang => 'germany/'+lang+'/'+slug+'index.html')));
+          const accepted = new Set([baseline]);
+          const rejected = new Set();
+          async function manifest() {
+            const response = await fetch(origin+'/deployment-manifest.json?qa='+Date.now(), {cache:'no-store',signal:AbortSignal.timeout(20000)});
+            assert.equal(response.status,200);
+            return (await response.json()).commit_sha;
+          }
+          async function acceptDeployment(sha) {
+            if (accepted.has(sha)) return true;
+            if (!/^[0-9a-f]{40}$/.test(sha||'') || rejected.has(sha)) return false;
+            const response = await fetch('https://api.github.com/repos/J-Connect-Global/j-connect-global/compare/'+baseline+'...'+sha,
+              {headers:{authorization:'Bearer '+process.env.JC_REPO_READ_TOKEN},signal:AbortSignal.timeout(20000)});
+            if (!response.ok) return false;
+            const relation = await response.json();
+            if (relation.behind_by !== 0 || !Array.isArray(relation.files) || relation.files.length >= 300 ||
+                relation.files.some(f=>targetFiles.has(f.filename)||targetFiles.has(f.previous_filename))) {
+              rejected.add(sha); return false;
+            }
+            accepted.add(sha);
+            console.log(JSON.stringify({verifiedDescendant:sha,contains:baseline}));
+            return true;
+          }
+          let before;
+          for(let attempt=0;attempt<130;attempt++){
+            try { before=await manifest(); } catch { before=null; }
+            if(await acceptDeployment(before))break;
+            await new Promise(resolve=>setTimeout(resolve,8000));
+          }
+          assert(accepted.has(before),'Published deployment is not the expected tree: '+before);
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
+          const outcomes = [];
+          try {
+            await Promise.all(['ja','en'].flatMap(lang=>[390,768,1440].map(async width=>{
+              const context = await browser.newContext({viewport:{width,height:900}});
+              try {
+                for (const [slug,photoPaths] of targets) {
+                  const path = '/germany/'+lang+'/'+slug;
+                  const item = {lang,width,slug};
+                  const page = await context.newPage();
+                  const errors=[];
+                  page.on('pageerror',e=>errors.push(e.message));
+                  try {
+                    const local = await readFile('.'+path+'index.html','utf8');
+                    const response = await page.goto(origin+path,{waitUntil:'domcontentloaded',timeout:45000});
+                    assert.equal(response?.status(),200);
+                    assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                    assert.equal(await page.locator('head link[rel="canonical"]').getAttribute('href'),origin+path);
+                    const body = page.locator('.article-body');
+                    await body.waitFor({state:'visible',timeout:15000});
+                    const visible = await page.evaluate(local=>{
+                      const expected = new DOMParser().parseFromString(local,'text/html');
+                      const text = node=>node?.textContent?.replace(/\s+/g,' ').trim();
+                      const body = document.querySelector('.article-body');
+                      const original = expected.querySelector('.article-body');
+                      if (!body||!original) return null;
+                      const actualText=text(body);
+                      const paragraphs=[...original.querySelectorAll('p')].map(text).filter(s=>s.length>=35);
+                      const headings=[...original.querySelectorAll('h2')].map(text);
+                      const actualHeadings=[...body.querySelectorAll('h2')].map(text);
+                      return {titleEqual:text(document.querySelector('h1'))===text(expected.querySelector('h1')),
+                        descriptionEqual:document.querySelector('meta[name="description"]')?.content===expected.querySelector('meta[name="description"]')?.content,
+                        paragraphs:paragraphs.length,matched:paragraphs.filter(s=>actualText.includes(s)).length,
+                        headings:headings.length,matchedHeadings:headings.filter(s=>actualHeadings.includes(s)).length};
+                    },local);
+                    assert(visible?.titleEqual && visible.descriptionEqual && visible.paragraphs>0 &&
+                      visible.matched===visible.paragraphs && visible.headings>0 && visible.matchedHeadings===visible.headings,JSON.stringify(visible));
+                    item.paragraphs=visible.matched;
+                    item.headings=visible.matchedHeadings;
+                    const [section,leaf]=slug.split('/');
+                    const registry=JSON.parse(await readFile('./content/registry/'+section+'.json','utf8'));
+                    const record=registry.find(row=>row.slug===leaf);
+                    assert(record?.published && record.search_visible);
+                    const links=await page.locator('head link[rel="alternate"][hreflang]').evaluateAll(nodes=>nodes.map(node=>[node.getAttribute('hreflang'),node.getAttribute('href')]));
+                    const ja=origin+'/germany/ja/'+slug, en=origin+'/germany/en/'+slug;
+                    const expectedLinks=[['ja',ja],['x-default',ja]];
+                    const indexing=record.sitemap_visible!==false;
+                    if(indexing)expectedLinks.push(['en',en]);
+                    assert.deepEqual(links.sort(),expectedLinks.sort());
+                    const robots=await page.locator('head meta[name="robots"]').getAttribute('content');
+                    assert.deepEqual(robots.split(',').map(x=>x.trim()).sort(),indexing?['follow','index']:['follow','noindex']);
+                    item.indexing=indexing?'indexed':'intentionally excluded';
+                    for(const src of photoPaths){
+                      const picture=body.locator('img[src="'+src+'"]').first();
+                      assert(await picture.count(),'Expected verified photo '+src);
+                      const check=await picture.evaluate(async img=>{
+                        img.loading='eager';
+                        await Promise.race([img.decode(),new Promise((_,reject)=>setTimeout(()=>reject(new Error('image decode timeout')),15000))]);
+                        return Boolean(img.alt.trim()&&img.naturalWidth);
+                      });
+                      assert(check,'Failed to decode '+src);
+                    }
+                    item.changedImages=photoPaths.length;
+                    const imgs=page.locator('.article-hero-image, .article-body img').filter({visible:true});
+                    const imageResult=await imgs.evaluateAll(async all=>{
+                      const sample=all.filter((img,i)=>i<2||i===all.length-1);
+                      return Promise.all(sample.map(async img=>{
+                        img.loading='eager';
+                        await Promise.race([img.decode(),new Promise((_,reject)=>setTimeout(()=>reject(new Error('image decode timeout')),15000))]);
+                        return {width:img.naturalWidth,alt:img.alt.trim()};
+                      }));
+                    });
+                    assert(imageResult.length && imageResult.every(x=>x.width>0 && x.alt),'Representative image or alt failed');
+                    item.images=imageResult.length;
+                    const summary=page.locator('.article-mobile-toc summary');
+                    if(await summary.isVisible())await summary.click();
+                    const link=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                    await link.waitFor({state:'visible',timeout:8000});
+                    const hash=await link.getAttribute('href');
+                    await link.click({timeout:8000});
+                    assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(hash));
+                    item.toc=true;
+                    const gallery=body.locator('.guide-gallery.is-gallery-ready').filter({visible:true}).first();
+                    const open=gallery.locator('a.article-inline-image-zoom').filter({visible:true}).first();
+                    if(await open.count()){
+                      const picked=new URL(await open.getAttribute('href'),origin).pathname;
+                      await open.click({timeout:8000});
+                      const dialog=page.locator('#jc-article-image-dialog[open]');
+                      const photo=dialog.locator('img');
+                      const current=async()=>new URL(await photo.evaluate(async img=>{await img.decode();return img.src;})).pathname;
+                      assert.equal(await current(),picked);
+                      const next=dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+                      if(await next.isVisible()){
+                        await next.click();
+                        assert.notEqual(await current(),picked);
+                        await page.keyboard.press('ArrowLeft');
+                        assert.equal(await current(),picked);
+                        item.galleryNext=true;
+                      }
+                      await page.keyboard.press('Escape');
+                      await dialog.waitFor({state:'hidden',timeout:8000});
+                      item.gallery=true;
+                    }
+                    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Horizontal overflow');
+                    assert.deepEqual(errors,[]);
+                    item.ok=true;
+                  } catch(error) {
+                    item.ok=false;
+                    item.error=String(error).slice(0,700);
+                  } finally {
+                    outcomes.push(item);
+                    console.log(JSON.stringify(item));
+                    await page.close();
+                  }
+                }
+              } finally {await context.close();}
+            })));
+          } finally {await browser.close();}
+          assert.equal(await manifest(),before,'Production deployment changed during testing');
+          assert.equal(outcomes.length,targets.length*6);
+          console.log(JSON.stringify({deployment:before,cases:outcomes.length,passed:outcomes.filter(x=>x.ok).length,failed:outcomes.filter(x=>!x.ok).map(x=>[x.id,x.lang,x.width,x.error])}));
+          assert(outcomes.every(x=>x.ok),'One or more cases require investigation');
+          JS

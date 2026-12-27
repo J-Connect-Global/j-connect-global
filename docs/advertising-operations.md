@@ -11,6 +11,7 @@
 2. `npm ci`、`npm run build`、`npm run validate`、必要なブラウザテスト。
 3. `npm run ads:preview` で `_preview` に同じソースのプレビューを生成。通常の本番ビルドと区別し、広告承認の有無にかかわらず候補を表示できる。例：PowerShellで `npx --yes http-server _preview -a 127.0.0.1 -p 4174`（既存のローカルHTTPサーバーも可）。ブラウザで日英の一覧と記事を確認。実データ・アクセスキー・計測を持たず、noindex、外部通信・フォーム送信を制限。外部リンクは実サイトに遷移し得るので、テストはプレビュー内で実施。
 4. オンラインプレビューは専用のCloudflare Pages Freeプロジェクト（`jconnect-preview-...`）を使用し、Cloudflare Accessの許可対象は運営者本人に限定。公開リポジトリには非公開素材・契約情報を置かない。GitHub Actionsの変数 `AD_PREVIEW_PROJECT`、`AD_PREVIEW_CLOUDFLARE_ACCOUNT_ID`、`AD_PREVIEW_ACCESS_VERIFIED=true`、`AD_PREVIEW_ENABLED=true` と専用シークレット `AD_PREVIEW_CLOUDFLARE_TOKEN` を使用。プレビュー生成物はGitHub Actions Artifactに保存しない。既存プロジェクトや本番DNSを変更しない。
+   - [動画の配信条件](https://developers.cloudflare.com/fundamentals/reference/policies-compliances/delivering-videos-with-cloudflare/)を踏まえ、オンライン広告プレビューだけは動画を同じ言語の静止画に差し替える。ローカルプレビューと本番の動画は従来どおり。配備前にアップロード対象のフォルダを外部通信なしで検証し、管理ファイルの除外、検索・計測制限、日英の募集導線・案内・静止画を1440/768/360pxで確認する。認証後の実サイト表示の確認は別に必要。
    - 配備前に本番ブランチと異なること、直近の正常なプレビューの固有URLと別名の両方で未認証アクセスがログインに転送されることを確認する。配備後は対象ブランチとコミットが一致する配備で再確認する。対象は日英の子育て一覧、試験記事、案内、広告JSONの計7経路。リンク先には追従しない。
    - 配備前の失敗時はアップロードしない。配備後の失敗時は自動削除されないため、URLの共有を止め、Access設定と配備先を確認する。公開リポジトリのファイルはAccessの対象外。[プレビュー用のAccess設定](https://developers.cloudflare.com/pages/configuration/preview-deployments/)はプロジェクトの本番ドメイン全体を保護しない。
    - 新規プロジェクトなど確認できる既存の配備がない場合は、公開可能な確認用素材だけでプレビューを用意してから保護を確認する。認証後の閲覧者範囲、本人による表示確認、実広告の署名承認はそれぞれ別に行う。

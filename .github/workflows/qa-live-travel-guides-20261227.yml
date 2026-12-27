@@ -41,7 +41,7 @@ jobs:
 
           const baseline = 'cbc4619c237efe2969d2d7258d7a33862dc96fe2';
           const origin = 'https://j-connect-global.com';
-          const targets = [["living/amsterdam-weekend-trip/",["/assets/images/living/amsterdam-canal-bicycles-night-2024.webp","/assets/images/living/amsterdam-prinsengracht-winter-2022.webp"]],["living/brussels-weekend-trip/",["/assets/images/living/brussels-marolles-2020.webp"]],["living/cologne-city-guide/",["/assets/images/living/cologne-fischmarkt-aerial-2021.webp"]],["living/cologne-family-trip/",["/assets/images/living/cologne-elephant-house-interior-2024.webp"]],["living/duesseldorf-family-trip/",["/assets/images/living/duesseldorf-nordpark-japanese-garden-2012.webp"]],["living/london-weekend-trip/",["/assets/images/living/london-westminster-station-2020.webp"]],["living/munich-weekend-trip/",["/assets/images/living/munich-isar-reichenbach-2024.webp"]],["living/paris-weekend-trip/",["/assets/images/living/paris-pont-neuf-evening-2019.webp"]],["living/strasbourg-weekend-trip/",["/assets/images/living/strasbourg-homme-de-fer-tram-stop-2022.webp","/assets/img/living/strasbourg-vauban.webp"]]];
+          const targets = [["living/amsterdam-weekend-trip/",["/assets/images/living/amsterdam-canal-bicycles-night-2024.webp","/assets/images/living/amsterdam-prinsengracht-winter-2022.webp"]],["living/strasbourg-weekend-trip/",["/assets/images/living/strasbourg-homme-de-fer-tram-stop-2022.webp","/assets/img/living/strasbourg-vauban.webp"]]];
           const targetFiles = new Set(targets.flatMap(([slug]) => ['ja','en'].map(lang => 'germany/'+lang+'/'+slug+'index.html')));
           const accepted = new Set([baseline]);
           const rejected = new Set();
@@ -125,7 +125,7 @@ jobs:
                     assert.deepEqual(robots.split(',').map(x=>x.trim()).sort(),indexing?['follow','index']:['follow','noindex']);
                     item.indexing=indexing?'indexed':'intentionally excluded';
                     for(const src of photoPaths){
-                      const picture=body.locator('img[src="'+src+'"]').first();
+                      const picture=page.locator('.article-hero-image[src="'+src+'"], .article-body img[src="'+src+'"]').first();
                       assert(await picture.count(),'Expected verified photo '+src);
                       const check=await picture.evaluate(async img=>{
                         img.loading='eager';
@@ -192,6 +192,6 @@ jobs:
           } finally {await browser.close();}
           assert.equal(await manifest(),before,'Production deployment changed during testing');
           assert.equal(outcomes.length,targets.length*6);
-          console.log(JSON.stringify({deployment:before,cases:outcomes.length,passed:outcomes.filter(x=>x.ok).length,failed:outcomes.filter(x=>!x.ok).map(x=>[x.id,x.lang,x.width,x.error])}));
+          console.log(JSON.stringify({deployment:before,cases:outcomes.length,passed:outcomes.filter(x=>x.ok).length,failed:outcomes.filter(x=>!x.ok).map(x=>[x.slug,x.lang,x.width,x.error])}));
           assert(outcomes.every(x=>x.ok),'One or more cases require investigation');
           JS

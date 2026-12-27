@@ -1,0 +1,79 @@
+name: Verify the two Stuttgart market photographs and their attributions
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-rebuild-stuttgart-marktplatz-photos-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/rebuild-stuttgart-marktplatz-photos-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Check both languages and both new picture credits
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json
+          for lang in ["ja", "en"]:
+              html = Path(f"germany/{lang}/events/stuttgart-christmas-market-2026-guide/index.html").read_text()
+              assert "Schlossplatz" in html
+              asset = Path(f"assets/data/stuttgart-christmas-market-2026-guide-venue-galleries-{lang}.json")
+              market = json.loads(asset.read_text())[0]
+              assert market.count("<figure") == 6, (lang, market.count("<figure"))
+              for token in ["stuttgart-marktplatz-rathaus-overlook-2024","https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Stuttgart_vom_Rathaus_aus_gesehen.jpg","https://creativecommons.org/licenses/by-sa/4.0/","stuttgart-marktplatz-clocktower-stalls-2014","https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_vor_dem_Rathaus.jpg","https://creativecommons.org/licenses/by-sa/3.0/"]:
+                  assert token in market, (lang, token)
+              print(lang, "six gallery photos plus the lead; credit verified for both additions")
+          PY
+      - name: Record regenerated public files
+        run: |
+          python3 - <<'PY'
+          import base64
+          import difflib
+          import json
+          import subprocess
+          from pathlib import Path
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          import re
+          allowed = {"sitemap.xml", "assets/data/search-index-en.json", "assets/data/search-index.json", "content/registry/events.json", "assets/data/stuttgart-christmas-market-2026-guide-venue-galleries-ja.json", "assets/data/stuttgart-christmas-market-2026-guide-venue-galleries-en.json"}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
+          assert {"assets/data/stuttgart-christmas-market-2026-guide-venue-galleries-ja.json", "assets/data/stuttgart-christmas-market-2026-guide-venue-galleries-en.json"} <= set(changed), changed
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('AMS_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('AMS_CHUNK', encoded[index:index + 3000])
+              print('AMS_END', path)
+          PY
+      - run: npm run validate

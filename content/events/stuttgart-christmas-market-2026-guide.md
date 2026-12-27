@@ -133,6 +133,8 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 ![シュトゥットガルトのマルクト広場で青く光る屋台の屋根飾り（2023年撮影）](/assets/images/events/stuttgart-market-gallery-10.webp "シュトゥットガルトのマルクト広場で青く光る屋台の屋根飾り（2023年撮影）")
 ![シュトゥットガルトのマルクト広場。市庁舎の足元に並ぶ屋台と灯り（2013年撮影）](/assets/images/events/stuttgart-venue-1-marktplatz-lit-stalls-20261223.webp "シュトゥットガルトのマルクト広場。市庁舎の足元に並ぶ屋台と灯り（2013年撮影）")
 ![マルクト広場の屋台越しに見上げた市庁舎の時計塔（2013年撮影）](/assets/images/events/stuttgart-venue-1-marktplatz-town-hall-tower-20261223.webp "マルクト広場の屋台越しに見上げた市庁舎の時計塔（2013年撮影）")
+![市庁舎から見渡したマルクト広場。飾りを載せた屋台の屋根が広場を埋める（2024年撮影）](/assets/images/events/stuttgart-marktplatz-rathaus-overlook-2024.webp "市庁舎から見渡したマルクト広場。飾りを載せた屋台の屋根が広場を埋める（2024年撮影）")
+![屋台が並ぶマルクト広場への通りから見た市庁舎の時計塔。正面の窓がアドベントカレンダーに（2014年撮影）](/assets/images/events/stuttgart-marktplatz-clocktower-stalls-2014.webp "屋台が並ぶマルクト広場への通りから見た市庁舎の時計塔。正面の窓がアドベントカレンダーに（2014年撮影）")
 :::
 
 **初めて・屋根飾り・食事・お土産｜滞在目安：60〜90分**

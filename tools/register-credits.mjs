@@ -12,4 +12,4 @@ if(add.length){
  writeFileSync(path,next);
 }
 const src='scripts/build-content.mjs';
-writeFileSync(src,readFileSync(src,'utf8').replace('carnival-guides.css?v=20261226-route','carnival-guides.css?v=20261227-photos'));
+writeFileSync(src,readFileSync(src,'utf8').replace('carnival-guides.css?v=20261226-route','carnival-guides.css?v=20261227-festival').replace('carnival-guides.css?v=20261227-photos','carnival-guides.css?v=20261227-festival').replace('carnival-guides.js?v=20261226-route','carnival-guides.js?v=20261227-festival'));

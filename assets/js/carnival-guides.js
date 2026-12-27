@@ -3,6 +3,33 @@
   const panel = document.querySelector('.ks-panel');
   if (!panel) return;
   const en = document.documentElement.lang === 'en';
+  // Switch the decoration around the same maps. Keep the viewport, pins and paths.
+  const modes = document.createElement('div');
+  modes.className = 'ks-modes';
+  modes.setAttribute('role','group');
+  modes.setAttribute('aria-label', en ? 'Map style' : '地図の表示切り替え');
+  const note = document.createElement('small');
+  note.className = 'ks-illustration-credit';
+  note.textContent = en
+    ? 'The frame is an AI illustration. Both views use the same map and locations.'
+    : '周囲の飾りはAIで作成したイラストです。地図と地点の位置は通常表示と同じです。';
+  note.hidden = true;
+  const regional = panel.querySelector('[data-sheet="nrw"]');
+  const standard = regional ? (en ? 'City map' : '7都市の地図') : (en ? 'Route map' : 'ルート地図');
+  [standard, en ? 'Illustrated map' : 'イラスト地図'].forEach((label,i)=>{
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = label;
+    button.setAttribute('aria-pressed',String(i===0));
+    button.addEventListener('click',()=>{
+      panel.classList.toggle('ks-festival',i===1);
+      note.hidden = i===0;
+      for(const b of modes.children) b.setAttribute('aria-pressed',String(b===button));
+    });
+    modes.append(button);
+  });
+  panel.prepend(modes);
+  panel.append(note);
   const ns = 'http://www.w3.org/2000/svg';
   function draw(parent, tag, attrs, value) {
     const node = document.createElementNS(ns,tag);

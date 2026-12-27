@@ -127,3 +127,60 @@ html[data-theme="dark"] :is(.ks-panel,.ks-places,.ks-filter) {
 .ks-places .ks-point .ks-duo figure {min-width:0;width:100%}
 .ks-places .ks-point .ks-duo figcaption {padding:5px 10px}
 .ks-places .ks-point .ks-duo :is(summary,details) {overflow-wrap:anywhere;white-space:normal}
+
+/* Keep the street map in one coordinate system in both views. */
+.ks-panel .ks-modes {
+  display:inline-flex;max-width:100%;margin:0 0 12px;padding:3px;gap:3px;
+  background:var(--ks-paper);border:1px solid var(--ks-edge);border-radius:13px;
+}
+.ks-panel .ks-modes button {
+  line-height:1.35;font-family:inherit;font-weight:700;font-size:.93rem;
+  border-radius:9px;padding:8px 15px;min-height:42px;border:0;cursor:pointer;margin:0;
+  color:var(--ks-ink)!important;background:transparent!important;
+}
+.ks-panel .ks-modes button[aria-pressed="true"] {color:#fff!important;background:#a6113c!important;box-shadow:0 2px 6px #0e224638}
+.ks-panel .ks-modes button:focus-visible {outline:3px solid var(--ks-link);outline-offset:3px}
+.ks-panel .ks-modes button:hover {text-decoration:underline;text-underline-offset:4px}
+.ks-panel .ks-illustration-credit[hidden] {display:none}
+.ks-stage {min-width:0;align-self:start}
+.ks-festival .ks-chart {
+  --ks-scene:url("/assets/images/events/karneval-2027/festival.webp");
+  border-color:#c0944b;
+  background:#132c57 var(--ks-scene) center bottom / 100% auto no-repeat;
+}
+.ks-festival .ks-title {
+  padding:4.7% 7% 2.8%;justify-content:center;text-align:center;
+  background:linear-gradient(to bottom,transparent 5%,#1228530a 40%,#132c57),var(--ks-scene) center top / 100% auto no-repeat;
+  border:none;gap:9px 14px;
+}
+.ks-festival .ks-title span {
+  position:relative;display:inline-block;background:#102441;border:2px solid #ffdc92;
+  border-radius:6px;padding:.18em .65em;box-shadow:0 3px 6px #07122e80;
+  font-size:clamp(1.05rem,2vw,1.55rem);color:#fff0c1!important;
+}
+.ks-festival .ks-title span::after {content:" · KARNEVAL 2027";font-size:.85em}
+.ks-festival .ks-title strong {flex-basis:100%;text-shadow:0 1px 3px #07122e}
+.ks-festival .ks-layout {display:block}
+.ks-festival .ks-stage {
+  padding:0 8% 20%;position:relative;
+  background:linear-gradient(#132c57,transparent 22%),var(--ks-scene) center bottom / 100% auto no-repeat;
+}
+.ks-festival .ks-portrait .ks-stage {padding-inline:13%}
+.ks-festival .ks-map {
+  border-radius:12px;box-shadow:0 0 0 2px #ffdf91,0 0 0 5px #8f183b,0 0 0 6px #ffdc88,0 8px 24px #06183280;
+  background:#fff3d4;
+}
+.ks-festival .ks-map svg image {filter:sepia(.14) saturate(1.32) contrast(1.04)}
+.ks-festival .ks-map svg a g rect {fill:#fff6da;stroke:#b07125;stroke-width:2}
+.ks-festival .ks-map svg a g circle {fill:#ad1039;stroke:#ffd581;stroke-width:1.6}
+.ks-festival .ks-map svg a:is(:hover,:focus-visible) g rect {stroke:#97032a;stroke-width:3;fill:#ffdc81}
+.ks-festival .ks-map svg a > g text + text {font-family:Georgia,serif}
+.ks-festival .ks-map .ks-line:not(.ks-branch) {stroke:#bf0c3c}
+.ks-festival .ks-notes {background:var(--ks-paper);border-top:3px solid #edc77d;padding:15px 18px;gap:10px}
+.ks-festival .ks-notes .ks-key {flex-direction:row;gap:8px 15px}
+.ks-festival .ks-notes .ks-key a span {background:#a6113c;border-color:#ffc876}
+@media(max-width:729px) {
+  .ks-festival .ks-stage,.ks-festival .ks-portrait .ks-stage {padding:0 4% 24%}
+  .ks-festival .ks-title {padding:8% 3% 5%}
+  .ks-panel .ks-modes button {font-size:.87rem;padding:8px 11px}
+}

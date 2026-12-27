@@ -74,6 +74,7 @@ function renderSheet(id, record, escape) {
   return `<div class="ks-chart${w<h?' ks-portrait':''}">
     <div class="ks-title"><span>${escape(record.city)}</span><strong>${title}</strong></div>
     <div class="ks-layout">
+      <div class="ks-stage">
       <div class="ks-map" style="aspect-ratio:${w}/${h}" data-sheet="${id}">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" tabindex="0" role="group" aria-label="${title}">
           <image href="/assets/images/events/karneval-2027/maps/${id}.webp" width="${w}" height="${h}"/>
@@ -85,6 +86,7 @@ function renderSheet(id, record, escape) {
           <button type="button" class="ks-minus" aria-label="地図を縮小">−</button>
           <button type="button" class="ks-home" aria-label="全体を表示">全体</button>
         </div>
+      </div>
       </div>
       <div class="ks-notes">
         ${line?'<div class="ks-direction"><i></i><span>パレードの進行方向</span></div>':''}

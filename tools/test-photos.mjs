@@ -11,7 +11,7 @@ const counts = [7,5,5,4,4,4,4,4];
 const shots = !!env.SHOTS;
 const sizes = [[1440,960],[768,1024],[390,844]];
 const jobs = sizes.flatMap(([width,height]) => (shots ? ['ja'] : ['ja','en']).flatMap(lang =>
-  names.flatMap((city,i) => shots && (i===0 || width===768 || (width===390 && ![1,2,3].includes(i))) ? [] : [{width,height,lang,city,i}])));
+  names.flatMap((city,i) => shots && (width===768 || (width===390 && ![0,1,2,4].includes(i))) ? [] : [{width,height,lang,city,i}])));
 const failures = [];
 let passed=0, lightboxes=0, pictures=0;
 const assert = (ok,msg) => { if (!ok) throw Error(msg); };
@@ -37,10 +37,10 @@ function contrast() {
   const mix=(fg,bg,a=fg[3]) => bg.map((v,i)=>fg[i]*a+v*(1-a));
   const lum=c=>c.slice(0,3).reduce((s,v,i)=>s+[.2126,.7152,.0722][i]*(v<=.04045?v/12.92:((v+.055)/1.055)**2.4),.05);
   const minima={}, bad=[];
-  for (const el of document.querySelectorAll('.ks-places .ks-point *')) {
+  for (const el of document.querySelectorAll('.ks-places .ks-point *, .ks-modes button, .ks-illustration-credit')) {
     if (!el.getClientRects().length || ![...el.childNodes].some(n=>n.nodeType===3 && n.data.trim())) continue;
     const cs=getComputedStyle(el);
-    if (cs.visibility==='hidden') continue;
+    if (cs.visibility==='hidden'||el.matches('.ks-illustration-credit')) continue;
     const kind=el.closest('button,.ks-read')?'button':el.closest('a')?'link':el.closest('.ks-meta b,time')?'date':el.closest('p')?'body':'label';
     const layers=[];
     for (let a=el;a;a=a.parentElement) layers.unshift(getComputedStyle(a));
@@ -134,11 +134,16 @@ async function check(context,{width,lang,city,i}) {
           im.loading='eager'; return im.decode();
         })]);
       });
-      await shot(page,cards.first(),city+'-'+width);
-      if (width===1440 && i===1) await shot(page,cards.nth(3),city+'-4');
-      if (width===390 && i===2) {
-        await cards.first().locator('details').evaluateAll(ds=>ds.forEach(d=>d.open=true));
-        await shot(page,cards.first(),city+'-sources');
+      await page.locator('.ks-modes button').last().click();
+      await page.evaluate(async () => {
+        const im=new Image();im.src='/assets/images/events/karneval-2027/festival.webp';await im.decode();
+        await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+      });
+      const fig=page.locator('.ks-chart').first();
+      await shot(page,fig,city+'-'+width);
+      if(width===390) {
+        await shot(page,page.locator('.ks-modes'),'modes-'+city);
+        if(i===2) await shot(page,page.locator('.ks-chart').last(),'kids');
       }
     } else {
       await test('Navigation',async()=>{
@@ -209,6 +214,44 @@ async function check(context,{width,lang,city,i}) {
       });
       for(let j=0;j<mapCount;j++) await test('Map '+(j+1),async()=>{
         metrics.pins.push(await checkMap(maps.nth(j),j===0?counts[i]:i===3?2:0,!!i && !(i===3 && !j)));
+      });
+      await test('Illustrated maps',async()=>{
+        const modes=page.locator('.ks-modes button');
+        assert(await modes.count()===2 && await modes.first().getAttribute('aria-pressed')==='true','Default street map');
+        const panel=page.locator('.ks-panel'),note=panel.locator('.ks-illustration-credit');
+        const geometry=()=>panel.evaluate(el=>JSON.stringify([...el.querySelectorAll('.ks-map svg')].map(svg=>[
+          svg.getAttribute('viewBox'),svg.querySelector('image').getAttribute('href'),
+          ...Array.from(svg.querySelectorAll('.ks-line'),l=>l.getAttribute('d')),
+          ...Array.from(svg.querySelectorAll('a'),a=>[a.dataset.x,a.dataset.y,a.getAttribute('href')])
+        ])));
+        const settle=()=>page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(r)))));
+        const signature=await geometry();
+        await maps.first().locator('.ks-plus').click();await settle();
+        const zoom=await geometry();assert(zoom!==signature,'Zoom trigger');
+        await modes.last().focus();await page.keyboard.press('Enter');await settle();
+        assert(await geometry()===zoom,'Changed map when switching style');
+        assert(await modes.last().getAttribute('aria-pressed')==='true' && await note.isVisible(),'Illustration credit or selection');
+        assert((await modes.last().innerText()).includes(lang==='ja'?'イラスト':'Illustrated'),'Map button translation');
+        await maps.first().locator('.ks-home').click();await settle();
+        assert(await geometry()===signature,'Incorrect illustrated map');
+        const checked=await panel.evaluate(async el=>{
+          const im=new Image();im.src='/assets/images/events/karneval-2027/festival.webp';await im.decode();
+          return im.naturalWidth>700 && [...el.querySelectorAll('.ks-stage')].every(stage=>{
+            const svg=stage.querySelector('svg'),bounds=svg.getBoundingClientRect();
+            const r=[...stage.querySelectorAll('svg a g rect')].map(node=>node.getBoundingClientRect());
+            const photo=getComputedStyle(stage).backgroundImage;
+            return photo.includes('festival.webp') && bounds.width>=255 && r.length===stage.querySelectorAll('svg a').length &&
+              r.every((a,k)=>a.left>=bounds.left-1&&a.top>=bounds.top-1&&a.right<=bounds.right+1&&a.bottom<=bounds.bottom+1&&r.every((b,j)=>j===k||b.left>=a.right||b.right<=a.left||b.top>=a.bottom||b.bottom<=a.top));
+          });
+        });
+        assert(checked,'Illustration or labels do not fit');
+        for(let j=0;j<mapCount;j++)await checkMap(maps.nth(j),j===0?counts[i]:i===3?2:0,!!i && !(i===3 && !j));
+        await theme(page,'dark');
+        const result=await page.evaluate(contrast);
+        assert(result.overflow<=1 && !result.bad.length,'Contrast '+JSON.stringify(result));
+        await modes.first().click();await settle();
+        assert(await geometry()===signature && !await note.isVisible(),'Reset original style');
+        metrics.switched=mapCount;
       });
       await test('Directions and details',async()=>{
         const main = maps.first();

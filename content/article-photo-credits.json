@@ -19376,8 +19376,7 @@
       "files": [
         "/assets/images/events/n050-heat-cost-allocator-2004.jpg"
       ]
-    }
-  ,
+    },
     {
       "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Prague_September_2016-14.jpg",
@@ -19419,8 +19418,7 @@
         "/assets/images/living/prague-mala-strana-tram-2012-768w.webp",
         "/assets/images/living/prague-mala-strana-tram-2012-480w.webp"
       ]
-    }
-  ,
+    },
     {
       "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:POL_Warszawa_Vistula_Boulevards_47.jpg",
@@ -19978,6 +19976,30 @@
         "/assets/images/events/karneval-2027/venues/h2a.webp",
         "/assets/images/events/karneval-2027/venues/h2a-768w.webp",
         "/assets/images/events/karneval-2027/venues/h2a-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Stuttgart_vom_Rathaus_aus_gesehen.jpg",
+      "author": "Laserlicht",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/stuttgart-marktplatz-rathaus-overlook-2024.webp",
+        "/assets/images/events/stuttgart-marktplatz-rathaus-overlook-2024-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_vor_dem_Rathaus.jpg",
+      "author": "Marek Śliwecki",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/stuttgart-marktplatz-clocktower-stalls-2014.webp",
+        "/assets/images/events/stuttgart-marktplatz-clocktower-stalls-2014-480w.webp"
       ]
     }
   ]

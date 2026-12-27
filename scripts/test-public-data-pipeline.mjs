@@ -545,7 +545,7 @@ const tourismEditorialImages = [
   ['hamburg-weekend-trip', 'hamburg-route62-altona-fog-2024', 1280, 966, 0, 'Minderbinder'],
   ['krakow-weekend-trip', 'krakow-kazimierz-courtyard-editorial-v1'],
   ['london-weekend-trip', 'london-contactless-gates-editorial-v1'],
-  ['munich-weekend-trip', 'munich-isar-rest-editorial-v1'],
+  ['munich-weekend-trip', 'munich-isar-reichenbach-2024', 1280, 853, 0, 'Strubbl'],
   ['paris-weekend-trip', 'paris-seine-walking-break-editorial-v1'],
   ['prague-weekend-trip', 'prague-mala-strana-tram-editorial-v1'],
   ['warsaw-weekend-trip', 'warsaw-vistula-promenade-editorial-v1'],

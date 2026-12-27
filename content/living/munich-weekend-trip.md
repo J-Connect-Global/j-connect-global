@@ -8,7 +8,7 @@ summary: "土曜はマリエン広場と市場から王宮へ。日曜は美術�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-27"
 last_verified: "2026-12-15"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/munich-weekend-trip/"
@@ -195,13 +195,17 @@ image_credit: "Helmlechner / Wikimedia Commons / CC0"
 
 中州の形や水位は写真と異なります。[ミュンヘン市の川辺の案内](https://stadt.muenchen.de/infos/isar?lang=de)と現地の掲示を優先し、増水時は岸に下りず、通行規制があれば引き返してください。
 
-![イーザル川沿いで木陰に座る二人と、並木道を自転車で行く人](/assets/images/living/munich-isar-rest-editorial-v1.webp "川辺まで下りずに、木陰でひと休み。AI生成の編集イメージ。実際の現地写真ではありません。")
+![ライヒェンバッハ橋近くのイーザル川で、水路の間に砂州が広がる](/assets/images/living/munich-isar-reichenbach-2024.webp "ライヒェンバッハ橋近くのイーザル川と小イーザル川。砂州の見え方は水位で変わります。2024年6月撮影。")
 
 ## 出発前に｜冬の休館日と帰りの切符
 
 **確認手順**　王宮は12月24・25・31日、1月1日、謝肉祭最終の火曜が休館です。年末に⑤へ予定を変える日は、記録センターの短縮開館日も確認します。
 
-**確認手順**　⑥〜⑧から中央駅までの帰りの便を先に検索。荷物を預けた宿やロッカーに寄る時間も見込みます。MVVは2027年1月1日に運賃改定を予定しています。
+**確認手順**　⑥〜⑧から中央駅までの帰りの便を先に検索。荷物を預けた宿やロッカーに寄る時間も見込みます。
+
+2027年1月1日から、中心部のMゾーンの大人1日券は€10.80、子どもの片道券は€2.10です。子どもの1日券は€3.80のままです。空港を含むM〜5ゾーンのグループ1日券は€33.90。市内だけを回る日と空港へ行く日では必要なゾーンが違うため、券を買う前に往復区間を検索しましょう。
+
+[MVVの2027年運賃改定](https://www.mvv-muenchen.de/mvv-im-ueberblick/die-gesellschaft/presse/pressemeldung/neue-fahrpreise-im-mvv-zum-01012027/)
 
 切符や窓口で迷ったら、[列車と予定に合わせた切符の選び方](/germany/ja/living/germany-train-travel-guide/#切符は-乗る列車-と-自由度-で選ぶ)と[予約や入場口を尋ねるドイツ語](/germany/ja/learn-german/travel-german-phrases/#予約-集合場所-入場口を確認する)をどうぞ。開館・料金情報は2026年12月15日確認。
 

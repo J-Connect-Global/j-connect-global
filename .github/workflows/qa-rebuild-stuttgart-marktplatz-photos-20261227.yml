@@ -76,14 +76,14 @@ jobs:
                   print('AMS_CHUNK', encoded[index:index + 3000])
               print('AMS_END', path)
           PY
-      - run: npm run validate
       - name: Measure the prepared Pages tree with the two photographs
         run: |
-          node scripts/build-pages-artifact.mjs --site-dir "$RUNNER_TEMP/stuttgart-pages" --commit-sha "$(git rev-parse HEAD)"
-          node scripts/report-pages-size.mjs "$RUNNER_TEMP/stuttgart-pages"
+          node scripts/build-pages-artifact.mjs --site-dir "$GITHUB_WORKSPACE/_site_stuttgart_qa" --commit-sha "$(git rev-parse HEAD)"
+          node scripts/report-pages-size.mjs "$GITHUB_WORKSPACE/_site_stuttgart_qa"
           node --input-type=module -e '
             import { measurePages, referenceBytes } from "./scripts/report-pages-size.mjs";
             const totals = await measurePages(process.argv[1]);
             console.log("STUTTGART_PAGES " + JSON.stringify(totals));
             if (totals.bytes >= referenceBytes) throw Error("Candidate is over the current Pages reference size");
-          ' "$RUNNER_TEMP/stuttgart-pages"
+          ' "$GITHUB_WORKSPACE/_site_stuttgart_qa"
+      - run: npm run validate

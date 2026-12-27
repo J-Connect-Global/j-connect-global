@@ -113,13 +113,13 @@ jobs:
                   await toc.click({timeout:8000});
                   assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
                   const photoCounts = [];
-                  for(const index of [16,17,20]){
+                  for(const index of [15,16,19]){
                     const group = text.locator('[data-article-gallery="duesseldorf-weekend-trips-venue-galleries:'+index+'"]');
                     await group.scrollIntoViewIfNeeded();
                     await group.locator('a.article-inline-image-zoom').nth(1).waitFor({state:'attached',timeout:15000});
                     const captions = lang === 'ja'
-                      ? {"16":["谷の向こうから見たエルツ城（2017年撮影）"],"17":["コッヘムのマルクト広場（2011年撮影）"],"20":["夜のユトレヒトのドム教会と広場（2013年撮影）"]}
-                      : {"16":["Eltz Castle seen across the valley (2017)"],"17":["The market square in Cochem (2011)"],"20":["Utrecht’s Dom Church and square at night (2013)"]};
+                      ? {"15":["谷の向こうから見たエルツ城（2017年撮影）"],"16":["コッヘムのマルクト広場（2011年撮影）"],"19":["夜のユトレヒトのドム教会と広場（2013年撮影）"]}
+                      : {"15":["Eltz Castle seen across the valley (2017)"],"16":["The market square in Cochem (2011)"],"19":["Utrecht’s Dom Church and square at night (2013)"]};
                     const shown = await group.textContent();
                     for(const value of captions[index]) assert(shown.includes(value),value);
                     const launch = group.locator('a.article-inline-image-zoom').first();
@@ -134,6 +134,14 @@ jobs:
                     assert.equal(await photo(),second);
                     await page.keyboard.press('ArrowLeft');
                     assert.equal(await photo(),first);
+                    const pictures = group.locator('a.article-inline-image-zoom');
+                    const correctedImage = {15:'weekend-travel-16-03.webp',16:'weekend-travel-17-09.webp',19:'weekend-travel-20-02.webp'}[index];
+                    let matched = (await photo()).endsWith('/'+correctedImage);
+                    for(let n=0;!matched && n<await pictures.count();n++){
+                      await next.click();
+                      matched = (await photo()).endsWith('/'+correctedImage);
+                    }
+                    assert(matched,correctedImage);
                     await page.keyboard.press('Escape');
                     await dialog.waitFor({state:'hidden',timeout:8000});
                     photoCounts.push(await group.locator('a.article-inline-image-zoom').count());

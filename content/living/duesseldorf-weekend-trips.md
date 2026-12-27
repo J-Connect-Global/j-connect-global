@@ -608,7 +608,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### メッス（Metz）
 
-列車なら駅の南側にあるポンピドゥー・センター・メッスを到着日に。翌朝は駅の北側へ向かい、サンテティエンヌ大聖堂のステンドグラスを見てモーゼル川畔まで歩く。
+到着日は駅南のポンピドゥー・センターへ。翌朝は駅北の大聖堂でステンドグラスを見てモーゼル川へ。
 
 :::market-venue-gallery
 ![メッスのモーゼル川沿いに建つテンプル・ヌフ](/assets/images/living/t022-metz.webp "メッスのモーゼル川沿いに建つテンプル・ヌフ（2015年撮影）")
@@ -623,8 +623,8 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 - **フランス・片道**　車 3〜4時間。鉄道・バス 5時間45分〜7時間（ストラスブール経由などでMetz Villeへ）。
 - **おすすめの季節・子連れ**　通年。雨の週末にも駅近くで美術鑑賞。美術館と旧市街を丸一日で往復せず駅の南北で日を分けると、昼寝や雨に合わせやすい。
-- **現地予算と予約**　大人1人1日€25〜50。美術館の日時指定券は公式サイトの「Acheter」から。通常料金は€7・10・14の設定があるため、訪問日の額を購入画面で確認。
-- **現地の目印**　Centre Pompidou-Metz（1 parvis des Droits-de-l’Homme, Metz）。[施設・観光局の公式案内](https://www.centrepompidou-metz.fr/fr/preparer-ma-visite/tarifs-offres) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Centre%20Pompidou-Metz%EF%BC%881%20parvis%20des%20Droits-de-l%E2%80%99Homme%2C%20Metz%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
+- **現地予算と予約**　1日€25〜50。美術館は冬季10〜18時（最終入場17:30）、火曜休館。入館€7・10・14は展示による。
+- **現地の目印**　Centre Pompidou-Metz（1 parvis des Droits-de-l’Homme, Metz）。[施設・観光局の公式案内](https://www.centrepompidou-metz.fr/en/prepare-my-visit/access-hours) ／ [メッスの入館料](https://www.centrepompidou-metz.fr/fr/preparer-ma-visite/tarifs-offres) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Centre%20Pompidou-Metz%EF%BC%881%20parvis%20des%20Droits-de-l%E2%80%99Homme%2C%20Metz%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
 
 ## 2泊3日で行く4か所
 
@@ -670,7 +670,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ナンシー（Nancy）
 
-初日はスタニスラス広場を夕方に訪れ、金色の門を眺めながら広場沿いで夕食。中日は同じ広場の市立美術館とペピニエール公園をセットに。最終日は旧市街でパンを買って駅へ戻る。
+初日は夕方のスタニスラス広場へ。中日は市立美術館とペピニエール公園、最終日は旧市街から駅へ。
 
 :::market-venue-gallery
 ![ナンシーのスタニスラス広場にあるアンフィトリテの噴水](/assets/images/living/t022-nancy.webp "ナンシーのスタニスラス広場にあるアンフィトリテの噴水（2015年撮影）")
@@ -685,7 +685,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 - **フランス・片道**　車 3時間45分〜4時間45分。鉄道・バス 6時間30分〜8時間（カールスルーエ、ストラスブール乗換例）。
 - **おすすめの季節・子連れ**　春〜秋。広場と公園を歩く旅に。美術館と公園が近く、家族が別行動しても広場で落ち合える。鑑賞が長引きそうなら公園で先に遊ぶ組を決めておく。
-- **現地予算と予約**　大人1人1日€25〜50。美術館公式の「Tarifs」で展示期間に対応する額を確認。通常€7.50または€10、26歳未満無料。火曜休館。
+- **現地予算と予約**　1日€25〜50。美術館は10〜18時、火曜・元日休館。2026年12月31日は16時閉館。通常€7.50または€10、26歳未満無料。
 - **現地の目印**　ナンシー市立美術館（3 place Stanislas, Nancy）。[施設・観光局の公式案内](https://musee-des-beaux-arts.nancy.fr/visiter) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%83%8A%E3%83%B3%E3%82%B7%E3%83%BC%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8%EF%BC%883%20place%20Stanislas%2C%20Nancy%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
 
 ### ストラスブール（Strasbourg）
@@ -702,8 +702,8 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 - **フランス・片道**　車 4時間15分〜5時間。鉄道・バス 3時間45分〜5時間30分（カールスルーエ乗換など）。
 - **おすすめの季節・子連れ**　春・初秋は運河散歩、冬はクリスマスの街並み。石畳と橋が続く。歩く時間は初日にまとめ、翌日は座って見られる遊覧船にすると幼児連れにも組みやすい。
-- **現地予算と予約**　大人1人1日€30〜65。遊覧船はBatoramaのオンライン販売または大聖堂前の券売店で。券売店と桟橋は別なので、購入券の乗船場所を地図に保存。
-- **現地の目印**　大聖堂前のBatorama券売店（18 place de la Cathédrale, Strasbourg）。[施設・観光局の公式案内](https://www.visitstrasbourg.fr/en/professionals-area/professionals-area/activities-and-incentives-for-groups/F223008552_batorama-boat-tour-strasbourg/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%81%96%E5%A0%82%E5%89%8D%E3%81%AEBatorama%E5%88%B8%E5%A3%B2%E5%BA%97%EF%BC%8818%20place%20de%20la%20Cath%C3%A9drale%2C%20Strasbourg%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
+- **現地予算と予約**　1日€30〜65。Batoramaは元日も運航。通常60〜70分。訪問日の便を予約し、券に記載の桟橋へ。
+- **現地の目印**　大聖堂前のBatorama券売店（18 place de la Cathédrale, Strasbourg）。[施設・観光局の公式案内](https://www.batorama.com/fr/informations/faq) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%81%96%E5%A0%82%E5%89%8D%E3%81%AEBatorama%E5%88%B8%E5%A3%B2%E5%BA%97%EF%BC%8818%20place%20de%20la%20Cath%C3%A9drale%2C%20Strasbourg%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
 
 ## 旅程の組み方と予約の順番
 

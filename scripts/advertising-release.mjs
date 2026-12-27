@@ -19,16 +19,54 @@ export async function readAdvertising(rootDir=root) {
   validateConfig(config,slugs);
   return {config,slugs};
 }
-function dimensions(buffer) {
-  if(buffer.length<30) throw Error('Image file too short');
-  if(buffer.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))) return [buffer.readUInt32BE(16),buffer.readUInt32BE(20)];
-  if(buffer.toString('ascii',0,4)==='RIFF' && buffer.toString('ascii',8,12)==='WEBP') {
-    const kind=buffer.toString('ascii',12,16);
+// Walk container boundaries so text in metadata or compressed pixels is never
+// mistaken for an animation marker. This does not replace visual review.
+function staticPng(buffer) {
+  let pixels=false;
+  for(let i=8;i+12<=buffer.length;) {
+    const n=buffer.readUInt32BE(i), type=buffer.toString('latin1',i+4,i+8);
+    const end=i+12+n; // length, type, payload and CRC
+    if(end>buffer.length || (i===8 && (type!=='IHDR'||n!==13)))break;
+    if(['acTL','fcTL','fdAT'].includes(type))throw Error('Animated PNG creative is not allowed');
+    if(type==='IDAT' && n) pixels=true;
+    if(type==='IEND') {
+      if(n===0 && end===buffer.length && pixels)return;
+      break;
+    }
+    i=end;
+  }
+  throw Error('Invalid PNG creative container');
+}
+function staticWebp(buffer) {
+  if(buffer.readUInt32LE(4)!==buffer.length-8)throw Error('Invalid WebP creative length');
+  let i=12, pixels=false;
+  while(i+8<=buffer.length) {
+    const type=buffer.toString('latin1',i,i+4), n=buffer.readUInt32LE(i+4);
+    const end=i+8+n+(n%2); // RIFF chunks are word-aligned
+    if(end>buffer.length || (type==='VP8X' && (i!==12 || n!==10)))throw Error('Invalid WebP creative chunk');
+    if(type==='ANIM' || type==='ANMF' || (type==='VP8X' && (buffer[i+8]&0x02)))throw Error('Animated WebP creative is not allowed');
+    if(type==='VP8 ' || type==='VP8L') {
+      if(pixels || n<(type==='VP8 '?10:5))throw Error('Invalid WebP image data');
+      pixels=true;
+    }
+    i=end;
+  }
+  if(i!==buffer.length || !pixels)throw Error('Invalid WebP creative container');
+}
+function dimensions(buffer,name) {
+  if(buffer.length<26) throw Error('Image file too short');
+  if(name.endsWith('.png') && buffer.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))) {
+    staticPng(buffer);
+    return [buffer.readUInt32BE(16),buffer.readUInt32BE(20)];
+  }
+  if(name.endsWith('.webp') && buffer.toString('latin1',0,4)==='RIFF' && buffer.toString('latin1',8,12)==='WEBP') {
+    staticWebp(buffer);
+    const kind=buffer.toString('latin1',12,16);
     if(kind==='VP8X') return [1+buffer.readUIntLE(24,3),1+buffer.readUIntLE(27,3)];
     if(kind==='VP8L') {const x=buffer.readUInt32LE(21);return [1+(x&0x3fff),1+((x>>>14)&0x3fff)];}
     if(kind==='VP8 ' && buffer[23]===0x9d && buffer[24]===1 && buffer[25]===0x2a) return [buffer.readUInt16LE(26)&0x3fff,buffer.readUInt16LE(28)&0x3fff];
   }
-  if(buffer[0]===0xff && buffer[1]===0xd8) {
+  if(/\.jpe?g$/.test(name) && buffer[0]===0xff && buffer[1]===0xd8) {
     for(let i=2;i+8<buffer.length;) {
       if(buffer[i++]!==0xff)break;
       while(buffer[i]===0xff)i++;
@@ -50,7 +88,7 @@ export async function approvalPayload(config,rootDir=root) {
         const file=path.join(rootDir,name), info=await stat(file);
         if(!info.isFile()||info.size>200*1024)throw Error('Creative size exceeds 200 KiB: '+name);
         const bytes=await readFile(file);
-        const [width,height]=dimensions(bytes), [w,h]=AD_SIZES[size];
+        const [width,height]=dimensions(bytes,name), [w,h]=AD_SIZES[size];
         if(!((width===w&&height===h)||(width===w*2&&height===h*2)))throw Error('Wrong creative dimensions: '+name+' for '+size);
         assets[name]=sha(bytes);
       }

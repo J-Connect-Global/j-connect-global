@@ -33,7 +33,7 @@ official_sources:
   - title: "シュタットガルテン：主催者公式案内"
     url: "https://www.weihnachtsmarkt-stadtgarten.de/"
     group: "markets"
-  - title: "HEAVENUE：主催者公式案内"
+  - title: "HEAVENUE：主催者公式案内（2026年12月27日確認）"
     url: "https://www.heavenue.de/"
     group: "markets"
   - title: "メディアパーク：主催者発表（11月22日の営業時間）"
@@ -70,7 +70,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/cologne-christmas-markets-2026-guide/"
 official_url: "https://www.koelnerweihnachtsmarkt.com/de/"
@@ -348,6 +348,8 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 **友人・デート・ショー｜滞在目安：45〜90分**
 
 フリーゼン広場で開催される、色鮮やかな照明と音楽、ドラァグショーなどが魅力の多様性を祝う会場です。グリューワインに加え、ホットカクテルや個性的なストリートフードも楽しめます。ショーを目当てに行くなら、公式のプログラムで日付と開始時刻を確認しておきましょう。
+
+HEAVENUEの2026年開催は12月23日で終了しました。主催者は次回を2027年11月15日〜12月23日、会場は同じフリーゼン広場と案内しています。2027年の営業時間とショーの時刻は、出発前に主催者の発表を確認してください。
 
 [主催者公式サイト](https://www.heavenue.de/)
 

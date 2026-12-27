@@ -7989,7 +7989,7 @@
     "canonical_url": "/germany/ja/living/d-you-eudi-wallet-germany-2027/",
     "title": "ドイツのデジタル身分証「d-you」とは？2027年1月開始予定と日本人居住者の注意点",
     "category": "役所・滞在",
-    "summary": "ドイツのEUデジタル身分証ウォレット「d-you」は2027年1月2日の開始が予定されています。連邦議会は2026年10月15日に関連法案を可決し、連邦参議院も11月20日に同意しました。外国籍住民の本人確認方法と初期版の機能は未確定です。",
+    "summary": "ドイツのデジタル身分証ウォレット「d-you」は2027年1月2日開始予定。デジタルID法は2026年12月12日に施行され、電子滞在許可証（eAT）とオンライン本人確認用PIN、対応スマートフォンによる初期設定の条件が公式案内で示されました。",
     "published_at": "2026-11-07",
     "last_verified": "2026-11-05",
     "tags": [
@@ -8001,13 +8001,13 @@
       "2027年",
       "プライバシー"
     ],
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "germany-january-2027-changes"
     ],
     "official_sources": [
       {
-        "title": "連邦政府：デジタルブリーフケース「d-you」の開始計画",
+        "title": "連邦政府：デジタルID法の施行とd-you開始予定（2026年12月27日確認）",
         "url": "https://www.bundesregierung.de/breg-de/aktuelles/digitale-brieftasche-2431500"
       },
       {
@@ -8029,6 +8029,18 @@
       {
         "title": "EU規則2024/1183：欧州デジタルIDの法的枠組み",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1183"
+      },
+      {
+        "title": "d-you公式：初期設定・対応端末・電子滞在許可証（2026年12月27日確認）",
+        "url": "https://d-you.gov.de/erste-schritte"
+      },
+      {
+        "title": "d-you公式：FAQ（2026年12月27日確認）",
+        "url": "https://d-you.gov.de/faq"
+      },
+      {
+        "title": "連邦議会資料21/9739：対応端末とeATによる本人確認（2026年12月7・8日答弁、12月27日確認）",
+        "url": "https://dserver.bundestag.de/btd/21/097/2109739.pdf#page=103"
       }
     ],
     "image": "/assets/img/living/d-you-eudi-wallet-germany-2027.webp",

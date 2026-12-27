@@ -1,0 +1,93 @@
+name: Verify the three corrected travel galleries
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-weekend-captions-browser-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/weekend-captions-browser-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Check both editions at three widths
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/jc-caption-http.log 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          const origin = 'http://127.0.0.1:8765';
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
+          try {
+            for (const lang of ['ja', 'en']) {
+              for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({viewport:{width,height:900}});
+                const errors = [], maps = [];
+                page.on('pageerror', error => errors.push(error.message));
+                page.on('request', request => {
+                  const url = new URL(request.url());
+                  if (['maps.googleapis.com','maps.google.com'].includes(url.hostname) ||
+                      url.hostname === 'www.google.com' && url.pathname.startsWith('/maps')) maps.push(url.href);
+                });
+                try {
+                  const response = await page.goto(origin+'/germany/'+lang+'/living/duesseldorf-weekend-trips/',{waitUntil:'domcontentloaded'});
+                  assert.equal(response.status(),200);
+                  assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                  const text = page.locator('.article-body');
+                  const summary = page.locator('.article-mobile-toc summary');
+                  if (await summary.isVisible()) await summary.click();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                  await toc.click({timeout:8000});
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
+                  const photoCounts = [];
+                  for(const index of [3,6,8]){
+                    const group = text.locator('[data-article-gallery="duesseldorf-weekend-trips-venue-galleries:'+index+'"]');
+                    await group.scrollIntoViewIfNeeded();
+                    await group.locator('a.article-inline-image-zoom').nth(1).waitFor({state:'attached',timeout:15000});
+                    const captions = lang === 'ja'
+                      ? {3:['復元した水道と里程標の複製（2005年撮影）','復元された城門（2005年撮影）'],6:['明け方のアー湖と桟橋（2019年撮影）','朝焼けのアー湖と聖アントニウス教会（2019年撮影）'],8:['パラーデ通りの町並み（2006年撮影）']}
+                      : {3:['Reconstructed aqueduct and replica milestone (2005)','Reconstructed city gate (2005)'],6:['Aasee and its pier at dawn (2019)','Sunrise over Aasee and St Antony’s Church (2019)'],8:['Buildings on De Parade (2006)']};
+                    const shown = await group.textContent();
+                    for(const value of captions[index]) assert(shown.includes(value),value);
+                    const launch = group.locator('a.article-inline-image-zoom').first();
+                    const first = new URL(await launch.getAttribute('href'),origin).pathname;
+                    const second = new URL(await group.locator('a.article-inline-image-zoom').nth(1).getAttribute('href'),origin).pathname;
+                    await launch.click();
+                    const dialog = page.locator('#jc-article-image-dialog[open]');
+                    const next = dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+                    const photo = async () => new URL(await dialog.locator('img').evaluate(async img=>{await img.decode();return img.src;})).pathname;
+                    assert.equal(await photo(),first);
+                    await next.click();
+                    assert.equal(await photo(),second);
+                    await page.keyboard.press('ArrowLeft');
+                    assert.equal(await photo(),first);
+                    await page.keyboard.press('Escape');
+                    await dialog.waitFor({state:'hidden',timeout:8000});
+                    photoCounts.push(await group.locator('a.article-inline-image-zoom').count());
+                  }
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
+                  assert.deepEqual(errors,[]);
+                  assert.deepEqual(maps,[]);
+                  console.log(JSON.stringify({lang,width,photos:photoCounts,toc:true,gallery:true}));
+                } finally { await page.close(); }
+              }
+            }
+          } finally { await browser.close(); }
+          JS

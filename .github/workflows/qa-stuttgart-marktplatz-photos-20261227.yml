@@ -23,20 +23,22 @@ jobs:
           cd /tmp/stuttgart-licensed
           if command -v magick >/dev/null; then IMAGE_TOOL=magick; else IMAGE_TOOL=convert; fi
           curl --proto '=https' --tlsv1.2 --location --fail --retry 2 --max-time 45 --user-agent 'J-Connect Global editorial review (https://j-connect-global.com/)' 'https://upload.wikimedia.org/wikipedia/commons/8/89/Weihnachtsmarkt_Stuttgart_vom_Rathaus_aus_gesehen.jpg' -o 'stuttgart-marktplatz-rathaus-overlook-2024.jpg'
-          "$IMAGE_TOOL" 'stuttgart-marktplatz-rathaus-overlook-2024.jpg' -auto-orient -strip -resize '1440x1440>' -quality 83 'stuttgart-marktplatz-rathaus-overlook-2024.webp'
-          "$IMAGE_TOOL" 'stuttgart-marktplatz-rathaus-overlook-2024.jpg' -auto-orient -strip -resize '480x480>' -quality 79 'stuttgart-marktplatz-rathaus-overlook-2024-480.webp'
+          "$IMAGE_TOOL" 'stuttgart-marktplatz-rathaus-overlook-2024.jpg' -auto-orient -strip -resize '1440x1440>' -define webp:method=6 -quality 76 'stuttgart-marktplatz-rathaus-overlook-2024.webp'
+          "$IMAGE_TOOL" 'stuttgart-marktplatz-rathaus-overlook-2024.jpg' -auto-orient -strip -resize '480x480>' -define webp:method=6 -quality 75 'stuttgart-marktplatz-rathaus-overlook-2024-480.webp'
           curl --proto '=https' --tlsv1.2 --location --fail --retry 2 --max-time 45 --user-agent 'J-Connect Global editorial review (https://j-connect-global.com/)' 'https://upload.wikimedia.org/wikipedia/commons/9/91/Weihnachtsmarkt_vor_dem_Rathaus.jpg' -o 'stuttgart-marktplatz-clocktower-stalls-2014.jpg'
-          "$IMAGE_TOOL" 'stuttgart-marktplatz-clocktower-stalls-2014.jpg' -auto-orient -strip -resize '1440x1440>' -quality 83 'stuttgart-marktplatz-clocktower-stalls-2014.webp'
-          "$IMAGE_TOOL" 'stuttgart-marktplatz-clocktower-stalls-2014.jpg' -auto-orient -strip -resize '480x480>' -quality 79 'stuttgart-marktplatz-clocktower-stalls-2014-480.webp'
+          "$IMAGE_TOOL" 'stuttgart-marktplatz-clocktower-stalls-2014.jpg' -auto-orient -strip -resize '1440x1440>' -define webp:method=6 -quality 76 'stuttgart-marktplatz-clocktower-stalls-2014.webp'
+          "$IMAGE_TOOL" 'stuttgart-marktplatz-clocktower-stalls-2014.jpg' -auto-orient -strip -resize '480x480>' -define webp:method=6 -quality 75 'stuttgart-marktplatz-clocktower-stalls-2014-480.webp'
           for photo in *.webp; do
             identify -format 'DIM %f %w %h\n' "$photo"
           done
           node <<'JS'
           const fs = require('node:fs');
           const crypto = require('node:crypto');
+          const photoFiles = fs.readdirSync('.').filter(path => path.endsWith('.webp'));
+          if (photoFiles.reduce((sum, path) => sum + fs.statSync(path).size, 0) > 560000) throw Error('Combined photo byte count exceeds the allowance for this draft.');
           for (const photo of fs.readdirSync('.').filter(path => path.endsWith('.webp'))) {
             const bytes = fs.readFileSync(photo);
-            if (!bytes.length || bytes.length > 300000) throw Error('Unexpected image byte count for ' + photo);
+            if (!bytes.length || bytes.length > 320000) throw Error('Unexpected image byte count for ' + photo);
             const base64 = bytes.toString('base64');
             const blob = crypto.createHash('sha1').update('blob ' + bytes.length + '\0').update(bytes).digest('hex');
             console.log('PHOTO_META ' + JSON.stringify({path:photo, bytes:bytes.length, blob}));

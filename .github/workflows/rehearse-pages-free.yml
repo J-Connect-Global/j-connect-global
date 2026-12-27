@@ -62,12 +62,98 @@ jobs:
           const project=process.env.PROJECT;
           assert(/^jconnect-preview-[a-z0-9-]+$/.test(project),'Invalid preview project');
           // Last verified advertising preview. Do not follow redirects, sign in, or log tokens.
-          const alias='https://preview-973.'+project+'.pages.dev';
-          for (const path of ['/germany/ja/living/?category=家族・子育て','/germany/en/living/?category=家族・子育て','/germany/ja/advertising/','/germany/en/advertising/','/assets/data/advertising.json']) {
-            const response=await fetch(alias+path,{redirect:'manual',signal:AbortSignal.timeout(15000)});
-            await response.body?.cancel();
-            const location=new URL(response.headers.get('location')||'/',alias);
-            console.log(path.split('?')[0],response.status);
-            assert([302,303,307].includes(response.status) && location.protocol==='https:' && location.hostname.endsWith('.cloudflareaccess.com') && location.pathname.startsWith('/cdn-cgi/access/login/'),'Preview Access challenge not verified');
+          for(const prefix of ['preview-1098','973cf07d']) {
+            const alias='https://'+prefix+'.'+project+'.pages.dev';
+            for (const path of ['/germany/ja/living/?category=家族・子育て','/germany/en/living/?category=家族・子育て','/germany/ja/advertising/','/germany/en/advertising/','/assets/data/advertising.json']) {
+              const response=await fetch(alias+path,{redirect:'manual',signal:AbortSignal.timeout(15000)});
+              await response.body?.cancel();
+              const location=new URL(response.headers.get('location')||'/',alias);
+              console.log(prefix,path.split('?')[0],response.status);
+              assert([302,303,307].includes(response.status) && location.protocol==='https:' && location.hostname.endsWith('.cloudflareaccess.com') && location.pathname.startsWith('/cdn-cgi/access/login/'),'Preview Access challenge not verified');
+            }
           }
+          NODE
+  public-ads:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npx --no-install playwright install chromium --only-shell
+      - name: Check production recruitment without analytics or third-party requests
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import {readFile} from 'node:fs/promises';
+          import {chromium} from '@playwright/test';
+          const origin='https://j-connect-global.com';
+          async function get(path) {
+            const response=await fetch(origin+path,{redirect:'error',cache:'no-store',signal:AbortSignal.timeout(20000)});
+            assert.equal(response.status,200,path);
+            return response;
+          }
+          async function version() {
+            const m=await (await get('/deployment-manifest.json')).json();
+            assert.match(m.commit_sha,/^[a-f0-9]{40}$/);
+            console.log('Production commit',m.commit_sha);
+            return m.commit_sha;
+          }
+          const sha=await version();
+          const source=await readFile('assets/js/advertising.mjs','utf8');
+          assert(source.includes('function stillActive(') && source.includes('function scheduleEnd('));
+          const renderer=await (await get('/assets/js/advertising.mjs')).text();
+          assert(renderer===source,'Production ad renderer differs from tested file');
+          const data=await (await get('/assets/data/advertising.json')).json();
+          assert.deepEqual(data.config.campaigns,[]);
+          assert.equal(data.config.house.enabled,true);
+          assert.equal(data.config.approval,null);
+          const browser=await chromium.launch();
+          try {
+            for(const width of [1440,768,360]) {
+              const page=await browser.newPage({viewport:{width,height:900},hasTouch:width<1000,serviceWorkers:'block'});
+              await page.addInitScript(()=>{localStorage.setItem('jconnect_cookie_consent','denied');localStorage.setItem('jconnect_analytics_optout','true');});
+              let verifiedModules=0;
+              const moduleChecks=[];
+              page.on('response',response=>{
+                const url=new URL(response.url());
+                if(url.origin===origin && url.pathname==='/assets/js/advertising.mjs') {
+                  moduleChecks.push(response.text().then(text=>text===source,()=>false));
+                  verifiedModules++;
+                }
+              });
+              await page.route('**/*',route=>{
+                const r=route.request();
+                if(r.method()!=='GET'||new URL(r.url()).origin!==origin||['media','image'].includes(r.resourceType()))return route.abort();
+                return route.continue();
+              });
+              for(const lang of ['ja','en']) {
+                const base='/germany/'+lang+'/';
+                for(const path of ['living/nrw-family-day-trips/','living/?category=家族・子育て']) {
+                  await page.goto(origin+base+path,{waitUntil:'domcontentloaded'});
+                  const slot=page.locator('.jc-ad--house .jc-ad__link');
+                  await slot.waitFor({timeout:15000});
+                  assert.equal(await slot.getAttribute('href'),base+'advertising/');
+                  assert.equal(await page.locator('.jc-ad--paid').count(),0);
+                  const box=await slot.boundingBox();
+                  assert(box && box.x>=-1 && box.x+box.width<=width+1 && box.height>0);
+                }
+                await page.goto(origin+base+'advertising/',{waitUntil:'domcontentloaded'});
+                assert.equal(await page.locator('.ad-plan').count(),3);
+                assert.equal(await page.locator('.ad-inquiry').getAttribute('href'),base+'contact/');
+                assert.match(await page.locator('meta[name=robots]').first().getAttribute('content'),/noindex/i);
+                assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+                console.log('Production recruitment and guide passed',lang,width);
+              }
+              assert(verifiedModules>=4 && (await Promise.all(moduleChecks)).every(Boolean),'Unexpected ad JS in browser');
+              await page.close();
+            }
+          } finally { await browser.close(); }
+          const latest=await version();
+          if(sha!==latest)assert((await (await get('/assets/js/advertising.mjs')).text())===source);
           NODE

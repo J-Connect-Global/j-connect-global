@@ -4,7 +4,7 @@ import { openRoute, assertNoHorizontalOverflow } from './support.mjs';
 for (const [slug, counts] of [
   ['nrw-winter-scenic-day-trips', [9, 9, 9, 9]],
   ['duesseldorf-family-trip', [9, 8, 9]],
-  ['cologne-family-trip', [9, 2, 2]]
+  ['cologne-family-trip', [9, 3, 2]]
 ]) {
   for (const lang of ['ja', 'en']) {
     test(`${lang} ${slug}: map choices, sources and return focus`, async ({ page }) => {

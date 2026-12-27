@@ -515,7 +515,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### デュルビュイ（Durbuy）
 
-初日はウルト川の橋を渡り、対岸から城の外観を眺め、石造りの旧市街で夕食。翌日は川沿いのトピアリー庭園で動物の形をした植木を探す。
+初日はウルト川の対岸から城を眺め、旧市街へ。翌日は川沿いの庭園で動物形の植木を探す。元日は庭園が休みなので、旧市街散策を元日に回す。
 
 :::market-venue-gallery
 ![デュルビュイの旧レコレ修道院](/assets/images/living/t022-durbuy.webp "デュルビュイの旧レコレ修道院（2026年撮影）")
@@ -528,10 +528,10 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![修道院と教会、城の眺め（2026年撮影）](/assets/images/living/weekend-travel-24-12.webp "修道院と教会、城の眺め（2026年撮影）")
 :::
 
-- **ベルギー・片道**　車 2〜2時間45分。鉄道・バス 4時間45分〜6時間。リエージュからBarvauxへ。駅から旧市街はバスの接続を確認し、合わなければタクシーを手配。
-- **おすすめの季節・子連れ**　庭園の緑が映える晩春〜秋。庭園は約1時間で回れ、ピクニック可。旧市街の石畳で長時間ベビーカーを押さずに済むよう庭園で昼休憩を。
-- **現地予算と予約**　大人1人1日€20〜40。庭園は一般€5、6〜12歳€1、6歳未満無料。公式のOpening times and reservationsで営業日を確認。最終入園は閉園1時間前。
-- **現地の目印**　Parc des Topiaires, Rue Haie Himbe 1, 6940 Durbuy。[施設・観光局の公式案内](https://topiaires.be/en/practical-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Parc%20des%20Topiaires%2C%20Rue%20Haie%20Himbe%201%2C%206940%20Durbuy%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
+- **ベルギー・片道**　車 2〜2時間45分。公共交通 4時間45分〜6時間。Barvaux駅からはバスを確認。車なら市の冬市交通案内へ。1月2日はRome駐車場から14時以降にシャトル。
+- **おすすめの季節・子連れ**　庭園は約1時間。12月〜1月7日は10〜16時、最終入園15時。12月25日と元日は休園。緑を目当てにするなら晩春〜秋へ。
+- **現地予算と予約**　1日€20〜40。庭園は一般€5、6〜12歳€1、6歳未満無料。訪問日の営業と入園券は公式で確認。
+- **現地の目印**　Parc des Topiaires, Rue Haie Himbe 1, 6940 Durbuy。[施設・観光局の公式案内](https://topiaires.be/horaires-et-reservations/) ／ [市の交通案内](https://www.durbuy.be/mesure-de-circulations-marche-de-noel-2026/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Parc%20des%20Topiaires%2C%20Rue%20Haie%20Himbe%201%2C%206940%20Durbuy%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ### ゲント（Gent）
 

@@ -1,0 +1,122 @@
+name: Verify HEAVENUE season dates and gallery in production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-heavenue-next-season-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-heavenue-next-season-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Check both editions at three widths
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          const origin = 'https://j-connect-global.com';
+          const merge = '25286148df96a72b276bb219def1ed34405071b2';
+          async function manifest() {
+            const r = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+            assert(r.ok,'Live manifest is unavailable');
+            return (await r.json()).commit_sha;
+          }
+          async function accepted(sha) {
+            if (sha === merge) return true;
+            if (!/^[0-9a-f]{40}$/.test(sha||'')) return false;
+            const r = await fetch('https://api.github.com/repos/J-Connect-Global/j-connect-global/compare/'+merge+'...'+sha,{signal:AbortSignal.timeout(15000)});
+            if (!r.ok) return false;
+            const j = await r.json();
+            return j.behind_by===0 && Array.isArray(j.files) && j.files.length<300 &&
+              !j.files.some(f=>/cologne-christmas-markets-2026-guide|cologne-venue-galleries|article-image-lightbox/.test(f.filename));
+          }
+          let deployed;
+          for(let n=0;n<120;n++){
+            try{const sha=await manifest();if(await accepted(sha)){deployed=sha;break;}}catch{}
+            await new Promise(resolve=>setTimeout(resolve,7000));
+          }
+          assert(deployed,'Merge has not reached production');
+          console.log(JSON.stringify({deployment:deployed,contains:merge}));
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
+          try {
+            for (const lang of ['ja', 'en']) {
+              for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({viewport:{width,height:900}});
+                const errors = [], maps = [];
+                page.on('pageerror', error => errors.push(error.message));
+                page.on('request', request => {
+                  const url = new URL(request.url());
+                  if (['maps.googleapis.com','maps.google.com'].includes(url.hostname) ||
+                      url.hostname === 'www.google.com' && url.pathname.startsWith('/maps')) maps.push(url.href);
+                });
+                try {
+                  const response = await page.goto(origin+'/germany/'+lang+'/events/cologne-christmas-markets-2026-guide/',{waitUntil:'domcontentloaded'});
+                  assert.equal(response.status(),200);
+                  assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                  const text = page.locator('.article-body');
+                  const summary = page.locator('.article-mobile-toc summary');
+                  if (await summary.isVisible()) await summary.click();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                  await toc.click({timeout:8000});
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
+                  const photoCounts = [];
+                  for(const index of [8]){
+                    const group = text.locator('[data-article-gallery="'+index+'"][data-gallery-asset="cologne-venue-galleries"]');
+                    await group.scrollIntoViewIfNeeded();
+                    await group.locator('a.article-inline-image-zoom').nth(1).waitFor({state:'attached',timeout:15000});
+                    const captions = lang === 'ja'
+                      ? {8:['2027年11月15日〜12月23日','2026年開催は12月23日で終了']}
+                      : {8:['15 November to 23 December 2027','ended on 23 December']};
+                    const shown = await text.textContent();
+                    for(const value of captions[index]) assert(shown.includes(value),value);
+                    const launch = group.locator('a.article-inline-image-zoom').first();
+                    const first = new URL(await launch.getAttribute('href'),origin).pathname;
+                    const second = new URL(await group.locator('a.article-inline-image-zoom').nth(1).getAttribute('href'),origin).pathname;
+                    await launch.click();
+                    const dialog = page.locator('#jc-article-image-dialog[open]');
+                    const next = dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+                    const photo = async () => new URL(await dialog.locator('img').evaluate(async img=>{await img.decode();return img.src;})).pathname;
+                    assert.equal(await photo(),first);
+                    await next.click();
+                    assert.equal(await photo(),second);
+                    await page.keyboard.press('ArrowLeft');
+                    assert.equal(await photo(),first);
+                    const pictures = group.locator('a.article-inline-image-zoom');
+                    const correctedImage = {8:'cologne-heavenue-real-20261205.webp'}[index];
+                    let matched = (await photo()).endsWith('/'+correctedImage);
+                    for(let n=0;!matched && n<await pictures.count();n++){
+                      await next.click();
+                      matched = (await photo()).endsWith('/'+correctedImage);
+                    }
+                    assert(matched,correctedImage);
+                    await page.keyboard.press('Escape');
+                    await dialog.waitFor({state:'hidden',timeout:8000});
+                    photoCounts.push(await group.locator('a.article-inline-image-zoom').count());
+                  }
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
+                  assert.deepEqual(errors,[]);
+                  assert.deepEqual(maps,[]);
+                  console.log(JSON.stringify({lang,width,photos:photoCounts,toc:true,gallery:true}));
+                } finally { await page.close(); }
+              }
+            }
+          } finally { await browser.close(); }
+          assert.equal(await manifest(),deployed,'Production changed during verification');
+          JS

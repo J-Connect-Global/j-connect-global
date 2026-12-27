@@ -21,9 +21,17 @@ official_sources:
     url: "https://coelln-konzept.de/termine.php"
   - title: "koeln.de：ケルンの主な蚤の市"
     url: "https://www.koeln.de/flohmaerkte/ll/die-beliebtesten-flohmaerkte-in-koeln/"
+  - title: "Cölln Konzept：リーエルの蚤の市・2027年日程"
+    url: "https://www.coelln-konzept.de/markt/riehl.html"
+  - title: "Cölln Konzept：旧市街の蚤の市・2027年予定日"
+    url: "https://www.coelln-konzept.de/markt/altstadt.html"
+  - title: "Stadthalle Köln：2027年5月2日のレコード・CD市"
+    url: "https://stadthalle.koeln/koelner-schallplatten-cd-boerse-2-5-27/"
+  - title: "Stadthalle Köln：アクセス・所在地"
+    url: "https://stadthalle.koeln/kontakt/"
 related_articles: ["family-weekend-events-nrw"]
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
-updated_at: "2026-12-24"
+updated_at: "2026-12-27"
 ---
 
 # ケルンの蚤の市・フリーマーケットの楽しみ方
@@ -34,9 +42,9 @@ updated_at: "2026-12-24"
 
 | 会場 | 向いている人 | 場所・開催案内 |
 | --- | --- | --- |
-| ① ニッペスの蚤の市 | 住宅街の広場で、食器や雑貨をゆっくり見比べたい人 | Wilhelmplatz、KVBのFlorastraße駅から。[主催者の日程](https://www.coelln-konzept.de/markt/markt.php?mid=nippes) |
-| ② リーエルの古本・コレクター市 | 古本や古い印刷物を一冊ずつ見て回りたい人 | ケルン動物園の近く。[会場案内](https://www.koeln.de/flohmaerkte/ll/die-beliebtesten-flohmaerkte-in-koeln/) |
-| ③ ケルン旧市街の蚤の市 | 中古品探しとライン川沿いの散歩を組み合わせたい人 | 旧市街のライン川沿い。[開催一覧](https://coelln-konzept.de/termine.php) |
+| ① ニッペスの蚤の市 | 住宅街の広場で、食器や雑貨をゆっくり見比べたい人 | Wilhelmplatz。KVB 12・15番線のFlorastraße駅から。[主催者の日程](https://www.coelln-konzept.de/markt/markt.php?mid=nippes) |
+| ② リーエルの古本・コレクター市 | 古本や古い印刷物を一冊ずつ見て回りたい人 | Riehler Gürtel、ケルン動物園付近。KVB 18番線のZoo/Flora駅など。[会場案内](https://www.coelln-konzept.de/markt/riehl.html) |
+| ③ ケルン旧市街の蚤の市 | 中古品探しとライン川沿いの散歩を組み合わせたい人 | Konrad-Adenauer-Ufer、ホーエンツォレルン橋からBasteiの間。[会場案内](https://www.coelln-konzept.de/markt/altstadt.html) |
 
 開催日や交通は変わります。出発前に各会場の最新案内をご確認ください。
 
@@ -47,11 +55,11 @@ updated_at: "2026-12-24"
 
 旧市街の写真は過去の開催時のものです。会場の雰囲気は写真で、当日の開催場所は主催者の案内で確認できます。
 
-## 冬の訪問先｜屋内でレコードを探すか、広場で雑貨を見るか
+## 2027年の開催日｜冬のニッペスから春の古本市・レコード市へ
 
-2026年12月27日（日）にレコードやCDを探すなら、屋内のStadthalle Köln-Mülheimへ。11〜16時、入場€5、家族券€10、12歳以下は無料です。会場はJan-Wellem-Straße 2、最寄りはWiener Platz。探す盤のレーベル名や品番を控え、買う前に盤面と帯・付属品を確認しましょう。 [レコード市の開催・入場料](https://stadthalle.koeln/koelner-schallplatten-cd-boerse-5/)
+2026年12月27日に主催者の案内で確認した2027年の日程です。①ニッペスのWilhelmplatzは1月17日・2月21日・3月21日。冬から春先に食器や雑貨を探すなら、まずこちらを候補にできます。②リーエルの古本市は4月11日が開催日として掲載され、5月9日は開催予定です。③旧市街の川沿いは3月27〜29日が開催予定で、確定日程とは区別してください。 [主催者の開催一覧](https://coelln-konzept.de/termine.php)
 
-食器や雑貨を屋外で見比べたいなら、①ニッペスを候補に。主催者の2027年日程には1月17日と2月21日が掲載されています。会場はWilhelmplatzです。年末の屋内市と開催場所が異なるので、待ち合わせには会場名と日付を添えてください。 [ニッペスの開催日](https://www.coelln-konzept.de/markt/markt.php?mid=nippes)
+レコードやCDを屋内で探すなら、Stadthalle Köln-Mülheimの2027年5月2日（日）の開催案内では11時開始、入場€5、家族券€10、12歳以下無料です。終了時刻は案内に記載されていないため、訪問前に確認してください。会場はJan-Wellem-Straße 2、最寄りはWiener Platz。探す盤のレーベル名や品番を控え、買う前に盤面と帯・付属品を確認しましょう。 [5月のレコード市](https://stadthalle.koeln/koelner-schallplatten-cd-boerse-2-5-27/) / [会場へのアクセス](https://stadthalle.koeln/kontakt/)
 
 ## 行く前の準備から帰り道まで
 

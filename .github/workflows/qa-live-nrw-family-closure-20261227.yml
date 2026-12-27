@@ -1,0 +1,105 @@
+name: Verify live NRW family reader experience
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-nrw-family-closure-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-nrw-family-closure-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Check both editions at three widths
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          const origin = 'https://j-connect-global.com';
+          const merge = '40bc707395065429d53179bb51ea0a22a9c2910e';
+          async function manifest() {
+            const r = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+            assert(r.ok,'Live manifest is unavailable');
+            return (await r.json()).commit_sha;
+          }
+          async function accepted(sha) {
+            if (sha === merge) return true;
+            if (!/^[0-9a-f]{40}$/.test(sha||'')) return false;
+            const r = await fetch('https://api.github.com/repos/J-Connect-Global/j-connect-global/compare/'+merge+'...'+sha,{signal:AbortSignal.timeout(15000)});
+            if (!r.ok) return false;
+            const j = await r.json();
+            return j.behind_by===0 && Array.isArray(j.files) && j.files.length<300 &&
+              !j.files.some(f=>/nrw-family-day-trips|cologne-venue-gallery|article-image-lightbox/.test(f.filename));
+          }
+          let deployed;
+          for(let n=0;n<120;n++){
+            try{const sha=await manifest();if(await accepted(sha)){deployed=sha;break;}}catch{}
+            await new Promise(resolve=>setTimeout(resolve,7000));
+          }
+          assert(deployed,'Merge has not reached production');
+          console.log(JSON.stringify({deployment:deployed,contains:merge}));
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
+          try {
+            for (const lang of ['ja', 'en']) {
+              for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({viewport:{width,height:900}});
+                const errors = [], maps = [];
+                page.on('pageerror', error => errors.push(error.message));
+                page.on('request', request => {
+                  const url = new URL(request.url());
+                  if (['maps.googleapis.com','maps.google.com'].includes(url.hostname) ||
+                      url.hostname === 'www.google.com' && url.pathname.startsWith('/maps')) maps.push(url.href);
+                });
+                try {
+                  const response = await page.goto(origin+'/germany/'+lang+'/living/nrw-family-day-trips/',{waitUntil:'domcontentloaded'});
+                  assert.equal(response.status(),200);
+                  assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                  const text = page.locator('.article-body');
+                  for(const value of lang==='ja'?['大晦日は窓口12時30分','1月2日に再開']:['the ticket office closes at 12:30','reopens on 2 January']){
+                    assert((await text.innerText()).includes(value),value);
+                  }
+                  for(const href of ['https://zoo-duisburg.de/preise-oeffnungszeiten','https://www.lvr.de/industriemuseum/textilfabrik-cromford/ausstellungen/entgrenzungen/']){
+                    assert((await text.locator('a[href="'+href+'"]').count())>=1,href);
+                  }
+                  const summary = page.locator('.article-mobile-toc summary');
+                  if (await summary.isVisible()) await summary.click();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                  await toc.click({timeout:8000});
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
+                  const photos = text.locator('a.article-inline-image-zoom');
+                  assert(await photos.count()>0,'No reader photos');
+                  const launch = photos.first();
+                  const first = new URL(await launch.getAttribute('href'),origin).pathname;
+                  await launch.click({timeout:8000});
+                  const dialog = page.locator('#jc-article-image-dialog[open]');
+                  const shown = await dialog.locator('img').evaluate(async img=>{await img.decode();return [img.src,img.naturalWidth];});
+                  assert.equal(new URL(shown[0]).pathname,first);
+                  assert(shown[1]>0,'Image failed to decode');
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({state:'hidden',timeout:8000});
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
+                  assert.deepEqual(errors,[]);
+                  assert.deepEqual(maps,[]);
+                  console.log(JSON.stringify({lang,width,photos:await photos.count(),toc:true,imageZoom:true}));
+                } finally { await page.close(); }
+              }
+            }
+          } finally { await browser.close(); }
+          assert.equal(await manifest(),deployed,'Production changed during verification');
+          JS

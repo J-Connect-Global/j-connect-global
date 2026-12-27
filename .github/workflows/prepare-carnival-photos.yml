@@ -11,10 +11,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          python3 tools/carnival-search.py
-          git add -- tools/candidates.json
+          command -v convert || (sudo apt-get update -qq && sudo apt-get install -y imagemagick)
+          python3 tools/get-venues.py
+          git add -- tools/selected.json tools/near.json assets/images/events/karneval-2027/venues
           if ! git diff --cached --quiet; then
-           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record open-photo references for editorial selection"
+           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Prepare review copies and provenance for venue photographs"
            git push origin HEAD:refs/heads/build/karneval-spot-photos-1227
           fi
           

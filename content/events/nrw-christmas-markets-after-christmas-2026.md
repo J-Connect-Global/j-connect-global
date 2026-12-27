@@ -37,6 +37,10 @@ official_sources:
     url: "https://www.duesseldorf.riesenrad.info/informationen/"
   - title: "ウィンター・ヴィレッジの12月26日の営業時間（2026年12月24日確認）"
     url: "https://thewintervillage-dus.de/besucherinfo/"
+  - title: "デュッセルドルフ市：12月28日の臨時交通規制（2026年12月27日確認）"
+    url: "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2"
+  - title: "Rheinbahn：大晦日・元日のダイヤ（2026年12月27日確認）"
+    url: "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
 source_type: "manual"
 image: "/assets/images/events/cologne-heumarkt-real-20261205.webp"
 image_alt: "ケルン旧市街の屋台の間を縫うホイマルクトのスケートリンク"
@@ -86,6 +90,15 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 観覧車は1月3日、リンクは1月10日まで。Kö on Iceは12月25日は滑走のみで、元日は滑走と飲食スタンドが営業します。Füchschen-Almは両日休業です。観覧車は天候により運行が変わる場合があります。
 
 [ブルク広場の観覧車](https://www.duesseldorf.riesenrad.info/informationen/) · [Kö on Iceのリンク](https://deg-winterwelt.de/oeffnungszeiten)（12月27日確認）
+
+### デュッセルドルフの年末年始は帰りの交通も確認
+
+12月28日（月）は11時ごろから19時ごろまで、テオドール・ケルナー通り、ブルーメン通り、ケーニヒスアレー北側の一部で、市が自動車の臨時規制を予定しています。中心部の市場へは地下鉄のHeinrich-Heine-Allee駅が目安です。路線バスSB50・780・782・785の同名停留所はオペラ座・ホーフガルテン側に移り、Bolker Straße角の停留所には停まりません。
+
+中心部の市場は12月30日で終了します。31日に観覧車やリンクへ行く場合、Rheinbahnは土曜ダイヤで、多くのバスは21時から翌5時まで大晦日用の運行に切り替わります。1月1日は日曜ダイヤです。帰りが午前0時を過ぎるときは、1月1日を指定して宿までの接続を確認してください。
+
+- [デュッセルドルフ市：12月28日の臨時交通規制](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2)
+- [Rheinbahn：大晦日・元日のダイヤ](https://www.rheinbahn.de/fahren/verbindungen/weihnachten)
 
 ## 24日と26日、同じ広場でも待ち合わせは3時間ずれる
 

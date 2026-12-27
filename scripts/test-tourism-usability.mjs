@@ -149,7 +149,8 @@ for (const article of articles) {
   // both the source and rendered article distinguish orientation from a route.
   if (slug === 'iran-culture-guide') {
     assert(headings.includes('地図で都市・遺跡の位置関係を知る'), `${slug}: cultural map heading missing`);
-    assert(html.includes('href="#地図で都市・遺跡の位置関係を知る"'), `${slug}: cultural map heading missing from TOC`);
+    assert(html.includes('href="#地図で都市-遺跡の位置関係を知る"'), `${slug}: cultural map heading missing from TOC`);
+    assert(articleBody.includes('<h2 id="地図で都市-遺跡の位置関係を知る">地図で都市・遺跡の位置関係を知る</h2>'), `${slug}: cultural map heading target missing`);
     assert(article.body.includes('番号は旅行の順路ではなく、渡航・現地移動を勧めるものでもありません。'), `${slug}: map must disavow an itinerary or travel recommendation`);
     assert(articleBody.includes('番号は旅行の順路ではなく、渡航・現地移動を勧めるものでもありません。'), `${slug}: rendered map must disavow an itinerary or travel recommendation`);
   } else {

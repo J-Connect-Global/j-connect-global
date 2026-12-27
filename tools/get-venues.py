@@ -20,8 +20,8 @@ from subprocess import run
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlsplit
 choices=json.loads(Path('tools/venues.json').read_text())
-selections={}
-keys=list(choices)
+selections=json.loads(Path('tools/selected.json').read_text())
+keys=[k for k in choices if k not in selections]
 for i in range(0,len(keys),6):
  group=keys[i:i+6]
  try:
@@ -57,10 +57,3 @@ def savephoto(item):
 with ThreadPoolExecutor(2) as pool:
  list(pool.map(savephoto,selections.items()))
 Path('tools/selected.json').write_text(json.dumps(selections,ensure_ascii=False))
-near={}
-for k,center in {'t1':(51.53595,7.46146),'d5':(51.210705,6.775225),'b1':(50.73976,7.11964),'g1':(51.1945,6.43148)}.items():
- try:
-  near[k]=fetch(dict(generator='geosearch',ggsnamespace=6,ggscoord=str(center[0])+'|'+str(center[1]),ggsradius=250,ggslimit=28))
- except Exception as e: print('near',k,e)
- time.sleep(1.1)
-Path('tools/near.json').write_text(json.dumps(near,ensure_ascii=False))

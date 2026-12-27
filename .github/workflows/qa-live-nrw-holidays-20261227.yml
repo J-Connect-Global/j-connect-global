@@ -1,0 +1,154 @@
+name: Live editorial article checks
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-nrw-holidays-20261227.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-seasonal:
+    if: github.head_ref == 'qa/live-nrw-holidays-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Prepare the browser runner
+        run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            printf '%s\n' 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Check production pages and reader controls
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { chromium } from '@playwright/test';
+
+          const origin = 'https://j-connect-global.com';
+          const expected = "33f1b8a34ce67cce9573cf41ec47ce1a8a635e6f";
+          const slugs = ["living/nrw-school-holidays-2026-2027/","living/nrw-public-holidays-2027/"];
+          async function manifest() {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
+              {cache:'no-store', signal:AbortSignal.timeout(20000)});
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          }
+          let before;
+          for (let attempt = 0; attempt < 135; attempt++) {
+            try { before = await manifest(); } catch { before = null; }
+            if (before === expected) break;
+            await new Promise(resolve => setTimeout(resolve, 8000));
+          }
+          assert.equal(before, expected, 'Unexpected production deployment');
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
+          const outcomes = [];
+          try {
+            await Promise.all(['ja','en'].map(async lang => {
+              for (const width of [390,768,1440]) {
+                const context = await browser.newContext({viewport:{width,height:900}});
+                try {
+                  for (const slug of slugs) {
+                    const path = '/germany/' + lang + '/' + slug;
+                    const page = await context.newPage();
+                    const item = {lang,width,slug};
+                    const errors = [], maps = [];
+                    page.on('pageerror', e => errors.push(e.message));
+                    page.on('request', r => {
+                      const u = new URL(r.url());
+                      if (u.hostname === 'maps.googleapis.com' || u.hostname === 'maps.google.com' ||
+                        u.hostname === 'www.google.com' && u.pathname.startsWith('/maps')) maps.push(u.pathname);
+                    });
+                    try {
+                      const local = await readFile('.' + path + 'index.html','utf8');
+                      const response = await page.goto(origin + path,{waitUntil:'domcontentloaded',timeout:30000});
+                      assert.equal(response.status(),200);
+                      assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                      assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),origin+path);
+                      const visible = await page.evaluate(local => {
+                        const expected = new DOMParser().parseFromString(local,'text/html');
+                        const text = node => node?.textContent?.replace(/\s+/g,' ').trim();
+                        const body = document.querySelector('.article-body');
+                        const original = expected.querySelector('.article-body');
+                        if (!body || !original) return null;
+                        const actualText = text(body);
+                        const sample = [...original.querySelectorAll('p')].map(text).filter(s=>s.length>=35);
+                        return {titleEqual:text(document.querySelector('h1')) === text(expected.querySelector('h1')),
+                          descriptionEqual:document.querySelector('meta[name="description"]')?.content === expected.querySelector('meta[name="description"]')?.content,
+                          checked:sample.filter(s=>actualText.includes(s)).length,total:sample.length};
+                      },local);
+                      assert(visible?.titleEqual && visible.descriptionEqual && visible.checked >= Math.max(1,visible.total-2),JSON.stringify(visible));
+                      item.paragraphs = visible.checked;
+                      const imgs = page.locator('.article-hero-image, .article-body img').filter({visible:true});
+                      const imageResult = await imgs.evaluateAll(async all => {
+                        const sample = all.filter((img,i) => i<2 || i===all.length-1);
+                        return Promise.all(sample.map(async img => {
+                          img.loading='eager';
+                          await img.decode();
+                          return img.naturalWidth;
+                        }));
+                      });
+                      assert(imageResult.length && imageResult.every(Boolean),'Representative image failed');
+                      item.images = imageResult.length;
+                      const summary = page.locator('.article-mobile-toc summary');
+                      if (await summary.isVisible()) await summary.click();
+                      const link = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                      item.toc = await link.isVisible();
+                      if (item.toc) {
+                        const hash = await link.getAttribute('href');
+                        await link.click({timeout:8000});
+                        assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(hash));
+                      }
+                      const tables = await page.evaluate(local => {
+                        const expected = new DOMParser().parseFromString(local,'text/html');
+                        const norm = node => node?.textContent?.replace(/\s+/g,' ').trim();
+                        const body = document.querySelector('.article-body');
+                        const orig = expected.querySelector('.article-body');
+                        const get = root => [...root.querySelectorAll('table')].map(t=>[...t.querySelectorAll('th,td')].map(norm));
+                        const sources = root => [...root.querySelectorAll('a[href^="https://"]')].map(a=>a.getAttribute('href')).sort();
+                        return {actual:get(body),expected:get(orig),actualSources:sources(body),expectedSources:sources(orig)};
+                      },local);
+                      assert(tables.expected.length > 0);
+                      assert.deepEqual(tables.actual,tables.expected,'Table data differ from verified source');
+                      assert.deepEqual(tables.actualSources,tables.expectedSources,'Official source links differ from source');
+                      item.tables=tables.actual.length;
+                      const live = (l) => origin+'/germany/' + l + '/' + slug;
+                      for(const l of ['ja','en']) assert.equal(await page.locator('head link[rel="alternate"][hreflang="'+l+'"]').getAttribute('href'),live(l));
+                      if (await page.locator('.article-body table').first().isVisible()) {
+                        await page.locator('.article-body table').first().scrollIntoViewIfNeeded();
+                      }
+                      assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
+                      assert.deepEqual(errors,[]);
+                      assert.deepEqual(maps,[]);
+                      item.ok=true;
+                    } catch (error) {
+                      item.ok=false;
+                      item.error=String(error).slice(0,700);
+                    } finally {
+                      outcomes.push(item);
+                      console.log(JSON.stringify(item));
+                      await page.close();
+                    }
+                  }
+                } finally { await context.close(); }
+              }
+            }));
+          } finally { await browser.close(); }
+          assert.equal(await manifest(), before,'Production deployment changed during testing');
+          assert.equal(outcomes.length, slugs.length * 6);
+          console.log(JSON.stringify({deployment:before,cases:outcomes.length,
+            passed:outcomes.filter(x=>x.ok).length, images:outcomes.filter(x=>x.ok).reduce((a,x)=>a+x.images,0),
+            tables:outcomes.filter(x=>x.ok).reduce((a,x)=>a+x.tables,0)}));
+          assert(outcomes.every(x=>x.ok),'One or more cases require investigation');
+          JS

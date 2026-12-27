@@ -103,14 +103,15 @@ function renderSpotPhotos(record, index, {escape, imageAttributes, photoCredit})
   const pictures = pair.map(({src, label, alt, panorama, focusTop})=>{
     const thumb = panorama ? src : src.replace(/\.webp$/, '-480w.webp');
     if (!photoCredit(src) || !photoCredit(thumb)) throw new Error('Missing photo credit for ' + src);
-    return `<a class="article-inline-image-zoom ks-snap" href="${escape(src)}" target="_blank" rel="noopener noreferrer">
+    return `<figure><a class="article-inline-image-zoom ks-snap" href="${escape(src)}" target="_blank" rel="noopener noreferrer">
       <img ${imageAttributes(thumb, alt, 'ks-preview' + (focusTop ? ' ks-top' : panorama ? ' ks-panorama' : ''))}>
       <span>${escape(label)}</span>
-    </a>`;
+    </a>
+    <figcaption><details><summary>写真の出典</summary>
+      <div><strong>${escape(alt)}</strong>${photoCredit(src)}</div>
+    </details></figcaption></figure>`;
   }).join('');
-  const sources = pair.map(({src, alt})=>`<div><strong>${escape(alt)}</strong>${photoCredit(src)}</div>`).join('');
-  return `<figure class="ks-pair"><div class="ks-duo">${pictures}</div>
-    <figcaption><details><summary>写真の出典</summary>${sources}</details></figcaption></figure>`;
+  return `<div class="ks-pair ks-duo">${pictures}</div>`;
 }
 
 export function renderCarnival(record, {escape, imageAttributes, photoCredit}) {

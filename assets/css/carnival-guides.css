@@ -124,3 +124,6 @@ html[data-theme="dark"] :is(.ks-panel,.ks-places,.ks-filter) {
 .ks-places .ks-point .ks-pair .article-photo-credit span {cursor:auto}
 .ks-places .ks-point .ks-duo img.ks-top {object-position:center top}
 .ks-places .ks-point .ks-duo img.ks-panorama {object-position:18% center}
+.ks-places .ks-point .ks-duo figure {min-width:0;width:100%}
+.ks-places .ks-point .ks-duo figcaption {padding:5px 10px}
+.ks-places .ks-point .ks-duo :is(summary,details) {overflow-wrap:anywhere;white-space:normal}

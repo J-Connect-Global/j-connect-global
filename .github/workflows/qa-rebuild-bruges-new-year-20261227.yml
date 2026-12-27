@@ -1,4 +1,4 @@
-name: QA: Rebuild Bruges New Year transport and January parade
+name: "QA: Rebuild Bruges New Year transport and January parade"
 on:
   pull_request:
     types: [opened, synchronize]

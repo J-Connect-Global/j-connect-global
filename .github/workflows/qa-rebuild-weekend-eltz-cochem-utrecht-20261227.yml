@@ -1,0 +1,149 @@
+name: Rebuild bilingual weekend travel photo captions
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-rebuild-weekend-eltz-cochem-utrecht-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/rebuild-weekend-eltz-cochem-utrecht-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Check captions in both gallery assets
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json
+          for lang, alts in {
+              "ja": ["谷の向こうから見たエルツ城（2017年撮影）","コッヘムのマルクト広場（2011年撮影）","夜のユトレヒトのドム教会と広場（2013年撮影）"],
+              "en": ["Eltz Castle seen across the valley (2017)","The market square in Cochem (2011)","Utrecht’s Dom Church and square at night (2013)"],
+          }.items():
+              src = Path(f"assets/data/duesseldorf-weekend-trips-venue-galleries-{lang}.json").read_text()
+              for alt in alts:
+                  assert alt in src, (lang, alt)
+              print("Three captions verified", lang)
+          PY
+      - name: Record regenerated public files
+        run: |
+          python3 - <<'PY'
+          import base64
+          import difflib
+          import json
+          import subprocess
+          from pathlib import Path
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          import re
+          allowed = {"assets/data/duesseldorf-weekend-trips-venue-galleries-ja.json", "assets/data/duesseldorf-weekend-trips-venue-galleries-en.json", "sitemap.xml", "content/registry/living.json", "assets/data/search-index-en.json", "assets/data/search-index.json"}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
+          assert {"assets/data/duesseldorf-weekend-trips-venue-galleries-ja.json", "assets/data/duesseldorf-weekend-trips-venue-galleries-en.json"} <= set(changed), changed
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('PIC_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('PIC_CHUNK', encoded[index:index + 3000])
+              print('PIC_END', path)
+          PY
+      - run: npm run validate
+      - run: |
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Check both editions at three widths
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/jc-caption-http.log 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          const origin = 'http://127.0.0.1:8765';
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
+          try {
+            for (const lang of ['ja', 'en']) {
+              for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({viewport:{width,height:900}});
+                const errors = [], maps = [];
+                page.on('pageerror', error => errors.push(error.message));
+                page.on('request', request => {
+                  const url = new URL(request.url());
+                  if (['maps.googleapis.com','maps.google.com'].includes(url.hostname) ||
+                      url.hostname === 'www.google.com' && url.pathname.startsWith('/maps')) maps.push(url.href);
+                });
+                try {
+                  const response = await page.goto(origin+'/germany/'+lang+'/living/duesseldorf-weekend-trips/',{waitUntil:'domcontentloaded'});
+                  assert.equal(response.status(),200);
+                  assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                  const text = page.locator('.article-body');
+                  const summary = page.locator('.article-mobile-toc summary');
+                  if (await summary.isVisible()) await summary.click();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                  await toc.click({timeout:8000});
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
+                  const photoCounts = [];
+                  for(const index of [16,17,20]){
+                    const group = text.locator('[data-article-gallery="duesseldorf-weekend-trips-venue-galleries:'+index+'"]');
+                    await group.scrollIntoViewIfNeeded();
+                    await group.locator('a.article-inline-image-zoom').nth(1).waitFor({state:'attached',timeout:15000});
+                    const captions = lang === 'ja'
+                      ? {"16":["谷の向こうから見たエルツ城（2017年撮影）"],"17":["コッヘムのマルクト広場（2011年撮影）"],"20":["夜のユトレヒトのドム教会と広場（2013年撮影）"]}
+                      : {"16":["Eltz Castle seen across the valley (2017)"],"17":["The market square in Cochem (2011)"],"20":["Utrecht’s Dom Church and square at night (2013)"]};
+                    const shown = await group.textContent();
+                    for(const value of captions[index]) assert(shown.includes(value),value);
+                    const launch = group.locator('a.article-inline-image-zoom').first();
+                    const first = new URL(await launch.getAttribute('href'),origin).pathname;
+                    const second = new URL(await group.locator('a.article-inline-image-zoom').nth(1).getAttribute('href'),origin).pathname;
+                    await launch.click();
+                    const dialog = page.locator('#jc-article-image-dialog[open]');
+                    const next = dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+                    const photo = async () => new URL(await dialog.locator('img').evaluate(async img=>{await img.decode();return img.src;})).pathname;
+                    assert.equal(await photo(),first);
+                    await next.click();
+                    assert.equal(await photo(),second);
+                    await page.keyboard.press('ArrowLeft');
+                    assert.equal(await photo(),first);
+                    await page.keyboard.press('Escape');
+                    await dialog.waitFor({state:'hidden',timeout:8000});
+                    photoCounts.push(await group.locator('a.article-inline-image-zoom').count());
+                  }
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
+                  assert.deepEqual(errors,[]);
+                  assert.deepEqual(maps,[]);
+                  console.log(JSON.stringify({lang,width,photos:photoCounts,toc:true,gallery:true}));
+                } finally { await page.close(); }
+              }
+            }
+          } finally { await browser.close(); }
+          JS

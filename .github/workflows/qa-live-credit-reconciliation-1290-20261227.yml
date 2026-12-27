@@ -96,37 +96,77 @@ jobs:
                       const sample=await imgs.evaluateAll(async all=>Promise.all(all.slice(0,4).map(async img=>{img.loading='eager';await img.decode();return img.naturalWidth;})));
                       assert(sample.length&&sample.every(Boolean),'Representative image failed');item.images=sample.length;
                       const family=slug.startsWith('living/');
-            const galleries=page.locator('.article-body .article-editorial-photo-gallery');
-            const sizes=await galleries.evaluateAll(nodes=>nodes.map(n=>n.querySelectorAll('img').length));
-            assert.deepEqual(sizes,family?[9,8,9]:[3]);
-            const credited=family?galleries.locator('figure'):page.locator('.article-body figure').filter({has:page.locator('img[src*="cologne-skating-real-20261205"]')});
-            assert.equal(await credited.count(),family?26:1);
-            const checks=await credited.evaluateAll(async figures=>Promise.all(figures.map(async figure=>{
-              const img=figure.querySelector('img'), credit=figure.querySelector('.article-photo-credit');
-              img.loading='eager';await img.decode();
-              return {decoded:img.naturalWidth>0&&img.naturalHeight>0,alt:img.alt.trim().length>0,credit:credit?.textContent.trim().length>0&&credit.getClientRects().length>0&&getComputedStyle(credit).visibility==='visible',links:[...credit?.querySelectorAll('a[href]')||[]].map(n=>n.href),caption:credit?.textContent||'',fallback:img.classList.contains('is-fallback-image')};
-            })));
-            assert(checks.every(c=>c.decoded&&c.alt&&c.credit&&!c.fallback&&c.links.some(l=>/creativecommons\.org\/licenses\//.test(l))&&c.links.some(l=>!l.includes('creativecommons.org'))),'Credited image or visible license missing');
-            if(!family)assert(checks[0].caption.includes('Christoph Seelbach')&&checks[0].links.includes('https://creativecommons.org/licenses/by-sa/4.0/'));
-            item.creditedImages=checks.length;
-            const thumbs=family?await galleries.evaluateAll(nodes=>nodes.map(n=>n.querySelector('a.article-inline-image-zoom').getAttribute('href'))):['/assets/images/events/cologne-skating-real-20261205.webp'];
+            // Guide photos are already present in the static HTML. Their runtime
+            // enhancement moves supporting figures into a strip and hides overflow
+            // until the lightbox is opened; verify the user-visible caption there.
             const dlg=page.locator('#jc-article-image-dialog');
-            for(const href of thumbs){
-              const thumb=page.locator('.article-body a.article-inline-image-zoom').filter({has:page.locator('img[src="'+href+'"]')}).first();
-              await thumb.scrollIntoViewIfNeeded();
-              await thumb.click({timeout:8000});
-              await dlg.waitFor({state:'visible',timeout:8000});
-              const preview=dlg.locator('.jc-article-lightbox-canvas img');
-              await preview.waitFor({state:'visible',timeout:8000});
-              assert.equal(await preview.evaluate(n=>n.src),new URL(href,url).href);
+            const preview=dlg.locator('.jc-article-lightbox-canvas img');
+            async function checkPreview(expected){
+              await preview.waitFor({state:'visible',timeout:10000});
+              await page.waitForFunction(h=>document.querySelector('#jc-article-image-dialog .jc-article-lightbox-canvas img')?.src===h,expected.href,{timeout:10000});
               assert(await preview.evaluate(async n=>{await n.decode();return n.naturalWidth>0&&n.naturalHeight>0;}));
+              assert.equal(await preview.getAttribute('alt'),expected.alt);
+            }
+            async function fitControls(){
               await dlg.getByRole('button',{name:lang==='ja'?'原寸表示':'Actual size',exact:true}).click();
               assert(await dlg.evaluate(n=>n.classList.contains('is-actual-size')));
               await dlg.getByRole('button',{name:lang==='ja'?'全体表示':'Fit to screen',exact:true}).click();
               assert(!(await dlg.evaluate(n=>n.classList.contains('is-actual-size'))));
+            }
+            async function closeDialog(){
               await dlg.locator('.jc-article-lightbox-close').click();
               await dlg.waitFor({state:'hidden',timeout:8000});
-              item.galleries=(item.galleries||0)+1;
+            }
+            if(family){
+              const galleries=page.locator('.article-body .guide-gallery.is-gallery-ready[data-article-gallery="inline"]');
+              await page.waitForFunction(()=>document.querySelectorAll('.article-body .guide-gallery.is-gallery-ready[data-article-gallery="inline"]').length===3,null,{timeout:15000});
+              const sizes=await galleries.evaluateAll(nodes=>nodes.map(n=>n.querySelectorAll('figure').length));
+              assert.deepEqual(sizes,[9,8,9]);
+              let total=0;
+              for(let i=0;i<3;i++){
+                const gallery=galleries.nth(i), figures=gallery.locator('figure');
+                const expected=await figures.evaluateAll(nodes=>nodes.map(figure=>{
+                  const image=figure.querySelector('img'), credit=figure.querySelector('.article-photo-credit'), anchor=figure.querySelector('a.article-inline-image-zoom');
+                  return {href:anchor.href,alt:image.alt,caption:credit?.textContent.trim(),links:[...credit?.querySelectorAll('a[href]')||[]].map(n=>n.href)};
+                }));
+                assert(expected.every(c=>c.alt.trim()&&c.caption&&c.links.some(l=>/creativecommons\.org\/licenses\//.test(l))&&c.links.some(l=>!l.includes('creativecommons.org'))),'Static source/alt missing');
+                const thumb=gallery.locator('a.article-inline-image-zoom').first();
+                await thumb.scrollIntoViewIfNeeded();
+                await thumb.click({timeout:8000});
+                await dlg.waitFor({state:'visible',timeout:8000});
+                for(let j=0;j<expected.length;j++){
+                  await checkPreview(expected[j]);
+                  const credit=dlg.locator('.jc-article-gallery-caption .article-photo-credit');
+                  assert(await credit.isVisible(),'Gallery caption is not visible');
+                  assert.equal((await credit.textContent()).trim(),expected[j].caption);
+                  assert.deepEqual(await credit.locator('a[href]').evaluateAll(nodes=>nodes.map(n=>n.href)),expected[j].links);
+                  assert.equal((await dlg.locator('.jc-article-gallery-position').textContent()).trim(),(j+1)+' / '+expected.length);
+                  total++;
+                  if(j===0)await fitControls();
+                  if(j+1<expected.length)await dlg.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true}).click();
+                }
+                await closeDialog();
+                item.galleries=(item.galleries||0)+1;
+              }
+              assert.equal(total,26);item.creditedImages=total;
+            }else{
+              const galleries=page.locator('.article-body .article-editorial-photo-gallery');
+              assert.deepEqual(await galleries.evaluateAll(nodes=>nodes.map(n=>n.querySelectorAll('img').length)),[3]);
+              const fig=page.locator('.article-body figure').filter({has:page.locator('img[src*="cologne-skating-real-20261205"]')});
+              assert.equal(await fig.count(),1);
+              const credit=fig.locator('.article-photo-credit');
+              assert(await credit.isVisible());
+              const expected=await fig.evaluate(figure=>{
+                const img=figure.querySelector('img'), credit=figure.querySelector('.article-photo-credit');
+                return {href:figure.querySelector('a.article-inline-image-zoom').href,alt:img.alt,caption:credit.textContent,links:[...credit.querySelectorAll('a[href]')].map(n=>n.href)};
+              });
+              assert(expected.alt.trim()&&expected.caption.includes('Christoph Seelbach')&&expected.links.includes('https://creativecommons.org/licenses/by-sa/4.0/')&&expected.links.some(l=>!l.includes('creativecommons.org')));
+              await fig.locator('a.article-inline-image-zoom').scrollIntoViewIfNeeded();
+              await fig.locator('a.article-inline-image-zoom').click({timeout:8000});
+              await dlg.waitFor({state:'visible',timeout:8000});
+              await checkPreview(expected);
+              await fitControls();await closeDialog();
+              item.creditedImages=1;item.galleries=1;
             }
             const summary=page.locator('.article-mobile-toc summary');
                       if(await summary.isVisible())await summary.click();

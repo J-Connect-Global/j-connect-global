@@ -7,7 +7,7 @@ summary: "2027年の公式支給日、申請なし支給の段階導入、支給
 status: "published"
 published: true
 published_at: "2026-10-27"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 last_verified: "2026-11-14"
 next_review: "2027-01-27"
 canonical_url: "/germany/ja/living/kindergeld-auszahlungstermine-2027/"
@@ -31,6 +31,10 @@ official_sources:
     url: "https://www.bundesregierung.de/breg-de/aktuelles/kindergeld-ohne-antrag-2412916"
   - title: "連邦議会：2027年所得税改革法案の審議状況"
     url: "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-de-einkommensteuerreform-1217520"
+  - title: "所得税法第66条：児童手当の額（2026年12月27日確認）"
+    url: "https://www.gesetze-im-internet.de/estg/__66.html"
+  - title: "連邦政府：所得税改革2027の法案審議状況（2026年12月18日更新、12月27日確認）"
+    url: "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/einkommensteuerreform-2027-2451192"
 image: "/assets/img/living/kindergeld-auszahlungstermine-2027-photo-20261202.webp"
 image_credit: "J-Connect"
 ---
@@ -44,7 +48,7 @@ image_credit: "J-Connect"
 - Kindergeld番号の最後の数字が支給日の目安です。銀行口座番号や子どもの誕生日ではありません。
 - 末尾0は月初、末尾9は月末に近い日程です。
 - 表の日付は連邦雇用庁が公表する送金日です。週末や祝日には入金日が前後することがあり、特定の日に必ず送金される権利があるわけではありません。
-- 支給日と支給額は別の情報です。2026年10月27日時点で公式案内に掲載されている金額を、2027年の確定額と読み替えないでください。
+- 支給日と支給額は別の情報です。12月27日に確認した所得税法第66条の月259ユーロは2026年の額であり、2027年の確定額と読み替えないでください。
 
 ## 2027年の公式支給日
 
@@ -89,7 +93,7 @@ Kindergeldは、対象となる子どもについてFamilienkasseへ申請しま
 
 ## 2027年の支給額と申請方法の変更
 
-支給日表は振込日を示す資料で、支給額を決める資料ではありません。2026年10月27日時点で、2027年1月から月267ユーロ、2028年1月から月272ユーロへ引き上げる案を含む所得税改革法案は、10月8日の連邦議会第1読会後、委員会での審議に回されています。したがって、267ユーロはこの確認時点で確定額ではありません。成立後は連邦雇用庁の公式案内で確認してください。
+支給日表は振込日を示す資料で、支給額を決める資料ではありません。2026年12月27日に確認した所得税法第66条では月259ユーロです。2027年1月から月267ユーロ、2028年1月から月272ユーロへ引き上げる案を含む所得税改革法案について、連邦政府の12月18日更新の案内では、連邦議会・連邦参議院での手続きはまだ完了していません。267ユーロと272ユーロは予定額です。成立と実際の適用額は連邦雇用庁の最新案内で確認してください（支給額と法案の状況のみ12月27日追加確認。支給日表の再確認日ではありません）。
 
 一方、申請なしの児童手当支給を可能にする法案は、連邦議会が2026年7月9日に可決し、連邦参議院も同年9月25日に同意しました。政府の公式案内では2027年に2段階で導入され、まず春から（連邦議会の案内では2027年3月から）すでに児童手当を受けている家庭の第2子以降、2027年末に第1子へ広げる予定です（2026年11月14日確認）。具体的な対象条件と例外は[連邦政府の公式案内](https://www.bundesregierung.de/breg-de/aktuelles/kindergeld-ohne-antrag-2412916)で確認してください。
 
@@ -145,3 +149,5 @@ Kindergeldは、対象となる子どもについてFamilienkasseへ申請しま
 - [連邦財務省：申請なし支給の導入計画](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/03/2026-03-18-antragsloses-kindergeld.html)
 - [連邦政府：申請なし支給の導入時期・条件（連邦参議院の同意）](https://www.bundesregierung.de/breg-de/aktuelles/kindergeld-ohne-antrag-2412916)
 - [連邦議会：2027年所得税改革法案の審議状況](https://www.bundestag.de/dokumente/textarchiv/2026/kw41-de-einkommensteuerreform-1217520)
+- [所得税法第66条：児童手当の額（2026年12月27日確認）](https://www.gesetze-im-internet.de/estg/__66.html)
+- [連邦政府：所得税改革2027の法案審議状況（2026年12月18日更新、12月27日確認）](https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/einkommensteuerreform-2027-2451192)

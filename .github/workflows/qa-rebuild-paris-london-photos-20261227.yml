@@ -57,6 +57,8 @@ jobs:
               await context.route('**/*',route=>route.request().url().startsWith(origin+'/')?route.continue():route.abort());
               const page=await context.newPage(),errors=[];
               page.on('pageerror',e=>errors.push(String(e)));
+              page.on('response',r=>{if(r.url().includes(target.name))console.log('PHOTO_RESPONSE '+r.status()+' '+r.url());});
+              page.on('requestfailed',r=>{if(r.url().includes(target.name))console.log('PHOTO_REQUEST_FAILED '+r.url()+' '+r.failure()?.errorText);});
               try{
                 const url=origin+'/germany/'+lang+'/living/'+target.slug+'/';
                 const r=await page.goto(url,{waitUntil:'domcontentloaded'});
@@ -68,7 +70,22 @@ jobs:
                 const image=page.locator('img[src="/assets/images/living/'+target.name+'.webp"]');
                 assert.equal(await image.count(),1);
                 await image.scrollIntoViewIfNeeded();
-                await image.evaluate(e=>e.decode());
+                const expectedFile=target.name+(width<=600?'-480w':width<=960?'-768w':'')+'.webp';
+                const direct=await fetch(origin+'/assets/images/living/'+expectedFile);
+                const bytes=Buffer.from(await direct.arrayBuffer());
+                console.log('PHOTO_FILE '+JSON.stringify({slug:target.slug,lang,width,status:direct.status,bytes:bytes.length,magic:bytes.subarray(0,12).toString('ascii')}));
+                assert.equal(direct.status,200);
+                assert.equal(bytes.subarray(0,4).toString('ascii'),'RIFF');
+                assert.equal(bytes.subarray(8,12).toString('ascii'),'WEBP');
+                try {
+                  await image.evaluate(e=>new Promise((resolve,reject)=>{
+                    if(e.complete&&e.naturalWidth>0){resolve();return;}
+                    const t=setTimeout(()=>reject(new Error(JSON.stringify({src:e.src,currentSrc:e.currentSrc,complete:e.complete,naturalWidth:e.naturalWidth,loading:e.loading,rect:e.getBoundingClientRect().toJSON()}))),15000);
+                    e.addEventListener('load',()=>{clearTimeout(t);resolve();},{once:true});
+                    e.addEventListener('error',()=>{clearTimeout(t);reject(new Error('image error '+e.currentSrc));},{once:true});
+                  }));
+                  await image.evaluate(e=>e.decode());
+                }catch(e){console.log('PHOTO_DOM '+JSON.stringify(await image.evaluate(e=>({src:e.src,currentSrc:e.currentSrc,picture:e.parentNode.outerHTML,complete:e.complete,naturalWidth:e.naturalWidth,scrollY:window.scrollY,rect:e.getBoundingClientRect().toJSON()}))));throw e;}
                 const info=await image.evaluate(e=>({nw:e.naturalWidth,nh:e.naturalHeight,w:e.getBoundingClientRect().width,h:e.getBoundingClientRect().height,left:e.getBoundingClientRect().left,right:e.getBoundingClientRect().right,src:new URL(e.currentSrc).pathname,alt:e.alt,scroll:document.documentElement.scrollWidth}));
                 assert(info.nw>0&&info.nh>0&&info.alt.trim());
                 assert(Math.abs(info.w/info.h-target.aspect)<0.04,JSON.stringify(info));

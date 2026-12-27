@@ -316,7 +316,7 @@ KlimaErlebnisParkで身近な自然を観察する日と、体験館MutReiferei�
 
 **小学生、糸や工作に興味のある幼児｜屋内／晴天は公園も｜車で25〜40分**
 
-綿が糸になる実演は改修中も邸宅Herrenhausで見られます。工場棟Hohe Fabrikは2026年12月4日に屋根裏を部分公開。光と糸の展示「Entgrenzungen」は開催中の土日祝に11時30分〜16時30分の毎時30分から。屋根裏へは工場棟の新しい屋外エレベーターを利用できます。紡績機の常設展は改修中です。展示の公開範囲と時刻は2026年12月27日にLVRで確認しました。
+綿が糸になる実演は改修中も邸宅Herrenhausで見られます。工場棟Hohe Fabrikは2026年12月4日に屋根裏を部分公開。全館は2026年12月23日から2027年1月1日まで休館し、1月2日に再開。光と糸の展示「Entgrenzungen」は開館する土日祝に11時30分〜16時30分の毎時30分から。屋根裏へは工場棟の新しい屋外エレベーターを利用できます。紡績機の常設展は改修中です。展示の公開範囲と時刻は2026年12月27日にLVRで確認しました。
 
 - **施設・所在地**　Textilfabrik Cromford · Cromforder Allee 24, 40878 Ratingen [地図](https://maps.google.com/?q=Cromforder%20Allee%2024%2C%2040878%20Ratingen)
 - **料金・予約**　改修期間は金額を来館者が決める方式（Zahl, was Du willst）。有料ワークショップは別。 一般券は公式ショップまたは窓口。家族向け講座はイベント欄から日付を選ぶ。
@@ -324,7 +324,7 @@ KlimaErlebnisParkで身近な自然を観察する日と、体験館MutReiferei�
 - **ベビーカー**　邸宅裏にスロープ・エレベーター。中庭は石畳、邸宅の屋根裏の教室は階段のみ。
 - **おむつ交換・授乳**　交換台の公表を確認できず。 授乳室と交換台は窓口へ（02102 86449-205）。
 
-公式案内　[料金・家族向けプログラム](https://www.lvr.de/industriemuseum/textilfabrik-cromford/) ／ [アクセス・建物内の段差](https://www.lvr.de/industriemuseum/textilfabrik-cromford/besuch/) ／ [工場棟の部分公開](https://www.lvr.de/industriemuseum/textilfabrik-cromford/ausstellungen/entgrenzungen/)
+公式案内　[料金・家族向けプログラム](https://www.lvr.de/industriemuseum/textilfabrik-cromford/) ／ [アクセス・建物内の段差](https://www.lvr.de/industriemuseum/textilfabrik-cromford/besuch/) ／ [工場棟の部分公開](https://www.lvr.de/industriemuseum/textilfabrik-cromford/ausstellungen/entgrenzungen/) ／ [年末年始の休館・再開案内](https://www.lintorfer.eu/textilfabrik-letzte-oeffentliche-fuehrung/)
 
 ### アルテ・ドムバッハ製紙博物館
 

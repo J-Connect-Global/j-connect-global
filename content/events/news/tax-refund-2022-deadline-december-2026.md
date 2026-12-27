@@ -28,6 +28,14 @@ official_sources:
     url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/steuererklaerung-wer-sie-wann-beim-finanzamt-abgeben-muss-24899"
   - title: "連邦財務省：租税通則法 第170条（課税期間の時効の始まり）"
     url: "https://ao.bundesfinanzministerium.de/ao/2022/Abgabenordnung/Vierter-Teil/Dritter-Abschnitt/Erster-Unterabschnitt/II/Paragraf-170/inhalt.html"
+  - title: "ELSTER：電子滞在許可証でのログイン（2026年12月27日確認）"
+    url: "https://www.elster.de/eportal/helpGlobal?themaGlobal=help"
+  - title: "連邦司法省：所得税法第25条（提出方法・署名、2026年12月27日確認）"
+    url: "https://www.gesetze-im-internet.de/estg/__25.html"
+  - title: "NRW州税務当局：連邦財務省の用紙を探す手順（2026年12月27日確認）"
+    url: "https://www.finanzamt.nrw.de/node/1393"
+  - title: "連邦財務省：フォームセンター（2022年分、2026年12月27日確認）"
+    url: "https://www.formulare-bfinv.de/"
 related_articles: ["income-tax-return-germany","tax-id-steuernummer-steuerklasse","germany-january-2027-changes","altersvorsorgedepot-2027"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -39,7 +47,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-21"
+updated_at: "2026-12-27"
 last_verified: "2026-12-21"
 canonical_url: "/germany/ja/events/news/tax-refund-2022-deadline-december-2026/"
 official_url: "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_est_ufa_10_2022"
@@ -72,7 +80,7 @@ NRW州税務当局は、申告義務のない人が自分から申告する場�
 
 - **2022年分** — 2026年12月31日まで
 - **2023年分** — 2027年12月31日まで
-- **2022年分は今年が最後のチャンス** — 郵送によるELSTERの本人確認には最長2週間ほど。未登録なら早めに手続きを
+- **2022年分は今年が最後のチャンス** — 郵送での本人確認には最長2週間ほど。締切直前はオンライン本人確認か、紙での提出が可能かを確認
 
 出典：NRW州財務行政、ELSTER（2026年12月21日確認）
 
@@ -135,9 +143,15 @@ ELSTERの2022年分手引きは、夫婦双方が給与を受け取り、一方�
 3. **費用の記録を集める**：通勤の距離と日数、在宅勤務の日数、仕事のための買い物の領収書などです。
 4. **12月31日までに送信する**：ELSTERなら、夜でも送信できます。送信した控えは保存しておきましょう。
 
+締切直前にELSTERのアカウントがない場合は、まずオンライン本人確認が使えるかを確認してください。ELSTERはオンライン機能を使える電子滞在許可証（eAT）でのログインにも対応しています。PINと対応するスマートフォンなどが必要です。郵送の有効化コードが年末までに届くとは限らないため、手続きが終わらない場合は次の提出方法も確認しましょう。
+
+2022年の収入が給与のみで電子提出の義務がない人は、紙の申告書でも提出できます。NRW州税務当局の案内に沿って、連邦財務省のフォームセンターで「Einkommensteuer 2022 mit allen Anlagen」を選び、必要事項を記入して自筆で署名します。夫婦で合算申告を選ぶ場合は双方の署名が必要です。管轄の税務署に受付時間と持参・郵便受けなどの受付方法を確認し、12月31日までに実際に届く方法で提出してください。投函日や消印だけで期限を満たすとは考えないでください。
+
+事業所得・自営業の所得などがある場合は電子提出義務に該当することがあります。紙で出せると決めつけず、税務署または税理士に確認してください（所得税法第25条、ELSTERの2022年分手引き）。
+
 2023年分の申告は2027年12月31日まで出せます。まとめて2年分を出すこともできるので、この機会に確認してみてください。
 
-## 参考情報（2026年12月21日確認）
+## 参考情報（12月21日確認、追記資料は個別に確認日を記載）
 
 - [ELSTER：2022年分の所得税申告の手引き](https://www.elster.de/eportal/helpGlobal?themaGlobal=help_est_ufa_10_2022)
 - [NRW州税務当局：任意申告の4年期限に関するFAQ](https://www.finanzamt.nrw.de/faq)
@@ -149,5 +163,11 @@ ELSTERの2022年分手引きは、夫婦双方が給与を受け取り、一方�
 - [NRW州財務行政：会社員のための税のヒント](https://www.finanzverwaltung.nrw.de/steuertipps-fuer-arbeitnehmerinnen-und-arbeitnehmer)
 - [消費者センター：確定申告は誰がいつ出すのか](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/steuererklaerung-wer-sie-wann-beim-finanzamt-abgeben-muss-24899)
 - [連邦財務省：租税通則法 第170条](https://ao.bundesfinanzministerium.de/ao/2022/Abgabenordnung/Vierter-Teil/Dritter-Abschnitt/Erster-Unterabschnitt/II/Paragraf-170/inhalt.html)
+
+- [ELSTER：電子滞在許可証でのログイン（2026年12月27日確認）](https://www.elster.de/eportal/helpGlobal?themaGlobal=help)
+- [連邦司法省：所得税法第25条（提出方法・署名、2026年12月27日確認）](https://www.gesetze-im-internet.de/estg/__25.html)
+- [NRW州税務当局：連邦財務省の用紙を探す手順（2026年12月27日確認）](https://www.finanzamt.nrw.de/node/1393)
+
+- [連邦財務省：フォームセンター（2022年分、2026年12月27日確認）](https://www.formulare-bfinv.de/)
 
 本記事は公開情報をもとにした一般的な情報で、税務相談ではありません。個別の判断は、税理士や税金相談の団体にご相談ください。

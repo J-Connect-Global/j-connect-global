@@ -2,7 +2,7 @@ name: Live editorial article checks
 
 on:
   pull_request:
-    types: [opened, synchronize]
+    types: [opened, reopened, synchronize]
     paths:
       - .github/workflows/qa-live-nrw-holidays-20261227.yml
 
@@ -37,8 +37,8 @@ jobs:
           import { chromium } from '@playwright/test';
 
           const origin = 'https://j-connect-global.com';
-          const expected = "81893df9c2454913080bb41b40b19ee06dee0dca";
-          const slugs = ["living/nrw-school-holidays-2026-2027/","living/nrw-public-holidays-2027/","living/duesseldorf-weekend-trips/"];
+          const expected = "34512729940dacd8564ec9e36c47aa74fbf58ee9";
+          const slugs = ["living/duesseldorf-city-guide/"];
           async function manifest() {
             const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
               {cache:'no-store', signal:AbortSignal.timeout(20000)});
@@ -133,6 +133,28 @@ jobs:
                       for(const l of ['ja','en']) assert.equal(await page.locator('head link[rel="alternate"][hreflang="'+l+'"]').getAttribute('href'),live(l));
                       if (await page.locator('.article-body table').first().isVisible()) {
                         await page.locator('.article-body table').first().scrollIntoViewIfNeeded();
+                      }
+                      if(slug.includes('duesseldorf-city-guide')) {
+                        assert.equal(await page.locator('.article-body .article-editorial-photo-gallery').count(),5);
+                        const bodyText = await page.locator('.article-body').innerText();
+                        assert(bodyText.includes('K20'));
+                        assert(bodyText.includes('Rheinbahn') || bodyText.includes('ラインバーン'));
+                        const launch = page.locator('.article-body .article-editorial-photo-gallery a.article-inline-image-zoom').first();
+                        assert(await launch.count());
+                        await launch.scrollIntoViewIfNeeded();
+                        assert(await launch.locator('img').evaluate(async img=>{img.loading='eager';await img.decode();return img.naturalWidth;}));
+                        const photo = new URL(await launch.getAttribute('href'),origin).pathname;
+                        await launch.click();
+                        const dialog=page.locator('#jc-article-image-dialog[open]');
+                        const image=dialog.locator('img');
+                        assert.equal(new URL(await image.evaluate(async img=>{await img.decode();return img.src;})).pathname,photo);
+                        const next=dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+                        assert(await next.isVisible());
+                        await next.click();
+                        assert.notEqual(new URL(await image.evaluate(async img=>{await img.decode();return img.src;})).pathname,photo);
+                        await page.keyboard.press('Escape');
+                        await dialog.waitFor({state:'hidden',timeout:8000});
+                        item.galleries=1;
                       }
                       if(slug.includes('weekend-trips')) {
                         assert.equal(await page.locator('.article-body [data-article-gallery]').count(),33);

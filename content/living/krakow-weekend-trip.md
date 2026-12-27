@@ -39,6 +39,8 @@ image_caption: "中央市場広場にある織物会館｜J-Connect編集部撮�
 
 ![Kraków GłównyからRynek Główny、Wawel、Wisła川沿い、Kazimierzを巡る観光案内図](/assets/images/living/krakow-weekend-trip-guide-map-v2.webp "クラクフ旧市街・川沿いルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
+地図番号（地点の目安）：① 中央駅 ／ ② 中央市場広場 ／ ③ ヴァヴェルの丘 ／ ④ ヴィスワ川沿い（地点の目安） ／ ⑤ カジミエシュ地区。番号は観光の目安で、実際の歩行経路や入口を示すものではありません。
+
 中央駅の南西に旧市街と中央市場があり、さらに南へ歩くとヴァヴェルの丘とヴィスワ川に出ます。ヴァヴェルの丘の南東、ヴィスワ川の北岸に広がるカジミエシュ地区は、旧市街とは異なる宗教と生活の歴史を持ちます。初日は王都と市場、二日目はユダヤ人社会と戦争後の記憶に分けます。
 
 ![旧市街のグロツカ通りに並ぶ歴史的教会](/assets/images/living/grodzka-church-street-editorial-photo.webp "旧市街のグロツカ通りに並ぶ歴史的教会（撮影：J-Connect編集部）")

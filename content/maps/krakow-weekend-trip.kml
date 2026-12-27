@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Kraków · J-Connect</name>
+    <description><![CDATA[<p>準備段階の本文番号と対応する候補地点です。These pins correspond to the numbered paragraph proposed in this draft; representative locations, not exact entrance locations or turn-by-turn directions. Actual My Maps import and publication verification pending.</p><p>Existing route-data coordinates recorded 2026-07-22; © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Other coordinates have not been independently re-surveyed.</p>]]></description>
+    <Placemark>
+      <name>① Kraków Główny</name>
+      <description><![CDATA[<p>① 中央駅 / Kraków Główny</p><p><a href="https://j-connect-global.com/germany/ja/living/krakow-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/krakow-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English guide</a></p><p><a href="https://www.openstreetmap.org/node/206270454">Coordinate source</a></p>]]></description>
+      <Point><coordinates>19.9478862,50.0684238,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Rynek Główny</name>
+      <description><![CDATA[<p>② 中央市場広場 / Rynek Główny</p><p><a href="https://j-connect-global.com/germany/ja/living/krakow-weekend-trip/#%E4%B8%AD%E5%A4%AE%E5%B8%82%E5%A0%B4%E3%81%AF%E4%B8%AD%E4%B8%96%E9%83%BD%E5%B8%82%E3%81%AE%E7%B5%8C%E6%B8%88%E8%A3%85%E7%BD%AE">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/krakow-weekend-trip/#%E4%B8%AD%E5%A4%AE%E5%B8%82%E5%A0%B4%E3%81%AF%E4%B8%AD%E4%B8%96%E9%83%BD%E5%B8%82%E3%81%AE%E7%B5%8C%E6%B8%88%E8%A3%85%E7%BD%AE">English guide</a></p><p><a href="https://www.openstreetmap.org/way/201133718">Coordinate source</a></p>]]></description>
+      <Point><coordinates>19.9371069,50.0615174,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Wawel Hill</name>
+      <description><![CDATA[<p>③ ヴァヴェルの丘 / Wawel Hill</p><p><a href="https://j-connect-global.com/germany/ja/living/krakow-weekend-trip/#%E7%8E%8B%E3%81%AE%E4%B8%98%E3%81%A7%E3%83%9D%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89%E3%81%AE%E7%89%A9%E8%AA%9E%E3%82%92%E8%A6%8B%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/krakow-weekend-trip/#%E7%8E%8B%E3%81%AE%E4%B8%98%E3%81%A7%E3%83%9D%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89%E3%81%AE%E7%89%A9%E8%AA%9E%E3%82%92%E8%A6%8B%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/2270819">Coordinate source</a></p>]]></description>
+      <Point><coordinates>19.9360223,50.0544051,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Vistula riverfront (representative point)</name>
+      <description><![CDATA[<p>④ ヴィスワ川沿い（地点の目安） / Vistula riverfront (representative point)</p><p><a href="https://j-connect-global.com/germany/ja/living/krakow-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/krakow-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English guide</a></p><p><a href="https://www.openstreetmap.org/way/247800795">Coordinate source</a></p>]]></description>
+      <Point><coordinates>19.9342686,50.051074,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Kazimierz</name>
+      <description><![CDATA[<p>⑤ カジミエシュ地区 / Kazimierz</p><p><a href="https://j-connect-global.com/germany/ja/living/krakow-weekend-trip/#%E3%82%AB%E3%82%B8%E3%83%9F%E3%82%A8%E3%82%B7%E3%83%A5%E3%82%92-%E9%9B%B0%E5%9B%B2%E6%B0%97-%E3%81%A7%E6%B6%88%E8%B2%BB%E3%81%97%E3%81%AA%E3%81%84">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/krakow-weekend-trip/#%E3%82%AB%E3%82%B8%E3%83%9F%E3%82%A8%E3%82%B7%E3%83%A5%E3%82%92-%E9%9B%B0%E5%9B%B2%E6%B0%97-%E3%81%A7%E6%B6%88%E8%B2%BB%E3%81%97%E3%81%AA%E3%81%84">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/3915088">Coordinate source</a></p>]]></description>
+      <Point><coordinates>19.9446185,50.0517373,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -51,6 +51,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![Praha hlavní nádražíからOld Town Square、Charles Bridge、Prague Castle、Vltava川沿いを巡る観光案内図](/assets/images/living/prague-weekend-trip-guide-map-v2.webp "プラハ旧市街・城ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
+地図番号（地点の目安）：① 中央駅 ／ ② 旧市街広場周辺 ／ ③ カレル橋 ／ ④ プラハ城の地区 ／ ⑤ マラー・ストラナ地区。番号は観光の目安で、実際の歩行経路や入口を示すものではありません。
+
 中央駅の西側に旧市街広場があり、さらに西へ進むとカレル橋とヴルタヴァ川です。対岸の丘には城、麓にはマラー・ストラナ地区が広がります。初日は商人と市民の旧市街、二日目は城から麓へ下り、王権と宗教の景観を見ます。
 
 ## まず決める2日間の組み立て

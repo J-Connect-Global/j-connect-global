@@ -8,7 +8,7 @@ summary: "ストラスブールを、大聖堂、川の産業、フランスと�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/strasbourg-weekend-trip/"
@@ -32,7 +32,10 @@ official_sources:
     url: "https://www.batorama.com/en/informations/access-and-contact"
   - title: "Visit Strasbourg：天文時計の見学案内（2026年12月15日確認）"
     url: "https://www.visitstrasbourg.fr/en/things-to-see-and-do/visiting/places-to-visit/other-places-to-visit/f223007613_the-astronomical-clock-strasbourg/"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+image_caption: "ヴォーバン堰から見たイル川とポン・クヴェール。三つの塔を目印にプティット・フランスへ歩けます。2015年7月撮影。"
+image: "/assets/img/living/strasbourg-vauban.webp"
+image_alt: "ヴォーバン堰から見たストラスブールの屋根付き橋とイル川"
+image_credit: "Elizaveta Butryn / Wikimedia Commons / CC BY-SA 4.0"
 ---
 
 # ストラスブール1泊2日｜旧市街とフランス・ドイツ文化をたどる
@@ -111,7 +114,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 路面電車で歴史地区をつなぐ
 
-![ストラスブールの低床路面電車から降り、旧市街と新市街を歩く週末旅行者](/assets/images/living/strasbourg-tram-arrival-editorial-v1.webp "路面電車は中世の島、十九世紀の新市街、現代の国境地域を日常的につなぐ。AI生成の編集イメージ。実際の現地写真ではありません。")
+![夜のオム・ド・フェール電停で、交差する線路と円形の屋根](/assets/images/living/strasbourg-homme-de-fer-tram-stop-2022.webp "旧市街のトラム乗換地点、オム・ド・フェール。円い屋根の周りに乗り場があるので、案内板には行き先も表示されているか確かめましょう。2022年4月撮影。")
 
 ストラスブールの路面電車は、中心部の自動車交通を減らし、公共空間を歩行者へ戻す都市政策と結び付いています。路線の一部はライン川を越えてドイツ側へ続き、かつて争われた国境を日常の通勤・買物で越えられます。
 

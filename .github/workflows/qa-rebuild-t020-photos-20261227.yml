@@ -19,6 +19,35 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
+      - name: Produce and record responsive photo assets
+        run: |
+          python3 - <<'PY'
+          import base64, json, subprocess
+          from pathlib import Path
+          try:
+              from PIL import Image, ImageOps
+          except ImportError:
+              Image = None
+          for source in sorted(Path('.qa-photo-inputs').glob('*.jpg')):
+              base = Path('assets/images/living') / source.stem
+              for width in (0, 768, 480):
+                  dest = Path(str(base) + (f'-{width}w' if width else '') + '.webp')
+                  if Image:
+                      with Image.open(source) as raw:
+                          im = ImageOps.exif_transpose(raw).convert('RGB')
+                          if width:
+                              im = im.resize((width, round(im.height*width/im.width)), Image.Resampling.LANCZOS)
+                          im.save(dest, format='WEBP', quality=82, method=6)
+                  else:
+                      args = ['convert', str(source), '-auto-orient']
+                      if width: args += ['-resize', f'{width}x']
+                      subprocess.run(args + ['-strip', '-quality', '82', str(dest)], check=True)
+                  data = base64.b64encode(dest.read_bytes()).decode()
+                  sha = subprocess.check_output(['git', 'hash-object', str(dest)]).decode().strip()
+                  print('E002_BEGIN', str(dest), sha)
+                  for i in range(0, len(data), 3000): print('E002_CHUNK', data[i:i+3000])
+                  print('E002_END', str(dest))
+          PY
       - run: npm ci --ignore-scripts
       - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
       - name: Record regenerated public files

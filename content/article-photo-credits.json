@@ -19412,9 +19412,11 @@
       "author": "Alvesgaspar",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "縮小・JPEG再圧縮（同ライセンスで掲載）。",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
       "files": [
-        "/assets/images/living/prague-astronomical-clock-2016.jpg"
+        "/assets/images/living/prague-astronomical-clock-2016.webp",
+        "/assets/images/living/prague-astronomical-clock-2016-768w.webp",
+        "/assets/images/living/prague-astronomical-clock-2016-480w.webp"
       ]
     },
     {
@@ -19424,9 +19426,11 @@
       "author": "Andrzej19",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "縮小・JPEG再圧縮（同ライセンスで掲載）。",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
       "files": [
-        "/assets/images/living/prague-charles-bridge-2018.jpg"
+        "/assets/images/living/prague-charles-bridge-2018.webp",
+        "/assets/images/living/prague-charles-bridge-2018-768w.webp",
+        "/assets/images/living/prague-charles-bridge-2018-480w.webp"
       ]
     },
     {
@@ -19436,9 +19440,11 @@
       "author": "Mstyslav Chernov",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "縮小・JPEG再圧縮（同ライセンスで掲載）。",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
       "files": [
-        "/assets/images/living/prague-mala-strana-tram-2012.jpg"
+        "/assets/images/living/prague-mala-strana-tram-2012.webp",
+        "/assets/images/living/prague-mala-strana-tram-2012-768w.webp",
+        "/assets/images/living/prague-mala-strana-tram-2012-480w.webp"
       ]
     }
   ,
@@ -19449,9 +19455,11 @@
       "author": "Tadeusz Rudzki",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "縮小・JPEG再圧縮（同ライセンスで掲載）。",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
       "files": [
-        "/assets/images/living/warsaw-vistula-boulevards-2017.jpg"
+        "/assets/images/living/warsaw-vistula-boulevards-2017.webp",
+        "/assets/images/living/warsaw-vistula-boulevards-2017-768w.webp",
+        "/assets/images/living/warsaw-vistula-boulevards-2017-480w.webp"
       ]
     },
     {
@@ -19461,9 +19469,11 @@
       "author": "Zygmunt Put",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "縮小・JPEG再圧縮（同ライセンスで掲載）。",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
       "files": [
-        "/assets/images/living/krakow-szeroka-street-2020.jpg"
+        "/assets/images/living/krakow-szeroka-street-2020.webp",
+        "/assets/images/living/krakow-szeroka-street-2020-768w.webp",
+        "/assets/images/living/krakow-szeroka-street-2020-480w.webp"
       ]
     }
   ]

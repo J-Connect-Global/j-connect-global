@@ -19403,6 +19403,78 @@
       "files": [
         "/assets/images/events/n050-heat-cost-allocator-2004.jpg"
       ]
+    }
+  ,
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Prague_September_2016-14.jpg",
+      "source_title": "Prague September 2016-14.jpg",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/living/prague-astronomical-clock-2016.webp",
+        "/assets/images/living/prague-astronomical-clock-2016-768w.webp",
+        "/assets/images/living/prague-astronomical-clock-2016-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Charlesbridge,praha,czechia.jpg",
+      "source_title": "Charlesbridge,praha,czechia.jpg",
+      "author": "Andrzej19",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/living/prague-charles-bridge-2018.webp",
+        "/assets/images/living/prague-charles-bridge-2018-768w.webp",
+        "/assets/images/living/prague-charles-bridge-2018-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tram_in_the_old_city_center,_Prague._Prague,_Czech_Republic,_Western_Europe._October_23,_2012.jpg",
+      "source_title": "Tram in the old city center, Prague. Prague, Czech Republic, Western Europe. October 23, 2012.jpg",
+      "author": "Mstyslav Chernov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/living/prague-mala-strana-tram-2012.webp",
+        "/assets/images/living/prague-mala-strana-tram-2012-768w.webp",
+        "/assets/images/living/prague-mala-strana-tram-2012-480w.webp"
+      ]
+    }
+  ,
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:POL_Warszawa_Vistula_Boulevards_47.jpg",
+      "source_title": "POL Warszawa Vistula Boulevards 47.jpg",
+      "author": "Tadeusz Rudzki",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/living/warsaw-vistula-boulevards-2017.webp",
+        "/assets/images/living/warsaw-vistula-boulevards-2017-768w.webp",
+        "/assets/images/living/warsaw-vistula-boulevards-2017-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Szeroka_street,_view_from_S,_Kazimierz,_Krak%C3%B3w,_Poland.jpg",
+      "source_title": "Szeroka street, view from S, Kazimierz, Kraków, Poland.jpg",
+      "author": "Zygmunt Put",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/living/krakow-szeroka-street-2020.webp",
+        "/assets/images/living/krakow-szeroka-street-2020-768w.webp",
+        "/assets/images/living/krakow-szeroka-street-2020-480w.webp"
+      ]
     },
     {
       "source_name": "Wikimedia Commons",

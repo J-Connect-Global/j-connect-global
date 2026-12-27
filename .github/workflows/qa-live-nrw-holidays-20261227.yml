@@ -37,8 +37,8 @@ jobs:
           import { chromium } from '@playwright/test';
 
           const origin = 'https://j-connect-global.com';
-          const expected = "33f1b8a34ce67cce9573cf41ec47ce1a8a635e6f";
-          const slugs = ["living/nrw-school-holidays-2026-2027/","living/nrw-public-holidays-2027/"];
+          const expected = "81893df9c2454913080bb41b40b19ee06dee0dca";
+          const slugs = ["living/nrw-school-holidays-2026-2027/","living/nrw-public-holidays-2027/","living/duesseldorf-weekend-trips/"];
           async function manifest() {
             const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
               {cache:'no-store', signal:AbortSignal.timeout(20000)});
@@ -117,16 +117,49 @@ jobs:
                         const orig = expected.querySelector('.article-body');
                         const get = root => [...root.querySelectorAll('table')].map(t=>[...t.querySelectorAll('th,td')].map(norm));
                         const sources = root => [...root.querySelectorAll('a[href^="https://"]')].map(a=>a.getAttribute('href')).sort();
-                        return {actual:get(body),expected:get(orig),actualSources:sources(body),expectedSources:sources(orig)};
+                        const reader = document.querySelector('.reader-pilot') || document;
+                        const expectedReader = expected.querySelector('.reader-pilot') || expected;
+                        const actualSources = new Set(sources(reader));
+                        return {actual:get(body),expected:get(orig),
+                          missingSources:[...new Set(sources(expectedReader))].filter(url=>!actualSources.has(url)),
+                          sourceCount:new Set(sources(expectedReader)).size};
                       },local);
                       assert(tables.expected.length > 0);
                       assert.deepEqual(tables.actual,tables.expected,'Table data differ from verified source');
-                      assert.deepEqual(tables.actualSources,tables.expectedSources,'Official source links differ from source');
+                      assert.deepEqual(tables.missingSources,[],'Official source links missing from body or relocated source section');
+                      item.sources=tables.sourceCount;
                       item.tables=tables.actual.length;
                       const live = (l) => origin+'/germany/' + l + '/' + slug;
                       for(const l of ['ja','en']) assert.equal(await page.locator('head link[rel="alternate"][hreflang="'+l+'"]').getAttribute('href'),live(l));
                       if (await page.locator('.article-body table').first().isVisible()) {
                         await page.locator('.article-body table').first().scrollIntoViewIfNeeded();
+                      }
+                      if(slug.includes('weekend-trips')) {
+                        assert.equal(await page.locator('.article-body [data-article-gallery]').count(),33);
+                        const bodyText = await page.locator('.article-body').innerText();
+                        assert(bodyText.includes('Batorama'));
+                        const photos = [[28,'/assets/images/living/t022-metz.webp'],
+                          [31,'/assets/images/living/t022-nancy.webp'],
+                          [32,'/assets/images/living/strasbourg-cathedral-rose-window-editorial-photo.webp']];
+                        for (const [index,photo] of photos) {
+                          const group = page.locator('[data-article-gallery="duesseldorf-weekend-trips-venue-galleries:'+index+'"]');
+                          await group.scrollIntoViewIfNeeded();
+                          await page.locator('[data-article-gallery="duesseldorf-weekend-trips-venue-galleries:'+index+'"].is-gallery-ready').waitFor({state:'visible',timeout:15000});
+                          const launch = group.locator('a.article-inline-image-zoom[href="'+photo+'"]').first();
+                          await launch.scrollIntoViewIfNeeded();
+                          assert(await launch.locator('img').evaluate(async img=>{img.loading='eager';await img.decode();return img.naturalWidth;}));
+                          await launch.click();
+                          const dialog = page.locator('#jc-article-image-dialog[open]');
+                          const image = dialog.locator('img');
+                          assert.equal(new URL(await image.evaluate(async img=>{await img.decode();return img.src;})).pathname,photo);
+                          const next = dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+                          assert(await next.isVisible());
+                          await next.click();
+                          assert.notEqual(new URL(await image.evaluate(async img=>{await img.decode();return img.src;})).pathname,photo);
+                          await page.keyboard.press('Escape');
+                          await dialog.waitFor({state:'hidden',timeout:8000});
+                        }
+                        item.galleries=3;
                       }
                       assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
                       assert.deepEqual(errors,[]);
@@ -149,6 +182,6 @@ jobs:
           assert.equal(outcomes.length, slugs.length * 6);
           console.log(JSON.stringify({deployment:before,cases:outcomes.length,
             passed:outcomes.filter(x=>x.ok).length, images:outcomes.filter(x=>x.ok).reduce((a,x)=>a+x.images,0),
-            tables:outcomes.filter(x=>x.ok).reduce((a,x)=>a+x.tables,0)}));
+            tables:outcomes.filter(x=>x.ok).reduce((a,x)=>a+x.tables,0),galleries:outcomes.filter(x=>x.ok).reduce((a,x)=>a+(x.galleries||0),0)}));
           assert(outcomes.every(x=>x.ok),'One or more cases require investigation');
           JS

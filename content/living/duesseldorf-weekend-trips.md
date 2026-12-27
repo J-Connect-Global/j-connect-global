@@ -476,7 +476,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ブリュッセル（Bruxelles / Brussel）
 
-初日はMidiからCentralへ移動し、グランプラスと屋根付きのサンチュベール・ギャラリーを歩く。翌朝は観光局の漫画壁画ルートを開き、中心部で好きな絵を3枚選んで巡る。
+初日は中央駅からグランプラスと屋根付きのサンチュベール・ギャラリーへ。翌朝は漫画壁画巡り。観光局の旧市街コースは約5km・3時間。短くするなら広場と小便小僧の周辺に絞る。
 
 :::market-venue-gallery
 ![ブリュッセルのグランプラスの歴史的建物](/assets/images/living/brussels-grand-place-editorial-photo.webp "ブリュッセルの中央広場グランプラス（2025年撮影）（撮影：J-Connect編集部）")
@@ -490,9 +490,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ベルギー・片道**　車 2時間30分〜3時間30分。鉄道・バス 2時間25分〜3時間40分。Eurostar直通またはアーヘン乗換でBruxelles-Midiへ。
-- **おすすめの季節・子連れ**　通年。雨の時期は回廊を組み込む。幼児連れなら壁画を探す区間を短くして広場で休憩。南駅（Midi）と中央駅（Central）は別駅なので帰路の乗車駅を確認。
-- **現地予算と予約**　大人1人1日€25〜55。広場と屋外の漫画壁画巡りは予約不要。国際列車は行き帰りを日付指定で検索する。
-- **現地の目印**　グランプラス、Grand-Place, 1000 Bruxelles。[施設・観光局の公式案内](https://www.visit.brussels/en/visitors/plan-your-trip/comic-strip-trail/comic-strip-trail-historical-centre) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B9%E3%80%81Grand-Place%2C%201000%20Bruxelles%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
+- **おすすめの季節・子連れ**　通年。雨なら回廊へ。Winter Wondersは2027年1月3日まで、通常12〜22時。12月31日と1月3日は18時閉場。幼児連れはBourseのベビーコーナーも利用できる。
+- **現地予算と予約**　1日€25〜55。壁画巡りと冬市会場への入場は無料。国際列車は南駅発を含め、帰路の駅と時刻を日付指定で確認。
+- **現地の目印**　グランプラス、Grand-Place, 1000 Bruxelles。[施設・観光局の公式案内](https://www.visit.brussels/en/visitors/plan-your-trip/comic-strip-trail/comic-strip-trail-historical-centre) ／ [冬市の開催時間・行き方](https://www.winterwonders.be/en/practical-info) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B9%E3%80%81Grand-Place%2C%201000%20Bruxelles%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ### ディナン（Dinant）
 

@@ -14,6 +14,10 @@ official_sources:
     url: "https://bahnbau-nrw.deutschebahn.com/projekte/gebuendelte-baumassnahmen-2027-die-siegstrecke.html"
   - title: "NRW鉄道運行情報：工事と代替交通"
     url: "https://www.zuginfo.nrw/?msg=141105"
+  - title: "DB InfraGO：代行バスの乗車券とDeutschlandticket（2026年12月16日発表）"
+    url: "https://bahnbau-nrw.deutschebahn.com/projekte/gebuendelte-baumassnahmen-2027-die-siegstrecke/aktuelles/es-wird-gebaut-sieben-monate-sperren-wir-die-siegstrecke-und-fassen-etliche-baumassnahmen-an.html"
+  - title: "DB：ケルン中央駅の一般代行バス乗り場案内図（PDF）"
+    url: "https://db.info/downloads/replacement-service-maps/3320.pdf"
 related_articles: ["db-2027-timetable-family-ticket", "germany-train-travel-guide", "deutsche-bahn-delays-why"]
 city: "ケルン・ジーゲン"
 area: "NRW・ラインラント＝プファルツ"
@@ -25,7 +29,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-12-16"
-updated_at: "2026-12-16"
+updated_at: "2026-12-27"
 last_verified: "2026-12-16"
 canonical_url: "/germany/ja/events/news/siegstrecke-closure-2026-2027/"
 official_url: "https://www1.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Troisdorf-Hennef-Siegen-DB-InfraGO-beginnt-im-Dezember-2026-mit-umfassender-Modernisierung-der-Siegstrecke-14101224"
@@ -67,6 +71,10 @@ image_credit: "J-Connect"
 ![荷物を持って駅のホームで列車を待つ旅行者](/assets/images/events/deutsche-bahn-delays-why-scene-20261202.webp "AI生成の編集イメージ。実在の人物・施設・出来事を記録したものではありません。")
 
 直行バスは途中駅に止まらないため、途中の町へ向かう方は各駅停車型の代行バスを選ぶ必要があります。ヘンネフからジーゲン方面のRE 9代行バスは30分間隔が基本ですが、一部はヴィッセン止まりです。大型荷物やベビーカーなどを持つ場合は、バスの輸送条件と乗り換え時間も確認してください。
+
+DB InfraGOの12月16日の案内によると、この工事の代行バスでもDeutschlandticketは引き続き利用でき、乗車券が必要な場合はDB Navigatorで購入できます。代行バスの運行状況は、DBが案内するDB Busradarで確認できます（リアルタイム情報の配信状況によります）。
+
+ケルン中央駅の一般の代行バス案内図は、Breslauer Platz側の出口から右へ進み、バスターミナルのF乗り場へ向かう経路を示しています。ただし、RE 9Xの当日の指定乗り場は経路検索と現地の案内で確認してください。車いすやベビーカーで利用する場合は、乗車する便の設備や積載条件を運行会社へ確認しましょう。自転車は持ち込めない場合もあるため、事前に問い合わせておくと安心です。
 
 ## 出発前に確認する順番
 

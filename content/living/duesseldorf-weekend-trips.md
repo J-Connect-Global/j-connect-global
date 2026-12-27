@@ -439,7 +439,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ユトレヒト（Utrecht）
 
-初日はOudegracht沿いを歩き、橋の上から道路と水面の二層に分かれた街を観察。翌日は中央駅からMaliebaan行き列車の時刻を合わせ、博物館の駅に列車で入る。
+初日は旧運河オウデグラハトを散策し、橋から水辺のテラスを眺める。翌日は鉄道博物館へ。中央駅からMaliebaan行きに乗ると館内の駅に着く。
 
 :::market-venue-gallery
 ![ユトレヒトの運河沿いにある水辺の低いテラスと建物](/assets/images/living/utrecht-oudegracht-canal-editorial-photo.webp "ユトレヒトの旧運河オウデグラハト（2026年撮影）（撮影：J-Connect編集部）")
@@ -450,10 +450,10 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![高台から望む市街（2015年撮影）](/assets/images/living/weekend-travel-20-09.webp "高台から望む市街（2015年撮影）")
 :::
 
-- **オランダ・片道**　車 1時間50分～2時間30分。鉄道・バス 1時間50分～2時間20分。Utrecht Centraalへ国際列車。
-- **おすすめの季節・子連れ**　通年。雨なら鉄道博物館の日を先に。運河沿いの低いテラスには階段があるため、ベビーカーは上段の通りを基本に。博物館への直通列車が合わなければ市バスも選べる。
-- **現地予算と予約**　大人1人1日€25～60。博物館公式のTicketsへ。中央駅からの列車はNSで別途乗車券と時刻を確認。
-- **現地の目印**　Spoorwegmuseum, Maliebaanstation 16, Utrecht。[施設・観光局の公式案内](https://www.spoorwegmuseum.nl/en/visit/visitor-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Spoorwegmuseum%2C%20Maliebaanstation%2016%2C%20Utrecht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **オランダ・片道**　車 1時間50分〜2時間30分。公共交通 1時間50分〜2時間20分。中央駅から博物館への列車は別途NS乗車券が必要。市バスならStadsschouwburg下車。
+- **おすすめの季節・子連れ**　通年。雨なら博物館を先に。運河沿いは階段があるので、ベビーカーは上段の通りへ。博物館は通常火〜日10〜17時。
+- **現地予算と予約**　1日€25〜60。2027年1月3日までのWinter Stationは€22、Museumkaartは€2.50加算。入場時間の予約が必要。大晦日10〜17時、元日12〜18時。
+- **現地の目印**　Spoorwegmuseum, Maliebaanstation 16, Utrecht。[施設・観光局の公式案内](https://www.spoorwegmuseum.nl/en/visit/visitor-information/) ／ [Winter Stationの予約・時間](https://www.spoorwegmuseum.nl/en/ontdek/nu-in-het-museum/winter-station/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Spoorwegmuseum%2C%20Maliebaanstation%2016%2C%20Utrecht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### デルフト（Delft）
 

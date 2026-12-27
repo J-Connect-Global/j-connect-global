@@ -1,0 +1,63 @@
+name: Rebuild three 2027 event guides
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-rebuild-1002-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/rebuild-1002-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build
+      - name: Record regenerated public files
+        run: |
+          python3 - <<'PY'
+          import base64
+          import difflib
+          import json
+          import subprocess
+          from pathlib import Path
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = ["assets/data/search-index-en.json","assets/data/search-index.json","content/english/events.json","germany/en/events/eko-haus-autumn-2026/index.html","germany/en/events/gamescom-2026-cologne-guide/index.html","germany/en/events/index.html","germany/en/events/natsu-hikari-japan-festival-cologne/index.html","germany/en/living/index.html","germany/ja/events/eko-haus-autumn-2026/index.html","germany/ja/events/gamescom-2026-cologne-guide/index.html","germany/ja/events/index.html","germany/ja/events/natsu-hikari-japan-festival-cologne/index.html","germany/ja/living/index.html","content/registry/events.json","sitemap.xml"]
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert set(changed) <= set(allowed), changed
+          assert set(["germany/en/events/eko-haus-autumn-2026/index.html","germany/en/events/gamescom-2026-cologne-guide/index.html","germany/en/events/natsu-hikari-japan-festival-cologne/index.html","germany/ja/events/eko-haus-autumn-2026/index.html","germany/ja/events/gamescom-2026-cologne-guide/index.html","germany/ja/events/natsu-hikari-japan-festival-cologne/index.html"]) <= set(changed), changed
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate

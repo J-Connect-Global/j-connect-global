@@ -31,6 +31,12 @@ official_sources:
     url: "https://www.rijksmuseum.nl/en/tickets/articles"
   - title: "I amsterdam：自転車利用"
     url: "https://www.iamsterdam.com/en/travel-stay/getting-around/cycling-in-amsterdam"
+  - title: "国立美術館：エレベーターのある入口（2026年12月27日確認）"
+    url: "https://www.rijksmuseum.nl/en/visit/accessibility/access-to-the-museum"
+  - title: "ゴッホ美術館：介助者の入館券（2026年12月27日確認）"
+    url: "https://www.vangoghmuseum.nl/en/visit/frequently-asked-questions"
+  - title: "アンネ・フランクの家：階段と車椅子で入れる範囲（2026年12月27日確認）"
+    url: "https://www.annefrank.org/en/museum/accessibility-museum/physical-accessibility/"
 image_caption: "プリンセン運河とレギュリールス運河が交わる場所。水面に沿うれんがの橋と家の幅を見比べてみましょう。2022年1月撮影。"
 image: "/assets/images/living/amsterdam-prinsengracht-winter-2022.webp"
 image_credit: "Fons Heijnsbroek / Wikimedia Commons / CC0 1.0"
@@ -96,10 +102,16 @@ image_credit: "Fons Heijnsbroek / Wikimedia Commons / CC0 1.0"
 
 ![青空の下のアムステルダム国立美術館北側正面](/assets/images/living/amsterdam-rijksmuseum-north-facade-2023-commons.webp "国立美術館の北側正面（2023年撮影）。中央の塔とアーチから建物の規模を感じられます。")
 
-国立美術館は祝日も9:00〜17:00。大人は2026年中25ユーロ、2027年1月1日から26.50ユーロで、18歳以下は無料です。ゴッホ美術館は12月31日9:00〜17:00、1月1日11:00〜18:00。どちらも無料入館の対象者を含めて時間枠の予約が必要です。元日の朝から鑑賞したいなら国立美術館、昼前に着いて夕方まで過ごしたいならゴッホ美術館を候補にできます。
+国立美術館は祝日も9:00〜17:00。大人は2026年中25ユーロ、2027年1月1日から26.50ユーロで、18歳以下は無料です。ゴッホ美術館は12月31日9:00〜17:00、1月1日11:00〜18:00。無料入館の対象者も原則として時間枠を予約します。国立美術館の友の会会員とICOM・ICOMOSカード所持者、ゴッホ美術館のVincent’s Circles会員は、対象の会員証を提示すれば事前予約なしで入館できます。元日の朝から鑑賞したいなら国立美術館、昼前に着いて夕方まで過ごしたいならゴッホ美術館を候補にできます。
 
 - [国立美術館：開館時間・入館料金・予約](https://www.rijksmuseum.nl/en/visit/practical-info/opening-hours-and-prices)
 - [ゴッホ美術館：年末年始の開館時間と予約](https://www.vangoghmuseum.nl/en/visit/address-and-opening-hours)
+
+階段を避けたい場合は、国立美術館ではミュージアム広場側から建物下の通路に入り、左側にあるエレベーター付き入口へ。ゴッホ美術館では館内で介助が必要な場合、自分の券と一緒に介助者1人分の無料券をオンラインで予約できます。アンネ・フランクの家の旧館と隠れ家は急な階段があり、車椅子や歩行補助具では入れません。新館の企画展や隠れ家の模型は、係員に案内してもらいエレベーターで見学できます。
+
+- [国立美術館：エレベーターのある入口](https://www.rijksmuseum.nl/en/visit/accessibility/access-to-the-museum)
+- [ゴッホ美術館：介助者の入館券](https://www.vangoghmuseum.nl/en/visit/frequently-asked-questions)
+- [アンネ・フランクの家：階段と車椅子で入れる範囲](https://www.annefrank.org/en/museum/accessibility-museum/physical-accessibility/)
 
 この2館の上記案内は2026年12月27日に公式情報で確認しました。
 

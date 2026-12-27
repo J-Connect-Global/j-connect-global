@@ -27,7 +27,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-19"
-updated_at: "2026-12-12"
+updated_at: "2026-12-27"
 last_verified: "2026-12-12"
 canonical_url: "/germany/ja/events/news/db-2027-timetable-family-ticket/"
 official_url: "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065322"
@@ -65,6 +65,10 @@ Deutsche Bahn（DB）は2027年ダイヤの予約を10月14日に始めました
 長距離列車だけなら往復99.99ユーロ・片道59.99ユーロです。長距離区間に加えて近郊鉄道（SPNV）を同じ予約に含める場合は往復143.99ユーロ・片道81.99ユーロで、往復の差額は44ユーロです。近郊鉄道だけの旅行にはこの家族券を利用できません。購入時は出発駅から目的駅までの経路、近郊鉄道の有無と合計金額を確認してください。料金は2026年12月12日にDB公式商品ページで確認しました。
 
 また、対象列車、変更・取消条件、希望列車の座席がまとまって取れるかは、実際の購入画面で確認します。往路と復路を同じ旅行として使えるかも、支払い前に見ておきたい点です。
+
+家族券は販売枠が限られ、混雑する列車では購入できない場合があります。DBの案内では旅行開始日の2日前まで購入できます。年末年始は候補の列車で空席と合計金額を早めに確認し、条件に合わない場合は普通の乗車券や別の発時刻も比べましょう。
+
+[DB｜家族券の販売枠・購入期限（2026年12月27日確認）](https://www.bahn.de/angebot/kinder/familienticket)
 
 ## 通勤・通学向けの長距離定期も値下げ
 

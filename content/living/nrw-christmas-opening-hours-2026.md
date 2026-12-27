@@ -3,11 +3,11 @@ id: "L057"
 title: "ドイツのクリスマス休暇前の準備チェックリスト2026｜NRWのスーパー・薬局・営業時間"
 slug: "nrw-christmas-opening-hours-2026"
 category: "暮らし・買い物"
-summary: "2026年12月24〜27日のNRWの店舗営業時間、学校休暇、食品・子ども用品・薬の準備、公共交通・旅行前のチェックリストをまとめた保存版。"
+summary: "2026年12月24日〜2027年1月3日のNRWの店舗営業日と、年末年始の買い足し・当番薬局・公共交通、学校休暇と家庭の準備を確認できるチェックリスト。"
 status: "published"
 published: true
 published_at: "2026-10-28"
-updated_at: "2026-12-15"
+updated_at: "2026-12-27"
 last_verified: "2026-12-15"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/nrw-christmas-opening-hours-2026/"
@@ -31,6 +31,8 @@ official_sources:
     url: "https://www.rheinbahn.de/"
   - title: "ドイツ鉄道：公式アプリ"
     url: "https://int.bahn.de/en/booking-information/db-navigator"
+  - title: "ラインバーン：クリスマス・大晦日・元日の特別ダイヤ"
+    url: "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
 ---
 
 # ドイツのクリスマス休暇前の準備チェックリスト2026｜NRWのスーパー・薬局・営業時間
@@ -39,7 +41,13 @@ official_sources:
 
 ## まず結論
 
-**12月23日〜1月1日：NRWのスーパーはいつ開く？**
+12月27日から読む方へ：28〜30日の営業日に必要な食品や普段の消耗品を買い足し、1月1日の祝日に備えましょう。NRWの12月31日（木）は法定祝日ではなく、12月24日のような一律14時の上限はありません。ただし、店舗が独自に早く閉めることがあります。1月2日（土）は通常営業が基本で、3日（日）は原則休業です。支店公式ページの対象日と閉店時刻を確認して、買い物の予定を決めてください。
+
+薬局の当番を調べるときは、アポネットの詳細検索（Erweiterte Suche）で郵便番号・日付を指定します。検索距離は直線距離で、当番も急に変わる場合があります。必要な薬の在庫と移動経路を出発前に確認しましょう。
+
+年越しの公共交通：ラインバーンの公式案内では、12月31日は土曜ダイヤが基本で、夜21時から翌朝5時まで多くのバス路線で特別ダイヤを運行する予定です。1月1日は日曜ダイヤに切り替わります。12月28〜30日も学校休暇中のため、利用する路線の時刻を確認してください。行きと帰りの検索日が変わることに注意し、出発直前にもう一度調べましょう。
+
+**12月23日〜1月3日：NRWのスーパーはいつ開く？**
 
 12月24日（木）の一般小売店の営業時間は、NRW州法で原則14時までです。実際にはもっと早く閉まる店舗もあります。12月23日までに食品・日用品・常用薬を準備する予定を立てましょう。必要になったら当番薬局や時間外診療を利用できます。
 
@@ -50,9 +58,11 @@ official_sources:
 | 12月25日（金） | 法定祝日・原則休業 | 事前準備した食品、日用品で過ごす |
 | 12月26日（土） | 法定祝日・原則休業 | 当番薬局や例外店舗を必要に応じ確認 |
 | 12月27日（日） | 日曜・原則休業 | 追加の買い足しは営業店舗を検索 |
-| 12月28日（月） | 通常営業が基本 | 営業時間と在庫を確認して買い足す |
-| 12月31日（木） | 店舗ごとに確認 | 年末の短縮営業を確認 |
+| 12月28日（月）〜30日（水） | 通常営業が基本 | 営業時間と在庫を確認して買い足す |
+| 12月31日（木） | 平日・店独自の短縮営業あり | 年末の短縮営業を確認 |
 | 2027年1月1日（金） | 法定祝日・原則休業 | 元日の食事・交通を準備 |
+| 1月2日（土） | 通常営業が基本 | 日曜の分も必要なものを買う |
+| 1月3日（日） | 日曜・原則休業 | 例外店舗・当番薬局を確認 |
 
 対象はNRW州です。他州へ出かける場合は目的地の州法・店舗の公式サイトも確認してください。駅・空港やガソリンスタンド等に例外営業がある場合も、通常のスーパーと品ぞろえや営業時間は異なります。NRW州法では駅・空港の店舗も24日は原則17時までで、日曜・祝日は主に旅行用品として認められた品目が対象です。「駅なら通常のスーパーと同じ物を終日買える」とは考えず、店舗ごとの案内を確認してください。
 
@@ -152,9 +162,11 @@ official_sources:
 
 ## 公式情報・参考ソース
 
-- [NRW州：店舗営業時間法（LÖG NRW）](https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/)（2026年12月15日確認）
-- [NRW州：日曜・祝日法](https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/)（2026年11月29日確認）
-- [NRW州教育省：学校休暇](https://bass.schule.nrw/191.htm)（2026年11月29日確認）
-- [アポネット：薬局の緊急当番検索](https://www.aponet.de/notdienstsuche)（2026年11月29日確認）
+- [NRW州：店舗営業時間法（LÖG NRW）](https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/)（2026年12月27日確認）
+- [NRW州：日曜・祝日法](https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/)（2026年12月27日確認）
+- [NRW州教育省：学校休暇](https://bass.schule.nrw/191.htm)（2026年12月27日確認）
+- [アポネット：薬局の緊急当番検索](https://www.aponet.de/notdienstsuche)（2026年12月27日確認）
 - [ラインバーン：運行案内](https://www.rheinbahn.de/)（2026年11月29日確認）
 - [ドイツ鉄道：公式アプリ](https://int.bahn.de/en/booking-information/db-navigator)（2026年11月29日確認）
+
+- [ラインバーン：クリスマス・大晦日・元日の特別ダイヤ](https://www.rheinbahn.de/fahren/verbindungen/weihnachten)（2026年12月27日確認）

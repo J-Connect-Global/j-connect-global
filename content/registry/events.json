@@ -3118,8 +3118,8 @@
     "id": "C005",
     "content_type": "column",
     "category": "季節・文化",
-    "title": "ドイツの冬時間は10月25日から｜「1時間戻る」日に暮らしはどう変わる？",
-    "summary": "2026年10月25日、ドイツは夏時間から標準時へ。時計を1時間戻す仕組み、日本との時差、日曜の朝に確認したい機器や予定を、季節の暮らしとして紹介します。",
+    "title": "ドイツの夏時間・冬時間2027｜3月28日・10月31日と日本との時差",
+    "summary": "2027年のドイツは3月28日に夏時間、10月31日に標準時へ切り替わります。日本との時差7・8時間、時計の調整、深夜移動やオンライン会議の注意点を2026年の例とあわせて解説します。",
     "official_sources": [
       {
         "title": "欧州委員会ドイツ代表部：時間変更と2026年の日程",
@@ -3128,6 +3128,14 @@
       {
         "title": "ドイツ物理工学研究所：法定時刻と夏時間の仕組み",
         "url": "https://www.ptb.de/cms/fileadmin/internet/presse_aktuelles/broschueren/zur_zeit/Flyer_Zeit_2017_web-print.pdf"
+      },
+      {
+        "title": "EU官報：2027〜2031年の夏時間日程（2026年12月27日確認）",
+        "url": "https://eur-lex.europa.eu/eli/C/2026/1660"
+      },
+      {
+        "title": "EU理事会：時間変更廃止提案の審議状況（2026年8月20日までの資料）",
+        "url": "https://www.consilium.europa.eu/en/policies/seasonal-time-changes/"
       }
     ],
     "related_articles": [
@@ -3137,8 +3145,8 @@
     "city": "ドイツ全土",
     "area": "ドイツ全土",
     "location": "",
-    "event_date": "2026-10-25 夏時間終了",
-    "next_review": "2027-10-01",
+    "event_date": "2027-03-28 夏時間開始／2027-10-31 夏時間終了",
+    "next_review": "2027-03-22",
     "tags": [
       "冬時間",
       "時間変更",
@@ -3151,7 +3159,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-19",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-10-19",
     "canonical_url": "/germany/ja/events/columns/germany-winter-time-2026/",
     "official_url": "https://germany.representation.ec.europa.eu/zeitumstellung_de",
@@ -3167,7 +3175,7 @@
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
       "last_reviewed_at": "2026-10-19",
-      "next_review_due": "2027-10-01"
+      "next_review_due": "2027-03-22"
     },
     "image": "/assets/img/events/germany-winter-time-2026.webp",
     "image_alt": "秋の朝にアナログ時計を調整する手",
@@ -6563,7 +6571,7 @@
     },
     "title": "11月のドイツはなぜ静か？｜万聖節・国民哀悼の日・死者の日曜日と、ダンスが禁止される「静かな祝日」",
     "category": "季節・文化",
-    "summary": "11月のドイツには、亡くなった人を思う日が続きます。NRWでは11月1日の万聖節、戦争などの犠牲者を悼む国民哀悼の日、プロテスタントの死者の日曜日が「静かな祝日」とされ、ダンスのイベントや市場などが時間を区切って禁止されます。2026年の日付、NRWの決まり、墓地に灯るろうそくの意味を紹介します。",
+    "summary": "NRWの2027年11月は1日の万聖節、14日の国民哀悼の日、21日の死者の日曜日。静かな祝日の市場・スポーツ・ダンスの時間制限、追悼の文化、イベントを確認する方法を紹介します。",
     "published_at": "2026-10-29",
     "last_verified": "2026-11-06",
     "tags": [
@@ -6577,7 +6585,7 @@
       "ドイツ雑学",
       "季節文化"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "germany-public-holidays-by-state",
       "germany-sunday-rest-shops-closed",
@@ -6585,7 +6593,7 @@
     ],
     "city": "NRW（ノルトライン＝ヴェストファーレン州）",
     "location": "",
-    "event_date": "2026-11-01 万聖節／11-15 国民哀悼の日／11-22 死者の日曜日",
+    "event_date": "2027-11-01 万聖節／11-14 国民哀悼の日／11-21 死者の日曜日",
     "official_url": "https://www.duesseldorf.de/ordnungsamt/gewerbe/feiertage1",
     "official_sources": [
       {
@@ -6595,6 +6603,14 @@
       {
         "title": "NRW州：日曜日と祝日に関する法律",
         "url": "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
+      },
+      {
+        "title": "ドイツ戦没者墓地維持国民同盟：国民哀悼の日の日付規則（2026年12月27日確認）",
+        "url": "https://www.volksbund.de/erinnern-gedenken/volkstrauertag"
+      },
+      {
+        "title": "プロテスタント教会暦：2027年の死者の日曜日（2026年12月27日確認）",
+        "url": "https://kirchenjahr-evangelisch.de/ewigkeitssonntag/2027/"
       }
     ],
     "image": "/assets/img/events/quiet-holidays-november-germany.webp",

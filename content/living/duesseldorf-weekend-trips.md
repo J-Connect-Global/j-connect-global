@@ -422,7 +422,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### デ・ホーヘ・フェルウェ国立公園（Otterlo）
 
-初日はオッテルローに荷物を置き、園内の白い自転車で森とヒースの景色をめぐる。翌日はクレラー＝ミュラー美術館を主目的にし、入園日数と美術館券の組み合わせを予約前に比較。
+初日は白い自転車で森とヒースへ。翌日はクレラー＝ミュラー美術館へ。元日は美術館が休みなので園内散策を中心に。
 
 :::market-venue-gallery
 ![デ・ホーヘ・フェルウェ国立公園の砂地とデ・ウェット将軍像](/assets/images/living/t022-veluwe.webp "デ・ホーヘ・フェルウェ国立公園の砂地とデ・ウェット将軍像（2009年撮影）")
@@ -432,10 +432,10 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![ミュゼオンダーの樹木展示（2012年撮影）](/assets/images/living/weekend-travel-19-05.webp "ミュゼオンダーの樹木展示（2012年撮影）")
 :::
 
-- **オランダ・片道**　車 1時間30分～2時間。鉄道・バス オッテルロー入口まで2時間15分～3時間。Arnhemでバスに乗換、Ingang Otterloを検索。
-- **おすすめの季節・子連れ**　11〜3月は公園9〜18時、白い自転車9:30〜17:30。冬もオッテルロー入口を確認。子供用は補助輪なし、後部チャイルドシート付きもある。短距離なら園内中心とMuseonderへ。
-- **現地予算と予約**　大人1人1日€30～65。入園は13歳以上が2026年€13.85、2027年€14.35。入口での支払いはカードのみ。クレラー＝ミュラー美術館は別料金なので、公式サイトで入館枠も確認。
-- **現地の目印**　オッテルロー入口, Houtkampweg 9, Otterlo。[施設・観光局の公式案内](https://hogeveluwe.nl/en/plan-your-trip/admission-prices) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%83%83%E3%83%86%E3%83%AB%E3%83%AD%E3%83%BC%E5%85%A5%E5%8F%A3%2C%20Houtkampweg%209%2C%20Otterlo%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **オランダ・片道**　車 1時間30分〜2時間。鉄道・バスは入口まで2時間15分〜3時間。Arnhem Centraalから105番、Otterlo Rotondeで106番に乗換。
+- **おすすめの季節・子連れ**　11〜3月は公園9〜18時、最終入園17時。地下博物館Museonderは2027年1月4日から改装休館。子連れの短い散策は園内中心へ。
+- **現地予算と予約**　1日€30〜65。13歳以上の入園は2026年€13.85、2027年€14.35。入口はカードのみ。美術館は別料金、入館枠は公式で確認。
+- **現地の目印**　オッテルロー入口, Houtkampweg 9, Otterlo。[施設・観光局の公式案内](https://hogeveluwe.nl/en/plan-your-trip/admission-prices) ／ [Museonderの休館案内](https://hogeveluwe.nl/plan-je-bezoek/beleef-het-park/verbouwing-museonder) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%83%83%E3%83%86%E3%83%AB%E3%83%AD%E3%83%BC%E5%85%A5%E5%8F%A3%2C%20Houtkampweg%209%2C%20Otterlo%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### ユトレヒト（Utrecht）
 

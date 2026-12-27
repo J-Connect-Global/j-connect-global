@@ -72,6 +72,10 @@ jobs:
             await new Promise(resolve => setTimeout(resolve, 8000));
           }
           assert(accepted.has(before), 'Unexpected production deployment: ' + before);
+          const sitemapResponse = await fetch(origin+'/sitemap.xml?qa='+Date.now(), {cache:'no-store', signal:AbortSignal.timeout(20000)});
+          assert.equal(sitemapResponse.status,200);
+          const sitemap=await sitemapResponse.text();
+          for(const slug of slugs) for(const lang of ['ja','en']) assert(!sitemap.includes('<loc>'+origin+'/germany/'+lang+'/'+slug+'</loc>'),'Historical noindex route should not be in sitemap');
           const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
           const outcomes = [];
           try {
@@ -139,7 +143,12 @@ jobs:
                       assert.deepEqual(robots.split(',').map(d=>d.trim()).sort(),['follow','noindex']);
                       const alternatives=await page.locator('head link[rel="alternate"][hreflang]').evaluateAll(nodes=>nodes.map(node=>[node.hreflang,node.href]).sort());
                       const ja=origin+'/germany/ja/'+slug;
-                      assert.deepEqual(alternatives,[['en',origin+'/germany/en/'+slug],['ja',ja],['x-default',ja]]);
+                      // These historical pages intentionally have sitemap_visible=false and noindex.
+                      // The generator and validate-production-seo require reciprocal hreflang on sitemap pairs only.
+                      assert.deepEqual(alternatives,[['ja',ja],['x-default',ja]]);
+                      const other=lang==='ja'?'en':'ja';
+                      assert.equal(await page.locator('a.edition-link[data-edition]').getAttribute('href'),'/germany/'+other+'/'+slug);
+                      assert.equal(await page.locator('a.edition-link[data-edition]').getAttribute('lang'),other);
                       assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
                       assert.deepEqual(errors,[]);
                       assert.deepEqual(maps,[]);

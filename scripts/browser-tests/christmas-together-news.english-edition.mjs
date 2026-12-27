@@ -5,10 +5,19 @@ for (const language of ['ja', 'en']) {
   test(`Christmas Eve explainer is listed with two venues and credited archive photos (${language})`, async ({ page }) => {
     const hub = `/germany/${language}/events/`;
     const route = `${hub}news/nrw-christmas-together-2026/`;
-    await openRoute(page, hub);
-    await expect(page.locator(`a[href="${route}"]`).first()).toBeVisible();
-
-    await openRoute(page, route);
+    await openRoute(page, `${hub}?section=news#news`);
+    const newsLink = page.locator(`#newsGrid a[href="${route}"]`);
+    await expect(newsLink).toHaveCount(1);
+    // Mobile lists reveal 12 cards at a time; follow the real pagination control.
+    const showMore = page.locator('#newsGrid + .jc-show-more');
+    const cardCount = await page.locator('#newsGrid > [data-news-card]').count();
+    for (let attempt = 0; attempt < cardCount && !(await newsLink.isVisible()); attempt++) {
+      await expect(showMore).toBeVisible();
+      await showMore.click();
+    }
+    await expect(newsLink).toBeVisible();
+    await newsLink.click();
+    await expect(page).toHaveURL(url => url.pathname === route);
     const body = page.locator('.article-body');
     await expect(body).toBeVisible();
     const venues = body.locator('table').first();

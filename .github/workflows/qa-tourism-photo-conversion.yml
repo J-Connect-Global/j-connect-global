@@ -1,0 +1,60 @@
+name: QA only - licensed tourism photo conversion
+on:
+  push:
+    branches:
+      - qa/paris-london-photo-conversion-20261227
+permissions:
+  contents: read
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        photo: [paris-louvre-pavillon-horloge-2025, london-westminster-thames-2025]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          sparse-checkout: |
+            .qa-tourism-photo
+          persist-credentials: false
+      - name: Convert the visually reviewed JPEG without cropping or upscaling
+        env:
+          PHOTO: ${{ matrix.photo }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess
+          name=os.environ['PHOTO']
+          src=pathlib.Path('.qa-tourism-photo')/(name+'.jpg')
+          sha=subprocess.check_output(['git','hash-object',str(src)],text=True).strip()
+          assert sha in ['97bcc0716f0d7f3ec64a1ab724f0ce7c41651083','8b4df4ef2c9fa768981039510e3bcc462780e794']
+          try:
+              from PIL import Image, ImageOps
+              im=ImageOps.exif_transpose(Image.open(src)).convert('RGB')
+              print('SOURCE '+json.dumps({'name':name,'sha':sha,'size':im.size}))
+              for width, suffix in [(1200,''),(768,'-768w'),(480,'-480w')]:
+                  out=pathlib.Path('/tmp')/(name+suffix+'.webp')
+                  resized=im.copy()
+                  resized.thumbnail((width,100000),Image.Resampling.LANCZOS)
+                  resized.save(out,'WEBP',quality=84,method=6)
+                  print('DIM '+json.dumps({'path':out.name,'size':resized.size}))
+          except ImportError:
+              print('SOURCE '+subprocess.check_output(['identify','-format','%wx%h',str(src)],text=True))
+              for width, suffix in [(1200,''),(768,'-768w'),(480,'-480w')]:
+                  out=pathlib.Path('/tmp')/(name+suffix+'.webp')
+                  subprocess.run(['convert',str(src),'-auto-orient','-strip','-resize',str(width)+'x>', '-quality','84',str(out)],check=True)
+                  print('DIM '+json.dumps({'path':out.name,'size':subprocess.check_output(['identify','-format','%wx%h',str(out)],text=True)}))
+          for suffix in ['', '-768w','-480w']:
+              out=pathlib.Path('/tmp')/(name+suffix+'.webp')
+              data=out.read_bytes()
+              assert data[:4]==b'RIFF' and data[8:12]==b'WEBP' and len(data)<300000
+              sha=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+              payload=base64.b64encode(data).decode()
+              print('PHOTO_BEGIN '+json.dumps({'path':'assets/images/living/'+out.name,'sha':sha,'bytes':len(data)}))
+              for n in range(0,len(payload),4096):
+                  print('PHOTO_CHUNK '+payload[n:n+4096])
+              print('PHOTO_END '+out.name)
+          PY

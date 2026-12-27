@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
+import { parse } from 'parse5';
 import { chromium } from '@playwright/test';
 
 
@@ -133,15 +134,87 @@ for (const path of after) {
   }
 }
 // Measure extracted files, not a zip/tar upload. This build uses existing clips only.
+// Read-only media inventory. Identical bytes do not imply interchangeable URLs.
+const imageSizes=new Map();
+const imageKinds=new Map();
 const footprint={audio:0,images:0,videos:0,other:0};
 for (const path of before) {
   const size=(await stat(join('_site',path))).size;
   if (path.endsWith('.mp3')) footprint.audio+=size;
-  else if (/\.(png|jpe?g|gif|webp|avif|svg|ico)$/i.test(path)) footprint.images+=size;
+  else if (/\.(png|jpe?g|gif|webp|avif|svg|ico)$/i.test(path)) {
+    footprint.images+=size;
+    const ext=path.split('.').at(-1).toLowerCase();
+    const kind=imageKinds.get(ext) || {files:0,bytes:0};
+    kind.files++;
+    kind.bytes+=size;
+    imageKinds.set(ext,kind);
+    const key=ext+':'+size;
+    if(!imageSizes.has(key)) imageSizes.set(key,[]);
+    imageSizes.get(key).push(path);
+  }
   else if (path.endsWith('.mp4')) footprint.videos+=size;
   else footprint.other+=size;
 }
 const currentBytes=Object.values(footprint).reduce((a,b)=>a+b,0);
+const duplicates=[];
+for(const paths of imageSizes.values()) {
+  if(paths.length<2) continue;
+  const matching=new Map();
+  for(const path of paths) {
+    const bytes=await readFile(join('_site',path));
+    const key=hash(bytes);
+    const entry=matching.get(key);
+    if(!entry) matching.set(key,{first:path,count:1,bytes:bytes.length});
+    else {
+      assert(bytes.equals(await readFile(join('_site',entry.first))));
+      entry.count++;
+    }
+  }
+  for(const {count,bytes} of matching.values()) {
+    if(count>1) duplicates.push({extra:count-1,bytes:(count-1)*bytes});
+  }
+}
+assert.equal([...imageKinds.values()].reduce((sum,k)=>sum+k.bytes,0),footprint.images);
+console.log('Image inventory (no URL changes)',JSON.stringify({
+  formats:Object.fromEntries(imageKinds),duplicateGroups:duplicates.length,
+  extraCopies:duplicates.reduce((n,g)=>n+g.extra,0),
+  repeatedBytes:duplicates.reduce((n,g)=>n+g.bytes,0)
+}));
+// Check that the existing local video artwork can serve as a fallback.
+// This is an estimate only. No HTML, image or video is removed or rewritten.
+const fileSet=new Set(before);
+const usedMovies=new Set();
+const usedPosters=new Set();
+const posterPages={ja:0,en:0,other:0};
+let videoElements=0;
+for(const path of before.filter(p=>p.endsWith('.html'))){
+  const html=await readFile(join('_site',path),'utf8');
+  if(!/<video\b/i.test(html)) continue;
+  const lang=path.match(/^germany\/(ja|en)\//)?.[1] || 'other';
+  const stack=[parse(html)];
+  let found=false;
+  while(stack.length){
+    const node=stack.pop();
+    if(node.childNodes) stack.push(...node.childNodes);
+    if(node.tagName!=='video') continue;
+    const attr=(el,name)=>el?.attrs?.find(a=>a.name===name)?.value;
+    const src=attr(node,'src') || attr(node.childNodes.find(c=>c.tagName==='source'),'src');
+    const poster=attr(node,'poster');
+    assert(src?.startsWith('/assets/video/') && fileSet.has(src.slice(1)),'Missing video in '+path);
+    assert(poster?.startsWith('/assets/img/') && fileSet.has(poster.slice(1)),'Missing poster in '+path);
+    usedMovies.add(src.slice(1));
+    usedPosters.add(poster);
+    videoElements++;
+    found=true;
+  }
+  if(found) posterPages[lang]++;
+}
+assert.deepEqual(usedMovies,new Set(videos.map(v=>v.path)),'Review unreferenced video assets');
+console.log('Poster coverage (estimate only)',JSON.stringify({
+  posterPages,videoElements,movies:usedMovies.size,posters:usedPosters.size,
+  sourceBytesExcludingMP4:currentBytes-footprint.videos,
+  candidateBytesExcludingMP4:total-footprint.videos
+}));
 const audioPlan=execFileSync('python3',['scripts/german-audio.py','plan','--store','.cached-audio'],{encoding:'utf8'});
 const plan=JSON.parse(audioPlan.trim().split('\n').at(-1));
 assert(Number.isSafeInteger(plan.missing) && plan.missing>=0);

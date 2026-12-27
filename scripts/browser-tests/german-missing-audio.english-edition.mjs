@@ -37,3 +37,29 @@ for (const language of ['ja', 'en']) {
     await expect(status).toBeHidden();
   });
 }
+
+for (const language of ['ja', 'en']) {
+  test(`German template time ranges use device speech (${language})`, async ({ page }) => {
+    await page.addInitScript(() => {
+      window.jconnectTestSpeech = [];
+      Object.defineProperty(window, 'SpeechSynthesisUtterance', { configurable: true, value: class {
+        constructor(text) { this.text = text; }
+      }});
+      Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: {
+        getVoices: () => [], cancel: () => {},
+        speak: utterance => { window.jconnectTestSpeech.push(utterance.text); utterance.onend?.(); }
+      }});
+    });
+    await page.route('**/assets/audio/de/catalog.js*', route => route.fulfill({ contentType: 'application/javascript', body: 'window.JCGermanClips = {};' }));
+    for (const slug of ['landlord-housing-email-phrases', 'kita-school-inquiry-phrases']) {
+      await openRoute(page, `/germany/${language}/learn-german/${slug}/`);
+      const mail = page.locator('[data-learn-mail]').filter({ hasText: 'von [Uhrzeit] bis [Uhrzeit]' });
+      const example = mail.locator('[data-learn-device-speech]');
+      await expect(example).toHaveAttribute('data-learn-spoken', /von 10 Uhr bis 14 Uhr/);
+      await mail.getByRole('button', { name: language === 'ja' ? 'ドイツ語を聞く' : 'Listen in German', exact: true }).click();
+      await expect.poll(() => page.evaluate(() => window.jconnectTestSpeech.length)).toBe(1);
+      expect(await page.evaluate(() => window.jconnectTestSpeech[0])).toContain('von 10 Uhr bis 14 Uhr');
+      await expect(mail).toContainText('von [Uhrzeit] bis [Uhrzeit]');
+    }
+  });
+}

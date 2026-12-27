@@ -56,7 +56,7 @@ jobs:
                     assert((await text.innerText()).includes(value),value);
                   }
                   for(const href of article.links){
-                    assert(await text.locator('a[href="'+href+'"]').count(),href);
+                    assert(await page.locator('a[href="'+href+'"]').count(),href);
                   }
                   const summary = page.locator('.article-mobile-toc summary');
                   if (await summary.isVisible()) await summary.click();

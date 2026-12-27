@@ -496,7 +496,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ディナン（Dinant）
 
-駅側の川岸から、教会と崖上の要塞を一枚に収める。シャルル・ド・ゴール橋を渡って翌朝に要塞へ。船も目当てなら、運航日に限りクルーズ付き券が選べる。
+駅側の川岸から教会と崖上の要塞を望み、シャルル・ド・ゴール橋を渡る。2027年1月2日までは夕暮れのライトアップも。クルーズ付き券は運航日のみ。
 
 :::market-venue-gallery
 ![城塞から見下ろすムーズ川沿いのディナン](/assets/images/living/t022-dinant.webp "城塞から見下ろすムーズ川沿いのディナン（2017年撮影）")
@@ -509,7 +509,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ベルギー・片道**　車 2時間30分〜3時間30分。鉄道・バス 4時間15分〜5時間30分。Liège-Guillemins、Namurで乗換。
-- **おすすめの季節・子連れ**　川辺と展望なら晴れた日。要塞見学は約90分。ロープウェーは改修で運休中。中心街から408段の階段を上るか、車で山上の無料駐車場へ。館内の段差は事前に確認。 [ディナン要塞への行き方](https://www.citadellededinant.be/actualites/citadelle-de-dinant-mnd)
+- **おすすめの季節・子連れ**　要塞は10〜3月10:00〜16:30、見学約90分。ロープウェーは設備更新で運休中。街から408段か、車で山上の無料駐車場へ。段差を避ける場合は上入口を選び、館内の動線を確認。 [ディナンの冬と要塞への行き方](https://www.citadellededinant.be/actualites/dinant-en-hiver)
 - **現地予算と予約**　大人1人1日€30〜55。基本券は大人€15、4〜12歳€13。当日は上下の窓口で購入可。ハイシーズンのオンライン予約は24時間前まで。
 - **現地の目印**　ディナン要塞の麓、Place Reine Astrid, 5500 Dinant。[施設・観光局の公式案内](https://www.citadellededinant.be/tarifs-horaires) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%83%87%E3%82%A3%E3%83%8A%E3%83%B3%E8%A6%81%E5%A1%9E%E3%81%AE%E9%BA%93%E3%80%81Place%20Reine%20Astrid%2C%205500%20Dinant%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 

@@ -51,7 +51,7 @@ jobs:
                   assert.equal(response.status(),200);
                   assert.equal(await page.locator('html').getAttribute('lang'),lang);
                   const text = page.locator('.article-body');
-                  for(const value of lang==='ja'?['1月1日11:00〜18:00','売り切れた日はキャンセル待ちがありません']:['11:00–18:00 on 1 January','There is no waiting list when tickets sell out']){
+                  for(const value of lang==='ja'?['1月1日11:00〜18:00','6週間先の週のチケットをまとめて発売','売り切れた日はキャンセル待ちがありません']:['11:00–18:00 on 1 January','Tickets for the week six weeks ahead go on sale together','There is no waiting list when tickets sell out']){
                     assert((await text.innerText()).includes(value),value);
                   }
                   for(const href of ['https://www.rijksmuseum.nl/en/visit/practical-info/opening-hours-and-prices','https://www.vangoghmuseum.nl/en/visit/address-and-opening-hours']){
@@ -63,7 +63,7 @@ jobs:
                   await toc.click({timeout:8000});
                   assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
                   const photoCounts = [];
-                  const gallery = text.locator('.article-editorial-photo-gallery');
+                  const gallery = text.locator('.guide-gallery[data-article-gallery="inline"]');
                   await gallery.first().waitFor({state:'visible',timeout:15000});
                   for(const group of await gallery.all()){
                     await group.scrollIntoViewIfNeeded();

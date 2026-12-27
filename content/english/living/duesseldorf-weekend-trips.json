@@ -157,11 +157,11 @@
   "大人1人1日€20〜40。観光局の大人参考料金は€7。2026年11月1日〜2027年3月1日は休園案内がある。開園日と催事はリンク内の庭園公式で確認。": "Adults: €20–40 per person per day. The official adult reference fee is €7. The garden will be closed for a period from 1 November 2026 to 1 March 2027. Opening days and events are confirmed via the official garden website.",
   "日本庭園、Gouverneur Verwilghensingel 15, 3500 Hasselt。": "Japanese garden, Gouverneur Verwilghensingel 15, 3500 Hasselt.",
   "ルーヴェン（Leuven）": "Leuven",
-  "駅からBondgenotenlaanを通って市庁舎前のGrote Marktへ。昼食後は大ベギン会院の小橋と赤れんがの路地へ。": "Walk from Leuven Station along Bondgenotenlaan to the city hall's Grote Markt. After lunch, head south to the Great Beguinage, crossing the bridge over the river and walking through the red-brick houses.",
-  "車 2〜2時間45分。鉄道・バス 2時間20分〜3時間40分。Liège-Guilleminsで国内ICへ乗換。": "By car: 2 to 2 hours 45 minutes. By rail and bus: 2 hours 20 minutes to 3 hours 40 minutes. Transfer at Liège-Guillemins to a domestic IC.",
-  "会院は住宅地で路地は石畳。2026年12月31日は無料の植物園を先に（16時閉園）。元日は植物園休園、会院の散策へ。": "Cobbles jolt small wheels, and the beguinage is residential. On 31 December 2026, visit the free botanical garden first (closes at 16:00). On New Year’s Day the garden is closed, so focus on the beguinage walk.",
+  "駅から市庁舎、昼食後に大ベギン会院の小橋と赤れんがの路地へ。": "Walk from the station to City Hall, then explore the Great Beguinage’s bridges and brick lanes after lunch.",
+  "車2〜2時間45分、公共交通2時間20分〜3時間40分。リエージュで国内ICに乗換。": "Drive 2–2h45 or allow 2h20–3h40 by public transport. Change to a domestic IC train at Liège-Guillemins.",
+  "会院の路地は石畳。大晦日は無料の植物園が16時閉園。雨ならM美術館も11〜16時。元日は両方休み、会院へ。": "The beguinage lanes are cobbled. On New Year’s Eve the free botanical garden closes at 16:00. If it rains, M Leuven opens 11:00–16:00 that day. Both are closed on New Year’s Day, so walk the beguinage.",
   "植物園の開園日（2026-12-26確認）": "Botanical garden hours (checked 26 December 2026)",
-  "大人1人1日€15〜35。散策無料。歴史を聞けるKU Leuvenの週末ガイドは一般€15、予約制。": "Adults: €15 to €35 per person per day. Personal exploration of the grounds is free. For those wanting detailed historical insights, weekend guided tours are available through KU Leuven (general fee: €15).",
+  "1日€15〜35。会院無料、大学の週末ガイド€15（要予約）。": "Allow €15–35 a day. The beguinage is free. The university’s weekend guided tour costs €15 and requires booking.",
   "大ベギン会院、Groot Begijnhof, 3000 Leuven。": "Great Beguinage, Groot Begijnhof, 3000 Leuven.",
   "城や国立公園は、町の駅から入口まで時間がかかります。初日に移動と町歩き、翌朝に予約が必要な見学を置くと、乗り遅れと入場時刻が重なるのを避けられます。": "Castles and national parks require considerable travel time from the town station to the entrance. It is advisable to spend the first day on travel and city walking, and to schedule visits requiring advance booking for the next morning, to avoid missing entry times or arriving late.",
   "ヴィアシェム": "Wierschem",
@@ -849,5 +849,6 @@
   "ヴィラの開館日": "Villa opening dates",
   "メッスの入館料": "Metz admission prices",
   "城の冬季特別日程": "Castle winter hours",
-  "ゲントの冬市": "Ghent winter market"
+  "ゲントの冬市": "Ghent winter market",
+  "M美術館（12/27確認）": " M Leuven hours (checked 27 December 2026)"
 }

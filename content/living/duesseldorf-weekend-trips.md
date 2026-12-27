@@ -319,7 +319,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ルーヴェン（Leuven）
 
-駅からBondgenotenlaanを通って市庁舎前のGrote Marktへ。昼食後は大ベギン会院の小橋と赤れんがの路地へ。
+駅から市庁舎、昼食後に大ベギン会院の小橋と赤れんがの路地へ。
 
 :::market-venue-gallery
 ![ルーヴェンの大ベギン会院を流れるディル川](/assets/images/living/t022-leuven.webp "ルーヴェンの大ベギン会院を流れるディル川（2017年撮影）")
@@ -332,9 +332,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![ディル川と家並み](/assets/images/living/weekend-travel-14-12.webp "ディル川と家並み")
 :::
 
-- **ベルギー・片道**　車 2〜2時間45分。鉄道・バス 2時間20分〜3時間40分。Liège-Guilleminsで国内ICへ乗換。
-- **おすすめの季節・子連れ**　会院は住宅地で路地は石畳。2026年12月31日は無料の植物園を先に（16時閉園）。元日は植物園休園、会院の散策へ。
-- **現地予算と予約**　大人1人1日€15〜35。散策無料。歴史を聞けるKU Leuvenの週末ガイドは一般€15、予約制。
+- **ベルギー・片道**　車2〜2時間45分、公共交通2時間20分〜3時間40分。リエージュで国内ICに乗換。
+- **おすすめの季節・子連れ**　会院の路地は石畳。大晦日は無料の植物園が16時閉園。雨ならM美術館も11〜16時。元日は両方休み、会院へ。[M美術館（12/27確認）](https://www.mleuven.be/en/plan-your-visit/opening-hours-closing-days)
+- **現地予算と予約**　1日€15〜35。会院無料、大学の週末ガイド€15（要予約）。
 - **現地の目印**　大ベギン会院、Groot Begijnhof, 3000 Leuven。[施設・観光局の公式案内](https://www.kuleuven.be/heritage/buildings-and-monuments/grand-beguinage/visit) ／ [植物園の開園日（2026-12-26確認）](https://www.visitleuven.be/en/contact/kruidtuin?start_date=1798412400) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E3%83%99%E3%82%AE%E3%83%B3%E4%BC%9A%E9%99%A2%E3%80%81Groot%20Begijnhof%2C%203000%20Leuven%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ## 1泊2日で行く15か所

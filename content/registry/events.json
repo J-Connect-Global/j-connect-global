@@ -1037,13 +1037,13 @@
     "content_type": "news",
     "source_type": "manual",
     "area": "ドイツ / EU",
-    "summary": "EUの人工知能規則による透明性義務が2026年8月2日から適用。AIチャット、生成画像・音声、ディープフェイクで利用者がどんな表示を見かけるのか、表示が保証しないことも含めて解説します。",
+    "summary": "EUのAI透明性ルールを、AIチャット・生成コンテンツ・ディープフェイクの事例で説明。2026年12月2日に終わった限定猶予と、任意のEU表示アイコンの見方も整理します。",
     "url": "/germany/ja/events/news/eu-ai-act-transparency-august-2026/",
     "markdown_path": "/content/events/news/eu-ai-act-transparency-august-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "EU人工知能規則",
@@ -1083,6 +1083,10 @@
       {
         "title": "ドイツ連邦政府：2026年8月の新制度",
         "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2448548"
+      },
+      {
+        "title": "欧州委員会｜AI生成・改変コンテンツの任意表示アイコン",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1111,13 +1115,13 @@
     "content_type": "news",
     "source_type": "manual",
     "area": "ドイツ / EU",
-    "summary": "EUの修理促進ルールが2026年7月31日から適用。無料修理の制度ではない点、販売店への法定請求とメーカーへの有料修理の違い、見積り・データ保護・買替え判断を消費者向けに解説します。",
+    "summary": "EUの修理促進指令を受けたドイツのルールを解説。販売店への請求とメーカー修理の違い、購入日の経過規定、時効期間の一度限りの延長を確認できます。",
     "url": "/germany/ja/events/news/eu-right-to-repair-2026-germany/",
     "markdown_path": "/content/events/news/eu-right-to-repair-2026-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "修理",
@@ -1155,8 +1159,24 @@
         "url": "https://eur-lex.europa.eu/EN/legal-content/summary/common-rules-promoting-the-repair-of-goods-and-amending-related-eu-legislation.html"
       },
       {
-        "title": "ドイツ連邦政府：2026年8月の新制度",
-        "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2448548"
+        "title": "ドイツ連邦政府｜修理促進法の概要",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/reparieren-statt-wegwerfen-2415530"
+      },
+      {
+        "title": "ドイツ民法施行法229条72節｜購入契約への経過規定",
+        "url": "https://www.gesetze-im-internet.de/bgbeg/art_229__72.html"
+      },
+      {
+        "title": "ドイツ民法475e条5項｜修理による時効期間の延長",
+        "url": "https://www.gesetze-im-internet.de/bgb/__475e.html"
+      },
+      {
+        "title": "ドイツ民法479a条｜メーカー修理の対象",
+        "url": "https://www.gesetze-im-internet.de/bgb/__479a.html"
+      },
+      {
+        "title": "ドイツ民法479b条｜メーカーの修理義務",
+        "url": "https://www.gesetze-im-internet.de/bgb/__479b.html"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1445,13 +1465,13 @@
     "content_type": "news",
     "source_type": "manual",
     "area": "ドイツ / EU",
-    "summary": "EUの包装・包装廃棄物規則が2026年8月12日から一般適用。すべてが同日に変わるわけではない点を押さえ、表示、過剰包装、再使用、詰め替え、オンライン注文への影響を消費者向けに解説します。",
+    "summary": "EUの包装規則を、宅配箱・分別・持ち帰り容器から解説。ドイツの現行ルールと、持参容器・店の再使用容器に関するEUの2027・2028年の期限を整理します。",
     "url": "/germany/ja/events/news/eu-packaging-regulation-august-2026/",
     "markdown_path": "/content/events/news/eu-packaging-regulation-august-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "EU包装規則",
@@ -1483,6 +1503,14 @@
       {
         "title": "欧州委員会：PPWR適用に関する2026年ガイダンス",
         "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A52026XC03084"
+      },
+      {
+        "title": "ドイツ包装実施法60条｜持ち帰り用の再使用容器",
+        "url": "https://www.gesetze-im-internet.de/verpackdg/__60.html"
+      },
+      {
+        "title": "ドイツ包装実施法61条｜小規模店などの条件",
+        "url": "https://www.gesetze-im-internet.de/verpackdg/__61.html"
       }
     ],
     "disclaimer_type": "news_explainer",

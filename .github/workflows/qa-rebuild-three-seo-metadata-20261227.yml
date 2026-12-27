@@ -53,6 +53,21 @@ jobs:
               for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>']:
                   assert re.findall(pattern, previous) == re.findall(pattern, generated), path
               print('SEO_METADATA_OK', path, len(want['title']), len(want['description']))
+          car_paths = ["germany/ja/living/buying-registering-car-germany/index.html","germany/en/living/buying-registering-car-germany/index.html"]
+          assert set(car_paths) <= set(changed), changed
+          links = json.loads("[\"https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99036012012000/herausgeber/HE-8962114/region/060000000000\",\"https://www.bmv.de/i-Kfz\",\"https://www.gesetze-im-internet.de/fzv_2023/__26.html\",\"https://www.gesetze-im-internet.de/fzv_2023/__31.html\",\"https://www.gesetze-im-internet.de/fzv_2023/__32.html\",\"https://www.gesetze-im-internet.de/stvzo_2012/BJNR067910012.html\",\"https://www.gesetze-im-internet.de/bkatv_2013/anlage.html\",\"https://www.gesetze-im-internet.de/stvzo_2012/anlage_viiia.html\",\"https://www.gesetze-im-internet.de/stgebo_2011/anlage.html\"]")
+          for path in car_paths:
+              page = Path(path).read_text()
+              assert all('href="' + url.replace('&', '&amp;') + '"' in page or 'href="' + url + '"' in page for url in links), path
+              old_page = git('show', 'HEAD:' + path).decode()
+              assert field(old_page, r'<h1[^>]*>(.*?)</h1>') == field(page, r'<h1[^>]*>(.*?)</h1>'), path
+              if '/en/' in path:
+                  for phrase in ['10 calendar days', '14 days', '20%', 'does not by itself prove ownership', 'does not extend the inspection deadline', 'within 30 minutes']:
+                      assert phrase in page, (path, phrase)
+              else:
+                  for phrase in ['10暦日', '14日', '20%', '所有権を証明するものではありません', '車検の期限が延びることを意味しません', '30分以内']:
+                      assert phrase in page, (path, phrase)
+              print('CAR_GUIDANCE_OK', path, len(links))
           for path in changed:
               before = git('show', 'HEAD:' + path)
               after = Path(path).read_bytes()

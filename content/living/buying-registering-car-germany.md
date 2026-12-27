@@ -7,7 +7,7 @@ summary: "ドイツで車を使うには、自動車保険に入って番号（e
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-12-02"
+updated_at: "2026-12-27"
 last_verified: "2026-11-14"
 next_review: "2027-05-29"
 canonical_url: "/germany/ja/living/buying-registering-car-germany/"
@@ -34,6 +34,24 @@ official_sources:
     url: "https://www.umweltbundesamt.de/themen/verkehr/emissionsstandards/pkw-leichte-nutzfahrzeuge"
   - title: "EU規則2024/1257：Euro 7"
     url: "https://eur-lex.europa.eu/eli/reg/2024/1257/oj"
+  - title: "連邦ポータル：登録証明書Teil IIと所有権証明の違い"
+    url: "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99036012012000/herausgeber/HE-8962114/region/060000000000"
+  - title: "連邦交通省：i-Kfzの手続き"
+    url: "https://www.bmv.de/i-Kfz"
+  - title: "車両登録規則（FZV）第26条"
+    url: "https://www.gesetze-im-internet.de/fzv_2023/__26.html"
+  - title: "車両登録規則（FZV）第31条"
+    url: "https://www.gesetze-im-internet.de/fzv_2023/__31.html"
+  - title: "車両登録規則（FZV）第32条"
+    url: "https://www.gesetze-im-internet.de/fzv_2023/__32.html"
+  - title: "道路交通認可規則（StVZO）付表VIII（2.1.2.1・3.1.2）"
+    url: "https://www.gesetze-im-internet.de/stvzo_2012/BJNR067910012.html"
+  - title: "過料規則（BKatV）付表186.2"
+    url: "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+  - title: "道路交通認可規則（StVZO）付表VIIIa（2.2）"
+    url: "https://www.gesetze-im-internet.de/stvzo_2012/anlage_viiia.html"
+  - title: "道路交通手数料規則（GebOSt）付表：HUの追加検査"
+    url: "https://www.gesetze-im-internet.de/stgebo_2011/anlage.html"
 ---
 
 # ドイツで車を買う・登録する・TÜV｜保険の番号、登録に必要な書類、車検の間隔
@@ -62,7 +80,7 @@ official_sources:
 ## 中古車を買うときの確認
 
 - **車検（HU）の期限**：ナンバープレートのステッカーで、次の車検の年と月が分かります。期限が近い車は、買った後すぐに車検の費用がかかります。
-- **書類がそろっているか**：登録証明書のパートI（Zulassungsbescheinigung Teil I）とパートII（Teil II、昔の「車の所有の証明」）、点検の記録（Serviceheft）。
+- **書類がそろっているか**：登録証明書のパートI（Zulassungsbescheinigung Teil I）とパートII（Teil II、旧Fahrzeugbrief）、点検の記録（Serviceheft）。Teil IIは車を処分する権限の確認に使われますが、書類だけで所有権を証明するものではありません。
 - **事故歴・走行距離**：売り手に確認し、契約書に書いてもらいます。
 - **契約書**：個人から買うときは、ADACなどの売買契約書のひな形を使うと、確認する項目を漏らしにくくなります。
 
@@ -81,13 +99,21 @@ ADACによると、車を登録するときに必要な主なものは次のと�
 
 ### オンラインでの登録（i-Kfz）
 
-連邦自動車庁のオンラインの登録（i-Kfz）を使うと、窓口に行かずに登録できます。仮の登録証明書を車に表示すれば、最長14日間運転でき、正式な書類とステッカーは後から郵送で届きます（[連邦自動車庁](https://www.kba.de/DE/Themen/ZentraleRegister/Digitale_Fahrzeugzulassung/iKfz/ikfz_node.html)）。オンラインの本人確認には、対応した身分証が必要なので、使えるかどうかを確認してください。
+連邦自動車庁のオンラインの登録（i-Kfz）を使うと、条件を満たす場合は窓口に行かずに登録できます。登録には対応する本人確認手段などが必要です（[連邦自動車庁](https://www.kba.de/DE/Themen/ZentraleRegister/Digitale_Fahrzeugzulassung/iKfz/ikfz_node.html)）。
+
+自動処理で登録が成立した場合は、登録決定書（Zulassungsbescheid）と仮の登録証明（vorläufiger Zulassungsnachweis）を30分以内に取得します。決定書を印刷して携行し、仮の登録証明は外から読めるよう車内に掲示します。割り当てられたナンバープレートも取り付けます。正式な書類とステッカーは後から届きます（[連邦交通省：i-Kfzの手続き](https://www.bmv.de/i-Kfz)）。
+
+期限の注意：2026年12月27日に確認した公的資料では、FZV第31条はステッカーが届くまで最長14日、第26条第4項第5号は最長10暦日と記載されています。連邦交通省の手続き案内も10日です。全ケースで14日間運転できると考えず、仮の登録証明に記載された終了日と登録窓口の指示に従ってください。書類が届かない場合や10日を超えてステッカーなしで運転する必要がある場合は、運転前に登録窓口へ確認してください（[車両登録規則（FZV）第26条](https://www.gesetze-im-internet.de/fzv_2023/__26.html)、[車両登録規則（FZV）第31条](https://www.gesetze-im-internet.de/fzv_2023/__31.html)、[車両登録規則（FZV）第32条](https://www.gesetze-im-internet.de/fzv_2023/__32.html)）。
 
 ## 車検（HU・TÜV）の間隔
 
-ADACによると、乗用車の車検は、**新車は最初の登録から3年後**、その後は**2年ごと**です（[ADAC](https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/hu-und-au/hu-und-au/)）。
+道路交通認可規則（StVZO）の付表VIIIでは、普通の乗用車の車検は、**新車は最初の登録から3年後**、その後は**2年ごと**です（[道路交通認可規則（StVZO）付表VIII（2.1.2.1・3.1.2）](https://www.gesetze-im-internet.de/stvzo_2012/BJNR067910012.html)）。
 
-期限を過ぎると、過料がかかります。乗用車の場合、期限から2か月以内は過料の対象外で、2〜4か月の超過で15ユーロ、4〜8か月で25ユーロ、8か月を超えると60ユーロです（[過料の一覧（BKatV）付表 番号186.2](https://www.gesetze-im-internet.de/bkatv_2013/anlage.html)、2026年11月14日確認）。ADACは、期限を2か月以上過ぎると追加の検査が必要になり費用が上がると案内しています（検査の指針の原典は未確認）。
+指定された月の末日までに受検する必要があります。例えばステッカーが2026年12月を示す場合は12月31日までです。タクシーなど用途の異なる車両では間隔が違うことがあるため、車の区分と検査期限を確認してください。
+
+通常の乗用車（定期安全検査SPの対象外）では、BKatV付表186.2の過料は期限を2か月超〜4か月以下で15ユーロ、4か月超〜8か月以下で25ユーロ、8か月超で60ユーロです。2か月以内にこの項目の過料設定がないことは、車検の期限が延びることを意味しません（[過料規則（BKatV）付表186.2](https://www.gesetze-im-internet.de/bkatv_2013/anlage.html)）。
+
+さらに受検が期限から2か月を超えて遅れた場合、StVZO付表VIIIaの2.2に基づき追加検査の範囲が拡大され、GebOSt付表は該当するHU検査料金に20%を加算する規定を設けています。検査機関に実際の料金を確認してください（[道路交通認可規則（StVZO）付表VIIIa（2.2）](https://www.gesetze-im-internet.de/stvzo_2012/anlage_viiia.html)、[道路交通手数料規則（GebOSt）付表：HUの追加検査](https://www.gesetze-im-internet.de/stgebo_2011/anlage.html)）。
 
 :::article-info
 **車検（HU・TÜV）はいつ？**
@@ -96,11 +122,11 @@ ADACによると、乗用車の車検は、**新車は最初の登録から3年�
 
 - **新車** — 3年後 ／ 最初の登録から
 - **その後** — 2年ごと ／ ステッカーで次の年と月が分かる
-- **期限を過ぎると** — 罰金がかかることも。2か月を超えると細かい検査が必要になり、費用が上がります
+- **期限を過ぎると** — 指定月末までに受検。2か月を超える遅れで追加検査の範囲拡大とHU料金20%加算
 
-出典：ADAC（2026年10月29日参照）
+出典：StVZO付表VIII・VIIIa、BKatV、GebOSt（2026年12月27日、該当箇所確認）
 
-整理：J-Connect。ADACの資料に基づく（2026年10月29日参照）。
+整理：J-Connect。乗用車の車検期限・過料・追加検査の規定を照合。
 :::
 
 ![工場で自動車のタイヤとブレーキを点検する整備士](/assets/images/living/buying-registering-car-germany-scene-20261202.webp "AI生成の編集イメージ。工場で自動車のタイヤとブレーキを点検する整備士。")
@@ -113,7 +139,6 @@ Euro 7は排気管からの排出だけでなく、ブレーキ・タイヤの�
 
 2026年末から2027年に新車を買う場合は、販売店に「新しい車種の型式認証か、既存の型式認証か」「適用される排出基準は何か」を確認し、車両の適合証明書（CoC）や仕様書も確認してください。Euro 7のバッテリー耐久性基準は型式認証上の最低性能要件であり、個々の車の保証や実使用時の残存容量を約束するものではありません。日程と対象範囲の詳しい説明は、[Euro 7のドイツ向け解説](/germany/ja/events/news/euro-7-germany-2026/)にまとめています。
 
-適用日程、対象の車の種類、バッテリーの基準の詳しい説明は「[Euro 7は2026年11月29日から新しい車種の型式認証に適用](/germany/ja/events/news/euro-7-germany-2026/)」にまとめています。
 
 ## 自動車保険と自動車税
 
@@ -134,3 +159,12 @@ Euro 7は排気管からの排出だけでなく、ブレーキ・タイヤの�
 - [ケルン市：車のオンライン登録](https://www.stadt-koeln.de/service/produkte/20020/index.html)
 - [ドイツ連邦環境庁：乗用車・小型商用車の排出基準](https://www.umweltbundesamt.de/themen/verkehr/emissionsstandards/pkw-leichte-nutzfahrzeuge)（Euro 7は2026年11月29日に新しい車種、2027年11月29日から乗用車の新規登録に適用。2026年11月14日確認）
 - [EU規則2024/1257：Euro 7](https://eur-lex.europa.eu/eli/reg/2024/1257/oj)
+- [連邦ポータル：登録証明書Teil IIと所有権証明の違い](https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99036012012000/herausgeber/HE-8962114/region/060000000000)（2026年12月27日、該当箇所確認）
+- [連邦交通省：i-Kfzの手続き](https://www.bmv.de/i-Kfz)（2026年12月27日、該当箇所確認）
+- [車両登録規則（FZV）第26条](https://www.gesetze-im-internet.de/fzv_2023/__26.html)（2026年12月27日、該当箇所確認）
+- [車両登録規則（FZV）第31条](https://www.gesetze-im-internet.de/fzv_2023/__31.html)（2026年12月27日、該当箇所確認）
+- [車両登録規則（FZV）第32条](https://www.gesetze-im-internet.de/fzv_2023/__32.html)（2026年12月27日、該当箇所確認）
+- [道路交通認可規則（StVZO）付表VIII（2.1.2.1・3.1.2）](https://www.gesetze-im-internet.de/stvzo_2012/BJNR067910012.html)（2026年12月27日、該当箇所確認）
+- [過料規則（BKatV）付表186.2](https://www.gesetze-im-internet.de/bkatv_2013/anlage.html)（2026年12月27日、該当箇所確認）
+- [道路交通認可規則（StVZO）付表VIIIa（2.2）](https://www.gesetze-im-internet.de/stvzo_2012/anlage_viiia.html)（2026年12月27日、該当箇所確認）
+- [道路交通手数料規則（GebOSt）付表：HUの追加検査](https://www.gesetze-im-internet.de/stgebo_2011/anlage.html)（2026年12月27日、該当箇所確認）

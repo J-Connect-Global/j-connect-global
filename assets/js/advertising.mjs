@@ -118,19 +118,65 @@ function render() {
   considerVisibility();
 }
 if (main && window.top===window.self) {
-  fetch('/assets/data/advertising.json',{cache:'no-store',credentials:'omit'})
-    .then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();})
-    .then(value=>{
-      if(!Array.isArray(value.familySlugs))throw Error('Invalid manifest');
-      validateConfig(value.config,value.familySlugs);manifest=value;
-      const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/css/advertising.css';
-      css.onload=()=>{cssReady=true;render();};css.onerror=()=>remove();document.head.append(css);
-    }).catch(()=>remove());
-  for(const name of ['popstate','pageshow','jconnect:header-filter']) window.addEventListener(name,render);
+  const refreshMs=5*60*1000;
+  let nextCheck=Infinity, generation=0, css;
+  function invalidate() {
+    generation++;
+    manifest=null;
+    remove();
+  }
+  async function loadManifest() {
+    const request=++generation;
+    nextCheck=Infinity;
+    // Ignore late responses, including ones from before a history restoration.
+    const fail=()=>{
+      if(request!==generation)return;
+      invalidate();
+      nextCheck=Date.now()+refreshMs;
+    };
+    const timeout=setTimeout(fail,10000);
+    try {
+      const response=await fetch('/assets/data/advertising.json',{cache:'no-store',credentials:'omit'});
+      if(!response.ok)throw Error('Unavailable');
+      const value=await response.json();
+      if(request!==generation)return;
+      if(value?.schemaVersion!==1 || !Array.isArray(value.familySlugs))throw Error('Invalid manifest');
+      validateConfig(value.config,value.familySlugs);
+      // A replacement may reuse an ID with different dates, images or destination.
+      if(JSON.stringify(manifest)!==JSON.stringify(value))remove();
+      manifest=value;
+      if(value.config.campaigns.some(c=>c.enabled))nextCheck=Date.now()+refreshMs;
+      if(!css) {
+        css=document.createElement('link');css.rel='stylesheet';css.href='/assets/css/advertising.css';
+        css.onload=()=>{cssReady=true;render();};css.onerror=()=>remove();document.head.append(css);
+      }
+      render();
+    } catch { fail(); }
+    finally { clearTimeout(timeout); }
+  }
+  function recheck() {
+    if(document.visibilityState!=='visible')return;
+    if(Date.now()>=nextCheck)loadManifest();
+    render();
+  }
+  loadManifest();
+  for(const name of ['popstate','jconnect:header-filter']) window.addEventListener(name,render);
+  window.addEventListener('pagehide',event=>{
+    if(event.persisted){invalidate();nextCheck=Infinity;}
+  });
+  window.addEventListener('pageshow',event=>{
+    if(event.persisted){invalidate();loadManifest();}
+    else render();
+  });
   for(const name of ['scroll','resize','focus']) window.addEventListener(name,considerVisibility,{passive:true});
-  document.addEventListener('visibilitychange',()=> {if(document.visibilityState==='visible')render();else resetTimer();});
+  document.addEventListener('visibilitychange',()=>{
+    if(document.visibilityState==='visible'){
+      if(Date.now()>=nextCheck)invalidate();
+      recheck();
+    } else resetTimer();
+  });
   // Consent acceptance and revocation without relying on or writing any new storage.
   document.addEventListener('click',()=>setTimeout(considerVisibility,0));
-  // A page left open across a campaign start/end rechecks the approved schedule.
-  setInterval(()=>{if(document.visibilityState==='visible')render();},30000);
+  // House-only pages need no periodic network requests.
+  setInterval(recheck,30000);
 }

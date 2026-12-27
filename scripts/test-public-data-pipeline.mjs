@@ -542,7 +542,7 @@ const tourismEditorialImages = [
   ['bremen-weekend-trip', 'bremen-schnoor-cobbled-lane-2024', 1280, 1920, 0],
   ['brussels-weekend-trip', 'brussels-sablon-walk-editorial-v1'],
   ['copenhagen-weekend-trip', 'copenhagen-christianshavn-bike-editorial-v1'],
-  ['hamburg-weekend-trip', 'hamburg-harbour-ferry-editorial-v1'],
+  ['hamburg-weekend-trip', 'hamburg-route62-altona-fog-2024', 1280, 966, 0, 'Minderbinder'],
   ['krakow-weekend-trip', 'krakow-kazimierz-courtyard-editorial-v1'],
   ['london-weekend-trip', 'london-contactless-gates-editorial-v1'],
   ['munich-weekend-trip', 'munich-isar-rest-editorial-v1'],
@@ -556,7 +556,7 @@ const tourismEditorialImages = [
   ['cologne-family-trip', 'cologne-rheinpark-family-rest-editorial-v1'],
   ['duesseldorf-family-trip', 'duesseldorf-family-park-rest-editorial-v1'],
   ['nrw-nature-relax-guide', 'nrw-fuehlinger-regatta-water-2019', 1280, 853, 0, 'dronepicr'],
-  ['rhine-river-relax-guide', 'rhine-regional-train-walk-editorial-v1'],
+  ['rhine-river-relax-guide', 'rhine-bacharach-right-bank-freight-2015', 1280, 720, 0, 'Markus Trienke'],
   ['strasbourg-weekend-trip', 'strasbourg-tram-arrival-editorial-v1']
 ];
 const buildContentSource = read('scripts/build-content.mjs');

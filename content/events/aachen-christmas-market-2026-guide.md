@@ -72,14 +72,14 @@ related_articles: ["nrw-christmas-markets-after-christmas-2026","aachen-day-trip
 city: "アーヘン"
 location: "①市庁舎前広場（Markt）、②カッチュホーフ、③ミュンスター広場と周辺の通り"
 event_date: "2026-11-20〜2026-12-23"
-next_review: "2026-12-12"
+next_review: "2027-09-01"
 tags: ["クリスマスマーケット", "アーヘン", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
 updated_at: "2026-12-06"
-last_verified: "2026-12-06"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/aachen-christmas-market-2026-guide/"
 official_url: "https://aachenweihnachtsmarkt.de/"
 image: "/assets/img/events/aachen-katschhof-market-2026-hero.webp"
@@ -89,6 +89,8 @@ image_credit: "Corradox"
 ---
 
 # アーヘンのクリスマスマーケット完全ガイド
+
+2026年の市は12月23日に終了しました。年末に街を歩く場合、カッチュホーフは大聖堂と市庁舎の外観を見比べる場所として立ち寄れます。12月31日と1月1日は宝物館と市庁舎の館内見学を旅程から外してください。
 
 アーヘンのクリスマスマーケットは、2026年11月20日〜12月23日、大聖堂と市庁舎の周りで開催されます。初めてなら中央駅から南側の③ミュンスター広場へ入り、②カッチュホーフ、①市庁舎前広場へ歩くと、歴史ある街並みと屋台をまとめて楽しめます。名物プリンテンを味わう短い散策にも、大聖堂の見学と組み合わせる半日旅にも向く、コンパクトな旧市街のマーケットです。
 
@@ -266,7 +268,7 @@ image_credit: "Corradox"
 
 [主催者：2026年の屋台一覧](https://aachenweihnachtsmarkt.de/site/assets/files/1061/aachener_weihnachtsmarkt_2026_flyer_de-eng-2.pdf) ／ [出店者：Ardennen-Grillのメニュー](https://loosen.ac/gastronomie/)
 
-:::article-card christmas-market-food-guide
+[屋台の料理・菓子・温かい飲み物の選び方](/germany/ja/events/columns/christmas-market-food-guide/)
 
 ### 屋台での注文・支払い
 
@@ -274,7 +276,7 @@ image_credit: "Corradox"
 
 屋台で使うひと言：**Eine Tüte Printen, bitte.**（プリンテンを一袋お願いします）／ **Ist das ohne Alkohol?**（アルコールなしですか？）／ **Kann ich mit Karte zahlen?**（カードで払えますか？）
 
-:::article-card christmas-market-phrases
+[屋台の注文・支払い・カップ返却を音声付きで練習する](/germany/ja/learn-german/christmas-market-phrases/)
 
 ### カップの保証金と滞在全体の予算
 

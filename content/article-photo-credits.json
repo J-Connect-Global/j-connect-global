@@ -16895,6 +16895,58 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Garni_Temple_(1).jpg",
+      "author": "Palickap",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/armenia-garni-temple-2019.webp",
+        "/assets/images/living/armenia-garni-temple-2019-480w.webp",
+        "/assets/images/living/armenia-garni-temple-2019-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Armenia.jpg",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/living/armenia-geghard-monastery-2014.webp",
+        "/assets/images/living/armenia-geghard-monastery-2014-480w.webp",
+        "/assets/images/living/armenia-geghard-monastery-2014-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jemaa_el-Fnaa_Marrakech_at_sunset.jpg",
+      "author": "Herokk",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/living/morocco-jemaa-el-fnaa-2024.webp",
+        "/assets/images/living/morocco-jemaa-el-fnaa-2024-480w.webp",
+        "/assets/images/living/morocco-jemaa-el-fnaa-2024-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bab_Bou_Jeloud_(Fes,_Marocco).jpg",
+      "author": "Petar Milošević",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/living/morocco-bab-bou-jeloud-2024.webp",
+        "/assets/images/living/morocco-bab-bou-jeloud-2024-480w.webp",
+        "/assets/images/living/morocco-bab-bou-jeloud-2024-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:North_facade_of_the_Rijksmuseum_Amsterdam_01.jpg",
       "author": "Derbrauni",
       "license": "CC BY 4.0",
@@ -16995,6 +17047,34 @@
         "/assets/images/living/krakow-old-synagogue-exterior-2010-commons.webp",
         "/assets/images/living/krakow-old-synagogue-exterior-2010-commons-768w.webp",
         "/assets/images/living/krakow-old-synagogue-exterior-2010-commons-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Train_in_the_Middle_Rhine_Valley_(18468072844).jpg",
+      "author": "Markus Trienke",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "captured_at": "2015-06-13",
+      "files": [
+        "/assets/images/living/rhine-bacharach-right-bank-freight-2015.webp",
+        "/assets/images/living/rhine-bacharach-right-bank-freight-2015-480w.webp",
+        "/assets/images/living/rhine-bacharach-right-bank-freight-2015-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Altes_F%C3%A4hrterminal_in_Hamburg-Altona_im_Nebel.jpg",
+      "author": "Minderbinder",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "captured_at": "2024-10-26",
+      "files": [
+        "/assets/images/living/hamburg-route62-altona-fog-2024.webp",
+        "/assets/images/living/hamburg-route62-altona-fog-2024-480w.webp",
+        "/assets/images/living/hamburg-route62-altona-fog-2024-768w.webp"
       ]
     },
     {
@@ -18608,6 +18688,698 @@
         "/assets/images/events/cologne-mok-scroll.webp",
         "/assets/images/events/cologne-mok-scroll-768w.webp",
         "/assets/images/events/cologne-mok-scroll-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Winterland_Phantasialand.jpg",
+      "author": "Iscream icecream",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/new-year-trips-bruehl-winter-ice.webp",
+        "/assets/images/living/new-year-trips-bruehl-winter-ice-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taron_noite_Phantasialand.jpg",
+      "author": "Iscream icecream",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/new-year-trips-bruehl-winter-taron.webp",
+        "/assets/images/living/new-year-trips-bruehl-winter-taron-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waste_of_new_year_celebration_2023_at_Rheinstra%C3%9Fe_Berlin-Friedenau_04.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-berlin-new-year-debris-2023.webp",
+        "/assets/images/events/n049-berlin-new-year-debris-2023-768w.webp",
+        "/assets/images/events/n049-berlin-new-year-debris-2023-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Westpark_Muenchen_abgebranntes_Feuerwerk.JPG",
+      "author": "Usien",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-munich-westpark-debris-2012.webp",
+        "/assets/images/events/n049-munich-westpark-debris-2012-768w.webp",
+        "/assets/images/events/n049-munich-westpark-debris-2012-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AWB_K%C3%B6ln_An_Gross_St._Martin.jpg",
+      "author": "G. Friedrich",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-cologne-awb-old-town-2009.webp",
+        "/assets/images/events/n049-cologne-awb-old-town-2009-768w.webp",
+        "/assets/images/events/n049-cologne-awb-old-town-2009-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Poller_Zug_2011_Kehraus.jpg",
+      "author": "Duhon",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-cologne-poll-street-sweeper-2011.webp",
+        "/assets/images/events/n049-cologne-poll-street-sweeper-2011-768w.webp",
+        "/assets/images/events/n049-cologne-poll-street-sweeper-2011-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AWB_K%C3%B6ln%2C_Container_f%C3%BCr_Picknickabf%C3%A4lle.jpg",
+      "author": "Duhon",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/events/n049-cologne-poll-waste-containers-2009.webp",
+        "/assets/images/events/n049-cologne-poll-waste-containers-2009-768w.webp",
+        "/assets/images/events/n049-cologne-poll-waste-containers-2009-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018-02-12-bonn-rosenmontag-2018-02.jpg",
+      "author": "© Andreas Axel Kirch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。カード・OGではトリミング。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/bonn-01.webp",
+        "/assets/images/events/karneval-2027/bonn-01-768w.webp",
+        "/assets/images/events/karneval-2027/bonn-01-480w.webp",
+        "/assets/images/events/karneval-2027/bonn-01-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018-02-12-bonn-rosenmontag-2018-08.jpg",
+      "author": "© Andreas Axel Kirch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/bonn-02.webp",
+        "/assets/images/events/karneval-2027/bonn-02-768w.webp",
+        "/assets/images/events/karneval-2027/bonn-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018-02-12-bonn-rosenmontag-2018-09.jpg",
+      "author": "© Andreas Axel Kirch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/bonn-03.webp",
+        "/assets/images/events/karneval-2027/bonn-03-768w.webp",
+        "/assets/images/events/karneval-2027/bonn-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018-02-12-bonn-rosenmontag-2018-11.jpg",
+      "author": "© Andreas Axel Kirch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/bonn-04.webp",
+        "/assets/images/events/karneval-2027/bonn-04-768w.webp",
+        "/assets/images/events/karneval-2027/bonn-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018-02-12-bonn-rosenmontag-2018-07.jpg",
+      "author": "© Andreas Axel Kirch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/bonn-05.webp",
+        "/assets/images/events/karneval-2027/bonn-05-768w.webp",
+        "/assets/images/events/karneval-2027/bonn-05-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018-02-12-bonn-rosenmontag-2018-04.jpg",
+      "author": "© Andreas Axel Kirch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/bonn-06.webp",
+        "/assets/images/events/karneval-2027/bonn-06-768w.webp",
+        "/assets/images/events/karneval-2027/bonn-06-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018-02-12-bonn-rosenmontag-2018-10.jpg",
+      "author": "© Andreas Axel Kirch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/bonn-07.webp",
+        "/assets/images/events/karneval-2027/bonn-07-768w.webp",
+        "/assets/images/events/karneval-2027/bonn-07-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018-02-12-bonn-rosenmontag-2018-01.jpg",
+      "author": "© Andreas Axel Kirch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/bonn-08.webp",
+        "/assets/images/events/karneval-2027/bonn-08-768w.webp",
+        "/assets/images/events/karneval-2027/bonn-08-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018-02-12-bonn-rosenmontag-2018-06.jpg",
+      "author": "© Andreas Axel Kirch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/bonn-09.webp",
+        "/assets/images/events/karneval-2027/bonn-09-768w.webp",
+        "/assets/images/events/karneval-2027/bonn-09-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Veilchendienstagszug_2014_(13000173015).jpg",
+      "author": "Philipp Beckers",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "WebP変換・リサイズ。カード・OGではトリミング。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/moenchengladbach-01.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-01-768w.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-01-480w.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-01-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Veilchendienstagszug_2014_(13000130735).jpg",
+      "author": "Philipp Beckers",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/moenchengladbach-02.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-02-768w.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Veilchendienstagszug_2014_(13000278355).jpg",
+      "author": "Philipp Beckers",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/moenchengladbach-03.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-03-768w.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Veilchendienstagszug_2014_(13000345285).jpg",
+      "author": "Philipp Beckers",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/moenchengladbach-04.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-04-768w.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Veilchendienstagszug_2014_(13000388805).jpg",
+      "author": "Philipp Beckers",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/moenchengladbach-05.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-05-768w.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-05-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Veilchendienstagszug_2014_(13000501443).jpg",
+      "author": "Philipp Beckers",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/moenchengladbach-06.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-06-768w.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-06-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Veilchendienstagszug_2014_(13000567025).jpg",
+      "author": "Philipp Beckers",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/moenchengladbach-07.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-07-768w.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-07-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Veilchendienstagszug_2014_(13000758635).jpg",
+      "author": "Philipp Beckers",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/moenchengladbach-08.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-08-768w.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-08-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Veilchendienstagszug_2014_(13000922204).jpg",
+      "author": "Philipp Beckers",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/moenchengladbach-09.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-09-768w.webp",
+        "/assets/images/events/karneval-2027/moenchengladbach-09-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster-Rosenmontag-2023-06418.jpg",
+      "author": "Rainer Halama",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。カード・OGではトリミング。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/muenster-01.webp",
+        "/assets/images/events/karneval-2027/muenster-01-768w.webp",
+        "/assets/images/events/karneval-2027/muenster-01-480w.webp",
+        "/assets/images/events/karneval-2027/muenster-01-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster-Rosenmontag-2023-06406.jpg",
+      "author": "Rainer Halama",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/muenster-02.webp",
+        "/assets/images/events/karneval-2027/muenster-02-768w.webp",
+        "/assets/images/events/karneval-2027/muenster-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster-Rosenmontag-2023-06431.jpg",
+      "author": "Rainer Halama",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/muenster-03.webp",
+        "/assets/images/events/karneval-2027/muenster-03-768w.webp",
+        "/assets/images/events/karneval-2027/muenster-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster-Rosenmontag-2023-06441.jpg",
+      "author": "Rainer Halama",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/muenster-04.webp",
+        "/assets/images/events/karneval-2027/muenster-04-768w.webp",
+        "/assets/images/events/karneval-2027/muenster-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster-Rosenmontag-2023-06485.jpg",
+      "author": "Rainer Halama",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/muenster-05.webp",
+        "/assets/images/events/karneval-2027/muenster-05-768w.webp",
+        "/assets/images/events/karneval-2027/muenster-05-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster-Rosenmontag-2023-06487.jpg",
+      "author": "Rainer Halama",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/muenster-06.webp",
+        "/assets/images/events/karneval-2027/muenster-06-768w.webp",
+        "/assets/images/events/karneval-2027/muenster-06-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster-Rosenmontag-2023-06511.jpg",
+      "author": "Rainer Halama",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/muenster-07.webp",
+        "/assets/images/events/karneval-2027/muenster-07-768w.webp",
+        "/assets/images/events/karneval-2027/muenster-07-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster-Rosenmontag-2023-06535.jpg",
+      "author": "Rainer Halama",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/muenster-08.webp",
+        "/assets/images/events/karneval-2027/muenster-08-768w.webp",
+        "/assets/images/events/karneval-2027/muenster-08-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster-Rosenmontag-2023-06548.jpg",
+      "author": "Rainer Halama",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/muenster-09.webp",
+        "/assets/images/events/karneval-2027/muenster-09-768w.webp",
+        "/assets/images/events/karneval-2027/muenster-09-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dortmund-110307-19594-Karneval.jpg",
+      "author": "Mbdortmund",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。カード・OGではトリミング。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/dortmund-01.webp",
+        "/assets/images/events/karneval-2027/dortmund-01-768w.webp",
+        "/assets/images/events/karneval-2027/dortmund-01-480w.webp",
+        "/assets/images/events/karneval-2027/dortmund-01-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dortmund-110307-19552-Karneval.jpg",
+      "author": "Mbdortmund",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/dortmund-02.webp",
+        "/assets/images/events/karneval-2027/dortmund-02-768w.webp",
+        "/assets/images/events/karneval-2027/dortmund-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dortmund-110307-19415-Karneval.jpg",
+      "author": "Mbdortmund",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/dortmund-03.webp",
+        "/assets/images/events/karneval-2027/dortmund-03-768w.webp",
+        "/assets/images/events/karneval-2027/dortmund-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dortmund-110307-19382-Karneval.jpg",
+      "author": "Mbdortmund",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/dortmund-04.webp",
+        "/assets/images/events/karneval-2027/dortmund-04-768w.webp",
+        "/assets/images/events/karneval-2027/dortmund-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dortmund-110307-19425-Karneval.jpg",
+      "author": "Mbdortmund",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/dortmund-05.webp",
+        "/assets/images/events/karneval-2027/dortmund-05-768w.webp",
+        "/assets/images/events/karneval-2027/dortmund-05-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dortmund-110307-19585-Karneval.jpg",
+      "author": "Mbdortmund",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/dortmund-06.webp",
+        "/assets/images/events/karneval-2027/dortmund-06-768w.webp",
+        "/assets/images/events/karneval-2027/dortmund-06-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dortmund-110307-19451-Karneval.jpg",
+      "author": "Mbdortmund",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/dortmund-07.webp",
+        "/assets/images/events/karneval-2027/dortmund-07-768w.webp",
+        "/assets/images/events/karneval-2027/dortmund-07-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dortmund-110307-19477-Karneval.jpg",
+      "author": "Mbdortmund",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/dortmund-08.webp",
+        "/assets/images/events/karneval-2027/dortmund-08-768w.webp",
+        "/assets/images/events/karneval-2027/dortmund-08-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dortmund-110307-19632-Karneval.jpg",
+      "author": "Mbdortmund",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/dortmund-09.webp",
+        "/assets/images/events/karneval-2027/dortmund-09-768w.webp",
+        "/assets/images/events/karneval-2027/dortmund-09-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Karneval_2016_-_Marktsitzung_Kornelim%C3%BCnster.jpg",
+      "author": "Ladislaus Hoffner",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。カード・OGではトリミング。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/aachen-01.webp",
+        "/assets/images/events/karneval-2027/aachen-01-768w.webp",
+        "/assets/images/events/karneval-2027/aachen-01-480w.webp",
+        "/assets/images/events/karneval-2027/aachen-01-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Karneval_in_Aachen.jpg",
+      "author": "Rehgina",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/aachen-02.webp",
+        "/assets/images/events/karneval-2027/aachen-02-768w.webp",
+        "/assets/images/events/karneval-2027/aachen-02-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_Rosenmontag_2009.jpg",
+      "author": "Aymx",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "modifications": "WebP変換・リサイズ",
+      "files": [
+        "/assets/images/events/karneval-2027/aachen-03.webp",
+        "/assets/images/events/karneval-2027/aachen-03-768w.webp",
+        "/assets/images/events/karneval-2027/aachen-03-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puppenbrunnen_-_Figur_eines_Harlekins.jpg",
+      "author": "Sascha Faber",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/aachen-04.webp",
+        "/assets/images/events/karneval-2027/aachen-04-768w.webp",
+        "/assets/images/events/karneval-2027/aachen-04-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_DM_Oecher_Penn.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/aachen-05.webp",
+        "/assets/images/events/karneval-2027/aachen-05-768w.webp",
+        "/assets/images/events/karneval-2027/aachen-05-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Marschiertor-Aachen.JPG",
+      "author": "BBKurt",
+      "license": "CC BY-SA 3.0 DE",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/aachen-06.webp",
+        "/assets/images/events/karneval-2027/aachen-06-768w.webp",
+        "/assets/images/events/karneval-2027/aachen-06-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_BD_Rathaus_Aachen_mit_Marktbrunnen.jpg",
+      "author": "Grunpfnul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/aachen-07.webp",
+        "/assets/images/events/karneval-2027/aachen-07-768w.webp",
+        "/assets/images/events/karneval-2027/aachen-07-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_von_Norden_2014_(final).jpg",
+      "author": "CaS2000",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/aachen-08.webp",
+        "/assets/images/events/karneval-2027/aachen-08-768w.webp",
+        "/assets/images/events/karneval-2027/aachen-08-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_elisenbrunnen_blau.jpg",
+      "author": "Aquisgrana",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "WebP変換・リサイズ。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/karneval-2027/aachen-09.webp",
+        "/assets/images/events/karneval-2027/aachen-09-768w.webp",
+        "/assets/images/events/karneval-2027/aachen-09-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Theater-an-der-Ruhr-2016.jpg",
+      "author": "Tuxyso",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載",
+      "files": [
+        "/assets/images/events/muelheim-theater-an-der-ruhr-2016.webp",
+        "/assets/images/events/muelheim-theater-an-der-ruhr-2016-768w.webp",
+        "/assets/images/events/muelheim-theater-an-der-ruhr-2016-480w.webp"
       ]
     }
   ]

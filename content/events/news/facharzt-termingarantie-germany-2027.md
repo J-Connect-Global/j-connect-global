@@ -86,6 +86,8 @@ image_credit: "J-Connect"
 
 今後の焦点は、試験導入の対象地域、緊急性を判定する基準、予約仲介の運用方法です。2027年の開始予定は全国一斉導入ではありません。現在の予約に困っている方は、制度改正を待つのではなく既存の予約サービスを使ってください。
 
+今日予約を取りたい場合は、[診療予約の手順と電話例](/germany/ja/living/doctor-appointment-germany/)を開き、紹介状の有無と通院できる曜日を伝える練習をしてから電話しましょう。
+
 ## 公式情報・参考ソース（2026年12月8日確認）
 
 - [連邦保健省：7営業日の専門医予約保証構想（2026年12月3日）](https://www.bundesgesundheitsministerium.de/ministerium/meldungen/dringliche-arzttermine)
@@ -95,4 +97,3 @@ image_credit: "J-Connect"
 - [BR24：公的健康保険加入者の専門医予約の待ち時間（2026年12月7日報道）](https://www.br.de/nachrichten/deutschland-welt/facharzttermine-lange-wartezeiten-fuer-gesetzlich-versicherte,Vd6VAaH)
 
 本記事は制度のニュース解説であり、個別の診断や医療上の助言ではありません。
-

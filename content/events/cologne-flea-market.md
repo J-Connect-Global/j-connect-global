@@ -23,7 +23,7 @@ official_sources:
     url: "https://www.koeln.de/flohmaerkte/ll/die-beliebtesten-flohmaerkte-in-koeln/"
 related_articles: ["family-weekend-events-nrw"]
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
-updated_at: "2026-06-12"
+updated_at: "2026-12-24"
 ---
 
 # ケルンの蚤の市・フリーマーケットの楽しみ方
@@ -47,6 +47,12 @@ updated_at: "2026-06-12"
 
 旧市街の写真は過去の開催時のものです。会場の雰囲気は写真で、当日の開催場所は主催者の案内で確認できます。
 
+## 冬の訪問先｜屋内でレコードを探すか、広場で雑貨を見るか
+
+2026年12月27日（日）にレコードやCDを探すなら、屋内のStadthalle Köln-Mülheimへ。11〜16時、入場€5、家族券€10、12歳以下は無料です。会場はJan-Wellem-Straße 2、最寄りはWiener Platz。探す盤のレーベル名や品番を控え、買う前に盤面と帯・付属品を確認しましょう。 [レコード市の開催・入場料](https://stadthalle.koeln/koelner-schallplatten-cd-boerse-5/)
+
+食器や雑貨を屋外で見比べたいなら、①ニッペスを候補に。主催者の2027年日程には1月17日と2月21日が掲載されています。会場はWilhelmplatzです。年末の屋内市と開催場所が異なるので、待ち合わせには会場名と日付を添えてください。 [ニッペスの開催日](https://www.coelln-konzept.de/markt/markt.php?mid=nippes)
+
 ## 行く前の準備から帰り道まで
 
 :::article-info
@@ -54,6 +60,8 @@ updated_at: "2026-06-12"
 - **会場に着いたら**　まず一周して、値段と品物の状態を見比べます。探している物が決まっていれば、寸法や型番をスマホに控えておくと便利です。
 - **買う直前**　傷や付属品を出店者と確認します。家具などは自宅まで持ち帰れることを確かめてから決めましょう。
 :::
+
+蚤の市の前後に旧市街まで足を延ばすなら、[ケルンの半日観光ルート](/germany/ja/living/cologne-city-guide/)で、大聖堂からライン川までの歩き方を確認できます。支払い方法を出店者に尋ねるときは、[買い物で使うドイツ語](/germany/ja/learn-german/shopping-phrases/)の会計表現が使えます。
 
 ## 蚤の市が映す暮らし
 

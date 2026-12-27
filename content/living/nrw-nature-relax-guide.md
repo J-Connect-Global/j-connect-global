@@ -106,6 +106,10 @@ Grugaの名は1929年の大ルール地方園芸博覧会に由来します。�
 
 [グルーガ公園の年末年始案内](https://grugapark.de/aktuell_1/aktuelle_meldungen/weihnachten.de.html)（12月24日確認）
 
+車いす対応トイレの予備候補はグルーガ塔（Grugaturm）です。オランジェリーのトイレは工事に伴い閉鎖、温室のトイレは年末年始に休み。園の一覧では塔のトイレは冬季8〜18時ですが、大晦日は園が16時に閉まります。トイレが必須なら、入口から使える設備を先に確認し、折返しと退出の時間を確保しましょう。
+
+[公園公式のトイレ一覧（2026年12月26日確認）](https://grugapark.de/besuchen/oeffentliche_toiletten_1/toilettenanlagen.de.html)
+
 ## ② フューリンガー湖｜採掘跡にできた七つの水面 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.018457%2C6.917878)
 
 :::photo-gallery

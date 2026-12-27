@@ -17,14 +17,14 @@ city: "ケルン・ベルギー"
 area: "ドイツ西部・ベルギー"
 location: ""
 event_date: "2026-09-07 開業"
-next_review: "2026-10-18"
+next_review: "2027-01-09"
 tags: ["ICE", "ケルン", "アントワープ", "ベルギー", "ブリュッセル空港", "鉄道旅行"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-09-18"
 updated_at: "2026-09-18"
-last_verified: "2026-09-17"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/news/cologne-antwerp-direct-ice-2026/"
 official_url: "https://www.b-europe.com/EN/Trains/ICE"
 image: "/assets/img/events/cologne-antwerp-direct-ice-2026.webp"
@@ -34,6 +34,10 @@ image_credit: "Rolf Heinrich, Köln / CC BY 3.0 / Wikimedia Commons"
 ---
 
 # ケルンからアントワープへ直通ICEが開業｜ベルギー旅行の選択肢が広がる
+
+空港に行く人とアントワープ市内に行く人では、予約画面で選ぶ降車駅が異なります。空港利用ならBrussels Airport-Zaventem、市内観光ならAntwerpen-Centraalを検索し、往路と復路それぞれで乗り換え回数を確認してください。Bruxelles-Midiは空港駅とは別の駅です。
+
+[ベルギー国鉄のICE路線案内](https://www.b-europe.com/EN/Trains/ICE)
 
 2026年9月7日、ケルンとベルギーのアントワープを結ぶ直通の高速列車ICEが走り始めました。途中でアーヘン、リエージュ、ルーヴェン、ブリュッセル空港に停まり、ベルギーへの街歩きや空港アクセスに新しい選択肢が加わっています。ドイツ西部に住む人や来訪者に向け、何が便利になり、旅行を選ぶ時にどこを見ればよいかを解説します。
 
@@ -87,6 +91,8 @@ image_credit: "Rolf Heinrich, Köln / CC BY 3.0 / Wikimedia Commons"
 今回の開業は、ドイツ西部とベルギーの関係を地図の上だけでなく、普段の移動の選択肢として近づけます。次の休みにどの街へ行くか、来客とどこを歩くか。直通列車が増えたことをきっかけに、アントワープや途中の街を候補へ加えられます。
 
 運行時刻と販売状況は[ベルギー国鉄の公式案内](https://www.b-europe.com/EN/Trains/ICE)や[ドイツ鉄道の検索](https://www.bahn.de/)で確認してください。写真に写る列車や駅は資料写真で、特定便の使用車両や現在の設備を保証するものではありません。
+
+往路と復路で別の街を経由するなら、[ブリュッセルの週末プラン](/germany/ja/living/brussels-weekend-trip/)から駅に戻るまでの時間を見積もり、最終日の観光を一つ減らした案も作っておきましょう。
 
 ## 写真の出典
 

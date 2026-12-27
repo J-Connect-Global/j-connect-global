@@ -34,14 +34,14 @@ related_articles: ["christmas-market-phrases", "christmas-market-food-guide", "g
 city: "ニュルンベルク"
 location: "中央広場（Hauptmarkt）、Hans-Sachs-Platz、Rathausplatz、St. Sebald、Fleischbrücke周辺"
 event_date: "2026-11-27〜2026-12-24"
-next_review: "2026-12-23"
+next_review: "2026-12-30"
 tags: ["クリスマスマーケット", "ニュルンベルク", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
 updated_at: "2026-12-23"
-last_verified: "2026-12-06"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/"
 official_url: "https://www.christkindlesmarkt.de/"
 image: "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206.webp"
@@ -51,6 +51,8 @@ image_credit: "© Florian Trykowski"
 ---
 
 # ニュルンベルクのクリスマスマーケット完全ガイド
+
+中央広場の市は12月24日で終了しました。子ども連れで12月26〜30日に行くなら、11時から20時までの子どもの市（Kinderweihnacht）が目的地です。地図で中央広場と子どもの市を区別しておくと、現地で迷わず向かえます。
 
 赤と白の屋根の間にレープクーヘンの香りが漂う、ニュルンベルクのクリスマスマーケット（クリストキンドレスマルクト）。2026年の中央広場の市は11月27日〜12月24日ですが、周囲の子どもの市や飲み物会場は、それぞれ違う日程で続きます。初めての旧市街散策から子連れの週末旅行まで、5つの立ち寄り先の魅力、名物、歩き方と12月後半の営業をまとめました。
 
@@ -227,7 +229,7 @@ image_credit: "© Florian Trykowski"
 
 料理の根拠：[地元ソーセージ](https://www.christkindlesmarkt.de/nurnberger-bratwurste-tradition-seit-uber-700-jahren-1.4814421)、[レープクーヘン](https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/nurnberger-lebkuchen-viel-kostliches-auf-einer-oblate-1.2233589)、[ワインとノンアルコールの案内](https://www.christkindlesmarkt.de/ihr-besuch/essen-trinken/warmender-gluhwein-schon-verpackt-1.2233706)、[フォイヤーツァンゲンボウレの作り方](https://www.nuernberger-feuerzangenbowle.de/bowle.html)、[2026年の屋台配置図](https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf)。
 
-:::article-card christmas-market-food-guide
+[屋台の料理・菓子・温かい飲み物の選び方](/germany/ja/events/columns/christmas-market-food-guide/)
 
 ### 屋台での注文・支払い
 
@@ -242,8 +244,6 @@ image_credit: "© Florian Trykowski"
 | Einen Kinderpunsch, bitte. | キンダープンシュを1杯ください。 |
 | Kann ich mit Karte zahlen? | カードで払えますか？ |
 | Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ |
-
-:::article-card christmas-market-phrases
 
 ### 予算・カップのデポジット・専用コイン
 

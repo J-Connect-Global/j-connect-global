@@ -218,7 +218,7 @@ for (const edition of ['ja', 'en']) {
     await expect(foodTable.locator('.cologne-food-card').filter({ hasText: 'Bethmännchen' })).toContainText(edition === 'ja' ? /3|三/ : /three|3/);
     await expect(foodTable).not.toContainText(/Quetschemännchen|プラム.*人形/);
     await expect(article.locator('#cologne-food-note')).toHaveText(edition === 'ja' ? '料理イラスト：AI生成。' : /Food illustrations:/);
-    await expect(article.locator(`.reader-inline-card a[data-reader-card][href="/germany/${edition}/learn-german/christmas-market-phrases/"]`)).toHaveCount(1);
+    await expect(article.locator(`p > a[href="/germany/${edition}/learn-german/christmas-market-phrases/"]`)).toHaveCount(1);
     await expect(article.locator('[data-learn-de]')).toHaveCount(0);
     if (edition === 'en') expect(await article.innerText(), 'English article must not contain untranslated Japanese').not.toMatch(/[ぁ-んァ-ヶ一-龠]/);
     for (const image of await page.locator('.article-hero-image, .article-body img:not(.cologne-schedule img, [data-gallery-overflow] img), footer img').all()) await checkImage(image);

@@ -44,14 +44,14 @@ related_articles: ["german-stollen-guide", "german-christmas-pyramid-erzgebirge"
 city: "ドレスデン"
 location: "アルトマルクト・ノイマルクト・シュタルホーフ・ハウプト通り・プラーガー通り"
 event_date: "2026-11-25〜2026-12-24"
-next_review: "2026-12-23"
+next_review: "2026-12-30"
 tags: ["クリスマスマーケット", "ドレスデン", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
 updated_at: "2026-12-06"
-last_verified: "2026-12-06"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/dresden-striezelmarkt-2026-guide/"
 official_url: "https://striezelmarkt.dresden.de/de/"
 image: "/assets/img/events/dresden-altmarkt-market-2024-hero.webp"
@@ -61,6 +61,8 @@ image_credit: "Bybbisch94"
 ---
 
 # ドレスデンのクリスマスマーケット完全ガイド
+
+1月3日（日）のノイマルクトは11時から16時までです。この日に複数の会場を回るなら、②ノイマルクトを先にしましょう。大みそかは同じ広場でも物販と工芸が20時まで、飲食と舞台が翌0時30分までと、目的によって終了時刻が違います。
 
 粉砂糖をまとったシュトレン、木製のピラミッド、フラウエン教会の前に連なる屋台。ドレスデンでは、1434年に始まったシュトリーツェルマルクトを中心に、旧市街からエルベ川の北岸まで雰囲気の違う市場を巡れます。初めてなら①アルトマルクト、②ノイマルクト、③シュタルホーフの3会場を軸にすると、食・工芸・歴史ある街並みをまとめて楽しめます。
 
@@ -244,7 +246,7 @@ Dresden Hbfから北へ歩いて入り、そのまま①へ向かいやすい位
 | 半日かけて5会場 | Dresden Hbf→⑤→①→②→③→④ | 合計45〜60分 | 4〜6時間。途中で屋内休憩を取り、帰りはNeustadt駅方面へ |
 | 子ども連れ | ⑤→①、または①だけ | ⑤→①は10〜15分 | 2〜3時間。スケートか工房を1つ選び、暖かい休憩を挟む |
 | 教会と川辺の夜景 | ②→③→アウグストゥス橋→④ | 合計20〜30分 | 2時間半〜3時間。橋の風と帰りの交通を考慮 |
-| 年始・2027年1月2〜3日 | ②→③。時間に余裕があれば橋を渡って④。①⑤は終了済み。 | ②→③は徒歩圏 | 1月3日の②は18時閉場。遅い時間は③④の営業を確認。 |
+| 年始・2027年1月2〜3日 | ②→③。時間に余裕があれば橋を渡って④。①⑤は終了済み。 | ②→③は徒歩圏 | 1月3日の②は16時閉場。遅い時間は③④の営業を確認。 |
 
 旧市街観光もしたいなら、②のフラウエン教会周辺や③に近い君主の行列を日中に見て、夕方から市場へ。教会内部やドレスデン城の展示は市場と同じ営業時間ではなく、入場・礼拝・チケットの条件が別です。週末に5会場すべてを急いで回るより、買い物をしたい会場で時間を取るほうが旅程を組みやすくなります。
 
@@ -273,7 +275,7 @@ Dresden Hbfから北へ歩いて入り、そのまま①へ向かいやすい位
 
 プルスニッツの香辛料菓子**Pulsnitzer Pfefferkuchen**も①で探したい名物です。土産には、金色のシール付きのシュトレン、木工品、マグカップが候補。持ち帰る食品の原材料や保存方法、壊れやすい飾りの包装を確かめましょう。
 
-:::article-card christmas-market-food-guide
+[屋台の料理・菓子・温かい飲み物の選び方](/germany/ja/events/columns/christmas-market-food-guide/)
 
 ### 屋台での注文・支払い
 
@@ -294,8 +296,6 @@ Dresden Hbfから北へ歩いて入り、そのまま①へ向かいやすい位
 | Einen Kinderpunsch, bitte. | キンダープンシュを1杯ください。 |
 | Kann ich mit Karte zahlen? | カードで払えますか？ |
 | Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ |
-
-:::article-card christmas-market-phrases
 
 ### 1人分の予算
 

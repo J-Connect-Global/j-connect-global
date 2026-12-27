@@ -218,6 +218,8 @@ Aktenzeichenがない場合は、`Ich habe noch kein Aktenzeichen erhalten.`（�
 | Dafür benötigen Sie einen Termin. | それには予約が必要です。 | 予約方法と持ち物を確認 |
 | Das kann ich nicht verbindlich bestätigen. | 確定的には確認できません。 | 誰が書面回答できるか尋ねる |
 
+書面で「§ 81」とだけ案内されたら、[滞在法第81条の原文](https://www.gesetze-im-internet.de/aufenthg_2004/__81.html)で括弧付きの番号を探し、「Welchen Absatz meinen Sie genau?（具体的には第何項ですか）」と聞き返す練習をしましょう。
+
 ## 関連記事
 
 - [ドイツの滞在許可を申請・更新する方法](/germany/ja/living/residence-permit-renewal-germany/)

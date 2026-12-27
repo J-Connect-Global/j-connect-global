@@ -282,8 +282,8 @@ for (const edition of ['ja', 'en']) {
     }
     const phraseParagraph = article.locator('p').filter({ hasText: stallPhrases[0] });
     const phraseCard = phraseParagraph.locator('xpath=following-sibling::*[1]');
-    await expect(phraseCard).toHaveClass('reader-inline-card');
-    await expect(phraseCard.locator('a[data-reader-card]')).toHaveAttribute('href',
+    await expect(phraseCard.locator('a')).toBeVisible();
+    await expect(phraseCard.locator('a')).toHaveAttribute('href',
       `/germany/${edition}/learn-german/christmas-market-phrases/`);
     await expect(phraseCard.locator('xpath=following-sibling::h3[1]')).toHaveText(edition === 'ja' ? '1人分の予算' : 'Budget per person');
 

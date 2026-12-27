@@ -11,7 +11,7 @@ const counts = [7,5,5,4,4,4,4,4];
 const shots = !!env.SHOTS;
 const sizes = [[1440,960],[768,1024],[390,844]];
 const jobs = sizes.flatMap(([width,height]) => (shots ? ['ja'] : ['ja','en']).flatMap(lang =>
-  names.flatMap((city,i) => shots && (width===768 || (width===390 && ![0,1,2,4].includes(i))) ? [] : [{width,height,lang,city,i}])));
+  names.flatMap((city,i) => shots && !(width===1440 && [2,4].includes(i) || width===390 && [0,2].includes(i)) ? [] : [{width,height,lang,city,i}])));
 const failures = [];
 let passed=0, lightboxes=0, pictures=0;
 const assert = (ok,msg) => { if (!ok) throw Error(msg); };
@@ -239,7 +239,7 @@ async function check(context,{width,lang,city,i}) {
           return im.naturalWidth>700 && [...el.querySelectorAll('.ks-stage')].every(stage=>{
             const svg=stage.querySelector('svg'),bounds=svg.getBoundingClientRect();
             const r=[...stage.querySelectorAll('svg a g rect')].map(node=>node.getBoundingClientRect());
-            const photo=getComputedStyle(stage).backgroundImage;
+            const photo=getComputedStyle(stage,'::before').backgroundImage;
             return photo.includes('festival.webp') && bounds.width>=255 && r.length===stage.querySelectorAll('svg a').length &&
               r.every((a,k)=>a.left>=bounds.left-1&&a.top>=bounds.top-1&&a.right<=bounds.right+1&&a.bottom<=bounds.bottom+1&&r.every((b,j)=>j===k||b.left>=a.right||b.right<=a.left||b.top>=a.bottom||b.bottom<=a.top));
           });

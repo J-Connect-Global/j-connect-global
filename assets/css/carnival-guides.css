@@ -146,7 +146,7 @@ html[data-theme="dark"] :is(.ks-panel,.ks-places,.ks-filter) {
 .ks-festival .ks-chart {
   --ks-scene:url("/assets/images/events/karneval-2027/festival.webp");
   border-color:#c0944b;
-  background:#132c57 var(--ks-scene) center bottom / 100% auto no-repeat;
+  background:#132c57;
 }
 .ks-festival .ks-title {
   padding:4.7% 7% 2.8%;justify-content:center;text-align:center;
@@ -158,12 +158,20 @@ html[data-theme="dark"] :is(.ks-panel,.ks-places,.ks-filter) {
   border-radius:6px;padding:.18em .65em;box-shadow:0 3px 6px #07122e80;
   font-size:clamp(1.05rem,2vw,1.55rem);color:#fff0c1!important;
 }
+.ks-festival .ks-title span::before {
+  content:"";position:absolute;inset:17% -20px -10%;background:linear-gradient(90deg,#ac1238 0 17px,transparent 17px calc(100% - 17px),#ac1238 calc(100% - 17px));
+  clip-path:polygon(0 0,100% 0,98% 50%,100% 100%,0 100%,2% 50%);
+  z-index:0;pointer-events:none;
+}
 .ks-festival .ks-title span::after {content:" · KARNEVAL 2027";font-size:.85em}
 .ks-festival .ks-title strong {flex-basis:100%;text-shadow:0 1px 3px #07122e}
 .ks-festival .ks-layout {display:block}
 .ks-festival .ks-stage {
-  padding:0 8% 20%;position:relative;
-  background:linear-gradient(#132c57,transparent 22%),var(--ks-scene) center bottom / 100% auto no-repeat;
+  padding:0 8% 26%;position:relative;isolation:isolate;
+}
+.ks-festival .ks-stage::before {
+  content:"";position:absolute;inset:auto 0 0;width:100%;aspect-ratio:3/2;z-index:-1;pointer-events:none;
+  background:linear-gradient(#132c57,transparent 30%),var(--ks-scene) center bottom / 100% auto no-repeat;
 }
 .ks-festival .ks-portrait .ks-stage {padding-inline:13%}
 .ks-festival .ks-map {
@@ -180,7 +188,7 @@ html[data-theme="dark"] :is(.ks-panel,.ks-places,.ks-filter) {
 .ks-festival .ks-notes .ks-key {flex-direction:row;gap:8px 15px}
 .ks-festival .ks-notes .ks-key a span {background:#a6113c;border-color:#ffc876}
 @media(max-width:729px) {
-  .ks-festival .ks-stage,.ks-festival .ks-portrait .ks-stage {padding:0 4% 24%}
+  .ks-festival .ks-stage,.ks-festival .ks-portrait .ks-stage {padding:0 4% 27%}
   .ks-festival .ks-title {padding:8% 3% 5%}
   .ks-panel .ks-modes button {font-size:.87rem;padding:8px 11px}
 }

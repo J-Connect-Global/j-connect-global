@@ -75,7 +75,7 @@ jobs:
           const sitemapResponse = await fetch(origin+'/sitemap.xml?qa='+Date.now(), {cache:'no-store', signal:AbortSignal.timeout(20000)});
           assert.equal(sitemapResponse.status,200);
           const sitemap=await sitemapResponse.text();
-          for(const slug of slugs) for(const lang of ['ja','en']) assert.equal(sitemap.includes('<loc>'+origin+'/germany/'+lang+'/'+slug+'</loc>'),lang==='ja','Sitemap inclusion differs from the verified release');
+          for(const slug of slugs) for(const lang of ['ja','en']) assert.equal(sitemap.includes('<loc>'+origin+'/germany/'+lang+'/'+slug+'</loc>'),true,'Released bilingual pair is absent from production sitemap');
           const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
           const outcomes = [];
           try {
@@ -140,12 +140,12 @@ jobs:
                       const required=slug.includes("eyes-on-japan")?{"ja":["12月28日から公式案内に記載された申込先へメール","確認返信を受け取った方のみ参加"],"en":["Email the address on the official listing from 28 December onwards","only if you receive confirmation"]}:{"ja":["1月10日まで屋台の灯りがともります","12月27日から元日までは13〜17時"],"en":["stay lit until 10 January","From 27 December to 1 January"]};
                       for(const v of required[lang])assert(body.includes(v),'Missing current-event guidance '+v);
                       const robots=await page.locator('head meta[name="robots"]').getAttribute('content');
-                      assert.deepEqual(robots.split(',').map(d=>d.trim()).sort(),['follow',lang==='ja'?'index':'noindex']);
+                      assert.deepEqual(robots.split(',').map(d=>d.trim()).sort(),['follow','index']);
                       const alternatives=await page.locator('head link[rel="alternate"][hreflang]').evaluateAll(nodes=>nodes.map(node=>[node.hreflang,node.href]).sort());
                       const ja=origin+'/germany/ja/'+slug;
-                      // These articles retain current main's JA index / EN noindex policy.
+                      // The committed EN HTML remains preview-mode. The enabled English edition publisher promotes indexed JA/EN pairs in the production artifact.
                       // The generator and validate-production-seo require reciprocal hreflang on sitemap pairs only.
-                      assert.deepEqual(alternatives,[['ja',ja],['x-default',ja]]);
+                      assert.deepEqual(alternatives,[['en',origin+'/germany/en/'+slug],['ja',ja],['x-default',ja]]);
                       const other=lang==='ja'?'en':'ja';
                       const target = new URL(await page.locator('a.edition-link[data-edition]').getAttribute('href'),page.url());
                       assert.equal(target.origin,origin);

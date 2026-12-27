@@ -1,0 +1,173 @@
+name: Live editorial article checks
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - .github/workflows/qa-live-berlin-humboldt-20261227.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify-live-seasonal:
+    if: github.head_ref == 'qa/live-berlin-humboldt-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Prepare the browser runner
+        run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            printf '%s\n' 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Check production pages and reader controls
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { chromium } from '@playwright/test';
+
+          const origin = 'https://j-connect-global.com';
+          const expected = "57082cccd301a68f0f3e6a0f42740a9b57e752a7";
+          const slugs = ["living/berlin-weekend-trip/"];
+          async function manifest() {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
+              {cache:'no-store', signal:AbortSignal.timeout(20000)});
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          }
+          let before;
+          for (let attempt = 0; attempt < 135; attempt++) {
+            try { before = await manifest(); } catch { before = null; }
+            if (before === expected) break;
+            await new Promise(resolve => setTimeout(resolve, 8000));
+          }
+          assert.equal(before, expected, 'Unexpected production deployment');
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
+          const outcomes = [];
+          try {
+            await Promise.all(['ja','en'].map(async lang => {
+              for (const width of [390,768,1440]) {
+                const context = await browser.newContext({viewport:{width,height:900}});
+                try {
+                  for (const slug of slugs) {
+                    const path = '/germany/' + lang + '/' + slug;
+                    const page = await context.newPage();
+                    const item = {lang,width,slug};
+                    const errors = [], maps = [];
+                    page.on('pageerror', e => errors.push(e.message));
+                    page.on('request', r => {
+                      const u = new URL(r.url());
+                      if (u.hostname === 'maps.googleapis.com' || u.hostname === 'maps.google.com' ||
+                        u.hostname === 'www.google.com' && u.pathname.startsWith('/maps')) maps.push(u.pathname);
+                    });
+                    try {
+                      const local = await readFile('.' + path + 'index.html','utf8');
+                      const response = await page.goto(origin + path,{waitUntil:'domcontentloaded',timeout:30000});
+                      assert.equal(response.status(),200);
+                      assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                      assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),origin+path);
+                      const visible = await page.evaluate(local => {
+                        const expected = new DOMParser().parseFromString(local,'text/html');
+                        const text = node => node?.textContent?.replace(/\s+/g,' ').trim();
+                        const body = document.querySelector('.article-body');
+                        const original = expected.querySelector('.article-body');
+                        if (!body || !original) return null;
+                        const actualText = text(body);
+                        const sample = [...original.querySelectorAll('p')].map(text).filter(s=>s.length>=35);
+                        return {titleEqual:text(document.querySelector('h1')) === text(expected.querySelector('h1')),
+                          descriptionEqual:document.querySelector('meta[name="description"]')?.content === expected.querySelector('meta[name="description"]')?.content,
+                          checked:sample.filter(s=>actualText.includes(s)).length,total:sample.length};
+                      },local);
+                      assert(visible?.titleEqual && visible.descriptionEqual && visible.checked >= Math.max(1,visible.total-2),JSON.stringify(visible));
+                      item.paragraphs = visible.checked;
+                      const imgs = page.locator('.article-hero-image, .article-body img').filter({visible:true});
+                      const imageResult = await imgs.evaluateAll(async all => {
+                        const sample = all.filter((img,i) => i<2 || i===all.length-1);
+                        return Promise.all(sample.map(async img => {
+                          img.loading='eager';
+                          await img.decode();
+                          return img.naturalWidth;
+                        }));
+                      });
+                      assert(imageResult.length && imageResult.every(Boolean),'Representative image failed');
+                      item.images = imageResult.length;
+                      const summary = page.locator('.article-mobile-toc summary');
+                      if (await summary.isVisible()) await summary.click();
+                      const link = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                      item.toc = await link.isVisible();
+                      if (item.toc) {
+                        const hash = await link.getAttribute('href');
+                        await link.click({timeout:8000});
+                        assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(hash));
+                      }
+                      const textBody = page.locator('.article-body');
+                      assert(item.toc,'Article table of contents is unavailable');
+                      const body = await textBody.innerText();
+                      const liveUrl = (l) => origin+'/germany/' + l + '/' + slug;
+                      for (const l of ['ja','en']) assert.equal(await page.locator('head link[rel="alternate"][hreflang="' + l + '"]').getAttribute('href'),liveUrl(l));
+                      const robots=await page.locator('head meta[name="robots"]').getAttribute('content');
+                      assert(!robots.includes('noindex'),'Unexpected noindex in published article');
+                      assert(body.includes(lang==='ja'?'2027年1月1日12:00〜18:30':'12:00–18:30 on 1 January 2027'));
+                      assert(body.includes(lang==='ja'?'元日から€5':'€5 from New Year’s Day'));
+                      const sources = page.locator('.official-source-section');
+                      for (const href of ['https://www.humboldtforum.org/en/visit/','https://www.humboldtforum.org/de/programm/dauerangebot/must-see/dachterrasse-34092/']) {
+                        assert(await textBody.locator('a[href="'+href+'"]').isVisible());
+                        const entry = sources.locator('a[href="'+href+'"]');
+                        assert(await entry.isVisible());
+                        assert((await entry.textContent()).includes(lang==='ja'?'2026年12月27日':'27 December 2026'));
+                      }
+                      const photo='/assets/images/living/berlin-museum-island-spree-editorial-photo.webp';
+                      const nextPhoto='/assets/images/living/cathedral-city-front-editorial-photo.webp';
+                      const launch=textBody.locator('a.article-inline-image-zoom[href="'+photo+'"]').first();
+                      await launch.scrollIntoViewIfNeeded();
+                      const gallery=textBody.locator('.guide-gallery.is-gallery-ready').filter({has:page.locator('a[href="'+photo+'"]')});
+                      await gallery.waitFor({state:'visible',timeout:12000});
+                      assert.equal(await gallery.locator('a.article-inline-image-zoom').count(),3);
+                      await launch.click({timeout:8000});
+                      const dialog = page.locator('#jc-article-image-dialog[open]');
+                      const image=dialog.locator('img');
+                      assert.equal(new URL(await image.evaluate(async img=>{await img.decode();return img.src;})).pathname,photo);
+                      const next=dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+                      assert(await next.isVisible());
+                      await next.click();
+                      assert.equal(new URL(await image.evaluate(async img=>{await img.decode();return img.src;})).pathname,nextPhoto);
+                      await page.keyboard.press('ArrowLeft');
+                      assert.equal(new URL(await image.evaluate(async img=>{await img.decode();return img.src;})).pathname,photo);
+                      item.next=true;
+                      await page.keyboard.press('Escape');
+                      await dialog.waitFor({state:'hidden',timeout:8000});
+                      item.gallery=true;
+                      assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
+                      assert.deepEqual(errors,[]);
+                      assert.deepEqual(maps,[]);
+                      item.ok=true;
+                    } catch (error) {
+                      item.ok=false;
+                      item.error=String(error).slice(0,700);
+                    } finally {
+                      outcomes.push(item);
+                      console.log(JSON.stringify(item));
+                      await page.close();
+                    }
+                  }
+                } finally { await context.close(); }
+              }
+            }));
+          } finally { await browser.close(); }
+          assert.equal(await manifest(), before,'Production deployment changed during testing');
+          assert.equal(outcomes.length, slugs.length * 6);
+          console.log(JSON.stringify({deployment:before,cases:outcomes.length,
+            passed:outcomes.filter(x=>x.ok).length, images:outcomes.filter(x=>x.ok).reduce((a,x)=>a+x.images,0),
+            gallery:outcomes.filter(x=>x.ok && x.gallery).length, next:outcomes.filter(x=>x.ok && x.next).length}));
+          assert(outcomes.every(x=>x.ok),'One or more cases require investigation');
+          JS

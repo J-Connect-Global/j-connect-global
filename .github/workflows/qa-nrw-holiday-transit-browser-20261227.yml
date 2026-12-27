@@ -1,0 +1,96 @@
+name: 公開前ブラウザ診断｜年末交通とデュッセルドルフの市場写真
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-nrw-holiday-transit-browser-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/nrw-holiday-transit-browser-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - run: npm run build
+      - name: Check both editions at three widths
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/copenhagen-qa.log 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          const origin = 'http://127.0.0.1:8765';
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
+          try {
+            for (const lang of ['ja', 'en']) {
+              for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({viewport:{width,height:900}});
+                const errors = [], maps = [];
+                page.on('pageerror', error => errors.push(error.message));
+                page.on('request', request => {
+                  const url = new URL(request.url());
+                  if (['maps.googleapis.com','maps.google.com'].includes(url.hostname) ||
+                      url.hostname === 'www.google.com' && url.pathname.startsWith('/maps')) maps.push(url.href);
+                });
+                try {
+                  const response = await page.goto(origin+'/germany/'+lang+'/events/nrw-christmas-markets-after-christmas-2026/',{waitUntil:'domcontentloaded'});
+                  assert.equal(response.status(),200);
+                  assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                  const text = page.locator('.article-body');
+                  for(const value of lang==='ja'?["SB50・780・782・785","大晦日用の運行","1月1日は日曜ダイヤ"]:["SB50, 780, 782 and 785","21:00 to 05:00","Sunday timetable"]){
+                    assert((await text.innerText()).includes(value),value);
+                  }
+                  for(const href of ["https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2","https://www.rheinbahn.de/fahren/verbindungen/weihnachten"]){
+                    assert(await text.locator('a[href="'+href+'"]').count(),href);
+                  }
+                  const summary = page.locator('.article-mobile-toc summary');
+                  if (await summary.isVisible()) await summary.click();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true,hasText:lang==='ja'?"同じ広場でも":"24 and 26 December"}).first();
+                  await toc.click({timeout:8000});
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
+                  const photoCounts = [];
+                  for(const src of ["duesseldorf-maerchen-real-20261206.webp","duesseldorf-koebogen-real-20261206.webp"]){
+                    const launch = text.locator('a.article-inline-image-zoom[href$="/'+src+'"]');
+                    await launch.scrollIntoViewIfNeeded();
+                    await launch.locator('img').evaluate(async img=>await img.decode());
+                    await launch.click();
+                    const dialog = page.locator('#jc-article-image-dialog[open]');
+                    const url = await dialog.locator('img').evaluate(async img=>{await img.decode();return img.src;});
+                    assert(new URL(url).pathname.endsWith('/'+src));
+                    if(src==="duesseldorf-maerchen-real-20261206.webp") {
+                      const next = dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+                      await next.click();
+                      const after = await dialog.locator('img').evaluate(async img=>{await img.decode();return img.src;});
+                      assert(new URL(after).pathname.endsWith('/'+"duesseldorf-koebogen-real-20261206.webp"));
+                      await page.keyboard.press('ArrowLeft');
+                      const before = await dialog.locator('img').evaluate(async img=>{await img.decode();return img.src;});
+                      assert(new URL(before).pathname.endsWith('/'+src));
+                    }
+                    await page.keyboard.press('Escape');
+                    await dialog.waitFor({state:'hidden',timeout:8000});
+                    photoCounts.push(src);
+                  }
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
+                  assert.deepEqual(errors,[]);
+                  assert.deepEqual(maps,[]);
+                  console.log(JSON.stringify({lang,width,photos:photoCounts,toc:true,gallery:true}));
+                } finally { await page.close(); }
+              }
+            }
+          } finally { await browser.close(); }
+          JS

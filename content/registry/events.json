@@ -12,7 +12,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-15",
     "tags": [
       "日本文化",
@@ -56,6 +56,18 @@
       {
         "title": "デュッセルドルフ市｜2026年の会場移転と交通規制（終了）",
         "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/japan-tag-am-23-mai-besondere-verkehrliche-regelungen"
+      },
+      {
+        "title": "日本デー公式：会場別の最寄り駅",
+        "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/japan-tag-duesseldorf-nrw/anreise"
+      },
+      {
+        "title": "ラインバーン：リアルタイムの公共交通案内",
+        "url": "https://www.rheinbahn.de/fahren/mehr-mobilitaet/mobilitymap"
+      },
+      {
+        "title": "ラインバーン：段差のない移動と駅の設備",
+        "url": "https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit"
       }
     ],
     "disclaimer_type": "event",

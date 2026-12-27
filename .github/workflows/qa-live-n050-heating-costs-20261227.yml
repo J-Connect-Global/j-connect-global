@@ -43,13 +43,27 @@ jobs:
             assert.equal(response.status, 200);
             return (await response.json()).commit_sha;
           }
+          const verified = new Map([[expected, true]]);
+          async function includesArticle(sha) {
+            if (!/^[0-9a-f]{40}$/.test(sha)) return false;
+            if (verified.has(sha)) return verified.get(sha);
+            const api = 'https://api.github.com/repos/J-Connect-Global/j-connect-global/compare/';
+            const response = await fetch(api + expected + '...' + sha, {signal: AbortSignal.timeout(15000)});
+            assert.equal(response.status, 200);
+            const comparison = await response.json();
+            const match = comparison.merge_base_commit?.sha === expected;
+            verified.set(sha, match);
+            return match;
+          }
           let initial;
-          for (let attempt = 0; attempt < 75; attempt++) {
-            try { initial = await deployedCommit(); } catch { initial = null; }
-            if (initial === expected) break;
+          for (let attempt = 0; attempt < 105; attempt++) {
+            try {
+              const sha = await deployedCommit();
+              if (await includesArticle(sha)) { initial = sha; break; }
+            } catch {}
             await new Promise(resolve => setTimeout(resolve, 6000));
           }
-          assert.equal(initial, expected, 'Unexpected production deployment');
+          assert(initial, 'Production has not deployed the N050 merge or a descendant');
           const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? { channel: process.env.JC_BROWSER_CHANNEL } : {});
           try {
             await Promise.all(['ja', 'en'].flatMap(locale => [390, 768, 1440].map(async width => {

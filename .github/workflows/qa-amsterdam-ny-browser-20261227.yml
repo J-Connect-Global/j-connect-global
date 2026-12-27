@@ -59,11 +59,13 @@ jobs:
                   }
                   const summary = page.locator('.article-mobile-toc summary');
                   if (await summary.isVisible()) await summary.click();
-                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true,hasText:lang==='ja'?'運河住宅は正面と室内の違いを見る':'Canal houses: what lies behind the façades'}).first();
                   await toc.click({timeout:8000});
                   assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
                   const photoCounts = [];
-                  for(const group of await text.locator('.article-editorial-photo-gallery').all()){
+                  const gallery = text.locator('.article-editorial-photo-gallery');
+                  await gallery.first().waitFor({state:'visible',timeout:15000});
+                  for(const group of await gallery.all()){
                     await group.scrollIntoViewIfNeeded();
                     await group.locator('a.article-inline-image-zoom').nth(1).waitFor({state:'attached',timeout:15000});
                     const launch = group.locator('a.article-inline-image-zoom').first();

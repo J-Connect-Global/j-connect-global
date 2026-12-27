@@ -90,6 +90,10 @@ official_sources:
     url: "https://www.bvg.de/en/subscriptions-and-tickets/all-tickets/24h-tickets/24h-ticket"
   - title: "BVG｜運行変更とエレベーターの稼働状況（2026年12月15日確認）"
     url: "https://www.bvg.de/en/connections/traffic-news"
+  - title: "フンボルト・フォーラム｜年末年始の館内開館（2026年12月27日確認）"
+    url: "https://www.humboldtforum.org/en/visit/"
+  - title: "フンボルト・フォーラム｜屋上券の料金・積雪時の案内（2026年12月27日確認）"
+    url: "https://www.humboldtforum.org/de/programm/dauerangebot/must-see/dachterrasse-34092/"
 
 image: "/assets/img/living/berlin-weekend-trip.webp"
 image_alt: "共和国広場から国会議事堂の石の正面とガラスのドームを望む"

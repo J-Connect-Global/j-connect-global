@@ -45,7 +45,8 @@
       {
         "src": "/assets/images/events/karneval-2027/venues/c4.webp",
         "label": "広場のパノラマ",
-        "alt": "バラの月曜日のノイマルクト広場。拡大するとパノラマ全体が見られます（2011年）"
+        "alt": "バラの月曜日のノイマルクト広場。拡大するとパノラマ全体が見られます（2011年）",
+        "panorama": true
       }
     ],
     "Alter Markt": [
@@ -178,7 +179,8 @@
       {
         "src": "/assets/images/events/karneval-2027/aachen-05.webp",
         "label": "ペンの兵士像",
-        "alt": "アーヘン｜地元のカーニバル団体エッヒャー・ペンの兵士像"
+        "alt": "アーヘン｜地元のカーニバル団体エッヒャー・ペンの兵士像",
+        "focusTop": true
       },
       {
         "src": "/assets/images/events/karneval-2027/aachen-08.webp",
@@ -202,7 +204,8 @@
       {
         "src": "/assets/images/events/karneval-2027/aachen-04.webp",
         "label": "人形の泉の道化",
-        "alt": "アーヘン｜人形の泉にいる道化"
+        "alt": "アーヘン｜人形の泉にいる道化",
+        "focusTop": true
       },
       {
         "src": "/assets/images/living/aachen-cathedral-octagon-exterior-2014.webp",
@@ -333,7 +336,8 @@
       {
         "src": "/assets/images/events/karneval-2027/venues/g1.webp",
         "label": "広場の角の建物",
-        "alt": "旧市場広場6番地の歴史的な建物（2010年）"
+        "alt": "旧市場広場6番地の歴史的な建物（2010年）",
+        "focusTop": true
       }
     ],
     "Minto · Hindenburgstraße": [

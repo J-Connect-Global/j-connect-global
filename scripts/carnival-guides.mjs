@@ -100,11 +100,11 @@ function renderSpotPhotos(record, index, {escape, imageAttributes, photoCredit})
   const spot = record.points[index][2];
   const pair = spotPhotos[record.id][spot];
   if (pair?.length !== 2) throw new Error('Missing photo pair for ' + record.id + ' / ' + spot);
-  const pictures = pair.map(({src, label, alt})=>{
-    const thumb = src.replace(/\.webp$/, '-480w.webp');
+  const pictures = pair.map(({src, label, alt, panorama, focusTop})=>{
+    const thumb = panorama ? src : src.replace(/\.webp$/, '-480w.webp');
     if (!photoCredit(src) || !photoCredit(thumb)) throw new Error('Missing photo credit for ' + src);
     return `<a class="article-inline-image-zoom ks-snap" href="${escape(src)}" target="_blank" rel="noopener noreferrer">
-      <img ${imageAttributes(thumb, alt, 'ks-preview')}>
+      <img ${imageAttributes(thumb, alt, 'ks-preview' + (focusTop ? ' ks-top' : panorama ? ' ks-panorama' : ''))}>
       <span>${escape(label)}</span>
     </a>`;
   }).join('');

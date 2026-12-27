@@ -122,3 +122,5 @@ html[data-theme="dark"] :is(.ks-panel,.ks-places,.ks-filter) {
 .ks-places .ks-point .ks-pair .article-photo-credit {display:block;margin:2px 0 0;font-size:inherit}
 .ks-places .ks-point .ks-pair .article-photo-credit a {text-decoration:underline}
 .ks-places .ks-point .ks-pair .article-photo-credit span {cursor:auto}
+.ks-places .ks-point .ks-duo img.ks-top {object-position:center top}
+.ks-places .ks-point .ks-duo img.ks-panorama {object-position:18% center}

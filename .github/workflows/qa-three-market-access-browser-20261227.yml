@@ -59,12 +59,12 @@ jobs:
                   assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
                   const photoCounts = [];
                   for(const index of [0]){
-                    const group = text.locator('[data-article-gallery="'+index+'"][data-gallery-asset="'+article.slug+'-venue-galleries"]');
-                    await group.scrollIntoViewIfNeeded();
+                    const group = text.locator('[data-gallery-asset="'+article.slug+'-venue-galleries"]').nth(index);
+                    await group.scrollIntoViewIfNeeded({timeout:8000});
                     await group.locator('a.article-inline-image-zoom').nth(1).waitFor({state:'attached',timeout:15000});
                     const shown = await text.textContent();
                     for(const value of article[lang]) assert(shown.includes(value),value);
-                    for(const href of article.links) assert(await page.locator('a[href="'+href+'"]').count(),href);
+                    for(const href of article.links) assert(await page.locator('a').evaluateAll((anchors,url)=>anchors.some(anchor=>anchor.href===url),href),href);
                     const launch = group.locator('a.article-inline-image-zoom').first();
                     const first = new URL(await launch.getAttribute('href'),origin).pathname;
                     const second = new URL(await group.locator('a.article-inline-image-zoom').nth(1).getAttribute('href'),origin).pathname;

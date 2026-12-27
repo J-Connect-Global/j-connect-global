@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Brussels · J-Connect</name>
+    <description><![CDATA[<p>準備段階の本文番号と対応する候補地点です。These pins correspond to the numbered paragraph proposed in this draft; representative locations, not exact entrance locations or turn-by-turn directions. Actual My Maps import and publication verification pending.</p><p>Existing route-data coordinates recorded 2026-07-22; © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Royal galleries representative point: Mapcarta/GeoNames 11395790, checked 2026-12-27. Other coordinates have not been independently re-surveyed.</p>]]></description>
+    <Placemark>
+      <name>① Bruxelles-Central</name>
+      <description><![CDATA[<p>① 中央駅 / Bruxelles-Central</p><p><a href="https://j-connect-global.com/germany/ja/living/brussels-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/brussels-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English guide</a></p><p><a href="https://www.openstreetmap.org/node/3266203405">Coordinate source</a></p>]]></description>
+      <Point><coordinates>4.3569867,50.8454639,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Grand-Place</name>
+      <description><![CDATA[<p>② グラン・プラス / Grand-Place</p><p><a href="https://j-connect-global.com/germany/ja/living/brussels-weekend-trip/#%E4%B8%AD%E5%A4%AE%E5%BA%83%E5%A0%B4%E3%81%AF%E5%95%86%E4%BA%BA%E3%81%9F%E3%81%A1%E3%81%AE%E8%88%9E%E5%8F%B0">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/brussels-weekend-trip/#%E4%B8%AD%E5%A4%AE%E5%BA%83%E5%A0%B4%E3%81%AF%E5%95%86%E4%BA%BA%E3%81%9F%E3%81%A1%E3%81%AE%E8%88%9E%E5%8F%B0">English guide</a></p><p><a href="https://www.openstreetmap.org/way/991425177">Coordinate source</a></p>]]></description>
+      <Point><coordinates>4.3524081,50.8467291,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Galeries Royales Saint-Hubert area</name>
+      <description><![CDATA[<p>③ 王室回廊周辺 / Galeries Royales Saint-Hubert area</p><p><a href="https://j-connect-global.com/germany/ja/living/brussels-weekend-trip/#%E4%B8%AD%E5%A4%AE%E5%BA%83%E5%A0%B4%E3%81%AF%E5%95%86%E4%BA%BA%E3%81%9F%E3%81%A1%E3%81%AE%E8%88%9E%E5%8F%B0">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/brussels-weekend-trip/#%E4%B8%AD%E5%A4%AE%E5%BA%83%E5%A0%B4%E3%81%AF%E5%95%86%E4%BA%BA%E3%81%9F%E3%81%A1%E3%81%AE%E8%88%9E%E5%8F%B0">English guide</a></p><p><a href="https://mapcarta.com/de/35137258">Coordinate source</a></p>]]></description>
+      <Point><coordinates>4.35527,50.84734,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Mont des Arts</name>
+      <description><![CDATA[<p>④ 芸術の丘 / Mont des Arts</p><p><a href="https://j-connect-global.com/germany/ja/living/brussels-weekend-trip/#%E9%AB%98%E5%8F%B0%E3%81%A8%E4%BD%8E%E5%9C%B0%E3%81%AB%E8%A1%A8%E3%82%8C%E3%82%8B%E6%A8%A9%E5%8A%9B%E3%81%AE%E8%B7%9D%E9%9B%A2">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/brussels-weekend-trip/#%E9%AB%98%E5%8F%B0%E3%81%A8%E4%BD%8E%E5%9C%B0%E3%81%AB%E8%A1%A8%E3%82%8C%E3%82%8B%E6%A8%A9%E5%8A%9B%E3%81%AE%E8%B7%9D%E9%9B%A2">English guide</a></p><p><a href="https://www.openstreetmap.org/node/10895578669">Coordinate source</a></p>]]></description>
+      <Point><coordinates>4.3567662,50.8438626,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Sablon</name>
+      <description><![CDATA[<p>⑤ サブロン地区 / Sablon</p><p><a href="https://j-connect-global.com/germany/ja/living/brussels-weekend-trip/#%E3%82%B5%E3%83%96%E3%83%AD%E3%83%B3%E3%81%8B%E3%82%89%E3%83%9E%E3%83%AD%E3%83%AB%E3%81%B8%E6%AD%A9%E3%81%8F">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/brussels-weekend-trip/#%E3%82%B5%E3%83%96%E3%83%AD%E3%83%B3%E3%81%8B%E3%82%89%E3%83%9E%E3%83%AD%E3%83%AB%E3%81%B8%E6%AD%A9%E3%81%8F">English guide</a></p><p><a href="https://www.openstreetmap.org/way/41698337">Coordinate source</a></p>]]></description>
+      <Point><coordinates>4.3548653,50.8411833,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑥ Marolles • Place du Jeu de Balle</name>
+      <description><![CDATA[<p>⑥ マロル地区・ジュ・ド・バル広場 / Marolles • Place du Jeu de Balle</p><p><a href="https://j-connect-global.com/germany/ja/living/brussels-weekend-trip/#%E3%82%B5%E3%83%96%E3%83%AD%E3%83%B3%E3%81%8B%E3%82%89%E3%83%9E%E3%83%AD%E3%83%AB%E3%81%B8%E6%AD%A9%E3%81%8F">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/brussels-weekend-trip/#%E3%82%B5%E3%83%96%E3%83%AD%E3%83%B3%E3%81%8B%E3%82%89%E3%83%9E%E3%83%AD%E3%83%AB%E3%81%B8%E6%AD%A9%E3%81%8F">English guide</a></p><p><a href="https://www.openstreetmap.org/way/1248912572">Coordinate source</a></p>]]></description>
+      <Point><coordinates>4.3458407,50.8370045,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

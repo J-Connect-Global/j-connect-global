@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Prague · J-Connect</name>
+    <description><![CDATA[<p>準備段階の本文番号と対応する候補地点です。These pins correspond to the numbered paragraph proposed in this draft; representative locations, not exact entrance locations or turn-by-turn directions. Actual My Maps import and publication verification pending.</p><p>Existing route-data coordinates recorded 2026-07-22; © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Other coordinates have not been independently re-surveyed.</p>]]></description>
+    <Placemark>
+      <name>① Praha hlavní nádraží</name>
+      <description><![CDATA[<p>① 中央駅 / Praha hlavní nádraží</p><p><a href="https://j-connect-global.com/germany/ja/living/prague-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/prague-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English guide</a></p><p><a href="https://www.openstreetmap.org/node/3134751791">Coordinate source</a></p>]]></description>
+      <Point><coordinates>14.4360939,50.0829628,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Old Town Square area</name>
+      <description><![CDATA[<p>② 旧市街広場周辺 / Old Town Square area</p><p><a href="https://j-connect-global.com/germany/ja/living/prague-weekend-trip/#%E6%97%A7%E5%B8%82%E8%A1%97%E5%BA%83%E5%A0%B4%E3%81%AF%E5%A4%9A%E6%B0%91%E6%97%8F%E9%83%BD%E5%B8%82%E3%81%AE%E4%B8%AD%E5%BF%83">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/prague-weekend-trip/#%E6%97%A7%E5%B8%82%E8%A1%97%E5%BA%83%E5%A0%B4%E3%81%AF%E5%A4%9A%E6%B0%91%E6%97%8F%E9%83%BD%E5%B8%82%E3%81%AE%E4%B8%AD%E5%BF%83">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/2362716">Coordinate source</a></p>]]></description>
+      <Point><coordinates>14.4209714,50.0874453,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Charles Bridge</name>
+      <description><![CDATA[<p>③ カレル橋 / Charles Bridge</p><p><a href="https://j-connect-global.com/germany/ja/living/prague-weekend-trip/#%E3%82%AB%E3%83%AC%E3%83%AB%E6%A9%8B%E3%81%AF%E7%8E%8B%E3%81%AE%E8%A8%88%E7%94%BB%E3%81%A8%E5%B8%82%E6%B0%91%E3%81%AE%E6%97%A5%E5%B8%B8%E3%82%92%E7%B5%90%E3%81%B6">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/prague-weekend-trip/#%E3%82%AB%E3%83%AC%E3%83%AB%E6%A9%8B%E3%81%AF%E7%8E%8B%E3%81%AE%E8%A8%88%E7%94%BB%E3%81%A8%E5%B8%82%E6%B0%91%E3%81%AE%E6%97%A5%E5%B8%B8%E3%82%92%E7%B5%90%E3%81%B6">English guide</a></p><p><a href="https://www.openstreetmap.org/way/119016167">Coordinate source</a></p>]]></description>
+      <Point><coordinates>14.4101485,50.0866258,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Prague Castle district</name>
+      <description><![CDATA[<p>④ プラハ城の地区 / Prague Castle district</p><p><a href="https://j-connect-global.com/germany/ja/living/prague-weekend-trip/#%E5%9F%8E%E3%81%AF%E4%B8%80%E3%81%A4%E3%81%AE%E5%AE%AE%E6%AE%BF%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E9%83%BD%E5%B8%82%E3%81%A7%E3%81%82%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/prague-weekend-trip/#%E5%9F%8E%E3%81%AF%E4%B8%80%E3%81%A4%E3%81%AE%E5%AE%AE%E6%AE%BF%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E9%83%BD%E5%B8%82%E3%81%A7%E3%81%82%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/3312247">Coordinate source</a></p>]]></description>
+      <Point><coordinates>14.4005225,50.0908114,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Malá Strana</name>
+      <description><![CDATA[<p>⑤ マラー・ストラナ地区 / Malá Strana</p><p><a href="https://j-connect-global.com/germany/ja/living/prague-weekend-trip/#%E3%83%9E%E3%83%A9%E3%83%BC-%E3%82%B9%E3%83%88%E3%83%A9%E3%83%8A%E3%81%A7%E5%9F%8E%E4%B8%8B%E3%81%AE%E7%94%9F%E6%B4%BB%E3%82%92%E8%A6%8B%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/prague-weekend-trip/#%E3%83%9E%E3%83%A9%E3%83%BC-%E3%82%B9%E3%83%88%E3%83%A9%E3%83%8A%E3%81%A7%E5%9F%8E%E4%B8%8B%E3%81%AE%E7%94%9F%E6%B4%BB%E3%82%92%E8%A6%8B%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/6750981">Coordinate source</a></p>]]></description>
+      <Point><coordinates>14.4043312,50.0881139,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

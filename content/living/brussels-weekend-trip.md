@@ -37,6 +37,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![Bruxelles-CentralからMont des Arts、Grand-Place、Galeries Royalesを巡る観光案内図](/assets/images/living/brussels-weekend-trip-guide-map-v2.webp "ブリュッセル中心部の徒歩ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
+地図番号（地点の目安）：① 中央駅 ／ ② グラン・プラス ／ ③ 王室回廊周辺 ／ ④ 芸術の丘 ／ ⑤ サブロン地区 ／ ⑥ マロル地区・ジュ・ド・バル広場。番号は観光の目安で、実際の歩行経路や入口を示すものではありません。
+
 中央駅は、王宮や美術館がある高台と、中央広場や古い商業地区がある低地の間に位置します。南へ進むと骨董街として知られるサブロン、その先の坂を下るとマロル地区です。初日は広場と商業都市、二日目は高台の美術と庶民街という二つの視点に分けます。
 
 ### 1泊2日の行程早見表

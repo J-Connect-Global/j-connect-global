@@ -147,11 +147,19 @@ jobs:
                       // The generator and validate-production-seo require reciprocal hreflang on sitemap pairs only.
                       assert.deepEqual(alternatives,[['ja',ja],['x-default',ja]]);
                       const other=lang==='ja'?'en':'ja';
-                      assert.equal(await page.locator('a.edition-link[data-edition]').getAttribute('href'),'/germany/'+other+'/'+slug);
+                      const target = new URL(await page.locator('a.edition-link[data-edition]').getAttribute('href'),page.url());
+                      assert.equal(target.origin,origin);
+                      assert.equal(target.pathname,'/germany/'+other+'/'+slug);
+                      if (target.hash) assert.equal(decodeURIComponent(target.hash),decodeURIComponent(new URL(page.url()).hash));
                       assert.equal(await page.locator('a.edition-link[data-edition]').getAttribute('lang'),other);
                       assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
                       assert.deepEqual(errors,[]);
                       assert.deepEqual(maps,[]);
+                      const switchResponse=await page.goto(target.href,{waitUntil:'domcontentloaded',timeout:30000});
+                      assert.equal(switchResponse.status(),200);
+                      assert.equal(await page.locator('html').getAttribute('lang'),other);
+                      if(target.hash) assert(await page.evaluate(id=>!!document.getElementById(id),decodeURIComponent(target.hash.slice(1))), 'Missing target language heading');
+                      item.languageSwitch=true;
                       item.ok=true;
                     } catch (error) {
                       item.ok=false;

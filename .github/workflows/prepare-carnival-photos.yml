@@ -1,0 +1,20 @@
+name: Prepare carnival photographs
+on:
+  push:
+    branches: [build/karneval-spot-photos-1227]
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 tools/carnival-search.py
+          git add -- tools/candidates.json
+          if ! git diff --cached --quiet; then
+           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record open-photo references for editorial selection"
+           git push origin HEAD:refs/heads/build/karneval-spot-photos-1227
+          fi
+          

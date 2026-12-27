@@ -132,7 +132,7 @@ jobs:
                       const robots=await page.locator('head meta[name="robots"]').getAttribute('content');
                       assert(!robots.includes('noindex'),'Unexpected noindex in published article');
                       assert(body.includes(lang==='ja'?'1/3まで金・土':'3 January 2027'));
-                      assert(body.includes(lang==='ja'?'20時まで':'20:00'));
+                      assert(body.includes(lang==='ja'?'20時閉館':'20:00'));
                       assert(await textBody.locator('a[href="https://gentsewinterfeesten.be/faq"]').isVisible());
                       assert(await textBody.locator('a[href="https://historischehuizen.stad.gent/nl/gravensteen/bezoek/winterwonderkasteel-2026"]').isVisible());
                       const photo = '/assets/images/living/t022-gent.webp';

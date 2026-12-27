@@ -113,7 +113,7 @@ jobs:
                       const textBody = page.locator('.article-body');
                       assert(item.toc,'Article table of contents is unavailable');
                       const body = await textBody.innerText();
-                      assert(body.includes('Augen auf') && body.includes('Quellenhof'),'Exhibition or venue missing');
+                      assert(body.includes('Augen auf') && body.includes(lang === 'ja' ? 'クヴェレンホーフ' : 'Quellenhof'),'Exhibition or venue missing');
                       assert(body.includes(lang === 'ja' ? '2027年4月30日まで毎日10〜20時に無料' : '10:00 to 20:00 through 30 April 2027'),'Exhibition dates or hours missing');
                       await textBody.locator('a[href="https://www.goebel-hotels.com/goebel-aktuell/detail/kunstausstellung-bad-wildungen-augen-auf-quellenhof/"]').first().waitFor({state:'visible'});
                       const launch = textBody.locator('a.article-inline-image-zoom[href="/assets/images/living/t021-helenenquelle-shelter.webp"]').first();

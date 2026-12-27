@@ -100,6 +100,12 @@ image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
 
 2026年12月31日（木）は大聖堂の観光見学が16:30まで。2027年1月1日（金）は13:00〜16:30です。両日とも最終入場は16:15。元日の午前に着くなら、②エリーゼンブルンネンと④カチホーフの屋外を先に歩き、13時以降に③大聖堂へ。宝物館と大聖堂案内所は12月24〜26日・31日と元日は休館です。12月26日に大聖堂の公式案内で再確認しました。出発前に礼拝による変更も確認してください。
 
+2027年の元日に雨が降ったら、④カチホーフ西側の市立博物館「センター・シャルルマーニュ」へ。10:00〜18:00で入館無料です。午前に博物館、13時以降に③大聖堂を回れます。12月31日は博物館が休館です。
+
+[アーヘン市の元日案内（2026年12月27日確認）](https://www.aachen.de/services/presse/pressemitteilungen/2026/dezember/151226-oeffnungszeiten-der-staedtischen-museen/)
+
+[博物館の開館時間（2026年12月27日確認）](https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/)
+
 表は大聖堂の開館時間専用ページに従っています。公式の見学案内には日曜の終了時刻が17時45分と記載されたページもあるため、ここでは17時30分を目安に余裕を持ちます。結婚式のある金・土曜は開始が13時に変わる場合もあります。礼拝や行事で直前にも変わるので、出発前に「Sonderöffnungszeiten」（特別見学時間）の欄を確認してください。
 
 [アーヘン大聖堂の通常・特別見学時間（2026年12月23日確認）](https://www.aachenerdom.de/oeffnungszeiten/)

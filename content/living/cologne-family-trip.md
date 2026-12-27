@@ -8,7 +8,7 @@ summary: "子連れでケルンへ。ライン公園の遊び場、動物園の�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 next_review: "2027-01-01"
 canonical_url: "/germany/ja/living/cologne-family-trip/"
@@ -122,6 +122,7 @@ official_sources:
 :::photo-gallery
 ![ライン川と緑に囲まれたケルン動物園を上空から望む](/assets/images/living/cologne-family-zoo-aerial-2010.webp "木々の間に動物舎が点在するケルン動物園。2010年撮影。")
 ![上空から見たゾウ舎の丸い天窓と屋外の運動場](/assets/images/living/cologne-family-elephant-house-2010.webp "ゾウ舎と屋外の広がり。2010年撮影。")
+![ケルン動物園のゾウ舎の木組みと屋内運動場](/assets/images/living/cologne-elephant-house-interior-2024.webp "屋内運動場を上から見たところ。屋外にいる日は、屋根を見上げてから外側の展示へ。2024年6月撮影。")
 :::
 
 好きな動物を三つ挙げてもらい、その中で「一番長く見ていたいのはどれ？」と聞いてみましょう。たとえば泳ぐ動物が好きなら、午前の餌やりはペンギンが10時45分、アシカが11時30分。どちらも見たい日は、先に園内図で二つの場所を探します。中止になることもあるので、当日の掲示が優先です。

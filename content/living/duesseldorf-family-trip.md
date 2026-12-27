@@ -8,7 +8,7 @@ summary: "子どもとデュッセルドルフを訪れる家庭向けに、北�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-15"
+updated_at: "2026-12-27"
 last_verified: "2026-12-15"
 next_review: "2027-01-15"
 canonical_url: "/germany/ja/living/duesseldorf-family-trip/"
@@ -89,7 +89,11 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 砂と水で遊びたい子には、噴水から遊び場へ。市の案内図では「Spielplatz」が遊び場の目印です。小さな子向けの砂場やブランコのほか、ポンプやクレーンのある砂遊びの区画、よじ登ったりバランスを取ったりする遊具もあります。
 
+水族館が休館する元日は、電停側の①北公園から歩き始め、②日本庭園まで行くかは寒さと子どもの様子で決めましょう。短く切り上げたい日は、来た道を同じ電停へ戻れます。水族館内のおむつ交換台は休館日に使えないので、休憩先を別に決めておくと安心です。
+
 ## ② 日本庭園｜池の向こうに石灯籠を探す [Google マップ](https://www.google.com/maps/search/?api=1&query=51.256503%2C6.744559)
+
+![北公園の日本庭園で、池のそばに松や小道が続く](/assets/images/living/duesseldorf-nordpark-japanese-garden-2012.webp "松の向こうに池の一部が見える日本庭園。2012年6月撮影。")
 
 :::photo-gallery
 ![池に映る松と雪見灯籠](/assets/images/living/t007-lantern-2015.webp "水辺に立つ雪見灯籠。池の向こうに松が並びます。2015年撮影。")

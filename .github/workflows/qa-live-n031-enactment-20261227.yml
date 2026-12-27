@@ -128,7 +128,7 @@ jobs:
                       if (item.toc) {
                         const hash = await link.getAttribute('href');
                         await link.click({timeout:8000});
-                        assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(hash));
+                        await page.waitForFunction(target=>decodeURIComponent(location.hash)===decodeURIComponent(target),hash,{timeout:8000});
                       }
                       const textBody = page.locator('.article-body');
                       assert(item.toc,'Article table of contents is unavailable');
@@ -137,10 +137,10 @@ jobs:
                       for(const v of required[lang])assert(body.includes(v),'Missing enacted-law wording '+v);
                       if (lang==='en') assert(!body.includes('The proposal would change the calculation and administration of housing benefit.'),'Outdated proposal wording');
                       const robots=await page.locator('head meta[name="robots"]').getAttribute('content');
-                      assert.deepEqual(robots.split(',').map(d=>d.trim()).sort(),lang==='ja'?['follow','index']:['follow','noindex']);
+                      assert.deepEqual(robots.split(',').map(d=>d.trim()).sort(),['follow','index']);
                       const alternatives=await page.locator('head link[rel="alternate"][hreflang]').evaluateAll(nodes=>nodes.map(node=>[node.hreflang,node.href]).sort());
                       const ja=origin+'/germany/ja/'+slug;
-                      assert.deepEqual(alternatives,[['ja',ja],['x-default',ja]]);
+                      assert.deepEqual(alternatives,[['en',origin+'/germany/en/'+slug],['ja',ja],['x-default',ja]]);
                       assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
                       assert.deepEqual(errors,[]);
                       assert.deepEqual(maps,[]);

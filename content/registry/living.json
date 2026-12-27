@@ -4731,7 +4731,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-20",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-10-20",
     "home_visible": false,
     "home_order": 7,
@@ -4775,6 +4775,18 @@
       {
         "title": "ドイツ消費者センター：暖房費精算の確認方法",
         "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkostenabrechnungen-pruefen-so-erkennen-sie-teure-fehler-29217"
+      },
+      {
+        "title": "ドイツ共益費令第1条：管理費・維持修繕費の除外",
+        "url": "https://www.gesetze-im-internet.de/betrkv/__1.html"
+      },
+      {
+        "title": "CO2費用分担法第7条：暖房費精算書の記載事項",
+        "url": "https://www.gesetze-im-internet.de/co2kostaufg/__7.html"
+      },
+      {
+        "title": "ベルリン借家人協会：連邦通常裁判所判決 VIII ZR 107/08（通知期限）",
+        "url": "https://www.berliner-mieterverein.de/recht/bgh/bgh0902/"
       }
     ],
     "image_url": "/assets/img/living/nebenkostenabrechnung-2025-deadline.webp",
@@ -12313,7 +12325,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-15",
     "next_review": "2026-12-15",
     "canonical_url": "/germany/ja/living/christmas-tree-disposal-nrw/",
@@ -12369,6 +12381,26 @@
       {
         "title": "bonnorange｜住所別回収日",
         "url": "https://www.bonnorange.de/service/privatpersonen/abfuhrtermine/termine"
+      },
+      {
+        "title": "AWISTA Kommunal｜2027年の地区別回収日（HTML）",
+        "url": "https://www.awista-kommunal.de/weihnachtsbaum"
+      },
+      {
+        "title": "AWISTA Kommunal｜緑ごみの持込先・受付条件",
+        "url": "https://www.awista-kommunal.de/privathaushalte/abgabemoeglichkeiten/gruenschnitt"
+      },
+      {
+        "title": "AWB Köln｜資源回収施設の所在地・受付条件",
+        "url": "https://www.awbkoeln.de/wertstoff-center"
+      },
+      {
+        "title": "bonnorange｜資源回収施設の所在地",
+        "url": "https://www.bonnorange.de/service/privatpersonen/was-kann-ich-wo-entsorgen/wertstoffhoefe"
+      },
+      {
+        "title": "bonnorange｜緑ごみコンテナの場所・利用条件",
+        "url": "https://www.bonnorange.de/service/privatpersonen/was-kann-ich-wo-entsorgen/gruencontainer"
       }
     ],
     "image_caption": "AI生成の編集イメージ。冬の住宅街でクリスマスツリーを回収場所に運ぶ住民。",

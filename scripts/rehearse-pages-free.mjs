@@ -50,6 +50,8 @@ for (const id of ids) {
   if (!groups.has(key)) groups.set(key,[]);
   groups.get(key).push(id);
 }
+const audioStats={id3Headers:0,id3HeaderAndBodyBytes:0,duplicateFiles:0,duplicateBytes:0};
+const audioHashes=new Set();
 const index = {};
 let packs=0, biggest=0, maxOverfetch=0, largestSharedPack=0, standalone=0;
 async function save(batch) {
@@ -80,6 +82,19 @@ for (const group of groups.values()) {
   for (const id of group) {
     const data = await readFile(join(site,base,id+'.mp3'));
     assert(data.length>0 && data.length<=mib);
+    const digest=hash(data);
+    if(audioHashes.has(digest)) {
+      audioStats.duplicateFiles++;
+      audioStats.duplicateBytes+=data.length;
+    }
+    audioHashes.add(digest);
+    if(data.length>=10 && data.toString('latin1',0,3)==='ID3' && data.subarray(6,10).every(n=>n<128)) {
+      const bytes=10+data.subarray(6,10).reduce((size,n)=>size*128+n,0);
+      if(bytes<=data.length) {
+        audioStats.id3Headers++;
+        audioStats.id3HeaderAndBodyBytes+=bytes;
+      }
+    }
     if (batch.length && size+data.length>packLimit) {
       await save(batch);
       batch=[]; size=0;
@@ -179,6 +194,48 @@ console.log('Image inventory (no URL changes)',JSON.stringify({
   formats:Object.fromEntries(imageKinds),duplicateGroups:duplicates.length,
   extraCopies:duplicates.reduce((n,g)=>n+g.extra,0),
   repeatedBytes:duplicates.reduce((n,g)=>n+g.bytes,0)
+}));
+// Measure only. Never replace a source, packed file, preview or deployment asset.
+// Compare decoded pixels, including dimensions, before counting any savings.
+const jpegStats={files:0,smaller:0,bytesSaved:0,skipped:0};
+for (const path of before.filter(p=>/^assets\/(?:img|images)\/.*\.jpe?g$/i.test(p))) {
+  const original=await readFile(join('_site',path));
+  jpegStats.files++;
+  const run=(cmd,args,input)=>execFileSync(cmd,args,{input,maxBuffer:64*mib,timeout:15000,stdio:['pipe','pipe','pipe']});
+  try {
+    const variants=[[],['-progressive']].map(flags=>run('jpegtran',['-copy','all','-optimize',...flags],original));
+    const optimized=variants.sort((a,b)=>a.length-b.length)[0];
+    if(optimized.length>=original.length) continue;
+    if(!run('djpeg',['-pnm'],optimized).equals(run('djpeg',['-pnm'],original))) {
+      jpegStats.skipped++;
+      continue;
+    }
+    jpegStats.smaller++;
+    jpegStats.bytesSaved+=original.length-optimized.length;
+  } catch {
+    // A nonstandard JPEG must not inflate the estimate or block other checks.
+    jpegStats.skipped++;
+  }
+}
+console.log('JPEG entropy trial (in memory, no writes)',JSON.stringify(jpegStats));
+console.log('Audio inventory (no changes)',JSON.stringify(audioStats));
+
+// Count filename tokens in staged text, including relative URLs. Dynamic names
+// and inbound links may still be in use; never remove a file based on this scan.
+const mentions=new Set();
+for(const path of before.filter(p=>/\.(?:html|css|m?js|json|xml|md|txt|svg|webmanifest)$/i.test(p))){
+  const content=await readFile(join('_site',path),'utf8');
+  for(const match of content.matchAll(/[a-z0-9._-]+\.(?:webp|jpe?g|png|avif|gif)\b/gi)) mentions.add(match[0].toLowerCase());
+}
+const unmatched=[];
+for(const path of before.filter(p=>/^assets\/(?:img|images)\/.*\.(?:webp|jpe?g|png|avif|gif)$/i.test(p))){
+  const name=path.split('/').at(-1);
+  if(!/^[a-z0-9._-]+$/i.test(name) || mentions.has(name.toLowerCase())) continue;
+  unmatched.push({path,bytes:(await stat(join('_site',path))).size});
+}
+console.log('Review only: no literal filename in staged text',JSON.stringify({
+  files:unmatched.length,bytes:unmatched.reduce((n,f)=>n+f.bytes,0),
+  largest:unmatched.sort((a,b)=>b.bytes-a.bytes).slice(0,12)
 }));
 // Check that the existing local video artwork can serve as a fallback.
 // This is an estimate only. No HTML, image or video is removed or rewritten.

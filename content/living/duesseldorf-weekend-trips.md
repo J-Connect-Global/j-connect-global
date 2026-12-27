@@ -293,9 +293,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **オランダ・片道**　車 1時間15分～1時間45分。鉄道・バス 2時間30分～3時間30分。Aachen経由など。
-- **おすすめの季節・子連れ**　冬は書店とカフェへ。Vrijthofの市場は2026年12月27日まで。28日からは橋と川沿いを散策。石畳はベビーカーでゆっくり。
+- **おすすめの季節・子連れ**　Vrijthofの冬市は12月27日まで。書店は大晦日9〜17時、元日は休み。閉店日は橋と川沿いへ。石畳はベビーカーでゆっくり。
 - **現地予算と予約**　大人1人1日€15～35。街歩き・買い物は予約不要。講演は書店の催事案内へ。
-- **現地の目印**　Boekhandel Dominicanen, Dominicanerkerkstraat 1, Maastricht。[施設・観光局の公式案内](https://www.boekhandeldominicanen.nl/contact/adres-en-routebeschrijving) ／ [Vrijthofの開催日（2026-12-26確認）](https://www.visitmaastricht.com/en/agenda/1586559747/christmas-market-2) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Boekhandel%20Dominicanen%2C%20Dominicanerkerkstraat%201%2C%20Maastricht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **現地の目印**　Boekhandel Dominicanen, Dominicanerkerkstraat 1, Maastricht。[施設・観光局の公式案内](https://www.boekhandeldominicanen.nl/winkels/boekhandel-dominicanen-718) ／ [Vrijthofの開催日（2026-12-26確認）](https://www.visitmaastricht.com/en/agenda/1586559747/christmas-market-2) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Boekhandel%20Dominicanen%2C%20Dominicanerkerkstraat%201%2C%20Maastricht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### ハッセルト（Hasselt）
 
@@ -608,7 +608,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### メッス（Metz）
 
-到着日は駅南のポンピドゥー・センターへ。翌朝は駅北の大聖堂でステンドグラスを見てモーゼル川へ。
+初日は駅南のポンピドゥー・センターで坂茂展へ。屋根と展示を見比べ、翌朝は駅北の大聖堂でステンドグラスを見てモーゼル川へ。
 
 :::market-venue-gallery
 ![メッスのモーゼル川沿いに建つテンプル・ヌフ](/assets/images/living/t022-metz.webp "メッスのモーゼル川沿いに建つテンプル・ヌフ（2015年撮影）")
@@ -622,9 +622,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **フランス・片道**　車 3〜4時間。鉄道・バス 5時間45分〜7時間（ストラスブール経由などでMetz Villeへ）。
-- **おすすめの季節・子連れ**　通年。雨の週末にも駅近くで美術鑑賞。美術館と旧市街を丸一日で往復せず駅の南北で日を分けると、昼寝や雨に合わせやすい。
-- **現地予算と予約**　1日€25〜50。美術館は冬季10〜18時（最終入場17:30）、火曜休館。入館€7・10・14は展示による。
-- **現地の目印**　Centre Pompidou-Metz（1 parvis des Droits-de-l’Homme, Metz）。[施設・観光局の公式案内](https://www.centrepompidou-metz.fr/en/prepare-my-visit/access-hours) ／ [メッスの入館料](https://www.centrepompidou-metz.fr/fr/preparer-ma-visite/tarifs-offres) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Centre%20Pompidou-Metz%EF%BC%881%20parvis%20des%20Droits-de-l%E2%80%99Homme%2C%20Metz%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
+- **おすすめの季節・子連れ**　通年。美術館は駅から徒歩約5分。乳幼児のおむつ交換台はフォーラムのトイレにあります。
+- **現地予算と予約**　1日€25〜50。冬は10〜18時、最終17:30、火曜休館。元日も予約可。入館€7・10・14、26歳未満は証明書提示で無料。坂茂展は2027年8月30日まで。
+- **現地の目印**　Centre Pompidou-Metz（1 parvis des Droits-de-l’Homme, Metz）。[施設・観光局の公式案内](https://www.centrepompidou-metz.fr/en/prepare-my-visit/access-hours) ／ [坂茂展・会期](https://www.centrepompidou-metz.fr/en/programme/expositions/shigeru-ban) ／ [元日の予約と料金（12月27日確認）](https://billetterie.centrepompidou-metz.fr/selection/timeslotpass?productId=10230142326293) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Centre%20Pompidou-Metz%EF%BC%881%20parvis%20des%20Droits-de-l%E2%80%99Homme%2C%20Metz%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
 
 ## 2泊3日で行く4か所
 
@@ -650,7 +650,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ブルージュ（Brugge）
 
-初日は駅からミンネワーテル経由でベギン会院へ。翌朝はローゼンフートカーイの運河からブルク広場、マルクト広場へ歩き、最終日は運河沿いを散歩して駅へ戻ります。
+初日は駅からミンネワーテル経由でベギン会院へ。翌朝はローゼンフートカーイの運河からブルク・マルクト両広場へ。最終日は運河沿いに駅へ戻る。
 
 :::market-venue-gallery
 ![ブルージュのローゼンフートカーイから望む運河](/assets/images/living/t022-bruges.webp "ブルージュのローゼンフートカーイから望む運河（2008年撮影）")
@@ -664,9 +664,10 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ベルギー・片道**　車 3時間15分〜4時間15分。鉄道・バス 3時間30分〜5時間。Bruxelles-Midiから国内ICでBruggeへ。
-- **おすすめの季節・子連れ**　春は中庭の花、秋は運河沿いの散歩。会院の入口や通路はベビーカーに介助が必要な箇所があり、遊ぶならミンネワーテル公園へ。
-- **冬の訪問**　2027年1月3日までマルクト広場とシモン・ステーフィン広場で市が開きます。駅近くのアルベール1世公園では同日までスケートができ、通常€9、3歳以下は無料。現金払い可。大晦日は17:30まで、元日は12時開場。1月4日以降は別の催しを日別予定で確認。[ブルージュの冬季日別予定](https://www.visitbruges.be/en/winter-glow/programme)
-- **現地予算と予約**　大人1人1日€25〜55。居住者が暮らすベギン会院の敷地は無料。夜は門が閉まるので、開門時間を公式案内で確認。
+- **おすすめの季節・子連れ**　春は中庭の花、秋は運河へ。会院は入口・通路でベビーカーの介助が必要な箇所も。外遊びはミンネワーテル公園へ。
+- **冬の訪問**　冬市はマルクト広場とシモン・ステーフィン広場で2027年1月3日まで。駅近くのアルベール1世公園のスケートも同日まで（€9、3歳以下無料、現金可）。大晦日は17:30まで、元日は12時から。1月4日以降は日別予定を確認。[ブルージュの冬季日別予定](https://www.visitbruges.be/en/winter-glow/programme)
+- **美術館**　グルーニング美術館は大晦日16時閉館、元日休館。2027年1月11日から改修休館。主要作品は3月12日からBRUSKで展示予定。 [開館日](https://www.museabrugge.be/en/visit/locations/groeningemuseum) ／ [改修・移設](https://www.museabrugge.be/en/news/sluiting_groeningemuseum)
+- **現地予算と予約**　大人1日€25〜55。ベギン会院の敷地は無料。夜は門が閉まるため開門時間を確認。
 - **現地の目印**　ベギン会院、Begijnhof, 8000 Brugge。[施設・観光局の公式案内](https://www.visitbruges.be/en/things-to-do/culture-and-heritage/begijnhof-beguinage) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%82%AE%E3%83%B3%E4%BC%9A%E9%99%A2%E3%80%81Begijnhof%2C%208000%20Brugge%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ### ナンシー（Nancy）
@@ -710,9 +711,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 **日帰りで国境を越える土曜日**　フェンロー駅到着後、午前を博物館、昼を旧市街に充てます。子どもが元気なら午後に川岸へ。疲れたら市庁舎から駅へ戻れるので、帰りの列車まで屋外で待ち続けずに済みます。
 
-**モーゼルで過ごす1泊2日**　車なら土曜はエルツ城へ。開城日と駐車場からの歩行時間を調べてから、コッヘムに宿を取ります。日曜は川沿いを散歩し、坂を上れるならライヒスブルク城へ。鉄道ならコッヘムを両日の拠点にして、季節バスが合う日にだけエルツ城を加えます。
+**モーゼル1泊2日**　車なら土曜はエルツ城。開城日と駐車場からの徒歩時間を確認し、コッヘムに泊まる。日曜は川沿いを散歩し、坂を歩けるならライヒスブルク城へ。鉄道なら両日ともコッヘムを拠点に、季節バスが合えばエルツ城へ。
 
-**アルザスを味わう2泊3日**　初日はストラスブール駅から旧市街へ入り、プティット・フランスで夕食。中日は大聖堂と遊覧船を軸に、歩いた水路を船から眺めます。最終日はヴォーバン堰から駅へ。早い帰りの列車でも中日の見学を削らずに済みます。
+**アルザスを味わう2泊3日**　初日は駅から旧市街へ入り、プティット・フランスで夕食。中日は大聖堂と遊覧船。最終日はヴォーバン堰から駅へ。早い帰りの列車でも中日の見学は確保できる。
 
 [ストラスブールの詳細ルートと地図](/germany/ja/living/strasbourg-weekend-trip/)
 
@@ -742,6 +743,6 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 行き先が決まったら、帰りの接続と観光施設の最終入場を同じ画面に控えておきましょう。ドイツ語でガイドの集合場所や入口を聞くときは、[旅行で使う短いドイツ語](/germany/ja/learn-german/travel-german-phrases/#予約-集合場所-入場口を確認する)を使えます。
 
-施設・観光局の参照日は2026年11月29日。記載の入場料は対象年・通常見学の条件に従います。イベント日や翌シーズンの料金、休館、時刻表は、各地の公式案内で訪問日を指定して確認してください。
+施設・観光局の基準確認日は2026年11月29日。訪問日の料金・休館・時刻表は公式案内で確認。
 
 近隣国の週末旅行から少し足を延ばすなら、[ドイツから行くジョージア旅行ガイド](/germany/ja/living/georgia-travel-guide/)も参考にしてください。

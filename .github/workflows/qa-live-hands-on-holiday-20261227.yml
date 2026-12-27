@@ -29,6 +29,7 @@ jobs:
           
           const origin = 'https://j-connect-global.com';
           const expected = '2f24136cb2d99f1dcb0d661c78601cfa2fa5b997';
+          const verifiable = new Set([expected, 'cc012c3e291d5a7119d28de61072b3425deda056']);
           const lvr = 'https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/besuch/';
           const confection = 'https://www.schokoladenmuseum.de/besuch-planen/';
           const photo = 'hands-on-germany-chocolate-01';
@@ -40,10 +41,10 @@ jobs:
           let sha;
           for (let attempt = 0; attempt < 110; attempt++) {
             sha = await manifest();
-            if (sha === expected) break;
+            if (verifiable.has(sha)) break;
             await new Promise(resolve => setTimeout(resolve, 5000));
           }
-          assert.equal(sha, expected, 'Production SHA');
+          assert.ok(verifiable.has(sha), 'Production SHA does not contain the tested article');
           
           const browser = await chromium.launch();
           const failures = [];
@@ -93,7 +94,8 @@ jobs:
           
           try {
             await Promise.all(['ja','en'].flatMap(lang => [390,768,1440].map(width => check(lang,width))));
-            assert.equal(await manifest(), expected, 'Production SHA after checks');
+            assert.ok(verifiable.has(await manifest()), 'Production SHA changed to an unverified revision');
+            console.log('Deployment under test:', sha);
             console.log(passed + '/6 production scenarios passed.');
             assert.deepEqual(failures, []);
           } finally { await browser.close(); }

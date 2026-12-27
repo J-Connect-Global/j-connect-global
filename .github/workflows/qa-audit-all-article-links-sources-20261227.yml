@@ -1,0 +1,114 @@
+name: Audit all published article links and source citations
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.head_ref == 'qa/audit-all-article-links-sources-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --omit=dev --ignore-scripts
+      - name: Static audit of committed bilingual HTML
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          import assert from "node:assert/strict";
+          import {readFile,stat} from "node:fs/promises";
+          import {parse} from "parse5";
+          import path from "node:path";
+          const origin="https://j-connect-global.com";
+          const articles=[];
+          for (const section of ["living","events","learn-german"]) {
+            const rows=JSON.parse(await readFile("content/registry/"+section+".json","utf8"));
+            for(const a of rows.filter(x=>x.status==="published")) articles.push(a);
+          }
+          assert.equal(new Set(articles.map(a=>a.id)).size,articles.length);
+          function cls(n,name){return (n.attrs?.find(x=>x.name==="class")?.value||"").split(/\s+/).includes(name)}
+          const attr=(n,k)=>n.attrs?.find(x=>x.name===k)?.value;
+          function* walk(n){yield n;for(const c of n.childNodes||[])yield* walk(c)}
+          const urls=(n)=>[...walk(n)].filter(x=>x.tagName==="a"&&attr(x,"href")!==undefined).map(x=>attr(x,"href"));
+          function href(raw,base){try{return new URL(raw,base)}catch{return null}}
+          const norm=(u)=>u?.href;
+          const cache=new Map();
+          async function get(file){
+            if(cache.has(file))return cache.get(file);
+            const html=await readFile(file,"utf8");
+            const doc=parse(html);
+            const nodes=[...walk(doc)];
+            const ids=new Set(nodes.flatMap(x=>[attr(x,"id"),x.tagName==="a"?attr(x,"name"):null]).filter(Boolean));
+            const bodies=nodes.filter(n=>cls(n,"article-body"));
+            const sources=nodes.filter(n=>cls(n,"official-source-section"));
+            const result={ids,body:bodies.flatMap(urls),sources:sources.flatMap(urls),bodyCount:bodies.length};
+            cache.set(file,result);return result;
+          }
+          async function target(u){
+            let decoded;try{decoded=decodeURIComponent(u.pathname)}catch{return null}
+            const p=path.posix.normalize(decoded).replace(/^\//,"");
+            if(p.startsWith(".."))return null;
+            const candidate=decoded.endsWith("/")?[(p||"")+(p&& !p.endsWith("/")?"/":"")+"index.html"]:[p,p+"/index.html"];
+            for(const f of candidate){try{if((await stat(f)).isFile())return f}catch{}}
+            return null;
+          }
+          const total={articles:articles.length,pages:0,bodyLinks:0,internal:0,internalUnique:0,internalFileVerified:0,internalFileCandidates:0,fragment:0,fragmentVerified:0,fragmentCandidates:0,sourceEntries:0,sourceEntriesFound:0,sourceEntryCandidates:0,sourceSectionMissing:0,invalidHref:0,externalUnchecked:0};
+          const missing=[];
+          for(const a of articles)for(const lang of ["ja","en"]){
+            const base=new URL(a.url.replace("/ja/","/"+lang+"/"),origin);
+            const file=base.pathname.replace(/^\//,"")+"index.html";
+            const d=await get(file);assert.equal(d.bodyCount,1,file);total.pages++;
+            const candidates=[];
+            const fullLinks=d.body.concat(d.sources).map(raw=>href(raw,base)).filter(Boolean);
+            const actual=new Set(fullLinks.map(norm));
+            // Include the primary official URL if it is not already in official_sources.
+            const declared=(a.official_sources||[]).map(x=>typeof x==="string"?x:x.url).filter(Boolean);
+            if(a.official_url&&!declared.includes(a.official_url))declared.push(a.official_url);
+            if(declared.length&&!d.sources.length)total.sourceSectionMissing++;
+            for(const raw of declared){
+              total.sourceEntries++;
+              const u=href(raw,base);
+              if(u&&actual.has(norm(u)))total.sourceEntriesFound++;
+              else{total.sourceEntryCandidates++;candidates.push({type:"source_missing",href:raw})}
+            }
+            const unique=new Set();
+            for(const raw of d.body){
+              total.bodyLinks++;
+              const u=href(raw,base);
+              if(!u){total.invalidHref++;candidates.push({type:"invalid_href",href:raw});continue}
+              if(!["https:","http:"].includes(u.protocol))continue;
+              if(u.origin!==origin){total.externalUnchecked++;continue}
+              total.internal++;unique.add(u.href);
+              const f=await target(u);
+              if(!f){total.internalFileCandidates++;candidates.push({type:"target_not_committed",href:raw,resolved:u.href});continue}
+              total.internalFileVerified++;
+              if(!u.hash||u.hash==="#")continue;
+              total.fragment++;
+              let fragment;try{fragment=decodeURIComponent(u.hash.slice(1))}catch{fragment=u.hash.slice(1)}
+              if(fragment==="top"){total.fragmentVerified++;continue}
+              if(!f.endsWith(".html")||fragment.includes(":~:text=")){
+                total.fragmentCandidates++;candidates.push({type:"fragment_non_html_or_text_directive",href:raw,resolved:u.href});continue
+              }
+              const to=await get(f);
+              if(to.ids.has(fragment))total.fragmentVerified++;
+              else{total.fragmentCandidates++;candidates.push({type:"fragment_not_static",href:raw,resolved:u.href,target:f})}
+            }
+            total.internalUnique+=unique.size;
+            if(candidates.length)missing.push({id:a.id,lang,file,candidates});
+          }
+          assert.equal(total.pages,articles.length*2);
+          assert.equal(total.internal,total.internalFileVerified+total.internalFileCandidates);
+          assert.equal(total.sourceEntries,total.sourceEntriesFound+total.sourceEntryCandidates);
+          assert.equal(total.fragment,total.fragmentVerified+total.fragmentCandidates);
+          console.log("LINK_AUDIT_TOTAL "+JSON.stringify(total));
+          for(const row of missing)console.log("LINK_AUDIT_CANDIDATE "+JSON.stringify(row));
+          // Diagnostic only. Missing static targets can be generated during deployment;
+          // dynamic fragments or external endpoints need independent investigation.
+          JS

@@ -386,10 +386,147 @@ try {
 import { spawn } from 'node:child_process';
 import { setTimeout as delay } from 'node:timers/promises';
 
-async function rehearseHttp() {
-  const local='http://127.0.0.1:8788';
+
+// Separate fallback experiment. This runs only after the full video candidate
+// has passed. Only the disposable copy under tmpdir() is changed.
+const artwork = new Map();
+async function preparePosterVariant() {
+  assert.equal(site,join(root,'candidate'));
+  assert(!after.includes('_redirects'),'Review existing redirects before adding fallback rules');
+  let pages=0, replacements=0;
+  for (const file of after.filter(p=>p.endsWith('.html'))) {
+    const html=await read(file);
+    if(!/<video\b|\/assets\/video\//i.test(html)) continue;
+    const lang=file.match(/^germany\/(ja|en)\//)?.[1];
+    assert(lang,file);
+    const en=lang==='en';
+    const edits=[], movies=new Map(), links=[];
+    const attr=(n,k)=>n?.attrs?.find(a=>a.name===k)?.value;
+    const has=(n,k)=>attr(n,'class')?.split(/\s+/).includes(k);
+    function edit(n,value) {
+      const {startOffset,endOffset}=n.sourceCodeLocation;
+      edits.push({startOffset,endOffset,value});
+    }
+    function visit(n) {
+      if(n.tagName==='video') {
+        const src=attr(n,'src') || attr(n.childNodes.find(t=>t.tagName==='source'),'src');
+        const image=attr(n,'poster');
+        assert(/^\/assets\/video\/[\w-]+\.mp4$/.test(src) && usedMovies.has(src.slice(1)),file);
+        assert(/^\/assets\/img\/brand\/[\w-]+\.webp$/.test(image) && usedPosters.has(image),file);
+        assert.equal(image.endsWith('-en.webp'),en,file);
+        assert(!artwork.has(src)||artwork.get(src)===image,file);
+        artwork.set(src,image);
+        movies.set(src,image);
+        const dialog=n.parentNode;
+        if(dialog.tagName==='dialog' && has(dialog,'home-film-dialog')) {
+          edit(dialog,'');
+        } else {
+          assert.equal(file,'germany/'+lang+'/about/index.html');
+          edit(n,'<img data-static-art src="'+image+'" alt="" width="1280" height="720" style="display:block;width:min(100%,900px);height:auto;margin:auto">');
+        }
+        replacements++;
+        return;
+      }
+      if(n.tagName==='a') links.push(n);
+      if(attr(n,'id')==='brand-film-heading') edit(n,'<h2 id="brand-film-heading">'+(en?'About J-Connect':'J-Connectの紹介')+'</h2>');
+      if(has(n,'about-film-credit')) edit(n,'<p class="about-film-credit">'+(en?'Still from the J-Connect film, created with AI assistance.':'AIを活用して制作したJ-Connectの映像からの静止画です。')+'</p>');
+      for(const child of n.childNodes||[]) visit(child);
+    }
+    visit(parse(html,{sourceCodeLocationInfo:true}));
+    for(const n of links) {
+      const href=attr(n,'href');
+      if(movies.has(href)) {
+        const label=en?'Christmas artwork':'クリスマスのイラスト';
+        edit(n,'<a class="jc-film-trigger" data-static-art href="'+movies.get(href)+'"><span>'+label+'</span></a>');
+      } else if(has(n,'home-brand-film')) {
+        edit(n,'<a class="home-brand-film" data-static-art href="/germany/'+lang+'/about/#brand-film"><span>'+(en?'About J-Connect':'J-Connectの紹介')+'</span></a>');
+      }
+    }
+    let limit=html.length, output=html;
+    for(const {startOffset,endOffset,value} of edits.sort((a,b)=>b.startOffset-a.startOffset)) {
+      assert(endOffset<=limit,'Overlapping edits in '+file);
+      output=output.slice(0,startOffset)+value+output.slice(endOffset);
+      limit=startOffset;
+    }
+    assert(!/<video\b|\/assets\/video\/|data-video-dialog=|<dialog[^>]+home-film-dialog/i.test(output),file);
+    assert.equal((output.match(/data-static-art/g)||[]).length,movies.size,file);
+    await writeFile(join(site,file),output);
+    pages++;
+  }
+  assert.equal(replacements,videoElements);
+  assert.equal(pages,posterPages.ja+posterPages.en);
+  assert.equal(artwork.size,videos.length);
+  for(const v of videos) {
+    assert(artwork.has('/'+v.path));
+    await unlink(join(site,v.path));
+    assert.equal((await stat(join('_site',v.path))).size,v.bytes);
+  }
+  const rules=[...artwork].map(([old,image])=>old+' '+image+' 302').join('\n')+'\n';
+  await writeFile(join(site,'_redirects'),rules,{flag:'wx'});
+  const staged=await inventory(site);
+  assert.equal(staged.length,after.length-videos.length+1);
+  assert(!staged.some(p=>/\.(mp4|webm|mov|m4v)$/i.test(p)));
+  for(const path of ['sitemap.xml','robots.txt','assets/data/advertising.json','assets/js/advertising.mjs','assets/css/advertising.css']){
+    assert((await readFile(join('_site',path))).equals(await readFile(join(site,path))),path);
+  }
+  let bytes=0;
+  for(const path of staged)bytes+=(await stat(join(site,path))).size;
+  console.log('Poster-only candidate',JSON.stringify({pages,replacements,filesIncludingRules:staged.length,bytes,redirects:artwork.size}));
+  execFileSync(process.execPath,['scripts/validate-production-seo.mjs','--site-dir',site],{stdio:'inherit'});
+}
+
+async function checkPosters(local,get,identical) {
+  for (const [old,image] of artwork) {
+    const res=await get(old);
+    assert.equal(res.status,302,old);
+    assert.equal(new URL(res.headers.get('location'),local).href,local+image);
+    await res.body?.cancel();
+    await identical(image,image.slice(1),/^image\/webp/);
+  }
+  const browser=await chromium.launch();
+  try {
+    for(const width of [1440,768,360]) {
+      const page=await browser.newPage({viewport:{width,height:900},hasTouch:width<1000,serviceWorkers:'block'});
+      const attempts=[];
+      await page.addInitScript(()=>{localStorage.setItem('jconnect_cookie_consent','denied');localStorage.setItem('jconnect_analytics_optout','true');});
+      await page.route('**/*',route=>{
+        const req=route.request(), url=new URL(req.url());
+        if(url.origin!==local || req.method()!=='GET')return route.abort();
+        if(url.pathname.startsWith('/assets/video/'))attempts.push(url.pathname);
+        if(['image','media'].includes(req.resourceType())&&!usedPosters.has(url.pathname))return route.abort();
+        return route.continue();
+      });
+      for(const lang of ['ja','en']) {
+        const base=local+'/germany/'+lang+'/';
+        for(const path of ['', 'about/#brand-film','events/cologne-christmas-markets-2026-guide/']) {
+          const res=await page.goto(base+path,{waitUntil:'load',timeout:30000});
+          assert.equal(res.status(),200);
+          assert.equal(await page.locator('video,[data-video-dialog],.home-film-dialog').count(),0);
+          const items=page.locator('[data-static-art]');
+          assert.equal(await items.count(),path===''?2:1,base+path);
+          for(const item of await items.all()) {
+            const info=await item.evaluate(async el=>{
+              if(el.tagName==='IMG')await el.decode();
+              const rect=el.getBoundingClientRect();
+              return {src:el.getAttribute('src')||el.getAttribute('href'),w:rect.width,h:rect.height,x:rect.left};
+            });
+            assert(info.w>0 && info.h>0 && info.x>=-1 && info.x+info.w<=width+1,JSON.stringify({lang,width,path,info}));
+            assert(usedPosters.has(info.src)||info.src==='/germany/'+lang+'/about/#brand-film');
+          }
+          if(path.startsWith('about'))assert.equal(await page.locator('#brand-film img[data-static-art]').count(),1);
+        }
+        console.log('Poster-only home, about and article passed',lang,width);
+      }
+      assert.equal(attempts.length,0);
+      await page.close();
+    }
+  } finally {await browser.close();}
+}
+async function rehearseHttp(stills=false) {
+  const port=stills?'8789':'8788';
+  const local='http://127.0.0.1:'+port;
   const proc=spawn('npx',['--yes','wrangler@4.53.0','pages','dev',site,
-    '--ip','127.0.0.1','--port','8788','--compatibility-date','2025-11-01'],{
+    '--ip','127.0.0.1','--port',port,'--compatibility-date','2025-11-01'],{
     cwd:root, detached:true, stdio:['ignore','pipe','pipe'],
     env:{PATH:process.env.PATH,HOME:root,CI:'true',WRANGLER_SEND_METRICS:'false'}
   });
@@ -470,7 +607,8 @@ async function rehearseHttp() {
       if(path.endsWith('.bin')) assert(data.length-length<packLimit,'Excessive fallback download');
       console.log('Local Pages media',path.split('.').at(-1),type,response.status,'requested',length,'received',data.length);
     }
-    for(const v of videos) await segment(v.path,v.bytes-4096,4096);
+    if(stills) await checkPosters(local,get,identical);
+    else for(const v of videos) await segment(v.path,v.bytes-4096,4096);
     const parts=Object.values(index).filter(entry=>entry[1]>0);
     for(const n of [0,Math.floor(parts.length/2),parts.length-1]) {
       const [name,start,length]=parts[n];
@@ -484,5 +622,7 @@ async function rehearseHttp() {
   }
 }
 await rehearseHttp();
+await preparePosterVariant();
+await rehearseHttp(true);
 
 console.log('Rehearsal complete. No upload. Video terms, edge behavior and domain cutover remain separate checks.');

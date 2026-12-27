@@ -859,7 +859,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-15",
     "tags": ["Tandem", "言語交換", "会話"],
     "home_visible": false,
@@ -881,6 +881,26 @@
       {
         "title": "Tandem 公式サイト",
         "url": "https://tandem.net/"
+      },
+      {
+        "title": "Tandem公式：言語交換機能（2026年12月27日確認）",
+        "url": "https://tandem.net/en/pages/language-exchange"
+      },
+      {
+        "title": "Tandem公式コミュニティ指針（2026年12月27日確認）",
+        "url": "https://tandem.net/en/pages/community-guidelines"
+      },
+      {
+        "title": "Tandem公式：訂正の設定と方法（2026年12月27日確認）",
+        "url": "https://tandem.net/en/blog/how-to-correct-mistakes-en"
+      },
+      {
+        "title": "Tandem公式FAQ：通報方法（2026年12月27日確認）",
+        "url": "https://tandem.net/en/pages/faq"
+      },
+      {
+        "title": "Tandem 利用規約",
+        "url": "https://tandem.net/en/pages/termsofservice"
       }
     ],
     "disclaimer_type": "language_learning",

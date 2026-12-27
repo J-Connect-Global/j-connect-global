@@ -608,7 +608,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### メッス（Metz）
 
-到着日は駅南のポンピドゥー・センターへ。翌朝は駅北の大聖堂でステンドグラスを見てモーゼル川へ。
+初日は駅南のポンピドゥー・センターで坂茂展へ。屋根と展示を見比べ、翌朝は駅北の大聖堂でステンドグラスを見てモーゼル川へ。
 
 :::market-venue-gallery
 ![メッスのモーゼル川沿いに建つテンプル・ヌフ](/assets/images/living/t022-metz.webp "メッスのモーゼル川沿いに建つテンプル・ヌフ（2015年撮影）")
@@ -622,9 +622,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **フランス・片道**　車 3〜4時間。鉄道・バス 5時間45分〜7時間（ストラスブール経由などでMetz Villeへ）。
-- **おすすめの季節・子連れ**　通年。雨の週末にも駅近くで美術鑑賞。美術館と旧市街を丸一日で往復せず駅の南北で日を分けると、昼寝や雨に合わせやすい。
-- **現地予算と予約**　1日€25〜50。美術館は冬季10〜18時（最終入場17:30）、火曜休館。入館€7・10・14は展示による。
-- **現地の目印**　Centre Pompidou-Metz（1 parvis des Droits-de-l’Homme, Metz）。[施設・観光局の公式案内](https://www.centrepompidou-metz.fr/en/prepare-my-visit/access-hours) ／ [メッスの入館料](https://www.centrepompidou-metz.fr/fr/preparer-ma-visite/tarifs-offres) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Centre%20Pompidou-Metz%EF%BC%881%20parvis%20des%20Droits-de-l%E2%80%99Homme%2C%20Metz%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
+- **おすすめの季節・子連れ**　通年。美術館は駅から徒歩約5分。乳幼児のおむつ交換台はフォーラムのトイレにあります。
+- **現地予算と予約**　1日€25〜50。冬は10〜18時、最終17:30、火曜休館。元日も予約可。入館€7・10・14、26歳未満は証明書提示で無料。坂茂展は2027年8月30日まで。
+- **現地の目印**　Centre Pompidou-Metz（1 parvis des Droits-de-l’Homme, Metz）。[施設・観光局の公式案内](https://www.centrepompidou-metz.fr/en/prepare-my-visit/access-hours) ／ [坂茂展・会期](https://www.centrepompidou-metz.fr/en/programme/expositions/shigeru-ban) ／ [元日の予約と料金（12月27日確認）](https://billetterie.centrepompidou-metz.fr/selection/timeslotpass?productId=10230142326293) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Centre%20Pompidou-Metz%EF%BC%881%20parvis%20des%20Droits-de-l%E2%80%99Homme%2C%20Metz%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
 
 ## 2泊3日で行く4か所
 

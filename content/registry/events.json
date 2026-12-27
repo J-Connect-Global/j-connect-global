@@ -12364,5 +12364,85 @@
       "next_review_due": "2027-01-22"
     },
     "image_url": "/assets/images/events/karneval-2027/moenchengladbach-01.webp"
+  },
+  {
+    "slug": "germany-heating-costs-renters-2027-outlook",
+    "id": "N050",
+    "content_type": "news",
+    "category": "経済",
+    "title": "ドイツの暖房費、2027年に何が変わる？ 賃貸の請求書で見るべき3つの数字",
+    "summary": "12月26日、ドイツの消費者団体が来年のガス・暖房用灯油の負担に警鐘を鳴らしました。暖房費が家計に届く時期は住まいによって違います。ガスの単価、共益費の前払い、年次精算書を使って、違いを解説します。",
+    "official_sources": [
+      {
+        "title": "Deutschlandfunk｜暖房費の見通しと消費者団体の提案、12月26日報道（2026年12月27日確認）",
+        "url": "https://www.deutschlandfunk.de/verbraucherzentralen-warnen-auch-2027-wird-ein-teures-jahr-100.html"
+      },
+      {
+        "title": "dpa-AFX（comdirect掲載）｜ラモーナ・ポップ氏への取材、12月26日配信（2026年12月27日確認）",
+        "url": "https://www.comdirect.de/inf/news/detail.html?CIF_Check=true&CODE_ARTICLE=7958683d532c7a68"
+      },
+      {
+        "title": "ドイツ暖房費令第7条｜中央暖房費の配分（2026年12月27日確認）",
+        "url": "https://www.gesetze-im-internet.de/heizkostenv/__7.html"
+      },
+      {
+        "title": "ドイツ民法第560条｜共益費の前払いの調整（2026年12月27日確認）",
+        "url": "https://www.gesetze-im-internet.de/bgb/__560.html"
+      },
+      {
+        "title": "ドイツ連邦ネットワーク庁｜従量単価と基本料金（2026年12月27日確認）",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/Tarife-table.html"
+      },
+      {
+        "title": "消費者センター｜暖房費精算書の確認（2026年12月27日確認）",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkostenabrechnungen-pruefen-so-erkennen-sie-teure-fehler-29217"
+      },
+      {
+        "title": "消費者センター｜供給会社からの前払い額変更通知（2026年12月27日確認）",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/energieanbieter-fordert-hoehere-abschlaege-das-ist-zu-tun-66677"
+      }
+    ],
+    "related_articles": [
+      "nebenkostenabrechnung-2025-deadline",
+      "germany-heating-ventilation-mold-guide",
+      "electricity-internet-contracts-germany"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2026年12月26日報道",
+    "next_review": "2027-01-15",
+    "tags": [
+      "暖房費",
+      "賃貸住宅",
+      "ガス料金",
+      "家計"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "last_verified": "2026-12-27",
+    "canonical_url": "/germany/ja/events/news/germany-heating-costs-renters-2027-outlook/",
+    "official_url": "https://www.gesetze-im-internet.de/heizkostenv/__7.html",
+    "image": "/assets/images/editorial/german-housing.webp",
+    "image_alt": "ケルンのヘンデル通りに並ぶ集合住宅",
+    "image_caption": "ケルンのヘンデル通り（2022年の資料写真）。並んで見える建物でも、暖房の熱源や費用の精算方法は物件ごとに異なります。",
+    "image_credit": "KlausMiniwolf · CC BY-SA 4.0",
+    "url": "/germany/ja/events/news/germany-heating-costs-renters-2027-outlook/",
+    "markdown_path": "/content/events/news/germany-heating-costs-renters-2027-outlook.md",
+    "home_visible": false,
+    "home_order": 9856,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（dpa取材、公共放送、現行法令、担当官庁および写真出典を照合）",
+      "last_reviewed_at": "2026-12-27",
+      "next_review_due": "2027-01-15"
+    }
   }
 ]

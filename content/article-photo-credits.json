@@ -19381,6 +19381,28 @@
         "/assets/images/events/muelheim-theater-an-der-ruhr-2016-768w.webp",
         "/assets/images/events/muelheim-theater-an-der-ruhr-2016-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gasz%C3%A4hler.JPG",
+      "author": "ChNPP",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・PNG変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/n050-gas-meter-2009.png"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heizkostenverteiler_PICT0028.JPG",
+      "author": "Georg Zumstrull",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/n050-heat-cost-allocator-2004.jpg"
+      ]
     }
   ]
 }

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Düsseldorf · Nordpark and Aquazoo · J-Connect</name>
+    <description><![CDATA[<p>本文の番号に対応した地点です。These numbered pins match both language editions; not a turn-by-turn route or a verified entrance location.</p><p>Coordinates from the route data (recorded verification: 2026-12-15) or the matching guide-media sources checked 2026-12-27. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>]]></description>
+    <Placemark>
+      <name>① Nordpark · Wasserachse</name>
+      <description><![CDATA[<p>① 北公園｜水が描くアーチの先へ</p><p>① Nordpark • Follow the arches of water</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-family-trip/#1-%E5%8C%97%E5%85%AC%E5%9C%92-%E6%B0%B4%E3%81%8C%E6%8F%8F%E3%81%8F%E3%82%A2%E3%83%BC%E3%83%81%E3%81%AE%E5%85%88%E3%81%B8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-family-trip/#1-%E5%8C%97%E5%85%AC%E5%9C%92-%E6%B0%B4%E3%81%8C%E6%8F%8F%E3%81%8F%E3%82%A2%E3%83%BC%E3%83%81%E3%81%AE%E5%85%88%E3%81%B8">English guide</a></p><p><a href="https://www.openstreetmap.org/way/135697707">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.752229,51.257714,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② 日本庭園</name>
+      <description><![CDATA[<p>② 日本庭園｜池の向こうに石灯籠を探す</p><p>② Japanese Garden • Look across the pond for a stone lantern</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-family-trip/#2-%E6%97%A5%E6%9C%AC%E5%BA%AD%E5%9C%92-%E6%B1%A0%E3%81%AE%E5%90%91%E3%81%93%E3%81%86%E3%81%AB%E7%9F%B3%E7%81%AF%E7%B1%A0%E3%82%92%E6%8E%A2%E3%81%99">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-family-trip/#2-%E6%97%A5%E6%9C%AC%E5%BA%AD%E5%9C%92-%E6%B1%A0%E3%81%AE%E5%90%91%E3%81%93%E3%81%86%E3%81%AB%E7%9F%B3%E7%81%AF%E7%B1%A0%E3%82%92%E6%8E%A2%E3%81%99">English guide</a></p><p><a href="https://www.openstreetmap.org/way/455973746">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.744559,51.256503,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Aquazoo</name>
+      <description><![CDATA[<p>③ アクアズー｜上から見た魚を、今度は横から</p><p>③ Aquazoo • From a view above the pond to a fish at eye level</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-family-trip/#3-%E3%82%A2%E3%82%AF%E3%82%A2%E3%82%BA%E3%83%BC-%E4%B8%8A%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%9F%E9%AD%9A%E3%82%92-%E4%BB%8A%E5%BA%A6%E3%81%AF%E6%A8%AA%E3%81%8B%E3%82%89">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-family-trip/#3-%E3%82%A2%E3%82%AF%E3%82%A2%E3%82%BA%E3%83%BC-%E4%B8%8A%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%9F%E9%AD%9A%E3%82%92-%E4%BB%8A%E5%BA%A6%E3%81%AF%E6%A8%AA%E3%81%8B%E3%82%89">English guide</a></p><p><a href="https://www.openstreetmap.org/node/5468662275">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.749814,51.25651,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

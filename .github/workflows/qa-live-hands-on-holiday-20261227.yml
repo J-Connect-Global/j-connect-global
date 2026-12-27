@@ -1,0 +1,100 @@
+name: Hands-on holiday guide production verification
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-hands-on-holiday-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  verify-production:
+    if: github.head_ref == 'qa/live-hands-on-holiday-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - name: Verify the holiday guidance and galleries
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          
+          const origin = 'https://j-connect-global.com';
+          const expected = '2f24136cb2d99f1dcb0d661c78601cfa2fa5b997';
+          const lvr = 'https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/besuch/';
+          const confection = 'https://www.schokoladenmuseum.de/besuch-planen/';
+          const photo = 'hands-on-germany-chocolate-01';
+          async function manifest() {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(), { cache: 'no-store' });
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          }
+          let sha;
+          for (let attempt = 0; attempt < 110; attempt++) {
+            sha = await manifest();
+            if (sha === expected) break;
+            await new Promise(resolve => setTimeout(resolve, 5000));
+          }
+          assert.equal(sha, expected, 'Production SHA');
+          
+          const browser = await chromium.launch();
+          const failures = [];
+          let passed = 0;
+          async function check(lang, width) {
+            const page = await browser.newPage({ viewport: { width, height: 900 } });
+            try {
+              const article = await page.goto(origin + '/germany/' + lang + '/living/germany-hands-on-experiences/?qa=' + expected.slice(0,7), { waitUntil: 'domcontentloaded', timeout: 25000 });
+              assert.equal(article.status(), 200);
+              assert.equal(await page.locator('html').getAttribute('lang'), lang);
+              const body = page.locator('.article-body');
+              const text = await body.innerText();
+              assert.match(text, /€30\.50/);
+              const confectionNotice = body.locator('a[href="' + confection + '"]').filter({hasText: lang === 'ja' ? '入館のみの料金・祝日の営業時間' : 'Museum-only prices and holiday hours'});
+              assert.equal(await confectionNotice.count(), 1);
+              const hours = await confectionNotice.evaluate(a => a.closest('p')?.textContent ?? '');
+              assert.match(hours, lang === 'ja' ? /15時が最終入場/ : /last admission is at 15:00/);
+              const paperNotice = body.locator('a[href="' + lvr + '"]').filter({hasText: lang === 'ja' ? '特別休館日' : 'Special closures'});
+              assert.equal(await paperNotice.count(), 1);
+              const paper = await paperNotice.evaluate(a => a.closest('p')?.textContent ?? '');
+              assert.match(paper, lang === 'ja' ? /2027年1月2日/ : /2 January 2027/);
+              const launch = body.locator('a.article-inline-image-zoom[href*="' + photo + '"]').first();
+              await launch.scrollIntoViewIfNeeded();
+              assert.ok(await launch.locator('img').evaluate(async im => { await im.decode(); return im.naturalWidth > 0 && Boolean(im.alt.trim()); }));
+              const first = new URL(await launch.getAttribute('href'), page.url()).pathname;
+              await launch.click({timeout:8000});
+              const dialog = page.locator('#jc-article-image-dialog[open]');
+              await dialog.waitFor({state:'visible',timeout:8000});
+              const image = dialog.locator('img');
+              assert.equal(new URL(await image.evaluate(async im => { await im.decode(); return im.src; })).pathname, first);
+              const advance = dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+              await advance.click({timeout:8000});
+              await page.waitForFunction(path => {
+                const im = document.querySelector('#jc-article-image-dialog[open] img');
+                return im && new URL(im.src).pathname !== path && im.complete && im.naturalWidth > 0;
+              }, first, {timeout:8000});
+              await page.keyboard.press('Escape');
+              await dialog.waitFor({state:'hidden',timeout:8000});
+              assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
+              console.log('PASS', lang, width);
+              passed++;
+            } catch (error) {
+              failures.push(lang + ' ' + width + ': ' + error.message);
+              console.error(failures.at(-1));
+            } finally { await page.close(); }
+          }
+          
+          try {
+            await Promise.all(['ja','en'].flatMap(lang => [390,768,1440].map(width => check(lang,width))));
+            assert.equal(await manifest(), expected, 'Production SHA after checks');
+            console.log(passed + '/6 production scenarios passed.');
+            assert.deepEqual(failures, []);
+          } finally { await browser.close(); }
+          JS

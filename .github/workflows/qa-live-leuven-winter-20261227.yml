@@ -30,6 +30,8 @@ jobs:
             npx playwright install chromium
           fi
       - name: Check production pages and reader controls
+        env:
+          JC_REPO_READ_TOKEN: ${{ github.token }}
         run: |
           node --input-type=module <<'JS'
           import assert from 'node:assert/strict';
@@ -37,7 +39,25 @@ jobs:
           import { chromium } from '@playwright/test';
 
           const origin = 'https://j-connect-global.com';
-          const expected = "e5e2bf80eeaca537b73de12864231d5e1532f759";
+          const articleMerge = "e5e2bf80eeaca537b73de12864231d5e1532f759";
+          const accepted = new Set([articleMerge]);
+          const checked = new Set();
+          async function acceptDeployment(sha) {
+            if (accepted.has(sha)) return true;
+            if (!/^[0-9a-f]{40}$/.test(sha||'') || checked.has(sha)) return false;
+            const headers = {authorization:'Bearer '+process.env.JC_REPO_READ_TOKEN};
+            const response = await fetch('https://api.github.com/repos/J-Connect-Global/j-connect-global/compare/'+articleMerge+'...'+sha,
+              {headers,signal:AbortSignal.timeout(20000)});
+            if (!response.ok) return false;
+            const relation = await response.json();
+            checked.add(sha);
+            const article = /^(content\/(?:english\/)?living\/duesseldorf-weekend-trips\.(?:md|json)|germany\/(?:ja|en)\/living\/duesseldorf-weekend-trips\/index\.html)$/;
+            if (relation.behind_by !== 0 || !Array.isArray(relation.files) || relation.files.length >= 300 ||
+                relation.files.some(f=>article.test(f.filename)||article.test(f.previous_filename||''))) return false;
+            accepted.add(sha);
+            console.log(JSON.stringify({verifiedDescendant:sha,contains:articleMerge}));
+            return true;
+          }
           const slugs = ["living/duesseldorf-weekend-trips/"];
           async function manifest() {
             const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
@@ -48,10 +68,10 @@ jobs:
           let before;
           for (let attempt = 0; attempt < 135; attempt++) {
             try { before = await manifest(); } catch { before = null; }
-            if (before === expected) break;
+            if (await acceptDeployment(before)) break;
             await new Promise(resolve => setTimeout(resolve, 8000));
           }
-          assert.equal(before, expected, 'Unexpected production deployment');
+          assert(accepted.has(before), 'Unexpected production deployment: ' + before);
           const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
           const outcomes = [];
           try {

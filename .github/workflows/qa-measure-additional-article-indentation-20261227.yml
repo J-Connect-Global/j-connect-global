@@ -1,0 +1,74 @@
+name: Measure additional article indentation savings
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  measure:
+    if: github.head_ref == 'qa/measure-additional-article-indentation-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --omit=dev --ignore-scripts
+      - name: Measure only excluded published article files
+        shell: bash
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from "node:assert/strict";
+          import {readFile} from "node:fs/promises";
+          import {parse} from "parse5";
+          import {trimArticleIndentation} from "./scripts/build-pages-artifact.mjs";
+
+          // Diagnostic on the committed HTML only: do not write, stage or deploy
+          // an alternate site. Preserve URL paths and every non-indent token.
+          function tree(node) {
+            if (node.nodeName === "#text") {
+              const value = /^[ \t\r\n]+$/.test(node.value)
+                ? node.value.replace(/\n[ \t]+/g, "\n") : node.value;
+              return [node.nodeName, value];
+            }
+            return [
+              node.nodeName, node.tagName ?? null, node.namespaceURI ?? null,
+              node.name ?? null, node.publicId ?? null, node.systemId ?? null,
+              node.data ?? null, (node.attrs ?? []).map(a => [a.name, a.value, a.namespace ?? null, a.prefix ?? null]),
+              (node.childNodes ?? []).map(tree), node.content ? tree(node.content) : null
+            ];
+          }
+
+          const groups = {};
+          const files = [];
+          for (const section of ["living","events","learn-german"]) {
+            const rows = JSON.parse(await readFile("content/registry/"+section+".json","utf8"));
+            for (const article of rows.filter(a => a.status === "published")) {
+              const ja = article.url.replace(/^\//,"")+"index.html";
+              if (/^germany\/ja\/(?:living|events)\/[^/]+\/index\.html$/.test(ja)) continue;
+              for (const lang of ["ja","en"]) files.push([article.id,lang,ja.replace("/ja/","/"+lang+"/")]);
+            }
+          }
+          assert.equal(new Set(files.map(x=>x[2])).size,files.length);
+          for (const [id,lang,filename] of files) {
+            const html=await readFile(filename,"utf8");
+            assert.ok(html.includes("<article"),filename);
+            assert.ok(!html.includes("\uFFFD"),filename);
+            const compact=trimArticleIndentation(html);
+            assert.equal(trimArticleIndentation(compact),compact,filename);
+            assert.deepEqual(tree(parse(html)),tree(parse(compact)),filename);
+            assert.equal(compact.replace(/\s/g,""),html.replace(/\s/g,""),filename);
+            const saved=Buffer.byteLength(html)-Buffer.byteLength(compact);
+            assert.ok(saved>=0,filename);
+            const parts=filename.split("/");
+            const group=parts[2]==="events" ? parts[3] : parts[2];
+            const key=lang+"/"+group;
+            const bucket=groups[key]??={files:0,changed:0,bytes:0,saved:0};
+            bucket.files++;bucket.changed+=Number(saved>0);bucket.bytes+=Buffer.byteLength(html);bucket.saved+=saved;
+            console.log("INDENT_MEASURE "+JSON.stringify({id,lang,filename,saved}));
+          }
+          console.log("INDENT_TOTAL "+JSON.stringify({files:files.length,saved:Object.values(groups).reduce((a,b)=>a+b.saved,0),groups}));
+          NODE

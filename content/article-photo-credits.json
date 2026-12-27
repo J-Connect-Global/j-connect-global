@@ -19441,5 +19441,30 @@
         "/assets/images/living/prague-mala-strana-tram-2012.jpg"
       ]
     }
+  ,
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:POL_Warszawa_Vistula_Boulevards_47.jpg",
+      "source_title": "POL Warszawa Vistula Boulevards 47.jpg",
+      "author": "Tadeusz Rudzki",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・JPEG再圧縮（同ライセンスで掲載）。",
+      "files": [
+        "/assets/images/living/warsaw-vistula-boulevards-2017.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Szeroka_street,_view_from_S,_Kazimierz,_Krak%C3%B3w,_Poland.jpg",
+      "source_title": "Szeroka street, view from S, Kazimierz, Kraków, Poland.jpg",
+      "author": "Zygmunt Put",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・JPEG再圧縮（同ライセンスで掲載）。",
+      "files": [
+        "/assets/images/living/krakow-szeroka-street-2020.jpg"
+      ]
+    }
   ]
 }

@@ -1,4 +1,4 @@
-name: QA: Rebuild Hamburg New Year’s Eve ferry guidance
+name: "QA: Rebuild Hamburg New Year’s Eve ferry guidance"
 on:
   pull_request:
     types: [opened, synchronize]

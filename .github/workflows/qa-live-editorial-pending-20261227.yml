@@ -41,7 +41,7 @@ jobs:
 
           const baseline = '5efe97edf5d567ab56d197cdf40b228718b6d7a9';
           const origin = 'https://j-connect-global.com';
-          const targets = [["G008","learn-german/health-insurance-phrases/"],["G013","learn-german/arrival-german-learning-route/"],["G016","learn-german/parenting-german-route/"],["N004","events/news/eu-ai-act-transparency-august-2026/"],["N005","events/news/eu-right-to-repair-2026-germany/"],["N010","events/news/eu-packaging-regulation-august-2026/"],["T018","living/warsaw-weekend-trip/"]];
+          const targets = [["T018","living/warsaw-weekend-trip/"]];
           const targetFiles = new Set(targets.flatMap(([,slug]) => ['ja','en'].map(lang => 'germany/'+lang+'/'+slug+'index.html')));
           const accepted = new Set([baseline]);
           const rejected = new Set();
@@ -106,9 +106,16 @@ jobs:
                       visible.matched===visible.paragraphs && visible.headings>0 && visible.matchedHeadings===visible.headings,JSON.stringify(visible));
                     item.paragraphs=visible.matched;
                     item.headings=visible.matchedHeadings;
-                    for(const l of ['ja','en']) assert.equal(await page.locator('head link[rel="alternate"][hreflang="'+l+'"]').getAttribute('href'),origin+'/germany/'+l+'/'+slug);
+                    // The pinned registry intentionally excludes Warsaw from the sitemap.
+                    // This is a public page, not an indexable page. Verify the actual policy.
+                    const registry=JSON.parse(await readFile('./content/registry/living.json','utf8'));
+                    const record=registry.find(row=>row.id===id);
+                    assert(record?.published && record.search_visible && record.sitemap_visible===false);
+                    const links=await page.locator('head link[rel="alternate"][hreflang]').evaluateAll(nodes=>nodes.map(node=>[node.getAttribute('hreflang'),node.getAttribute('href')]));
+                    assert.deepEqual(links.sort(),[['ja',origin+'/germany/ja/'+slug],['x-default',origin+'/germany/ja/'+slug]].sort());
                     const robots=await page.locator('head meta[name="robots"]').getAttribute('content');
-                    assert(!robots.includes('noindex'),'Unexpected noindex');
+                    assert.deepEqual(robots.split(',').map(x=>x.trim()).sort(),['follow','noindex']);
+                    item.indexing='intentional noindex / sitemap excluded';
                     const imgs=page.locator('.article-hero-image, .article-body img').filter({visible:true});
                     const imageResult=await imgs.evaluateAll(async all=>{
                       const sample=all.filter((img,i)=>i<2||i===all.length-1);

@@ -119,7 +119,7 @@ DASAは、家族で普段の仕事について話しながら道具や機械を�
 
 **幼児・小学生｜晴天・屋外中心｜車で30〜50分**
 
-コアラとふれあい動物園を先に地図上で選んでおくと、歩き疲れる前に目的の展示へ行ける。雨を避けられる水族館や動物舎は、冬季には園全体より先に閉まる。
+コアラやふれあい動物園は歩き疲れる前に。大晦日は窓口12時30分、動物舎13時、園14時まで。元日も開園し、冬季の通常時刻は窓口15時30分、動物舎16時、園16時30分までです。雨の日は9時30分開館の水族館を先に。年末年始の営業時間は2026年12月27日に公式案内で確認しました。
 
 - **施設・所在地**　Zoo Duisburg · Mülheimer Straße 273, 47058 Duisburg [地図](https://maps.google.com/?q=M%C3%BClheimer%20Stra%C3%9Fe%20273%2C%2047058%20Duisburg)
 - **料金・予約**　オンラインは大人€20、3〜17歳€11.50、大人2人＋子1人€49.50。窓口は入場券1枚につき手数料€1。表示額には任意の保護寄付を含む。 公式料金ページからオンラインショップへ。窓口購入可。
@@ -127,7 +127,7 @@ DASAは、家族で普段の仕事について話しながら道具や機械を�
 - **ベビーカー**　園内持込可。
 - **おむつ交換・授乳**　公式園内図に交換場所の表示あり。 専用室の有無は正門横の来園者窓口へ。
 
-公式案内　[料金・アクセス](https://zoo-duisburg.de/preise-oeffnungszeiten) ／ [園内図](https://zoo-duisburg.de/en/zooplan) ／ [来園者窓口](https://zoo-duisburg.de/kontakt)
+公式案内　[料金・アクセス](https://zoo-duisburg.de/preise-oeffnungszeiten) ／ [動物園の年末年始案内](https://zoo-duisburg.de/unser-zoo/aktuelles/detailansicht?cHash=1481df19e44310ef8ee227842136f50e&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=515) ／ [園内図](https://zoo-duisburg.de/en/zooplan) ／ [来園者窓口](https://zoo-duisburg.de/kontakt)
 
 ### ケルン動物園
 
@@ -316,7 +316,7 @@ KlimaErlebnisParkで身近な自然を観察する日と、体験館MutReiferei�
 
 **小学生、糸や工作に興味のある幼児｜屋内／晴天は公園も｜車で25〜40分**
 
-綿が糸になるまでを、紡績工場を営んだ一家の邸宅Herrenhausで見学。工場棟Hohe Fabrikは改修中で、2026年12月4日から屋根裏の光と糸の展示を部分公開予定。紡績機の常設展を目的にするなら公開範囲を確認したい。
+綿が糸になる実演は改修中も邸宅Herrenhausで見られます。工場棟Hohe Fabrikは2026年12月4日に屋根裏を部分公開。全館は2026年12月23日から2027年1月1日まで休館し、1月2日に再開。光と糸の展示「Entgrenzungen」は開館する土日祝に11時30分〜16時30分の毎時30分から。屋根裏へは工場棟の新しい屋外エレベーターを利用できます。紡績機の常設展は改修中です。展示の公開範囲と時刻は2026年12月27日にLVRで確認しました。
 
 - **施設・所在地**　Textilfabrik Cromford · Cromforder Allee 24, 40878 Ratingen [地図](https://maps.google.com/?q=Cromforder%20Allee%2024%2C%2040878%20Ratingen)
 - **料金・予約**　改修期間は金額を来館者が決める方式（Zahl, was Du willst）。有料ワークショップは別。 一般券は公式ショップまたは窓口。家族向け講座はイベント欄から日付を選ぶ。
@@ -324,7 +324,7 @@ KlimaErlebnisParkで身近な自然を観察する日と、体験館MutReiferei�
 - **ベビーカー**　邸宅裏にスロープ・エレベーター。中庭は石畳、邸宅の屋根裏の教室は階段のみ。
 - **おむつ交換・授乳**　交換台の公表を確認できず。 授乳室と交換台は窓口へ（02102 86449-205）。
 
-公式案内　[料金・家族向けプログラム](https://www.lvr.de/industriemuseum/textilfabrik-cromford/) ／ [アクセス・建物内の段差](https://www.lvr.de/industriemuseum/textilfabrik-cromford/besuch/) ／ [工場棟の部分公開](https://www.lvr.de/industriemuseum/textilfabrik-cromford/ausstellungen/entgrenzungen/)
+公式案内　[料金・家族向けプログラム](https://www.lvr.de/industriemuseum/textilfabrik-cromford/) ／ [アクセス・建物内の段差](https://www.lvr.de/industriemuseum/textilfabrik-cromford/besuch/) ／ [工場棟の部分公開](https://www.lvr.de/industriemuseum/textilfabrik-cromford/ausstellungen/entgrenzungen/) ／ [年末年始の休館・再開案内](https://www.lintorfer.eu/textilfabrik-letzte-oeffentliche-fuehrung/)
 
 ### アルテ・ドムバッハ製紙博物館
 

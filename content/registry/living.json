@@ -478,7 +478,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-15",
     "tags": [
       "ケルン",
@@ -866,7 +866,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "ストラスブール",
@@ -931,7 +931,7 @@
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-03"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "ヴォーバン堰から見たイル川とポン・クヴェール。三つの塔を目印にプティット・フランスへ歩けます。2015年7月撮影。",
     "travel": {
       "regions": [
         "europe"
@@ -946,7 +946,10 @@
       "image": "/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp",
       "image_alt": "ストラスブールの運河と木組みの建物",
       "image_credit": "J-Connect編集部撮影"
-    }
+    },
+    "image": "/assets/img/living/strasbourg-vauban.webp",
+    "image_alt": "ヴォーバン堰から見たストラスブールの屋根付き橋とイル川",
+    "image_credit": "Elizaveta Butryn / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "id": "T005",
@@ -1480,7 +1483,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "アムステルダム",
@@ -1537,8 +1540,8 @@
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-03"
     },
-    "image_alt": "アムステルダム週末旅行の記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_alt": "冬のアムステルダムでプリンセン運河とレギュリールス運河が交わる橋",
+    "image_caption": "プリンセン運河とレギュリールス運河が交わる場所。水面に沿うれんがの橋と家の幅を見比べてみましょう。2022年1月撮影。",
     "travel": {
       "regions": [
         "europe"
@@ -1549,7 +1552,9 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image": "/assets/images/living/amsterdam-prinsengracht-winter-2022.webp",
+    "image_credit": "Fons Heijnsbroek / Wikimedia Commons / CC0 1.0"
   },
   {
     "id": "T010",

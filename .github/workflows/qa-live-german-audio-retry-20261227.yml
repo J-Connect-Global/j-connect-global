@@ -1,0 +1,115 @@
+name: Verify live German audio retry guidance
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-german-audio-retry-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-german-audio-retry-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Exercise missing-recording feedback and retry in production
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+          const origin = 'https://j-connect-global.com';
+          const expected = '8249b9107ca3dd52dde1e793aee7a3dea54c36f8';
+          const manifest = async () => {
+            const response = await fetch(origin + '/deployment-manifest.json?audio-qa=' + Date.now(), { cache: 'no-store', signal: AbortSignal.timeout(15000) });
+            assert(response.ok);
+            return (await response.json()).commit_sha;
+          };
+          let deployed;
+          for (let retry = 0; retry < 80; retry++) {
+            try {
+              deployed = await manifest();
+              if (deployed === expected) break;
+              if (/^[0-9a-f]{40}$/.test(deployed)) {
+                const response = await fetch('https://api.github.com/repos/J-Connect-Global/j-connect-global/compare/' + expected + '...' + deployed, { signal: AbortSignal.timeout(15000) });
+                if (response.ok && (await response.json()).behind_by === 0) break;
+              }
+            } catch {}
+            deployed = null;
+            await new Promise(resolve => setTimeout(resolve, 6000));
+          }
+          assert(deployed, 'Current production descendant could not be established');
+          console.log(JSON.stringify({deployment: deployed, base: expected}));
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? { channel: process.env.JC_BROWSER_CHANNEL } : {});
+          try {
+            for (const language of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+              const context = await browser.newContext({ viewport: { width, height: 900 }, serviceWorkers: 'block' });
+              await context.addInitScript(() => {
+                localStorage.setItem('jconnect_cookie_consent', 'denied');
+                window.observedSpeech = [];
+                window.sampleSpeechFails = true;
+                Object.defineProperty(window, 'SpeechSynthesisUtterance', { configurable: true, value: class {
+                  constructor(text) { this.text = text; }
+                }});
+                Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: {
+                  getVoices: () => [], cancel: () => {},
+                  speak: utterance => {
+                    window.observedSpeech.push(utterance.text);
+                    setTimeout(() => window.sampleSpeechFails ? utterance.onerror?.({ error: 'voice-unavailable' }) : utterance.onend?.(), 0);
+                  }
+                }});
+              });
+              await context.route('**/*', route => {
+                const requestURL = new URL(route.request().url());
+                if (requestURL.origin !== origin) return route.abort();
+                if (requestURL.pathname === '/assets/audio/de/catalog.js') return route.fulfill({ contentType: 'application/javascript', body: 'window.JCGermanClips = {};' });
+                return route.continue();
+              });
+              try {
+                for (const slug of ['bank-account-phrases', 'telephone-phrases', 'travel-german-phrases']) {
+                  const page = await context.newPage();
+                  const errors = [];
+                  page.on('pageerror', error => errors.push(error.message));
+                  try {
+                    const response = await page.goto(origin + '/germany/' + language + '/learn-german/' + slug + '/', { waitUntil: 'domcontentloaded' });
+                    assert.equal(response.status(), 200);
+                    assert.equal(await page.locator('html').getAttribute('lang'), language);
+                    const cell = page.locator('td.learn-de-cell').filter({ has: page.locator('[data-learn-de]') }).first();
+                    const control = cell.getByRole('button', { name: language === 'ja' ? 'ドイツ語を聞く' : 'Listen in German', exact: true });
+                    const status = page.locator('.learn-action-status');
+                    const message = language === 'ja' ? 'この例文の録音音声はまだありません。端末のドイツ語読み上げ音声を有効にして再試行してください。' :
+                      'This example does not have a recording yet. Enable German text-to-speech on your device and try again.';
+                    await control.click({ timeout: 10000 });
+                    await page.waitForFunction(text => document.querySelector('.learn-action-status')?.textContent === text, message);
+                    const firstAttempt = await page.evaluate(() => window.observedSpeech);
+                    assert.equal(firstAttempt.length, 1);
+                    assert.equal(await control.getAttribute('aria-pressed'), 'false');
+                    await page.evaluate(() => { window.sampleSpeechFails = false; });
+                    await control.click();
+                    await page.waitForFunction(() => window.observedSpeech.length === 2 && document.querySelector('.learn-action-status')?.textContent === '');
+                    assert.deepEqual(await page.evaluate(() => window.observedSpeech), [firstAttempt[0], firstAttempt[0]]);
+                    assert.equal(await control.getAttribute('aria-pressed'), 'false');
+                    assert.equal(await status.textContent(), '');
+                    assert(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
+                    assert.deepEqual(errors, []);
+                    console.log(JSON.stringify({ language, width, slug, feedback: true, retry: true }));
+                  } finally { await page.close(); }
+                }
+              } finally { await context.close(); }
+            }
+          } finally { await browser.close(); }
+          assert.equal(await manifest(), deployed, 'Production version changed during audio checks');
+          JS

@@ -8,7 +8,7 @@ summary: "1日目は内アルスター湖から市庁舎、倉庫街、エルプ
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-24"
+updated_at: "2026-12-27"
 last_verified: "2026-12-15"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/hamburg-weekend-trip/"
@@ -58,6 +58,8 @@ official_sources:
     url: "https://www.hadag.de/de/faq/"
   - title: "HADAG｜冬ダイヤと運航変更（2026年12月15日確認）"
     url: "https://hadag.de/de/aktuelles/"
+  - title: "hvv｜2026年大晦日・元日の地下鉄・港湾フェリー特別ダイヤ（2026年12月27日確認）"
+    url: "https://www.hvv.de/resource/blob/188114/3154e7bf93723c7bb884876afc5b51ab/PM261217_Sonderfahrplan.pdf#page=2"
   - title: "ハンブルク運輸連合（hvv）｜片道券、1日券、グループ券（2026年12月15日確認）"
     url: "https://www.hvv.de/en/tickets/single-day-tickets"
   - title: "ハンブルク観光局｜フェリーから見える造船所と船着き場（2026年12月15日確認）"
@@ -193,6 +195,14 @@ image_credit: "Tony Webster / Wikimedia Commons / CC BY 2.0"
 2日目の朝は、緑の丸屋根の塔を目印に船着き場へ。港めぐりの観光船を意味する Hafenrundfahrt と、公共交通のフェリー Fähre が同じ一帯から出ます。公共フェリー62番は行き先表示 Finkenwerder を確認。通常はBrücke 3ですが、日付によって桟橋が変わります。
 
 **冬の乗り場と年末ダイヤ**　hvvの[62番の時刻表（PDF）（2026年12月26日確認）](https://www.hvv.de/resource/blob/146504/caf0847d0f44b3af4e62bdd93e399242/hvv_linienfahrplan_F62.pdf)では2027年2月14日〜3月21日、⑥の発着はBrücke 1（1番桟橋）です。大晦日は[HADAGの特別ダイヤ案内（2026年12月26日確認）](https://hadag.de/de/linien/)に従い、hvvの乗換検索で実際に乗る日時と帰りの便を確認します。
+
+### 大晦日は62番と72番を区別して帰りの便を決める
+
+12月31日は62番が運航し、hvvの案内では6時45分〜19時15分は15分間隔、19時45分〜23時45分は30分間隔、日付をまたぐ23時45分〜翌1時45分は60分間隔です。これは運行間隔の目安です。エーフェルゲンネから乗る場合は、停留所をNeumühlen/Övelgönneに設定して帰りの発時刻を確認してください。
+
+大晦日はエルプフィルハーモニーへ渡る72番が運休です。夕方は倉庫街からプラザへ歩き、17時30分の最終入場に間に合う枠を選ぶと回りやすくなります。船を降りたあとの帰りは、ランドゥングスブリュッケン駅のU3も候補です。元日は地下鉄などに日曜・祝日ダイヤが適用されます。
+
+[hvvの年末年始特別ダイヤ（PDF）](https://www.hvv.de/resource/blob/188114/3154e7bf93723c7bb884876afc5b51ab/PM261217_Sonderfahrplan.pdf#page=2)
 
 船が岸を離れたら、川の両側を見比べましょう。北岸では魚市場の競り場の建物やドックランドのオフィスビルが近づき、対岸にはブローム・ウント・フォスの造船所のドックが見えます。大きな船が来ていない時間も、岸に沿ってどこまでドックが延びているのかを追うと、その規模が分かります。
 

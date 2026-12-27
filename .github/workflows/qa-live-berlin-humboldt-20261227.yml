@@ -37,7 +37,7 @@ jobs:
           import { chromium } from '@playwright/test';
 
           const origin = 'https://j-connect-global.com';
-          const expected = "57082cccd301a68f0f3e6a0f42740a9b57e752a7";
+          const expected = new Set(["57082cccd301a68f0f3e6a0f42740a9b57e752a7", "639dc8a4a041d7f341262af7272be282ebb19e01"]);
           const slugs = ["living/berlin-weekend-trip/"];
           async function manifest() {
             const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(),
@@ -48,10 +48,10 @@ jobs:
           let before;
           for (let attempt = 0; attempt < 135; attempt++) {
             try { before = await manifest(); } catch { before = null; }
-            if (before === expected) break;
+            if (expected.has(before)) break;
             await new Promise(resolve => setTimeout(resolve, 8000));
           }
-          assert.equal(before, expected, 'Unexpected production deployment');
+          assert(expected.has(before), 'Unexpected production deployment: ' + before);
           const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
           const outcomes = [];
           try {

@@ -8,7 +8,7 @@ summary: "コペンハーゲンを、海運、王室、市民生活、デザイ�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/copenhagen-weekend-trip/"
@@ -24,6 +24,14 @@ official_sources:
     url: "https://www.tivoli.dk/en/practical-information"
   - title: "Designmuseum Danmark - Accessibility"
     url: "https://designmuseum.dk/en/accessibility/"
+  - title: "地下鉄M2：空港から中心部への行き方（2026年12月27日確認）"
+    url: "https://m.dk/en/travel-with-the-metro/city-express-the-easiest-ways-to-travel/"
+  - title: "コペンハーゲン空港：鉄道の乗り場（2026年12月27日確認）"
+    url: "https://public.cph.dk/en/parking-transport/bus-train-metro-taxi/train"
+  - title: "DOT：City Pass Smallの対象ゾーン（2026年12月27日確認）"
+    url: "https://dinoffentligetransport.dk/en/find-tickets/day-tickets/city-pass"
+  - title: "メトロ：空港加算と切符（デンマーク語）（2026年12月27日確認）"
+    url: "https://m.dk/da/rejs-med-metroen/billetter/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
@@ -136,6 +144,17 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ## 交通・予約で必要なこと
 
 ドイツから鉄道で向かう場合は、[鉄道旅行ガイドの国境を越える列車の確認方法](/germany/ja/living/germany-train-travel-guide/#切符は-乗る列車-と-自由度-で選ぶ)で、指定列車、途中の橋・フェリー区間、乗換を確認します。空港から中心部と市内移動では必要な運賃区域が異なるため、公式の経路検索で目的地まで入力します。
+
+### 空港から宿へ、地下鉄と鉄道を選ぶ
+
+ニューハウンや旧市街東側の宿へは、ターミナル3の地下鉄M2でVanløse方面に乗り、Kongens Nytorvで降ります。植物園や旧市街北側ならNørreportが便利です。中央駅（København H）周辺の宿へは、ターミナル3の出発表示で中央駅に停まる鉄道を選べば、地下鉄の乗り換えを省けます。
+
+空港と中心部の片道は通常3ゾーン券です。滞在中に何度も乗るなら、空港を含むゾーン1〜4が対象のCity Pass Smallを、片道券の合計と比べて選びます。2027年1月17日からは、成人が空港を発着または経由する公共交通の利用に原則20デンマーククローネの空港加算がかかります。券種や利用者によって扱いが異なるため、目的地・利用日を指定し、購入画面で加算を含む金額を確かめてから乗車してください。
+
+- [地下鉄M2：空港から中心部への行き方](https://m.dk/en/travel-with-the-metro/city-express-the-easiest-ways-to-travel/)
+- [コペンハーゲン空港：鉄道の乗り場](https://public.cph.dk/en/parking-transport/bus-train-metro-taxi/train)
+- [DOT：City Pass Smallの対象ゾーン](https://dinoffentligetransport.dk/en/find-tickets/day-tickets/city-pass)
+- [メトロ：空港加算と切符（デンマーク語）](https://m.dk/da/rejs-med-metroen/billetter/)
 
 **確認手順**：出発前に、デザイン博物館やチボリ公園など有料施設を一つ選び、公式サイトで開館日、日時指定、当日の催しを確認します。天候が悪い日はこの施設を滞在の軸にします。
 

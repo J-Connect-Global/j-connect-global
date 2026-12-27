@@ -11348,9 +11348,9 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-20",
-    "updated_at": "2026-12-20",
-    "last_verified": "2026-12-20",
-    "next_review": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "last_verified": "2026-12-27",
+    "next_review": "2026-12-29",
     "canonical_url": "/germany/ja/events/duesseldorf-eyes-on-japan-2027/",
     "official_url": "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html",
     "related_articles": [
@@ -11387,9 +11387,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect editorial: independent AI editorial source recheck 2026-12-20; no human review claimed",
-      "last_reviewed_at": "2026-12-20",
-      "next_review_due": "2026-12-27"
+      "reviewed_by": "J-Connect editorial: official consulate programme and three individual venue listings rechecked 2026-12-27; photo-credit records matched; seat availability unconfirmed, no human review claimed",
+      "last_reviewed_at": "2026-12-27",
+      "next_review_due": "2026-12-29"
     },
     "image": "/assets/img/events/duesseldorf-eyes-on-japan-2027.webp",
     "image_alt": "デュッセルドルフ映画博物館・Black Boxの入口（2012年撮影）",
@@ -11470,7 +11470,7 @@
     "id": "E046",
     "slug": "nrw-christmas-markets-after-christmas-2026",
     "title": "クリスマス後も開くマーケット2026｜ケルン・デュッセルドルフの12月24日〜1月10日早見表",
-    "summary": "12月25日は3つの市場が休み。デュッセルドルフの観覧車とスケートは13時から。26日・大晦日・元日の営業時間、ケルン旧市街から港への散策、家族で滑る費用を比較します。",
+    "summary": "12月27日以降もケルンのホイマルクトは1月10日、港の市は1月3日まで。デュッセルドルフの市場は12月30日まで。年末年始の営業時間、観覧車・スケート、家族で滑る費用を比較します。",
     "content_type": "event",
     "category": "季節行事",
     "city": "デュッセルドルフ・ケルン",
@@ -11486,7 +11486,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-22",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-22",
     "next_review": "2026-12-30",
     "canonical_url": "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/",
@@ -11523,11 +11523,11 @@
         "url": "https://www.heinzels-wintermaerchen.de/programm/"
       },
       {
-        "title": "Kö on Iceの施設別・祝日営業時間（2026年12月24日確認）",
+        "title": "Kö on Iceの施設別・祝日営業時間（2026年12月27日確認）",
         "url": "https://deg-winterwelt.de/oeffnungszeiten"
       },
       {
-        "title": "ブルク広場の観覧車の年末年始営業時間（2026年12月24日確認）",
+        "title": "ブルク広場の観覧車の年末年始営業時間（2026年12月27日確認）",
         "url": "https://www.duesseldorf.riesenrad.info/informationen/"
       },
       {

@@ -1,0 +1,380 @@
+{
+  "cologne": {
+    "Severinstorburg": [
+      {
+        "src": "/assets/images/events/cologne-carnival-monday-04.webp",
+        "label": "ゼヴェリン通り",
+        "alt": "ゼヴェリン通りに並ぶ山車。2023年当時の経路"
+      },
+      {
+        "src": "/assets/images/events/cologne-carnival-gate-01.webp",
+        "label": "ゼヴェリン門",
+        "alt": "クロートヴィヒ広場の奥に立つゼヴェリン門（2017年）"
+      }
+    ],
+    "Heumarkt": [
+      {
+        "src": "/assets/images/events/cologne-carnival-monday-03.webp",
+        "label": "ケルンの仮装行列",
+        "alt": "大きな飾りをつけた徒歩の一団と、すぐ隣に並ぶ見物客（2023年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/c2.webp",
+        "label": "広場の観覧席",
+        "alt": "ホイマルクト広場で観客を迎える赤と白の観覧席（2019年）"
+      }
+    ],
+    "Rathenauplatz": [
+      {
+        "src": "/assets/images/events/cologne-carnival-ghost-03.webp",
+        "label": "幽霊パレード",
+        "alt": "暗がりで輪郭が光る道化の仮面（2026年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/c3.webp",
+        "label": "ラーテナウ広場",
+        "alt": "冬のラーテナウ広場とローン通りのシナゴーグ（2021年）"
+      }
+    ],
+    "Neumarkt": [
+      {
+        "src": "/assets/images/events/cologne-carnival-monday-05.webp",
+        "label": "南京錠に変身",
+        "alt": "色とりどりの大きな南京錠に扮して歩く人々（2019年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/c4.webp",
+        "label": "広場のパノラマ",
+        "alt": "バラの月曜日のノイマルクト広場。拡大するとパノラマ全体が見られます（2011年）",
+        "panorama": true
+      }
+    ],
+    "Alter Markt": [
+      {
+        "src": "/assets/images/events/cologne-carnival-trio-01.webp",
+        "label": "夜の大聖堂と山車",
+        "alt": "夜の大聖堂を背景に浮かび上がる金色の翼（2013年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/c5.webp",
+        "label": "旧市街の観覧席",
+        "alt": "アルター・マルクト広場に並ぶ屋根付きの観覧席（2019年）"
+      }
+    ]
+  },
+  "duesseldorf": {
+    "Herzogstraße": [
+      {
+        "src": "/assets/images/events/karneval-2027/venues/d1x.webp",
+        "label": "王冠を載せた山車",
+        "alt": "デュッセルドルフの王子とヴェネツィアの山車（2023年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/d1y.webp",
+        "label": "出発地点の交差点",
+        "alt": "ヘルツォーク通りとコルネリウス通りの交差点を通る山車（2023年）"
+      }
+    ],
+    "Königsallee": [
+      {
+        "src": "/assets/images/events/duesseldorf-carnival-weekend-02.webp",
+        "label": "日曜の時計たち",
+        "alt": "日曜のケー通りで大きな時計に扮した一団（2023年）"
+      },
+      {
+        "src": "/assets/images/events/duesseldorf-carnival-route-01.webp",
+        "label": "並木道の水路",
+        "alt": "ケーニヒスアレーを左右に分ける水路と橋（2008年）"
+      }
+    ],
+    "Marktplatz": [
+      {
+        "src": "/assets/images/events/duesseldorf-carnival-awakening-01.webp",
+        "label": "ホッペディッツ登場",
+        "alt": "市庁舎前の大きなマスタードの壺から現れたホッペディッツ（2024年）"
+      },
+      {
+        "src": "/assets/images/events/duesseldorf-carnival-route-03.webp",
+        "label": "市庁舎と広場",
+        "alt": "催しのない日のマルクト広場と市庁舎（2013年）"
+      }
+    ],
+    "Carlsplatz": [
+      {
+        "src": "/assets/images/events/duesseldorf-carnival-parade-04.webp",
+        "label": "船形の山車",
+        "alt": "いかりや浮き輪を飾った船型の山車（2018年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/d4.webp",
+        "label": "広場の花屋",
+        "alt": "カールス広場の市場に色とりどりの花が並ぶ（2021年）"
+      }
+    ],
+    "Bilker Allee": [
+      {
+        "src": "/assets/images/events/duesseldorf-carnival-parade-02.webp",
+        "label": "黒と黄色の打楽器隊",
+        "alt": "黒と黄色の衣装で列をそろえる打楽器隊（2018年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/d5.webp",
+        "label": "交差点の旧景",
+        "alt": "ビルカー・アレーとエリーザベト通りの交差点。工事中だった2011年の様子"
+      }
+    ]
+  },
+  "bonn": {
+    "Rathaus Beuel": [
+      {
+        "src": "/assets/images/events/karneval-2027/venues/b1x.webp",
+        "label": "洗濯おけの山車",
+        "alt": "ボイエルのパレードで大きな洗濯おけから手を振る女性（2023年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/b1i.webp",
+        "label": "区庁舎前の舞台",
+        "alt": "ボイエルの区庁舎占拠式に集まった人たちと赤い舞台（2018年）"
+      }
+    ],
+    "Rathaus Bad Godesberg": [
+      {
+        "src": "/assets/images/events/karneval-2027/bonn-08.webp",
+        "label": "ボンの王子とボンナ",
+        "alt": "ボン｜観客に手を振る王子とボンナ（2018年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/b2.webp",
+        "label": "区庁舎の入口",
+        "alt": "バート・ゴーデスベルク区庁舎の入口に掲げられた「Rathaus」の文字（2025年）"
+      }
+    ],
+    "Münsterplatz": [
+      {
+        "src": "/assets/images/events/karneval-2027/bonn-05.webp",
+        "label": "ボン大学の山車",
+        "alt": "ボン｜大学をテーマにした山車（2018年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/b3x.webp",
+        "label": "春の広場",
+        "alt": "籠の店が出るボンのミュンスター広場（2026年4月）"
+      }
+    ],
+    "Markt · Altes Rathaus": [
+      {
+        "src": "/assets/images/events/karneval-2027/bonn-03.webp",
+        "label": "バルコニーの仮装",
+        "alt": "ボン｜飾り付けた市庁舎のバルコニー（2018年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/bonn-02.webp",
+        "label": "旧市庁舎前の人波",
+        "alt": "ボン｜旧市庁舎の前で行列を迎える人々（2018年）"
+      }
+    ]
+  },
+  "aachen": {
+    "Katschhof · Penn-Zelt": [
+      {
+        "src": "/assets/images/events/karneval-2027/aachen-05.webp",
+        "label": "ペンの兵士像",
+        "alt": "アーヘン｜地元のカーニバル団体エッヒャー・ペンの兵士像",
+        "focusTop": true
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/aachen-08.webp",
+        "label": "広場から望む大聖堂",
+        "alt": "アーヘン｜カッチュホーフから望む大聖堂（2014年）"
+      }
+    ],
+    "Theater Aachen": [
+      {
+        "src": "/assets/images/events/karneval-2027/aachen-03.webp",
+        "label": "親子で仮装",
+        "alt": "アーヘン｜バラの月曜日に家族で仮装（2009年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/a2.webp",
+        "label": "劇場正面",
+        "alt": "白い柱が並ぶアーヘン市立劇場の正面（2014年）"
+      }
+    ],
+    "Münsterplatz": [
+      {
+        "src": "/assets/images/events/karneval-2027/aachen-04.webp",
+        "label": "人形の泉の道化",
+        "alt": "アーヘン｜人形の泉にいる道化",
+        "focusTop": true
+      },
+      {
+        "src": "/assets/images/living/aachen-cathedral-octagon-exterior-2014.webp",
+        "label": "大聖堂の八角堂",
+        "alt": "ミュンスター広場から見上げたアーヘン大聖堂の八角堂（2014年）"
+      }
+    ],
+    "Markt · Karlsbrunnen": [
+      {
+        "src": "/assets/images/events/karneval-2027/aachen-02.webp",
+        "label": "赤いカーラーの仮装",
+        "alt": "アーヘン｜赤いカーラーを巻いた仮装（2017年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/aachen-07.webp",
+        "label": "噴水と市庁舎",
+        "alt": "アーヘン｜マルクト広場の噴水と市庁舎"
+      }
+    ]
+  },
+  "muenster": {
+    "Schlossplatz": [
+      {
+        "src": "/assets/images/events/karneval-2027/muenster-07.webp",
+        "label": "赤い羽根飾り",
+        "alt": "ミュンスター｜赤い羽根飾りの帽子（2023年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/m1.webp",
+        "label": "宮殿前の広場",
+        "alt": "石畳の先にミュンスター宮殿が見えるシュロス広場（2024年）"
+      }
+    ],
+    "Aegidiistraße": [
+      {
+        "src": "/assets/images/events/karneval-2027/muenster-04.webp",
+        "label": "海賊船の山車",
+        "alt": "ミュンスター｜通りに現れた海賊船（2023年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/m2.webp",
+        "label": "エギディー通り",
+        "alt": "エギディー通りに並ぶれんが造りの建物（2019年）"
+      }
+    ],
+    "Ludgeristraße": [
+      {
+        "src": "/assets/images/events/karneval-2027/muenster-06.webp",
+        "label": "トランプの仮装",
+        "alt": "ミュンスター｜トランプに扮した人たち（2023年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/m3.webp",
+        "label": "ルドゲリ通り",
+        "alt": "買い物客でにぎわうルドゲリ通り（2013年）"
+      }
+    ],
+    "Prinzipalmarkt · Historisches Rathaus": [
+      {
+        "src": "/assets/images/events/karneval-2027/muenster-08.webp",
+        "label": "金色の帽子の楽隊",
+        "alt": "ミュンスター｜金色の帽子でそろえた一団（2023年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/m4.webp",
+        "label": "夜のアーケード",
+        "alt": "夜のプリンツィパルマルクトに浮かぶ石造りのアーチ（2013年）"
+      }
+    ]
+  },
+  "dortmund": {
+    "Festplatz Eberstraße": [
+      {
+        "src": "/assets/images/events/karneval-2027/dortmund-04.webp",
+        "label": "イモムシの山車",
+        "alt": "ドルトムント｜緑のイモムシの風刺山車（2011年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/t1.webp",
+        "label": "春祭りの日の会場",
+        "alt": "エーバー通りの広場。写真はカーニバルとは別のイースターの移動遊園地（2013年）"
+      }
+    ],
+    "Friedensplatz": [
+      {
+        "src": "/assets/images/events/karneval-2027/dortmund-06.webp",
+        "label": "ピンクのダンス衣装",
+        "alt": "ドルトムント｜ピンクの衣装のダンス隊（2011年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/t2.webp",
+        "label": "市庁舎前の広場",
+        "alt": "フリーデンス広場とドルトムント市庁舎（2007年）"
+      }
+    ],
+    "Alter Markt": [
+      {
+        "src": "/assets/images/events/karneval-2027/dortmund-09.webp",
+        "label": "移動遊園地",
+        "alt": "ドルトムント｜移動遊園地の乗り物（2011年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/t3.webp",
+        "label": "旧市場広場",
+        "alt": "ドルトムントの旧市場広場と周りの建物（2016年）"
+      }
+    ],
+    "Europabrunnen": [
+      {
+        "src": "/assets/images/events/karneval-2027/dortmund-05.webp",
+        "label": "ハート形の飾り",
+        "alt": "ドルトムント｜赤いハートをつけた33周年の車（2011年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/t4.webp",
+        "label": "ヨーロッパの泉",
+        "alt": "クレッピング通りのヨーロッパの泉（2016年）"
+      }
+    ]
+  },
+  "moenchengladbach": {
+    "Alter Markt": [
+      {
+        "src": "/assets/images/events/karneval-2027/moenchengladbach-04.webp",
+        "label": "木組みの家の山車",
+        "alt": "メンヒェングラートバッハ｜木組みの家が通りを進む（2014年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/g1.webp",
+        "label": "広場の角の建物",
+        "alt": "旧市場広場6番地の歴史的な建物（2010年）",
+        "focusTop": true
+      }
+    ],
+    "Minto · Hindenburgstraße": [
+      {
+        "src": "/assets/images/events/karneval-2027/moenchengladbach-03.webp",
+        "label": "省エネがテーマの山車",
+        "alt": "メンヒェングラートバッハ｜省エネを題材にした山車（2014年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/g2.webp",
+        "label": "ミントの外観",
+        "alt": "ヒンデンブルク通り沿いに立つショッピングセンター「ミント」（2016年）"
+      }
+    ],
+    "Europaplatz": [
+      {
+        "src": "/assets/images/events/karneval-2027/moenchengladbach-02.webp",
+        "label": "赤い衣装の太鼓隊",
+        "alt": "メンヒェングラートバッハ｜赤い衣装の太鼓隊（2014年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/g3.webp",
+        "label": "中央駅前",
+        "alt": "ヨーロッパ広場から見たメンヒェングラートバッハ中央駅（2013年）"
+      }
+    ],
+    "Rathaus Abtei": [
+      {
+        "src": "/assets/images/events/karneval-2027/moenchengladbach-09.webp",
+        "label": "青と黄色の仮装",
+        "alt": "メンヒェングラートバッハ｜肩車で進む青と黄色の一団（2014年）"
+      },
+      {
+        "src": "/assets/images/events/karneval-2027/venues/g4.webp",
+        "label": "アプタイ市庁舎",
+        "alt": "アプタイ市庁舎の中庭から見た庁舎（2010年）"
+      }
+    ]
+  }
+}

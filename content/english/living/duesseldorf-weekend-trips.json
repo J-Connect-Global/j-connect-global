@@ -273,10 +273,10 @@
   "大人1人1日€25〜50。個人の通常入場は公式案内で大人€13、6〜12歳€4。音声ガイドは窓口で追加可能。中世祭などのイベント日は料金を別途確認。": "Adults: €25–50 per person per day. Standard admission for individuals is €13 for adults, €4 for children aged 6–12. Audio guides can be added at the ticket counter. Admission fees may vary on event days such as medieval festivals.",
   "ヴィアンデン城（Montée du Château, L-9408 Vianden）。": "Vianden Castle (Montée du Château, L-9408 Vianden)",
   "エヒタナハと湖（Echternach）": "Echternach and Lake",
-  "初日は広場と修道院へ。翌日は湖畔を歩き、子どもの体力に合わせて対岸の遊び場で折り返す。": "Explore the square and abbey on day one. Walk by the lake on day two and turn around at the adventure playground across the water if the children are ready to head back.",
+  "初日は旧市街の広場から聖ウィリブロルドのバシリカへ。日曜の午前は広場と修道院の外観を回り、聖堂内は午後に。翌日は湖畔を歩き、子どもの体力に合わせて遊び場で折り返す。": "Start at the old town square, then visit St Willibrord’s Basilica. On Sunday mornings, see the square and abbey exterior first and save the basilica interior for the afternoon. On day two, follow the lakeshore as far as the playground if the children are up for it.",
   "車 2〜2時間30分。鉄道・バス 5〜6時間（トリーア、ヴァッサービリヒ経由、バスで市街へ。湖までは別途移動）。": "By car: 2 hours–2 hours 30 minutes. By rail and bus: 5–6 hours via Trier and Wasserbillig, then a bus to the town centre. The lake requires a further local journey.",
-  "晩春〜初秋。湖畔で半日過ごせる時期。湖と森のハイキングを同日に詰めず、乳幼児連れは湖岸を優先。遊び場には年齢の違う子が遊べる設備がある。": "From late spring to early autumn. This is the period when you can spend half a day at the lake. Avoid cramming both lake and forest hiking into one day; for families with young children, prioritise the lakeside path. The playground has facilities suitable for children of different ages.",
-  "1日€15〜35。湖岸散歩は予約不要。ローマン・ヴィラは無料、2027年3月27日〜9月26日開館（月曜休館）。冬は湖岸散歩へ。": "Allow €15–35 a day. Lakeside walks need no booking. The Roman villa is free and opens from 27 March to 26 September 2027, except Mondays. In winter, plan on the lakeside walk.",
+  "晩春〜初秋なら湖畔で半日。乳幼児連れは森のハイキングと日を分け、遊び場のある湖岸を優先。": "Late spring to early autumn suits a half-day at the lake. With small children, save forest hiking for another day and start with the lakeshore playground.",
+  "1日€15〜35。湖岸散歩は予約不要。修道院博物館は枝の主日から諸聖人の日まで季節開館（大人€3、21歳未満無料）。湖畔のローマン・ヴィラは無料、2027年3月27日〜9月26日開館（月曜休館）。冬は旧市街と湖岸を組み合わせる。": "Allow €15–35 a day. Lakeside walks need no booking. The Abbey Museum opens from Palm Sunday to All Saints’ Day (€3 for adults, free for under-21s). The lakeside Roman Villa is free, open 27 March–26 September 2027, closed Mondays. In winter, combine the old town and lakeshore.",
   "エヒタナハ湖（Rue Grégoire Schouppe, L-6479 Echternach）。": "Lake Echternach (Rue Grégoire Schouppe, L-6479 Echternach).",
   "メッス（Metz）": "Metz",
   "到着日は駅南のポンピドゥー・センターへ。翌朝は駅北の大聖堂でステンドグラスを見てモーゼル川へ。": "Visit Centre Pompidou-Metz south of the station on arrival. Next morning, see the cathedral’s stained glass north of the station and walk to the Moselle.",
@@ -850,5 +850,7 @@
   "メッスの入館料": "Metz admission prices",
   "城の冬季特別日程": "Castle winter hours",
   "ゲントの冬市": "Ghent winter market",
-  "M美術館（12/27確認）": " M Leuven hours (checked 27 December 2026)"
+  "M美術館（12/27確認）": " M Leuven hours (checked 27 December 2026)",
+  "修道院博物館": "Abbey Museum",
+  "バシリカの日曜見学": "Sunday basilica visits"
 }

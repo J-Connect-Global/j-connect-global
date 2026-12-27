@@ -588,7 +588,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### エヒタナハと湖（Echternach）
 
-初日は広場と修道院へ。翌日は湖畔を歩き、子どもの体力に合わせて対岸の遊び場で折り返す。
+初日は旧市街の広場から聖ウィリブロルドのバシリカへ。日曜の午前は広場と修道院の外観を回り、聖堂内は午後に。翌日は湖畔を歩き、子どもの体力に合わせて遊び場で折り返す。
 
 :::market-venue-gallery
 ![エヒタナハ湖と水面に映る周囲の景色](/assets/images/living/t022-echter.webp "エヒタナハ湖と水面に映る周囲の景色（2011年撮影）")
@@ -602,9 +602,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ルクセンブルク・片道**　車 2〜2時間30分。鉄道・バス 5〜6時間（トリーア、ヴァッサービリヒ経由、バスで市街へ。湖までは別途移動）。
-- **おすすめの季節・子連れ**　晩春〜初秋。湖畔で半日過ごせる時期。湖と森のハイキングを同日に詰めず、乳幼児連れは湖岸を優先。遊び場には年齢の違う子が遊べる設備がある。
-- **現地予算と予約**　1日€15〜35。湖岸散歩は予約不要。ローマン・ヴィラは無料、2027年3月27日〜9月26日開館（月曜休館）。冬は湖岸散歩へ。
-- **現地の目印**　エヒタナハ湖（Rue Grégoire Schouppe, L-6479 Echternach）。[施設・観光局の公式案内](https://www.mullerthal.lu/place/echternach-lake) ／ [ヴィラの開館日](https://www.mnaha.lu/en/roman-villa-echternach) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%A8%E3%83%92%E3%82%BF%E3%83%8A%E3%83%8F%E6%B9%96%EF%BC%88Rue%20Gr%C3%A9goire%20Schouppe%2C%20L-6479%20Echternach%EF%BC%89%20%E3%83%AB%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF)
+- **おすすめの季節・子連れ**　晩春〜初秋なら湖畔で半日。乳幼児連れは森のハイキングと日を分け、遊び場のある湖岸を優先。
+- **現地予算と予約**　1日€15〜35。湖岸散歩は予約不要。修道院博物館は枝の主日から諸聖人の日まで季節開館（大人€3、21歳未満無料）。湖畔のローマン・ヴィラは無料、2027年3月27日〜9月26日開館（月曜休館）。冬は旧市街と湖岸を組み合わせる。
+- **現地の目印**　エヒタナハ湖（Rue Grégoire Schouppe, L-6479 Echternach）。[施設・観光局の公式案内](https://www.mullerthal.lu/place/echternach-lake) ／ [ヴィラの開館日](https://www.mnaha.lu/en/roman-villa-echternach) ／ [修道院博物館](https://abteimuseum.org/abbey-museum/) ／ [バシリカの日曜見学](https://www.visitluxembourg.com/guided-tour/guided-visit-of-echternach) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%A8%E3%83%92%E3%82%BF%E3%83%8A%E3%83%8F%E6%B9%96%EF%BC%88Rue%20Gr%C3%A9goire%20Schouppe%2C%20L-6479%20Echternach%EF%BC%89%20%E3%83%AB%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF)
 
 ### メッス（Metz）
 

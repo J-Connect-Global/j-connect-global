@@ -26,8 +26,8 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
           for lang, tokens in {
-              "ja":["大晦日16時閉館、元日休館","2027年1月11日から改修休館","3月12日からBRUSK"],
-              "en":["closes at 16:00 on New Year’s Eve","renovation on 11 January 2027","BRUSK from 12 March"],
+              "ja":["大晦日16時閉館、元日休館","2027年1月11日から改修休館","3月12日からBRUSK","書店は大晦日9〜17時"],
+              "en":["closes at 16:00 on New Year’s Eve","renovation on 11 January 2027","BRUSK from 12 March","The bookshop opens 09:00–17:00"],
           }.items():
               src = Path(f"germany/{lang}/living/duesseldorf-weekend-trips/index.html").read_text()
               for token in tokens:

@@ -293,9 +293,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **オランダ・片道**　車 1時間15分～1時間45分。鉄道・バス 2時間30分～3時間30分。Aachen経由など。
-- **おすすめの季節・子連れ**　冬は書店とカフェへ。Vrijthofの市場は2026年12月27日まで。28日からは橋と川沿いを散策。石畳はベビーカーでゆっくり。
+- **おすすめの季節・子連れ**　Vrijthofの冬市は12月27日まで。書店は大晦日9〜17時、元日は休み。閉店日は橋と川沿いへ。石畳はベビーカーでゆっくり。
 - **現地予算と予約**　大人1人1日€15～35。街歩き・買い物は予約不要。講演は書店の催事案内へ。
-- **現地の目印**　Boekhandel Dominicanen, Dominicanerkerkstraat 1, Maastricht。[施設・観光局の公式案内](https://www.boekhandeldominicanen.nl/contact/adres-en-routebeschrijving) ／ [Vrijthofの開催日（2026-12-26確認）](https://www.visitmaastricht.com/en/agenda/1586559747/christmas-market-2) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Boekhandel%20Dominicanen%2C%20Dominicanerkerkstraat%201%2C%20Maastricht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **現地の目印**　Boekhandel Dominicanen, Dominicanerkerkstraat 1, Maastricht。[施設・観光局の公式案内](https://www.boekhandeldominicanen.nl/winkels/boekhandel-dominicanen-718) ／ [Vrijthofの開催日（2026-12-26確認）](https://www.visitmaastricht.com/en/agenda/1586559747/christmas-market-2) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Boekhandel%20Dominicanen%2C%20Dominicanerkerkstraat%201%2C%20Maastricht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### ハッセルト（Hasselt）
 
@@ -711,9 +711,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 **日帰りで国境を越える土曜日**　フェンロー駅到着後、午前を博物館、昼を旧市街に充てます。子どもが元気なら午後に川岸へ。疲れたら市庁舎から駅へ戻れるので、帰りの列車まで屋外で待ち続けずに済みます。
 
-**モーゼルで過ごす1泊2日**　車なら土曜はエルツ城へ。開城日と駐車場からの歩行時間を調べてから、コッヘムに宿を取ります。日曜は川沿いを散歩し、坂を上れるならライヒスブルク城へ。鉄道ならコッヘムを両日の拠点にして、季節バスが合う日にだけエルツ城を加えます。
+**モーゼル1泊2日**　車なら土曜はエルツ城。開城日と駐車場からの徒歩時間を確認し、コッヘムに泊まる。日曜は川沿いを散歩し、坂を歩けるならライヒスブルク城へ。鉄道なら両日ともコッヘムを拠点に、季節バスが合えばエルツ城へ。
 
-**アルザスを味わう2泊3日**　初日はストラスブール駅から旧市街へ入り、プティット・フランスで夕食。中日は大聖堂と遊覧船を軸に、歩いた水路を船から眺めます。最終日はヴォーバン堰から駅へ。早い帰りの列車でも中日の見学を削らずに済みます。
+**アルザスを味わう2泊3日**　初日は駅から旧市街へ入り、プティット・フランスで夕食。中日は大聖堂と遊覧船。最終日はヴォーバン堰から駅へ。早い帰りの列車でも中日の見学は確保できる。
 
 [ストラスブールの詳細ルートと地図](/germany/ja/living/strasbourg-weekend-trip/)
 
@@ -743,6 +743,6 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 行き先が決まったら、帰りの接続と観光施設の最終入場を同じ画面に控えておきましょう。ドイツ語でガイドの集合場所や入口を聞くときは、[旅行で使う短いドイツ語](/germany/ja/learn-german/travel-german-phrases/#予約-集合場所-入場口を確認する)を使えます。
 
-施設・観光局の参照日は2026年11月29日。記載の入場料は対象年・通常見学の条件に従います。イベント日や翌シーズンの料金、休館、時刻表は、各地の公式案内で訪問日を指定して確認してください。
+施設・観光局の基準確認日は2026年11月29日。訪問日の料金・休館・時刻表は公式案内で確認。
 
 近隣国の週末旅行から少し足を延ばすなら、[ドイツから行くジョージア旅行ガイド](/germany/ja/living/georgia-travel-guide/)も参考にしてください。

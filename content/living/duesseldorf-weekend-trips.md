@@ -552,7 +552,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ルクセンブルク市（Luxembourg）
 
-初日は上の街を拠点に、ギヨーム2世広場からコルニッシュの遊歩道へ。翌日はボックの地下要塞を見学すると、前日に上から眺めた谷を今度は岩の窓越しに見渡せる。
+初日はコルニッシュから谷を一望。翌日はボックの地下要塞の岩窓から同じ谷を眺める。
 
 :::market-venue-gallery
 ![コルニッシュから見下ろすルクセンブルク市のグルント地区](/assets/images/living/t022-lux.webp "コルニッシュから見下ろすルクセンブルク市のグルント地区（2017年撮影）")
@@ -567,7 +567,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 - **ルクセンブルク・片道**　車 2時間30分〜3時間。鉄道・バス 4〜5時間（コブレンツ・トリーア方面経由）。
 - **おすすめの季節・子連れ**　春・秋。城壁から谷を眺める散歩に。地下には狭いらせん階段がある。ベビーカーで回る日は地上の展望散歩を選び、谷底へ歩いて下りる行程は別に組む。
-- **現地予算と予約**　大人1人1日€30〜55。地下要塞は観光局公式サイトで入場枠を購入できる。2026年の個人見学は大人€11、4〜12歳€5.50、4歳未満無料。
+- **現地予算と予約**　1日€30〜55。地下要塞は時間指定・最長45分。2026年12月26日〜2027年1月3日は9:45〜17:00、元日休館。2026年は大人€11、4〜12歳€5.50、4歳未満無料。
 - **現地の目印**　ボックの地下要塞入口（Montée de Clausen, Luxembourg）。[施設・観光局の公式案内](https://www.luxembourg-city.com/en/tours-activities/underground/bock-casemates) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%83%9C%E3%83%83%E3%82%AF%E3%81%AE%E5%9C%B0%E4%B8%8B%E8%A6%81%E5%A1%9E%E5%85%A5%E5%8F%A3%EF%BC%88Mont%C3%A9e%20de%20Clausen%2C%20Luxembourg%EF%BC%89%20%E3%83%AB%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF)
 
 ### ヴィアンデン（Vianden）
@@ -588,7 +588,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### エヒタナハと湖（Echternach）
 
-初日は市街の広場と修道院界隈を散策。翌日は湖に移り、ガロ・ローマ時代のヴィラ跡から湖畔の遊歩道へ。対岸の冒険遊び場を折り返し候補にすれば、歩く距離を当日調整できる。
+初日は広場と修道院へ。翌日は湖畔を歩き、子どもの体力に合わせて対岸の遊び場で折り返す。
 
 :::market-venue-gallery
 ![エヒタナハ湖と水面に映る周囲の景色](/assets/images/living/t022-echter.webp "エヒタナハ湖と水面に映る周囲の景色（2011年撮影）")
@@ -603,8 +603,8 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 - **ルクセンブルク・片道**　車 2〜2時間30分。鉄道・バス 5〜6時間（トリーア、ヴァッサービリヒ経由、バスで市街へ。湖までは別途移動）。
 - **おすすめの季節・子連れ**　晩春〜初秋。湖畔で半日過ごせる時期。湖と森のハイキングを同日に詰めず、乳幼児連れは湖岸を優先。遊び場には年齢の違う子が遊べる設備がある。
-- **現地予算と予約**　大人1人1日€15〜35。湖岸散歩の予約は不要。公式案内ではローマン・ヴィラの博物館は入場無料。開館日は出発前に確認。
-- **現地の目印**　エヒタナハ湖（Rue Grégoire Schouppe, L-6479 Echternach）。[施設・観光局の公式案内](https://www.mullerthal.lu/place/echternach-lake) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%A8%E3%83%92%E3%82%BF%E3%83%8A%E3%83%8F%E6%B9%96%EF%BC%88Rue%20Gr%C3%A9goire%20Schouppe%2C%20L-6479%20Echternach%EF%BC%89%20%E3%83%AB%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF)
+- **現地予算と予約**　1日€15〜35。湖岸散歩は予約不要。ローマン・ヴィラは無料、2027年3月27日〜9月26日開館（月曜休館）。冬は湖岸散歩へ。
+- **現地の目印**　エヒタナハ湖（Rue Grégoire Schouppe, L-6479 Echternach）。[施設・観光局の公式案内](https://www.mullerthal.lu/place/echternach-lake) ／ [ヴィラの開館日](https://www.mnaha.lu/en/roman-villa-echternach) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%A8%E3%83%92%E3%82%BF%E3%83%8A%E3%83%8F%E6%B9%96%EF%BC%88Rue%20Gr%C3%A9goire%20Schouppe%2C%20L-6479%20Echternach%EF%BC%89%20%E3%83%AB%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF)
 
 ### メッス（Metz）
 

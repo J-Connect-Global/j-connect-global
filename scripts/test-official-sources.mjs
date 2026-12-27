@@ -10,6 +10,9 @@ import { formatReport, runCheck } from './check-official-sources.mjs';
 
 const compare = (a, b) => inspectSource(inspectSource(null, a, 'before').state, b, 'after').review;
 for (const [label, a, b, field] of [
+  ['German booking status', 'Termine frei', 'Termine ausgebucht', 'exception'],
+  ['English capacity', 'Available', 'Fully booked', 'exception'],
+  ['Japanese capacity', '予約可能', '満席', 'exception'],
   ['German deadline', 'Anmeldeschluss 15.01.2027', 'Anmeldeschluss 05.01.2027', 'date'],
   ['ISO deadline', 'Deadline 2026-12-31', 'Deadline 2026-12-30', 'date'],
   ['German closing time', 'Geöffnet bis 21:00', 'Geöffnet bis 18:00', 'time'],

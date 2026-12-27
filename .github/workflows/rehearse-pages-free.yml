@@ -62,9 +62,9 @@ jobs:
           const project=process.env.PROJECT;
           assert(/^jconnect-preview-[a-z0-9-]+$/.test(project),'Invalid preview project');
           // Last verified advertising preview. Do not follow redirects, sign in, or log tokens.
-          for(const prefix of ['preview-1098','973cf07d']) {
+          for(const prefix of ['preview-1107','cf349a5a']) {
             const alias='https://'+prefix+'.'+project+'.pages.dev';
-            for (const path of ['/germany/ja/living/?category=家族・子育て','/germany/en/living/?category=家族・子育て','/germany/ja/advertising/','/germany/en/advertising/','/assets/data/advertising.json']) {
+            for (const path of ['/germany/ja/living/?category=家族・子育て','/germany/en/living/?category=家族・子育て','/germany/ja/living/nrw-family-day-trips/','/germany/en/living/nrw-family-day-trips/','/germany/ja/advertising/','/germany/en/advertising/','/assets/data/advertising.json']) {
               const response=await fetch(alias+path,{redirect:'manual',signal:AbortSignal.timeout(15000)});
               await response.body?.cancel();
               const location=new URL(response.headers.get('location')||'/',alias);

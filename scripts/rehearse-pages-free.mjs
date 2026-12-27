@@ -132,6 +132,36 @@ for (const path of after) {
     assert.equal(hash(await readFile(join(site,path))),hash(await readFile(join('_site',path))),path);
   }
 }
+// Measure extracted files, not a zip/tar upload. This build uses existing clips only.
+const footprint={audio:0,images:0,videos:0,other:0};
+for (const path of before) {
+  const size=(await stat(join('_site',path))).size;
+  if (path.endsWith('.mp3')) footprint.audio+=size;
+  else if (/\.(png|jpe?g|gif|webp|avif|svg|ico)$/i.test(path)) footprint.images+=size;
+  else if (path.endsWith('.mp4')) footprint.videos+=size;
+  else footprint.other+=size;
+}
+const currentBytes=Object.values(footprint).reduce((a,b)=>a+b,0);
+const audioPlan=execFileSync('python3',['scripts/german-audio.py','plan','--store','.cached-audio'],{encoding:'utf8'});
+const plan=JSON.parse(audioPlan.trim().split('\n').at(-1));
+assert(Number.isSafeInteger(plan.missing) && plan.missing>=0);
+assert.equal(plan.clips-plan.missing,ids.length,'Changed audio inventory');
+const packedAudioBytes=Object.values(index).reduce((sum,entry)=>sum+entry[2],0);
+assert.equal(packedAudioBytes,footprint.audio);
+// Scenarios only: future voice lengths, metadata and editorial changes are unknown.
+const sourceLimit=1_000_000_000;
+const modeledNewBytes=Math.ceil(footprint.audio*plan.missing/ids.length);
+const projectedPacks=Math.ceil(packs*plan.clips/ids.length);
+const capacity={
+  currentBytes,footprint,headroomAgainstDecimalGB:sourceLimit-currentBytes,
+  missingClips:plan.missing,meanClipBytes:Math.round(footprint.audio/ids.length),
+  candidateBytes:total,candidateFiles:after.length,remainingFiles:20000-after.length,
+  sameMeanScenario:{additionalAudioBytes:modeledNewBytes,sourceBytesWithoutNewMetadata:currentBytes+modeledNewBytes,
+    packedFiles:after.length-packs+projectedPacks},
+  separateNewClipsScenario:{files:after.length+plan.missing}
+};
+console.log('Capacity scenarios (not forecasts)',JSON.stringify(capacity));
+if (currentBytes>=0.95*sourceLimit) console.log('Recheck GitHub Pages size before increasing stored media.');
 assert.equal(JSON.parse(await read('assets/data/advertising.json')).config.campaigns.length,0);
 console.log(JSON.stringify({before:before.length,after:after.length,clips:ids.length,packs,biggest,largestSharedPack,standalone,maxOverfetch,max,total,videos,html:after.filter(p=>p.endsWith('.html')).length,allClipSlicesIdentical:true}));
 execFileSync(process.execPath,['scripts/validate-production-seo.mjs','--site-dir',site],{stdio:'inherit'});
@@ -178,6 +208,28 @@ try {
   }
   assert(ranged>0 && full>0);
   console.log('Packed audio playback succeeded for HTTP 206 and 200.');
+  // Reload to remove the previous playback test's missing speech API. Simulate the
+  // browser's callbacks only; never synthesize audio or contact a speech service.
+  await page.reload();
+  const priorRequests=ranged+full;
+  const localSpeech=await page.evaluate(async()=>{
+    const sample='Fehlender Testclip 954';
+    const calls=[];
+    Object.defineProperty(window,'SpeechSynthesisUtterance',{value:class {constructor(text){this.text=text;}}});
+    Object.defineProperty(window,'speechSynthesis',{value:{
+      speak(u){calls.push([u.text,u.lang]);queueMicrotask(()=>u.onend());},cancel(){}
+    }});
+    const player=window.JCGermanAudio;
+    if(player.hasClip(sample))throw Error('Use an unrecorded sample');
+    const ok=await new Promise(resolve=>{
+      const timer=setTimeout(()=>resolve(false),3000);
+      player.play(sample,{ended(){clearTimeout(timer);resolve(true);},failed(){clearTimeout(timer);resolve(false);}});
+    });
+    return {ok,calls};
+  });
+  assert.deepEqual(localSpeech,{ok:true,calls:[['Fehlender Testclip 954','de-DE']]});
+  assert.equal(ranged+full,priorRequests);
+  console.log('Unrecorded text reached German speech fallback stub without an audio pack request.');
   for(const width of [1440,768,360]) {
     await page.setViewportSize({width,height:900});
     for(const lang of ['ja','en']) {

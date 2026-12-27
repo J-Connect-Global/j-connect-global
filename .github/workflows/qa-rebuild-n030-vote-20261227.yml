@@ -21,6 +21,19 @@ jobs:
           node-version: '24'
       - run: npm ci --ignore-scripts
       - run: npm run build
+      - name: Verify the bilingual policy-news classification
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          for lang in ['ja','en']:
+              html = Path(f'germany/{lang}/events/index.html').read_text()
+              url = f'/germany/{lang}/events/news/germany-rent-law-reform-furnished-2026/'
+              cards = [c for c in re.findall(r'<article\b[^>]*data-news-card[^>]*>[\s\S]*?</article>', html) if f'href="{url}"' in c]
+              assert len(cards) == 1, (lang, len(cards))
+              assert 'data-news-topic="admin"' in cards[0], (lang, cards[0][:300])
+              print(lang, 'N030 policy-news filter: admin')
+          PY
       - name: Record regenerated public files
         run: |
           python3 - <<'PY'

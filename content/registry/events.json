@@ -876,7 +876,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "ベートーヴェン音楽祭",
@@ -912,6 +912,10 @@
       {
         "title": "Beethovenfest バリアフリー情報",
         "url": "https://www.beethovenfest.de/en/barrierefreiheit"
+      },
+      {
+        "title": "Beethoven Frühling 2027 公式プログラム",
+        "url": "https://www.beethovenfest.de/de/beethoven-fruehling"
       }
     ],
     "disclaimer_type": "event",
@@ -1851,7 +1855,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "ケルンマラソン",
@@ -1883,6 +1887,14 @@
       {
         "title": "Generali Köln Marathon：申込案内",
         "url": "https://generali-koeln-marathon.de/en/registration/"
+      },
+      {
+        "title": "ケルンマラソン2027 ハーフの完売発表",
+        "url": "https://generali-koeln-marathon.de/halbmarathon-ausgebucht-in-nur-vier-tagen/"
+      },
+      {
+        "title": "ケルンマラソン2027 公式枠交換",
+        "url": "https://generali-koeln-marathon.de/startplatzboerse/"
       }
     ],
     "disclaimer_type": "event",

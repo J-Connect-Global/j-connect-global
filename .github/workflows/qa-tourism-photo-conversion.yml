@@ -19,13 +19,18 @@ jobs:
           sparse-checkout: |
             .qa-tourism-photo
           persist-credentials: false
+      - name: Install free Pillow in an isolated temporary environment
+        shell: bash
+        run: |
+          python3 -m venv /tmp/jconnect-photo-venv
+          /tmp/jconnect-photo-venv/bin/python -m pip install --no-input --disable-pip-version-check Pillow==11.3.0
       - name: Convert the visually reviewed JPEG without cropping or upscaling
         env:
           PHOTO: ${{ matrix.photo }}
         shell: bash
         run: |
           set -euo pipefail
-          python3 - <<'PY'
+          /tmp/jconnect-photo-venv/bin/python - <<'PY'
           import base64, hashlib, json, os, pathlib, subprocess
           name=os.environ['PHOTO']
           src=pathlib.Path('.qa-tourism-photo')/(name+'.jpg')

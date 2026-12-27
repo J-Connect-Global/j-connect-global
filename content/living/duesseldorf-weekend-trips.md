@@ -546,9 +546,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ベルギー・片道**　車 2時間45分〜3時間45分。鉄道・バス 3〜4時間30分。Bruxelles-MidiからICでGent-Sint-Pietersへ。旧市街はさらに公共交通で移動。
-- **おすすめの季節・子連れ**　城は12月24・25・31日と1月1日休館。閉館日や階段を避けたい日は、グラスレイとコーレンレイを歩く。車で中心部へ入る前に低排出ゾーンを確認。
-- **現地予算と予約**　1日€30〜60。城は大人€15、13〜18歳€3、12歳以下無料。10〜18時、窓口最終券16:40。公式で時間枠を予約。
-- **現地の目印**　Gravensteen, Sint-Veerleplein 11, 9000 Gent。[施設・観光局の公式案内](https://historischehuizen.stad.gent/nl/info-tickets) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Gravensteen%2C%20Sint-Veerleplein%2011%2C%209000%20Gent%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
+- **おすすめの季節・子連れ**　城は12月24・25・31日と元日休館。元日は川沿いを歩き、正午から冬市へ。大晦日の冬市は12〜17時。車は市内の低排出ゾーンを確認。
+- **現地予算と予約**　1日€30〜60。城は大人€15、13〜18歳€3、12歳以下無料。通常10〜18時（窓口最終券16:40）。2027年1月3日までの冬季特別期間は金・土曜と学校の冬休みに20時まで。訪問日の時間枠を予約。
+- **現地の目印**　Gravensteen, Sint-Veerleplein 11, 9000 Gent。[城の冬季特別日程](https://historischehuizen.stad.gent/nl/gravensteen/bezoek/winterwonderkasteel-2026) ／ [ゲントの冬市](https://gentsewinterfeesten.be/faq) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Gravensteen%2C%20Sint-Veerleplein%2011%2C%209000%20Gent%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ### ルクセンブルク市（Luxembourg）
 

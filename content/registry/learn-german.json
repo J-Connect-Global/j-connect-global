@@ -1066,8 +1066,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "updated_at": "2026-12-27",
+    "last_verified": "2026-12-27",
     "tags": ["ZDF", "リスニング", "B1"],
     "home_visible": false,
     "home_order": 230,
@@ -1086,11 +1086,11 @@
     "resource_price_type": ["free"],
     "official_sources": [
       {
-        "title": "ZDF：動画の字幕・音声設定と検索フィルター（2026年12月15日確認）",
+        "title": "ZDF：動画の字幕・音声設定と検索フィルター（2026年12月27日確認）",
         "url": "https://www.zdf.de/fragen-und-antworten-zdf-streaming-100"
       },
       {
-        "title": "ZDF：logo! ニュース（2026年12月15日確認）",
+        "title": "ZDF：logo! ニュース（2026年12月27日確認）",
         "url": "https://www.zdf.de/magazine/logo-154"
       }
     ],
@@ -1100,7 +1100,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
+      "last_reviewed_at": "2026-12-27",
       "next_review_due": "2027-03-15"
     },
     "image_caption": "AI生成の編集イメージ。自宅のソファでタブレットからドイツ語のニュースを聴く学習者。",

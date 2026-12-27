@@ -62,7 +62,7 @@ jobs:
           const project=process.env.PROJECT;
           assert(/^jconnect-preview-[a-z0-9-]+$/.test(project),'Invalid preview project');
           // Last verified advertising preview. Do not follow redirects, sign in, or log tokens.
-          for(const prefix of ['preview-1107','cf349a5a']) {
+          for(const prefix of ['preview-1136','b48908b3']) {
             const alias='https://'+prefix+'.'+project+'.pages.dev';
             for (const path of ['/germany/ja/living/?category=家族・子育て','/germany/en/living/?category=家族・子育て','/germany/ja/living/nrw-family-day-trips/','/germany/en/living/nrw-family-day-trips/','/germany/ja/advertising/','/germany/en/advertising/','/assets/data/advertising.json']) {
               const response=await fetch(alias+path,{redirect:'manual',signal:AbortSignal.timeout(15000)});
@@ -147,7 +147,30 @@ jobs:
                 assert.equal(await page.locator('.ad-plan').count(),3);
                 assert.equal(await page.locator('.ad-inquiry').getAttribute('href'),base+'contact/');
                 assert.match(await page.locator('meta[name=robots]').first().getAttribute('content'),/noindex/i);
-                assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+                // DOMContentLoaded can precede the responsive header CSS. Record early width,
+                // then require all local styles, fonts and two rendered frames before measuring.
+                const early=await page.evaluate(()=>document.documentElement.scrollWidth);
+                await page.waitForLoadState('load',{timeout:20000});
+                const layout=await page.evaluate(async()=>{
+                  await document.fonts.ready;
+                  await new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done())));
+                  const css=[...document.querySelectorAll('link[rel="stylesheet"]')];
+                  const missing=css.filter(link=>!link.sheet).map(link=>new URL(link.href).pathname);
+                  const scroll=document.documentElement.scrollWidth;
+                  const offenders=scroll>innerWidth+1 ? [...document.body.querySelectorAll('*')]
+                    .filter(el=>el.getBoundingClientRect().right>innerWidth+1)
+                    .slice(0,8).map(el=>[el.localName,el.classList[0],Math.round(el.getBoundingClientRect().right)]) : [];
+                  return {scroll,viewport:innerWidth,missing,offenders,guide:css.some(l=>l.href.endsWith('/advertising.css')&&l.sheet)};
+                });
+                console.log('Guide layout',lang,width,early,JSON.stringify(layout));
+                assert.equal(layout.viewport,width);
+                assert.deepEqual(layout.missing,[]);
+                assert.equal(layout.guide,true);
+                assert(layout.scroll<=width+1,'Guide overflow '+lang+' '+width+'px');
+                for(const card of await page.locator('.ad-plan, .ad-inquiry').all()){
+                  const box=await card.boundingBox();
+                  assert(box && box.x>=-1 && box.x+box.width<=width+1 && box.height>0,'Offscreen plan or inquiry '+lang+' '+width+'px');
+                }
                 console.log('Production recruitment and guide passed',lang,width);
               }
               assert(verifiedModules>=4 && (await Promise.all(moduleChecks)).every(Boolean),'Unexpected ad JS in browser');

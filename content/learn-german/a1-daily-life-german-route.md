@@ -7,11 +7,11 @@ summary: "A1から、買い物、電話予約、病院、役所などドイツ�
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-06-28"
+last_verified: "2026-12-27"
 tags: ["A1","生活ドイツ語","初心者","新生活"]
 canonical_url: "/germany/ja/learn-german/a1-daily-life-german-route/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-12-15"
+updated_at: "2026-12-27"
 ---
 
 # A1から生活で困らないレベルを目指すドイツ語ルート
@@ -354,6 +354,15 @@ A1では、長時間よりも毎日の反復が重要です。
 ### 5分：実際に使う準備
 
 スマホに保存する、紙に書く、音声で録音するなど、実際の場面ですぐ見られる形にします。
+
+## 4週間後の自己チェック
+
+練習相手に、架空の予約先として「Dienstag um 14 Uhr」を提案してもらい、自分はその時間に行けない設定で、別の日時を質問します。
+
+- Dienstag kann ich leider nicht. Haben Sie am Mittwoch einen Termin frei?（火曜は都合が悪いです。水曜に空きはありますか？）
+- Habe ich das richtig verstanden: Mittwoch um neun Uhr?（水曜9時という理解で合っていますか？）
+
+聞き返したあとに曜日・時刻・場所をメモできれば、次の場面に進みます。聞き取れなければ、同じ場面を別の曜日でやり直しましょう。Goethe-InstitutのA1公式練習教材（出典欄）では、聞く・読む・書く・話すの4技能を別々に確認できます。この自己チェックは試験の採点や合格判定ではありません。
 
 ## A1で覚えたい文法の最小セット
 

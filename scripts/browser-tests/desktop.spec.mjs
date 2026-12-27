@@ -1505,3 +1505,30 @@ test('featured home cards keep their photo credit below the image', async ({ pag
     await assertNoHorizontalOverflow(page);
   }
 });
+
+for (const language of ["ja", "en"]) {
+  test("Community keeps keyboard focus when live cards replace the snapshot after Escape (" + language + ")", async ({page}) => {
+    await stubDriveImages(page);
+    let release;
+    const pending = new Promise(resolve => { release = resolve; });
+    await page.route(url => url.hostname === "script.google.com" && url.searchParams.get("action") === "getPosts", async route => {
+      await pending;
+      await route.fulfill({ json: { ok: true, items: communityFixture.items }, headers: { "Access-Control-Allow-Origin": "*" } });
+    });
+    try {
+      await openDataRoute(page, "/germany/" + language + "/community/", "/assets/data/community/posts.json");
+      const opener = page.locator('#cards [data-post-id="' + fixtureCommunityPostId + '"] .card-link');
+      await expect(opener).toHaveAttribute("aria-haspopup", "dialog");
+      await opener.press("Enter");
+      await expect(page.locator("#detailModal")).toBeVisible();
+      await page.keyboard.press("Escape");
+      await expect(opener).toBeFocused();
+      await opener.evaluate(link => link.setAttribute("data-before-refresh", "true"));
+      release();
+      await expect(page.locator("#cards [data-before-refresh]")).toHaveCount(0);
+      await expect(opener).toBeFocused();
+    } finally {
+      release();
+    }
+  });
+}

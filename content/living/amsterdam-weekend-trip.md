@@ -81,9 +81,10 @@ image_credit: "Fons Heijnsbroek / Wikimedia Commons / CC0 1.0"
 
 同じように見える外壁にも、階段形、鐘形、首形など時代ごとの輪郭があります。豪華な正面の裏に倉庫や中庭が隠れ、商売と家庭が近接していたことも特徴です。運河クルーズに乗る場合は建物全体を、水辺を歩く場合は玄関、窓、橋との距離を観察すると、同じ地区を二つの縮尺で楽しめます。
 
+:::photo-gallery
 ![運河に沿って並ぶアムステルダムの住宅と水面](/assets/images/living/amsterdam-canal-houses-editorial-photo.webp "運河沿いに並ぶアムステルダムの住宅（撮影：J-Connect編集部）")
-
 ![アムステルダムの運河と教会、細長い建物](/assets/images/living/canal-church-houses-editorial-photo.webp "アムステルダムの運河と教会、細長い建物（撮影：J-Connect編集部）")
+:::
 
 ## 美術館で「黄金時代」を問い直す
 

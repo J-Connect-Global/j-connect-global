@@ -1,0 +1,89 @@
+name: Rebuild Sunday shopping and five metadata improvements
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-rebuild-sunday-shopping-and-metadata-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/rebuild-sunday-shopping-and-metadata-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Record regenerated public files
+        run: |
+          python3 - <<'PY'
+          import base64
+          import difflib
+          import json
+          import subprocess
+          from pathlib import Path
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          import re
+          allowed = {"sitemap.xml", "content/registry/living.json", "content/registry/events.json", "content/registry/learn-german.json", "assets/data/search-index-en.json", "assets/data/search-index.json"}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
+          from html import unescape
+          expected = json.loads("{\"germany/ja/events/columns/germany-sunday-rest-shops-closed/index.html\":{\"title\":\"ドイツの日曜日｜開いている店・スーパーの閉店と例外 | J-Connect Germany\",\"description\":\"ドイツの日曜・祝日の買い物事情をNRWの例で解説。駅の売店、パン屋、当番薬局、日曜営業日の確認方法と、店が閉まる理由を整理します。\"},\"germany/en/events/columns/germany-sunday-rest-shops-closed/index.html\":{\"title\":\"Sunday shopping in Germany: what is open and closed? | J-Connect Germany\",\"description\":\"Find out what can open on Sundays in Germany: station shops, bakeries, emergency pharmacies and special Sunday openings, using NRW as an example.\"},\"germany/ja/living/nrw-public-holidays-2027/index.html\":{\"title\":\"NRWの祝日2027年｜法定祝日11日・連休・ブリッジデー | J-Connect Germany\",\"description\":\"NRWの2027年の法定祝日11日を曜日つきで一覧化。有休で連休を作る日、週末に重なる祝日、学校休暇・Kitaとの違いを解説します。\"},\"germany/en/living/nrw-public-holidays-2027/index.html\":{\"title\":\"NRW public holidays 2027: dates and bridge days | J-Connect Germany\",\"description\":\"All 11 public holidays in North Rhine-Westphalia in 2027, with weekdays, bridge days and tips for coordinating school and childcare calendars.\"},\"germany/ja/living/germany-pfand-return-guide/index.html\":{\"title\":\"ドイツのPfand｜ボトル返却・返金券・返せる店 | J-Connect Germany\",\"description\":\"ドイツでボトルを返す店の選び方、25セントの使い捨て容器とリユース瓶の違い、返却機の操作、返金券の使い方を実写真で紹介します。\"},\"germany/en/living/germany-pfand-return-guide/index.html\":{\"title\":\"Pfand in Germany: where to return bottles and get refunds | J-Connect Germany\",\"description\":\"Understand Germany’s Pfand deposit: return single-use and refillable bottles, find the right supermarket, use a reverse vending machine and redeem the receipt.\"},\"germany/ja/living/bundid-eat-registration-germany/index.html\":{\"title\":\"ドイツのBundID登録｜電子滞在許可証・6桁PIN・NFC | J-Connect Germany\",\"description\":\"非EU居住者が電子滞在許可証（eAT）でBundIDを登録する方法。6桁PIN、NFC、本人確認レベル、PINを忘れた場合の確認先を解説します。\"},\"germany/en/living/bundid-eat-registration-germany/index.html\":{\"title\":\"BundID registration in Germany with eAT and PIN | J-Connect Germany\",\"description\":\"Register for BundID with an electronic residence permit (eAT): six-digit PIN, NFC, verification levels and what to do if your PIN is locked or forgotten.\"},\"germany/ja/events/columns/deutsche-bahn-delays-why/index.html\":{\"title\":\"ドイツ鉄道の遅延｜理由・定時率・補償請求 | J-Connect Germany\",\"description\":\"ドイツ鉄道の2025年定時率60.1%の意味、遅れの原因、60分・120分遅延時の補償、乗り継ぎや申請の注意点を整理します。\"},\"germany/en/events/columns/deutsche-bahn-delays-why/index.html\":{\"title\":\"Deutsche Bahn delays: causes, compensation and passenger rights | J-Connect Germany\",\"description\":\"Why Deutsche Bahn trains run late, what 60.1% long-distance punctuality meant in 2025 and how to check compensation for 60- and 120-minute arrival delays.\"}}")
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          assert set(expected) <= set(changed), changed
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == want['title'], path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want['description'], path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>']:
+                  assert re.findall(pattern, page) == re.findall(pattern, old), path
+              print('SEO_METADATA_OK', path, len(want['title']), len(want['description']))
+          for path in ('germany/ja/events/columns/germany-sunday-rest-shops-closed/index.html','germany/en/events/columns/germany-sunday-rest-shops-closed/index.html'):
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert all(url in page for url in ('https://www.dm.de/store/D10G/D%C3%BCsseldorf','https://www.aponet.de/notdienstsuche')), path
+              assert re.findall(r'<table\b[^>]*>.*?</table>', old, re.S) == re.findall(r'<table\b[^>]*>.*?</table>', page, re.S), path
+              if '/en/' in path:
+                  assert all(phrase in page for phrase in ('Federal Chamber of Pharmacists','emergency pharmacy finder','27 December 2026','official store page')), path
+              else:
+                  assert all(phrase in page for phrase in ('連邦薬剤師会','当番薬局検索','2026年12月27日確認','公式店舗案内')), path
+              print('SUNDAY_LOOKUP_OK', path)
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate

@@ -169,7 +169,7 @@
     },
     "title": "ドイツのPfand返却方法｜ボトルを返せる店と返金券を使える店",
     "category": "暮らし・買い物",
-    "summary": "別の店で買ったボトルは返せる？ レジで買い物は必要？ 25セントの使い捨て容器と再利用瓶の見分け方、機械が受け付けないときの伝え方、返金券の使い方を実写真で紹介します。",
+    "summary": "ドイツでボトルを返す店の選び方、25セントの使い捨て容器とリユース瓶の違い、返却機の操作、返金券の使い方を実写真で紹介します。",
     "published_at": "2026-09-28",
     "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-pfand-return-guide/",
@@ -202,7 +202,8 @@
     "image": "/assets/img/living/germany-pfand-return-guide.webp",
     "image_alt": "Pfandautomatと書かれた返却機の丸い投入口と発券ボタン",
     "image_credit": "Donald Trung / Wikimedia Commons / CC BY-SA 4.0",
-    "image_caption": "ニーダーザクセン州レーアのLidlで2018年4月に撮影。店舗によって機種が異なります。"
+    "image_caption": "ニーダーザクセン州レーアのLidlで2018年4月に撮影。店舗によって機種が異なります。",
+    "meta_title": "ドイツのPfand｜ボトル返却・返金券・返せる店"
   },
   {
     "id": "L041",
@@ -5050,7 +5051,7 @@
     },
     "title": "NRWの祝日2027年一覧｜連休・ブリッジデー・学校休暇との違い",
     "category": "暮らし・買い物",
-    "summary": "NRWの2027年の法定祝日11日を曜日つきで一覧化。休暇を1日取ると連休になる日、週末に重なる祝日の注意点、学校休暇やKitaの休園日との違いを整理します。",
+    "summary": "NRWの2027年の法定祝日11日を曜日つきで一覧化。有休で連休を作る日、週末に重なる祝日、学校休暇・Kitaとの違いを解説します。",
     "published_at": "2026-10-27",
     "last_verified": "2026-11-29",
     "next_review": "2027-01-27",
@@ -5096,7 +5097,8 @@
         "url": "https://www.kmk.org/service/ferienregelung/ferienkalender.html"
       }
     ],
-    "image": "/assets/img/living/nrw-public-holidays-2027-photo-20261202.webp"
+    "image": "/assets/img/living/nrw-public-holidays-2027-photo-20261202.webp",
+    "meta_title": "NRWの祝日2027年｜法定祝日11日・連休・ブリッジデー"
   },
   {
     "id": "L055",
@@ -9134,7 +9136,7 @@
     "title": "ドイツのBundIDとは？日本人が電子滞在許可証（eAT）で登録する方法・PINと本人確認レベル",
     "slug": "bundid-eat-registration-germany",
     "category": "役所・滞在",
-    "summary": "ドイツの行政オンライン申請に使うBundIDを解説。日本人など非EU居住者が電子滞在許可証（eAT）で登録する条件、6桁PIN、NFC、本人確認レベル、Fiktionsbescheinigungやゲストログインの制限を整理します。",
+    "summary": "非EU居住者が電子滞在許可証（eAT）でBundIDを登録する方法。6桁PIN、NFC、本人確認レベル、PINを忘れた場合の確認先を解説します。",
     "url": "/germany/ja/living/bundid-eat-registration-germany/",
     "markdown_path": "/content/living/bundid-eat-registration-germany.md",
     "published": true,
@@ -9204,7 +9206,8 @@
     "image_alt": "スマートフォンと身分証明書を使ってオンライン本人確認を準備する様子",
     "image_url": "/assets/img/living/bundid-eat-registration-germany.webp",
     "image_caption": "AI生成の編集イメージ。実際の身分証や行政ポータル画面を撮影したものではありません。",
-    "image_credit": "J-Connect編集部（AI生成画像）"
+    "image_credit": "J-Connect編集部（AI生成画像）",
+    "meta_title": "ドイツのBundID登録｜電子滞在許可証・6桁PIN・NFC"
   },
   {
     "id": "L126",

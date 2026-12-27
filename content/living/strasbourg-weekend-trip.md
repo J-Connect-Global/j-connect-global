@@ -50,6 +50,8 @@ image_credit: "Elizaveta Butryn / Wikimedia Commons / CC BY-SA 4.0"
 
 ![Gare de StrasbourgからBarrage Vauban、Petite France、Grande Île、Cathédrale、Ill川沿いを巡る観光案内図](/assets/images/living/strasbourg-weekend-trip-guide-map-v2.webp "ストラスブール旧市街・川沿いルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
+地図番号（地点の目安）：① ストラスブール中央駅 ／ ② ヴォーバン堰 ／ ③ プティット・フランス周辺 ／ ④ クレベール広場 ／ ⑤ 大聖堂周辺 ／ ⑥ イル川沿い周辺 ／ ⑦ レピュブリック広場 ／ ⑧ 欧州議会周辺（時間に余裕がある場合）。番号は選択肢を示すもので、順番通りに全て回る行程や正確な入口ではありません。
+
 中央駅の東側にイル川で囲まれた旧市街があり、西端にプティット・フランス、中央に大聖堂があります。さらに北東へ進むと、ドイツ統治期に整備された新市街と欧州機関の地区です。初日は中世から近世の川と職人、二日目は国境と欧州の歴史に分けます。
 
 | 日程 | 基本ルート | 先に確認すること |

@@ -46,6 +46,8 @@ image_credit: "Fons Heijnsbroek / Wikimedia Commons / CC0 1.0"
 
 ![Amsterdam Centraalから運河地区、Museumplein、Vondelparkを巡る観光案内図](/assets/images/living/amsterdam-weekend-trip-guide-map-v2.webp "アムステルダム1泊2日ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
+地図番号（地点の目安）：① アムステルダム中央駅 ／ ② ダム広場 ／ ③ 運河帯の目安地点 ／ ④ ヨルダーン地区周辺 ／ ⑤ 国立美術館（一館を選ぶ） ／ ⑥ ゴッホ美術館（一館を選ぶ） ／ ⑦ フォンデル公園周辺。番号は選択肢を示すもので、順番通りに全て回る行程や正確な入口ではありません。
+
 中央駅の南側に旧市街が広がり、その外側を十七世紀の主要運河が弧のように囲みます。さらに南西へ進むと国立美術館やゴッホ美術館が集まる美術館広場、その先にフォンデル公園があります。すべてを一続きに歩くより、初日は運河と旧市街、二日目は美術館と住宅街に分けると、街の異なる表情が見えます。
 
 ![運河の近くに建つアムステルダム中央駅の外観](/assets/images/living/centraal-station-facade-editorial-photo.webp "運河の近くに建つアムステルダム中央駅の外観（撮影：J-Connect編集部）")

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Warsaw · J-Connect</name>
+    <description><![CDATA[<p>準備段階の本文番号と対応する候補地点です。These pins correspond to the numbered paragraph proposed in this draft; representative locations, not exact entrance locations or turn-by-turn directions. Actual My Maps import and publication verification pending.</p><p>Existing route-data coordinates recorded 2026-07-22; © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Other points checked 2026-12-27 against the linked coordinate sources. See the article for the actual itinerary; the museum alternatives need not all be visited.</p>]]></description>
+    <Placemark>
+      <name>① Warszawa Centralna</name>
+      <description><![CDATA[<p>① ワルシャワ中央駅 / Warszawa Centralna</p><p><a href="https://j-connect-global.com/germany/ja/living/warsaw-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/warsaw-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English guide</a></p><p><a href="https://www.openstreetmap.org/node/9814916146">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>21.00316,52.2288207,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Palace of Culture and Science</name>
+      <description><![CDATA[<p>② 文化科学宮殿 / Palace of Culture and Science</p><p><a href="https://j-connect-global.com/germany/ja/living/warsaw-weekend-trip/#%E7%A4%BE%E4%BC%9A%E4%B8%BB%E7%BE%A9%E6%9C%9F%E3%81%AE%E5%BB%BA%E7%AF%89%E3%82%82%E9%83%BD%E5%B8%82%E3%81%AE%E6%AD%B4%E5%8F%B2">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/warsaw-weekend-trip/#%E7%A4%BE%E4%BC%9A%E4%B8%BB%E7%BE%A9%E6%9C%9F%E3%81%AE%E5%BB%BA%E7%AF%89%E3%82%82%E9%83%BD%E5%B8%82%E3%81%AE%E6%AD%B4%E5%8F%B2">English guide</a></p><p><a href="https://mapcarta.com/29167496">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>21.00629,52.2319,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Old Town Market Square</name>
+      <description><![CDATA[<p>③ 旧市街市場広場 / Old Town Market Square</p><p><a href="https://j-connect-global.com/germany/ja/living/warsaw-weekend-trip/#%E6%97%A7%E5%B8%82%E8%A1%97%E3%81%AF-%E5%8F%A4%E3%81%95-%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E5%86%8D%E5%BB%BA%E3%81%AE%E6%84%8F%E6%80%9D%E3%82%92%E8%A6%8B%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/warsaw-weekend-trip/#%E6%97%A7%E5%B8%82%E8%A1%97%E3%81%AF-%E5%8F%A4%E3%81%95-%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E5%86%8D%E5%BB%BA%E3%81%AE%E6%84%8F%E6%80%9D%E3%82%92%E8%A6%8B%E3%82%8B">English guide</a></p><p><a href="https://mapcarta.com/26953064">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>21.01219,52.2498,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Royal Castle</name>
+      <description><![CDATA[<p>④ 王城 / Royal Castle</p><p><a href="https://j-connect-global.com/germany/ja/living/warsaw-weekend-trip/#%E6%97%A7%E5%B8%82%E8%A1%97%E3%81%AF-%E5%8F%A4%E3%81%95-%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E5%86%8D%E5%BB%BA%E3%81%AE%E6%84%8F%E6%80%9D%E3%82%92%E8%A6%8B%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/warsaw-weekend-trip/#%E6%97%A7%E5%B8%82%E8%A1%97%E3%81%AF-%E5%8F%A4%E3%81%95-%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E5%86%8D%E5%BB%BA%E3%81%AE%E6%84%8F%E6%80%9D%E3%82%92%E8%A6%8B%E3%82%8B">English guide</a></p><p><a href="https://www.coe.int/tr/web/cultural-routes/-/royal-castle-in-warsaw">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>21.014181,52.2477757,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Royal Route (representative point)</name>
+      <description><![CDATA[<p>⑤ 王の道の目安地点 / Royal Route (representative point)</p><p><a href="https://j-connect-global.com/germany/ja/living/warsaw-weekend-trip/#%E7%8E%8B%E3%81%AE%E9%81%93%E3%81%AF%E5%9B%BD%E5%AE%B6%E3%81%AE%E7%89%A9%E8%AA%9E%E3%82%92%E3%81%A4%E3%81%AA%E3%81%90">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/warsaw-weekend-trip/#%E7%8E%8B%E3%81%AE%E9%81%93%E3%81%AF%E5%9B%BD%E5%AE%B6%E3%81%AE%E7%89%A9%E8%AA%9E%E3%82%92%E3%81%A4%E3%81%AA%E3%81%90">English guide</a></p><p><a href="https://www.openstreetmap.org/way/4966682">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>21.021785,52.2303418,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑥ POLIN (day-two alternative)</name>
+      <description><![CDATA[<p>⑥ ポーランド・ユダヤ人歴史博物館POLIN（2日目の選択肢） / POLIN (day-two alternative)</p><p><a href="https://j-connect-global.com/germany/ja/living/warsaw-weekend-trip/#%E3%83%A6%E3%83%80%E3%83%A4%E4%BA%BA%E7%A4%BE%E4%BC%9A%E3%81%AF%E7%A0%B4%E5%A3%8A%E4%BB%A5%E5%89%8D%E3%81%AE%E7%94%9F%E6%B4%BB%E3%81%8B%E3%82%89%E7%9F%A5%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/warsaw-weekend-trip/#%E3%83%A6%E3%83%80%E3%83%A4%E4%BA%BA%E7%A4%BE%E4%BC%9A%E3%81%AF%E7%A0%B4%E5%A3%8A%E4%BB%A5%E5%89%8D%E3%81%AE%E7%94%9F%E6%B4%BB%E3%81%8B%E3%82%89%E7%9F%A5%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/way/186141946">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>20.9931609,52.2493716,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑦ Warsaw Rising Museum (day-two alternative)</name>
+      <description><![CDATA[<p>⑦ ワルシャワ蜂起博物館（2日目の選択肢） / Warsaw Rising Museum (day-two alternative)</p><p><a href="https://j-connect-global.com/germany/ja/living/warsaw-weekend-trip/#%E4%BA%8C%E3%81%A4%E3%81%AE%E8%9C%82%E8%B5%B7%E3%82%92%E6%B7%B7%E5%90%8C%E3%81%97%E3%81%AA%E3%81%84">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/warsaw-weekend-trip/#%E4%BA%8C%E3%81%A4%E3%81%AE%E8%9C%82%E8%B5%B7%E3%82%92%E6%B7%B7%E5%90%8C%E3%81%97%E3%81%AA%E3%81%84">English guide</a></p><p><a href="https://mapcarta.com/36022062">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>20.98149,52.23221,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑧ Vistula / Powiśle area</name>
+      <description><![CDATA[<p>⑧ ヴィスワ川・ポヴィシレ周辺 / Vistula / Powiśle area</p><p><a href="https://j-connect-global.com/germany/ja/living/warsaw-weekend-trip/#%E3%83%B4%E3%82%A3%E3%82%B9%E3%83%AF%E5%B7%9D%E3%81%A7%E4%BB%8A%E3%81%AE%E3%83%AF%E3%83%AB%E3%82%B7%E3%83%A3%E3%83%AF%E3%81%B8%E6%88%BB%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/warsaw-weekend-trip/#%E3%83%B4%E3%82%A3%E3%82%B9%E3%83%AF%E5%B7%9D%E3%81%A7%E4%BB%8A%E3%81%AE%E3%83%AF%E3%83%AB%E3%82%B7%E3%83%A3%E3%83%AF%E3%81%B8%E6%88%BB%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/way/503100788">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>21.0279408,52.2431774,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑨ Łazienki Park, Palace on the Isle area (southern detour)</name>
+      <description><![CDATA[<p>⑨ ワジェンキ公園・水上宮殿周辺（南側への寄り道） / Łazienki Park, Palace on the Isle area (southern detour)</p><p><a href="https://j-connect-global.com/germany/ja/living/warsaw-weekend-trip/#%E7%8E%8B%E3%81%AE%E9%81%93%E3%81%AF%E5%9B%BD%E5%AE%B6%E3%81%AE%E7%89%A9%E8%AA%9E%E3%82%92%E3%81%A4%E3%81%AA%E3%81%90">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/warsaw-weekend-trip/#%E7%8E%8B%E3%81%AE%E9%81%93%E3%81%AF%E5%9B%BD%E5%AE%B6%E3%81%AE%E7%89%A9%E8%AA%9E%E3%82%92%E3%81%A4%E3%81%AA%E3%81%90">English guide</a></p><p><a href="https://mapcarta.com/W1325609735">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>21.03581,52.21506,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

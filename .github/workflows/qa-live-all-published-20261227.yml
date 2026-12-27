@@ -1,0 +1,101 @@
+name: Audit all published JA and EN article responses
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-all-published-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.head_ref == 'qa/live-all-published-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Read-only public article parity audit
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { createHash } from 'node:crypto';
+          import { parse } from 'parse5';
+          const origin='https://j-connect-global.com';
+          const release='0c1f7fcf89ab16ead42e2d506e89973fe6da8784';
+          const delay=ms=>new Promise(r=>setTimeout(r,ms));
+          const get=async path=>{
+            const res=await fetch(origin+path,{redirect:'manual',headers:{'user-agent':'J-Connect editorial public parity audit','cache-control':'no-cache'},signal:AbortSignal.timeout(20000)});
+            if(res.status!==200)throw Error('HTTP '+res.status);
+            return res.text();
+          };
+          const manifest=async()=>JSON.parse(await get('/deployment-manifest.json?qa='+Date.now())).commit_sha;
+          assert.equal(await manifest(),release,'Deployment is not the selected release');
+          const sections=['living','events','learn-german'];
+          const registry=(await Promise.all(sections.map(async sec=>JSON.parse(await readFile('content/registry/'+sec+'.json','utf8'))))).flat();
+          const published=registry.filter(x=>x.status==='published'&&x.published);
+          assert.equal(new Set(published.map(x=>x.id)).size,published.length);
+          const index=await Promise.all(['search-index.json','search-index-en.json'].map(async name=>new Set(JSON.parse(await readFile('assets/data/'+name,'utf8')).map(x=>x.url))));
+          const sitemap=await get('/sitemap.xml');
+          const urls=new Set([...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]));
+          const enabled=JSON.parse(await readFile('content/english-edition-release.json','utf8')).enabled;
+          assert.equal(enabled,true);
+          const entries=published.flatMap(item=>['ja','en'].map((lang,i)=>({id:item.id,lang,path:item.url.replace('/ja/','/'+lang+'/'),indexable:item.sitemap_visible!==false,search:index[i].has(item.url.replace('/ja/','/'+lang+'/'))})));
+          assert.equal(new Set(entries.map(x=>x.path)).size,entries.length);
+          const walk=(n,arr=[])=>{if(n.tagName)arr.push(n);for(const c of n.childNodes||[])walk(c,arr);return arr;};
+          const attr=(n,k)=>n?.attrs?.find(a=>a.name===k)?.value||'';
+          const cls=(n,k)=>attr(n,'class').split(/\s+/).includes(k);
+          const text=(n)=>n?.nodeName==='#text'?n.value:['style','script','template','noscript'].includes(n?.tagName)?'':(n?.childNodes||[]).map(text).join('');
+          const norm=s=>s.replace(/\s+/g,' ').trim().normalize('NFC');
+          const hash=s=>createHash('sha256').update(s).digest('hex');
+          const sig=html=>{
+            const root=parse(html),all=walk(root),body=all.find(n=>cls(n,'article-body'));
+            assert(body,'No article-body');
+            const tags=walk(body),first=t=>all.find(n=>n.tagName===t);
+            const media=tags.filter(n=>n.tagName==='img'&&!/(?:^|\/)(?:icons?|emoji)\//i.test(attr(n,'src'))).map(n=>[attr(n,'src'),attr(n,'alt')]);
+            const links=tags.filter(n=>n.tagName==='a'&&attr(n,'href')).map(n=>attr(n,'href'));
+            return {bodyHash:hash(norm(text(body))),title:norm(text(first('h1'))),docTitle:norm(text(first('title'))),description:attr(all.find(n=>n.tagName==='meta'&&attr(n,'name')==='description'),'content'),canonical:attr(all.find(n=>n.tagName==='link'&&attr(n,'rel')==='canonical'),'href'),lang:attr(first('html'),'lang'),robots:attr(all.find(n=>n.tagName==='meta'&&attr(n,'name')==='robots'),'content').split(/[\s,]+/).filter(Boolean).sort(),alternates:all.filter(n=>n.tagName==='link'&&attr(n,'rel')==='alternate'&&attr(n,'hreflang')).map(n=>[attr(n,'hreflang'),attr(n,'href')]).sort(),images:media,links,structures:['h2','h3','table','tr','figure','svg','details','video','audio','iframe','li'].map(t=>tags.filter(n=>n.tagName===t).length)};
+          };
+          const results=[];let next=0;
+          async function check(item){
+            const local=sig(await readFile(item.path.slice(1)+'index.html','utf8'));
+            let html;
+            for(let attempt=0;attempt<2;attempt++){try{html=await get(item.path);break}catch(e){if(attempt===1)throw e;await delay(2000)}}
+            const actual=sig(html);
+            const failures=[];
+            for(const k of ['bodyHash','title','docTitle','description','images','links','structures'])if(JSON.stringify(actual[k])!==JSON.stringify(local[k]))failures.push(k);
+            if(actual.canonical!==origin+item.path)failures.push('canonical');
+            if(actual.lang!==item.lang)failures.push('language');
+            if(!item.search)failures.push('search-index');
+            if(urls.has(origin+item.path)!==item.indexable)failures.push('sitemap');
+            if(JSON.stringify(actual.robots)!==JSON.stringify(['follow',item.indexable?'index':'noindex']))failures.push('robots');
+            const ja=origin+item.path.replace('/en/','/ja/'),en=origin+item.path.replace('/ja/','/en/');
+            if(item.indexable&&JSON.stringify(actual.alternates)!==JSON.stringify([['en',en],['ja',ja],['x-default',ja]]))failures.push('hreflang');
+            if(!actual.images.length)failures.push('no-body-image');
+            if(!actual.links.length)failures.push('no-body-link');
+            if(actual.images.some(x=>!x[1].trim()))failures.push('empty-alt');
+            return {id:item.id,lang:item.lang,ok:failures.length===0,failures,images:actual.images.length,links:actual.links.length};
+          }
+          async function worker(){
+            for(;;){const i=next++;if(i>=entries.length)return;const item=entries[i];let result;
+              try{result=await check(item)}catch(e){result={id:item.id,lang:item.lang,ok:false,failures:[String(e).slice(0,200)]};}
+              results.push(result);
+              if(!result.ok)console.log(JSON.stringify(result));
+              if(results.length%50===0)console.log(JSON.stringify({checked:results.length,passed:results.filter(x=>x.ok).length}));
+              await delay(500);
+            }
+          }
+          // Bounded, read-only requests to the project's own published origin. No JS, ads, analytics or external resources.
+          await Promise.all([worker(),worker(),worker()]);
+          const finalSha=await manifest();
+          const report={deployment:release,finalSha,pairs:published.length,pages:results.length,passed:results.filter(x=>x.ok).length,failed:results.filter(x=>!x.ok).length,bodyImages:results.reduce((a,x)=>a+(x.images||0),0),bodyLinks:results.reduce((a,x)=>a+(x.links||0),0),ja:results.filter(x=>x.lang==='ja').length,en:results.filter(x=>x.lang==='en').length};
+          console.log(JSON.stringify(report));
+          assert.equal(finalSha,release,'Production changed during audit; rerun against the new confirmed deployment');
+          assert.equal(results.length,entries.length);
+          assert(results.every(x=>x.ok),'Public parity discrepancies require investigation');
+          JS

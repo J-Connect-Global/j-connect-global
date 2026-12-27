@@ -1655,7 +1655,16 @@
       if (els.cacheWarning) els.cacheWarning.hidden = true;
       renderCountryOptions();
       updateRegionFilter();
+      // A late live response may replace the card just after Escape restores focus.
+      const active = document.activeElement;
+      const link = els.cards.contains(active) && active.matches("a.card-link, a.detail-open-link") ? active : null;
+      const postId = link?.closest("[data-post-id]")?.dataset.postId;
       applyFilters();
+      if (postId && !link.isConnected && document.activeElement === document.body && !modalPostId) {
+        const card = [...els.cards.querySelectorAll("[data-post-id]")].find(item => item.dataset.postId === postId);
+        const selector = link.classList.contains("card-link") ? ".card-link" : ".detail-open-link";
+        focusWithoutScroll(card?.querySelector(selector) || els.search);
+      }
     }
 
     function renderEmptyActions(mode = "filters") {

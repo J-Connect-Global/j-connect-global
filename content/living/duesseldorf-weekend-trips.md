@@ -130,13 +130,13 @@ official_sources:
 
 :::market-venue-gallery
 ![クサンテン考古学公園の復元された港の神殿](/assets/images/living/t022-xanten.webp "クサンテン考古学公園の復元された港の神殿（2009年撮影）")
-![考古学公園の石造遺物](/assets/images/living/weekend-travel-04-01.webp "考古学公園の石造遺物")
+![復元した水道と里程標の複製](/assets/images/living/weekend-travel-04-01.webp "復元した水道と里程標の複製（2005年撮影）")
 ![復元されたローマ建築（2010年撮影）](/assets/images/living/weekend-travel-04-02.webp "復元されたローマ建築（2010年撮影）")
 ![上空から見た円形闘技場（2018年撮影）](/assets/images/living/weekend-travel-04-04.webp "上空から見た円形闘技場（2018年撮影）")
 ![考古学公園の全景（2018年撮影）](/assets/images/living/weekend-travel-04-05.webp "考古学公園の全景（2018年撮影）")
 ![大浴場跡の展示（2018年撮影）](/assets/images/living/weekend-travel-04-06.webp "大浴場跡の展示（2018年撮影）")
 ![ローマ博物館の展示室（2009年撮影）](/assets/images/living/weekend-travel-04-08.webp "ローマ博物館の展示室（2009年撮影）")
-![復元された城門](/assets/images/living/weekend-travel-04-09.webp "復元された城門")
+![復元された城門](/assets/images/living/weekend-travel-04-09.webp "復元された城門（2005年撮影）")
 :::
 
 - **ドイツ・片道**　車 50分〜1時間20分。鉄道・バス 1時間15分〜2時間。DuisburgからXantenへ、駅から入口は別途徒歩。
@@ -193,8 +193,8 @@ official_sources:
 ![アー湖の桟橋と水面に映る夕日](/assets/images/living/new-year-trips-muenster-08.webp "アー湖の桟橋と水面に映る夕日（2008年12月30日）")
 ![木陰から望むアー湖（2013年撮影）](/assets/images/living/weekend-travel-07-03.webp "木陰から望むアー湖（2013年撮影）")
 ![湖畔の芝生（2010年撮影）](/assets/images/living/weekend-travel-07-04.webp "湖畔の芝生（2010年撮影）")
-![夕暮れの湖畔](/assets/images/living/weekend-travel-07-05.webp "夕暮れの湖畔")
-![アー湖に映る夕日](/assets/images/living/weekend-travel-07-06.webp "アー湖に映る夕日")
+![明け方のアー湖と桟橋](/assets/images/living/weekend-travel-07-05.webp "明け方のアー湖と桟橋（2019年撮影）")
+![朝焼けのアー湖に映る聖アントニウス教会](/assets/images/living/weekend-travel-07-06.webp "朝焼けのアー湖と聖アントニウス教会（2019年撮影）")
 ![白い動物の輪郭をかたどった入口付近の広場（2006年）](/assets/images/living/new-year-trips-muenster-03.webp "白い動物の輪郭をかたどった入口付近の広場（2006年）")
 :::
 
@@ -228,7 +228,7 @@ official_sources:
 ![フェンローの歴史ある市庁舎](/assets/images/living/t022-venlo.webp "フェンローの歴史ある市庁舎（2019年撮影）")
 ![パラーデ通りの歴史的建物（2021年撮影）](/assets/images/living/weekend-travel-09-01.webp "パラーデ通りの歴史的建物（2021年撮影）")
 ![マース川沿いの遊歩道（2015年撮影）](/assets/images/living/weekend-travel-09-02.webp "マース川沿いの遊歩道（2015年撮影）")
-![パラーデ通りの町並み](/assets/images/living/weekend-travel-09-03.webp "パラーデ通りの町並み")
+![パラーデ通りの町並み](/assets/images/living/weekend-travel-09-03.webp "パラーデ通りの町並み（2006年撮影）")
 ![マース川と彫刻（2022年撮影）](/assets/images/living/weekend-travel-09-04.webp "マース川と彫刻（2022年撮影）")
 ![ローマー塔（2022年撮影）](/assets/images/living/weekend-travel-09-05.webp "ローマー塔（2022年撮影）")
 ![緑のファサードの市庁舎（2019年撮影）](/assets/images/living/weekend-travel-09-06.webp "緑のファサードの市庁舎（2019年撮影）")

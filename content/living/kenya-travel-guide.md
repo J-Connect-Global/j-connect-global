@@ -44,6 +44,8 @@ official_sources:
     url: "https://www.ke.emb-japan.go.jp/itpr_ja/11_000001_01739.html"
   - title: "在ケニア日本大使館：eTAと旅行保険義務化（2026年10月13日発表・12月27日確認）"
     url: "https://www.ke.emb-japan.go.jp/itpr_ja/11_000001_01738.html"
+  - title: "ラムサール条約：ナイバシャ湖の登録資料（2026年12月27日確認）"
+    url: "https://rsis.ramsar.org/RISapp/files/RISrep/KE724RISformer_EN.pdf"
 ---
 
 # ドイツから行くケニア旅行ガイド｜サファリの選び方・日数・eTAと保険
@@ -55,7 +57,7 @@ official_sources:
 
 ## 位置関係と基本ルート
 
-この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
+地図の①ナイバシャ、②マサイマラ、③ナイロビ、④アンボセリ、⑤モンバサは位置を比較するための目印で、訪問順ではありません。①ナイバシャ湖はラムサール条約に登録された淡水湖で、世界遺産のケニア大地溝帯の湖群（ナクル、ボゴリア、エレメンタイタ）とは別の湖です。道路や移動時間・安全情報は各節の地図と現地の公式案内で確認してください。
 
 ![主な拠点の位置関係](/assets/images/living/kenya-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
@@ -189,6 +191,7 @@ official_sources:
 - [指定保険FAQ（日本大使館掲載）](https://www.ke.emb-japan.go.jp/files/101108395.pdf)
 - [Lufthansa：フランクフルト〜ナイロビ](https://www.lufthansa.com/lhg/ke/en/o-d/cy-cy/frankfurt-nairobi)
 - [UNESCO：大地溝帯の湖群](https://whc.unesco.org/en/list/1060/)
+- [ラムサール条約：ナイバシャ湖の登録資料](https://rsis.ramsar.org/RISapp/files/RISrep/KE724RISformer_EN.pdf)
 - [ケニア観光局：サファリ地域](https://app.magicalkenya.com/)
 - [Kibabii大学：ケニアの食事（公式検索本文で確認）](https://kibu.ac.ke/global/meals/)
 - [ドイツ外務省：ケニアとの関係](https://www.auswaertiges-amt.de/de/service/laender/kenia-node/bilateral-208048)

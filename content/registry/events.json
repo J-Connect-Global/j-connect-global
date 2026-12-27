@@ -4803,7 +4803,7 @@
       "デュッセルドルフ",
       "ケルン"
     ],
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "germany-events-2027",
       "germany-public-holidays-by-state",
@@ -4822,7 +4822,7 @@
       },
       {
         "title": "Rheinbahn｜年末年始の運行情報",
-        "url": "https://www.rheinbahn.de/Fahrplan_Weihnachten_Silvester_Neujahr"
+        "url": "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
       },
       {
         "title": "KVB｜年末年始の運行情報",
@@ -4875,6 +4875,22 @@
       {
         "title": "NDR｜Dinner for One の番組表",
         "url": "https://www.ndr.de/fernsehen/programm/epg/Dinner-for-One-oder-Der-90-Geburtstag,sendung64956.html"
+      },
+      {
+        "title": "ケルン市｜12月22日発表の大聖堂周辺の光の演出（12月27日確認）",
+        "url": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/gemeinsam-leuchten-zusammen-leben"
+      },
+      {
+        "title": "ケルン市｜2026/27年の花火規制・公式地図（12月27日確認）",
+        "url": "https://www.stadt-koeln.de/artikel/65003/index.html"
+      },
+      {
+        "title": "ケルン市｜12月9日付F2花火の携帯・使用禁止の一般処分（12月27日確認）",
+        "url": "https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2026/2026.12.09_0229-01_av_mitfuehrverbot_pyrotechnik.pdf"
+      },
+      {
+        "title": "ドイツ連邦環境庁｜花火と粒子状物質（12月17日更新・12月27日確認）",
+        "url": "https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk"
       }
     ],
     "image": "/assets/img/events/germany-silvester-fireworks-rules-photo-20261202.webp",

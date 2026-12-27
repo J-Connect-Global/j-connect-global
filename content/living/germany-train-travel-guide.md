@@ -8,7 +8,7 @@ summary: "ドイツ鉄道（DB）の切符を買う前に、ICEと地域列車�
 status: "published"
 published: true
 published_at: "2026-08-03"
-updated_at: "2026-12-19"
+updated_at: "2026-12-27"
 last_verified: "2026-11-21"
 next_review: "2027-02-28"
 canonical_url: "/germany/ja/living/germany-train-travel-guide/"
@@ -31,6 +31,16 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/estg/__3.html"
   - title: "ラインバーン：公共交通の案内"
     url: "https://www.rheinbahn.de/"
+  - title: "DB：早割切符の列車指定（2026年12月27日確認）"
+    url: "https://int.bahn.de/en/faq/super-saver-fare-ticket-trains"
+  - title: "DB：Flexpreisで利用できる列車（2026年12月27日確認）"
+    url: "https://int.bahn.de/en/faq/trains-flexible-fare"
+  - title: "DB：Deutschlandticketと長距離切符を分けた場合の旅客の権利（2026年12月27日確認）"
+    url: "https://www.bahn.de/faq/deutschlandticket-kombi-fv-dt"
+  - title: "DB：遅延で乗り継げなかった場合（2026年12月27日確認）"
+    url: "https://www.bahn.de/faq/ich-habe-meinen-anschlusszug-aufgrund-einer-zugverspaetung-verpasst-kann-ich-einen-anderen-zug-nutzen"
+  - title: "DB：運休・目的地への大幅な遅延時の扱い（2026年12月27日確認）"
+    url: "https://int.bahn.de/en/faq/was-mache-ich-wenn-mein-zug-ausfaellt-oder-eine-erhebliche-verspartung-am-zielbahnhof-zu-erwarten-ist-en"
 image: "/assets/img/living/germany-train-travel-guide.webp"
 image_caption: "AI生成の編集イメージ。実在の人物・施設・出来事を記録したものではありません。"
 ---
@@ -130,6 +140,10 @@ Deutschlandticketは地域交通の月額定期券です。2026年12月分は63�
 
 まず、元の列車が遅れているのか、運休なのか、発着ホームが変わっただけなのかを確認します。次に、公式アプリで代替経路を検索し、長距離切符なら列車指定が解除された表示があるかを見ます。
 
+国内のDBの早割切符では、DB側の事情で券面の最終目的地に20分以上遅れて到着する見込みとなる場合、列車指定（Zugbindung）が解除されます。国際旅行では、このDBの案内にある基準は60分以上で、他社列車や座席予約必須の列車には別の条件があります。単に乗換駅への到着が遅れた分数ではなく、切符の目的地への見込み到着時刻を確認してください。
+
+冒頭の例でデュッセルドルフからベルリンまで通しの切符を購入していて、ケルンへの遅れのため最終到着が20分以上遅れる見込みなら、列車指定の解除条件に当たります。一方、ケルンまではDeutschlandticket、ケルンからは別のICE早割切符を買った場合、地域列車の遅れだけで後者の列車指定は解除されません。Deutschlandticketには通常、代わりに利用したICEの追加運賃の払い戻しを受ける権利もありません。
+
 駅員には切符を見せて「Ist die Zugbindung für meine Fahrkarte aufgehoben?」と聞くと、この切符の列車指定が解除されているか確認できます。続けて「Darf ich mit dieser Fahrkarte den nächsten ICE nehmen?」と聞けば、次のICEに今の切符で乗れるかを確認できます。
 
 大幅な遅延、運休、乗り継ぎ失敗には旅客の権利があり、状況に応じて払い戻しや補償を申請できます。切符、実際に乗った列車、到着時刻、追加で支払った費用の領収書を保存します。
@@ -156,13 +170,14 @@ DBのドイツ国内の長距離列車では、5歳以下は無料で、切符�
 
 ## 公式情報
 
-切符・乗り継ぎ・同伴の条件は2026年12月19日にDBの以下の案内で確認しました。
+切符・乗り継ぎ・同伴の条件は2026年12月19日にDBの以下の案内で確認しました。12月27日に早割とFlexpreisの列車指定、別切符の扱い、遅延・運休時の列車指定解除条件を追加確認しました。
 
 - [DB英語版で時刻と切符を検索](https://int.bahn.de/en)
 - [DBの早割と列車指定](https://int.bahn.de/en/faq/super-saver-fare-ticket-trains)
 - [Flexpreisで利用できる列車](https://int.bahn.de/en/faq/trains-flexible-fare)
 - [Deutschlandticketと別に買った長距離切符](https://www.bahn.de/faq/deutschlandticket-kombi-fv-dt)
 - [DBの遅延による乗り継ぎ失敗](https://www.bahn.de/faq/ich-habe-meinen-anschlusszug-aufgrund-einer-zugverspaetung-verpasst-kann-ich-einen-anderen-zug-nutzen)
+- [DB：運休・目的地への大幅な遅延時の扱い](https://int.bahn.de/en/faq/was-mache-ich-wenn-mein-zug-ausfaellt-oder-eine-erhebliche-verspartung-am-zielbahnhof-zu-erwarten-ist-en)
 - [DBの子ども同伴条件](https://int.bahn.de/en/offers/additional-services/travelling-with-children)
 - [ドイツ鉄道：公式アプリ](https://int.bahn.de/en/booking-information/db-navigator)
 - [ドイツ鉄道：全国共通の地域交通定期券](https://int.bahn.de/en/offers/regional/deutschland-ticket)

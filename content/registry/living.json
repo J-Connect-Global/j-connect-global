@@ -3988,7 +3988,7 @@
       "切符",
       "遅延"
     ],
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "cologne-city-guide",
       "duesseldorf-city-guide",
@@ -4029,6 +4029,26 @@
       {
         "title": "ラインバーン：公共交通の案内",
         "url": "https://www.rheinbahn.de/"
+      },
+      {
+        "title": "DB：早割切符の列車指定（2026年12月27日確認）",
+        "url": "https://int.bahn.de/en/faq/super-saver-fare-ticket-trains"
+      },
+      {
+        "title": "DB：Flexpreisで利用できる列車（2026年12月27日確認）",
+        "url": "https://int.bahn.de/en/faq/trains-flexible-fare"
+      },
+      {
+        "title": "DB：Deutschlandticketと長距離切符を分けた場合の旅客の権利（2026年12月27日確認）",
+        "url": "https://www.bahn.de/faq/deutschlandticket-kombi-fv-dt"
+      },
+      {
+        "title": "DB：遅延で乗り継げなかった場合（2026年12月27日確認）",
+        "url": "https://www.bahn.de/faq/ich-habe-meinen-anschlusszug-aufgrund-einer-zugverspaetung-verpasst-kann-ich-einen-anderen-zug-nutzen"
+      },
+      {
+        "title": "DB：運休・目的地への大幅な遅延時の扱い（2026年12月27日確認）",
+        "url": "https://int.bahn.de/en/faq/was-mache-ich-wenn-mein-zug-ausfaellt-oder-eine-erhebliche-verspartung-am-zielbahnhof-zu-erwarten-ist-en"
       }
     ],
     "disclaimer_type": "living",
@@ -11149,6 +11169,10 @@
       {
         "title": "在ケニア日本大使館：eTAと旅行保険義務化（2026年10月13日発表・12月27日確認）",
         "url": "https://www.ke.emb-japan.go.jp/itpr_ja/11_000001_01738.html"
+      },
+      {
+        "title": "ラムサール条約：ナイバシャ湖の登録資料（2026年12月27日確認）",
+        "url": "https://rsis.ramsar.org/RISapp/files/RISrep/KE724RISformer_EN.pdf"
       }
     ],
     "url": "/germany/ja/living/kenya-travel-guide/",
@@ -12243,7 +12267,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/iran-culture-guide/",
@@ -12283,6 +12307,10 @@
       {
         "title": "ワイマール古典財団（2026年12月2日確認）",
         "url": "https://100schaetze.klassik-stiftung.de/objekt/object-id/0024/"
+      },
+      {
+        "title": "Encyclopaedia Iranica：ハーフェズの墓（2026年12月27日確認）",
+        "url": "https://www.iranicaonline.org/articles/hafez-xiii/"
       }
     ],
     "url": "/germany/ja/living/iran-culture-guide/",

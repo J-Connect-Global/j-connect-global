@@ -6,10 +6,18 @@ const main = document.querySelector('main');
 let manifest, cssReady=false, currentNode, currentAd, observer, expiry, visibilityTimer;
 const impressions = new Set(), clicks = new Set();
 let visibleSince = 0;
-const key = ad=>[ad.id, ad.slot, location.pathname].join('|');
+const key = ad=>[ad.type, ad.id, ad.lang, ad.slot, ad.slug].join('|');
+function scheduledAd() {
+  return resolveAd(manifest.config,routeSlot(location.pathname,location.search,manifest.familySlugs));
+}
+function stillActive(ad) {
+  if (!ad || ad.type!=='paid' || ad!==currentAd) return false;
+  const active=scheduledAd();
+  return !!active && key(active)===key(ad);
+}
 function allowed(ad) {
   try {
-    return mayMeasure({origin:location.origin,consent:localStorage.getItem('jconnect_cookie_consent'),adConsent:localStorage.getItem('jconnect_ad_metrics_consent_v1'),
+    return stillActive(ad) && mayMeasure({origin:location.origin,consent:localStorage.getItem('jconnect_cookie_consent'),adConsent:localStorage.getItem('jconnect_ad_metrics_consent_v1'),
       gaLoaded:window.JCONNECT_GA_LOADED,ownerOptOut:localStorage.getItem('jconnect_analytics_optout')==='true',visible:document.visibilityState==='visible',ad}) && typeof window.gtag==='function';
   } catch { return false; }
 }
@@ -69,15 +77,23 @@ function make(ad) {
     image.addEventListener('load',considerVisibility);
     image.addEventListener('error',()=>{if(currentNode===aside)remove();});
     picture.append(source,image);link.append(picture);
-    link.addEventListener('click',()=>record('click',ad));
-    link.addEventListener('auxclick',e=>{if(e.button===1)record('click',ad);});
+    function follow(event) {
+      // A suspended tab may receive input before its expiry timer runs.
+      if (!stillActive(ad)) {
+        event.preventDefault();
+        render();
+        return;
+      }
+      if (event.type==='click' || event.button===1) record('click',ad);
+    }
+    link.addEventListener('click',follow);
+    link.addEventListener('auxclick',follow);
   }
   aside.append(link);return aside;
 }
 function render() {
   if (!manifest || !main || !cssReady) return;
-  const route=routeSlot(location.pathname,location.search,manifest.familySlugs);
-  const ad=resolveAd(manifest.config,route);
+  const ad=scheduledAd();
   if (currentAd && ad && key(currentAd)===key(ad)) {considerVisibility();return;}
   remove();
   if (!ad) return;
@@ -90,8 +106,14 @@ function render() {
       observer=new IntersectionObserver(considerVisibility,{threshold:[0,0.5,1]});
       observer.observe(currentNode.querySelector('img'));
     }
-    const next=Date.parse(ad.endsAt)-Date.now();
-    expiry=setTimeout(render,Math.max(1,Math.min(next,2147483647)));
+    // Chain long delays so campaigns over the browser timer limit expire on time.
+    function scheduleEnd() {
+      if (currentAd!==ad) return;
+      const remaining=Date.parse(ad.endsAt)-Date.now();
+      if (remaining<=0) { render();return; }
+      expiry=setTimeout(scheduleEnd,Math.min(remaining,2147483647));
+    }
+    scheduleEnd();
   }
   considerVisibility();
 }

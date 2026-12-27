@@ -63,7 +63,7 @@ jobs:
           assert(/^jconnect-preview-[a-z0-9-]+$/.test(project),'Invalid preview project');
           // Branch and immutable deployment must challenge. The dedicated project
           // hostname is separate: an absent route is not proof of an Access policy.
-          const paths=['/assets/data/advertising.json','/assets/js/advertising.mjs','/assets/css/advertising.css'];
+          const paths=['/assets/data/advertising.json','/assets/js/advertising.mjs','/assets/js/advertising-policy.mjs','/assets/css/advertising.css'];
           for(const lang of ['ja','en']){
             for(const route of ['living/?category=家族・子育て','living/nrw-family-day-trips/','advertising/']){
               paths.push('/germany/'+lang+'/'+route);
@@ -78,7 +78,7 @@ jobs:
             return {status:response.status,challenge};
           }
           const domain=project+'.pages.dev';
-          for(const prefix of ['preview-1222','b8563314']){
+          for(const prefix of ['preview-1300','5313a5ec']){
             for(const path of paths){
               const {status,challenge}=await check(prefix+'.'+domain,path);
               console.log(prefix,path.split('?')[0],status);

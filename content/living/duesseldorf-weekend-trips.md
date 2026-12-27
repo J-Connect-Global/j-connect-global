@@ -74,7 +74,7 @@ official_sources:
 ![採掘設備（2013年撮影）](/assets/images/living/weekend-travel-01-03.webp "採掘設備（2013年撮影）")
 ![巻上塔と産業建築（2014年撮影）](/assets/images/living/weekend-travel-01-04.webp "巻上塔と産業建築（2014年撮影）")
 ![第12立坑の裏側（2013年撮影）](/assets/images/living/weekend-travel-01-05.webp "第12立坑の裏側（2013年撮影）")
-![水路に映る旧工場](/assets/images/living/weekend-travel-01-06.webp "水路に映る旧工場")
+![水路に映るツォルフェラインの旧コークス工場](/assets/images/living/weekend-travel-01-06.webp "水路に映るツォルフェラインの旧コークス工場（2005年撮影）")
 ![石炭の展示（2026年撮影）](/assets/images/living/weekend-travel-01-07.webp "石炭の展示（2026年撮影）")
 ![ビジターセンターへの赤いエスカレーター（2026年撮影）](/assets/images/living/weekend-travel-01-08.webp "ビジターセンターへの赤いエスカレーター（2026年撮影）")
 :::
@@ -210,7 +210,7 @@ official_sources:
 :::market-venue-gallery
 ![モンシャウの川沿いの木組み家屋と赤い花](/assets/images/living/monschau-half-timbered-houses-editorial-photo.webp "モンシャウの川沿いに並ぶ木組み家屋（2025年撮影）（撮影：J-Connect編集部）")
 ![丘の上から見下ろすモンシャウの町並み](/assets/images/living/monschau-hillside-overview-editorial-photo.webp "丘の上から見下ろすモンシャウの町並み（2025年撮影）（撮影：J-Connect編集部）")
-![モンシャウ城と旧市街](/assets/images/living/weekend-travel-08-02.webp "モンシャウ城と旧市街")
+![モンシャウ城と旧市街](/assets/images/living/weekend-travel-08-02.webp "モンシャウ城と旧市街（2010年撮影）")
 ![緑に囲まれたベレジーフの滝（2024年撮影）](/assets/images/living/weekend-travel-08-04.webp "緑に囲まれたベレジーフの滝（2024年撮影）")
 ![城の下にある旧採掘坑（2018年撮影）](/assets/images/living/weekend-travel-08-05.webp "城の下にある旧採掘坑（2018年撮影）")
 :::
@@ -250,7 +250,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![グローテ・マルクト広場（2020年撮影）](/assets/images/living/weekend-travel-10-02.webp "グローテ・マルクト広場（2020年撮影）")
 ![聖ステーフェンス教会（2017年撮影）](/assets/images/living/weekend-travel-10-03.webp "聖ステーフェンス教会（2017年撮影）")
 ![モーレン通りのテラス（2020年撮影）](/assets/images/living/weekend-travel-10-05.webp "モーレン通りのテラス（2020年撮影）")
-![ナイメーヘン中央駅](/assets/images/living/weekend-travel-10-06.webp "ナイメーヘン中央駅")
+![ナイメーヘン中央駅](/assets/images/living/weekend-travel-10-06.webp "ナイメーヘン中央駅（2018年撮影）")
 ![クローネンブルガー公園（2018年撮影）](/assets/images/living/weekend-travel-10-07.webp "クローネンブルガー公園（2018年撮影）")
 ![歴史ある旧計量所（2020年撮影）](/assets/images/living/weekend-travel-10-09.webp "歴史ある旧計量所（2020年撮影）")
 :::
@@ -369,7 +369,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![森に囲まれたエルツ城](/assets/images/living/t022-eltz.webp "森に囲まれたエルツ城（2016年撮影）")
 ![森に残るトルツエルツ城跡](/assets/images/living/weekend-travel-16-01.webp "森に残るトルツエルツ城跡")
 ![秋の森のエルツ城（2013年撮影）](/assets/images/living/weekend-travel-16-02.webp "秋の森のエルツ城（2013年撮影）")
-![谷の向こうから見た城](/assets/images/living/weekend-travel-16-03.webp "谷の向こうから見た城")
+![谷の向こうから見たエルツ城](/assets/images/living/weekend-travel-16-03.webp "谷の向こうから見たエルツ城（2017年撮影）")
 ![早朝のエルツ城（2017年撮影）](/assets/images/living/weekend-travel-16-04.webp "早朝のエルツ城（2017年撮影）")
 ![城へ向かう道（2020年撮影）](/assets/images/living/weekend-travel-16-06.webp "城へ向かう道（2020年撮影）")
 ![城の石垣と森（2022年撮影）](/assets/images/living/weekend-travel-16-07.webp "城の石垣と森（2022年撮影）")
@@ -393,7 +393,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![ライヒスブルク城から望む川と町](/assets/images/living/weekend-travel-17-01.webp "ライヒスブルク城から望む川と町")
 ![コッヘム旧市街の路地（2011年撮影）](/assets/images/living/weekend-travel-17-02.webp "コッヘム旧市街の路地（2011年撮影）")
 ![モーゼル川越しの城（2024年撮影）](/assets/images/living/weekend-travel-17-04.webp "モーゼル川越しの城（2024年撮影）")
-![コッヘムのマルクト広場](/assets/images/living/weekend-travel-17-09.webp "コッヘムのマルクト広場")
+![コッヘムのマルクト広場](/assets/images/living/weekend-travel-17-09.webp "コッヘムのマルクト広場（2011年撮影）")
 :::
 
 - **ドイツ・片道**　車 約2時間、鉄道 約2〜3時間半。コブレンツでコッヘム方面へ乗換。
@@ -443,7 +443,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 :::market-venue-gallery
 ![ユトレヒトの運河沿いにある水辺の低いテラスと建物](/assets/images/living/utrecht-oudegracht-canal-editorial-photo.webp "ユトレヒトの旧運河オウデグラハト（2026年撮影）（撮影：J-Connect編集部）")
-![夜のドム教会と広場](/assets/images/living/weekend-travel-20-02.webp "夜のドム教会と広場")
+![夜のユトレヒトのドム教会と広場](/assets/images/living/weekend-travel-20-02.webp "夜のユトレヒトのドム教会と広場（2013年撮影）")
 ![オウデグラハト沿いの歴史的建物（2010年撮影）](/assets/images/living/weekend-travel-20-06.webp "オウデグラハト沿いの歴史的建物（2010年撮影）")
 ![ユトレヒトの街並み（2008年撮影）](/assets/images/living/weekend-travel-20-07.webp "ユトレヒトの街並み（2008年撮影）")
 ![鉄道博物館の入口（2010年撮影）](/assets/images/living/weekend-travel-20-08.webp "鉄道博物館の入口（2010年撮影）")

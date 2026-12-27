@@ -166,6 +166,7 @@ export async function runCheck({
   auditOnly = args.includes('--review-only'), json = report + '.json', councilRead
 } = {}) {
   const articles = walk(path.join(base, 'content')).map(readArticle).filter(Boolean);
+  // Also cover official links rendered by the client rather than Markdown.
   const byUrl = new Map(), catalogs = Object.create(null);
   for (const article of articles) {
     if (auditOnly) catalogs[article.url] = auditArticle(article, base);
@@ -180,6 +181,20 @@ export async function runCheck({
     fs.writeFileSync(json, JSON.stringify({ checkedAt, catalogs }, null, 2));
     console.log('Offline bilingual review written to ' + json);
     return;
+  }
+  if (read === fetchPage && !Number.isFinite(limit)) {
+    for (const [source, title, route] of [
+      ['https://service.berlin.de/dienstleistung/120686/', 'ベルリン市・住民登録', 'living/anmeldung-guide/'],
+      ['https://stadt.muenchen.de/service/info/burgerburo-ruppertstrasse/1063480/', 'ミュンヘン市・住民登録', 'living/anmeldung-guide/'],
+      ['https://www.bonn.de/vv/produkte/Anmeldung-nach-dem-Meldegesetz', 'ボン市・住民登録', 'living/anmeldung-guide/'],
+      ['https://www.stadt-koeln.de/politik-und-verwaltung/presse/', 'ケルン市・広報（取材候補）', 'events/'],
+      ['https://www.berlin.de/presse/pressemitteilungen/', 'ベルリン・広報（取材候補）', 'events/']
+    ]) {
+      const url = '/germany/ja/' + route;
+      const linked = byUrl.get(source) || [];
+      if (!linked.some(item => item.url === url)) linked.push({ title, url });
+      byUrl.set(source, linked);
+    }
   }
   const urls = [...byUrl.keys()].slice(0, limit);
   const previous = fs.existsSync(state) ? JSON.parse(fs.readFileSync(state, 'utf8')) : {};

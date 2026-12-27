@@ -31,7 +31,7 @@ export function prices(text) {
   }).sort();
 }
 
-const exceptions = /(?:\b(?:außer|ausser|ausgenommen|geschlossen|abgesagt|ausfall|fällt\s+aus|entfallen|gesperrt|sperrung|verlegt|verschoben|abgesperrt|cancelled|canceled|postponed|suspended|ruhetage?|betriebsferien|entfällt|abweichende|ausnahme|except|exceptions?|excluding|closed|closes?(?= (?:on|\d\d?\b)(?!:))|closures?|closing (?:on|days)|unless|exempt)\b|除く|除き|除い|費別|通行規制|特則|例外|臨時休業|休業|閉庁|休館|中止|延期|運休|通行止め|対象外)/giu;
+const exceptions = /(?:\b(?:außer|ausser|ausgenommen|geschlossen|abgesagt|ausgebucht|aufgehoben|vorübergehend geschlossen|sold out|fully booked|ausfall|fällt\s+aus|entfallen|gesperrt|sperrung|verlegt|verschoben|abgesperrt|cancelled|canceled|postponed|suspended|ruhetage?|betriebsferien|entfällt|abweichende|ausnahme|except|exceptions?|excluding|closed|closes?(?= (?:on|\d\d?\b)(?!:))|closures?|closing (?:on|days)|unless|exempt)\b|除く|除き|除い|費別|通行規制|特則|例外|臨時休業|休業|閉庁|休館|完売|受付終了|満席|中止|延期|運休|通行止め|対象外)/giu;
 const proposals = /(?:\b(?:voraussichtlich|geplant|noch nicht beschlossen|noch offen|pending approval|subject to approval|entwurf|vorschlag|vorbehaltlich|proposed|planned|expected|draft|tentative)\b|(?<!滞在)予定(?!表)|審議中|承認待ち|見込み|未確定|法案|検討中)/giu;
 const tokens = { date: dates, time: times, cost: amounts, exception: exceptions, proposal: proposals };
 const same = (left, right) => JSON.stringify(left) === JSON.stringify(right);

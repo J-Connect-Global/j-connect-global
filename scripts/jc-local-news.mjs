@@ -20,8 +20,8 @@ const categories = [
   ['transit', /mobilität|stadtbahn|straßenbahn|verkehr|radweg|radwege/i, '交通', 'Transport'],
   ['family', /schule|kita\b|kindertages|elternbeitr/i, '教育・子育て', 'Schools and childcare'],
   ['utilities', /abwasser|entwässerung|straßenreinigung/i, '下水道・道路清掃', 'Wastewater and street cleaning'],
-  ['housing', /wohnungsbau|wohnraum|mietspiegel|sozialwohnung/i, '住宅・家賃', 'Housing and rents'],
-  ['citizen', /bürgerbüro|bürgeramt|einwohnermelde|ausländerbehörde/i, '市民窓口・外国人局', 'Resident services and immigration office'],
+  ['housing', /wohnungsbau|wohngeld|wohnberechtigungsschein|wohnraum|mietspiegel|sozialwohnung/i, '住宅・家賃', 'Housing and rents'],
+  ['citizen', /aufenthaltstitel|einbürgerung|reisepass|personalausweis|bürgerbüro|bürgeramt|einwohnermelde|ausländerbehörde/i, '市民窓口・外国人局', 'Resident services and immigration office'],
   ['culture', /theater|museum|bibliothek|kultur/i, '文化', 'Culture']
 ];
 

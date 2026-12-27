@@ -4,6 +4,10 @@ import { openRoute } from './support.mjs';
 test('My rebinds local follows on account changes without a reload', async ({page}) => {
   await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));
   await openRoute(page, '/germany/en/my/#my-updates');
+  const watch=page.getByRole('button',{name:'Watch for changes in this tab'});
+  await watch.click();
+  await page.getByRole('button',{name:'Stop watching'}).click();
+  await expect(watch).toHaveAttribute('aria-pressed','false');
   const my = page.locator('#my-updates');
   const toggle = my.getByRole('button',{name:'+ Düsseldorf council',exact:true});
   const item = my.locator('.jcu-item');
@@ -101,6 +105,12 @@ for (const lang of ['ja', 'en']) {
       await expect(planner.locator('.jcu-status a')).toHaveAttribute('href', base + 'my/#my-updates');
     };
     await openRoute(page, base + trip + '#visit-planner');
+    const interests=page.locator('#trip-interests');
+    await interests.locator('summary').click();
+    const weather=interests.getByRole('button',{name:en?'Rainy day':'雨の日'});
+    await weather.click();
+    await expect(weather).toHaveAttribute('aria-pressed','true');
+    await interests.locator('summary').click();
     await expect(planner.locator('.jcp')).toHaveAttribute('lang', lang);
     const date = planner.locator('input[type=date]');
     await date.fill('2026-12-25');
@@ -118,6 +128,8 @@ for (const lang of ['ja', 'en']) {
 
     await openRoute(page, base + registration + '#visit-planner');
     await date.fill('2026-12-28');
+    await expect(planner.locator('a[href*="service.berlin.de"]')).toHaveCount(1);
+    await expect(planner.locator('a[href*="stadt.muenchen.de"]')).toHaveCount(1);
     await expect(planner.locator('a[href*="bonn.de"]')).toHaveCount(1);
     await expect(planner.locator('.jcp-card').first()).toContainText(en ? 'All nine centres are closed' : '9窓口とも休業');
     await planner.getByRole('button', { name: en ? /4 Jan 2027/ : /1月4日/ }).click();
@@ -152,6 +164,7 @@ for (const lang of ['ja','en']) {
     await page.locator('#form-changes').getByRole('button',{name:'ab 01.09.2021'}).click();
     await expect(page.locator('#form-changes')).toContainText('GdB');
     await openRoute(page,base+'community/#access-reports');
+    await expect(page.locator('#access-reports a[href*="jcVisit="]')).toHaveCount(18);
     await expect(page.locator('#access-reports a[href*="jcVisit=dus-"]')).toHaveCount(2);
     const report=page.locator('#access-reports a[href*="jcVisit=port-yes"]');
     await report.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));

@@ -1,4 +1,4 @@
-name: Rebuild three article SEO metadata sets
+name: Rebuild seven article guidance and metadata sets
 on:
   pull_request:
     types: [opened, synchronize]
@@ -38,7 +38,7 @@ jobs:
           changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
           assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
           from html import unescape
-          expected = json.loads("{\"germany/ja/living/permanent-residence-germany/index.html\":{\"title\":\"ドイツの永住許可｜申請条件・手続き・失効 | J-Connect Germany\",\"description\":\"一般の永住許可と専門人材・EUブルーカードなどの特例を比較。申請条件、手続き、日本国籍者が確認したい点、出国による失効の注意を整理します。\"},\"germany/en/living/permanent-residence-germany/index.html\":{\"title\":\"German permanent residence: eligibility and how to apply | J-Connect Germany\",\"description\":\"Compare German permanent residence routes, including skilled workers and EU Blue Card holders, with application steps and guidance on lapse after leaving Germany.\"},\"germany/ja/living/leaving-japan-before-moving-germany/index.html\":{\"title\":\"渡独前の日本の手続き｜海外転出届・年金・マイナンバー | J-Connect Germany\",\"description\":\"海外転出届、マイナンバーカード、年金・健康保険、住民税、運転免許、到着後の在留届。渡独前後の手続きを時期別に整理します。\"},\"germany/en/living/leaving-japan-before-moving-germany/index.html\":{\"title\":\"Moving from Japan to Germany: departure checklist | J-Connect Germany\",\"description\":\"A timeline for moving from Japan to Germany: overseas move-out notification, My Number Card, pension, health insurance, tax, driving licence and consular registration.\"},\"germany/ja/living/japanese-passport-consulate-germany/index.html\":{\"title\":\"ドイツで日本のパスポート更新｜申請方法・領事館 | J-Connect Germany\",\"description\":\"ドイツ在住者向け。オンライン申請・窓口申請、必要書類、受け取り、管轄の大使館・総領事館、手数料の確認先、紛失時の手続きを解説します。\"},\"germany/en/living/japanese-passport-consulate-germany/index.html\":{\"title\":\"Japanese passport renewal in Germany: how to apply | J-Connect Germany\",\"description\":\"How to renew a Japanese passport in Germany: online or in-person application, documents, collection, consular jurisdiction, fees and what to do if it is lost.\"}}")
+          expected = json.loads("{\"germany/ja/living/permanent-residence-germany/index.html\":{\"title\":\"ドイツの永住許可｜申請条件・手続き・失効 | J-Connect Germany\",\"description\":\"一般の永住許可と専門人材・EUブルーカードなどの特例を比較。申請条件、手続き、日本国籍者が確認したい点、出国による失効の注意を整理します。\"},\"germany/en/living/permanent-residence-germany/index.html\":{\"title\":\"German permanent residence: eligibility and how to apply | J-Connect Germany\",\"description\":\"Compare German permanent residence routes, including skilled workers and EU Blue Card holders, with application steps and guidance on lapse after leaving Germany.\"},\"germany/ja/living/leaving-japan-before-moving-germany/index.html\":{\"title\":\"渡独前の日本の手続き｜海外転出届・年金・マイナンバー | J-Connect Germany\",\"description\":\"海外転出届、マイナンバーカード、年金・健康保険、住民税、運転免許、到着後の在留届。渡独前後の手続きを時期別に整理します。\"},\"germany/en/living/leaving-japan-before-moving-germany/index.html\":{\"title\":\"Moving from Japan to Germany: departure checklist | J-Connect Germany\",\"description\":\"A timeline for moving from Japan to Germany: overseas move-out notification, My Number Card, pension, health insurance, tax, driving licence and consular registration.\"},\"germany/ja/living/japanese-passport-consulate-germany/index.html\":{\"title\":\"ドイツで日本のパスポート更新｜申請方法・領事館 | J-Connect Germany\",\"description\":\"ドイツ在住者向け。オンライン申請・窓口申請、必要書類、受け取り、管轄の大使館・総領事館、手数料の確認先、紛失時の手続きを解説します。\"},\"germany/en/living/japanese-passport-consulate-germany/index.html\":{\"title\":\"Japanese passport renewal in Germany: how to apply | J-Connect Germany\",\"description\":\"How to renew a Japanese passport in Germany: online or in-person application, documents, collection, consular jurisdiction, fees and what to do if it is lost.\"},\"germany/ja/living/buying-registering-car-germany/index.html\":{\"title\":\"ドイツの車購入・登録・車検（TÜV）｜eVBと必要書類 | J-Connect Germany\",\"description\":\"ドイツで車を購入・登録する流れを、中古車の確認、eVB保険番号、必要書類、オンライン登録、車検（HU）、自動車税の順に解説します。\"},\"germany/en/living/buying-registering-car-germany/index.html\":{\"title\":\"Buying a car in Germany: registration, eVB and HU | J-Connect Germany\",\"description\":\"How to buy and register a car in Germany: used-car checks, eVB insurance number, registration documents, online registration, HU inspection and vehicle tax.\"}}")
           assert set(expected) <= set(changed), changed
           def field(text, pattern):
               match = re.search(pattern, text, re.S)
@@ -68,6 +68,24 @@ jobs:
                   for phrase in ['10暦日', '14日', '20%', '所有権を証明するものではありません', '車検の期限が延びることを意味しません', '30分以内']:
                       assert phrase in page, (path, phrase)
               print('CAR_GUIDANCE_OK', path, len(links))
+          extra = {
+              "namibia-travel-guide": ["https://www.na.emb-japan.go.jp/itpr_ja/11_000001_00805.html", "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf"],
+              "cologne-antwerp-direct-ice-2026": ["https://www.b-europe.com/EN/Routes/Antwerp-Cologne", "https://www.belgiantrain.be/en/tickets-and-railcards/airports/brussels-airport/"],
+              "germany-flour-types-405-550": [],
+          }
+          for slug, urls in extra.items():
+              paths = sorted(p for p in changed if p.endswith('/' + slug + '/index.html'))
+              assert len(paths) == 2, (slug, paths)
+              for path in paths:
+                  generated = Path(path).read_text()
+                  original = git('show', 'HEAD:' + path).decode()
+                  assert field(generated, r'<h1[^>]*>(.*?)</h1>') == field(original, r'<h1[^>]*>(.*?)</h1>'), path
+                  for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>']:
+                      assert re.findall(pattern, original) == re.findall(pattern, generated), path
+                  assert all('href="' + url.replace('&', '&amp;') + '"' in generated or 'href="' + url + '"' in generated for url in urls), path
+                  if slug == "germany-flour-types-405-550" and '/en/' in path:
+                      assert 'hakurikiko' in generated and 'cake flour' in generated, path
+                  print('EXTRA_GUIDANCE_OK', path, len(urls))
           for path in changed:
               before = git('show', 'HEAD:' + path)
               after = Path(path).read_bytes()

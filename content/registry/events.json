@@ -599,7 +599,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "日本文化",
@@ -623,6 +623,10 @@
       {
         "title": "NATSU HIKARI Japan Festival Köln",
         "url": "https://www.dreamlight-labs.com/de/festival/hikari-japan-festival-koln"
+      },
+      {
+        "title": "NATSU HIKARI Japan Festival Köln 2027 主催者案内",
+        "url": "https://www.dreamlight-labs.com/de/festival/natsu-hikari-koeln-2027"
       }
     ],
     "disclaimer_type": "event",
@@ -653,7 +657,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "gamescom",
@@ -693,6 +697,14 @@
       {
         "title": "gamescom 鉄道アクセス",
         "url": "https://www.gamescom.global/en/info/arrival/arrival-by-train"
+      },
+      {
+        "title": "gamescom 2027 開催日・開場時間",
+        "url": "https://www.gamescom.global/en/info/opening-times"
+      },
+      {
+        "title": "gamescom 公式開催実績",
+        "url": "https://www.gamescom.global/de/info/exhibitors/exhibit/facts-figures"
       }
     ],
     "disclaimer_type": "event",
@@ -723,7 +735,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "EKŌ-Haus",
@@ -760,6 +772,18 @@
       {
         "title": "EKŌ-Haus 見学・開館情報",
         "url": "https://eko-haus.de/en/visit/"
+      },
+      {
+        "title": "EKŌ-Haus 2026年末・2027年始の開館案内",
+        "url": "https://eko-haus.de/en/"
+      },
+      {
+        "title": "EKŌ-Haus 2027年1月23日の椅子席茶会",
+        "url": "https://eko-haus.de/en/eventmanager/2027-01-23_tea-ceremony-on-chairs/"
+      },
+      {
+        "title": "EKŌ-Haus 2027年2月20日の椅子席茶会",
+        "url": "https://eko-haus.de/en/eventmanager/2027-02-20_tea-ceremony-on-chairs/"
       }
     ],
     "disclaimer_type": "event",

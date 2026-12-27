@@ -74,7 +74,7 @@ official_sources:
 ![採掘設備（2013年撮影）](/assets/images/living/weekend-travel-01-03.webp "採掘設備（2013年撮影）")
 ![巻上塔と産業建築（2014年撮影）](/assets/images/living/weekend-travel-01-04.webp "巻上塔と産業建築（2014年撮影）")
 ![第12立坑の裏側（2013年撮影）](/assets/images/living/weekend-travel-01-05.webp "第12立坑の裏側（2013年撮影）")
-![水路に映る旧工場](/assets/images/living/weekend-travel-01-06.webp "水路に映る旧工場")
+![水路に映るツォルフェラインの旧コークス工場](/assets/images/living/weekend-travel-01-06.webp "水路に映るツォルフェラインの旧コークス工場（2005年撮影）")
 ![石炭の展示（2026年撮影）](/assets/images/living/weekend-travel-01-07.webp "石炭の展示（2026年撮影）")
 ![ビジターセンターへの赤いエスカレーター（2026年撮影）](/assets/images/living/weekend-travel-01-08.webp "ビジターセンターへの赤いエスカレーター（2026年撮影）")
 :::
@@ -210,7 +210,7 @@ official_sources:
 :::market-venue-gallery
 ![モンシャウの川沿いの木組み家屋と赤い花](/assets/images/living/monschau-half-timbered-houses-editorial-photo.webp "モンシャウの川沿いに並ぶ木組み家屋（2025年撮影）（撮影：J-Connect編集部）")
 ![丘の上から見下ろすモンシャウの町並み](/assets/images/living/monschau-hillside-overview-editorial-photo.webp "丘の上から見下ろすモンシャウの町並み（2025年撮影）（撮影：J-Connect編集部）")
-![モンシャウ城と旧市街](/assets/images/living/weekend-travel-08-02.webp "モンシャウ城と旧市街")
+![モンシャウ城と旧市街](/assets/images/living/weekend-travel-08-02.webp "モンシャウ城と旧市街（2010年撮影）")
 ![緑に囲まれたベレジーフの滝（2024年撮影）](/assets/images/living/weekend-travel-08-04.webp "緑に囲まれたベレジーフの滝（2024年撮影）")
 ![城の下にある旧採掘坑（2018年撮影）](/assets/images/living/weekend-travel-08-05.webp "城の下にある旧採掘坑（2018年撮影）")
 :::
@@ -250,7 +250,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![グローテ・マルクト広場（2020年撮影）](/assets/images/living/weekend-travel-10-02.webp "グローテ・マルクト広場（2020年撮影）")
 ![聖ステーフェンス教会（2017年撮影）](/assets/images/living/weekend-travel-10-03.webp "聖ステーフェンス教会（2017年撮影）")
 ![モーレン通りのテラス（2020年撮影）](/assets/images/living/weekend-travel-10-05.webp "モーレン通りのテラス（2020年撮影）")
-![ナイメーヘン中央駅](/assets/images/living/weekend-travel-10-06.webp "ナイメーヘン中央駅")
+![ナイメーヘン中央駅](/assets/images/living/weekend-travel-10-06.webp "ナイメーヘン中央駅（2018年撮影）")
 ![クローネンブルガー公園（2018年撮影）](/assets/images/living/weekend-travel-10-07.webp "クローネンブルガー公園（2018年撮影）")
 ![歴史ある旧計量所（2020年撮影）](/assets/images/living/weekend-travel-10-09.webp "歴史ある旧計量所（2020年撮影）")
 :::

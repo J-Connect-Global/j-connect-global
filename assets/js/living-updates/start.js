@@ -100,11 +100,39 @@ async function myUpdates(){
     render();
   });
   root.insertBefore(refresh,results);
-  let serial=0, owner;
+  // Opt in per tab only. No subscription, account identifier or article details leave My.
+  let serial=0, owner, timer, lastCheck=0;
+  const watch=button(t('このタブで更新を見守る','Watch for changes in this tab'),()=>{
+    if(timer)stopWatching();
+    else {
+      lastCheck=Date.now();
+      timer=setInterval(()=>{if(!document.hidden)checkAgain();},15*60*1000);
+      watch.setAttribute('aria-pressed','true');
+      watch.textContent=t('自動確認を停止','Stop watching');
+      refresh.click();
+    }
+  });
+  const title=document.title;
+  function stopWatching(){
+    clearInterval(timer);
+    timer=null;
+    document.title=title;
+    watch.textContent=t('このタブで更新を見守る','Watch for changes in this tab');
+    watch.setAttribute('aria-pressed','false');
+  }
+  function checkAgain(){
+    if(!timer||Date.now()-lastCheck<60000)return;
+    lastCheck=Date.now();
+    refresh.click();
+  }
+  watch.setAttribute('aria-pressed','false');
+  results.before(watch,el('small',t('Myの表示中は15分ごと、タブに戻ったときは前回から1分以上で再確認します。変更件数はタブ名に表示します。','Checks every 15 minutes while My is visible and on return after a minute. The tab title shows the change count.')));
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkAgain();});
   async function render(){
     const n=++serial;
     const storage=currentStorage();
     if(storage.owner!==owner){
+      if(owner!==undefined)stopWatching();
       owner=storage.owner;
       results.replaceChildren();suggestions.replaceChildren();note.replaceChildren();
       root.parentElement.querySelector('summary').textContent=t('続報・保存記事の変更','Followed updates');
@@ -196,6 +224,7 @@ async function myUpdates(){
       alert.setAttribute('role','status');
       list.prepend(alert);
     }
+    if(timer)document.title=updated?'('+updated+') '+title:title;
     results.replaceChildren(list);
     suggestions.replaceChildren(choices);
     if(choices.childElementCount)suggestions.prepend(el('strong',t('テーマ・ブックマークから選ぶ','Choose a topic or bookmark')));
@@ -235,6 +264,39 @@ async function init(){
   if(/\/(?:elterngeld-guide-germany|birth-procedures-germany)\/$/.test(route))return (await import('./explore.js')).forms(api,body);
   const move=route==='living/anmeldung-guide/';
   const trip=/^events\/(cologne-christmas-markets-2026-guide|nrw-christmas-market-day-trips-2026)\/$/.test(route);
+  if(!move && /^(?:events\/|living\/[^/]+-(?:travel-guide|weekend-trip)\/)/.test(route)){
+    const headings=[...body.querySelectorAll('h2[id],h3[id]')].filter(h=>h.textContent.trim());
+    if(headings.length){
+      const box=panel(body,t('旅の条件から記事内を探す','Find sections for your trip'),'trip-interests',true);
+      const controls=el('div',undefined,'jcu-row'), hits=status(box);
+      hits.before(controls);
+      const choices=[
+        [t('雨の日','Rainy day'),'雨天 雨の日 屋内 室内 美術館 博物館 rainy rain indoor indoors museum museums'],
+        [t('子連れ','With children'),'子連れ 子ども ベビーカー family children kids stroller'],
+        [t('公共交通','Public transport'),'アクセス 電車 鉄道 バス 最寄駅 train trains bus transport station'],
+        [t('予算','Budget'),'無料 料金 予算 入場料 cost costs budget prices free tickets']
+      ];
+      for(const [label,terms] of choices){
+        const control=button(label,()=>{
+          control.setAttribute('aria-pressed',String(control.getAttribute('aria-pressed')!=='true'));
+          const query=choices.filter((_,i)=>controls.children[i].getAttribute('aria-pressed')==='true').map(c=>c[1]).join(' ');
+          for(const b of controls.children)b.textContent=(b.getAttribute('aria-pressed')==='true'?'✓ ':'')+b.textContent.replace(/^✓ /,'');
+          hits.replaceChildren();
+          if(!query)return;
+          const ranked=suggestQuestions(headings.map(h=>h.textContent),query);
+          if(!ranked.length)hits.textContent=t('該当する見出しがありません。','No matching headings.');
+          for(const i of ranked){
+            const h=headings[i];
+            hits.append(el('p'));
+            hits.lastElementChild.append(link(h.textContent.trim(),'#'+encodeURIComponent(h.id)));
+          }
+        });
+        control.setAttribute('aria-pressed','false');
+        controls.append(control);
+      }
+      box.prepend(el('small',t('複数選択できます。選んだ条件に近い見出しを最大2件表示します。天気はご自身で選択してください。','Select one or more interests for up to two related headings. Weather is a manual choice.')));
+    }
+  }
   if(trip||move){
     const root=panel(body,move?t('転入届 ｜ 市と日付で窓口を比較','Registration · Compare offices by city and date'):t('訪問日から開いている会場を探す','Which markets are open on your date?'),'visit-planner',true);
     const card=el('div');root.append(card);

@@ -146,13 +146,13 @@ export function reportDay(site,date,today,trip) {
   if(!Number.isFinite(time)||new Date(time).toISOString().slice(0,10)!==date ||
       date>today || Date.parse(today)-time>90*86400000) return false;
   const key=site==='heumarkt' ? 'heu' : site;
-  return !trip || trip(date,site==='dus'?'family':'cologne').some(row=>row.key===key && row.status==='match');
+  return !trip || trip(date,['dus','mon','mun','mer','val','maa'].includes(site)?'family':'cologne').some(row=>row.key===key && row.status==='match');
 }
 export function countReports(items, visible, today, trip) {
   const counts = new Map(), seen = new Set();
   for (const row of items) {
     if(!row || !visible(row,false)) continue;
-    const match = String(row.body||'').match(/(?:^|\n)\[JC-ACCESS (port|dom|heumarkt|dus) (\d{4}-\d\d-\d\d) (yes|no)\](?:\r?\n|$)/);
+    const match = String(row.body||'').match(/(?:^|\n)\[JC-ACCESS (port|dom|heumarkt|dus|mon|mun|mer|val|maa) (\d{4}-\d\d-\d\d) (yes|no)\](?:\r?\n|$)/);
     if(!match || !row.id || seen.has(row.id)) continue;
     const [,site,date,answer] = match;
     if(!reportDay(site,date,today,trip)) continue;

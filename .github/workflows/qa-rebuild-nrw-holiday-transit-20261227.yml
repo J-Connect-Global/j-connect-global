@@ -1,0 +1,79 @@
+name: Verify Düsseldorf New Year transport guidance
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-rebuild-nrw-holiday-transit-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/rebuild-nrw-holiday-transit-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Check both publication drafts for museum admissions and holiday hours
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          for lang, tokens in {
+              "ja":["SB50・780・782・785","大晦日用の運行","1月1日は日曜ダイヤ"],
+              "en":["SB50, 780, 782 and 785","21:00 to 05:00","Sunday timetable"],
+          }.items():
+              src = Path(f"germany/{lang}/events/nrw-christmas-markets-after-christmas-2026/index.html").read_text()
+              for token in tokens:
+                  assert token in src, (lang, token)
+              for url in ["https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2","https://www.rheinbahn.de/fahren/verbindungen/weihnachten"]:
+                  assert url in src, (lang, url)
+              print("Brussels",lang,"verified")
+          PY
+      - name: Record regenerated public files
+        run: |
+          python3 - <<'PY'
+          import base64
+          import difflib
+          import json
+          import subprocess
+          from pathlib import Path
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          import re
+          allowed = {"sitemap.xml", "content/registry/events.json", "assets/data/search-index-en.json", "assets/data/search-index.json"}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
+          assert {"germany/ja/events/nrw-christmas-markets-after-christmas-2026/index.html","germany/en/events/nrw-christmas-markets-after-christmas-2026/index.html"} <= set(changed), changed
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('AMS_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('AMS_CHUNK', encoded[index:index + 3000])
+              print('AMS_END', path)
+          PY
+      - run: npm run validate

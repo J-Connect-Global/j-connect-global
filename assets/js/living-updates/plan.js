@@ -242,6 +242,10 @@
     }
     const extra=el('div');
     if(isMove){
+      extra.append(el('strong',t('ベルリンとミュンヘンの住民登録','Registration in Berlin and Munich')),
+        el('p',t('日別判定の対象外です。必要書類、オンライン申請の条件、窓口の予約は各市の案内で確認してください。','Outside the date comparison. Check each city’s documents, online options and appointments.')),
+        link(t('ベルリン市の住民登録','Berlin registration'),'https://service.berlin.de/dienstleistung/120686/'),
+        el('span',' · '),link(t('ミュンヘン市の住民登録','Munich registration'),'https://stadt.muenchen.de/service/info/burgerburo-ruppertstrasse/1063480/'),el('hr'));
       extra.append(el('strong',t('ボンへ転入する場合','Moving to Bonn')),
         el('p',t('窓口は予約制です。上の2市の日別判定には含まれません。希望日の空き状況は市のページで確認してください。','In-person registration requires an appointment. The date comparison above covers Cologne and Düsseldorf only. Check availability with Bonn.')),
         link(t('ボン市の必要書類と予約','Bonn documents and appointments'),'https://www.bonn.de/vv/produkte/Anmeldung-nach-dem-Meldegesetz'));

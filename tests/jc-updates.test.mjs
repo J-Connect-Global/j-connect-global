@@ -84,6 +84,11 @@ test('publisher pairs each language with its own optional index and excludes noi
     assert.deepEqual(row.slice(0,2),['窓口',lang==='ja'?'窓口':'Office']);
   }
 });
+test('additional markets use the family schedule and exclude closed visits',()=>{
+  const rows=['mon','mun','mer','val','maa'].map(id=>({id,body:'[JC-ACCESS '+id+' 2026-12-05 yes]'}));
+  const open=(day,group)=>group==='family'?rows.map(({id})=>({key:id,status:id==='mon'?'closed':'match'})):[];
+  assert.deepEqual([...countReports(rows,()=>true,'2026-12-27',open).keys()],['mun','mer','val','maa']);
+});
 test('no calendar guess or stale season extrapolation',()=>{
   const key='events/cologne-christmas-markets-2026-guide/';
   assert.equal(nextSeason(key,{}),'');

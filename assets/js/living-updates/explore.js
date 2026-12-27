@@ -40,6 +40,9 @@ const fold = text => text.normalize('NFKC').toLowerCase()
   .replace(/[äöüó]/g,c=>({ä:'a',ö:'o',ü:'u',ó:'o'})[c]).replace(/ß/g,'ss')
   .replace(/['’]s\b/g,'').replace(/[-‐‑–]/g,' ').replace(/\s+/g,' ').trim();
 const aliases = [
+  '砂漠|desert|wüste|沙漠','草原|savanna|savannah|savanne','砂浜|beach|strand|ビーチ',
+  '海|sea|meer|ocean','ヤシ|palm|palm trees|palmen|椰子','ピラミッド|pyramid|pyramids|pyramiden',
+  'モスク|mosque|moschee','エジプト|Egypt|Ägypten','トルコ|Turkey|Türkiye|Türkei',
   'ゾウ|elephant|象|elephants|elefant|elefanten','滝|waterfall|たき|waterfalls|wasserfall',
   '砂丘|dune|dunes|düne','気球|balloon|熱気球|hot air balloon|balloons','遺跡|ruins|ruin',
   'ケニア|Kenya','ボツワナ|Botswana','ザンビア|Zambia','ジンバブエ|Zimbabwe',
@@ -183,6 +186,13 @@ export function forms({t,panel,el,link,button},body){
   }
   dates.forEach((s,i)=>bar.append(button('ab '+s,()=>render(i))));
   render(1);
+  const history=el('details');
+  history.append(el('summary',t('変更点をすべて見る','Review all changes by edition')));
+  rows.slice(0,-1).forEach((items,i)=>{
+    history.append(el('strong',dates[i]+' → '+dates[i+1]));
+    for(const [field,text] of items)history.append(el('p',field+' · '+text));
+  });
+  root.append(history);
   const annex=el('details');
   annex.append(el('summary',t('別紙を見比べる（NRW公式PDF）','Compare supporting forms (NRW PDFs)')));
   annex.append(el('p',t('出生後の収益計算','Profit after birth')),link('PDF · nach Geburt','https://www.familienportal.nrw/sites/default/files/2024-03/Gewinnermittlung%20nach%20Geburt%20BEEG%20NRW%20Stand%20April%202024.pdf'));
@@ -193,12 +203,12 @@ export function forms({t,panel,el,link,button},body){
   root.append(el('small',t('空欄の公式様式の主な差です。旧版の受理、個別の受給資格、必要な添付書類は担当窓口に確認してください。','Selected differences in blank official forms. Ask the office about older versions, eligibility and documents for your case.')),link(t('NRW州の申請案内・最新版','NRW application portal and latest forms'),'https://www.familienportal.nrw/de/elterngeld'));
 }
 
-const places={dus:['デュッセルドルフ中心部','Central Düsseldorf'],port:['ケルン港','Cologne Harbour'],dom:['大聖堂前','Cathedral market'],heumarkt:['ホイマルクト','Heumarkt']};
+const places={mon:['モンシャウ旧市街','Monschau Old Town'],mun:['ミュンスター市庁舎','Münster Town Hall'],mer:['メローデ城','Merode Castle'],val:['ファルケンブルフ市営洞窟','Valkenburg Gemeentegrot'],maa:['マーストリヒトの物販市','Maastricht gift stalls'],dus:['デュッセルドルフ中心部','Central Düsseldorf'],port:['ケルン港','Cologne Harbour'],dom:['大聖堂前','Cathedral market'],heumarkt:['ホイマルクト','Heumarkt']};
 function todayBerlin(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin'}).format(new Date());}
 export async function reports({main,base,t,el,panel,link,status}){
   // Keep the search, filters and list controls aligned with the jobs directory.
   const guide=main.querySelector('.community-guide');
-  const root=panel(guide||main.lastElementChild,t('ケルンとデュッセルドルフの冬 ｜ ベビーカーで入れましたか？','Cologne and Düsseldorf · Could you enter with a stroller?'),'access-reports',!!guide);
+  const root=panel(guide||main.lastElementChild,t('冬の9会場 ｜ ベビーカーで入れましたか？','Nine winter markets · Could you enter with a stroller?'),'access-reports',!!guide);
   root.append(el('p',t('2026/27年冬の各会場の開催日で、過去90日以内の訪問報告を集計。読者の訪問時の経験で、公式の通行保証ではありません。','Public visits reported for scheduled market days in winter 2026/27 within the past 90 days. Individual visits do not establish current accessibility.')));
   const summary=status(root);
   root.append(link(t('ケルン港のバリアフリー案内','Official harbour access information'),'https://hafen-weihnachtsmarkt.de/de/besuch'),
@@ -234,7 +244,7 @@ export async function reports({main,base,t,el,panel,link,status}){
   root.parentElement.addEventListener('toggle',load);load();
 }
 export function draft({t,el,button,status}){
-  const match=new URLSearchParams(location.search).get('jcVisit')?.match(/^(port|heumarkt|dom|dus)-(yes|no)$/);
+  const match=new URLSearchParams(location.search).get('jcVisit')?.match(/^(port|heumarkt|dom|dus|mon|mun|mer|val|maa)-(yes|no)$/);
   const form=document.querySelector('#postForm');
   if(!match||!form)return;
   const [,site,choice]=match;

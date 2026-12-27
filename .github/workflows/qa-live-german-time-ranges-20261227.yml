@@ -1,0 +1,85 @@
+name: Verify the German listening templates in production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-german-time-ranges-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.head_ref == 'qa/live-german-time-ranges-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - name: Check both editions at three widths
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+
+          const origin = 'https://j-connect-global.com';
+          const expected = '08fa2721c07ea011ff1180fabbffcba252a0f5a3';
+          const manifest = async () => {
+            const response = await fetch(origin + '/deployment-manifest.json?verify=' + Date.now(), { cache: 'no-store' });
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          };
+          let live;
+          for (let attempt = 0; attempt < 190; attempt++) {
+            live = await manifest();
+            if (live === expected) break;
+            await new Promise(resolve => setTimeout(resolve, 5000));
+          }
+          assert.equal(live, expected, 'deployed commit');
+
+          const browser = await chromium.launch();
+          const slugs = ['landlord-housing-email-phrases', 'kita-school-inquiry-phrases'];
+          const cases = slugs.flatMap(slug => ['ja', 'en'].flatMap(lang => [390, 768, 1440].map(width => [slug, lang, width])));
+          try {
+            for (const [slug, lang, width] of cases) {
+              const page = await browser.newPage({ viewport: { width, height: 900 } });
+              try {
+                await page.addInitScript(() => {
+                  localStorage.setItem('jconnect_cookie_consent', 'denied');
+                  window.jconnectTestSpeech = [];
+                  Object.defineProperty(window, 'SpeechSynthesisUtterance', { configurable: true, value: class {
+                    constructor(text) { this.text = text; }
+                  }});
+                  Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: {
+                    getVoices: () => [], cancel: () => {},
+                    speak: utterance => { window.jconnectTestSpeech.push(utterance.text); utterance.onend?.(); }
+                  }});
+                });
+                await page.route('**/assets/audio/de/catalog.js*', route => route.fulfill({ contentType: 'application/javascript', body: 'window.JCGermanClips = {};' }));
+                const response = await page.goto(origin + '/germany/' + lang + '/learn-german/' + slug + '/?qa=' + expected.slice(0,8), { waitUntil: 'domcontentloaded', timeout: 25000 });
+                assert.equal(response.status(), 200);
+                assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                const mail = page.locator('[data-learn-mail]').filter({ hasText: 'von [Uhrzeit] bis [Uhrzeit]' });
+                const example = mail.locator('[data-learn-device-speech]');
+                assert.equal(await example.count(), 1);
+                assert.match(await example.getAttribute('data-learn-spoken'), /von 10 Uhr bis 14 Uhr/);
+                await mail.getByRole('button', { name: lang === 'ja' ? 'ドイツ語を聞く' : 'Listen in German', exact: true }).click();
+                await page.waitForFunction(() => window.jconnectTestSpeech.length === 1);
+                assert.match(await page.evaluate(() => window.jconnectTestSpeech[0]), /von 10 Uhr bis 14 Uhr/);
+                assert.ok((await mail.innerText()).includes('von [Uhrzeit] bis [Uhrzeit]'));
+                assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+                console.log('PASS', slug, lang, width);
+              } finally {
+                await page.close();
+              }
+            }
+            assert.equal(await manifest(), expected, 'deployed commit after verification');
+            console.log(JSON.stringify({ sha: expected, verified: cases.length }));
+          } finally {
+            await browser.close();
+          }
+          JS

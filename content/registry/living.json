@@ -2512,7 +2512,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "コペンハーゲン",
@@ -2551,6 +2551,22 @@
       {
         "title": "Designmuseum Danmark - Accessibility",
         "url": "https://designmuseum.dk/en/accessibility/"
+      },
+      {
+        "title": "地下鉄M2：空港から中心部への行き方（2026年12月27日確認）",
+        "url": "https://m.dk/en/travel-with-the-metro/city-express-the-easiest-ways-to-travel/"
+      },
+      {
+        "title": "コペンハーゲン空港：鉄道の乗り場（2026年12月27日確認）",
+        "url": "https://public.cph.dk/en/parking-transport/bus-train-metro-taxi/train"
+      },
+      {
+        "title": "DOT：City Pass Smallの対象ゾーン（2026年12月27日確認）",
+        "url": "https://dinoffentligetransport.dk/en/find-tickets/day-tickets/city-pass"
+      },
+      {
+        "title": "メトロ：空港加算と切符（デンマーク語）（2026年12月27日確認）",
+        "url": "https://m.dk/da/rejs-med-metroen/billetter/"
       }
     ],
     "disclaimer_type": "tourism",

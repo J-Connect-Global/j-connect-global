@@ -7,7 +7,7 @@ city: "Köln"
 location: "Carlswerk Victoria & Club Volta Köln"
 event_date: "2026-08-22 09:00-21:00"
 published_at: "2026-06-29"
-updated_at: "2026-08-30"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 next_review: "2027-03-01"
 summary: "ケルンのNATSU HIKARI 2026を、アニメ、音楽、茶、食、マーケットが同居する現代の日本文化イベントとして紹介。二つの会場が作る雰囲気と文化の交わりを読み解きます。"
@@ -20,6 +20,11 @@ image: "/assets/img/events/natsu-hikari-editorial-v2.webp"
 image_alt: "工業建築のホールでライブ、フード、マーケットを楽しむ日本文化フェスティバルの編集イラスト"
 image_caption: "編集イラスト。実際の会場写真や当日のプログラムを再現したものではありません。"
 image_credit: "AI-generated editorial illustration / J-Connect"
+official_sources:
+  - title: "NATSU HIKARI Japan Festival Köln"
+    url: "https://www.dreamlight-labs.com/de/festival/hikari-japan-festival-koln"
+  - title: "NATSU HIKARI Japan Festival Köln 2027 主催者案内"
+    url: "https://www.dreamlight-labs.com/de/festival/natsu-hikari-koeln-2027"
 ---
 
 # NATSU HIKARI Japan Festival Köln 2026｜ケルンで交わる日本文化
@@ -27,6 +32,10 @@ image_credit: "AI-generated editorial illustration / J-Connect"
 8月22日のケルン会場の記録です。2026年は会場ごとに終了時刻が異なり、物販はClub Voltaが17時、Carlswerk Victoriaが21時まででした。次回は目当ての店がどちらの建物にあるかを先に調べ、帰りに寄れるかをその店の終了時刻から逆算しましょう。
 
 [2026年の会場別案内](https://www.dreamlight-labs.com/de/festival/hikari-japan-festival-koln)
+
+次回のケルン開催は2027年7月24日（土）・25日（日）の2日間です。主催者の案内では両日9:00〜22:00、会場はケルン・ミュールハイムのCarlswerk VictoriaとClub Volta（Schanzenstraße 6–20）。ワークショップや出演者が目当てなら、日別プログラムと会場を確かめてから、その日の券を選びましょう。
+
+[NATSU HIKARI Japan Festival Köln 2027 主催者案内](https://www.dreamlight-labs.com/de/festival/natsu-hikari-koeln-2027)
 
 この記事は、ケルンで企画されたNATSU HIKARI 2026を、チケットの比較だけでなく、アニメ、音楽、茶、食、マーケットが同じ日に交わる現代の日本文化イベントとして紹介します。日本文化に関心がある人や、ドイツで日本がどう表現されるかを見たい人向けです。伝統とポップカルチャーが並ぶことで、どんな発見や違和感が生まれるのかを考えられます。
 

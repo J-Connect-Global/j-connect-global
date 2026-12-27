@@ -178,7 +178,7 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 
 旧宮殿の東側にある広場では、約10棟の屋台に古書、時計、ジュエリー、磁器などが集まります。大きな市場の食べ歩きに、品物を一つずつ眺める時間を加えたい人に向いています。年代や状態、持ち帰りの梱包は、気になる品を見つけた店で確認しましょう。
 
-2026年の骨董・工芸市は**11月25日〜12月23日、日〜木11:00〜21:00、金・土11:00〜22:00**。通年の土曜の蚤の市とは開催日程が異なります。写真は広場を知るための通常市の記録で、今年の冬の会場写真ではありません。[主催者の品目紹介](https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/antik-und-kunsthandwerkermarkt) ／ [運営者の2026年日程](https://www.maerkte-stuttgart.de/antik-und-kunsthandwerkermarkt/)
+2026年の骨董・工芸市は**11月25日〜12月23日、日〜木11:00〜21:00、金・土11:00〜22:00**で終了しました。カール広場を年始に訪れるなら、別の催しである通年の蚤の市が2027年1月2日（土）に再開予定です。通常は土曜8:00〜16:00。昼前に品物を見てから、旧宮殿側へ歩くと無理なく回れます。[主催者の品目紹介](https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/antik-und-kunsthandwerkermarkt) ／ [運営者の2026年日程](https://www.maerkte-stuttgart.de/antik-und-kunsthandwerkermarkt/) ／ [土曜市の再開案内（2026-12-26確認）](https://www.flohmarkt-karlsplatz.de/service/aktuell/)
 
 ## 初めて・短時間・子ども連れのモデルコース
 

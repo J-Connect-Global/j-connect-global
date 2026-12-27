@@ -78,7 +78,7 @@ jobs:
             return {status:response.status,challenge};
           }
           const domain=project+'.pages.dev';
-          for(const prefix of ['preview-1136','b48908b3']){
+          for(const prefix of ['preview-1222','b8563314']){
             for(const path of paths){
               const {status,challenge}=await check(prefix+'.'+domain,path);
               console.log(prefix,path.split('?')[0],status);
@@ -165,6 +165,22 @@ jobs:
                   await slot.waitFor({timeout:15000});
                   assert.equal(await slot.getAttribute('href'),base+'advertising/');
                   assert.equal(await page.locator('.jc-ad--paid').count(),0);
+                  // Exercise the real deployed module with lifecycle events, without leaving the page.
+                  const settings=page.waitForResponse(r=>r.url()===origin+'/assets/data/advertising.json',{timeout:15000});
+                  const oldSlots=await page.evaluate(()=>{
+                    window.dispatchEvent(new PageTransitionEvent('pagehide',{persisted:true}));
+                    window.dispatchEvent(new PageTransitionEvent('pageshow',{persisted:true}));
+                    return document.querySelectorAll('.jc-ad').length;
+                  });
+                  assert.equal(oldSlots,0,'Stale slot survived restoration');
+                  const fresh=await settings;
+                  assert.equal(fresh.status(),200);
+                  assert.deepEqual((await fresh.json()).config,data.config);
+                  await slot.waitFor({timeout:15000});
+                  assert.equal(await page.locator('.jc-ad').count(),1);
+                  assert.equal(await slot.getAttribute('href'),base+'advertising/');
+                  assert.equal(await page.locator('link[href="/assets/css/advertising.css"]').count(),1);
+                  console.log('Restored house slot',lang,width,path.split('?')[0]);
                   const box=await slot.boundingBox();
                   assert(box && box.x>=-1 && box.x+box.width<=width+1 && box.height>0);
                 }

@@ -35,7 +35,7 @@ official_sources:
 
 # デュッセルドルフ発の週末旅行33選｜日帰り・1泊2日・2泊3日で巡る5か国
 
-土曜の朝にデュッセルドルフを出て夕食までに帰りたいなら、駅前に博物館があるフェンロー。森を抜けてエルツ城を訪ねるなら、車を降りてから歩く時間まで取れる1泊が向いています。ドイツ在住の家族や友人同士が、使える休日と交通手段から行き先を選べるよう、近隣5か国の33か所を比べました。
+夕食までに戻るなら、駅前に博物館があるフェンローへ。車を降りて森を歩くエルツ城は1泊あるとゆとりが持てます。休日の日数と交通手段から、近隣5か国の33か所を比べて選べます。
 
 ## 日数と同行者から選ぶ早見表
 
@@ -49,9 +49,9 @@ official_sources:
 | 小さな子と2泊 | ハールレム、ブルージュ | 同じ宿に戻れる。朝と夕方に散策を分けやすい |
 | 年末年始にも開館日を照合して選ぶ | ヴィアンデン、ハールレム | 城と科学・美術の博物館。12月25日、1月1日はどちらも休館 |
 
-**時間の読み方**　車はデュッセルドルフ市街発、鉄道は中央駅（Düsseldorf Hbf）発の片道の計画目安です。道路の休憩・駐車待ち、駅から先の徒歩は別に見込みます。各欄に終点とバス接続を示しました。週末工事や国際列車の接続で幅を超える日もあるため、予約時には帰りの便も一緒に検索してください。
+**時間の読み方**　片道は車ならデュッセルドルフ市街、鉄道なら中央駅発の目安。休憩・駐車待ち・駅からの徒歩は別です。各欄に終点とバス接続を記載。週末工事や国際線の接続を考え、往復とも予約前に確認を。
 
-**予算の読み方**　各地の金額は大人1人・現地1日分の飲食と見学に充てる編集部の予算案です。宿泊、往復交通、駐車、買い物は別。家族で見積もるときは、子どもの食費と、施設ごとの年齢別料金を足します。たとえば大人2人で1泊、現地費を1人1日€35、部屋代を仮に€110と置くと、2日分で€250。ここに実際の往復運賃または燃料・駐車代を加えます。
+**予算の読み方**　表示額は大人1人の1日分の飲食・見学費。宿泊・往復交通・駐車・買い物と、子どもの食費・入場料は別です。例は大人2人の1泊2日。1人1日€35と部屋代€110で€250。往復運賃または燃料・駐車代を足します。
 
 冬の旅行は日付によって選択肢が変わります。12月の広場と屋台は[ヨーロッパのクリスマス3都市](/germany/ja/living/europe-christmas-cities-from-nrw/)、晴れた日の日帰りは[NRWの冬景色4コース](/germany/ja/living/nrw-winter-scenic-day-trips/)、12月31日と1月1日の屋内施設は[年末年始の家族旅行](/germany/ja/living/germany-new-year-family-trips/)で比べられます。
 
@@ -262,7 +262,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### アーネム（Arnhem）
 
-野外博物館でオランダ各地の家屋や農場をたどる。午前は園内図から興味のある家を二つ選び、午後は園内トラムの運行日に合わせて遠い展示へ。
+野外博物館で家屋と農場を見学。園内図で家を二つ選び、遠い展示へは運行日のトラムで。
 
 :::market-venue-gallery
 ![アーネムの野外博物館にあるベールタの農家](/assets/images/living/t022-arnhem.webp "アーネムの野外博物館にあるベールタの農家（2014年撮影）")
@@ -273,10 +273,10 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![フェルウェの製紙水車（2014年撮影）](/assets/images/living/weekend-travel-11-07.webp "フェルウェの製紙水車（2014年撮影）")
 :::
 
-- **オランダ・片道**　車 1時間15分～1時間40分。鉄道・バス Arnhem Centraalまで1時間15分～1時間50分。園へはさらに市バス3番。
-- **おすすめの季節・子連れ**　冬の特別期は2027年1月10日まで。1月11日〜2月12日は全園休園。再開後の閑散期は歴史的建物の内部を見られず、園内トラムも休止。入園日と公開範囲を先に確認。
-- **現地予算と予約**　大人1人1日€30～55。公式Ticket shopで訪問日を選択。駅からはOpenluchtmuseum停留所下車。
-- **現地の目印**　Nederlands Openluchtmuseum, Hoeferlaan 4, Arnhem。[施設・観光局の公式案内](https://www.openluchtmuseum.nl/nl/openingstijden) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Nederlands%20Openluchtmuseum%2C%20Hoeferlaan%204%2C%20Arnhem%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **オランダ・片道**　車 1時間15分～1時間40分。RE19直通はArnhem Centraalまで約1時間50分。園へは市バス3番、降車後約450m。
+- **おすすめの季節・子連れ**　冬期は2027年1月10日まで。大晦日は全館17時まで、元日と1月11日〜2月12日は休園。再開後の閑散期は建物内部とトラムは休止。
+- **現地予算と予約**　大人1日€30～55。公式サイトで日付指定。停留所はOpenluchtmuseum。
+- **現地の目印**　Nederlands Openluchtmuseum, Hoeferlaan 4, Arnhem。[施設・観光局の公式案内](https://www.openluchtmuseum.nl/nl/openingstijden) ／ [RE19時刻表（12月26日確認）](https://www.vias-online.de/wp-content/uploads/sites/5/2026/12/NRN_RE19_Kundenfahrplan_13_12_2026_12_06_2027.pdf) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Nederlands%20Openluchtmuseum%2C%20Hoeferlaan%204%2C%20Arnhem%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### マーストリヒト（Maastricht）
 
@@ -319,7 +319,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ルーヴェン（Leuven）
 
-駅からBondgenotenlaanを通って市庁舎前のGrote Marktへ。昼食後は大ベギン会院の小橋と赤れんがの路地へ。
+駅から市庁舎、昼食後に大ベギン会院の小橋と赤れんがの路地へ。
 
 :::market-venue-gallery
 ![ルーヴェンの大ベギン会院を流れるディル川](/assets/images/living/t022-leuven.webp "ルーヴェンの大ベギン会院を流れるディル川（2017年撮影）")
@@ -332,9 +332,9 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![ディル川と家並み](/assets/images/living/weekend-travel-14-12.webp "ディル川と家並み")
 :::
 
-- **ベルギー・片道**　車 2〜2時間45分。鉄道・バス 2時間20分〜3時間40分。Liège-Guilleminsで国内ICへ乗換。
-- **おすすめの季節・子連れ**　会院は住宅地で路地は石畳。2026年12月31日は無料の植物園を先に（16時閉園）。元日は植物園休園、会院の散策へ。
-- **現地予算と予約**　大人1人1日€15〜35。散策無料。歴史を聞けるKU Leuvenの週末ガイドは一般€15、予約制。
+- **ベルギー・片道**　車2〜2時間45分、公共交通2時間20分〜3時間40分。リエージュで国内ICに乗換。
+- **おすすめの季節・子連れ**　会院の路地は石畳。大晦日は無料の植物園が16時閉園。雨ならM美術館も11〜16時。元日は両方休み、会院へ。[M美術館（12/27確認）](https://www.mleuven.be/en/plan-your-visit/opening-hours-closing-days)
+- **現地予算と予約**　1日€15〜35。会院無料、大学の週末ガイド€15（要予約）。
 - **現地の目印**　大ベギン会院、Groot Begijnhof, 3000 Leuven。[施設・観光局の公式案内](https://www.kuleuven.be/heritage/buildings-and-monuments/grand-beguinage/visit) ／ [植物園の開園日（2026-12-26確認）](https://www.visitleuven.be/en/contact/kruidtuin?start_date=1798412400) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E3%83%99%E3%82%AE%E3%83%B3%E4%BC%9A%E9%99%A2%E3%80%81Groot%20Begijnhof%2C%203000%20Leuven%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ## 1泊2日で行く15か所
@@ -343,7 +343,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ルール湖｜シュヴァメナウエル桟橋
 
-初日はHeimbachの町、翌日はダム湖へ。SchwammenauelからRurbergへ船で渡り、対岸で散策する場合は戻りの船がある日を選ぶ。
+初日はHeimbachの町、翌日はダム湖へ。冬は船が休みなので、シュヴァメナウエル側から湖を眺める。
 
 :::market-venue-gallery
 ![シュヴァメナウエル桟橋に停泊するルール湖の遊覧船](/assets/images/living/t022-rursee.webp "シュヴァメナウエル桟橋に停泊するルール湖の遊覧船（2021年撮影）")
@@ -357,13 +357,13 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ドイツ・片道**　車 1時間25分〜2時間。鉄道・バス 2時間45分〜4時間。DürenからHeimbachへ、桟橋まで季節バスなどを接続。
-- **おすすめの季節・子連れ**　遊覧船運航期の晩春〜初秋。幼児連れは岸に上がらず往復する案も。風が強いデッキでは防寒着、下船時には桟橋と陸の段差を確認。
-- **現地予算と予約**　大人1人1日€25〜55。運航会社のFahrplan・Fahrpreiseで桟橋と営業日を照合。2026年はSchwammenauel–Rurberg片道€10.40、往復€16（大人）。
-- **現地の目印**　Schwammenauel 12、52396 Heimbach/Eifel。[施設・観光局の公式案内](https://www.rursee-schifffahrt.de/anleger-und-haltestellen/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Schwammenauel%2012%E3%80%8152396%20Heimbach/Eifel%20%E3%83%89%E3%82%A4%E3%83%84)
+- **おすすめの季節・子連れ**　遊覧船は2027年3月20日再開予定。対岸で降りるなら帰りの便を先に確認。幼児連れは船だけで往復する案も。
+- **現地予算と予約**　大人1日€25〜55が目安。片道€10.40・往復€16は2026年の例。2027年は乗船日と料金を運航会社で確認。
+- **現地の目印**　Schwammenauel 12、52396 Heimbach/Eifel。[遊覧船の時刻（12月26日確認）](https://www.rursee-schifffahrt.de/fahrplan-schiffe/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Schwammenauel%2012%E3%80%8152396%20Heimbach/Eifel%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### ヴィアシェム｜森のエルツ城
 
-到着日はモーゼル川沿いに泊まり、翌朝に森の谷に立つ城へ。駐車場から城の全景が見える道と城内見学を組み合わせる。
+翌朝、展望台から谷の城を見渡して城内へ。
 
 :::market-venue-gallery
 ![森に囲まれたエルツ城](/assets/images/living/t022-eltz.webp "森に囲まれたエルツ城（2016年撮影）")
@@ -376,14 +376,14 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![ハイキングコースからの眺め（2024年撮影）](/assets/images/living/weekend-travel-16-08.webp "ハイキングコースからの眺め（2024年撮影）")
 :::
 
-- **ドイツ・片道**　車 1時間40分〜2時間20分＋駐車場から徒歩。鉄道・バス 3〜4時間30分。Koblenz・Hatzenport経由、運行日に365番バスで城の駐車場へ。城門までは別。
-- **おすすめの季節・子連れ**　春の開城後〜秋。城内は階段が続く。歩き始めの子には抱っこひもが便利。森の往復を短くしたい人はシャトル運行を確認。
-- **現地予算と予約**　大人1人1日€30〜55。冬は城内閉鎖。公式案内では次期開城は2027年3月21日予定。見学日を決める前にÖffnungszeiten & Ticketsを確認。
-- **現地の目印**　Burg Eltz 1、56294 Wierschem。[施設・観光局の公式案内](https://burg-eltz.de/de/startseite) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Burg%20Eltz%201%E3%80%8156294%20Wierschem%20%E3%83%89%E3%82%A4%E3%83%84)
+- **ドイツ・片道**　車 約2時間、鉄道・バス 約3〜4時間半。VRMの独語時刻表ではハッツェンポルト発365番の城停留所行きは3月26日から。再開直後は車か予約タクシーを。
+- **おすすめの季節・子連れ**　駐車場1から徒歩かシャトル。見学は2時間半以上。城内は階段が多く、乳幼児は抱っこひもが便利。
+- **現地予算と予約**　1日€30〜55目安。城は2027年3月20日まで休館、21日再開予定。料金とシャトルは訪問日で確認。
+- **現地の目印**　Burg Eltz 1、56294 Wierschem。[施設・観光局の公式案内](https://burg-eltz.de/de/startseite) ／ [365番の2027年時刻表（PDF）](https://www.vrminfo.de/fileadmin/data/pdf/fahrplanbuecher/2027/faltplaene/365_FPL.pdf) ／ [滞在時間と階段のFAQ](https://burg-eltz.de/de/fragen-und-antwort) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Burg%20Eltz%201%E3%80%8156294%20Wierschem%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### コッヘム｜モーゼルの城下町
 
-初日は橋を渡って対岸からライヒスブルク城と川を一枚の景色に。翌日はMarktplatzから城へ歩き、ガイド見学の後に旧市街で昼食。
+初日は対岸から城と川を眺め、翌日はマルクト広場から城へ。
 
 :::market-venue-gallery
 ![葡萄畑の丘の上に立つライヒスブルク城とコッヘムの家並み](/assets/images/living/cochem-reichsburg-town-editorial-photo.webp "コッヘムのライヒスブルク城と城下町（2025年撮影）（撮影：J-Connect編集部）")
@@ -396,14 +396,14 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![コッヘムのマルクト広場](/assets/images/living/weekend-travel-17-09.webp "コッヘムのマルクト広場")
 :::
 
-- **ドイツ・片道**　車 1時間45分〜2時間30分。鉄道・バス 2時間15分〜3時間20分。Koblenzでモーゼル川沿いの列車に乗り換えCochem駅へ。
-- **おすすめの季節・子連れ**　晩春／ブドウ畑の色づく秋。城へは坂道。季節運行の701番シャトルを使う場合は、幼児が歩ける残りの距離と帰りの便を確認する。
-- **現地予算と予約**　大人1日€25〜55。城内案内は約40分、一般€10（2026年）・€12（2027年）。12月24日最終13時、25日は城内案内なし。26日〜1月10日は最終15時。休止日は対岸の川辺へ。
-- **現地の目印**　Reichsburg Cochem、Schlossstraße 36、56812 Cochem。[施設・観光局の公式案内](https://reichsburg-cochem.de/preise/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Reichsburg%20Cochem%E3%80%81Schlossstra%C3%9Fe%2036%E3%80%8156812%20Cochem%20%E3%83%89%E3%82%A4%E3%83%84)
+- **ドイツ・片道**　車 約2時間、鉄道 約2〜3時間半。コブレンツでコッヘム方面へ乗換。
+- **おすすめの季節・子連れ**　駅から城へ上り約45分。季節運行の701番は往復を日付指定で検索。
+- **現地予算と予約**　1日€25〜55。城内ツアーは約40分、一般€10（2026年）・€12（2027年）。1月10日まで毎日、1月11日〜2月1日は水・土・日のみ、最終15時。休止日は対岸へ。
+- **現地の目印**　Reichsburg Cochem、Schlossstraße 36、56812 Cochem。[施設・観光局の公式案内](https://reichsburg-cochem.de/preise/) ／ [城内ツアーの開館日](https://reichsburg-cochem.de/oeffnungszeiten/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Reichsburg%20Cochem%E3%80%81Schlossstra%C3%9Fe%2036%E3%80%8156812%20Cochem%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### ベルンカステル＝クース｜モーゼルのワイン産地
 
-初日はBernkastelのMarktplatzで木組みの町並みを見て、橋を渡りKuesのワインを味わう。翌朝は川岸からブドウ畑の斜面を眺める。
+初日は木組みのマルクト広場から橋を渡りクースへ。翌朝は対岸の川辺から旧市街とブドウ畑を眺める。
 
 :::market-venue-gallery
 ![ベルンカステル＝クースの歴史的なマルクト広場](/assets/images/living/t022-bernkas.webp "ベルンカステル＝クースの歴史的なマルクト広場（2022年撮影）")
@@ -415,14 +415,14 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![丘から見下ろす町並み（2018年撮影）](/assets/images/living/weekend-travel-18-09.webp "丘から見下ろす町並み（2018年撮影）")
 :::
 
-- **ドイツ・片道**　車 2〜2時間45分。鉄道・バス 3時間45分〜5時間。Koblenz経由Wittlich Hbf下車、路線バスで川沿いの町へ。
-- **おすすめの季節・子連れ**　初夏／収穫期の秋。ベビーカーなら急な畑道を外し、両岸を橋でつなぐ散歩に。試飲は運転しない夕方に組み込む。
-- **現地予算と予約**　大人1人1日€25〜65。畑のガイドや醸造所の試飲は観光案内所または生産者に人数・希望日時・子連れ可否を問い合わせる。
-- **現地の目印**　Marktplatz、54470 Bernkastel-Kues／対岸のKues地区。[施設・観光局の公式案内](https://www.bernkastel.de/bernkastel-kues/kues) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Marktplatz%E3%80%8154470%20Bernkastel-Kues%EF%BC%8F%E5%AF%BE%E5%B2%B8%E3%81%AEKues%E5%9C%B0%E5%8C%BA%20%E3%83%89%E3%82%A4%E3%83%84)
+- **ドイツ・片道**　車 2〜2時間45分。鉄道・バス 3時間45分〜5時間。Wittlich Hbfから301番が候補。VRTで往復を日付指定で検索。
+- **おすすめの季節・子連れ**　ベビーカーなら畑の坂を避けて川沿いへ。試飲は運転しない日に。
+- **現地予算と予約**　1日€25〜65。案内所はGestade 6で、1月2日〜3月7日の平日9:30〜15:00。試飲は生産者に子連れ可否を確認。
+- **現地の目印**　Marktplatz、54470 Bernkastel-Kues／対岸のKues地区。[施設・観光局の公式案内](https://www.bernkastel.de/tourist-information) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Marktplatz%E3%80%8154470%20Bernkastel-Kues%EF%BC%8F%E5%AF%BE%E5%B2%B8%E3%81%AEKues%E5%9C%B0%E5%8C%BA%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### デ・ホーヘ・フェルウェ国立公園（Otterlo）
 
-初日はオッテルローに荷物を置き、園内の白い自転車で森とヒースの景色をめぐる。翌日はクレラー＝ミュラー美術館を主目的にし、入園日数と美術館券の組み合わせを予約前に比較。
+初日は白い自転車で森とヒースへ。翌日はクレラー＝ミュラー美術館へ。元日は美術館が休みなので園内散策を中心に。
 
 :::market-venue-gallery
 ![デ・ホーヘ・フェルウェ国立公園の砂地とデ・ウェット将軍像](/assets/images/living/t022-veluwe.webp "デ・ホーヘ・フェルウェ国立公園の砂地とデ・ウェット将軍像（2009年撮影）")
@@ -432,14 +432,14 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![ミュゼオンダーの樹木展示（2012年撮影）](/assets/images/living/weekend-travel-19-05.webp "ミュゼオンダーの樹木展示（2012年撮影）")
 :::
 
-- **オランダ・片道**　車 1時間30分～2時間。鉄道・バス オッテルロー入口まで2時間15分～3時間。Arnhemでバスに乗換、Ingang Otterloを検索。
-- **おすすめの季節・子連れ**　11〜3月は公園9〜18時、白い自転車9:30〜17:30。冬もオッテルロー入口を確認。子供用は補助輪なし、後部チャイルドシート付きもある。短距離なら園内中心とMuseonderへ。
-- **現地予算と予約**　大人1人1日€30～65。入園は13歳以上が2026年€13.85、2027年€14.35。入口での支払いはカードのみ。クレラー＝ミュラー美術館は別料金なので、公式サイトで入館枠も確認。
-- **現地の目印**　オッテルロー入口, Houtkampweg 9, Otterlo。[施設・観光局の公式案内](https://hogeveluwe.nl/en/plan-your-trip/admission-prices) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%83%83%E3%83%86%E3%83%AB%E3%83%AD%E3%83%BC%E5%85%A5%E5%8F%A3%2C%20Houtkampweg%209%2C%20Otterlo%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **オランダ・片道**　車 1時間30分〜2時間。鉄道・バスは入口まで2時間15分〜3時間。Arnhem Centraalから105番、Otterlo Rotondeで106番に乗換。
+- **おすすめの季節・子連れ**　11〜3月は公園9〜18時、最終入園17時。地下博物館Museonderは2027年1月4日から改装休館。子連れの短い散策は園内中心へ。
+- **現地予算と予約**　1日€30〜65。13歳以上の入園は2026年€13.85、2027年€14.35。入口はカードのみ。美術館は別料金、入館枠は公式で確認。
+- **現地の目印**　オッテルロー入口, Houtkampweg 9, Otterlo。[施設・観光局の公式案内](https://hogeveluwe.nl/en/plan-your-trip/admission-prices) ／ [Museonderの休館案内](https://hogeveluwe.nl/plan-je-bezoek/beleef-het-park/verbouwing-museonder) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%83%83%E3%83%86%E3%83%AB%E3%83%AD%E3%83%BC%E5%85%A5%E5%8F%A3%2C%20Houtkampweg%209%2C%20Otterlo%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### ユトレヒト（Utrecht）
 
-初日はOudegracht沿いを歩き、橋の上から道路と水面の二層に分かれた街を観察。翌日は中央駅からMaliebaan行き列車の時刻を合わせ、博物館の駅に列車で入る。
+初日は旧運河オウデグラハトを散策し、橋から水辺のテラスを眺める。翌日は鉄道博物館へ。中央駅からMaliebaan行きに乗ると館内の駅に着く。
 
 :::market-venue-gallery
 ![ユトレヒトの運河沿いにある水辺の低いテラスと建物](/assets/images/living/utrecht-oudegracht-canal-editorial-photo.webp "ユトレヒトの旧運河オウデグラハト（2026年撮影）（撮影：J-Connect編集部）")
@@ -450,14 +450,14 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![高台から望む市街（2015年撮影）](/assets/images/living/weekend-travel-20-09.webp "高台から望む市街（2015年撮影）")
 :::
 
-- **オランダ・片道**　車 1時間50分～2時間30分。鉄道・バス 1時間50分～2時間20分。Utrecht Centraalへ国際列車。
-- **おすすめの季節・子連れ**　通年。雨なら鉄道博物館の日を先に。運河沿いの低いテラスには階段があるため、ベビーカーは上段の通りを基本に。博物館への直通列車が合わなければ市バスも選べる。
-- **現地予算と予約**　大人1人1日€25～60。博物館公式のTicketsへ。中央駅からの列車はNSで別途乗車券と時刻を確認。
-- **現地の目印**　Spoorwegmuseum, Maliebaanstation 16, Utrecht。[施設・観光局の公式案内](https://www.spoorwegmuseum.nl/en/visit/visitor-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Spoorwegmuseum%2C%20Maliebaanstation%2016%2C%20Utrecht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **オランダ・片道**　車 1時間50分〜2時間30分。公共交通 1時間50分〜2時間20分。中央駅から博物館への列車は別途NS乗車券が必要。市バスならStadsschouwburg下車。
+- **おすすめの季節・子連れ**　通年。雨なら博物館を先に。運河沿いは階段があるので、ベビーカーは上段の通りへ。博物館は通常火〜日10〜17時。
+- **現地予算と予約**　1日€25〜60。2027年1月3日までのWinter Stationは€22、Museumkaartは€2.50加算。入場時間の予約が必要。大晦日10〜17時、元日12〜18時。
+- **現地の目印**　Spoorwegmuseum, Maliebaanstation 16, Utrecht。[施設・観光局の公式案内](https://www.spoorwegmuseum.nl/en/visit/visitor-information/) ／ [Winter Stationの予約・時間](https://www.spoorwegmuseum.nl/en/ontdek/nu-in-het-museum/winter-station/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Spoorwegmuseum%2C%20Maliebaanstation%2016%2C%20Utrecht%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### デルフト（Delft）
 
-初日はMarktと旧市街の運河を巡り、翌日は中心部の南にあるRoyal Delftへ。街中の土産店で見た青い模様と工房の絵付けを見比べる。
+初日はマルクト広場と旧市街の運河へ。翌日はRoyal Delftで陶器の絵付けを見学。元日は工房博物館が休みなので、旧市街の散策を元日に回す。
 
 :::market-venue-gallery
 ![デルフトの運河と歴史的な建物、奥に見える塔](/assets/images/living/delft-canal-town-editorial-photo.webp "デルフト中心部の運河と街並み（2026年撮影）（撮影：J-Connect編集部）")
@@ -469,14 +469,14 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![東から見た夕暮れの街（2014年撮影）](/assets/images/living/weekend-travel-21-05.webp "東から見た夕暮れの街（2014年撮影）")
 :::
 
-- **オランダ・片道**　車 2時間40分～3時間30分。鉄道・バス 3時間10分～4時間。Utrecht Centraalで乗換。
-- **おすすめの季節・子連れ**　春～秋。工房見学は通年向き。絵付け体験を組み込むなら年齢条件と所要時間を予約画面で確認。駅から工房まではトラムやバスを使い、帰り道で歩く距離を減らせる。
-- **現地予算と予約**　大人1人1日€25～55。公式Book your ticketから購入。通常の見学は大人€17.50。体験は別枠で空きと料金を確認。
-- **現地の目印**　Royal Delft Museum, Rotterdamseweg 196, Delft。[施設・観光局の公式案内](https://museum.royaldelft.com/en/plan-your-visit/visitors-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Royal%20Delft%20Museum%2C%20Rotterdamseweg%20196%2C%20Delft%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
+- **オランダ・片道**　車 2時間40分〜3時間30分。公共交通 3時間10分〜4時間。Utrecht Centraalで乗換。デルフト駅から工房へ徒歩15〜20分かトラム19番。
+- **おすすめの季節・子連れ**　運河散策は春〜秋、工房は通年向き。大晦日は16時閉館、最終入場15時。子連れの絵付け体験は対象年齢と所要時間を予約画面で確認。
+- **現地予算と予約**　1日€25〜55。見学は大人€17.50、7〜12歳€7.50、6歳以下無料（12月確認）。日本語の音声ガイド込み。絵付け体験は別枠で予約。
+- **現地の目印**　Royal Delft Museum, Rotterdamseweg 196, Delft。[施設・観光局の公式案内](https://museum.royaldelft.com/en/plan-your-visit/visitors-information/) ／ [駅からの行き方](https://museum.royaldelft.com/en/practical-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Royal%20Delft%20Museum%2C%20Rotterdamseweg%20196%2C%20Delft%20%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80)
 
 ### ブリュッセル（Bruxelles / Brussel）
 
-初日はMidiからCentralへ移動し、グランプラスと屋根付きのサンチュベール・ギャラリーを歩く。翌朝は観光局の漫画壁画ルートを開き、中心部で好きな絵を3枚選んで巡る。
+初日は中央駅からグランプラスと屋根付きのサンチュベール・ギャラリーへ。翌朝は漫画壁画巡り。観光局の旧市街コースは約5km・3時間。短くするなら広場と小便小僧の周辺に絞る。
 
 :::market-venue-gallery
 ![ブリュッセルのグランプラスの歴史的建物](/assets/images/living/brussels-grand-place-editorial-photo.webp "ブリュッセルの中央広場グランプラス（2025年撮影）（撮影：J-Connect編集部）")
@@ -490,13 +490,13 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ベルギー・片道**　車 2時間30分〜3時間30分。鉄道・バス 2時間25分〜3時間40分。Eurostar直通またはアーヘン乗換でBruxelles-Midiへ。
-- **おすすめの季節・子連れ**　通年。雨の時期は回廊を組み込む。幼児連れなら壁画を探す区間を短くして広場で休憩。南駅（Midi）と中央駅（Central）は別駅なので帰路の乗車駅を確認。
-- **現地予算と予約**　大人1人1日€25〜55。広場と屋外の漫画壁画巡りは予約不要。国際列車は行き帰りを日付指定で検索する。
-- **現地の目印**　グランプラス、Grand-Place, 1000 Bruxelles。[施設・観光局の公式案内](https://www.visit.brussels/en/visitors/plan-your-trip/comic-strip-trail/comic-strip-trail-historical-centre) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B9%E3%80%81Grand-Place%2C%201000%20Bruxelles%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
+- **おすすめの季節・子連れ**　通年。雨なら回廊へ。Winter Wondersは2027年1月3日まで、通常12〜22時。12月31日と1月3日は18時閉場。幼児連れはBourseのベビーコーナーも利用できる。
+- **現地予算と予約**　1日€25〜55。壁画巡りと冬市会場への入場は無料。国際列車は南駅発を含め、帰路の駅と時刻を日付指定で確認。
+- **現地の目印**　グランプラス、Grand-Place, 1000 Bruxelles。[施設・観光局の公式案内](https://www.visit.brussels/en/visitors/plan-your-trip/comic-strip-trail/comic-strip-trail-historical-centre) ／ [冬市の開催時間・行き方](https://www.winterwonders.be/en/practical-info) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B9%E3%80%81Grand-Place%2C%201000%20Bruxelles%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ### ディナン（Dinant）
 
-駅側の川岸から、教会と崖上の要塞を一枚に収める。シャルル・ド・ゴール橋を渡って翌朝に要塞へ。船も目当てなら、運航日に限りクルーズ付き券が選べる。
+駅側の川岸から教会と崖上の要塞を望み、シャルル・ド・ゴール橋を渡る。2027年1月2日までは夕暮れのライトアップも。クルーズ付き券は運航日のみ。
 
 :::market-venue-gallery
 ![城塞から見下ろすムーズ川沿いのディナン](/assets/images/living/t022-dinant.webp "城塞から見下ろすムーズ川沿いのディナン（2017年撮影）")
@@ -509,13 +509,13 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ベルギー・片道**　車 2時間30分〜3時間30分。鉄道・バス 4時間15分〜5時間30分。Liège-Guillemins、Namurで乗換。
-- **おすすめの季節・子連れ**　川辺と展望なら晴れた日。要塞見学は約90分。ロープウェーは改修で運休中。中心街から408段の階段を上るか、車で山上の無料駐車場へ。館内の段差は事前に確認。 [ディナン要塞への行き方](https://www.citadellededinant.be/actualites/citadelle-de-dinant-mnd)
+- **おすすめの季節・子連れ**　要塞は10〜3月10:00〜16:30、見学約90分。ロープウェーは設備更新で運休中。街から408段か、車で山上の無料駐車場へ。段差を避ける場合は上入口を選び、館内の動線を確認。 [ディナンの冬と要塞への行き方](https://www.citadellededinant.be/actualites/dinant-en-hiver)
 - **現地予算と予約**　大人1人1日€30〜55。基本券は大人€15、4〜12歳€13。当日は上下の窓口で購入可。ハイシーズンのオンライン予約は24時間前まで。
 - **現地の目印**　ディナン要塞の麓、Place Reine Astrid, 5500 Dinant。[施設・観光局の公式案内](https://www.citadellededinant.be/tarifs-horaires) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%83%87%E3%82%A3%E3%83%8A%E3%83%B3%E8%A6%81%E5%A1%9E%E3%81%AE%E9%BA%93%E3%80%81Place%20Reine%20Astrid%2C%205500%20Dinant%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ### デュルビュイ（Durbuy）
 
-初日はウルト川の橋を渡り、対岸から城の外観を眺め、石造りの旧市街で夕食。翌日は川沿いのトピアリー庭園で動物の形をした植木を探す。
+初日はウルト川の対岸から城を眺め、旧市街へ。翌日は川沿いの庭園で動物形の植木を探す。元日は庭園が休みなので、旧市街散策を元日に回す。
 
 :::market-venue-gallery
 ![デュルビュイの旧レコレ修道院](/assets/images/living/t022-durbuy.webp "デュルビュイの旧レコレ修道院（2026年撮影）")
@@ -528,14 +528,14 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![修道院と教会、城の眺め（2026年撮影）](/assets/images/living/weekend-travel-24-12.webp "修道院と教会、城の眺め（2026年撮影）")
 :::
 
-- **ベルギー・片道**　車 2〜2時間45分。鉄道・バス 4時間45分〜6時間。リエージュからBarvauxへ。駅から旧市街はバスの接続を確認し、合わなければタクシーを手配。
-- **おすすめの季節・子連れ**　庭園の緑が映える晩春〜秋。庭園は約1時間で回れ、ピクニック可。旧市街の石畳で長時間ベビーカーを押さずに済むよう庭園で昼休憩を。
-- **現地予算と予約**　大人1人1日€20〜40。庭園は一般€5、6〜12歳€1、6歳未満無料。公式のOpening times and reservationsで営業日を確認。最終入園は閉園1時間前。
-- **現地の目印**　Parc des Topiaires, Rue Haie Himbe 1, 6940 Durbuy。[施設・観光局の公式案内](https://topiaires.be/en/practical-information/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Parc%20des%20Topiaires%2C%20Rue%20Haie%20Himbe%201%2C%206940%20Durbuy%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
+- **ベルギー・片道**　車 2〜2時間45分。公共交通 4時間45分〜6時間。Barvaux駅からはバスを確認。車なら市の冬市交通案内へ。1月2日はRome駐車場から14時以降にシャトル。
+- **おすすめの季節・子連れ**　庭園は約1時間。12月〜1月7日は10〜16時、最終入園15時。12月25日と元日は休園。緑を目当てにするなら晩春〜秋へ。
+- **現地予算と予約**　1日€20〜40。庭園は一般€5、6〜12歳€1、6歳未満無料。訪問日の営業と入園券は公式で確認。
+- **現地の目印**　Parc des Topiaires, Rue Haie Himbe 1, 6940 Durbuy。[施設・観光局の公式案内](https://topiaires.be/horaires-et-reservations/) ／ [市の交通案内](https://www.durbuy.be/mesure-de-circulations-marche-de-noel-2026/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Parc%20des%20Topiaires%2C%20Rue%20Haie%20Himbe%201%2C%206940%20Durbuy%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ### ゲント（Gent）
 
-到着日はKorenleiから水越しにGrasleiの商館を眺め、Sint-Michielsbrugで夜景を待つ。翌朝は北へ歩き、フランドル伯居城の見学から始める。
+夕方はコーレンレイの商館、翌朝は伯爵城。
 
 :::market-venue-gallery
 ![ゲントのグラスレイに並ぶ歴史的な商館](/assets/images/living/t022-gent.webp "ゲントのグラスレイに並ぶ歴史的な商館（2017年撮影）")
@@ -545,14 +545,14 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![ゲントの運河と花（2011年撮影）](/assets/images/living/weekend-travel-25-05.webp "ゲントの運河と花（2011年撮影）")
 :::
 
-- **ベルギー・片道**　車 2時間45分〜3時間45分。鉄道・バス 3〜4時間30分。Bruxelles-MidiからICでGent-Sint-Pietersへ。旧市街はさらに公共交通で移動。
-- **おすすめの季節・子連れ**　城は12月24・25・31日と1月1日休館。閉館日や階段を避けたい日は、グラスレイとコーレンレイを歩く。車で中心部へ入る前に低排出ゾーンを確認。
-- **現地予算と予約**　大人1人1日€30〜60。城は一般€15、12歳未満無料。観光局のKoop je ticketから時間枠を選ぶ。
-- **現地の目印**　Gravensteen, Sint-Veerleplein 11, 9000 Gent。[施設・観光局の公式案内](https://visit.gent.be/nl/zien-doen/gravensteen) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Gravensteen%2C%20Sint-Veerleplein%2011%2C%209000%20Gent%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
+- **ベルギー・片道**　車2時間45分〜3時間45分、公共交通3〜4時間30分。ブリュッセル南駅→IC→ゲント・シントピーテルス駅→旧市街。
+- **おすすめの季節・子連れ**　城は12/24・25・31、元日休館。川沿いから冬市へ（大晦日12〜17時、元日12時開場）。車は低排出ゾーンを確認。
+- **現地予算と予約**　€30〜60/日。城€15（13〜18歳€3、12歳以下無料）。通常10〜18時（券売16:40まで）。1/3まで金・土と冬休みは20時閉館。日時を予約。
+- **現地の目印**　Gravensteen, Sint-Veerleplein 11, 9000 Gent。[城の冬季特別日程](https://historischehuizen.stad.gent/nl/gravensteen/bezoek/winterwonderkasteel-2026) ／ [ゲントの冬市](https://gentsewinterfeesten.be/faq) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Gravensteen%2C%20Sint-Veerleplein%2011%2C%209000%20Gent%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ### ルクセンブルク市（Luxembourg）
 
-初日は上の街を拠点に、ギヨーム2世広場からコルニッシュの遊歩道へ。翌日はボックの地下要塞を見学すると、前日に上から眺めた谷を今度は岩の窓越しに見渡せる。
+初日はコルニッシュから谷を一望。翌日はボックの地下要塞の岩窓から同じ谷を眺める。
 
 :::market-venue-gallery
 ![コルニッシュから見下ろすルクセンブルク市のグルント地区](/assets/images/living/t022-lux.webp "コルニッシュから見下ろすルクセンブルク市のグルント地区（2017年撮影）")
@@ -567,7 +567,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 - **ルクセンブルク・片道**　車 2時間30分〜3時間。鉄道・バス 4〜5時間（コブレンツ・トリーア方面経由）。
 - **おすすめの季節・子連れ**　春・秋。城壁から谷を眺める散歩に。地下には狭いらせん階段がある。ベビーカーで回る日は地上の展望散歩を選び、谷底へ歩いて下りる行程は別に組む。
-- **現地予算と予約**　大人1人1日€30〜55。地下要塞は観光局公式サイトで入場枠を購入できる。2026年の個人見学は大人€11、4〜12歳€5.50、4歳未満無料。
+- **現地予算と予約**　1日€30〜55。地下要塞は時間指定・最長45分。2026年12月26日〜2027年1月3日は9:45〜17:00、元日休館。2026年は大人€11、4〜12歳€5.50、4歳未満無料。
 - **現地の目印**　ボックの地下要塞入口（Montée de Clausen, Luxembourg）。[施設・観光局の公式案内](https://www.luxembourg-city.com/en/tours-activities/underground/bock-casemates) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%83%9C%E3%83%83%E3%82%AF%E3%81%AE%E5%9C%B0%E4%B8%8B%E8%A6%81%E5%A1%9E%E5%85%A5%E5%8F%A3%EF%BC%88Mont%C3%A9e%20de%20Clausen%2C%20Luxembourg%EF%BC%89%20%E3%83%AB%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF)
 
 ### ヴィアンデン（Vianden）
@@ -588,7 +588,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### エヒタナハと湖（Echternach）
 
-初日は市街の広場と修道院界隈を散策。翌日は湖に移り、ガロ・ローマ時代のヴィラ跡から湖畔の遊歩道へ。対岸の冒険遊び場を折り返し候補にすれば、歩く距離を当日調整できる。
+初日は旧市街の広場から聖ウィリブロルドのバシリカへ。日曜の午前は広場と修道院の外観を回り、聖堂内は午後に。翌日は湖畔を歩き、子どもの体力に合わせて遊び場で折り返す。
 
 :::market-venue-gallery
 ![エヒタナハ湖と水面に映る周囲の景色](/assets/images/living/t022-echter.webp "エヒタナハ湖と水面に映る周囲の景色（2011年撮影）")
@@ -602,13 +602,13 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ルクセンブルク・片道**　車 2〜2時間30分。鉄道・バス 5〜6時間（トリーア、ヴァッサービリヒ経由、バスで市街へ。湖までは別途移動）。
-- **おすすめの季節・子連れ**　晩春〜初秋。湖畔で半日過ごせる時期。湖と森のハイキングを同日に詰めず、乳幼児連れは湖岸を優先。遊び場には年齢の違う子が遊べる設備がある。
-- **現地予算と予約**　大人1人1日€15〜35。湖岸散歩の予約は不要。公式案内ではローマン・ヴィラの博物館は入場無料。開館日は出発前に確認。
-- **現地の目印**　エヒタナハ湖（Rue Grégoire Schouppe, L-6479 Echternach）。[施設・観光局の公式案内](https://www.mullerthal.lu/place/echternach-lake) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%A8%E3%83%92%E3%82%BF%E3%83%8A%E3%83%8F%E6%B9%96%EF%BC%88Rue%20Gr%C3%A9goire%20Schouppe%2C%20L-6479%20Echternach%EF%BC%89%20%E3%83%AB%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF)
+- **おすすめの季節・子連れ**　晩春〜初秋なら湖畔で半日。乳幼児連れは森のハイキングと日を分け、遊び場のある湖岸を優先。
+- **現地予算と予約**　1日€15〜35。湖岸散歩は予約不要。修道院博物館は枝の主日から諸聖人の日まで季節開館（大人€3、21歳未満無料）。湖畔のローマン・ヴィラは無料、2027年3月27日〜9月26日開館（月曜休館）。冬は旧市街と湖岸を組み合わせる。
+- **現地の目印**　エヒタナハ湖（Rue Grégoire Schouppe, L-6479 Echternach）。[施設・観光局の公式案内](https://www.mullerthal.lu/place/echternach-lake) ／ [ヴィラの開館日](https://www.mnaha.lu/en/roman-villa-echternach) ／ [修道院博物館](https://abteimuseum.org/abbey-museum/) ／ [バシリカの日曜見学](https://www.visitluxembourg.com/guided-tour/guided-visit-of-echternach) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%82%A8%E3%83%92%E3%82%BF%E3%83%8A%E3%83%8F%E6%B9%96%EF%BC%88Rue%20Gr%C3%A9goire%20Schouppe%2C%20L-6479%20Echternach%EF%BC%89%20%E3%83%AB%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF)
 
 ### メッス（Metz）
 
-列車なら駅の南側にあるポンピドゥー・センター・メッスを到着日に。翌朝は駅の北側へ向かい、サンテティエンヌ大聖堂のステンドグラスを見てモーゼル川畔まで歩く。
+到着日は駅南のポンピドゥー・センターへ。翌朝は駅北の大聖堂でステンドグラスを見てモーゼル川へ。
 
 :::market-venue-gallery
 ![メッスのモーゼル川沿いに建つテンプル・ヌフ](/assets/images/living/t022-metz.webp "メッスのモーゼル川沿いに建つテンプル・ヌフ（2015年撮影）")
@@ -623,8 +623,8 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 - **フランス・片道**　車 3〜4時間。鉄道・バス 5時間45分〜7時間（ストラスブール経由などでMetz Villeへ）。
 - **おすすめの季節・子連れ**　通年。雨の週末にも駅近くで美術鑑賞。美術館と旧市街を丸一日で往復せず駅の南北で日を分けると、昼寝や雨に合わせやすい。
-- **現地予算と予約**　大人1人1日€25〜50。美術館の日時指定券は公式サイトの「Acheter」から。通常料金は€7・10・14の設定があるため、訪問日の額を購入画面で確認。
-- **現地の目印**　Centre Pompidou-Metz（1 parvis des Droits-de-l’Homme, Metz）。[施設・観光局の公式案内](https://www.centrepompidou-metz.fr/fr/preparer-ma-visite/tarifs-offres) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Centre%20Pompidou-Metz%EF%BC%881%20parvis%20des%20Droits-de-l%E2%80%99Homme%2C%20Metz%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
+- **現地予算と予約**　1日€25〜50。美術館は冬季10〜18時（最終入場17:30）、火曜休館。入館€7・10・14は展示による。
+- **現地の目印**　Centre Pompidou-Metz（1 parvis des Droits-de-l’Homme, Metz）。[施設・観光局の公式案内](https://www.centrepompidou-metz.fr/en/prepare-my-visit/access-hours) ／ [メッスの入館料](https://www.centrepompidou-metz.fr/fr/preparer-ma-visite/tarifs-offres) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Centre%20Pompidou-Metz%EF%BC%881%20parvis%20des%20Droits-de-l%E2%80%99Homme%2C%20Metz%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
 
 ## 2泊3日で行く4か所
 
@@ -650,7 +650,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### ブルージュ（Brugge）
 
-初日は駅からMinnewater経由でベギン会院へ。中日は朝のRozenhoedkaaiからBurg、Marktまで歩き、午後は宿で休憩。最終日は運河沿いを短く散歩して駅へ戻る。
+初日は駅からミンネワーテル経由でベギン会院へ。翌朝はローゼンフートカーイの運河からブルク広場、マルクト広場へ歩き、最終日は運河沿いを散歩して駅へ戻ります。
 
 :::market-venue-gallery
 ![ブルージュのローゼンフートカーイから望む運河](/assets/images/living/t022-bruges.webp "ブルージュのローゼンフートカーイから望む運河（2008年撮影）")
@@ -664,13 +664,14 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 :::
 
 - **ベルギー・片道**　車 3時間15分〜4時間15分。鉄道・バス 3時間30分〜5時間。Bruxelles-Midiから国内ICでBruggeへ。
-- **おすすめの季節・子連れ**　春は中庭の花、秋は運河沿いの散歩。会院はベビーカー可だが入口や通路で介助が必要な箇所あり。今も居住者が暮らす中庭では声を落とし、遊ぶ時間はMinnewaterparkで。
-- **現地予算と予約**　大人1人1日€25〜55。会院の敷地は無料。夜間は門が閉まるため、観光局の日別表示で訪問日の入場時間を確認。
+- **おすすめの季節・子連れ**　春は中庭の花、秋は運河沿いの散歩。会院の入口や通路はベビーカーに介助が必要な箇所があり、遊ぶならミンネワーテル公園へ。
+- **冬の訪問**　2027年1月3日までマルクト広場とシモン・ステーフィン広場で市が開きます。駅近くのアルベール1世公園では同日までスケートができ、通常€9、3歳以下は無料。現金払い可。大晦日は17:30まで、元日は12時開場。1月4日以降は別の催しを日別予定で確認。[ブルージュの冬季日別予定](https://www.visitbruges.be/en/winter-glow/programme)
+- **現地予算と予約**　大人1人1日€25〜55。居住者が暮らすベギン会院の敷地は無料。夜は門が閉まるので、開門時間を公式案内で確認。
 - **現地の目印**　ベギン会院、Begijnhof, 8000 Brugge。[施設・観光局の公式案内](https://www.visitbruges.be/en/things-to-do/culture-and-heritage/begijnhof-beguinage) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%82%AE%E3%83%B3%E4%BC%9A%E9%99%A2%E3%80%81Begijnhof%2C%208000%20Brugge%20%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC)
 
 ### ナンシー（Nancy）
 
-初日はスタニスラス広場を夕方に訪れ、金色の門を眺めながら広場沿いで夕食。中日は同じ広場の市立美術館とペピニエール公園をセットに。最終日は旧市街でパンを買って駅へ戻る。
+初日は夕方のスタニスラス広場へ。中日は市立美術館とペピニエール公園、最終日は旧市街から駅へ。
 
 :::market-venue-gallery
 ![ナンシーのスタニスラス広場にあるアンフィトリテの噴水](/assets/images/living/t022-nancy.webp "ナンシーのスタニスラス広場にあるアンフィトリテの噴水（2015年撮影）")
@@ -685,7 +686,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 - **フランス・片道**　車 3時間45分〜4時間45分。鉄道・バス 6時間30分〜8時間（カールスルーエ、ストラスブール乗換例）。
 - **おすすめの季節・子連れ**　春〜秋。広場と公園を歩く旅に。美術館と公園が近く、家族が別行動しても広場で落ち合える。鑑賞が長引きそうなら公園で先に遊ぶ組を決めておく。
-- **現地予算と予約**　大人1人1日€25〜50。美術館公式の「Tarifs」で展示期間に対応する額を確認。通常€7.50または€10、26歳未満無料。火曜休館。
+- **現地予算と予約**　1日€25〜50。美術館は10〜18時、火曜・元日休館。2026年12月31日は16時閉館。通常€7.50または€10、26歳未満無料。
 - **現地の目印**　ナンシー市立美術館（3 place Stanislas, Nancy）。[施設・観光局の公式案内](https://musee-des-beaux-arts.nancy.fr/visiter) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E3%83%8A%E3%83%B3%E3%82%B7%E3%83%BC%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8%EF%BC%883%20place%20Stanislas%2C%20Nancy%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
 
 ### ストラスブール（Strasbourg）
@@ -702,8 +703,8 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 - **フランス・片道**　車 4時間15分〜5時間。鉄道・バス 3時間45分〜5時間30分（カールスルーエ乗換など）。
 - **おすすめの季節・子連れ**　春・初秋は運河散歩、冬はクリスマスの街並み。石畳と橋が続く。歩く時間は初日にまとめ、翌日は座って見られる遊覧船にすると幼児連れにも組みやすい。
-- **現地予算と予約**　大人1人1日€30〜65。遊覧船はBatoramaのオンライン販売または大聖堂前の券売店で。券売店と桟橋は別なので、購入券の乗船場所を地図に保存。
-- **現地の目印**　大聖堂前のBatorama券売店（18 place de la Cathédrale, Strasbourg）。[施設・観光局の公式案内](https://www.visitstrasbourg.fr/en/professionals-area/professionals-area/activities-and-incentives-for-groups/F223008552_batorama-boat-tour-strasbourg/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%81%96%E5%A0%82%E5%89%8D%E3%81%AEBatorama%E5%88%B8%E5%A3%B2%E5%BA%97%EF%BC%8818%20place%20de%20la%20Cath%C3%A9drale%2C%20Strasbourg%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
+- **現地予算と予約**　1日€30〜65。Batoramaは元日も運航。通常60〜70分。訪問日の便を予約し、券に記載の桟橋へ。
+- **現地の目印**　大聖堂前のBatorama券売店（18 place de la Cathédrale, Strasbourg）。[施設・観光局の公式案内](https://www.batorama.com/fr/informations/faq) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%81%96%E5%A0%82%E5%89%8D%E3%81%AEBatorama%E5%88%B8%E5%A3%B2%E5%BA%97%EF%BC%8818%20place%20de%20la%20Cath%C3%A9drale%2C%20Strasbourg%EF%BC%89%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9)
 
 ## 旅程の組み方と予約の順番
 

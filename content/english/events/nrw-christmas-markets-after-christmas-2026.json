@@ -58,6 +58,9 @@
   "港マーケットの入口から見上げる観覧車": "Ferris wheel at the harbour entrance",
   "観覧車を見上げる港の入口。博物館に入らず、屋外を歩くプランです。": "The wheel above the entrance. This itinerary stays outside the museum.",
   "16時ごろに港へ。川沿いの風が冷たい日は旧市街だけで切り上げても十分です。大晦日は港が20時、ホイマルクトも21時で閉まるので、カウントダウンまで屋台で過ごす計画には向きません。": "Aim for the harbour around 16:00. If the wind off the river is too cold, spend the afternoon in the old town. On New Year’s Eve the harbour closes at 20:00 and Heumarkt at 21:00, so make separate plans for midnight.",
+  "大晦日の帰りは、ドイツァー橋（Deutzer Brücke）を通る車の経路に注意。ケルン市は2026年12月31日20時ごろからホイマルクト方面を自動車通行止めにし、混雑時は歩行者・自転車も規制する予定です。KVBの市電は大晦日に土曜ダイヤと深夜運行、元日は日曜ダイヤです。ただし、22時30分〜翌1時30分ごろに橋が閉鎖された場合は1・7・9番線が橋を渡りません。旧市街からドイツ地区へ向かうなら、Neumarktで3・4番線に乗り換え、Bahnhof Deutz/Messeへ。午前0時を過ぎて出発するなら、1月1日を指定して宿までの接続を見ておきましょう。": "Check your way back on New Year’s Eve if it crosses Deutzer Brücke. Cologne plans to close the bridge to motor traffic towards Heumarkt from around 20:00 on 31 December 2026. Pedestrians and cyclists may also be restricted if the bridge gets crowded. KVB light rail follows a Saturday timetable with overnight service on New Year’s Eve and a Sunday timetable on New Year’s Day. If the bridge closes, as expected from around 22:30 to 01:30, lines 1, 7 and 9 will stop short on either side. From the old town, use lines 3 or 4 from Neumarkt to Bahnhof Deutz/Messe instead. For departures after midnight, look up your onward connections using 1 January.",
+  "ケルン市の大晦日の交通規制": "Cologne’s New Year’s Eve restrictions",
+  "KVBの年末年始ダイヤ（12月26日確認）": "KVB holiday timetable (checked 26 December)",
   "旧市街から港までの徒歩ルート": "Walking directions from Heumarkt to the harbour",
   "大晦日の夜の過ごし方と花火のルール": "New Year’s Eve plans and fireworks rules",
   "家族4人で滑るといくら？ 貸し靴だけで24ユーロ": "What does skating cost for four? Skate hire alone comes to €24",
@@ -140,5 +143,13 @@
   "1/1（金）": "1 Jan, Fri",
   "Kö on Iceの施設別・祝日営業時間（2026年12月24日確認）": "Kö on Ice rink and food stall holiday hours (checked 24 December 2026)",
   "ブルク広場の観覧車の年末年始営業時間（2026年12月24日確認）": "Burgplatz Ferris wheel holiday hours (checked 24 December 2026)",
-  "ウィンター・ヴィレッジの12月26日の営業時間（2026年12月24日確認）": "The Winter Village opening hours on 26 December (checked 24 December 2026)"
+  "ウィンター・ヴィレッジの12月26日の営業時間（2026年12月24日確認）": "The Winter Village opening hours on 26 December (checked 24 December 2026)",
+  "Kö on Iceの施設別・祝日営業時間（2026年12月27日確認）": "Kö on Ice rink and food stall holiday hours (checked 27 December 2026)",
+  "ブルク広場の観覧車の年末年始営業時間（2026年12月27日確認）": "Burgplatz Ferris wheel holiday hours (checked 27 December 2026)",
+  "年末年始に開く市場はどこ？ 元日はケルンの2会場へ": "Which markets are open over New Year? Two Cologne venues on 1 January",
+  "12月27日以降もケルンのホイマルクトは1月10日、港の市は1月3日まで。デュッセルドルフの市場は12月30日まで。年末年始の営業時間、観覧車・スケート、家族で滑る費用を比較します。": "After 26 December, Cologne’s Heumarkt runs until 10 January, the harbour market until 3 January and Düsseldorf’s markets until 30 December. Compare New Year opening hours, the Ferris wheel, ice rink and family skating costs.",
+  "（12月27日確認）": "(checked 27 December)",
+  "1/2（土）": "2 Jan, Sat",
+  "1/3（日）": "3 Jan, Sun",
+  "最終更新: 2026-12-27": "Updated: 27 December 2026"
 }

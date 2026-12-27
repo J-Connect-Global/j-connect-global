@@ -1,4 +1,10 @@
 {
+  "2026年12月31日と2027年1月1日は、旧市街の王宮とワルシャワ博物館がともに休館します。旧市街広場と王宮広場を歩く場合は屋外散策を中心に。展示と組み合わせたい場合は、見学日を年末年始の休館日からずらします。": "Both the Royal Castle and the Museum of Warsaw in the Old Town close on 31 December 2026 and 1 January 2027. On those days, make the Old Town Market Square and Castle Square an outdoor walk. If you also want to see the exhibitions, plan your visit for a different day.",
+  "中央駅近くの文化科学宮殿では、30階の展望台が大晦日は10:00〜15:00、元日は12:00〜20:00。元日はオンライン購入か現地の券売機だけで、券売機はキャッシュレスです。旧市街を午前に歩く元日のプランなら、午後に駅周辺へ移動して見晴らしを楽しめます。": "Near the central station, the 30th-floor viewing terrace of the Palace of Culture and Science opens 10:00–15:00 on New Year’s Eve and 12:00–20:00 on New Year’s Day. On 1 January, buy online or use a cashless ticket machine on site. If you walk through the Old Town in the morning, head towards the station for the view in the afternoon.",
+  "王宮の祝日休館": "Royal Castle holiday closures",
+  "ワルシャワ博物館の開館案内": "Museum of Warsaw opening information",
+  "展望台の祝日営業時間・購入方法": "Viewing terrace holiday hours and tickets",
+  "（2026年12月27日確認）": " (checked 27 December 2026)",
   "ワルシャワ1泊2日｜旧市街・王の道・ヴィスワ川をつなぐ週末旅 | J-Connect Germany": "Two days in Warsaw: the Old Town, Royal Route and Vistula | J-Connect Germany",
   "ワルシャワを、破壊と再建、王都、蜂起、ユダヤ人社会、社会主義期、現在の川辺文化から読む週末ガイド。街が記憶を形にする方法を歩きます。": "See how Warsaw remembers its past, from its rebuilt royal centre and Jewish community to wartime uprisings and socialist architecture. End the weekend among the people who use its riverfront today.",
   "ワルシャワ1泊2日｜旧市街・王の道・ヴィスワ川をつなぐ週末旅 のイメージ": "Two days in Warsaw — cover image",
@@ -55,8 +61,6 @@
   "ワルシャワの文化科学宮殿": "Palace of Culture and Science, Warsaw",
   "ワルシャワ中心街の現代的な高層建築群": "Modern high-rises in central Warsaw",
   "ワルシャワ中心街の現代的な高層建築群（2023年撮影）": "Modern high-rises in central Warsaw, photographed in 2023",
-  "ワルシャワのヴィスワ川沿いで、遊歩道、自然に近い岸、市街地を眺める人々": "People on Warsaw’s Vistula waterfront looking across the promenade, the more natural bank and the city",
-  "重い歴史を学んだ後、川辺で現在の市民生活と自然の回復を見る。AI生成の編集イメージ。実際の現地写真ではありません。": "After exploring the city’s difficult history, the river offers a view of everyday life and recovering natural habitats. AI-generated editorial illustration, not a photograph.",
   "ヴィスワ川の両岸は性格が異なります。中心部側には遊歩道や文化施設が整備され、対岸には比較的自然に近い河岸が残ります。首都の中心で、開発された公共空間と生態系を同時に見られます。": "The two banks of the Vistula have different characters. Promenades and cultural facilities line the city-centre side. The opposite bank retains a more natural shoreline. Developed public space and river habitats sit remarkably close together in the heart of the capital.",
   "夏は市民が集まり、散歩、音楽、会話を楽しみます。川は破壊と再建の歴史から離れ、現在の生活を感じる場所です。同時に増水や季節変化へ応答する自然空間でもあり、都市がすべてを固定できないことを思い出させます。": "In summer, residents gather to walk, make music and talk. The river brings you back to the present after a day spent learning about wartime destruction. High water and seasonal change are reminders that even in a capital the river follows its own rhythms.",
   "ヴィスワ川越しに眺めるワルシャワの市街地": "Warsaw seen from across the Vistula",
@@ -113,5 +117,9 @@
   "POLINの開館日・年末年始案内": "POLIN’s opening hours and holiday exceptions",
   "ワルシャワ観光局の王の道案内": "Warsaw Tourism’s Royal Route guide",
   "（2026年12月24日確認）": " (checked 24 December 2026)",
-  "POLINは2026年12月26日は18時閉館です。年末に常設展を訪れるなら、定休の火曜（29日）と休館の大みそかを外し、28日か30日の午前中に見学を入れると、午後は旧市街を歩けます。": "POLIN closes at 18:00 on 26 December 2026. The museum is closed on Tuesday 29 December and on New Year’s Eve. Visit the core exhibition on the morning of 28 or 30 December and leave the afternoon for the Old Town."
+  "POLINは2026年12月26日は18時閉館です。年末に常設展を訪れるなら、定休の火曜（29日）と休館の大みそかを外し、28日か30日の午前中に見学を入れると、午後は旧市街を歩けます。": "POLIN closes at 18:00 on 26 December 2026. The museum is closed on Tuesday 29 December and on New Year’s Eve. Visit the core exhibition on the morning of 28 or 30 December and leave the afternoon for the Old Town.",
+  "ヴィスワ川沿いの遊歩道と階段、対岸の緑地と斜張橋": "A riverside promenade and steps on the Vistula, with greenery and a cable-stayed bridge across the water",
+  "コペルニクス科学センターとシロンスク＝ドンブロフスキ橋の間の川沿いの遊歩道（2017年撮影）。": "The riverside promenade between the Copernicus Science Centre and Śląsko-Dąbrowski Bridge (2017).",
+  "／ 作者：Tadeusz Rudzki ／ 利用条件：": " / Author: Tadeusz Rudzki / Licence: ",
+  "／ 加工：縮小・WebP変換。元画像と同じライセンスで掲載。": " / Changes: resized and converted to WebP; published under the original licence."
 }

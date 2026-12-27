@@ -12,9 +12,9 @@ tags: ["デュッセルドルフ","日本映画","Eyes on Japan","2027年1月","
 status: "published"
 published: true
 published_at: "2026-12-20"
-updated_at: "2026-12-20"
-last_verified: "2026-12-20"
-next_review: "2026-12-27"
+updated_at: "2026-12-27"
+last_verified: "2026-12-27"
+next_review: "2026-12-29"
 canonical_url: "/germany/ja/events/duesseldorf-eyes-on-japan-2027/"
 official_url: "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html"
 related_articles: ["japan-day-duesseldorf","bonn-japanese-film-festival","germany-events-2027"]
@@ -61,7 +61,7 @@ image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
 
 ## 上映日程：観たい回を選ぶ
 
-2026年12月20日に総領事館の公式プログラムを再確認。時刻は現地時間・開演時刻です。各作品の字幕と年齢区分は主催者の今回の案内に基づきます。
+2026年12月27日に総領事館の公式プログラムと3会場の個別案内を再確認しました。時刻は現地時間の開演時刻で、字幕と年齢区分は今回の主催者の案内に基づきます。
 
 :::article-info
 | 日付 | 開演 | 作品・企画 | 会場 | 字幕 | 年齢区分 |
@@ -106,9 +106,13 @@ image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
 
 『国宝』は本編だけで174分。短い作品と同じ感覚で次の予定を入れない方が安心です。1/22の大学会場とBlack Boxは別会場で、同じ時間帯の回を連続鑑賞できるとは限りません。
 
+子ども連れで次の予定を立てるときは、上映時間も見ておきましょう。1月9日17:00の『コクリコ坂から』は91分（本編のみなら18:31ごろ終了）、1月17日11:30の『天気の子』は113分（13:23ごろ）、1月24日14:00の『きみの色』は100分（15:40ごろ）です。いずれも本編時間を足した目安で、予告、開始の遅れ、入退場の時間は含みません。
+
 ## 1月19日だけは12月28日から予約が必要
 
 EKŌ-Hausでは『仁太坊』の前に三味線の演奏が予定されています。会場の案内では18:00〜20:10、入場無料。12月28日から公式案内に記載された申込先へメールを送り、確認返信を受け取った方のみ参加できます。申込開始前に送る必要はありません。連絡先・申込条件は[EKŌ-Hausの公式ページ](https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/)で確認してください。
+
+宛先は公式案内の bdk@eko-haus.de。申込メールには1月19日上映の作品名、代表者の氏名、実際の参加人数を記載してください。返信がなければ予約済みとはみなさず、会場に確認しましょう。メールの書き方は[予約のドイツ語フレーズ](/germany/ja/learn-german/appointment-phrase/)を参考にしてください。
 
 ## 会場とアクセス
 
@@ -133,9 +137,9 @@ Black Boxは旧市街の映画博物館内、市立博物館はBerger Alleeの�
 
 ## 公式情報・参考ソース
 
-- [在デュッセルドルフ日本国総領事館：第20回日本映画祭の上映日程・入場方法](https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html)（2026年12月20日確認）
-- [EKŌ-Haus：1月19日『仁太坊』の申込と会場](https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/)（2026年12月20日確認）
-- [デュッセルドルフ市：1月14日の市立博物館上映](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/20-japanische-filmtage-eyes-on-japan)（2026年12月20日確認）
-- [ハインリヒ・ハイネ大学：1月22日の上映と専門家トーク](https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf)（2026年12月20日確認）
+- [在デュッセルドルフ日本国総領事館：第20回日本映画祭の上映日程・入場方法](https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html)（2026年12月27日確認）
+- [EKŌ-Haus：1月19日『仁太坊』の申込と会場](https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/)（2026年12月27日確認）
+- [デュッセルドルフ市：1月14日の市立博物館上映](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/20-japanische-filmtage-eyes-on-japan)（2026年12月27日確認）
+- [ハインリヒ・ハイネ大学：1月22日の上映と専門家トーク](https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf)（2026年12月27日確認）
 
 掲載の日時・入場条件は変更されることがあります。直前には総領事館と各会場の最新情報を確認してください。

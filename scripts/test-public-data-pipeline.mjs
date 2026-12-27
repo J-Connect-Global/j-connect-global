@@ -543,21 +543,24 @@ const tourismEditorialImages = [
   ['brussels-weekend-trip', 'brussels-sablon-walk-editorial-v1'],
   ['copenhagen-weekend-trip', 'copenhagen-christianshavn-bike-editorial-v1'],
   ['hamburg-weekend-trip', 'hamburg-route62-altona-fog-2024', 1280, 966, 0, 'Minderbinder'],
-  ['krakow-weekend-trip', 'krakow-kazimierz-courtyard-editorial-v1'],
+  ['krakow-weekend-trip', 'krakow-szeroka-street-2020', 960, 522, 0, 'Zygmunt Put'],
   ['london-weekend-trip', 'london-contactless-gates-editorial-v1'],
-  ['munich-weekend-trip', 'munich-isar-rest-editorial-v1'],
+  ['munich-weekend-trip', 'munich-isar-reichenbach-2024', 1280, 853, 0, 'Strubbl'],
   ['paris-weekend-trip', 'paris-seine-walking-break-editorial-v1'],
-  ['prague-weekend-trip', 'prague-mala-strana-tram-editorial-v1'],
-  ['warsaw-weekend-trip', 'warsaw-vistula-promenade-editorial-v1'],
+  ['prague-weekend-trip', 'prague-mala-strana-tram-2012', 960, 639, 0, 'Mstyslav Chernov'],
+  ['prague-weekend-trip', 'prague-astronomical-clock-2016', 1000, 764, 0, 'Alvesgaspar'],
+  ['prague-weekend-trip', 'prague-charles-bridge-2018', 1000, 750, 0, 'Andrzej19'],
+  ['warsaw-weekend-trip', 'warsaw-vistula-boulevards-2017', 960, 597, 0, 'Tadeusz Rudzki'],
   ['aachen-day-trip', 'aachen-printen-break-editorial-v1'],
-  ['amsterdam-weekend-trip', 'amsterdam-bike-lane-crossing-editorial-v1'],
+  ['amsterdam-weekend-trip', 'amsterdam-canal-bicycles-night-2024', 1280, 1707, 0, 'Tetiana Stepanets'],
   ['berlin-weekend-trip', 'berlin-hbf-europaplatz-december-2023', 1280, 960, 0, 'JoachimKohler-HB'],
   ['cologne-city-guide', 'cologne-rhine-handsfree-walk-editorial-v1'],
+  ['cologne-city-guide', 'cologne-fischmarkt-aerial-2021', 1280, 853, 1, '© Raimond Spekking'],
   ['cologne-family-trip', 'cologne-rheinpark-family-rest-editorial-v1'],
   ['duesseldorf-family-trip', 'duesseldorf-family-park-rest-editorial-v1'],
   ['nrw-nature-relax-guide', 'nrw-fuehlinger-regatta-water-2019', 1280, 853, 0, 'dronepicr'],
   ['rhine-river-relax-guide', 'rhine-bacharach-right-bank-freight-2015', 1280, 720, 0, 'Markus Trienke'],
-  ['strasbourg-weekend-trip', 'strasbourg-tram-arrival-editorial-v1']
+  ['strasbourg-weekend-trip', 'strasbourg-homme-de-fer-tram-stop-2022', 1280, 853, 0, 'Amaury Belle']
 ];
 const buildContentSource = read('scripts/build-content.mjs');
 assert.match(buildContentSource, /function resolveLocalInlineWebpVariant\(src\)/, 'generic local inline WebP variant detection is missing');

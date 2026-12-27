@@ -19381,6 +19381,253 @@
         "/assets/images/events/muelheim-theater-an-der-ruhr-2016-768w.webp",
         "/assets/images/events/muelheim-theater-an-der-ruhr-2016-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gasz%C3%A4hler.JPG",
+      "author": "ChNPP",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・PNG変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/n050-gas-meter-2009.png"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heizkostenverteiler_PICT0028.JPG",
+      "author": "Georg Zumstrull",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/events/n050-heat-cost-allocator-2004.jpg"
+      ]
+    }
+  ,
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Prague_September_2016-14.jpg",
+      "source_title": "Prague September 2016-14.jpg",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/living/prague-astronomical-clock-2016.webp",
+        "/assets/images/living/prague-astronomical-clock-2016-768w.webp",
+        "/assets/images/living/prague-astronomical-clock-2016-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Charlesbridge,praha,czechia.jpg",
+      "source_title": "Charlesbridge,praha,czechia.jpg",
+      "author": "Andrzej19",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/living/prague-charles-bridge-2018.webp",
+        "/assets/images/living/prague-charles-bridge-2018-768w.webp",
+        "/assets/images/living/prague-charles-bridge-2018-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tram_in_the_old_city_center,_Prague._Prague,_Czech_Republic,_Western_Europe._October_23,_2012.jpg",
+      "source_title": "Tram in the old city center, Prague. Prague, Czech Republic, Western Europe. October 23, 2012.jpg",
+      "author": "Mstyslav Chernov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/living/prague-mala-strana-tram-2012.webp",
+        "/assets/images/living/prague-mala-strana-tram-2012-768w.webp",
+        "/assets/images/living/prague-mala-strana-tram-2012-480w.webp"
+      ]
+    }
+  ,
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:POL_Warszawa_Vistula_Boulevards_47.jpg",
+      "source_title": "POL Warszawa Vistula Boulevards 47.jpg",
+      "author": "Tadeusz Rudzki",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/living/warsaw-vistula-boulevards-2017.webp",
+        "/assets/images/living/warsaw-vistula-boulevards-2017-768w.webp",
+        "/assets/images/living/warsaw-vistula-boulevards-2017-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Szeroka_street,_view_from_S,_Kazimierz,_Krak%C3%B3w,_Poland.jpg",
+      "source_title": "Szeroka street, view from S, Kazimierz, Kraków, Poland.jpg",
+      "author": "Zygmunt Put",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/living/krakow-szeroka-street-2020.webp",
+        "/assets/images/living/krakow-szeroka-street-2020-768w.webp",
+        "/assets/images/living/krakow-szeroka-street-2020-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gro%C3%9F_St._Martin%2C_Fischmarkt%2C_Rheingarten%2C_K%C3%B6ln-0394.jpg",
+      "author": "© Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2021-02-03",
+      "files": [
+        "/assets/images/living/cologne-fischmarkt-aerial-2021.webp",
+        "/assets/images/living/cologne-fischmarkt-aerial-2021-480w.webp",
+        "/assets/images/living/cologne-fischmarkt-aerial-2021-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Strasbourg%2C_France%2C_Ponts_Couverts_seen_from_Barrage_Vauban.jpg",
+      "author": "Elizaveta Butryn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2015-07-12",
+      "files": [
+        "/assets/img/living/strasbourg-vauban.webp",
+        "/assets/img/living/strasbourg-vauban-480w.webp",
+        "/assets/img/living/strasbourg-vauban-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tramway_de_Strasbourg_-_Homme_de_Fer.jpg",
+      "author": "Amaury Belle",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2022-04-02",
+      "files": [
+        "/assets/images/living/strasbourg-homme-de-fer-tram-stop-2022.webp",
+        "/assets/images/living/strasbourg-homme-de-fer-tram-stop-2022-480w.webp",
+        "/assets/images/living/strasbourg-homme-de-fer-tram-stop-2022-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amsterdam%2C_old_city%3B_picture_of_crossing_of_canals_Prinsengracht_and_Reguliersgracht_-_free_photo_Fons_Heijnsbroek%2C_2022-01.jpg",
+      "author": "Fons Heijnsbroek",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "captured_at": "2022-01-03",
+      "files": [
+        "/assets/images/living/amsterdam-prinsengracht-winter-2022.webp",
+        "/assets/images/living/amsterdam-prinsengracht-winter-2022-480w.webp",
+        "/assets/images/living/amsterdam-prinsengracht-winter-2022-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Canal_at_night_with_bicycles%2C_Amsterdam_-_June_2024.jpg",
+      "author": "Tetiana Stepanets",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2024-06-13",
+      "files": [
+        "/assets/images/living/amsterdam-canal-bicycles-night-2024.webp",
+        "/assets/images/living/amsterdam-canal-bicycles-night-2024-480w.webp",
+        "/assets/images/living/amsterdam-canal-bicycles-night-2024-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Zoo_lub_2024-06-01_img03_Elefantenhaus.jpg",
+      "author": "Lukas Beck",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "縮小・WebP変換。",
+      "captured_at": "2024-06-01",
+      "files": [
+        "/assets/images/living/cologne-elephant-house-interior-2024.webp",
+        "/assets/images/living/cologne-elephant-house-interior-2024-480w.webp",
+        "/assets/images/living/cologne-elephant-house-interior-2024-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:JapanischerGarten-Nordpark1.JPG",
+      "author": "Catatine",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2012-06-21",
+      "files": [
+        "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012.webp",
+        "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012-480w.webp",
+        "/assets/images/living/duesseldorf-nordpark-japanese-garden-2012-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Isar_und_Kleine_Isar_an_der_Reichenbachbr%C3%BCcke_2024-06-07.jpg",
+      "author": "Strubbl",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "captured_at": "2024-06-07",
+      "files": [
+        "/assets/images/living/munich-isar-reichenbach-2024.webp",
+        "/assets/images/living/munich-isar-reichenbach-2024-480w.webp",
+        "/assets/images/living/munich-isar-reichenbach-2024-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bruxelles%2C_Notre-Dame-Immacul%C3%A9e.JPG",
+      "author": "Grentidez",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同ライセンスで掲載。",
+      "files": [
+        "/assets/images/living/brussels-marolles-2020.webp",
+        "/assets/images/living/brussels-marolles-2020-480w.webp",
+        "/assets/images/living/brussels-marolles-2020-768w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Westminster_station_entrance_2020.jpg",
+      "author": "TheFrog001",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/london-westminster-station-2020.webp",
+        "/assets/images/living/london-westminster-station-2020-480w.webp",
+        "/assets/images/living/london-westminster-station-2020-768w.webp"
+      ],
+      "captured_at": "2020-08-08"
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pont_Neuf%2C_Paris_10_August_2019.jpg",
+      "author": "Pierre Blaché",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換。",
+      "files": [
+        "/assets/images/living/paris-pont-neuf-evening-2019.webp",
+        "/assets/images/living/paris-pont-neuf-evening-2019-480w.webp",
+        "/assets/images/living/paris-pont-neuf-evening-2019-768w.webp"
+      ],
+      "captured_at": "2019-08-10"
     }
   ]
 }

@@ -339,6 +339,10 @@ jobs:
       - name: Report editorial freshness
         run: node scripts/report-content-freshness.mjs --github-summary
 
+      - name: Report staged Pages size before upload
+        continue-on-error: true
+        run: node scripts/report-pages-size.mjs _site
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:

@@ -9,6 +9,8 @@ on:
       - 'assets/css/advertising.css'
       - 'scripts/advertising-release.mjs'
       - 'scripts/build-advertising-preview.mjs'
+      - 'scripts/verify-ad-preview-access.mjs'
+      - 'scripts/verify-ad-preview-bundle.mjs'
       - '.github/workflows/advertising-preview.yml'
 permissions:
   contents: read
@@ -23,12 +25,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
       - run: npm ci --ignore-scripts
       - run: npm run build
       - run: node scripts/build-advertising-preview.mjs --cloudflare
+      - run: npx --no-install playwright install chromium --only-shell
+      - name: Test hosted preview offline before upload
+        run: node scripts/verify-ad-preview-bundle.mjs
       - name: Deploy exact commit to separate private preview project
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.AD_PREVIEW_CLOUDFLARE_TOKEN }}
@@ -39,5 +46,7 @@ jobs:
         run: |
           set -eu
           [[ "$ACCESS_READY" == "true" && "$PROJECT" =~ ^jconnect-preview-[a-z0-9-]+$ && -n "$CLOUDFLARE_API_TOKEN" && -n "$CLOUDFLARE_ACCOUNT_ID" ]]
+          node scripts/verify-ad-preview-access.mjs before
           # Only non-production branches, dedicated preview project. No archive artifact.
           npx --yes wrangler@4.53.0 pages deploy _preview --project-name "$PROJECT" --branch "preview-$PR" --commit-hash "$GITHUB_SHA"
+          node scripts/verify-ad-preview-access.mjs after

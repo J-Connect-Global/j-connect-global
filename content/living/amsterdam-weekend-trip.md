@@ -2,14 +2,14 @@
 id: "T009"
 title: "アムステルダム週末旅行｜運河都市の成り立ちと市民文化を歩く"
 slug: "amsterdam-weekend-trip"
-image_alt: "アムステルダム週末旅行の記事イメージ"
+image_alt: "冬のアムステルダムでプリンセン運河とレギュリールス運河が交わる橋"
 category: "観光"
 tags: ["アムステルダム", "週末旅行", "オランダ", "OVpay", "美術館"]
 summary: "アムステルダムを、運河、商業、市民の住まい、美術、自転車文化から読み解く1泊2日ガイド。定番を並べるのではなく、水と暮らす都市の個性を味わいます。"
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/amsterdam-weekend-trip/"
@@ -29,7 +29,9 @@ official_sources:
     url: "https://www.rijksmuseum.nl/en/tickets/articles"
   - title: "I amsterdam：自転車利用"
     url: "https://www.iamsterdam.com/en/travel-stay/getting-around/cycling-in-amsterdam"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+image_caption: "プリンセン運河とレギュリールス運河が交わる場所。水面に沿うれんがの橋と家の幅を見比べてみましょう。2022年1月撮影。"
+image: "/assets/images/living/amsterdam-prinsengracht-winter-2022.webp"
+image_credit: "Fons Heijnsbroek / Wikimedia Commons / CC0 1.0"
 ---
 
 # アムステルダム週末旅行｜運河都市の成り立ちと市民文化を歩く
@@ -79,9 +81,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 同じように見える外壁にも、階段形、鐘形、首形など時代ごとの輪郭があります。豪華な正面の裏に倉庫や中庭が隠れ、商売と家庭が近接していたことも特徴です。運河クルーズに乗る場合は建物全体を、水辺を歩く場合は玄関、窓、橋との距離を観察すると、同じ地区を二つの縮尺で楽しめます。
 
+:::photo-gallery
 ![運河に沿って並ぶアムステルダムの住宅と水面](/assets/images/living/amsterdam-canal-houses-editorial-photo.webp "運河沿いに並ぶアムステルダムの住宅（撮影：J-Connect編集部）")
-
 ![アムステルダムの運河と教会、細長い建物](/assets/images/living/canal-church-houses-editorial-photo.webp "アムステルダムの運河と教会、細長い建物（撮影：J-Connect編集部）")
+:::
 
 ## 美術館で「黄金時代」を問い直す
 
@@ -106,7 +109,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 自転車は名物ではなく都市の仕組み
 
-![アムステルダムの運河沿いで、自転車と歩行者がそれぞれの空間を行き交う様子](/assets/images/living/amsterdam-bike-lane-crossing-editorial-v1.webp "自転車は観光の小道具ではなく、通勤、通学、買物を支える日常の交通です。AI生成の編集イメージ。実際の現地写真ではありません。")
+![夜のアムステルダムで運河の手すりに並ぶ自転車と対岸の街灯](/assets/images/living/amsterdam-canal-bicycles-night-2024.webp "運河沿いの手すりに停められた自転車。写真を撮るときも駐輪スペースや通り道をふさがない場所を選びましょう。2024年6月撮影。")
 
 アムステルダムの自転車の多さは、単なる国民性ではなく、道路空間を自動車中心から組み替えてきた政策と市民運動の結果です。自転車専用の信号、立体的な駐輪施設、鉄道との接続を見ると、移動手段が都市の暮らし方を変えることが分かります。
 

@@ -90,7 +90,7 @@ export function headerNewsTopic(item) {
   // Classify by the subject of the story. Related themes may also be
   // tagged by the existing news filter.
   if (/政治・社会|ドイツ政治|選挙|AfD/.test(subject)) return 'politics';
-  if (/制度改正|制度変更|保険改革案|住宅手当改正案/.test(subject)) return 'admin';
+  if (/制度改正|制度変更|保険改革案|住宅手当改正/.test(subject)) return 'admin';
   if (/交通・車|Deutschlandticket|Deutsche Bahn|鉄道旅行|航空券|観光船/i.test(subject)) return 'transport';
   if (/物価|インフレ|失業率|労働市場|ドイツ経済|GDP/.test(subject)) return 'economy';
   if (/規則|ルール|改革|税金|手続き|近代化法|全日保育|社会保険|健康保険料|専門医予約|定期接種|放送負担金/.test(subject)) return 'admin';

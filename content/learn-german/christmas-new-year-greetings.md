@@ -21,8 +21,10 @@ official_sources:
     url: "https://www.duden.de/weihnachtsgruesse-2026"
   - title: "Goethe-Institut：行事に合わせたあいさつ（2026年12月20日確認）"
     url: "https://www.goethe.de/resources/files/pdf352/goethe-institut_mein-deutschlandheft-v1.pdf#page=67"
-  - title: "Deutsche Post：2026年のクリスマス郵便の差出目安（2026年12月20日確認）"
-    url: "https://www.deutschepost.de/de/w/weihnachtspost.html"
+  - title: "Deutsche Post：2026年クリスマス郵便の年別公式発表"
+    url: "https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-veroeffentlicht-weihnachtsfristen.html"
+  - title: "Goethe-Institut：人称代名詞の与格（A1、2026年12月27日確認）"
+    url: "https://lernen.goethe.de/deutschonline/A1/PDF/DE/deutschonline_Redemittel_und_Grammatik_11.pdf#page=4"
 related_articles: ["work-email-phrases", "workplace-conversation-phrases", "kita-school-inquiry-phrases", "landlord-housing-email-phrases"]
 image: "/assets/img/learn-german/christmas-new-year-greetings.webp"
 ---
@@ -69,6 +71,8 @@ image: "/assets/img/learn-german/christmas-new-year-greetings.webp"
 | ihrで話す親しい複数の相手 | Danke, euch auch! | ありがとう、みんなもね。 |
 
 店員に「Schöne Feiertage!」と言われたら、「Danke, Ihnen auch!」と返せば十分です。
+
+相手との呼び方に迷うときや、普段duで話す人とSieで話す人が同じ場にいるときは、Danke, gleichfalls! なら代名詞を選ばずに返せます。 [Goethe-Institutの与格表](https://lernen.goethe.de/deutschonline/A1/PDF/DE/deutschonline_Redemittel_und_Grammatik_11.pdf#page=4)
 
 ## 相手に合わせた言い方
 
@@ -249,7 +253,7 @@ Kitaや学校の先生へは、子どもの名前を入れて「Danke, dass Mia 
 
 ### 上司にも「Guten Rutsch」と言ってよいですか？
 
-はい。口頭では上司にも普通に使います。メールでは「einen guten Rutsch ins neue Jahr」と少し長くすると、丁寧な印象になります。
+普段から気軽に話す上司なら、口頭で「Guten Rutsch!」と伝えられます。Dudenでは口語のあいさつです。取引先や形式的なメールなら「Ich wünsche Ihnen einen guten Start ins neue Jahr.（よい新年をお迎えください）」が使えます。
 
 ### 「Frohe Weihnachten」と「Schöne Weihnachten」の違いは？
 

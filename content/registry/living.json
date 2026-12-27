@@ -320,7 +320,7 @@
       "子連れ",
       "週末"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "related_articles": [
       "germany-brewery-tours-altbier-koelsch",
       "germany-bread-guide",
@@ -478,7 +478,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-15",
     "tags": [
       "ケルン",
@@ -866,7 +866,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "ストラスブール",
@@ -931,7 +931,7 @@
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-03"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "ヴォーバン堰から見たイル川とポン・クヴェール。三つの塔を目印にプティット・フランスへ歩けます。2015年7月撮影。",
     "travel": {
       "regions": [
         "europe"
@@ -946,7 +946,10 @@
       "image": "/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp",
       "image_alt": "ストラスブールの運河と木組みの建物",
       "image_credit": "J-Connect編集部撮影"
-    }
+    },
+    "image": "/assets/img/living/strasbourg-vauban.webp",
+    "image_alt": "ヴォーバン堰から見たストラスブールの屋根付き橋とイル川",
+    "image_credit": "Elizaveta Butryn / Wikimedia Commons / CC BY-SA 4.0"
   },
   {
     "id": "T005",
@@ -1265,7 +1268,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-15",
     "tags": [
       "子連れ",
@@ -1363,7 +1366,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "子連れ",
@@ -1480,7 +1483,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "アムステルダム",
@@ -1537,8 +1540,8 @@
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-03"
     },
-    "image_alt": "アムステルダム週末旅行の記事イメージ",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_alt": "冬のアムステルダムでプリンセン運河とレギュリールス運河が交わる橋",
+    "image_caption": "プリンセン運河とレギュリールス運河が交わる場所。水面に沿うれんがの橋と家の幅を見比べてみましょう。2022年1月撮影。",
     "travel": {
       "regions": [
         "europe"
@@ -1549,7 +1552,9 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image": "/assets/images/living/amsterdam-prinsengracht-winter-2022.webp",
+    "image_credit": "Fons Heijnsbroek / Wikimedia Commons / CC0 1.0"
   },
   {
     "id": "T010",
@@ -1897,6 +1902,14 @@
       {
         "title": "BVG｜運行変更とエレベーターの稼働状況（2026年12月15日確認）",
         "url": "https://www.bvg.de/en/connections/traffic-news"
+      },
+      {
+        "title": "フンボルト・フォーラム｜年末年始の館内開館（2026年12月27日確認）",
+        "url": "https://www.humboldtforum.org/en/visit/"
+      },
+      {
+        "title": "フンボルト・フォーラム｜屋上券の料金・積雪時の案内（2026年12月27日確認）",
+        "url": "https://www.humboldtforum.org/de/programm/dauerangebot/must-see/dachterrasse-34092/"
       }
     ],
     "disclaimer_type": "tourism",
@@ -2096,7 +2109,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "ブリュッセル",
@@ -2164,7 +2177,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "パリ",
@@ -2244,7 +2257,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-15",
     "tags": [
       "ミュンヘン",
@@ -2419,7 +2432,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "ロンドン",
@@ -2567,7 +2580,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "ワルシャワ",
@@ -2645,7 +2658,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "クラクフ",
@@ -2723,7 +2736,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "プラハ",
@@ -4112,7 +4125,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-10-31",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-26",
     "tags": [
       "医師",
@@ -4158,6 +4171,18 @@
       {
         "title": "連邦保健省の健康情報：電子就労不能証明",
         "url": "https://gesund.bund.de/die-elektronische-arbeitsunfaehigkeitsbescheinigung-eau"
+      },
+      {
+        "title": "116117｜予約仲介でコードなしで申し込める診療科",
+        "url": "https://www.116117.de/de/terminservice.php"
+      },
+      {
+        "title": "KV Nordrhein｜診療所検索",
+        "url": "https://patienten.kvno.de/praxissuche"
+      },
+      {
+        "title": "全国保険医協会（KBV）｜保険証と電子の代替証明",
+        "url": "https://www.kbv.de/praxis/praxisfuehrung/egk"
       }
     ],
     "disclaimer_type": "medical",
@@ -4926,7 +4951,7 @@
       "保育",
       "休暇計画"
     ],
-    "updated_at": "2026-10-27",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "kita-u3-tagesmutter-guide",
       "duesseldorf-family-trip",
@@ -4986,7 +5011,7 @@
       "休暇計画",
       "学校休暇"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "nrw-school-holidays-2026-2027",
       "germany-public-holidays-by-state",
@@ -5190,13 +5215,13 @@
     "slug": "nrw-christmas-opening-hours-2026",
     "title": "ドイツのクリスマス休暇前の準備チェックリスト2026｜NRWのスーパー・薬局・営業時間",
     "category": "暮らし・買い物",
-    "summary": "2026年12月24〜27日のNRWの店舗営業時間、学校休暇、食品・子ども用品・薬の準備、公共交通・旅行前のチェックリストをまとめた保存版。",
+    "summary": "2026年12月24日〜2027年1月3日のNRWの店舗営業日と、年末年始の買い足し・当番薬局・公共交通、学校休暇と家庭の準備を確認できるチェックリスト。",
     "url": "/germany/ja/living/nrw-christmas-opening-hours-2026/",
     "markdown_path": "/content/living/nrw-christmas-opening-hours-2026.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-28",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-15",
     "next_review": "2026-12-15",
     "home_visible": true,
@@ -5252,6 +5277,10 @@
       {
         "title": "ドイツ鉄道：公式アプリ",
         "url": "https://int.bahn.de/en/booking-information/db-navigator"
+      },
+      {
+        "title": "ラインバーン：クリスマス・大晦日・元日の特別ダイヤ",
+        "url": "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
       }
     ],
     "image_url": "/assets/img/living/nrw-christmas-opening-hours-2026.webp",
@@ -6157,7 +6186,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-26",
     "last_verified": "2026-12-20",
     "next_review": "2027-01-05",
     "home_visible": false,
@@ -6198,6 +6227,10 @@
       {
         "title": "連邦官報：2026年のEUブルーカード最低年収の告示（2025年12月18日）",
         "url": "https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf"
+      },
+      {
+        "title": "連邦官報：2027年のEUブルーカード最低年収の告示（2026年12月26日確認）",
+        "url": "https://www.bundesanzeiger.de/pub/publication/A27XnceQ8Ml0GZYYyQ9/content/A27XnceQ8Ml0GZYYyQ9/BAnz%20AT%2022.12.2026%20B2.pdf?inline="
       },
       {
         "title": "滞在法 第18g条（EUブルーカード）",
@@ -7960,7 +7993,7 @@
     "canonical_url": "/germany/ja/living/d-you-eudi-wallet-germany-2027/",
     "title": "ドイツのデジタル身分証「d-you」とは？2027年1月開始予定と日本人居住者の注意点",
     "category": "役所・滞在",
-    "summary": "ドイツのEUデジタル身分証ウォレット「d-you」は2027年1月2日の開始が予定されています。連邦議会は2026年10月15日に関連法案を可決し、連邦参議院も11月20日に同意しました。外国籍住民の本人確認方法と初期版の機能は未確定です。",
+    "summary": "ドイツのデジタル身分証ウォレット「d-you」は2027年1月2日開始予定。デジタルID法は2026年12月12日に施行され、電子滞在許可証（eAT）とオンライン本人確認用PIN、対応スマートフォンによる初期設定の条件が公式案内で示されました。",
     "published_at": "2026-11-07",
     "last_verified": "2026-11-05",
     "tags": [
@@ -7972,13 +8005,13 @@
       "2027年",
       "プライバシー"
     ],
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "germany-january-2027-changes"
     ],
     "official_sources": [
       {
-        "title": "連邦政府：デジタルブリーフケース「d-you」の開始計画",
+        "title": "連邦政府：デジタルID法の施行とd-you開始予定（2026年12月27日確認）",
         "url": "https://www.bundesregierung.de/breg-de/aktuelles/digitale-brieftasche-2431500"
       },
       {
@@ -8000,6 +8033,18 @@
       {
         "title": "EU規則2024/1183：欧州デジタルIDの法的枠組み",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1183"
+      },
+      {
+        "title": "d-you公式：初期設定・対応端末・電子滞在許可証（2026年12月27日確認）",
+        "url": "https://d-you.gov.de/erste-schritte"
+      },
+      {
+        "title": "d-you公式：FAQ（2026年12月27日確認）",
+        "url": "https://d-you.gov.de/faq"
+      },
+      {
+        "title": "連邦議会資料21/9739：対応端末とeATによる本人確認（2026年12月7・8日答弁、12月27日確認）",
+        "url": "https://dserver.bundestag.de/btd/21/097/2109739.pdf#page=103"
       }
     ],
     "image": "/assets/img/living/d-you-eudi-wallet-germany-2027.webp",
@@ -8906,7 +8951,7 @@
       "NRW",
       "駐在生活"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "related_articles": [
       "germany-hands-on-experiences",
       "nrw-school-holidays-2026-2027",
@@ -9378,7 +9423,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-11-29",
     "next_review": "2027-03-01",
     "canonical_url": "/germany/ja/living/nrw-family-day-trips/",
@@ -9599,7 +9644,7 @@
       "冬休み",
       "元日"
     ],
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "hamburg-weekend-trip",
       "cologne-family-trip",
@@ -9682,6 +9727,14 @@
       {
         "title": "www.miniatur-wunderland.de｜子ども向けサービス",
         "url": "https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/service/"
+      },
+      {
+        "title": "www.phantasialand.de｜大晦日のショーと宿泊客限定営業",
+        "url": "https://www.phantasialand.de/de/silvester/kaiser-silvester/"
+      },
+      {
+        "title": "www.phantasialand.de｜通常の閉園ショー時刻",
+        "url": "https://www.phantasialand.de/de/themenpark/faszinierende-shows/magic-symphony/"
       }
     ],
     "image": "/assets/img/living/germany-new-year-family-trips.webp",
@@ -11015,7 +11068,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/kenya-travel-guide/",
@@ -11068,6 +11121,18 @@
       {
         "title": "ドイツ外務省：ケニアとの関係（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/kenia-node/bilateral-208048"
+      },
+      {
+        "title": "在ケニア日本大使館：移動時の安全対策（2026年12月23日発表・27日確認）",
+        "url": "https://www.ke.emb-japan.go.jp/itpr_ja/11_000001_01754.html"
+      },
+      {
+        "title": "在ケニア日本大使館：出入国時の健康申告（2026年10月14日発表・12月27日確認）",
+        "url": "https://www.ke.emb-japan.go.jp/itpr_ja/11_000001_01739.html"
+      },
+      {
+        "title": "在ケニア日本大使館：eTAと旅行保険義務化（2026年10月13日発表・12月27日確認）",
+        "url": "https://www.ke.emb-japan.go.jp/itpr_ja/11_000001_01738.html"
       }
     ],
     "url": "/germany/ja/living/kenya-travel-guide/",

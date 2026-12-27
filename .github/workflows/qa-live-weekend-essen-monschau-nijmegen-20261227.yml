@@ -10,7 +10,7 @@ jobs:
   article-browser:
     if: github.head_ref == 'qa/live-weekend-essen-monschau-nijmegen-20261227'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,7 +48,7 @@ jobs:
               !j.files.some(f=>/duesseldorf-weekend-trips|cologne-venue-gallery|article-image-lightbox/.test(f.filename));
           }
           let deployed;
-          for(let n=0;n<120;n++){
+          for(let n=0;n<270;n++){
             try{const sha=await manifest();if(await accepted(sha)){deployed=sha;break;}}catch{}
             await new Promise(resolve=>setTimeout(resolve,7000));
           }

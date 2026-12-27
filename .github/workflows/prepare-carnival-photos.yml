@@ -18,7 +18,7 @@ jobs:
            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Prepare review copies and provenance for venue photographs"
            git push origin HEAD:refs/heads/build/karneval-spot-photos-1227
           fi
-                - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 24
       - run: npm ci

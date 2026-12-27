@@ -5648,14 +5648,14 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-10-29",
+      "last_reviewed_at": "2026-12-27",
       "next_review_due": "2026-12-31"
     },
-    "title": "【2027年1月から】リースターに代わる「老後資金口座」スタート｜ETFも対象、国の補助は最大年540ユーロ",
+    "title": "【2027年1月から】リースターに代わる「老後資金口座」｜ETFも対象、基本補助は最大年540ユーロ",
     "category": "お金・税金",
-    "summary": "ドイツの個人年金制度が2027年1月1日から大きく変わります。これまでのリースター年金に代わり、ETFなどで運用できる「老後資金口座（Altersvorsorgedepot）」が始まります。国の補助の計算方法、年間の上限、費用の上限、既存のリースター契約の扱い、注意点を整理します。",
+    "summary": "2026年5月29日に公布されたドイツの個人年金改革法では、2027年1月1日からETFなどに投資できる老後資金口座を導入します。基本補助の最低積立額、既存リースター契約に新契約が及ぼす影響、認証・費用の確認方法を整理します。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-10-29",
+    "last_verified": "2026-12-27",
     "tags": [
       "年金",
       "老後資金",
@@ -5666,7 +5666,7 @@
       "お金",
       "ドイツ生活"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "germany-january-2027-changes",
       "germany-inflation-september-2026",
@@ -5702,6 +5702,14 @@
       {
         "title": "消費者センター：新しい老後資金口座の注意点",
         "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/altersvorsorge/neues-altersvorsorgedepot-rentenchance-oder-teure-verkaufsfalle-118178"
+      },
+      {
+        "title": "連邦官報：個人年金改革法（2026年5月29日公布、BGBl. I Nr. 156）",
+        "url": "https://recht.bund.de/bgbl/1/2026/156/regelungstext.pdf?__blob=publicationFile"
+      },
+      {
+        "title": "連邦財務省：契約前の確認チェックリスト（2026年11月）",
+        "url": "https://www.bundesfinanzministerium.de/neue-altersvorsorge/private-altersvorsorge/checklist/Checkliste_PAV.pdf?__blob=publicationFile&v=5"
       }
     ],
     "image": "/assets/img/events/altersvorsorgedepot-2027.webp",
@@ -5726,15 +5734,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-19",
+      "reviewed_by": "J-Connect編集部（727/26の決議・採択文、現行の保険料規定を照合。公布未確認）",
+      "last_reviewed_at": "2026-12-27",
       "next_review_due": "2026-12-28"
     },
-    "title": "ドイツの介護保険改革案を連邦議会が可決｜保険料の加算と介護等級1の経過措置",
+    "title": "ドイツの介護保険改革｜連邦参議院の手続き終了、保険料の加算と介護等級1の経過措置",
     "category": "医療・健康",
-    "summary": "ドイツ連邦議会は2026年12月11日、公的介護保険の改革案を可決しました。採択文では子どものいない加入者への加算は2027年1月から0.9パーセントポイントとなり、介護等級1には給付の経過措置があります。公布前の採択内容と家計への影響を整理します。",
+    "summary": "連邦議会が2026年12月11日に可決した公的介護保険改革は、12月18日に連邦参議院での手続きが終わりました。採択文では子どものいない加入者への加算は2027年1月から0.9パーセントポイントとなり、介護等級1には給付の経過措置があります。公布は2026年12月27日時点で未確認です。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-12-19",
+    "last_verified": "2026-12-27",
     "tags": [
       "介護保険",
       "社会保険",
@@ -5746,7 +5754,7 @@
       "手取り",
       "ドイツ生活"
     ],
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "health-insurance-guide",
       "health-insurance-zusatzbeitrag-2027",
@@ -5754,7 +5762,7 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026-12-11 連邦議会で可決",
+    "event_date": "2026-12-18 連邦参議院で手続き終了",
     "official_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524",
     "official_sources": [
       {
@@ -5776,6 +5784,22 @@
       {
         "title": "連邦議会：介護再編法の審議経過（DIP）",
         "url": "https://dip.bundestag.de/vorgang/gesetz-zur-neuordnung-der-pflegeversicherung-pflegeneuordnungsgesetz/340168"
+      },
+      {
+        "title": "連邦参議院資料727/26：12月18日決議（2026年12月27日確認）",
+        "url": "https://dserver.bundestag.de/brd/2026/0727-26B.pdf"
+      },
+      {
+        "title": "連邦参議院資料727/26：連邦議会採択文・第45b条（2026年12月27日確認）",
+        "url": "https://dserver.bundestag.de/brd/2026/0727-26.pdf"
+      },
+      {
+        "title": "介護保険料率調整令PBAV 2025第1条（2026年12月27日確認）",
+        "url": "https://www.gesetze-im-internet.de/pbav_2025/__1.html"
+      },
+      {
+        "title": "社会法典第11編第58条：保険料負担（2026年12月27日確認）",
+        "url": "https://www.gesetze-im-internet.de/sgb_11/__58.html"
       }
     ],
     "image": "/assets/img/events/pflegeversicherung-reform-2027.webp",
@@ -5804,9 +5828,9 @@
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-04"
     },
-    "title": "家具付き・短期・インデックス賃貸のルールが変わる？｜ドイツの賃貸法改正案、連邦議会で公聴会",
+    "title": "ドイツの賃貸法改正案を連邦議会が可決｜家具付き・短期・インデックス賃料",
     "category": "住まい",
-    "summary": "ドイツ政府の賃貸法改正案「賃貸法II」について、連邦議会の法務委員会が2026年10月14日に公聴会を開きました。家具付き物件の家具代の明示、短期賃貸は原則6か月まで、物価に連動するインデックス賃料の上昇を抑える仕組みなどが柱です。駐在や留学で家具付き物件を借りることが多い日本人にも関係する内容を整理します。",
+    "summary": "ドイツ連邦議会は2026年12月17日、家具付き住宅、短期賃貸、インデックス賃料を扱う改正案を修正可決しました。議決で示された変更点と、契約前に確認する施行日・経過措置を整理します。",
     "published_at": "2026-10-29",
     "last_verified": "2026-12-26",
     "tags": [
@@ -5816,10 +5840,11 @@
       "インデックス賃料",
       "家賃",
       "法改正",
+      "制度改正",
       "住まい",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "rent-apartment-germany",
       "building-modernisation-law-germany-2026",
@@ -5851,6 +5876,10 @@
       {
         "title": "連邦議会：賃貸法の改正案への賛否",
         "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1224894"
+      },
+      {
+        "title": "連邦議会の採決と修正内容（2026年12月17日）",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302"
       }
     ],
     "image": "/assets/img/events/germany-rent-law-reform-furnished-2026.webp",
@@ -11717,48 +11746,56 @@
     "id": "N048",
     "content_type": "news",
     "category": "文化",
-    "title": "クリスマスイブを誰かと過ごす｜ケルンの地域カフェとミュールハイムの劇場が開く午後",
-    "summary": "2026年12月24日にケルンの地域カフェとミュールハイムの劇場が案内した交流企画を振り返り、年末と年明けに別の催しを探すときの確認事項を紹介します。",
+    "title": "クリスマスイブの交流企画2026｜ケルンの地域カフェとミュールハイムの劇場",
+    "summary": "2026年12月24日に案内された二つの交流企画を振り返り、ケルンの地域カフェの1月4日営業再開、1月11日開始の水彩講座、年末の文化施設の開館日を紹介します。",
     "official_sources": [
       {
-        "title": "Theater an der Ruhr｜24日のホワイエ開放、無料入場と事前連絡（2026年12月24日確認）",
+        "title": "Theater an der Ruhr｜24日のホワイエ開放、無料入場と事前連絡（2026年12月27日確認）",
         "url": "https://www.theateranderruhr.de/de/kalender/stuecke/11119-alle-jahre-wieder-dieses-jahr-zusammen"
       },
       {
-        "title": "ミュールハイム市｜24日の劇場の行事案内（2026年12月24日確認）",
+        "title": "ミュールハイム市｜24日の劇場の行事案内（2026年12月27日確認）",
         "url": "https://www1.muelheim-ruhr.de/node/485531"
       },
       {
-        "title": "CAFE mittendrin｜24日のイベント、定員と申し込み（2026年12月24日確認）",
+        "title": "CAFE mittendrin｜24日のイベント、定員と申し込み（2026年12月27日確認）",
         "url": "https://www.cafe-mittendrin.de/aktuelles-events/events/Weihnachten-im-CAFE/"
       },
       {
-        "title": "CAFE mittendrin｜近隣支援、年明けの展示と行事（2026年12月24日確認）",
+        "title": "CAFE mittendrin｜近隣支援、年明けの展示と行事（2026年12月27日確認）",
         "url": "https://www.cafe-mittendrin.de/"
       },
       {
-        "title": "Radio Köln｜ケルンの交流企画、12月17日報道（2026年12月24日確認）",
+        "title": "Radio Köln｜ケルンの交流企画、12月17日報道（2026年12月27日確認）",
         "url": "https://www.radiokoeln.de/artikel/weihnachten-nicht-allein-diese-angebote-gibt-es-in-koeln-2835537"
       },
       {
-        "title": "WDR／Tagesschau｜祝日の交流企画、12月22日報道（2026年12月24日確認）",
+        "title": "WDR／Tagesschau｜祝日の交流企画、12月22日報道（2026年12月27日確認）",
         "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-weihnachten-gemeinsam-angebote-gegen-einsamkeit-an-den-feiertagen-100.html"
       },
       {
-        "title": "ARD Tagesschau｜ケルンの近隣ボランティア、12月23日報道（2026年12月24日確認）",
-        "url": "https://www.youtube.com/watch?v=R8LGVa4e8Dk"
+        "title": "WDR／Tagesschau｜ケルンのKölsch Hätz近隣支援、12月21日報道（2026年12月27日確認）",
+        "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-emotionaler-abschied-die-seele-von-koelsch-haetz-geht-in-rente-100.html"
       },
       {
-        "title": "WDR／Tagesschau｜NRWの祝日の交通見通し、12月22日報道（2026年12月24日確認）",
+        "title": "WDR／Tagesschau｜NRWの祝日の交通見通し、12月22日報道（2026年12月27日確認）",
         "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-stau-an-weihnachten-in-nrw-wann-und-wo-es-auf-strassen-und-schienen-voll-wird-100.html"
       },
       {
-        "title": "ケルン市｜クリスマスと年末年始の文化施設の開館日（2026年12月24日確認）",
+        "title": "ケルン市｜クリスマスと年末年始の文化施設の開館日（2026年12月27日確認）",
         "url": "https://www.stadt-koeln.de/leben-in-koeln/kultur/kultur-zwischen-den-jahren"
       },
       {
-        "title": "Kompetenznetz Einsamkeit｜一人でいることと孤独感（2026年12月24日確認）",
+        "title": "Kompetenznetz Einsamkeit｜一人でいることと孤独感（2026年12月27日確認）",
         "url": "https://kompetenznetz-einsamkeit.de/einsamkeit"
+      },
+      {
+        "title": "CAFE mittendrin｜年末年始の休業と1月4日の営業再開（2026年12月27日確認）",
+        "url": "https://www.cafe-mittendrin.de/aktuelles-events/aktuelles/Weihnachtspause-im-CAFE-00001/"
+      },
+      {
+        "title": "CAFE mittendrin｜1月11日開始の水彩講座、日程・料金（2026年12月27日確認）",
+        "url": "https://www.cafe-mittendrin.de/aktuelles-events/aktuelles/Kunst-im-CAFE-Das-Leben-mit-Farbe-fuellen/"
       }
     ],
     "related_articles": [
@@ -11772,7 +11809,7 @@
     "area": "NRW",
     "location": "",
     "event_date": "2026年12月24日・クリスマスイブ",
-    "next_review": "2026-12-27",
+    "next_review": "2027-01-05",
     "tags": [
       "クリスマスイブ",
       "地域交流",
@@ -11784,13 +11821,13 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-12-24",
-    "updated_at": "2026-12-26",
-    "last_verified": "2026-12-24",
+    "updated_at": "2026-12-27",
+    "last_verified": "2026-12-27",
     "canonical_url": "/germany/ja/events/news/nrw-christmas-together-2026/",
     "official_url": "https://www.theateranderruhr.de/de/kalender/stuecke/11119-alle-jahre-wieder-dieses-jahr-zusammen",
     "image": "/assets/img/living/cologne-city-guide.webp",
     "image_alt": "ライン川に架かるホーエンツォレルン橋とケルン大聖堂",
-    "image_caption": "ケルンのホーエンツォレルン橋と大聖堂（2026年9月の資料写真）。交流会の会場は市の北東にあるデュンヴァルト地区です。",
+    "image_caption": "ケルンのホーエンツォレルン橋と大聖堂（2026年9月の資料写真）。カフェの所在地は市の北東にあるデュンヴァルト地区です。",
     "image_credit": "TeKappa · CC BY-SA 4.0",
     "url": "/germany/ja/events/news/nrw-christmas-together-2026/",
     "markdown_path": "/content/events/news/nrw-christmas-together-2026.md",
@@ -11802,9 +11839,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（主催者2件、ミュールハイム・ケルンの自治体、WDR／ARD、Radio Köln、写真出典を照合）",
-      "last_reviewed_at": "2026-12-24",
-      "next_review_due": "2026-12-27"
+      "reviewed_by": "J-Connect編集部（主催者・自治体・WDR・Radio Köln・KNEの公開情報、写真出典台帳を照合。開催実績・講座空席は未確認）",
+      "last_reviewed_at": "2026-12-27",
+      "next_review_due": "2027-01-05"
     }
   },
   {

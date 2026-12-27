@@ -220,6 +220,10 @@ image_credit: "Jörg Braukmann / Wikimedia Commons / CC BY-SA 4.0"
 
 閉館が近ければ、川辺から大聖堂のドームや橋を眺めて初日を終えてもいいでしょう。さらに東へ歩くときは、テレビ塔が方角の目印です。地下鉄ならムゼウムスインゼル駅からU5で次のローテス・ラートハウス駅へ。駅名は赤れんがの市庁舎に由来します。
 
+大聖堂から南へ橋を渡ると、フンボルト・フォーラムです。建物は2026年12月31日10:30〜16:00、2027年1月1日12:00〜18:30。大晦日は常設展「BERLIN GLOBAL」が休みなので、入る展示を先に選びましょう。[館内の年末年始案内](https://www.humboldtforum.org/en/visit/)
+
+大聖堂を上から眺める屋上はエレベーターで行けます。通常券は12月中€3、元日から€5。雪や凍結で閉まることがあるため、建物の開館時間と屋上券の空き枠をそれぞれ確認。[屋上の料金・予約](https://www.humboldtforum.org/de/programm/dauerangebot/must-see/dachterrasse-34092/)
+
 :::photo-gallery
 ![青空にそびえるベルリンのテレビ塔](/assets/images/living/fernsehturm-blue-sky-editorial-photo.webp "青空にそびえるベルリンのテレビ塔（撮影：J-Connect編集部）")
 ![赤レンガのベルリン市庁舎](/assets/images/living/rotes-rathaus-brick-editorial-photo.webp "赤レンガのベルリン市庁舎（撮影：J-Connect編集部）")

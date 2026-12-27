@@ -16,12 +16,14 @@ related_articles: ["paris-weekend-trip","london-weekend-trip","cologne-city-guid
 official_sources:
   - title: "visit.brussels - Sablon and Marolles"
     url: "https://www.visit.brussels/en/visitors/plan-your-trip/the-sablon-and-marolles-districts-antiques-and-tradition"
-  - title: "STIB-MIVB - Bank card as ticket"
+  - title: "STIB-MIVB：銀行カード乗車と空港バスの運賃（2026年12月27日確認）"
     url: "https://www.stib-mivb.be/buy/your-bank-card-is-your-ticket"
   - title: "Brussels City Museum - Accessibility"
     url: "https://www.brusselscitymuseum.brussels/en/your-visit/you-are/prm"
   - title: "Royal Museums of Fine Arts - Visitors requiring assistance"
     url: "https://fine-arts-museum.be/en/visit/planning-my-visit/visitors-requiring-assistance"
+  - title: "ブリュッセル観光局：ジュ・ド・バル広場の古物市（2026年12月27日確認）"
+    url: "https://www.visit.brussels/en/visitors/venue-details.Flea-market-on-the-Jeu-de-Balle-Square.270993"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
@@ -48,10 +50,12 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 | 1日目 午後 | Galeries Royales Saint-Hubert | ガラス屋根の回廊と職人の店。 |
 | 1日目 夕方 | 中央広場周辺 | 日中と夜の景色を比べる。 |
 | 2日目 午前 | Mont des Arts → Sablon | 美術館一館か街路を選ぶ。 |
-| 2日目 午後 | Marolles → Place du Jeu de Balle | 古物・日用品と街の生活史。帰路に合わせ短縮可。 |
+| 2日目 午後 | Marolles → Place du Jeu de Balle | 商店や街路を散策。古物市は午前に回す。 |
 :::
 
-古物市を目的にするなら二日目の順番を入れ替え、朝のうちにマロル地区へ向かってください。開催・片付けの時間は旅行日ごとに確認し、午後に訪れれば必ず市場が見られるとは考えないようにしましょう。
+古物市を目当てにするなら、二日目は先にマロル地区のジュ・ド・バル広場へ。観光局の掲載時間は平日9:00〜14:00、土日9:00〜15:00ですが、品物をゆっくり見るなら午前中が目安です。広場の市では食品の販売がないため、昼食は周辺のカフェや食堂を候補にし、午後にサブロンか美術館へ向かいます。
+
+[ブリュッセル観光局：ジュ・ド・バル広場の古物市](https://www.visit.brussels/en/visitors/venue-details.Flea-market-on-the-Jeu-de-Balle-Square.270993)
 
 
 ## 中央広場は商人たちの舞台
@@ -132,7 +136,11 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 **確認手順**：出発前に美術館または市立博物館を一館選び、公式サイトで開館日、時間指定、利用できる入口を確認します。複数館共通券でも、一泊二日ですべて見る必要はありません。
 
-**確認手順**：当日は交通事業者の公式案内で運休と銀行カード乗車の条件を確認し、同じカードや端末で入退場します。入口や乗り場を尋ねる表現は[旅行で使うドイツ語](/germany/ja/learn-german/travel-german-phrases/#予約-集合場所-入場口を確認する)から必要なものだけ使えます。
+**確認手順**：当日の運休を確認し、STIB-MIVBの地下鉄・トラム・バスでは、改札または乗車時と乗換のたびに同じカードや端末を読み取り機にかざします。入口や乗り場を尋ねる表現は[旅行で使うドイツ語](/germany/ja/learn-german/travel-german-phrases/#予約-集合場所-入場口を確認する)から必要なものだけ使えます。
+
+市内の通常運賃は1回2.40ユーロで、初回から60分以内の乗換は追加料金がかかりません。同じカードや端末での通常乗車は1日8.50ユーロが上限です。同行者はそれぞれ別のカード・端末か有効な乗車券を用意します。ブリュッセル空港から市内へ向かうSTIBバスは別運賃（Airport2City、7.90ユーロ）です。
+
+[STIB-MIVB：銀行カード乗車と空港バスの運賃](https://www.stib-mivb.be/buy/your-bank-card-is-your-ticket)
 
 水辺の商業都市を別の角度から知りたい人は、[アムステルダム週末旅行](/germany/ja/living/amsterdam-weekend-trip/)も参考になります。
 

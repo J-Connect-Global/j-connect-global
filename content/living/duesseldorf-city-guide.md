@@ -202,7 +202,13 @@ image_caption: "ブルク広場の城塔と聖ランベルトゥス教会｜J-Co
 
 ハインリヒ・ハイネ・アレー駅から中央駅へは、通常、中央駅行きのU78などが使えます。[ラインバーンの路線図（PDF）](https://cdn.rheinbahn.de/76026075ae63185f/562ad923fc8f/Duesseldorf_Barrierefrei.pdf)で「Steinstraße/Königsallee」「Oststraße」「Düsseldorf Hbf」の順を確認しておくと、進行方向を見分けられます。
 
-**大晦日・元日の帰り**　2026年12月31日と2027年1月1日は⑥の船舶博物館が休館。雨なら昼食後に④で切り上げ、ハインリヒ・ハイネ・アレー駅から中央駅へ。晴れなら⑥の川辺まで歩けます。12月31日は土曜、1月1日は日曜ダイヤが基本です。[ラインバーンの年末年始ダイヤ](https://www.rheinbahn.de/fahren/verbindungen/weihnachten)で帰りの日時を指定してください。
+**大晦日・元日の帰り**　2026年12月31日と2027年1月1日は⑥の船舶博物館が休館。大晦日に雨なら昼食後に④で切り上げ、ハインリヒ・ハイネ・アレー駅から中央駅へ。晴れなら⑥の川辺まで歩けます。12月31日は土曜、1月1日は日曜ダイヤが基本です。[ラインバーンの年末年始ダイヤ](https://www.rheinbahn.de/fahren/verbindungen/weihnachten)で帰りの日時を指定してください。
+
+2027年1月1日に雨が降ったら、ハインリヒ・ハイネ・アレー駅近くの美術館K20（Grabbeplatz 5）へ。旧市街の散歩を短くし、屋内で20世紀美術を見てから地下鉄で戻れます。12月31日は市の文化施設が休館です。
+
+[デュッセルドルフ市の年末年始案内（2026年12月27日確認）](https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/zwischen-weihnachten-und-neujahr-ist-die-stadtverwaltung-eingeschraenkt-im-dienst-14)
+
+[K20の開館時間と入館料](https://www.kunstsammlung.de/de/besuch/)
 
 **確認手順**　前日に、行きたい店と博物館の休みを照合します。昼食を優先するなら、並んだ場合にどこで散歩を切り上げるかも決めておきます。
 

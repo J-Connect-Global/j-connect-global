@@ -17,6 +17,9 @@ for(const entry of await readdir(root,{recursive:true,withFileTypes:true})) {
 }
 const read=name=>readFile(join(root,name),'utf8');
 assert.deepEqual(JSON.parse(await read('assets/data/my-sync.json')),{});
+for (const name of files) {
+  if (/(?:^|\/)(?:cookie-consent|article-analytics)\.js$/i.test(name))assert.equal(await read(name),'');
+}
 const {config,familySlugs}=JSON.parse(await read('assets/data/advertising.json'));
 assert.equal(config.approval,null);
 const headers=Object.fromEntries((await read('_headers')).trim().split('\n').slice(1).map(line=>{
@@ -46,7 +49,7 @@ try {
         assert.equal((await page.goto(url.href,{waitUntil:'domcontentloaded'})).status(),200);
         await page.locator('#jc-preview-marker').waitFor({timeout:8000});
         assert.match(await page.locator('meta[name=robots]').first().getAttribute('content'),/noindex/);
-        assert(await page.evaluate(()=>!window.JCONNECT_GA_LOADED && !window.gtag));
+        assert(await page.evaluate(()=>!window.JCONNECT_GA_LOADED && !window.gtag),'Analytics initialized in '+url.pathname);
         assert.equal(await page.locator('video, a[href*=".mp4"]').count(),0);
         return url;
       }

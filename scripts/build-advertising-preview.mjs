@@ -80,6 +80,11 @@ async function posterPreview(html,file) {
 }
 let files=0,bytes=0,large=[],excludedVideos=0;
 await walk(siteDir,async file=>{
+  // Legacy pages also append the consent script dynamically. Empty the preview
+  // copies so neither loader nor analytics can run through that path.
+  if(/^(?:cookie-consent|article-analytics)\.js$/i.test(path.basename(file))) {
+    await writeFile(file,'');
+  }
   if(hosted && /\.(?:mp4|webm|mov|m4v)$/i.test(file)) {
     await rm(file);
     excludedVideos++;

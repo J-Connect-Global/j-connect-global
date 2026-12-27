@@ -256,9 +256,9 @@
   "1日€20〜40。庭園は一般€5、6〜12歳€1、6歳未満無料。訪問日の営業と入園券は公式で確認。": "Allow €20–40 a day. Garden entry is €5, or €1 for ages 6–12. Under 6s enter free. Check opening and tickets for your date on the official site.",
   "市の交通案内": "Town traffic plan",
   "ゲント（Gent）": "Ghent (Gent)",
-  "初日はコーレンレイから対岸の商館と橋の夜景へ。翌朝はフランドル伯居城を見学。": "See the merchants’ houses from Korenlei and return to the bridge at dusk. Visit the Castle of the Counts the next morning.",
-  "車 2時間45分〜3時間45分。鉄道・バス 3〜4時間30分。Bruxelles-MidiからICでGent-Sint-Pietersへ。旧市街はさらに公共交通で移動。": "By car: 2h45–3h45. By rail and bus: 3–4h30. Take an IC train from Bruxelles-Midi to Gent-Sint-Pieters. Further movement within the old town requires public transport.",
-  "1日€30〜60。城は大人€15、13〜18歳€3、12歳以下無料。10〜18時、窓口最終券16:40。公式で時間枠を予約。": "Allow €30–60 a day. Castle entry is €15, or €3 for ages 13–18. Ages 12 and under enter free. Open 10:00–18:00. Last ticket at the desk: 16:40. Book a time slot online.",
+  "夕方はコーレンレイの商館、翌朝は伯爵城。": "See the guildhouses from Korenlei at dusk, then visit the castle next morning.",
+  "車2時間45分〜3時間45分、公共交通3〜4時間30分。ブリュッセル南駅→IC→ゲント・シントピーテルス駅→旧市街。": "Drive 2h45–3h45 or allow 3–4h30 by public transport. Take an IC train from Bruxelles-Midi to Gent-Sint-Pieters and change for the old town.",
+  "€30〜60/日。城€15（13〜18歳€3、12歳以下無料）。通常10〜18時（券売16:40まで）。1/3まで金・土と冬休みは20時閉館。日時を予約。": "Budget €30–60 a day. Castle: €15, ages 13–18 €3, under 13 free. Usual hours 10:00–18:00 (last desk tickets at 16:40). Through 3 January 2027, Fridays, Saturdays and school holidays close at 20:00. Book a time slot.",
   "ルクセンブルク市（Luxembourg）": "Luxembourg City",
   "初日はコルニッシュから谷を一望。翌日はボックの地下要塞の岩窓から同じ谷を眺める。": "Look out over the valley from the Corniche on day one, then see it again through the rock openings of the Bock Casemates.",
   "ルクセンブルク・片道": "Luxembourg (one-way)",
@@ -831,7 +831,7 @@
   "最終更新: 2026-12-26": "Last updated: 26 December 2026",
   "登山鉄道は2026年12月21〜31日運休。元日と2027年1〜2月の土日は11〜18時、通常の平日は12〜17時。運休日は旧市街とライン川岸へ。ベビーカーはサイズ・重量条件を確認。": "The railway is closed 21–31 December 2026. New Year’s Day and January–February weekends: 11:00–18:00. Regular weekdays: 12:00–17:00. On closure days, walk the old town and Rhine. Pushchair size and weight limits apply.",
   "1日€25〜55。城内ツアーは約40分、一般€10（2026年）・€12（2027年）。1月10日まで毎日、1月11日〜2月1日は水・土・日のみ、最終15時。休止日は対岸へ。": "Allow €25–55 per day. Tours take about 40 minutes (€10 in 2026, €12 in 2027). Daily through 10 January, then Wednesdays, Saturdays and Sundays through 1 February. Last tour at 15:00. On closed days, view the castle from across the Mosel.",
-  "城は12月24・25・31日と1月1日休館。閉館日や階段を避けたい日は、グラスレイとコーレンレイを歩く。車で中心部へ入る前に低排出ゾーンを確認。": "The castle closes 24, 25 and 31 December and 1 January. Walk Graslei and Korenlei on closure days or to avoid the castle stairs. Check the low-emission zone before driving into the centre.",
+  "城は12/24・25・31、元日休館。川沿いから冬市へ（大晦日12〜17時、元日12時開場）。車は低排出ゾーンを確認。": "The castle closes 24, 25 and 31 December and 1 January. On New Year’s Day, walk the quays, then visit the market from noon. On 31 December the market runs 12:00–17:00. Drivers should check the low-emission zone.",
   "11〜3月は公園9〜18時、最終入園17時。地下博物館Museonderは2027年1月4日から改装休館。子連れの短い散策は園内中心へ。": "From November to March the park opens 09:00–18:00, with last entry at 17:00. Museonder closes for renovation from 4 January 2027. For a short outing with children, head to the park centre.",
   "要塞は10〜3月10:00〜16:30、見学約90分。ロープウェーは設備更新で運休中。街から408段か、車で山上の無料駐車場へ。段差を避ける場合は上入口を選び、館内の動線を確認。": "October–March: 10:00–16:30. Allow 90 minutes at the citadel. The cable car is closed for replacement. Climb 408 steps or drive to the free upper car park. For easier access, use the upper entrance and check steps indoors.",
   "ディナンの冬と要塞への行き方": "Dinant in winter and citadel access",
@@ -847,5 +847,7 @@
   "ルール博物館の開館・料金": "Ruhr Museum hours and prices",
   "登山鉄道の時刻表": "Rack railway timetable",
   "ヴィラの開館日": "Villa opening dates",
-  "メッスの入館料": "Metz admission prices"
+  "メッスの入館料": "Metz admission prices",
+  "城の冬季特別日程": "Castle winter hours",
+  "ゲントの冬市": "Ghent winter market"
 }

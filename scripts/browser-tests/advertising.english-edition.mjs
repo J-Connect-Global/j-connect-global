@@ -39,11 +39,12 @@ for(const lang of ['ja','en']){
 }
 test('paid creative uses responsive assets, sponsored link and no preview analytics',async({page})=>{
   const now=Date.now();
-  const id='test-preview';
+  // A valid campaign id can coincide with the fallback's id.
+  const id='house';
   const desktop='/assets/img/advertising/browser-test-desktop.png',mobile='/assets/img/advertising/browser-test-mobile.png';
   const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jMRcAAAAASUVORK5CYII=','base64');
   await page.route('**/assets/img/advertising/browser-test-*.png',r=>r.fulfill({contentType:'image/png',body:png}));
-  await page.route('**/assets/data/advertising.json',r=>r.fulfill({json:{schemaVersion:1,familySlugs:['nrw-family-day-trips'],config:{schemaVersion:1,house:{enabled:false,list:false,articleSlugs:[]},approval:null,campaigns:[{id,enabled:true,languages:['ja'],list:true,articleSlugs:['nrw-family-day-trips'],startsAt:new Date(now-300000).toISOString(),endsAt:new Date(now+300000).toISOString(),creatives:{ja:{desktop,mobile,alt:'広告テスト',url:'https://example.com/offer'}}}]}}}));
+  await page.route('**/assets/data/advertising.json',r=>r.fulfill({json:{schemaVersion:1,familySlugs:['nrw-family-day-trips'],config:{schemaVersion:1,house:{enabled:true,list:true,articleSlugs:[]},approval:null,campaigns:[{id,enabled:true,languages:['ja'],list:true,articleSlugs:['nrw-family-day-trips'],startsAt:new Date(now-300000).toISOString(),endsAt:new Date(now+300000).toISOString(),creatives:{ja:{desktop,mobile,alt:'広告テスト',url:'https://example.com/offer'}}}]}}}));
   await page.goto('/germany/ja/living/'+category);
   const ad=page.locator('.jc-ad--paid');
   await expect(ad).toBeVisible();
@@ -56,6 +57,13 @@ test('paid creative uses responsive assets, sponsored link and no preview analyt
   await ad.locator('a').click();
   const events=await page.evaluate(()=>window.dataLayer?.filter(e=>e[0]==='event'&&String(e[1]).startsWith('jc_ad_'))||[]);
   expect(events).toHaveLength(0);
+  // Simulate resuming at the exclusive end before any timer gets to run.
+  await ad.locator('a').evaluate((a,end)=>{
+    Date.now=()=>end;
+    a.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true}));
+  },now+300000);
+  await expect(ad).toHaveCount(0);
+  await expect(page.locator('.jc-ad--house a')).toHaveAttribute('href','/germany/ja/advertising/');
 });
 
 test('owner opt-out blocks paid ad metrics even with fresh consent and a loaded GA stub',async({page})=>{
@@ -96,4 +104,17 @@ test('owner opt-out blocks paid ad metrics even with fresh consent and a loaded 
   await expect.poll(()=>page.evaluate(()=>window.__adTestEvents)).toEqual(['jc_ad_impression']);
   await ad.locator('a').click();await ad.locator('a').click();
   expect(await page.evaluate(()=>window.__adTestEvents)).toEqual(['jc_ad_impression','jc_ad_click']);
+  ad=await activate('on');
+  const expired=await ad.locator('a').evaluate((a,end)=>{
+    Date.now=()=>end;
+    let blocked=false;
+    a.addEventListener('auxclick',event=>{
+      blocked=event.defaultPrevented;
+      event.preventDefault();
+    });
+    a.dispatchEvent(new MouseEvent('auxclick',{button:1,bubbles:true,cancelable:true}));
+    return {blocked,clicks:window.__adTestEvents.filter(x=>x==='jc_ad_click').length};
+  },now+300000);
+  expect(expired).toEqual({blocked:true,clicks:0});
+  await expect(ad).toHaveCount(0);
 });

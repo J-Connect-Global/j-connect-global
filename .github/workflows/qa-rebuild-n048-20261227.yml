@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci --ignore-scripts
-      - run: npm run build
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
       - name: Record regenerated public files
         run: |
           python3 - <<'PY'

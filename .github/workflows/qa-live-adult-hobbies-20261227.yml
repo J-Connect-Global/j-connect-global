@@ -1,0 +1,90 @@
+name: Verify the live adult hobbies guide
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-adult-hobbies-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.head_ref == 'qa/live-adult-hobbies-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - name: Check both published editions
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+
+          const origin = 'https://j-connect-global.com';
+          const expected = '4437cf2bc7973bc1735249378c494b85e67ab101';
+          const manifest = async () => {
+            const response = await fetch(origin + '/deployment-manifest.json?verify=' + Date.now(), { cache: 'no-store' });
+            assert.equal(response.status, 200);
+            return (await response.json()).commit_sha;
+          };
+          let live;
+          for (let attempt = 0; attempt < 190; attempt++) {
+            live = await manifest();
+            if (live === expected) break;
+            await new Promise(resolve => setTimeout(resolve, 5000));
+          }
+          assert.equal(live, expected, 'deployed commit');
+
+          const browser = await chromium.launch();
+          const cases = ['ja', 'en'].flatMap(lang => [390, 768, 1440].map(width => [lang, width]));
+          try {
+            await Promise.all(cases.map(async ([lang, width]) => {
+              const page = await browser.newPage({ viewport: { width, height: 900 } });
+              try {
+                const r = await page.goto(origin + '/germany/' + lang + '/living/nrw-adult-hobbies-guide/?qa=' + expected.slice(0,8), { waitUntil: 'domcontentloaded', timeout: 25000 });
+                assert.equal(r.status(), 200);
+                assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                const body = page.locator('.article-body');
+                const vhs = body.locator('a[href$="/J731002"]').filter({hasText: lang === 'ja' ? '待機登録' : 'waiting list'});
+                const description = await vhs.evaluate(a => a.closest('p').textContent);
+                assert.match(description, /J731002.*€220/);
+                assert.match(description, lang === 'ja' ? /2027年1月21日から全8回/ : /eight sessions starting on 21 January 2027/);
+                const workshop = body.locator('a[href$="/products/schnupper-topeferkurs-ratingen"]').filter({hasText: lang === 'ja' ? '単発の手びねり' : 'One-off hand-building'});
+                const costs = await workshop.evaluate(a => a.closest('p').textContent);
+                assert.match(costs, /€99.*€129/);
+                const opener = body.locator('a.article-inline-image-zoom[href*="adult-hobbies-nrw-clay-01"]').first();
+                await opener.scrollIntoViewIfNeeded();
+                assert.ok(await opener.locator('img').evaluate(async image => {
+                  await image.decode();
+                  return image.naturalWidth > 0 && image.alt.trim().length > 0;
+                }));
+                await opener.click();
+                const dialog = page.locator('#jc-article-image-dialog[open]');
+                await dialog.waitFor({state:'visible', timeout:9000});
+                const image = dialog.locator('img');
+                const first = await image.evaluate(async image => {await image.decode(); return image.src;});
+                await dialog.getByRole('button', {name: lang === 'ja' ? '次の写真' : 'Next photo', exact:true}).click();
+                await page.waitForFunction(src => {
+                  const current = document.querySelector('#jc-article-image-dialog[open] img');
+                  return current && current.src !== src && current.complete && current.naturalWidth > 0;
+                }, first);
+                await page.keyboard.press('Escape');
+                await dialog.waitFor({state:'hidden',timeout:9000});
+                assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+                console.log('PASS', lang, width);
+              } finally {
+                await page.close();
+              }
+            }));
+            assert.equal(await manifest(), expected, 'deployed commit after verification');
+            console.log(JSON.stringify({sha:expected, verified:cases.length}));
+          } finally {
+            await browser.close();
+          }
+          JS

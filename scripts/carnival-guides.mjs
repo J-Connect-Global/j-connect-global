@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 
 const read = file => JSON.parse(readFileSync(new URL('../content/carnival/' + file + '.json', import.meta.url), 'utf8'));
 const records = read('guides');
+const spotPhotos = read('spot-photos');
 const {maps: sheets} = read('parades');
 export const carnivalGuide = slug => records[slug];
 
@@ -95,6 +96,23 @@ function renderSheet(id, record, escape) {
   </div>`;
 }
 
+function renderSpotPhotos(record, index, {escape, imageAttributes, photoCredit}) {
+  const spot = record.points[index][2];
+  const pair = spotPhotos[record.id][spot];
+  if (pair?.length !== 2) throw new Error('Missing photo pair for ' + record.id + ' / ' + spot);
+  const pictures = pair.map(({src, label, alt})=>{
+    const thumb = src.replace(/\.webp$/, '-480w.webp');
+    if (!photoCredit(src) || !photoCredit(thumb)) throw new Error('Missing photo credit for ' + src);
+    return `<a class="article-inline-image-zoom ks-snap" href="${escape(src)}" target="_blank" rel="noopener noreferrer">
+      <img ${imageAttributes(thumb, alt, 'ks-preview')}>
+      <span>${escape(label)}</span>
+    </a>`;
+  }).join('');
+  const sources = pair.map(({src, alt})=>`<div><strong>${escape(alt)}</strong>${photoCredit(src)}</div>`).join('');
+  return `<figure class="ks-pair"><div class="ks-duo">${pictures}</div>
+    <figcaption><details><summary>写真の出典</summary>${sources}</details></figcaption></figure>`;
+}
+
 export function renderCarnival(record, {escape, imageAttributes, photoCredit}) {
   const region=record.id==='nrw';
   const maps=p=>'https://www.google.com/maps/search/?api=1&amp;query='+p[0]+'%2C'+p[1];
@@ -104,7 +122,7 @@ export function renderCarnival(record, {escape, imageAttributes, photoCredit}) {
     const card=record.cards?.[i];
     const title=`<strong>${escape(p[3])}</strong>`;
     const links=card?`<a href="/germany/ja/events/${card.slug}/" class="ks-read">都市ガイドを読む</a>`:'';
-    const photo=card?`<figure><img ${imageAttributes(card.image,card.alt,'ks-photo')}><figcaption><details><summary>写真の出典</summary>${photoCredit(card.image)}</details></figcaption></figure>`:'';
+    const photo=card?`<figure><img ${imageAttributes(card.image,card.alt,'ks-photo')}><figcaption><details><summary>写真の出典</summary>${photoCredit(card.image)}</details></figcaption></figure>`:renderSpotPhotos(record, i, {escape, imageAttributes, photoCredit});
     return `<section class="ks-point" id="ks-${n}" tabindex="-1">${photo}
     <div class="ks-copy"><div class="ks-name">${badge}${title}</div>
     <div class="ks-meta"><span>${escape(p[2])}</span><b>${escape(p[5])}</b></div>
@@ -118,5 +136,6 @@ export function renderCarnival(record, {escape, imageAttributes, photoCredit}) {
     ${region?'':'<small>公表された経路と街路データを基に編集部が作図しました。広場や交差点の通り方は目安です。</small>'}
     <small>© GeoBasis-DE / <a href="https://www.bkg.bund.de/">BKG</a> (2026) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <span>${region?'地図を切り出し、地点を追記。':'地図を切り出し、地点と経路を追記。'}</span>${region?'':' · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://github.com/J-Connect-Global/j-connect-global/blob/main/content/carnival/parades.json">経路データ</a> (ODbL)'}</small>
   </div>
+  ${region?'':'<p class="ks-photo-tip">各地の過去のカーニバルや会場の様子を紹介します。写真は市内の別の場所で撮影したものもあります。写真を選ぶと拡大できます。</p>'}
   <div class="ks-places ${region?'ks-cities':''}">${cards}</div>`;
 }

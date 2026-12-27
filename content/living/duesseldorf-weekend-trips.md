@@ -383,7 +383,7 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 
 ### コッヘム｜モーゼルの城下町
 
-初日は橋を渡って対岸からライヒスブルク城と川を一枚の景色に。翌日はMarktplatzから城へ歩き、ガイド見学の後に旧市街で昼食。
+初日は対岸から城と川を眺め、翌日はマルクト広場から城へ。
 
 :::market-venue-gallery
 ![葡萄畑の丘の上に立つライヒスブルク城とコッヘムの家並み](/assets/images/living/cochem-reichsburg-town-editorial-photo.webp "コッヘムのライヒスブルク城と城下町（2025年撮影）（撮影：J-Connect編集部）")
@@ -396,10 +396,10 @@ Valkhofparkの高台から川岸のDe Basteiへ下り、見学後はWaalkadeで�
 ![コッヘムのマルクト広場](/assets/images/living/weekend-travel-17-09.webp "コッヘムのマルクト広場")
 :::
 
-- **ドイツ・片道**　車 1時間45分〜2時間30分。鉄道・バス 2時間15分〜3時間20分。Koblenzでモーゼル川沿いの列車に乗り換えCochem駅へ。
-- **おすすめの季節・子連れ**　晩春／ブドウ畑の色づく秋。城へは坂道。季節運行の701番シャトルを使う場合は、幼児が歩ける残りの距離と帰りの便を確認する。
-- **現地予算と予約**　大人1日€25〜55。城内案内は約40分、一般€10（2026年）・€12（2027年）。12月24日最終13時、25日は城内案内なし。26日〜1月10日は最終15時。休止日は対岸の川辺へ。
-- **現地の目印**　Reichsburg Cochem、Schlossstraße 36、56812 Cochem。[施設・観光局の公式案内](https://reichsburg-cochem.de/preise/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Reichsburg%20Cochem%E3%80%81Schlossstra%C3%9Fe%2036%E3%80%8156812%20Cochem%20%E3%83%89%E3%82%A4%E3%83%84)
+- **ドイツ・片道**　車 約2時間、鉄道 約2〜3時間半。コブレンツでコッヘム方面へ乗換。
+- **おすすめの季節・子連れ**　駅から城へ上り約45分。季節運行の701番は往復を日付指定で検索。
+- **現地予算と予約**　1日€25〜55。城内ツアーは約40分、一般€10（2026年）・€12（2027年）。1月10日まで毎日、1月11日〜2月1日は水・土・日のみ、最終15時。休止日は対岸へ。
+- **現地の目印**　Reichsburg Cochem、Schlossstraße 36、56812 Cochem。[施設・観光局の公式案内](https://reichsburg-cochem.de/preise/) ／ [城内ツアーの開館日](https://reichsburg-cochem.de/oeffnungszeiten/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Reichsburg%20Cochem%E3%80%81Schlossstra%C3%9Fe%2036%E3%80%8156812%20Cochem%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### ベルンカステル＝クース｜モーゼルのワイン産地
 

@@ -1,0 +1,37 @@
+name: Verify T007 active photo placement metadata
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-t007-photo-active-placement-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.head_ref == 'qa/t007-photo-active-placement-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build
+      - name: Confirm no generated-file change
+        run: git diff --exit-code
+      - run: npm run validate
+      - name: Confirm 26 active T007 photo entries
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const x=JSON.parse(fs.readFileSync('content/article-photo-credits.json','utf8'));
+          const entries=x.images.filter(i=>i.files.some(p=>p.includes('/t007-')));
+          assert.equal(entries.length,26);
+          assert(entries.every(i=>!i.archived));
+          console.log('T007 active photo placement metadata:',entries.length);
+          JS

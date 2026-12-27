@@ -50,6 +50,7 @@ const steps = [
   ["SEO intent map", "scripts/validate-seo-intents.mjs"],
   ["Site identity", "scripts/validate-site-identity.mjs"],
   ["Production parity markers", "scripts/validate-production-parity.mjs"],
+  ["Pages size reporting", "scripts/test-pages-size.mjs"],
   ["Build Pages artifact", "scripts/build-pages-artifact.mjs", "--site-dir", "_site"],
   ["Artifact site identity", "scripts/validate-site-identity.mjs", "--site-dir", "_site"],
   ["Crawler-first public list snapshots", "scripts/test-public-list-snapshots.mjs", "--site-dir", "_site"],

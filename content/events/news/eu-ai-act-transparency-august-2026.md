@@ -7,10 +7,10 @@ content_type: "news"
 area: "ドイツ / EU"
 event_date: "2026-08-02適用"
 published_at: "2026-08-01"
-updated_at: "2026-08-30"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 next_review: "2027-01-09"
-summary: "EUの人工知能規則による透明性義務が2026年8月2日から適用。AIチャット、生成画像・音声、ディープフェイクで利用者がどんな表示を見かけるのか、表示が保証しないことも含めて解説します。"
+summary: "EUのAI透明性ルールを、AIチャット・生成コンテンツ・ディープフェイクの事例で説明。2026年12月2日に終わった限定猶予と、任意のEU表示アイコンの見方も整理します。"
 tags: ["EU人工知能規則", "生成AI", "AI表示", "ディープフェイク", "消費者", "ドイツ"]
 status: "published"
 published: true
@@ -31,6 +31,8 @@ official_sources:
     url: "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
   - title: "ドイツ連邦政府：2026年8月の新制度"
     url: "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2448548"
+  - title: "欧州委員会｜AI生成・改変コンテンツの任意表示アイコン"
+    url: "https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content"
 related_articles: ["eu-right-to-repair-2026-germany", "online-shopping-returns-germany", "cancel-contracts-germany"]
 ---
 
@@ -47,6 +49,8 @@ related_articles: ["eu-right-to-repair-2026-germany", "online-shopping-returns-g
 EU人工知能規則の第50条にある透明性義務が、2026年8月2日から適用されています。目的は、利用者が必要な場面で「相手が人ではなくAIか」「見ている内容がAIで生成・改変されたものか」を判断できるようにすることです。
 
 対象や表示方法は場面で異なります。文章の校正にAIを使った場合と、実在する人が話していない言葉を話すように見せた動画では、誤解の危険が違うためです。
+
+欧州委員会は、2026年8月2日より前に市場に出たAIシステムについて、生成・改変コンテンツに機械で読める印を付け、検出可能にする第50条2項の義務だけに猶予があり、12月2日から対象になると案内しています。チャットでAIだと知らせる要件や、公開されたディープフェイクに利用者が認識できる表示を付ける義務まで、12月に延期されたわけではありません。
 
 ## 利用者が出会いやすい四つの場面
 
@@ -87,6 +91,8 @@ AI生成であるとの表示は、内容の真偽を判断する手掛かりで
 本人になりすました投資勧誘、送金依頼、緊急連絡を見た場合は、動画内のリンクや電話番号を使わず、公式サイトや普段の連絡先から別経路で確認します。
 
 ![オンラインの情報を複数の出所と照合する様子](/assets/images/events/right-to-repair-steps.webp "AI生成の編集イメージ。画面、商品、人物は架空です。")
+
+欧州委員会は、AI生成・改変を表す共通アイコンを公開しています。使用は任意なので、アイコンだけを探さず、画像の説明文、動画の冒頭や音声の告知も確認してください。表示があっても内容の正確さは別です。ニュースや注意喚起を共有する前に、発信元の一次資料と照らしましょう。
 
 ## 表示があっても保証されないこと
 

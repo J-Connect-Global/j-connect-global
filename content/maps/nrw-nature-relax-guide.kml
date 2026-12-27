@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>NRW Naturziele · J-Connect</name>
+    <description><![CDATA[<p>本文の番号に対応した地点です。These numbered pins match the JA/EN guides. Not a turn-by-turn route.</p><p>Coordinates from the existing route data (recorded verification: 2026-12-15); © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>]]></description>
+    <Placemark>
+      <name>① Grugapark Eingang Mustergärten</name>
+      <description><![CDATA[<p>① グルーガ公園｜植物園の周回路に近い入口へ</p><p>① Grugapark • Start at the botanical garden gate</p><p><a href="https://j-connect-global.com/germany/ja/living/nrw-nature-relax-guide/#1-%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%AC%E5%85%AC%E5%9C%92-%E6%A4%8D%E7%89%A9%E5%9C%92%E3%81%AE%E5%91%A8%E5%9B%9E%E8%B7%AF%E3%81%AB%E8%BF%91%E3%81%84%E5%85%A5%E5%8F%A3%E3%81%B8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/nrw-nature-relax-guide/#1-%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%AC%E5%85%AC%E5%9C%92-%E6%A4%8D%E7%89%A9%E5%9C%92%E3%81%AE%E5%91%A8%E5%9B%9E%E8%B7%AF%E3%81%AB%E8%BF%91%E3%81%84%E5%85%A5%E5%8F%A3%E3%81%B8">English guide</a></p><p><a href="https://www.openstreetmap.org/node/330985477">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.981783,51.427967,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Fühlinger See • Seeberg</name>
+      <description><![CDATA[<p>② フューリンガー湖｜採掘跡にできた七つの水面</p><p>② Fühlinger See • Seven lakes in former gravel pits</p><p><a href="https://j-connect-global.com/germany/ja/living/nrw-nature-relax-guide/#2-%E3%83%95%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%BC%E6%B9%96-%E6%8E%A1%E6%8E%98%E8%B7%A1%E3%81%AB%E3%81%A7%E3%81%8D%E3%81%9F%E4%B8%83%E3%81%A4%E3%81%AE%E6%B0%B4%E9%9D%A2">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/nrw-nature-relax-guide/#2-%E3%83%95%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%BC%E6%B9%96-%E6%8E%A1%E6%8E%98%E8%B7%A1%E3%81%AB%E3%81%A7%E3%81%8D%E3%81%9F%E4%B8%83%E3%81%A4%E3%81%AE%E6%B0%B4%E9%9D%A2">English guide</a></p><p><a href="https://www.openstreetmap.org/node/1766034300">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.917878,51.018457,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Wilder Kermeter • Wilder Weg</name>
+      <description><![CDATA[<p>③ アイフェル国立公園｜木道から風で倒れた木を探す</p><p>③ Eifel National Park • Fallen trees beside the boardwalk</p><p><a href="https://j-connect-global.com/germany/ja/living/nrw-nature-relax-guide/#3-%E3%82%A2%E3%82%A4%E3%83%95%E3%82%A7%E3%83%AB%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92-%E6%9C%A8%E9%81%93%E3%81%8B%E3%82%89%E9%A2%A8%E3%81%A7%E5%80%92%E3%82%8C%E3%81%9F%E6%9C%A8%E3%82%92%E6%8E%A2%E3%81%99">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/nrw-nature-relax-guide/#3-%E3%82%A2%E3%82%A4%E3%83%95%E3%82%A7%E3%83%AB%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92-%E6%9C%A8%E9%81%93%E3%81%8B%E3%82%89%E9%A2%A8%E3%81%A7%E5%80%92%E3%82%8C%E3%81%9F%E6%9C%A8%E3%82%92%E6%8E%A2%E3%81%99">English guide</a></p><p><a href="https://www.openstreetmap.org/node/3875305257">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.436097,50.616345,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Üfter Mark • Wanderparkplatz Emmelkämper Mark</name>
+      <description><![CDATA[<p>④ ユフター・マルク｜森の中で日が差す場所を探す</p><p>④ Üfter Mark • Clearings among the trees</p><p><a href="https://j-connect-global.com/germany/ja/living/nrw-nature-relax-guide/#4-%E3%83%A6%E3%83%95%E3%82%BF%E3%83%BC-%E3%83%9E%E3%83%AB%E3%82%AF-%E6%A3%AE%E3%81%AE%E4%B8%AD%E3%81%A7%E6%97%A5%E3%81%8C%E5%B7%AE%E3%81%99%E5%A0%B4%E6%89%80%E3%82%92%E6%8E%A2%E3%81%99">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/nrw-nature-relax-guide/#4-%E3%83%A6%E3%83%95%E3%82%BF%E3%83%BC-%E3%83%9E%E3%83%AB%E3%82%AF-%E6%A3%AE%E3%81%AE%E4%B8%AD%E3%81%A7%E6%97%A5%E3%81%8C%E5%B7%AE%E3%81%99%E5%A0%B4%E6%89%80%E3%82%92%E6%8E%A2%E3%81%99">English guide</a></p><p><a href="https://www.openstreetmap.org/way/646043068">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.956173,51.70562,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Infozentrum Externsteine</name>
+      <description><![CDATA[<p>⑤ エクステルンシュタイネ｜地上から砂岩の層を見上げる</p><p>⑤ Externsteine • Reading the sandstone from ground level</p><p><a href="https://j-connect-global.com/germany/ja/living/nrw-nature-relax-guide/#5-%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%86%E3%83%AB%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%8D-%E5%9C%B0%E4%B8%8A%E3%81%8B%E3%82%89%E7%A0%82%E5%B2%A9%E3%81%AE%E5%B1%A4%E3%82%92%E8%A6%8B%E4%B8%8A%E3%81%92%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/nrw-nature-relax-guide/#5-%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%86%E3%83%AB%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%8D-%E5%9C%B0%E4%B8%8A%E3%81%8B%E3%82%89%E7%A0%82%E5%B2%A9%E3%81%AE%E5%B1%A4%E3%82%92%E8%A6%8B%E4%B8%8A%E3%81%92%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/node/3498674213">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>8.923695,51.868425,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

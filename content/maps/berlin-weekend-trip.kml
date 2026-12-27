@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Berlin Highlights · J-Connect</name>
+    <description><![CDATA[<p>本文の番号に対応した地点です。These numbered pins match the JA/EN guides. Not a turn-by-turn route.</p><p>Coordinates from the existing route data (recorded verification: 2026-12-15); © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>]]></description>
+    <Placemark>
+      <name>① Berlin Hbf</name>
+      <description><![CDATA[<p>① ベルリン中央駅｜川へ出るのは南側の広場</p><p>1. Berlin Hauptbahnhof – the river is on the south side</p><p><a href="https://j-connect-global.com/germany/ja/living/berlin-weekend-trip/#1-%E3%83%99%E3%83%AB%E3%83%AA%E3%83%B3%E4%B8%AD%E5%A4%AE%E9%A7%85-%E5%B7%9D%E3%81%B8%E5%87%BA%E3%82%8B%E3%81%AE%E3%81%AF%E5%8D%97%E5%81%B4%E3%81%AE%E5%BA%83%E5%A0%B4">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/berlin-weekend-trip/#1-%E3%83%99%E3%83%AB%E3%83%AA%E3%83%B3%E4%B8%AD%E5%A4%AE%E9%A7%85-%E5%B7%9D%E3%81%B8%E5%87%BA%E3%82%8B%E3%81%AE%E3%81%AF%E5%8D%97%E5%81%B4%E3%81%AE%E5%BA%83%E5%A0%B4">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/3600565">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>13.3694501,52.5250143,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Reichstag</name>
+      <description><![CDATA[<p>② 国会議事堂｜見学者入口が変わりました</p><p>2. Reichstag – finding the new visitor entrance</p><p><a href="https://j-connect-global.com/germany/ja/living/berlin-weekend-trip/#2-%E5%9B%BD%E4%BC%9A%E8%AD%B0%E4%BA%8B%E5%A0%82-%E8%A6%8B%E5%AD%A6%E8%80%85%E5%85%A5%E5%8F%A3%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/berlin-weekend-trip/#2-%E5%9B%BD%E4%BC%9A%E8%AD%B0%E4%BA%8B%E5%A0%82-%E8%A6%8B%E5%AD%A6%E8%80%85%E5%85%A5%E5%8F%A3%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/2201742">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>13.3761008,52.5185958,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Brandenburger Tor</name>
+      <description><![CDATA[<p>③ ブランデンブルク門｜壁が開いた日と門が開いた日</p><p>3. Brandenburg Gate – when the border opened and when the gate reopened</p><p><a href="https://j-connect-global.com/germany/ja/living/berlin-weekend-trip/#3-%E3%83%96%E3%83%A9%E3%83%B3%E3%83%87%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF%E9%96%80-%E5%A3%81%E3%81%8C%E9%96%8B%E3%81%84%E3%81%9F%E6%97%A5%E3%81%A8%E9%96%80%E3%81%8C%E9%96%8B%E3%81%84%E3%81%9F%E6%97%A5">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/berlin-weekend-trip/#3-%E3%83%96%E3%83%A9%E3%83%B3%E3%83%87%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF%E9%96%80-%E5%A3%81%E3%81%8C%E9%96%8B%E3%81%84%E3%81%9F%E6%97%A5%E3%81%A8%E9%96%80%E3%81%8C%E9%96%8B%E3%81%84%E3%81%9F%E6%97%A5">English guide</a></p><p><a href="https://www.openstreetmap.org/way/518071791">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>13.3777025,52.5162749,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Holocaust-Mahnmal</name>
+      <description><![CDATA[<p>④ ホロコースト記念碑｜地上の石碑群と地下の家族の記録</p><p>4. Holocaust Memorial – the field of stelae and family histories below</p><p><a href="https://j-connect-global.com/germany/ja/living/berlin-weekend-trip/#4-%E3%83%9B%E3%83%AD%E3%82%B3%E3%83%BC%E3%82%B9%E3%83%88%E8%A8%98%E5%BF%B5%E7%A2%91-%E5%9C%B0%E4%B8%8A%E3%81%AE%E7%9F%B3%E7%A2%91%E7%BE%A4%E3%81%A8%E5%9C%B0%E4%B8%8B%E3%81%AE%E5%AE%B6%E6%97%8F%E3%81%AE%E8%A8%98%E9%8C%B2">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/berlin-weekend-trip/#4-%E3%83%9B%E3%83%AD%E3%82%B3%E3%83%BC%E3%82%B9%E3%83%88%E8%A8%98%E5%BF%B5%E7%A2%91-%E5%9C%B0%E4%B8%8A%E3%81%AE%E7%9F%B3%E7%A2%91%E7%BE%A4%E3%81%A8%E5%9C%B0%E4%B8%8B%E3%81%AE%E5%AE%B6%E6%97%8F%E3%81%AE%E8%A8%98%E9%8C%B2">English guide</a></p><p><a href="https://www.openstreetmap.org/way/172234733">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>13.378714,52.5138996,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Unter den Linden</name>
+      <description><![CDATA[<p>⑤ ウンター・デン・リンデン｜国立歌劇場の隣で足元を見る</p><p>5. Unter den Linden – look down beside the opera house</p><p><a href="https://j-connect-global.com/germany/ja/living/berlin-weekend-trip/#5-%E3%82%A6%E3%83%B3%E3%82%BF%E3%83%BC-%E3%83%87%E3%83%B3-%E3%83%AA%E3%83%B3%E3%83%87%E3%83%B3-%E5%9B%BD%E7%AB%8B%E6%AD%8C%E5%8A%87%E5%A0%B4%E3%81%AE%E9%9A%A3%E3%81%A7%E8%B6%B3%E5%85%83%E3%82%92%E8%A6%8B%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/berlin-weekend-trip/#5-%E3%82%A6%E3%83%B3%E3%82%BF%E3%83%BC-%E3%83%87%E3%83%B3-%E3%83%AA%E3%83%B3%E3%83%87%E3%83%B3-%E5%9B%BD%E7%AB%8B%E6%AD%8C%E5%8A%87%E5%A0%B4%E3%81%AE%E9%9A%A3%E3%81%A7%E8%B6%B3%E5%85%83%E3%82%92%E8%A6%8B%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/way/340498982">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>13.3941597,52.517267,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑥ U Museumsinsel</name>
+      <description><![CDATA[<p>⑥ 博物館島｜新博物館の壁に残る戦災の跡</p><p>6. Museum Island – traces of war in the Neues Museum</p><p><a href="https://j-connect-global.com/germany/ja/living/berlin-weekend-trip/#6-%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%B3%B6-%E6%96%B0%E5%8D%9A%E7%89%A9%E9%A4%A8%E3%81%AE%E5%A3%81%E3%81%AB%E6%AE%8B%E3%82%8B%E6%88%A6%E7%81%BD%E3%81%AE%E8%B7%A1">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/berlin-weekend-trip/#6-%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%B3%B6-%E6%96%B0%E5%8D%9A%E7%89%A9%E9%A4%A8%E3%81%AE%E5%A3%81%E3%81%AB%E6%AE%8B%E3%82%8B%E6%88%A6%E7%81%BD%E3%81%AE%E8%B7%A1">English guide</a></p><p><a href="https://www.openstreetmap.org/node/9082329700">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>13.3988844,52.5172626,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑦ Gedenkstätte Berliner Mauer</name>
+      <description><![CDATA[<p>⑦ ベルリンの壁記念館｜玄関の前が国境になった通り</p><p>7. Berlin Wall Memorial – a border on the doorstep</p><p><a href="https://j-connect-global.com/germany/ja/living/berlin-weekend-trip/#7-%E3%83%99%E3%83%AB%E3%83%AA%E3%83%B3%E3%81%AE%E5%A3%81%E8%A8%98%E5%BF%B5%E9%A4%A8-%E7%8E%84%E9%96%A2%E3%81%AE%E5%89%8D%E3%81%8C%E5%9B%BD%E5%A2%83%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E9%80%9A%E3%82%8A">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/berlin-weekend-trip/#7-%E3%83%99%E3%83%AB%E3%83%AA%E3%83%B3%E3%81%AE%E5%A3%81%E8%A8%98%E5%BF%B5%E9%A4%A8-%E7%8E%84%E9%96%A2%E3%81%AE%E5%89%8D%E3%81%8C%E5%9B%BD%E5%A2%83%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E9%80%9A%E3%82%8A">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/14375945">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>13.3961789,52.5366326,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

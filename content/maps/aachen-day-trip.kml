@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Aachen Altstadt · J-Connect</name>
+    <description><![CDATA[<p>本文の番号に対応した地点です。These numbered pins match the JA/EN guides. Not a turn-by-turn route.</p><p>Coordinates from the existing route data (recorded verification: 2026-12-15); © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>]]></description>
+    <Placemark>
+      <name>① Aachen Hbf</name>
+      <description><![CDATA[<p>① アーヘン中央駅｜歩くなら旧市街の案内標識を探す</p><p>1. Aachen Hauptbahnhof – follow the signs to the old town</p><p><a href="https://j-connect-global.com/germany/ja/living/aachen-day-trip/#1-%E3%82%A2%E3%83%BC%E3%83%98%E3%83%B3%E4%B8%AD%E5%A4%AE%E9%A7%85-%E6%AD%A9%E3%81%8F%E3%81%AA%E3%82%89%E6%97%A7%E5%B8%82%E8%A1%97%E3%81%AE%E6%A1%88%E5%86%85%E6%A8%99%E8%AD%98%E3%82%92%E6%8E%A2%E3%81%99">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/aachen-day-trip/#1-%E3%82%A2%E3%83%BC%E3%83%98%E3%83%B3%E4%B8%AD%E5%A4%AE%E9%A7%85-%E6%AD%A9%E3%81%8F%E3%81%AA%E3%82%89%E6%97%A7%E5%B8%82%E8%A1%97%E3%81%AE%E6%A1%88%E5%86%85%E6%A8%99%E8%AD%98%E3%82%92%E6%8E%A2%E3%81%99">English guide</a></p><p><a href="https://www.openstreetmap.org/node/3070631211">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.0913818,50.7677663,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Elisenbrunnen</name>
+      <description><![CDATA[<p>② エリーゼンブルンネン｜列柱の奥で温泉の香りに気づく</p><p>2. Elisenbrunnen – hot springs behind the colonnade</p><p><a href="https://j-connect-global.com/germany/ja/living/aachen-day-trip/#2-%E3%82%A8%E3%83%AA%E3%83%BC%E3%82%BC%E3%83%B3%E3%83%96%E3%83%AB%E3%83%B3%E3%83%8D%E3%83%B3-%E5%88%97%E6%9F%B1%E3%81%AE%E5%A5%A5%E3%81%A7%E6%B8%A9%E6%B3%89%E3%81%AE%E9%A6%99%E3%82%8A%E3%81%AB%E6%B0%97%E3%81%A5%E3%81%8F">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/aachen-day-trip/#2-%E3%82%A8%E3%83%AA%E3%83%BC%E3%82%BC%E3%83%B3%E3%83%96%E3%83%AB%E3%83%B3%E3%83%8D%E3%83%B3-%E5%88%97%E6%9F%B1%E3%81%AE%E5%A5%A5%E3%81%A7%E6%B8%A9%E6%B3%89%E3%81%AE%E9%A6%99%E3%82%8A%E3%81%AB%E6%B0%97%E3%81%A5%E3%81%8F">English guide</a></p><p><a href="https://www.openstreetmap.org/way/80716477">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.086911,50.7741063,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Aachener Dom</name>
+      <description><![CDATA[<p>③ アーヘン大聖堂｜八角堂から東の窓へ目を移す</p><p>3. Aachen Cathedral – from the octagon to the east windows</p><p><a href="https://j-connect-global.com/germany/ja/living/aachen-day-trip/#3-%E3%82%A2%E3%83%BC%E3%83%98%E3%83%B3%E5%A4%A7%E8%81%96%E5%A0%82-%E5%85%AB%E8%A7%92%E5%A0%82%E3%81%8B%E3%82%89%E6%9D%B1%E3%81%AE%E7%AA%93%E3%81%B8%E7%9B%AE%E3%82%92%E7%A7%BB%E3%81%99">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/aachen-day-trip/#3-%E3%82%A2%E3%83%BC%E3%83%98%E3%83%B3%E5%A4%A7%E8%81%96%E5%A0%82-%E5%85%AB%E8%A7%92%E5%A0%82%E3%81%8B%E3%82%89%E6%9D%B1%E3%81%AE%E7%AA%93%E3%81%B8%E7%9B%AE%E3%82%92%E7%A7%BB%E3%81%99">English guide</a></p><p><a href="https://www.openstreetmap.org/way/20470246">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.0839593,50.7747522,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Katschhof</name>
+      <description><![CDATA[<p>④ カチホーフ｜かつての宮殿の端から端を眺める</p><p>4. Katschhof – look from one end of the former palace to the other</p><p><a href="https://j-connect-global.com/germany/ja/living/aachen-day-trip/#4-%E3%82%AB%E3%83%81%E3%83%9B%E3%83%BC%E3%83%95-%E3%81%8B%E3%81%A4%E3%81%A6%E3%81%AE%E5%AE%AE%E6%AE%BF%E3%81%AE%E7%AB%AF%E3%81%8B%E3%82%89%E7%AB%AF%E3%82%92%E7%9C%BA%E3%82%81%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/aachen-day-trip/#4-%E3%82%AB%E3%83%81%E3%83%9B%E3%83%BC%E3%83%95-%E3%81%8B%E3%81%A4%E3%81%A6%E3%81%AE%E5%AE%AE%E6%AE%BF%E3%81%AE%E7%AB%AF%E3%81%8B%E3%82%89%E7%AB%AF%E3%82%92%E7%9C%BA%E3%82%81%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/way/86973801">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.0838545,50.7754323,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Rathaus / Markt</name>
+      <description><![CDATA[<p>⑤ 市庁舎とマルクト広場｜石像の中にオットー1世を探す</p><p>5. Town Hall and Markt – spot Otto I among the stone figures</p><p><a href="https://j-connect-global.com/germany/ja/living/aachen-day-trip/#5-%E5%B8%82%E5%BA%81%E8%88%8E%E3%81%A8%E3%83%9E%E3%83%AB%E3%82%AF%E3%83%88%E5%BA%83%E5%A0%B4-%E7%9F%B3%E5%83%8F%E3%81%AE%E4%B8%AD%E3%81%AB%E3%82%AA%E3%83%83%E3%83%88%E3%83%BC1%E4%B8%96%E3%82%92%E6%8E%A2%E3%81%99">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/aachen-day-trip/#5-%E5%B8%82%E5%BA%81%E8%88%8E%E3%81%A8%E3%83%9E%E3%83%AB%E3%82%AF%E3%83%88%E5%BA%83%E5%A0%B4-%E7%9F%B3%E5%83%8F%E3%81%AE%E4%B8%AD%E3%81%AB%E3%82%AA%E3%83%83%E3%83%88%E3%83%BC1%E4%B8%96%E3%82%92%E6%8E%A2%E3%81%99">English guide</a></p><p><a href="https://www.openstreetmap.org/way/8068434">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.0837707,50.7760715,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

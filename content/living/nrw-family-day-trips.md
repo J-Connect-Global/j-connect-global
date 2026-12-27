@@ -8,7 +8,7 @@ summary: "NRWの子連れお出かけ先30施設の料金・駐車場・ベビ�
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
+updated_at: "2026-12-27"
 last_verified: "2026-11-29"
 next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/nrw-family-day-trips/"
@@ -54,9 +54,11 @@ official_sources:
 
 | 過ごし方 | 家族4人の入場予算 | 冬の開館時間と注意点 |
 | --- | --- | --- |
-| デュッセルドルフのアクアツォーで魚を観察 | 実子・孫の家族券は窓口€22、前売€24（いずれも任意の保護寄付€2込み） | 通常10〜18時。12月24・25・31日と1月1日は休館。雨が強ければ北公園を組み込まず帰れる |
-| K20の「Playground」で登る、組む、想像する | 遊び場のみ大人各€5、子ども無料で計€10 | 2027年5月9日までの企画。土日祝の通常枠は11〜13時、13時30分〜15時30分、16〜18時。12月24・25・31日は美術館休館 |
-| ドルトムントのDASAで仕事の道具・機械を見比べる | 大人各€6、18歳以下無料で計€12 | 通常は平日9〜17時、土日祝10〜18時。2026年12月24・25・31日は休館、26日は開館 |
+| デュッセルドルフのアクアツォーで魚を観察 | 実子・孫の家族券は窓口€22、前売€24（いずれも任意の保護寄付€2込み） | 通常10〜18時。12月24・25・31日と1月1日は休館。1月2日は通常営業 |
+| K20の「Playground」で登る、組む、想像する | 遊び場のみ大人各€5、子ども無料で計€10 | 2027年5月9日まで。土日祝の通常枠は11〜13時、13時30分〜15時30分、16〜18時。遊び場は12月24・25・26・31日と2027年1月1日は休み |
+| ドルトムントのDASAで仕事の道具・機械を見比べる | 大人各€6、18歳以下無料で計€12 | 12月24・25・31日と2027年1月1日は休館。2027年からNRWの学校休暇中は10〜18時（臨時休館日を除く） |
+
+12月31日・1月1日はアクアツォーとDASA、K20のPlaygroundが休みです。1月2日（土）なら、幼児と魚を見るアクアツォー、小学生と仕事の道具を試せるDASAが候補です。3〜10歳とK20で遊ぶなら、出発前に人数分の時間指定券を確保しましょう。3施設の年末年始の営業時間は2026年12月27日に確認しました。 [アクアツォーの営業時間](https://aquazoo-duesseldorf.de/besuchen) ／ [K20と遊び場の開館日](https://www.kunstsammlung.de/de/visit/opening-hours) ／ [DASAの祝日・学校休暇の営業時間](https://www.dasa-dortmund.de/besuch)
 
 ### 幼児と市内で遊ぶなら、K20の靴下を忘れずに
 
@@ -68,7 +70,7 @@ official_sources:
 
 アクアツォーはNordpark/Aquazoo停留所から入館し、水槽を中心に見て同じ停留所から戻る半日案が組めます。館内にカフェはありません。食事の時間をまたぐなら先に食べてから入りましょう。改修中の陸上展示は一部のカエルやヤモリなどを見られないため、子どもの目当てが爬虫類なら出発前に展示状況を確認してください。[アクアツォーの来館・工事案内](https://aquazoo-duesseldorf.de/besuchen)
 
-DASAは、家族で普段の仕事について話しながら道具や機械を見るコース。車ならA40のDortmund-Barop出口から案内標識に従い、来館者用無料駐車場へ。電車ならS1のDortmund-Dorstfeld Südから徒歩数分ですが、**この駅は段差なしで移動できません**。ベビーカーなら447番バスの「Bundesanstalt für Arbeitsschutz und Arbeitsmedizin」停留所を目的地にして、往復の乗り継ぎを先に調べてください。12月26日は祝日ダイヤ。見たい展示がある日は休止区画も確認しましょう。[DASAの行き方・祝日と展示休止](https://www.dasa-dortmund.de/besuchsinfos/anfahrt-und-oeffnungszeiten) ／ [家族の入場予算](https://www.dasa-dortmund.de/besuchsinfos/preise)
+DASAは、家族で普段の仕事について話しながら道具や機械を見るコース。車ならA40のDortmund-Barop出口から案内標識に従い、来館者用無料駐車場へ。電車ならS1のDortmund-Dorstfeld Südから徒歩数分ですが、**この駅は段差なしで移動できません**。ベビーカーなら447番バスの「Bundesanstalt für Arbeitsschutz und Arbeitsmedizin」停留所を目的地にして、往復の乗り継ぎを先に調べてください。年末年始は日付を指定して休日ダイヤを確認してください。見たい展示がある日は休止区画も確認しましょう。[DASAの行き方・祝日と展示休止](https://www.dasa-dortmund.de/besuchsinfos/anfahrt-und-oeffnungszeiten) ／ [家族の入場予算](https://www.dasa-dortmund.de/besuchsinfos/preise)
 
 施設・料金・休館日の確認日は2026年11月29日です。冬休みの日取りは[NRWの学校休暇カレンダー](/germany/ja/living/nrw-school-holidays-2026-2027/)、休日に食事や買い物も予定している方は[クリスマス前後の営業日](/germany/ja/living/nrw-christmas-opening-hours-2026/)もご覧ください。
 

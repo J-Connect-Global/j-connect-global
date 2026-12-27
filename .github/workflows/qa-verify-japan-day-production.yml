@@ -1,0 +1,82 @@
+name: Verify the bilingual Japan Day deployment
+on:
+  pull_request:
+    types: [opened, reopened, synchronize]
+    paths:
+      - '.github/workflows/qa-verify-japan-day-production.yml'
+permissions:
+  contents: read
+jobs:
+  verify-production:
+    if: github.head_ref == 'qa/verify-japan-day-production-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npx --no-install playwright install --with-deps chromium
+      - name: Verify the live manifest, articles and images
+        env:
+          EXPECTED_SHA: 718695717a43d0e9150d1a87fd088581a036f0da
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from 'playwright';
+          const origin = 'https://j-connect-global.com';
+          const manifest = new URL('/deployment-manifest.json', origin);
+          let observed;
+          for (let retry = 0; retry < 24; retry++) {
+            try {
+              manifest.searchParams.set('verify', String(Date.now()));
+              const response = await fetch(manifest, { signal: AbortSignal.timeout(10000) });
+              if (response.ok) observed = await response.json();
+              if (Object.values(observed ?? {}).includes(process.env.EXPECTED_SHA)) break;
+            } catch (error) {
+              console.log('Manifest read: ' + error.message);
+            }
+            await new Promise(resolve => setTimeout(resolve, 12000));
+          }
+          assert.ok(Object.values(observed ?? {}).includes(process.env.EXPECTED_SHA), 'Live manifest does not confirm the expected commit: ' + JSON.stringify(observed));
+          console.log('Confirmed live manifest ' + process.env.EXPECTED_SHA);
+          const routes = {
+            ja: ['滞在時間と同行者からコースを選ぶ', '90分ほど', 'エレベーター状況'],
+            en: ['Choose a route for the time and people you have', 'About 90 minutes', 'check step-free station access']
+          };
+          const browser = await chromium.launch();
+          try {
+            for (const [lang, words] of Object.entries(routes)) {
+              for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({ viewport: { width, height: 900 } });
+                const url = new URL('/germany/' + lang + '/events/japan-day-duesseldorf/', origin);
+                const response = await page.goto(url.toString(), { waitUntil: 'domcontentloaded' });
+                assert.equal(response.status(), 200);
+                const body = page.locator('.article-body');
+                await body.getByRole('heading', { name: words[0], exact: true }).waitFor();
+                const articleText = (await body.innerText()).toLowerCase();
+                for (const word of words.slice(1)) assert.ok(articleText.includes(word.toLowerCase()), word);
+                const row = body.getByRole('row').filter({ hasText: words[1] });
+                assert.equal(await row.count(), 1);
+                const transport = body.locator('a[href="https://www.rheinbahn.de/fahren/gut-zu-wissen/barrierefreiheit"]');
+                assert.ok(await transport.count());
+                const image = page.locator('.article-hero-image');
+                await image.scrollIntoViewIfNeeded();
+                await image.evaluate(async element => { await element.decode(); });
+                assert.ok(await image.evaluate(element => element.naturalWidth > 0));
+                const map = body.locator('img[src*="japan-day-duesseldorf-guide-map-v2"]');
+                await map.scrollIntoViewIfNeeded();
+                await map.evaluate(async element => { await element.decode(); });
+                assert.ok(await map.evaluate(element => element.naturalWidth > 0));
+                assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 2), 'Horizontal overflow');
+                console.log('PASS ' + lang + ' ' + width + ' px ' + url.pathname);
+                await page.close();
+              }
+            }
+          } finally {
+            await browser.close();
+          }
+          JS

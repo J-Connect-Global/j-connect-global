@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Copenhagen · J-Connect</name>
+    <description><![CDATA[<p>準備段階の本文番号と対応する候補地点です。These pins correspond to the numbered paragraph proposed in this draft; representative locations, not exact entrance locations or turn-by-turn directions. Actual My Maps import and publication verification pending.</p><p>Existing route-data coordinates recorded 2026-07-22; © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Other points checked 2026-12-27 against the linked coordinate sources. See the article for the actual itinerary; the museum alternatives need not all be visited.</p>]]></description>
+    <Placemark>
+      <name>① København H</name>
+      <description><![CDATA[<p>① コペンハーゲン中央駅 / København H</p><p><a href="https://j-connect-global.com/germany/ja/living/copenhagen-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/copenhagen-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English guide</a></p><p><a href="https://www.openstreetmap.org/way/91260821">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>12.5646789,55.6727587,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Kongens Nytorv</name>
+      <description><![CDATA[<p>② コンゲンス・ニュートー広場 / Kongens Nytorv</p><p><a href="https://j-connect-global.com/germany/ja/living/copenhagen-weekend-trip/#1%E6%B3%8A2%E6%97%A5%E3%81%AE%E8%A1%8C%E7%A8%8B%E6%97%A9%E8%A6%8B%E8%A1%A8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/copenhagen-weekend-trip/#1%E6%B3%8A2%E6%97%A5%E3%81%AE%E8%A1%8C%E7%A8%8B%E6%97%A9%E8%A6%8B%E8%A1%A8">English guide</a></p><p><a href="https://mapcarta.com/W304697944">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>12.58628,55.68043,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Nyhavn area</name>
+      <description><![CDATA[<p>③ ニューハウン周辺 / Nyhavn area</p><p><a href="https://j-connect-global.com/germany/ja/living/copenhagen-weekend-trip/#%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%8F%E3%82%A6%E3%83%B3%E3%81%AF%E7%B5%B5%E3%81%AF%E3%81%8C%E3%81%8D%E3%81%AE%E8%A3%8F%E5%81%B4%E3%82%92%E8%A6%8B%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/copenhagen-weekend-trip/#%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%8F%E3%82%A6%E3%83%B3%E3%81%AF%E7%B5%B5%E3%81%AF%E3%81%8C%E3%81%8D%E3%81%AE%E8%A3%8F%E5%81%B4%E3%82%92%E8%A6%8B%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/6476337">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>12.5908855,55.679736,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Amalienborg palace square area</name>
+      <description><![CDATA[<p>④ アマリエンボー宮殿広場周辺 / Amalienborg palace square area</p><p><a href="https://j-connect-global.com/germany/ja/living/copenhagen-weekend-trip/#%E7%8E%8B%E5%AE%AE%E3%81%AE%E5%BA%83%E5%A0%B4%E3%81%AB%E3%81%82%E3%82%8B%E5%9B%9B%E3%81%A4%E3%81%AE%E5%90%8C%E3%81%98%E5%BB%BA%E7%89%A9">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/copenhagen-weekend-trip/#%E7%8E%8B%E5%AE%AE%E3%81%AE%E5%BA%83%E5%A0%B4%E3%81%AB%E3%81%82%E3%82%8B%E5%9B%9B%E3%81%A4%E3%81%AE%E5%90%8C%E3%81%98%E5%BB%BA%E7%89%A9">English guide</a></p><p><a href="https://mapcarta.com/34454950">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>12.59314,55.68398,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Frederikskirken</name>
+      <description><![CDATA[<p>⑤ フレデリク教会 / Frederikskirken</p><p><a href="https://j-connect-global.com/germany/ja/living/copenhagen-weekend-trip/#%E7%8E%8B%E5%AE%AE%E3%81%AE%E5%BA%83%E5%A0%B4%E3%81%AB%E3%81%82%E3%82%8B%E5%9B%9B%E3%81%A4%E3%81%AE%E5%90%8C%E3%81%98%E5%BB%BA%E7%89%A9">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/copenhagen-weekend-trip/#%E7%8E%8B%E5%AE%AE%E3%81%AE%E5%BA%83%E5%A0%B4%E3%81%AB%E3%81%82%E3%82%8B%E5%9B%9B%E3%81%A4%E3%81%AE%E5%90%8C%E3%81%98%E5%BB%BA%E7%89%A9">English guide</a></p><p><a href="https://mapcarta.com/26231222">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>12.58958,55.68498,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑥ Tivoli area</name>
+      <description><![CDATA[<p>⑥ チボリ周辺 / Tivoli area</p><p><a href="https://j-connect-global.com/germany/ja/living/copenhagen-weekend-trip/#1%E6%B3%8A2%E6%97%A5%E3%81%AE%E8%A1%8C%E7%A8%8B%E6%97%A9%E8%A6%8B%E8%A1%A8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/copenhagen-weekend-trip/#1%E6%B3%8A2%E6%97%A5%E3%81%AE%E8%A1%8C%E7%A8%8B%E6%97%A9%E8%A6%8B%E8%A1%A8">English guide</a></p><p><a href="https://www.openstreetmap.org/way/314752241">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>12.5691891,55.6734266,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑦ Designmuseum Danmark</name>
+      <description><![CDATA[<p>⑦ デザイン博物館 / Designmuseum Danmark</p><p><a href="https://j-connect-global.com/germany/ja/living/copenhagen-weekend-trip/#%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%81%AF%E9%AB%98%E7%B4%9A%E5%AE%B6%E5%85%B7%E3%81%A0%E3%81%91%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/copenhagen-weekend-trip/#%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%81%AF%E9%AB%98%E7%B4%9A%E5%AE%B6%E5%85%B7%E3%81%A0%E3%81%91%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84">English guide</a></p><p><a href="https://www.visitnordic.com/en/attraction/the-design-museum-denmark">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>12.592842,55.686556,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑧ Christianshavn area</name>
+      <description><![CDATA[<p>⑧ クリスチャンハウン周辺 / Christianshavn area</p><p><a href="https://j-connect-global.com/germany/ja/living/copenhagen-weekend-trip/#%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8F%E3%82%A6%E3%83%B3%E3%81%AB%E6%AE%8B%E3%82%8B%E8%A8%88%E7%94%BB%E9%83%BD%E5%B8%82%E3%81%A8%E5%AF%BE%E6%8A%97%E6%96%87%E5%8C%96">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/copenhagen-weekend-trip/#%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8F%E3%82%A6%E3%83%B3%E3%81%AB%E6%AE%8B%E3%82%8B%E8%A8%88%E7%94%BB%E9%83%BD%E5%B8%82%E3%81%A8%E5%AF%BE%E6%8A%97%E6%96%87%E5%8C%96">English guide</a></p><p><a href="https://www.openstreetmap.org/way/106934960">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>12.5913631,55.6720743,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑨ Ny Carlsberg Glyptotek (indoor alternative)</name>
+      <description><![CDATA[<p>⑨ グリプトテク美術館（屋内の代替） / Ny Carlsberg Glyptotek (indoor alternative)</p><p><a href="https://j-connect-global.com/germany/ja/living/copenhagen-weekend-trip/#12%E6%9C%8824%E6%97%A5%E3%81%8B%E3%82%891%E6%9C%882%E6%97%A5%E3%81%BE%E3%81%A7%E3%81%AE%E8%A1%8C%E7%A8%8B%E3%82%92%E7%B5%84%E3%81%BF%E6%9B%BF%E3%81%88%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/copenhagen-weekend-trip/#12%E6%9C%8824%E6%97%A5%E3%81%8B%E3%82%891%E6%9C%882%E6%97%A5%E3%81%BE%E3%81%A7%E3%81%AE%E8%A1%8C%E7%A8%8B%E3%82%92%E7%B5%84%E3%81%BF%E6%9B%BF%E3%81%88%E3%82%8B">English guide</a></p><p><a href="https://mapcarta.com/26244634">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>12.5717,55.6722,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑩ Den Blå Planet (out-of-centre alternative)</name>
+      <description><![CDATA[<p>⑩ 国立水族館デン・ブロー・プラネット（郊外の代替） / Den Blå Planet (out-of-centre alternative)</p><p><a href="https://j-connect-global.com/germany/ja/living/copenhagen-weekend-trip/#12%E6%9C%8824%E6%97%A5%E3%81%8B%E3%82%891%E6%9C%882%E6%97%A5%E3%81%BE%E3%81%A7%E3%81%AE%E8%A1%8C%E7%A8%8B%E3%82%92%E7%B5%84%E3%81%BF%E6%9B%BF%E3%81%88%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/copenhagen-weekend-trip/#12%E6%9C%8824%E6%97%A5%E3%81%8B%E3%82%891%E6%9C%882%E6%97%A5%E3%81%BE%E3%81%A7%E3%81%AE%E8%A1%8C%E7%A8%8B%E3%82%92%E7%B5%84%E3%81%BF%E6%9B%BF%E3%81%88%E3%82%8B">English guide</a></p><p><a href="https://mapcarta.com/de/36017926">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>12.65612,55.63813,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

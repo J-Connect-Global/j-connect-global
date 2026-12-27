@@ -41,6 +41,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![St Pancras InternationalからBritish Museum、Covent Garden、Westminster、South Bankを結ぶ観光案内図](/assets/images/living/london-weekend-trip-guide-map-v2.webp "ロンドン中心部の徒歩・公共交通ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
+地図番号（地点の目安）：① セント・パンクラス国際駅 ／ ② ウェストミンスター周辺 ／ ③ テムズ川南岸周辺 ／ ④ 大英博物館 ／ ⑤ コヴェント・ガーデン市場周辺。番号は選択肢を示すもので、順番通りに全て回る行程や正確な入口ではありません。
+
 国際列車が着くセント・パンクラス駅の南に大英博物館とコヴェント・ガーデンがあり、さらに南西へ進むとウェストミンスター、川を渡ると南岸です。すべてを徒歩で一本につなぐより、初日は政治と川、二日目は博物館と都市文化に分けます。
 
 ## まず決める2日間の組み立て

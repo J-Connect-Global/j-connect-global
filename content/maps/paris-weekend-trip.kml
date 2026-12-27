@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Paris · J-Connect</name>
+    <description><![CDATA[<p>準備段階の本文番号と対応する候補地点です。These pins correspond to the numbered paragraph proposed in this draft; representative locations, not exact entrance locations or turn-by-turn directions. Actual My Maps import and publication verification pending.</p><p>Existing route-data coordinates recorded 2026-07-22; © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Other points checked 2026-12-27 against the linked coordinate sources. See the article for the actual itinerary; the museum alternatives need not all be visited.</p>]]></description>
+    <Placemark>
+      <name>① Gare du Nord</name>
+      <description><![CDATA[<p>① パリ北駅 / Gare du Nord</p><p><a href="https://j-connect-global.com/germany/ja/living/paris-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/paris-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English guide</a></p><p><a href="https://www.openstreetmap.org/way/736530618">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>2.3562878,48.8819585,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Place des Vosges, Marais</name>
+      <description><![CDATA[<p>② マレ地区・ヴォージュ広場 / Place des Vosges, Marais</p><p><a href="https://j-connect-global.com/germany/ja/living/paris-weekend-trip/#%E3%83%9E%E3%83%AC%E5%9C%B0%E5%8C%BA%E3%81%AB%E6%AE%8B%E3%82%8B%E8%A4%87%E6%95%B0%E3%81%AE%E5%85%B1%E5%90%8C%E4%BD%93">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/paris-weekend-trip/#%E3%83%9E%E3%83%AC%E5%9C%B0%E5%8C%BA%E3%81%AB%E6%AE%8B%E3%82%8B%E8%A4%87%E6%95%B0%E3%81%AE%E5%85%B1%E5%90%8C%E4%BD%93">English guide</a></p><p><a href="https://www.geonames.org/6295668/place-des-vosges.html">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>2.36554,48.85564,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Pont des Arts (example river walk)</name>
+      <description><![CDATA[<p>③ セーヌ川・芸術橋（散歩の一例） / Pont des Arts (example river walk)</p><p><a href="https://j-connect-global.com/germany/ja/living/paris-weekend-trip/#%E3%82%BB%E3%83%BC%E3%83%8C%E5%B7%9D%E3%81%AF%E9%83%BD%E5%B8%82%E3%81%AE%E8%83%8C%E9%AA%A8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/paris-weekend-trip/#%E3%82%BB%E3%83%BC%E3%83%8C%E5%B7%9D%E3%81%AF%E9%83%BD%E5%B8%82%E3%81%AE%E8%83%8C%E9%AA%A8">English guide</a></p><p><a href="https://mapcarta.com/29198828">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>2.33754,48.85844,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Louvre Museum</name>
+      <description><![CDATA[<p>④ ルーヴル美術館 / Louvre Museum</p><p><a href="https://j-connect-global.com/germany/ja/living/paris-weekend-trip/#%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%81%AF%E5%AE%AE%E6%AE%BF%E3%81%8B%E3%82%89%E5%85%AC%E5%85%B1%E7%A9%BA%E9%96%93%E3%81%B8%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/paris-weekend-trip/#%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%81%AF%E5%AE%AE%E6%AE%BF%E3%81%8B%E3%82%89%E5%85%AC%E5%85%B1%E7%A9%BA%E9%96%93%E3%81%B8%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/7515426">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>2.3380277,48.8611473,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Musée d’Orsay</name>
+      <description><![CDATA[<p>⑤ オルセー美術館 / Musée d’Orsay</p><p><a href="https://j-connect-global.com/germany/ja/living/paris-weekend-trip/#%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%81%AF%E5%AE%AE%E6%AE%BF%E3%81%8B%E3%82%89%E5%85%AC%E5%85%B1%E7%A9%BA%E9%96%93%E3%81%B8%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/paris-weekend-trip/#%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%81%AF%E5%AE%AE%E6%AE%BF%E3%81%8B%E3%82%89%E5%85%AC%E5%85%B1%E7%A9%BA%E9%96%93%E3%81%B8%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F">English guide</a></p><p><a href="https://www.openstreetmap.org/way/63178753">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>2.3265849,48.8599179,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑥ Eiffel Tower (western landmark)</name>
+      <description><![CDATA[<p>⑥ エッフェル塔（西側の位置目安） / Eiffel Tower (western landmark)</p><p><a href="https://j-connect-global.com/germany/ja/living/paris-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/paris-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English guide</a></p><p><a href="https://mapcarta.com/24855630/Map">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>2.2945,48.85826,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑦ Montmartre, Sacré-Cœur area</name>
+      <description><![CDATA[<p>⑦ モンマルトル・サクレクール寺院周辺 / Montmartre, Sacré-Cœur area</p><p><a href="https://j-connect-global.com/germany/ja/living/paris-weekend-trip/#%E4%B8%80%E6%B3%8A%E4%BA%8C%E6%97%A5%E3%81%AA%E3%82%89-%E5%B7%9D%E3%81%A8%E5%9C%B0%E5%8C%BA%E3%81%AB%E5%88%86%E3%81%91%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/paris-weekend-trip/#%E4%B8%80%E6%B3%8A%E4%BA%8C%E6%97%A5%E3%81%AA%E3%82%89-%E5%B7%9D%E3%81%A8%E5%9C%B0%E5%8C%BA%E3%81%AB%E5%88%86%E3%81%91%E3%82%8B">English guide</a></p><p><a href="https://mapcarta.com/25251462">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>2.34303,48.8868,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

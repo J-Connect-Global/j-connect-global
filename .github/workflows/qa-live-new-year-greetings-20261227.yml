@@ -1,0 +1,86 @@
+name: Verify live New Year greetings
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-new-year-greetings-20261227.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.head_ref == 'qa/live-new-year-greetings-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - name: Check the deployed bilingual guide
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from '@playwright/test';
+
+          const origin = 'https://j-connect-global.com';
+          const expected = 'd4ab99d8dc3a0b01fcef6a13e11674668ea8d220';
+          const manifest = async () => {
+            const r = await fetch(origin + '/deployment-manifest.json?verify=' + Date.now(), { cache: 'no-store' });
+            assert.equal(r.status, 200);
+            return (await r.json()).commit_sha;
+          };
+          let live;
+          for (let attempt = 0; attempt < 210; attempt++) {
+            live = await manifest();
+            if (live === expected) break;
+            await new Promise(resolve => setTimeout(resolve, 5000));
+          }
+          assert.equal(live, expected, 'deployed commit');
+          const browser = await chromium.launch();
+          const answers = ['Danke, Ihnen auch!', 'Guten Rutsch! Bis nächstes Jahr!', 'Ich wünsche euch ein frohes neues Jahr!', 'Ich wünsche Ihnen erholsame Feiertage.'];
+          try {
+            const cases = ['ja','en'].flatMap(lang => [390,768,1440].map(width => [lang,width]));
+            const checked = await Promise.all(cases.map(async ([lang,width]) => {
+              const page = await browser.newPage({ viewport: { width, height: 900 } });
+              try {
+                const r = await page.goto(origin + '/germany/' + lang + '/learn-german/christmas-new-year-greetings/?verify=' + expected.slice(0,8), { waitUntil: 'domcontentloaded', timeout: 25000 });
+                assert.equal(r.status(), 200);
+                assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                const article = page.locator('.article-body');
+                const reply = article.locator('p').filter({ hasText: 'Danke, gleichfalls!' }).filter({has:page.locator('a[href*="lernen.goethe.de"][href$="#page=4"]')});
+                assert.equal(await reply.count(), 1);
+                assert.ok((await article.innerText()).includes('Ich wünsche Ihnen einen guten Start ins neue Jahr.'));
+                assert.ok(await page.locator('a[href*="/2026/deutsche-post-ag-veroeffentlicht-weihnachtsfristen.html"]').count());
+                for (const [i,answer] of answers.entries()) {
+                  const task = article.locator('.reader-answers details').nth(i);
+                  const text = task.locator('strong');
+                  await text.waitFor({ state: 'hidden', timeout: 5000 });
+                  const prompt = task.locator('summary');
+                  await prompt.click({ timeout: 5000 });
+                  await text.waitFor({state:'visible',timeout:5000});
+                  assert.equal((await text.innerText()).trim(),answer);
+                  await prompt.click({ timeout: 5000 });
+                  await text.waitFor({state:'hidden',timeout:5000});
+                }
+                assert.equal(await article.locator('.reader-answers details').count(), answers.length);
+                for (const img of [page.locator('img.article-hero-image'),article.locator('img').first()]) {
+                  await img.scrollIntoViewIfNeeded();
+                  assert.ok(await img.evaluate(async el => { await el.decode(); return el.naturalWidth > 0 && Boolean(el.alt.trim()); }));
+                }
+                assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+                console.log('PASS', lang, width);
+                return true;
+              } finally {
+                await page.close();
+              }
+            }));
+            assert.equal(await manifest(), expected, 'deployed commit after verification');
+            console.log(JSON.stringify({sha:expected,verified:checked.length,questionChecks:checked.length*answers.length}));
+          } finally {
+            await browser.close();
+          }
+          JS

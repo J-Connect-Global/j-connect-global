@@ -1,4 +1,4 @@
-name: QA only - rebuild Paris and London photos
+name: QA only - photo layout and Pages capacity
 on:
   pull_request:
     types: [opened, synchronize]
@@ -7,10 +7,10 @@ on:
 permissions:
   contents: read
 jobs:
-  rebuild:
+  preview:
     if: github.head_ref == 'qa/rebuild-paris-london-photos-20261227'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v6
         with:
@@ -20,45 +20,85 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci --ignore-scripts
-      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
-      - name: Record regenerated public files
+      - run: npm run build
+      - run: git diff --exit-code
+      - run: node scripts/build-pages-artifact.mjs --site-dir _site
+      - name: Measure exact staged directory
         run: |
           python3 - <<'PY'
-          import base64
-          import difflib
-          import json
-          import subprocess
-          from pathlib import Path
-
-          def git(*args):
-              return subprocess.check_output(['git', *args])
-
-          import re
-          allowed = {"sitemap.xml", "content/registry/living.json", "content/registry/events.json", "content/registry/learn-german.json", "assets/data/search-index-en.json", "assets/data/search-index.json"}
-          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
-          assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
-          assert {"germany/ja/living/paris-weekend-trip/index.html", "germany/ja/living/london-weekend-trip/index.html", "germany/en/living/paris-weekend-trip/index.html", "germany/en/living/london-weekend-trip/index.html"} <= set(changed), changed
-          for path in changed:
-              before = git('show', 'HEAD:' + path)
-              after = Path(path).read_bytes()
-              old_lines = before.decode().splitlines(keepends=True)
-              new_lines = after.decode().splitlines(keepends=True)
-              edits = [
-                  (start, end, new_lines[new_start:new_end])
-                  for tag, start, end, new_start, new_end in
-                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
-                  if tag != 'equal'
-              ]
-              payload = json.dumps({
-                  'path': path,
-                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
-                  'after': git('hash-object', path).decode().strip(),
-                  'edits': edits,
-              }, ensure_ascii=False, separators=(',', ':')).encode()
-              encoded = base64.b64encode(payload).decode()
-              print('E001_BEGIN', path)
-              for index in range(0, len(encoded), 3000):
-                  print('E001_CHUNK', encoded[index:index + 3000])
-              print('E001_END', path)
+          import json, pathlib
+          files=[x for x in pathlib.Path('_site').rglob('*') if x.is_file()]
+          size=sum(x.stat().st_size for x in files)
+          print('STAGED_SIZE '+json.dumps({'files':len(files),'bytes':size,'headroom':1000000000-size}))
+          assert size < 1000000000
           PY
-      - run: npm run validate
+      - run: npx playwright install chromium
+      - name: Check both localized articles at three viewport widths
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory _site >/tmp/jconnect-photo-http.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" || true' EXIT
+          node --input-type=module <<'JS'
+          import { chromium } from 'playwright';
+          import assert from 'node:assert/strict';
+          const origin='http://127.0.0.1:8765';
+          for (let i=0;i<30;i++){try{if((await fetch(origin+'/deployment-manifest.json')).ok)break;}catch{}await new Promise(r=>setTimeout(r,500));}
+          const browser=await chromium.launch({headless:true});
+          const cases=[];
+          const targets=[
+            {slug:'paris-weekend-trip',name:'paris-louvre-pavillon-horloge-2025',creator:'GFreihalter',aspect:1000/666},
+            {slug:'london-weekend-trip',name:'london-westminster-thames-2025',creator:'Domob',aspect:1000/451}
+          ];
+          try{
+            for(const target of targets)for(const lang of ['ja','en'])for(const width of [390,768,1440]){
+              const context=await browser.newContext({viewport:{width,height:900},deviceScaleFactor:1});
+              await context.route('**/*',route=>route.request().url().startsWith(origin+'/')?route.continue():route.abort());
+              const page=await context.newPage(),errors=[];
+              page.on('pageerror',e=>errors.push(String(e)));
+              try{
+                const url=origin+'/germany/'+lang+'/living/'+target.slug+'/';
+                const r=await page.goto(url,{waitUntil:'domcontentloaded'});
+                assert.equal(r.status(),200);
+                const hero=page.locator('img.article-hero-image');
+                assert.equal(await hero.count(),1);
+                await hero.scrollIntoViewIfNeeded();
+                await hero.evaluate(e=>e.decode());
+                const image=page.locator('img[src="/assets/images/living/'+target.name+'.webp"]');
+                assert.equal(await image.count(),1);
+                await image.scrollIntoViewIfNeeded();
+                await image.evaluate(e=>e.decode());
+                const info=await image.evaluate(e=>({nw:e.naturalWidth,nh:e.naturalHeight,w:e.getBoundingClientRect().width,h:e.getBoundingClientRect().height,left:e.getBoundingClientRect().left,right:e.getBoundingClientRect().right,src:new URL(e.currentSrc).pathname,alt:e.alt,scroll:document.documentElement.scrollWidth}));
+                assert(info.nw>0&&info.nh>0&&info.alt.trim());
+                assert(Math.abs(info.w/info.h-target.aspect)<0.04,JSON.stringify(info));
+                assert(info.left>=-1&&info.right<=width+1&&info.scroll<=width+1,JSON.stringify(info));
+                const expected=target.name+(width<=600?'-480w':width<=960?'-768w':'')+'.webp';
+                assert(info.src.endsWith(expected),JSON.stringify(info));
+                const fig=image.locator('xpath=ancestor::figure');
+                assert.equal(await fig.count(),1);
+                const credit=fig.locator('.article-photo-credit');
+                const text=await credit.innerText();
+                assert(text.includes(target.creator)&&text.includes('CC BY-SA 4.0'));
+                assert.equal(await credit.locator('a[href*="commons.wikimedia.org/wiki/File:"]').count(),1);
+                assert.equal(await credit.locator('a[href="https://creativecommons.org/licenses/by-sa/4.0/"]').count(),1);
+                if(lang==='en')assert(!/[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u.test(text),text);
+                assert.equal(await fig.locator('a.article-inline-image-zoom').getAttribute('href'),'/assets/images/living/'+target.name+'.webp');
+                const cap=await fig.locator('figcaption').boundingBox();
+                assert(cap&&cap.x>=-1&&cap.x+cap.width<=width+1);
+                const item={slug:target.slug,lang,width,src:info.src,natural:[info.nw,info.nh],rendered:[info.w,info.h],credit:true,errors};
+                assert.equal(errors.length,0,JSON.stringify(item));
+                console.log('PHOTO_CASE '+JSON.stringify(item));cases.push(item);
+                if(lang==='ja'&&width===390){
+                  const jpeg=await fig.screenshot({type:'jpeg',quality:68});
+                  const b64=jpeg.toString('base64');
+                  console.log('FIGURE_BEGIN '+target.slug);
+                  for(let i=0;i<b64.length;i+=4096)console.log('FIGURE_CHUNK '+b64.slice(i,i+4096));
+                  console.log('FIGURE_END '+target.slug);
+                }
+              }finally{await context.close();}
+            }
+          }finally{await browser.close();}
+          assert.equal(cases.length,12);
+          console.log('PHOTO_LAYOUT_PASSED '+cases.length);
+          JS

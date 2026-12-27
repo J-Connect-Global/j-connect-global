@@ -14,6 +14,10 @@ official_sources:
     url: "https://www.116117.de/de/haeufige-fragen.php"
   - title: "116117：予約コードと医師検索の案内"
     url: "https://www.116117.de/de/leichte-sprache.php"
+  - title: "KBV：紹介状・予約仲介コードが不要な診療科（2026年12月27日確認）"
+    url: "https://www.kbv.de/positionen/dossiers/notfallversorgung/patientenservice-116117"
+  - title: "116117：心理療法の初回相談と予約仲介コード（2026年12月27日確認）"
+    url: "https://www.116117.de/de/psychotherapie.php/"
 related_articles: ["doctor-appointment-germany","japanese-speaking-doctors-germany","health-insurance-guide","christmas-holiday-medical-care-germany"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -25,7 +29,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-27"
 last_verified: "2026-12-08"
 canonical_url: "/germany/ja/events/news/facharzt-termingarantie-germany-2027/"
 official_url: "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/dringliche-arzttermine"
@@ -65,10 +69,12 @@ image_credit: "J-Connect"
 
 ![診療所の受付で健康保険証を提示する患者](/assets/images/living/german-clinic-reception-editorial-v1.webp "AI生成の編集イメージ。実在の患者・受付職員ではありません。")
 
-新制度の導入を待つ必要はありません。現在も公的健康保険の加入者は116117の予約サービスを利用できます。診療科によって紹介状や予約仲介コード（Vermittlungscode）が必要な場合があるため、まずかかりつけ医または予約サービスで確認します。
+新制度の導入を待つ必要はありません。公的健康保険の加入者は現在も116117の予約サービスを利用できます。KBVによると、かかりつけ医（Hausarzt）、眼科（Augenarzt）、婦人科（Frauenarzt）、小児科・思春期医学（Kinder- und Jugendarzt）は、紹介状も予約仲介コード（Vermittlungscode）もなしで予約できます。
 
-1. かかりつけ医に症状と経過を伝え、専門医の紹介が必要か相談する。
-2. 紹介状を受け取ったら、予約仲介コードの有無と利用方法を確認する。
+心理療法の初回相談（psychotherapeutische Sprechstunde）も紹介状やコードは不要です。その後の緊急心理療法や試行面接を116117で予約する場合は、初回相談で受け取ることがあるPTV 11という書類と予約仲介コードについて、担当者の案内に従ってください。その他の診療科の予約には原則としてコードが必要です。
+
+1. 希望する診療科に紹介状や予約仲介コードが必要かを確認する。不要な診療科なら、かかりつけ医の紹介を先に受けなくても116117で予約を探せる。
+2. コードが必要な場合は、かかりつけ医などに症状と経過を伝え、専門医への紹介とコードの発行について相談する。
 3. 116117の公式サイトから予約サービスを開くか、電話で116117に相談する。
 4. 候補の日時、診療所までの移動、診療科、必要な書類を確認して予約する。
 
@@ -88,12 +94,16 @@ image_credit: "J-Connect"
 
 今日予約を取りたい場合は、[診療予約の手順と電話例](/germany/ja/living/doctor-appointment-germany/)を開き、紹介状の有無と通院できる曜日を伝える練習をしてから電話しましょう。
 
-## 公式情報・参考ソース（2026年12月8日確認）
+## 公式情報・参考ソース
+
+制度構想と既存の予約案内は2026年12月8日に確認。紹介状・予約仲介コードの不要な診療科と心理療法の初回相談については12月27日に追加確認しました。
 
 - [連邦保健省：7営業日の専門医予約保証構想（2026年12月3日）](https://www.bundesgesundheitsministerium.de/ministerium/meldungen/dringliche-arzttermine)
 - [保険医協会連邦連合会（KBV）：予約保証の基本方針（2026年12月3日）](https://www.kbv.de/praxis/tools-und-services/praxisnachrichten/2026/12-03/7-tage-garantie-fuer-medizinisch-besonders-dringliche-facharzttermine-kbv-und-bmg-einigen-sich-auf-eckpunkte)
 - [116117：患者サービスのよくある質問](https://www.116117.de/de/haeufige-fragen.php)
 - [116117：予約コードと医師検索の案内](https://www.116117.de/de/leichte-sprache.php)
 - [BR24：公的健康保険加入者の専門医予約の待ち時間（2026年12月7日報道）](https://www.br.de/nachrichten/deutschland-welt/facharzttermine-lange-wartezeiten-fuer-gesetzlich-versicherte,Vd6VAaH)
+- [KBV：紹介状・予約仲介コードが不要な診療科（2026年12月27日確認）](https://www.kbv.de/positionen/dossiers/notfallversorgung/patientenservice-116117)
+- [116117：心理療法の初回相談と予約仲介コード（2026年12月27日確認）](https://www.116117.de/de/psychotherapie.php/)
 
 本記事は制度のニュース解説であり、個別の診断や医療上の助言ではありません。

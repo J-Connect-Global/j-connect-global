@@ -1164,3 +1164,33 @@ test('English My J-Connect displays bookmarks and preserves legacy checklist dat
   await expect(page.locator('[data-jcr-task-form], [data-jcr-tasks]')).toHaveCount(0);
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('jconnectMyTasksV1'))[0].title)).toBe('Book an appointment');
 });
+
+test('Daily heating costs news is listed with the expected bilingual article and photos', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+  const titles = {"ja":"ドイツの暖房費、2027年に何が変わる？ 賃貸の請求書で見るべき3つの数字","en":"Heating costs in Germany in 2027: three figures renters can check"};
+  for (const locale of ['ja', 'en']) {
+    const events = '/germany/' + locale + '/events/';
+    const article = events + 'news/germany-heating-costs-renters-2027-outlook/';
+    await page.goto(events + '?section=news#news');
+    await expect(page.locator('#newsGrid a[href="' + article + '"]').first()).toBeVisible();
+    await page.goto(article);
+    await expect(page.getByRole('heading', { level: 1, name: titles[locale] })).toBeVisible();
+    await expect(page.locator('.article-body table')).toHaveCount(2);
+    await expect(page.locator('.article-body table').last()).toContainText('€1,200');
+    await expect(page.locator('.article-editorial-photo-gallery')).toHaveCount(3);
+    const photos = page.locator('.article-hero-media img, .article-editorial-photo-gallery img');
+    await expect(photos).toHaveCount(8);
+    for (const photo of await photos.all()) {
+      await photo.scrollIntoViewIfNeeded();
+      await expect.poll(() => photo.evaluate(image => image.complete && image.naturalWidth > 0 && !!image.alt && !image.classList.contains('is-fallback-image'))).toBe(true);
+    }
+    const imageLinks = await page.locator('.article-body .article-inline-image-zoom').evaluateAll(links => links.map(link => link.href));
+    expect(imageLinks).toHaveLength(7);
+    for (const url of imageLinks) {
+      const response = await page.request.get(url);
+      expect(response.ok()).toBe(true);
+      expect(response.headers()['content-type']).toMatch(/^image\//);
+    }
+    await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  }
+});

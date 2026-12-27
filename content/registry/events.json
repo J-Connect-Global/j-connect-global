@@ -11665,48 +11665,56 @@
     "id": "N048",
     "content_type": "news",
     "category": "文化",
-    "title": "クリスマスイブを誰かと過ごす｜ケルンの地域カフェとミュールハイムの劇場が開く午後",
-    "summary": "2026年12月24日にケルンの地域カフェとミュールハイムの劇場が案内した交流企画を振り返り、年末と年明けに別の催しを探すときの確認事項を紹介します。",
+    "title": "クリスマスイブの交流企画2026｜ケルンの地域カフェとミュールハイムの劇場",
+    "summary": "2026年12月24日に案内された二つの交流企画を振り返り、ケルンの地域カフェの1月4日営業再開、1月11日開始の水彩講座、年末の文化施設の開館日を紹介します。",
     "official_sources": [
       {
-        "title": "Theater an der Ruhr｜24日のホワイエ開放、無料入場と事前連絡（2026年12月24日確認）",
+        "title": "Theater an der Ruhr｜24日のホワイエ開放、無料入場と事前連絡（2026年12月27日確認）",
         "url": "https://www.theateranderruhr.de/de/kalender/stuecke/11119-alle-jahre-wieder-dieses-jahr-zusammen"
       },
       {
-        "title": "ミュールハイム市｜24日の劇場の行事案内（2026年12月24日確認）",
+        "title": "ミュールハイム市｜24日の劇場の行事案内（2026年12月27日確認）",
         "url": "https://www1.muelheim-ruhr.de/node/485531"
       },
       {
-        "title": "CAFE mittendrin｜24日のイベント、定員と申し込み（2026年12月24日確認）",
+        "title": "CAFE mittendrin｜24日のイベント、定員と申し込み（2026年12月27日確認）",
         "url": "https://www.cafe-mittendrin.de/aktuelles-events/events/Weihnachten-im-CAFE/"
       },
       {
-        "title": "CAFE mittendrin｜近隣支援、年明けの展示と行事（2026年12月24日確認）",
+        "title": "CAFE mittendrin｜近隣支援、年明けの展示と行事（2026年12月27日確認）",
         "url": "https://www.cafe-mittendrin.de/"
       },
       {
-        "title": "Radio Köln｜ケルンの交流企画、12月17日報道（2026年12月24日確認）",
+        "title": "Radio Köln｜ケルンの交流企画、12月17日報道（2026年12月27日確認）",
         "url": "https://www.radiokoeln.de/artikel/weihnachten-nicht-allein-diese-angebote-gibt-es-in-koeln-2835537"
       },
       {
-        "title": "WDR／Tagesschau｜祝日の交流企画、12月22日報道（2026年12月24日確認）",
+        "title": "WDR／Tagesschau｜祝日の交流企画、12月22日報道（2026年12月27日確認）",
         "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-weihnachten-gemeinsam-angebote-gegen-einsamkeit-an-den-feiertagen-100.html"
       },
       {
-        "title": "ARD Tagesschau｜ケルンの近隣ボランティア、12月23日報道（2026年12月24日確認）",
-        "url": "https://www.youtube.com/watch?v=R8LGVa4e8Dk"
+        "title": "WDR／Tagesschau｜ケルンのKölsch Hätz近隣支援、12月21日報道（2026年12月27日確認）",
+        "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-emotionaler-abschied-die-seele-von-koelsch-haetz-geht-in-rente-100.html"
       },
       {
-        "title": "WDR／Tagesschau｜NRWの祝日の交通見通し、12月22日報道（2026年12月24日確認）",
+        "title": "WDR／Tagesschau｜NRWの祝日の交通見通し、12月22日報道（2026年12月27日確認）",
         "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-stau-an-weihnachten-in-nrw-wann-und-wo-es-auf-strassen-und-schienen-voll-wird-100.html"
       },
       {
-        "title": "ケルン市｜クリスマスと年末年始の文化施設の開館日（2026年12月24日確認）",
+        "title": "ケルン市｜クリスマスと年末年始の文化施設の開館日（2026年12月27日確認）",
         "url": "https://www.stadt-koeln.de/leben-in-koeln/kultur/kultur-zwischen-den-jahren"
       },
       {
-        "title": "Kompetenznetz Einsamkeit｜一人でいることと孤独感（2026年12月24日確認）",
+        "title": "Kompetenznetz Einsamkeit｜一人でいることと孤独感（2026年12月27日確認）",
         "url": "https://kompetenznetz-einsamkeit.de/einsamkeit"
+      },
+      {
+        "title": "CAFE mittendrin｜年末年始の休業と1月4日の営業再開（2026年12月27日確認）",
+        "url": "https://www.cafe-mittendrin.de/aktuelles-events/aktuelles/Weihnachtspause-im-CAFE-00001/"
+      },
+      {
+        "title": "CAFE mittendrin｜1月11日開始の水彩講座、日程・料金（2026年12月27日確認）",
+        "url": "https://www.cafe-mittendrin.de/aktuelles-events/aktuelles/Kunst-im-CAFE-Das-Leben-mit-Farbe-fuellen/"
       }
     ],
     "related_articles": [
@@ -11720,7 +11728,7 @@
     "area": "NRW",
     "location": "",
     "event_date": "2026年12月24日・クリスマスイブ",
-    "next_review": "2026-12-27",
+    "next_review": "2027-01-05",
     "tags": [
       "クリスマスイブ",
       "地域交流",
@@ -11732,13 +11740,13 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-12-24",
-    "updated_at": "2026-12-26",
-    "last_verified": "2026-12-24",
+    "updated_at": "2026-12-27",
+    "last_verified": "2026-12-27",
     "canonical_url": "/germany/ja/events/news/nrw-christmas-together-2026/",
     "official_url": "https://www.theateranderruhr.de/de/kalender/stuecke/11119-alle-jahre-wieder-dieses-jahr-zusammen",
     "image": "/assets/img/living/cologne-city-guide.webp",
     "image_alt": "ライン川に架かるホーエンツォレルン橋とケルン大聖堂",
-    "image_caption": "ケルンのホーエンツォレルン橋と大聖堂（2026年9月の資料写真）。交流会の会場は市の北東にあるデュンヴァルト地区です。",
+    "image_caption": "ケルンのホーエンツォレルン橋と大聖堂（2026年9月の資料写真）。カフェの所在地は市の北東にあるデュンヴァルト地区です。",
     "image_credit": "TeKappa · CC BY-SA 4.0",
     "url": "/germany/ja/events/news/nrw-christmas-together-2026/",
     "markdown_path": "/content/events/news/nrw-christmas-together-2026.md",
@@ -11750,9 +11758,9 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（主催者2件、ミュールハイム・ケルンの自治体、WDR／ARD、Radio Köln、写真出典を照合）",
-      "last_reviewed_at": "2026-12-24",
-      "next_review_due": "2026-12-27"
+      "reviewed_by": "J-Connect編集部（主催者・自治体・WDR・Radio Köln・KNEの公開情報、写真出典台帳を照合。開催実績・講座空席は未確認）",
+      "last_reviewed_at": "2026-12-27",
+      "next_review_due": "2027-01-05"
     }
   },
   {

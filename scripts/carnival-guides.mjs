@@ -136,6 +136,6 @@ export function renderCarnival(record, {escape, imageAttributes, photoCredit}) {
     ${region?'':'<small>公表された経路と街路データを基に編集部が作図しました。広場や交差点の通り方は目安です。</small>'}
     <small>© GeoBasis-DE / <a href="https://www.bkg.bund.de/">BKG</a> (2026) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <span>${region?'地図を切り出し、地点を追記。':'地図を切り出し、地点と経路を追記。'}</span>${region?'':' · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://github.com/J-Connect-Global/j-connect-global/blob/main/content/carnival/parades.json">経路データ</a> (ODbL)'}</small>
   </div>
-  ${region?'':'<p class="ks-photo-tip">各地の過去のカーニバルや会場の様子を紹介します。写真は市内の別の場所で撮影したものもあります。写真を選ぶと拡大できます。</p>'}
+  ${region?'':'<p class="ks-photo-tip">過去のカーニバルや会場の写真は、タップすると拡大できます。仮装や山車の写真には、市内の別の場所で撮影したものもあります。</p>'}
   <div class="ks-places ${region?'ks-cities':''}">${cards}</div>`;
 }

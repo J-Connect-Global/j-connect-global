@@ -2,7 +2,7 @@
 id: "E046"
 slug: "nrw-christmas-markets-after-christmas-2026"
 title: "クリスマス後も開くマーケット2026｜ケルン・デュッセルドルフの12月24日〜1月10日早見表"
-summary: "12月25日は3つの市場が休み。デュッセルドルフの観覧車とスケートは13時から。26日・大晦日・元日の営業時間、ケルン旧市街から港への散策、家族で滑る費用を比較します。"
+summary: "12月27日以降もケルンのホイマルクトは1月10日、港の市は1月3日まで。デュッセルドルフの市場は12月30日まで。年末年始の営業時間、観覧車・スケート、家族で滑る費用を比較します。"
 content_type: "event"
 category: "季節行事"
 city: "デュッセルドルフ・ケルン"
@@ -12,7 +12,7 @@ tags: ["クリスマスマーケット","ケルン","デュッセルドルフ","
 status: "published"
 published: true
 published_at: "2026-12-22"
-updated_at: "2026-12-24"
+updated_at: "2026-12-27"
 last_verified: "2026-12-22"
 next_review: "2026-12-30"
 canonical_url: "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/"
@@ -31,9 +31,9 @@ official_sources:
     url: "https://www.heinzels-wintermaerchen.de/eislaufen/"
   - title: "旧市街の年末年始プログラム（2026年12月22日確認）"
     url: "https://www.heinzels-wintermaerchen.de/programm/"
-  - title: "Kö on Iceの施設別・祝日営業時間（2026年12月24日確認）"
+  - title: "Kö on Iceの施設別・祝日営業時間（2026年12月27日確認）"
     url: "https://deg-winterwelt.de/oeffnungszeiten"
-  - title: "ブルク広場の観覧車の年末年始営業時間（2026年12月24日確認）"
+  - title: "ブルク広場の観覧車の年末年始営業時間（2026年12月27日確認）"
     url: "https://www.duesseldorf.riesenrad.info/informationen/"
   - title: "ウィンター・ヴィレッジの12月26日の営業時間（2026年12月24日確認）"
     url: "https://thewintervillage-dus.de/besucherinfo/"
@@ -48,7 +48,7 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 クリスマスが終わってからケルンへ行くなら、待ち合わせ場所は大聖堂前よりホイマルクトがおすすめです。大聖堂前の市は12月23日で終了しますが、旧市街のリンクの周りでは、年が明けて1月10日まで屋台の灯りがともります。日本から家族が来る日がもう決まっている方は、下の表からその日の行き先を選んでください。
 
-## 12月25日は3つの市場が休み。元日はケルンの2会場へ
+## 年末年始に開く市場はどこ？ 元日はケルンの2会場へ
 
 比較するのはデュッセルドルフ中心部、ケルン旧市街のホイマルクト（Heumarkt）、ケルンのチョコレート博物館前に立つ港の市（Hafen-Weihnachtsmarkt）の3つ。時刻はすべてドイツ現地時間です。
 
@@ -75,14 +75,17 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 | --- | --- | --- |
 | 12/24（木） | 休み | 休み |
 | 12/25（金） | 13:00–19:00 | 13:00–18:00 |
-| 12/26（土） | 13:00–19:00 | 13:00開場（終了時刻は公式発表なし） |
-| 12/31（木） | 11:00–19:00 | 11:00–18:00 |
+| 12/26（土） | 13:00–19:00 | 13:00–21:00 |
+| 12/27（日）〜30（水） | 11:00–20:00 | 11:00–21:00 |
+| 12/31（木） | 11:00–19:00 | 11:00–19:00 |
 | 1/1（金） | 13:00–19:00 | 13:00–19:00 |
+| 1/2（土） | 11:00–21:00 | 11:00–21:00 |
+| 1/3（日） | 11:00–20:00 | 11:00–20:00 |
 :::
 
 観覧車は1月3日、リンクは1月10日まで。Kö on Iceは12月25日は滑走のみで、元日は滑走と飲食スタンドが営業します。Füchschen-Almは両日休業です。観覧車は天候により運行が変わる場合があります。
 
-[ブルク広場の観覧車](https://www.duesseldorf.riesenrad.info/informationen/) · [Kö on Iceのリンク](https://deg-winterwelt.de/oeffnungszeiten)（12月24日確認）
+[ブルク広場の観覧車](https://www.duesseldorf.riesenrad.info/informationen/) · [Kö on Iceのリンク](https://deg-winterwelt.de/oeffnungszeiten)（12月27日確認）
 
 ## 24日と26日、同じ広場でも待ち合わせは3時間ずれる
 

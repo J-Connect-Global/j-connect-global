@@ -1875,8 +1875,14 @@ function learnDialogueAvatar(role, own, context) {
 }
 
 function germanSpokenAttributes(value, context) {
-  const example = spokenGermanExample(stripInlineMarkdown(value), context.item.slug);
-  return example ? ` data-learn-spoken="${escapeAttribute(example)}"` : '';
+  const template = stripInlineMarkdown(value);
+  // A range needs a different end time. Use device speech for this synthetic example.
+  const sample = template.replace(/(\bvon\s+\[Uhrzeit\](?:\s+Uhr)?\s+bis\s+)\[Uhrzeit\](?:\s+Uhr\b)?/gu,
+    (_, prefix) => prefix + '14 Uhr');
+  const example = spokenGermanExample(sample, context.item.slug);
+  if (!example) return '';
+  const deviceSpeech = sample !== template ? ' data-learn-device-speech' : '';
+  return ` data-learn-spoken="${escapeAttribute(example)}"${deviceSpeech}`;
 }
 
 const OWN_DIALOGUE_ROLES = /^(自分|私|あなた|保護者|患者|親|客|利用者|申請者)$/u;

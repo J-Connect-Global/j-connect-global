@@ -1,20 +1,19 @@
 name: Rebuild three travel articles with licensed documentary photographs
 on:
-  pull_request:
-    types: [opened, synchronize]
+  push:
+    branches: ['qa/rebuild-t020-photos-20261227']
     paths:
       - '.github/workflows/qa-rebuild-t020-photos-20261227.yml'
 permissions:
   contents: read
 jobs:
   rebuild:
-    if: github.head_ref == 'qa/rebuild-t020-photos-20261227'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.sha }}
           persist-credentials: false
       - uses: actions/setup-node@v6
         with:

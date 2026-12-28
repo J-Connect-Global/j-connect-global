@@ -5784,7 +5784,7 @@
       "お金",
       "ドイツ生活"
     ],
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "germany-january-2027-changes",
       "germany-inflation-september-2026",
@@ -5852,15 +5852,15 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（727/26の決議・採択文、現行の保険料規定を照合。公布未確認）",
-      "last_reviewed_at": "2026-12-27",
-      "next_review_due": "2026-12-28"
+      "reviewed_by": "J-Connect編集部（727/26の決議・採択文、BMG FAQ・現行保険料規定の照合。公布未確認）",
+      "last_reviewed_at": "2026-12-28",
+      "next_review_due": "2026-12-30"
     },
     "title": "ドイツの介護保険改革｜連邦参議院の手続き終了、保険料の加算と介護等級1の経過措置",
     "category": "医療・健康",
-    "summary": "連邦議会が2026年12月11日に可決した公的介護保険改革は、12月18日に連邦参議院での手続きが終わりました。採択文では子どものいない加入者への加算は2027年1月から0.9パーセントポイントとなり、介護等級1には給付の経過措置があります。公布は2026年12月27日時点で未確認です。",
+    "summary": "公的介護保険改革は2026年12月18日に連邦参議院での手続きが終了しました。採択文では子どものいない加入者の加算が2027年1月から0.9パーセントポイントとなり、介護等級1の経過措置や代替介護の等級別上限も定められています。公布は2026年12月28日時点で未確認です。",
     "published_at": "2026-10-29",
-    "last_verified": "2026-12-27",
+    "last_verified": "2026-12-28",
     "tags": [
       "介護保険",
       "社会保険",
@@ -5872,7 +5872,7 @@
       "手取り",
       "ドイツ生活"
     ],
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "health-insurance-guide",
       "health-insurance-zusatzbeitrag-2027",
@@ -5918,6 +5918,10 @@
       {
         "title": "社会法典第11編第58条：保険料負担（2026年12月27日確認）",
         "url": "https://www.gesetze-im-internet.de/sgb_11/__58.html"
+      },
+      {
+        "title": "連邦保健省：介護再編法のFAQ（2026年12月28日確認）",
+        "url": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog"
       }
     ],
     "image": "/assets/img/events/pflegeversicherung-reform-2027.webp",

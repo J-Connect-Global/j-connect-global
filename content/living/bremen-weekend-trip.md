@@ -8,12 +8,16 @@ summary: "ブレーメン中央駅から市庁舎と音楽隊の像、磁器の�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-24"
+updated_at: "2026-12-28"
 last_verified: "2026-12-15"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/bremen-weekend-trip/"
 related_articles: ["hamburg-weekend-trip", "cologne-city-guide", "germany-train-travel-guide"]
 official_sources:
+  - title: "BSAG：2026年大晦日・2027年元日の運行（2026年12月28日確認）"
+    url: "https://www.bsag.de/unternehmen/aktuelles/meldung/sonderfahrplaene-zum-jahreswechsel-2"
+  - title: "BSAG：短距離券の運賃・利用条件（2026年12月28日確認）"
+    url: "https://www.bsag.de/tickets/details/einzel-kurzstrecke"
   - title: "ブレーメン州経済当局｜中央駅と旧市街を結ぶ道（中心市街地計画、PDF）（2026年12月15日確認）"
     url: "https://www.wirtschaft.bremen.de/sixcms/media.php/13/Bremer_Innenstadtkonzept_2025.pdf"
   - title: "ブレーメン市｜城壁跡の公園ヴァルアンラーゲン（2026年12月15日確認）"
@@ -235,9 +239,13 @@ image_credit: "Wickler / Wikimedia Commons / CC BY-SA 3.0"
 
 **確認手順**　帰りは交通事業者BSAGの経路検索に、旧市街側の「Domsheide」と駅の「Hauptbahnhof」を入力し、当日の乗り場と所要時間を見ます。乗車予定の列車から逆算し、⑦を見学する余裕がなければ①へ直行しましょう。
 
-**市内の切符**　旧市街から駅へ1回だけ乗るなら、経路検索で短距離券（KurzstreckenTicket）が出る便かを確認。ブレーメン市内の大人普通片道券は3.40ユーロ、1人用1日券は9.50ユーロです。2027年1月1日からは3.50ユーロと9.80ユーロ。普通片道券を3枚買うより1日券が安く、6〜14歳は1日券1枚につき3人まで追加料金なしで同伴できます。
+**大晦日・元日に中央駅へ戻るなら**　2026年12月31日は、市中心部で14時ごろから特別ダイヤに切り替わります。たとえば15時に閉館する⑥の美術館から列車に乗り継ぐなら、午前の間隔を当てにせず、出発時刻を指定して Domsheide → Hauptbahnhof を検索してください。2027年1月1日の通常便は日曜ダイヤです。年越し直後に中央駅から宿方面へ向かう人向けに、BSAGは中央駅基準で0:10〜4:30に20分間隔の夜行便を案内しています。
 
-[VBNの片道券・短距離券](https://www.vbn.de/tickets/einzeltickets) ／ [VBNの1日券](https://www.vbn.de/tickets/tagestickets)
+[BSAG：2026年大晦日・2027年元日の運行（2026年12月28日確認）](https://www.bsag.de/unternehmen/aktuelles/meldung/sonderfahrplaene-zum-jahreswechsel-2)
+
+**市内の切符**　旧市街から駅へ1回だけ乗るなら、経路検索で短距離券（Kurzstrecke）の対象便かを確認。ブレーメン市内の2027年1月1日以降の短距離券は1.90ユーロで、乗車停留所の次から3つ目までの直行に使えます。途中下車や乗り換えをする便は別の券を選んでください。2026年末までの大人普通片道券は3.40ユーロ、1人用1日券は9.50ユーロ。2027年1月1日からは3.50ユーロと9.80ユーロです。普通片道券を3枚買うより1日券が安く、6〜14歳は1日券1枚につき3人まで追加料金なしで同伴できます。
+
+[BSAG：短距離券の運賃・利用条件（2026年12月28日確認）](https://www.bsag.de/tickets/details/einzel-kurzstrecke) ／ [VBNの片道券・短距離券](https://www.vbn.de/tickets/einzeltickets) ／ [VBNの1日券](https://www.vbn.de/tickets/tagestickets)
 
 列車の運行情報は[鉄道旅行ガイド](/germany/ja/living/germany-train-travel-guide/#公式アプリを-切符売り場-だけにしない)、駅で乗り場や遅延について尋ねるときは[旅行で使うドイツ語](/germany/ja/learn-german/travel-german-phrases/#駅でホーム-乗換-遅延を確認する)を参考にしてください。
 

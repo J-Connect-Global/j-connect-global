@@ -1,0 +1,105 @@
+name: Verify three market guides in production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-three-markets-20261228-dd56d922.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-three-markets-20261228-dd56d922'
+    runs-on: ubuntu-latest
+    timeout-minutes: 21
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts && npx playwright install --with-deps chromium
+      - name: Verify published markets at 390, 768 and 1440 pixels
+        run: |
+          set -euo pipefail
+          ready=false
+          for attempt in $(seq 1 144); do
+            sha=$(curl -fsS --max-time 8 https://j-connect-global.com/deployment-manifest.json | jq -r .commit_sha) || true
+            if [ "$sha" = 'dd56d92236d34d38019d0e1a8ea3a4f360d45245' ]; then ready=true; break; fi
+            sleep 5
+          done
+          test "$ready" = true
+          echo "Start production manifest $sha"
+          cat > article-evidence.cjs <<'CHECK_ARTICLE'
+          const assert = require('node:assert/strict');
+          const { chromium } = require('@playwright/test');
+          
+          const markets = {
+            'christmas-markets-duesseldorf': ['Haus Meer', 'U70'],
+            'nuremberg-christkindlesmarkt-2026-guide': ['WinterDorf', 'Jakobsplatz'],
+            'stuttgart-christmas-market-2026-guide': ['Charlottenplatz', 'U5']
+          };
+          
+          (async () => {
+            const browser = await chromium.launch({});
+            try {
+              for (const [slug, keywords] of Object.entries(markets)) {
+                for (const lang of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+                  const page = await browser.newPage({ viewport: { width, height: 900 } });
+                  const errors = [], maps = [];
+                  page.on('pageerror', error => errors.push(error.message));
+                  page.on('request', request => {
+                    if (/maps\.google|maps\.googleapis|www\.google\.com\/maps/.test(request.url())) maps.push(request.url());
+                  });
+                  try {
+                    const path = '/germany/' + lang + '/events/' + slug + '/';
+                    const url = 'https://j-connect-global.com' + path;
+                    const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
+                    assert.equal(response.status(), 200);
+                    assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                    assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), url);
+                    const article = page.locator('.article-body');
+                    const body = await article.innerText();
+                    for (const keyword of keywords) assert(body.includes(keyword), slug + ': ' + keyword);
+                    const mobile = page.locator('.article-mobile-toc summary');
+                    if (await mobile.isVisible()) await mobile.click();
+                    const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({ visible: true }).first();
+                    const href = await toc.getAttribute('href');
+                    await toc.click();
+                    assert.equal(decodeURIComponent(new URL(page.url()).hash), decodeURIComponent(href));
+                    const group = article.locator('[data-article-gallery]').first();
+                    await group.scrollIntoViewIfNeeded();
+                    await group.locator('a.article-inline-image-zoom').filter({ visible: true }).first().waitFor();
+                    await article.locator('[data-article-gallery].is-gallery-ready').first().waitFor({ state: 'visible', timeout: 15000 });
+                    const photo = group.locator('a.article-inline-image-zoom').filter({ visible: true }).first();
+                    assert(await photo.locator('img').evaluate(async image => {
+                      await image.decode();
+                      return image.naturalWidth > 0 && image.alt.length > 0;
+                    }));
+                    await photo.click();
+                    const dialog = page.locator('#jc-article-image-dialog[open]');
+                    await dialog.waitFor();
+                    const image = dialog.locator('img');
+                    const first = await image.getAttribute('src');
+                    assert(await image.evaluate(async image => { await image.decode(); return image.naturalWidth > 0; }));
+                    await dialog.getByRole('button', { name: lang === 'ja' ? '次の写真' : 'Next photo', exact: true }).click();
+                    assert.notEqual(await image.getAttribute('src'), first);
+                    await page.keyboard.press('ArrowLeft');
+                    assert.equal(await image.getAttribute('src'), first);
+                    await page.keyboard.press('Escape');
+                    await dialog.waitFor({ state: 'hidden' });
+                    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+                    assert.deepEqual(errors, []);
+                    assert.deepEqual(maps, []);
+                    console.log(JSON.stringify({ slug, lang, width, toc: true, zoom: true, nextAndBack: true, earlyMap: 0, overflow: 0 }));
+                  } finally { await page.close(); }
+                }
+              }
+            } finally { await browser.close(); }
+          })().catch(error => { console.error(error); process.exitCode = 1; });
+          CHECK_ARTICLE
+          node article-evidence.cjs
+          sha=$(curl -fsS https://j-connect-global.com/deployment-manifest.json | jq -r .commit_sha)
+          test "$sha" = 'dd56d92236d34d38019d0e1a8ea3a4f360d45245'
+          echo "End production manifest $sha"

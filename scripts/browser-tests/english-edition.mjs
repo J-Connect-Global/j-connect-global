@@ -1172,8 +1172,18 @@ test('Daily heating costs news is listed with the expected bilingual article and
     const events = '/germany/' + locale + '/events/';
     const article = events + 'news/germany-heating-costs-renters-2027-outlook/';
     await page.goto(events + '?section=news#news');
-    await expect(page.locator('#newsGrid a[href="' + article + '"]').first()).toBeVisible();
-    await page.goto(article);
+    const newsLink = page.locator('#newsGrid a[href="' + article + '"]');
+    await expect(newsLink).toHaveCount(1);
+    // Mobile lists reveal 12 cards at a time; follow the real pagination control.
+    const showMore = page.locator('#newsGrid + .jc-show-more');
+    const cardCount = await page.locator('#newsGrid > [data-news-card]').count();
+    for (let attempt = 0; attempt < cardCount && !(await newsLink.isVisible()); attempt++) {
+      await expect(showMore).toBeVisible();
+      await showMore.click();
+    }
+    await expect(newsLink).toBeVisible();
+    await newsLink.click();
+    await expect(page).toHaveURL(url => url.pathname === article);
     await expect(page.getByRole('heading', { level: 1, name: titles[locale] })).toBeVisible();
     await expect(page.locator('.article-body table')).toHaveCount(2);
     await expect(page.locator('.article-body table').last()).toContainText('€1,200');

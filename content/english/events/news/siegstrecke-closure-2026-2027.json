@@ -76,5 +76,9 @@
   "NRWの運行情報": "NRW service updates",
   "で路線番号を検索し、代行バスの降車場所から次のホームまでの時間を見込みましょう。長距離列車に乗り継ぐなら": " and allow time to walk from the replacement bus stop to the platform. For onward travel, check ",
   "DBのダイヤ変更": "DB timetable changes",
-  "も確認してください。": " too."
+  "も確認してください。": " too.",
+  "DB InfraGOの12月16日の案内によると、この工事の代行バスでもDeutschlandticketは引き続き利用でき、乗車券が必要な場合はDB Navigatorで購入できます。代行バスの運行状況は、DBが案内するDB Busradarで確認できます（リアルタイム情報の配信状況によります）。": "DB InfraGO’s 16 December update confirms that the Deutschlandticket remains valid on these replacement buses. If you need a ticket, you can buy it in DB Navigator. DB also points passengers to DB Busradar for the latest bus information, subject to live data availability.",
+  "ケルン中央駅の一般の代行バス案内図は、Breslauer Platz側の出口から右へ進み、バスターミナルのF乗り場へ向かう経路を示しています。ただし、RE 9Xの当日の指定乗り場は経路検索と現地の案内で確認してください。車いすやベビーカーで利用する場合は、乗車する便の設備や積載条件を運行会社へ確認しましょう。自転車は持ち込めない場合もあるため、事前に問い合わせておくと安心です。": "The general replacement-bus map for Cologne Hauptbahnhof shows a route from the Breslauer Platz exit: turn right and follow the signs to bay F at the bus station. For RE 9X, check the stop assigned to your actual departure in the journey planner and on local signs. If you use a wheelchair or travel with a pushchair, ask the operator about the facilities and carriage conditions on your service. Bicycle carriage may be unavailable, so check with the operator in advance.",
+  "DB InfraGO：代行バスの乗車券とDeutschlandticket（2026年12月16日発表）": "DB InfraGO: replacement-bus tickets and Deutschlandticket validity (16 December 2026 announcement)",
+  "DB：ケルン中央駅の一般代行バス乗り場案内図（PDF）": "DB: general replacement-bus stop map for Cologne Hauptbahnhof (PDF)"
 }

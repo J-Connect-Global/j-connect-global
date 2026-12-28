@@ -3522,7 +3522,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-11-15",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-11-15",
     "tags": [
       "妊娠",
@@ -3567,6 +3567,14 @@
       {
         "title": "連邦共同委員会（G-BA）：予防接種指針",
         "url": "https://www.g-ba.de/richtlinien/60/"
+      },
+      {
+        "title": "BIÖG：妊娠中の出血と緊急受診",
+        "url": "https://www.familienplanung.de/schwangerschaft/beschwerden-und-krankheiten/schwangerschaftsbeschwerden/blutungen-und-zwischenblutungen/"
+      },
+      {
+        "title": "連邦保健ポータル：緊急通報と救急外来",
+        "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/notruf-und-notaufnahme"
       }
     ],
     "disclaimer_type": "medical_family",
@@ -7565,7 +7573,7 @@
     "canonical_url": "/germany/ja/living/sick-leave-germany/",
     "title": "ドイツで病気になって仕事を休むとき｜連絡と診断書、電子の病欠証明、6週間の給与、傷病手当金、子どもの看病休暇（2027年は10日に）",
     "category": "仕事・お金",
-    "summary": "ドイツで病気のため仕事を休むときは、すぐに職場へ連絡し、4日目以降は医師の病欠証明が必要です。公的保険の人は証明が電子で会社に届きます。会社は最長6週間給与を払い続け、その後は健康保険から手取りの最大90%の傷病手当金が出ます。子どもの看病のための休暇は2026年は1人15日ですが、法律が変わらなければ2027年は10日に戻ります。",
+    "summary": "ドイツで病気で休む際の連絡・病欠証明、電子証明の例外、給与継続と傷病手当金（原則総支給の70%、手取りの90%以下）を解説。子どもの看病は2026年は原則15日、2027年は法改正がなければ10日に戻ります。",
     "published_at": "2026-11-06",
     "last_verified": "2026-11-06",
     "tags": [
@@ -7577,7 +7585,7 @@
       "給与",
       "健康保険"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "doctor-appointment-germany",
       "health-insurance-guide",
@@ -7613,6 +7621,14 @@
       {
         "title": "連邦休暇法第9条：休暇中の病気",
         "url": "https://www.gesetze-im-internet.de/burlg/__9.html"
+      },
+      {
+        "title": "連邦保健省：傷病手当金と子どもの看病（2026年12月29日確認）",
+        "url": "https://www.bundesgesundheitsministerium.de/krankengeld/"
+      },
+      {
+        "title": "KBV：電子病欠証明の患者向け解説（2026年12月29日確認）",
+        "url": "https://www.kbv.de/media/sp/Patienteninformation_eAU.pdf"
       }
     ],
     "image": "/assets/img/living/sick-leave-germany.webp",
@@ -7642,7 +7658,7 @@
     "canonical_url": "/germany/ja/living/employment-contract-germany/",
     "title": "ドイツの労働契約で確認したいこと｜試用期間、解約の予告期間、有給休暇、労働時間と休憩、有期契約、解雇されたときの3週間",
     "category": "仕事・お金",
-    "summary": "ドイツで働き始める前に、労働契約で確認したい項目を法律に沿って整理します。試用期間は最長6か月で予告は2週間、通常の予告期間は4週間、有給休暇は週5日勤務で最低20日、1日の労働時間は原則8時間、退職や解雇は紙に署名した書面でのみ有効です。有期契約の上限、解雇されたときに3週間以内に取るべき行動、退職時の勤務証明書までを日本人向けに説明します。",
+    "summary": "ドイツで働き始める前に、労働契約で確認したい項目を法律に沿って整理します。合意した試用期間の最初の6か月は原則2週間の予告、通常の予告期間は原則4週間（有期契約は別条件）、有給休暇は週5日勤務で最低20日、1日の労働時間は原則8時間、退職や解雇は紙に署名した書面でのみ有効です。有期契約の上限、解雇されたときに3週間以内に取るべき行動、退職時の勤務証明書までを日本人向けに説明します。",
     "published_at": "2026-11-06",
     "last_verified": "2026-11-06",
     "tags": [
@@ -7654,7 +7670,7 @@
       "労働時間",
       "ドイツ就職"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "sick-leave-germany",
       "tax-id-steuernummer-steuerklasse",
@@ -7714,6 +7730,22 @@
       {
         "title": "営業法第109条：勤務証明書",
         "url": "https://www.gesetze-im-internet.de/gewo/__109.html"
+      },
+      {
+        "title": "パートタイム・有期労働法第15条：有期契約の終了・解約",
+        "url": "https://www.gesetze-im-internet.de/tzbfg/__15.html"
+      },
+      {
+        "title": "パートタイム・有期労働法第17条：有期の定めを争う期限",
+        "url": "https://www.gesetze-im-internet.de/tzbfg/__17.html"
+      },
+      {
+        "title": "母性保護法第17条：解雇の制限",
+        "url": "https://www.gesetze-im-internet.de/muschg_2018/__17.html"
+      },
+      {
+        "title": "連邦雇用エージェンシー：求職登録の期限（2026年版）",
+        "url": "https://www.arbeitsagentur.de/datei/merkblatt-fuer-arbeitslose_ba015368.pdf#page=14"
       }
     ],
     "image": "/assets/img/living/employment-contract-germany.webp",
@@ -7946,7 +7978,7 @@
       "税金",
       "教会離脱"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "anmeldung-guide",
       "tax-id-steuernummer-steuerklasse",
@@ -7970,6 +8002,14 @@
       {
         "title": "ノルトライン＝ヴェストファーレン州司法省：教会からの離脱",
         "url": "https://www.justiz.nrw/node/1133"
+      },
+      {
+        "title": "NRW州教会税法第3条：納税義務と終了時期",
+        "url": "https://recht.nrw.de/lrgv/gesetz/29112019-gesetz-ueber-die-erhebung-von-kirchensteuern-im-land-nordrhein-westfalen/"
+      },
+      {
+        "title": "NRW州教会離脱法：届出方法と効力",
+        "url": "https://recht.nrw.de/taxonomy/term/27513/"
       }
     ],
     "image": "/assets/img/living/church-tax-germany.webp",

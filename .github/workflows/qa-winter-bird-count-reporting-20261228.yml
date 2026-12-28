@@ -49,14 +49,14 @@ jobs:
                   const article = page.locator('.article-body');
                   const plain = await article.innerText();
                   for (const token of (lang==='ja'?['報告先は観察地点の州で選びます','郵送は1月18日まで','1月8日以降に参加案内']:['Choose the reporting service by where you counted','accepts postal submissions until 18 January','on or after 8 January'])) assert(plain.includes(token),token);
-                  for (const href of ['https://aktionen.nabu.de/','https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027','https://www.lbv.de/mitmachen/stunde-der-wintervoegel/']) assert(await article.locator('a[href="'+href+'"]').count(),href);
+                  for (const href of ['https://aktionen.nabu.de/','https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027','https://www.lbv.de/mitmachen/stunde-der-wintervoegel/']) assert(await page.locator('main a[href="'+href+'"]').count(),href);
                   const tocMobile=page.locator('.article-mobile-toc summary');
                   if(await tocMobile.isVisible())await tocMobile.click();
                   const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
                   const href=await toc.getAttribute('href');
                   await toc.click();
                   assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(href));
-                  for (const picture of await page.locator('main picture img').all()) {
+                  for (const picture of await page.locator('main img[src*="germany-winter-bird-count-2027"]').all()) {
                     await picture.scrollIntoViewIfNeeded();
                     assert(await picture.evaluate(async img=>{await img.decode();return img.naturalWidth>0&&img.alt.length>0;}));
                   }

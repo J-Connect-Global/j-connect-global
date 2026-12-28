@@ -1963,7 +1963,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-15",
     "tags": [
       "ブレーメン",
@@ -1983,6 +1983,14 @@
       "germany-train-travel-guide"
     ],
     "official_sources": [
+      {
+        "title": "BSAG：2026年大晦日・2027年元日の運行（2026年12月28日確認）",
+        "url": "https://www.bsag.de/unternehmen/aktuelles/meldung/sonderfahrplaene-zum-jahreswechsel-2"
+      },
+      {
+        "title": "BSAG：短距離券の運賃・利用条件（2026年12月28日確認）",
+        "url": "https://www.bsag.de/tickets/details/einzel-kurzstrecke"
+      },
       {
         "title": "ブレーメン州経済当局｜中央駅と旧市街を結ぶ道（中心市街地計画、PDF）（2026年12月15日確認）",
         "url": "https://www.wirtschaft.bremen.de/sixcms/media.php/13/Bremer_Innenstadtkonzept_2025.pdf"

@@ -6,6 +6,7 @@ import path from 'node:path';
 import {generateKeyPairSync,sign} from 'node:crypto';
 import {validateConfig,resolveAd,routeSlot,mayMeasure} from '../assets/js/advertising-policy.mjs';
 import {readAdvertising,approvalPayload,requireAdvertisingApproval,protectedFiles} from './advertising-release.mjs';
+import {mergeReports} from '../tools/advertising/metrics.mjs';
 import {emptyStore,validateStore,publicExport,reportTotals,saveStore,readStore} from './advertising-admin-store.mjs';
 const {config:productionConfig,slugs}=await readAdvertising();
 await requireAdvertisingApproval(productionConfig);
@@ -133,6 +134,32 @@ try{
   assert.equal(pub.campaigns.length,1);assert.equal(pub.approval,null);
   assert.ok(!JSON.stringify(pub).includes('Private example')&&!JSON.stringify(pub).includes('example@example.com'));
   assert.equal(reportTotals(store.reports)[0].ctr,2.5);
+  const csv='\uFEFFcampaign,placement,language,start,end,impressions,clicks\r\n';
+  const base='test-campaign,family-list,ja,2027-01-01,2027-01-07,';
+  const valid=base+'0,0';
+  const prior=structuredClone(store.reports);
+  for(const value of [',1','1,','1,  ','-1,0','1.5,0','1e2,0','0x10,0','9007199254740992,0']) {
+    assert.throws(()=>mergeReports(store.reports,csv+valid+'\n'+base+value),/整数/);
+  }
+  assert.throws(()=>mergeReports(prior,csv),/データ/);
+  assert.throws(()=>mergeReports(prior,csv+valid+'\n'+base+'30,4'),/一致/);
+  assert.deepEqual(store.reports,prior);
+  const zero=mergeReports(prior,csv+valid+'\r\n'+valid);
+  assert.equal(zero.length,1);assert.equal(reportTotals(zero)[0].ctr,null);
+  assert.deepEqual(mergeReports(zero,csv+base+'200,5'),prior);
+  const overlap={...prior[0],start:'2027-01-07',end:'2027-01-10'};
+  assert.throws(()=>validateStore({...store,reports:[{...prior[0],campaign:' '}]},slugs,house),/キャンペーンID/);
+  assert.throws(()=>reportTotals([...prior,{...overlap,start:'2027-01-08',clicks:Number.MAX_SAFE_INTEGER}]),/範囲/);
+  const oldRows=[overlap,...prior];
+  assert.throws(()=>mergeReports(prior,csv+Object.values(overlap).join(',')),/重複/);
+  assert.throws(()=>validateStore({...store,reports:oldRows},slugs,house),/重複/);
+  validateStore({...store,reports:oldRows},slugs,house,{...store,reports:oldRows});
+  assert.throws(()=>reportTotals(oldRows),/重複/);
+  const separate=mergeReports(prior,csv+[
+    valid.replace(',ja,',',en,'),valid.replace('family-list','family-article'),
+    valid.replace('test-campaign','other'),valid.replace('01-01,2027-01-07','01-08,2027-01-10')
+  ].join('\n'));
+  assert.equal(separate.length,5);validateStore({...store,reports:separate},slugs,house);
   await saveStore(path.join(dir,'private'),store);assert.deepEqual(await readStore(path.join(dir,'private')),store);
   store.contracts[0].status='paused';assert.equal(publicExport(store,slugs,house).campaigns.length,0);
 }finally{await rm(dir,{recursive:true,force:true});}

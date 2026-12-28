@@ -5137,7 +5137,7 @@
     },
     "title": "ケルン大聖堂は完成までに632年かかった？｜300年以上止まった工事と、塔の上に残ったクレーン",
     "category": "季節・文化",
-    "summary": "ケルン中央駅を出ると目の前にそびえるケルン大聖堂。1248年に工事が始まり、完成したのは1880年でした。工事が300年以上止まっていた理由、塔の上に残された木のクレーン、19世紀の完成を支えた市民、世界遺産と「危機遺産」の話、東方三博士の聖遺物まで紹介します。",
+    "summary": "1248年の起工から1880年の完成までを古写真と年表で解説。300年以上の工事中断、南塔のクレーン、内部見学・533段の塔・車椅子アクセスを紹介します。",
     "published_at": "2026-10-29",
     "last_verified": "2026-12-15",
     "tags": [
@@ -5149,7 +5149,7 @@
       "歴史",
       "NRW"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "cologne-city-guide",
       "cologne-family-trip",
@@ -5192,12 +5192,21 @@
       {
         "title": "ケルン大聖堂｜塔のチケットと入口",
         "url": "https://tickets.koelner-dom.de/turmbesteigung"
+      },
+      {
+        "title": "ケルン大聖堂｜車椅子アクセス・バリアフリー案内（2026年12月28日確認）",
+        "url": "https://www.koelner-dom.de/besuchen/barrierefreiheit"
+      },
+      {
+        "title": "ケルン大聖堂｜南塔の階段・子ども連れ・荷物のFAQ（2026年12月28日確認）",
+        "url": "https://www.koelner-dom.de/besuchen/turmbesteigung"
       }
     ],
     "image": "/assets/img/events/cologne-cathedral-632-years.webp",
     "image_alt": "ケルン旧市街の建物の間から見える大聖堂の尖塔",
     "image_caption": "旧市街から見上げたケルン大聖堂（2025年撮影）。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ケルン大聖堂の歴史｜632年の建設と見学・南塔の登り方"
   },
   {
     "slug": "ruhr-coal-mining-history",
@@ -5344,7 +5353,7 @@
     },
     "title": "ドアに書かれた「20∗C+M+B+27」とは？｜1月6日の三賢王の日と、家々を回る子どもたち「シュテルンジンガー」",
     "category": "季節・文化",
-    "summary": "「20*C+M+B+27」は2027年の家の祝福です。玄関に残る文字と星の読み方、シュテルンジンガーの訪問を希望するときの調べ方、ケルンの市章に冠が三つ並ぶ理由を紹介します。",
+    "summary": "2027年1月6日の三賢王の日。玄関の20*C+M+B+27の意味、シュテルンジンガーの訪問、1月中旬以降に申し込める祝福シールと州別の祝日を紹介します。",
     "published_at": "2026-10-29",
     "last_verified": "2026-12-15",
     "tags": [
@@ -5357,7 +5366,7 @@
       "ケルン",
       "募金"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "cologne-cathedral-632-years",
       "saint-nicholas-day-germany",
@@ -5400,12 +5409,17 @@
       {
         "title": "ケルン市｜市章の冠と三賢王（PDF）（2026年12月15日確認）",
         "url": "https://www.stadt-koeln.de/mediaasset/content/pdf-ob/reden/230106_rede_goldenes_buch_bundestagspr%C3%A4sidentin_bas.pdf"
+      },
+      {
+        "title": "シュテルンジンガー｜デジタル祝福・2027年のシール申込（2026年12月28日確認）",
+        "url": "https://www.sternsinger.de/sternsingen/digitaler-segen/"
       }
     ],
     "image": "/assets/img/events/three-kings-day-sternsinger.webp",
     "image_alt": "冬の住宅街で金色の王冠をかぶり星を持って家々を訪ねる子どもたち",
     "image_caption": "AI生成の編集イメージ。冬の住宅街で金色の王冠をかぶり星を持って家々を訪ねる子どもたち。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツの三賢王の日｜20*C+M+B+27の意味・祝福の受け方"
   },
   {
     "slug": "berlin-wall-history",

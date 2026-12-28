@@ -7,7 +7,7 @@ summary: "ドイツで出産する家庭向けに、新生児用品をおむつ�
 status: "published"
 published: true
 published_at: "2026-11-14"
-updated_at: "2026-11-14"
+updated_at: "2026-12-29"
 last_verified: "2026-11-14"
 next_review: "2027-05-14"
 canonical_url: "/germany/ja/living/newborn-items-checklist-germany/"
@@ -19,6 +19,12 @@ related_articles: ["stroller-buying-guide-germany","pregnancy-birth-germany","bi
 official_sources:
   - title: "道路交通規則第21条第1a項：子どもの乗車時のチャイルドシート"
     url: "https://www.gesetze-im-internet.de/stvo_2013/__21.html"
+  - title: "dm：新生児おむつのサイズ表示例"
+    url: "https://www.dm.de/p/d/1638403/babylove-windeln-premium-gr-1-newborn-2-5-kg"
+  - title: "Rossmann：新生児おむつのサイズ表示例"
+    url: "https://www.rossmann.de/de/baby-und-spielzeug-pampers-premium-protection-new-baby-windeln-gr1-newborn-2-5kg/p/8006530131629"
+  - title: "BIÖG：赤ちゃんの安全な睡眠環境"
+    url: "https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/sicher-schlafen"
 image_caption: "AI生成の編集イメージ。新生児のために洗面用品やおむつ、衣類をそろえたベビー用品。"
 image: "/assets/img/living/newborn-items-checklist-germany-photo-20261202.webp"
 image_credit: "J-Connect"
@@ -93,6 +99,14 @@ image_credit: "J-Connect"
 
 数は目安で、洗濯の回数や季節で変わります。
 
+### おむつ売り場では体重表示を読む
+
+dmとRossmannの公式商品ページには、いずれもGröße 1 / Newborn（2〜5 kg）の表示例があります。同じサイズ番号でも製品により対応体重が異なることがあるため、袋の表記と実際の赤ちゃんの体格で選びます。出産前に大量購入せず、最初の少量で合うか確認します。
+
+### 寝る場所は飾りより安全を優先する
+
+BIÖGの公的な案内では、乳児期は親の寝室に赤ちゃん専用の寝床を用意し、仰向けで寝かせるよう勧めています。平らで硬めのマットレス、適切なサイズのスリーパーを選び、枕・クッション・ベッド周りの柔らかい飾りは入れません。厚着や暖めすぎも避けます。小さな住まいでは、まず安全な寝床のための場所を確保し、装飾や追加の家具は後回しにできます。
+
 :::article-info
 **買う前に確認する3つの場所**
 
@@ -122,9 +136,9 @@ image_credit: "J-Connect"
 | 在庫を聞く | Haben Sie das noch im Lager, oder kann ich es online bestellen und hier abholen? | 在庫はありますか。それとも、オンラインで注文してこの店で受け取れますか。 |
 | チャイルドシートを相談 | Passt diese Babyschale in unser Auto? Wir haben einen [Automodell]. | この乳児用チャイルドシートは、私たちの車に合いますか。車は〇〇です。 |
 
-## 在住者の実例
+## 買い物の組み立て方（架空例）
 
-この記事のチェックリストには、まだJ-Connect編集部や読者の実例を載せていません。実際に買ってよかった物、いらなかった物の体験を集めて、追記していきます。
+例えば、出産前で赤ちゃんの実際の体重や授乳方法がまだ分からない家庭なら、寝る場所と必要な移動用品を先に準備し、肌着とおむつは少量からそろえます。退院後に体格と生活動線に合うものを買い足せば、使わないサイズや用品の買いだめを避けやすくなります。これは買い物の順番を示す架空例です。
 
 ## 関連記事
 
@@ -135,4 +149,9 @@ image_credit: "J-Connect"
 ## 公式情報・参考ソース
 
 - [道路交通規則第21条第1a項：12歳未満・身長150cm未満の子のチャイルドシート](https://www.gesetze-im-internet.de/stvo_2013/__21.html)（2026年11月14日確認）
-- [dm](https://www.dm.de/)・[Rossmann](https://www.rossmann.de/)：商品の取り扱いと売り場の表記は、2026年11月14日にこの環境から各社のサイトを開けず未確認
+
+商品の表示例と睡眠環境については、下記の各公式案内を参照してください。価格・店頭在庫の確認や製品の推奨は行っていません。
+
+- [dm：新生児おむつのサイズ表示例](https://www.dm.de/p/d/1638403/babylove-windeln-premium-gr-1-newborn-2-5-kg)（2026年12月29日確認）
+- [Rossmann：新生児おむつのサイズ表示例](https://www.rossmann.de/de/baby-und-spielzeug-pampers-premium-protection-new-baby-windeln-gr1-newborn-2-5kg/p/8006530131629)（2026年12月29日確認）
+- [BIÖG：赤ちゃんの安全な睡眠環境](https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/sicher-schlafen)（2026年12月29日確認）

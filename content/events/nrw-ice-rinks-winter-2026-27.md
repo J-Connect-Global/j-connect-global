@@ -36,6 +36,8 @@ official_sources:
     url: "https://www.zollverein.de/app/uploads/2026/11/Flyer-Zollverein-Eisbahn-2026-2027.pdf"
   - title: "bass.schule.nrw｜NRW州学校省の休暇日程"
     url: "https://bass.schule.nrw/191.htm"
+  - title: "ツォルフェアアイン財団：車いすでの滑走条件・料金・アクセス"
+    url: "https://www.zollverein.de/erleben/zollverein-eisbahn/inklusive-laufzeiten-fuer-alle/"
 related_articles: ["christmas-markets-duesseldorf", "cologne-christmas-markets-2026-guide", "nrw-school-holidays-2026-2027", "nrw-christmas-market-day-trips-2026", "family-weekend-events-nrw", "nrw-christmas-opening-hours-2026"]
 city: "NRW"
 location: "デュッセルドルフのコルネリウス広場、ケルンのホイマルクト広場、エッセンのツォルフェアアイン旧コークス工場"
@@ -46,7 +48,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-12-26"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/nrw-ice-rinks-winter-2026-27/"
 official_url: ""
@@ -192,6 +194,18 @@ NRW州の学校のクリスマス休暇は2026年12月23日（水）から2027�
 休業は12月24・25・31日。アイスディスコの12月12日と1月2日は通常滑走が20時で終わり、20〜24時のディスコは大人9ユーロ、割引6ユーロです。通常の夜間券は閉場2時間前から大人6.50ユーロ、子どもなどの割引対象は4.50ユーロ。割引を利用する人は写真付きの証明書を持参してください。
 
 貸し靴はEU25〜50。オンラインで入場券を買っても靴は別で、当日窓口で料金を払い、借りるときに保証金を預けます。希望サイズの在庫は保証されません。靴や荷物を置く棚は鍵がかからないので、身軽に滑れるよう貴重品の持ち方を決めておきましょう。
+
+### 車いす利用の同行者・入場料と移動距離
+
+車いすで滑る場合は同行者が必要です。主催者によれば、入口のスロープは車いすを自分で操作して通る用途に適していません。同行者も氷上ではスケート靴が必要で、通常の靴やそりでは入れません。貸し靴は別料金です。混雑時は入場待ちもあるので、最初の1時間を希望するなら早めに到着しましょう。
+
+障害等級（GdB）50以上を証明できる場合のインクルージョン1日券は6ユーロ。ドイツの障害者手帳に同行が必要であることを示す「B」の記載があれば、同行者1人の入場料は無料です。写真付きの証明書を持参してください。別形式の証明書で割引を受けられるかは出発前に主催者へ確認を。
+
+リンクのすぐ横での降車はできません。無料駐車場Cと183番バスのコークス工場停留所からは約300m、107番トラムのZollverein停留所から約1km、RB32・35のZollverein Nord駅から約1.2kmです。公衆トイレはMischanlage（混合設備の建物）にあり無料で利用できます。必要な設備や介助については、公式案内の連絡先（0201 24681-777、eisbahn@zollverein.de）で事前確認できます。
+
+[車いす利用の条件・料金・アクセス](https://www.zollverein.de/erleben/zollverein-eisbahn/inklusive-laufzeiten-fuer-alle/)
+
+主催者の車いす案内と利用条件は2026年12月28日に確認しました。
 
 ### 広い敷地では「Kokerei」と「C74」を目印に
 

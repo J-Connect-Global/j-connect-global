@@ -7,7 +7,7 @@ summary: "2026年のドイツから日本への公式締切は手紙・はがき
 status: "published"
 published: true
 published_at: "2026-11-01"
-updated_at: "2026-11-29"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 next_review: "2027-01-09"
 canonical_url: "/germany/ja/living/christmas-post-germany-to-japan-2026/"
@@ -38,6 +38,14 @@ official_sources:
     url: "https://www.deutschepost.de/de/b/briefe-ins-ausland/brief-postkarte-international.html"
   - title: "ドイツ税関：EU域外への郵便物の手続き"
     url: "https://www.zoll.de/DE/Privatpersonen/Postsendungen-Internetbestellungen/Sendungen-in-einen-Nicht-EU-Staat/Verfahren/verfahren_node.html"
+  - title: "DHL：日本向け料金・標準所要日数・税関申告書の言語"
+    url: "https://www.dhl.de/de/privatkunden/pakete-versenden/weltweit-versenden/land/japan.html"
+  - title: "日本郵便：2026年度の年末年始の配達予定"
+    url: "https://www.post.japanpost.jp/newsrelease/pressrelease/31700310498.html"
+  - title: "DHL：国際小包の追跡・問題発生時の対応"
+    url: "https://www.dhl.de/de/privatkunden/hilfe-kundenservice/themen/international/probleme-loesungen.html"
+  - title: "日本郵便：郵便追跡サービス"
+    url: "https://www.post.japanpost.jp/receive/tracking/"
 ---
 
 # ドイツから日本へクリスマス・年末の荷物と手紙を送る2026｜締切・料金・税関書類・送れない物
@@ -61,6 +69,12 @@ Deutsche PostとDHLは、2026年のクリスマスに間に合わせるための
 DHLは、国際小包をオンラインで送料支払いした場合、電子データで手続きが早く進むため**1〜2日遅く出しても間に合う**としています。窓口料金より最大3ユーロ安くなる点も案内されています。ただし、これは「この日までに出せば届きやすい」という目安で、配達日の保証ではありません。Expressの所要日数は、差出地と届け先の郵便番号によって変わり、税関手続きでも前後します。
 
 通常の締切に間に合わなかった場合は、DHLの最新のオンライン受付条件やExpressの差出窓口・締め時刻を確認してください。年末の到着を保証するものではないので、必要に応じて送り先にも到着が遅れる可能性を伝えておくと安心です。
+
+DHLの日本向け案内では、Paketの標準的な所要日数は4〜10営業日です（2026年12月28日確認）。これは配達日の保証ではなく、年末年始の混雑や通関などにより延びることがあります。今から差し出して元日に届くとは考えず、送り先と予定を共有してください。
+
+日本郵便は2026年12月26日〜2027年1月3日も国際書留・保険付郵便物、国際小包、EMSを毎日配達する予定です。普通郵便は1月2日に配達がありません。これは日本国内での配達予定であり、ドイツからの輸送・輸入通関後の到着を保証するものではありません。
+
+[日本郵便の年末年始の配達予定](https://www.post.japanpost.jp/newsrelease/pressrelease/31700310498.html)
 
 **日本の元日に届けたい年賀状・お年賀について、Deutsche Post・DHLは別の締切を公表していません。** 年始に届けたい物も、クリスマスの締切を目安に早めに出すのが安全です。
 
@@ -134,6 +148,8 @@ DHLのオンライン送料支払い（DHL Online Frankierung）またはPost & 
 2. **中身と価格を正確に書く**：「Gift」の一語ではなく、「Chocolate」「Wool socks」のように品目ごとに書き、それぞれの価格を入れます。
 3. **住所と連絡先をそろえる**：日本の受取人の住所を正確に書き、本人の同意があればメールアドレスや電話番号も入れます。返送に備え、ドイツの差出人住所も必ず書きます。
 
+日本向けの税関申告書は英語で記入します。DHLの日本向け案内に受理される言語が英語と明記されています。
+
 DHLは、住所や税関情報が不完全・誤りの場合、**有料で返送される**ことがあると注意しています。宛先国ごとの住所の書き方は、DHLの料金ページで宛先国に日本を選ぶと表示される国別情報で確認できます。
 
 ### 個人の贈り物なら、ドイツ側の輸出申告は通常不要
@@ -191,6 +207,12 @@ DHLのクリスマス案内では、次の点を勧めています。
 - **追跡番号と中身を伝える**：Paketの場合、追跡番号を日本の家族に共有すると、日本側での配達状況も確認しやすくなります。
 - **税金がかかる可能性を伝える**：高価な物や多数の品物を送る場合、受取時に税金や手数料を求められることがあります。
 - **日本から送ってもらう場合は別のルール**：日本からドイツへの荷物は、EUの税関手続きの対象です。宅配ロッカーでは受け取れない荷物の種類もあるため、[DHL Packstationの使い方](/germany/ja/living/dhl-packstation-guide/)も確認してください。
+
+Paketの追跡表示が輸出・国際輸送・現地事業者への引き渡しの間に更新されなくなることがあります。すぐに紛失と判断せず、DHLの追跡と日本郵便の追跡サービスを同じ番号で確認してください。通常の所要日数を過ぎても届かない場合はDHLの国際小包サポートを確認しましょう。
+
+[日本郵便の追跡サービス](https://www.post.japanpost.jp/receive/tracking/)
+
+[DHLの国際小包サポート](https://www.dhl.de/de/privatkunden/hilfe-kundenservice/themen/international/probleme-loesungen.html)
 
 届いたはずの荷物が見つからない、または返送されたときは、[DHLが配達済みなのに届かないときの確認手順](/germany/ja/living/dhl-delivered-but-not-received/)が参考になります。郵便局の窓口や配送業者とのやり取りで使う表現は、[買い物・配送で使うドイツ語](/germany/ja/learn-german/shopping-phrases/)にまとめています。
 

@@ -1,0 +1,79 @@
+name: Verify winter bird count reporting
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-winter-bird-count-reporting-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/winter-bird-count-reporting-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts && npx playwright install --with-deps chromium
+      - name: Verify reporting instructions, images and navigation at three widths
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8769 --bind 127.0.0.1 >/tmp/qa-http.log 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          for n in 1 2 3 4 5; do
+            if curl -fsS http://127.0.0.1:8769/ >/dev/null; then break; fi
+            sleep 1
+          done
+          cat > article-evidence.cjs <<'CHECK_ARTICLE'
+          const { chromium } = require('@playwright/test');
+          const assert = require('node:assert/strict');
+          
+          (async () => {
+            const browser = await chromium.launch({});
+            try {
+              for (const lang of ['ja','en']) for (const width of [390,768,1440]) {
+                const page = await browser.newPage({viewport:{width,height:900}});
+                const errors = [], maps = [];
+                page.on('pageerror', e => errors.push(e.message));
+                page.on('request', r => {if (/maps\.google|maps\.googleapis|www\.google\.com\/maps/.test(r.url())) maps.push(r.url());});
+                try {
+                  const path = '/germany/'+lang+'/events/germany-winter-bird-count-2027/';
+                  assert.equal((await page.goto('http://127.0.0.1:8769'+path,{waitUntil:'domcontentloaded'})).status(),200);
+                  assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                  assert.equal(new URL(await page.locator('link[rel=canonical]').getAttribute('href')).pathname,path);
+                  const article = page.locator('.article-body');
+                  const plain = await article.innerText();
+                  for (const token of (lang==='ja'?['報告先は観察地点の州で選びます','郵送は1月18日まで','1月8日以降に参加案内']:['Choose the reporting service by where you counted','accepts postal submissions until 18 January','on or after 8 January'])) assert(plain.includes(token),token);
+                  for (const href of ['https://aktionen.nabu.de/','https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027','https://www.lbv.de/mitmachen/stunde-der-wintervoegel/']) assert(await article.locator('a[href="'+href+'"]').count(),href);
+                  const tocMobile=page.locator('.article-mobile-toc summary');
+                  if(await tocMobile.isVisible())await tocMobile.click();
+                  const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                  const href=await toc.getAttribute('href');
+                  await toc.click();
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(href));
+                  for (const picture of await page.locator('main picture img').all()) {
+                    await picture.scrollIntoViewIfNeeded();
+                    assert(await picture.evaluate(async img=>{await img.decode();return img.naturalWidth>0&&img.alt.length>0;}));
+                  }
+                  const entry=article.locator('a.article-inline-image-zoom').filter({visible:true}).first();
+                  await entry.click();
+                  const dialog=page.locator('#jc-article-image-dialog[open]');
+                  await dialog.waitFor();
+                  assert(await dialog.locator('img').evaluate(async img=>{await img.decode();return img.naturalWidth>0;}));
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({state:'hidden'});
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth));
+                  assert.deepEqual(errors,[]);
+                  assert.deepEqual(maps,[]);
+                  console.log(JSON.stringify({lang,width,toc:true,photoZoom:true,officialLinks:3,earlyGoogleRequests:0,overflow:0}));
+                } finally {await page.close();}
+              }
+            } finally {await browser.close();}
+          })().catch(err=>{console.error(err);process.exitCode=1;});
+          CHECK_ARTICLE
+          node article-evidence.cjs

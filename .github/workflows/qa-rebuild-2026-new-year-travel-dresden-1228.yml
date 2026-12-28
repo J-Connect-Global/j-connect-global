@@ -1,0 +1,88 @@
+name: Rebuild New Year travel, Silvester and Dresden guidance
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-rebuild-2026-new-year-travel-dresden-1228.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/rebuild-2026-new-year-travel-dresden-1228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Record regenerated public files and validate three New Year guidance articles
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = {"sitemap.xml", "assets/data/search-index-en.json", "assets/data/search-index.json"}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
+          expected = json.loads("{\"germany/ja/living/germany-new-year-family-trips/index.html\":{\"texts\":[\"7〜20時（公式カレンダーの12月28日確認時点）\",\"10時〜翌2日1時\",\"交通連合の乗車券では乗れません\"],\"sources\":[\"https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/\",\"https://www.phantasialand.de/de/themenpark/informationen-und-anreise/anfahrt-und-shuttlebus/\"]},\"germany/en/living/germany-new-year-family-trips/index.html\":{\"texts\":[\"7 am–8 pm (calendar checked 28 December)\",\"10 am–1 am the following morning (2 January)\",\"local transport association tickets are not accepted\"],\"sources\":[\"https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/\",\"https://www.phantasialand.de/de/themenpark/informationen-und-anreise/anfahrt-und-shuttlebus/\"]},\"germany/ja/events/columns/germany-silvester-fireworks-rules/index.html\":{\"texts\":[\"立ち見21ユーロ\",\"キャンセル待ちあり\",\"バス132・133番は翌1時45分まで15分間隔\",\"ホーエンツォレルン橋は31日18時から\"],\"sources\":[\"https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester\",\"https://www.kvb.koeln/unternehmen/presse/pressemitteilungen.html?view=1903\"]},\"germany/en/events/columns/germany-silvester-fireworks-rules/index.html\":{\"texts\":[\"standing tickets €21\",\"waiting list\",\"Buses 132 and 133 run every 15 minutes until 01:45\",\"18:00\"],\"sources\":[\"https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester\",\"https://www.kvb.koeln/unternehmen/presse/pressemitteilungen.html?view=1903\"]},\"germany/ja/events/dresden-striezelmarkt-2026-guide/index.html\":{\"texts\":[\"12月31日22時30分〜翌2時30分\",\"翌0時15分ごろ\",\"2時45分です\",\"時刻表検索には迂回がまだ反映されていない場合\"],\"sources\":[\"https://www.vvo-online.de/de/fahrplan/fahrplanaenderungen?id=25263\"]},\"germany/en/events/dresden-striezelmarkt-2026-guide/index.html\":{\"texts\":[\"Lines 3, 4, 7 and 9\",\"23:45–00:15\",\"02:45\",\"journey planner may not yet reflect the diversions\"],\"sources\":[\"https://www.vvo-online.de/de/fahrplan/fahrplanaenderungen?id=25263\"]}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == field(old, r'<title>(.*?)</title>'), path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == field(old, r'<meta name="description" content="([^"]*)"'), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<img\b[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              assert all(x in unescape(page) for x in want['texts']), (path,want['texts'])
+              assert all(x in page for x in want['sources']), (path,want['sources'])
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

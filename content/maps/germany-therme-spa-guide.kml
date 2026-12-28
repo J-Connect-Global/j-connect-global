@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>ドイツのテルメ6選 / Six German thermal spas — J-Connect</name>
+    <description><![CDATA[<p>日英記事の通し番号を保持。別々に選ぶ6施設で、巡回ルート・入口・駐車場の案内ではありません。 / Six separate destinations with matching article numbers, not a single itinerary, verified entrances or parking locations.</p><p>Coordinates reused from the published article's heading map links (main b5b235992903668f8b3657ba1858d3da34c53641). Existing overview map credits © OpenStreetMap contributors. No coordinate re-survey; keep the existing overview map.</p>]]></description>
+    <Placemark>
+      <name>1. ケルン / Cologne — Claudius Therme</name>
+      <description><![CDATA[<p>1. ケルン｜Claudius Thermeで温浴券とサウナ券を使い分ける</p><p>1. Cologne | Mixing ticket types at Claudius Therme</p><p><a href="https://j-connect-global.com/germany/ja/living/germany-therme-spa-guide/#1-%E3%82%B1%E3%83%AB%E3%83%B3-claudius-therme%E3%81%A7%E6%B8%A9%E6%B5%B4%E5%88%B8%E3%81%A8%E3%82%B5%E3%82%A6%E3%83%8A%E5%88%B8%E3%82%92%E4%BD%BF%E3%81%84%E5%88%86%E3%81%91%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/germany-therme-spa-guide/#1-%E3%82%B1%E3%83%AB%E3%83%B3-claudius-therme%E3%81%A7%E6%B8%A9%E6%B5%B4%E5%88%B8%E3%81%A8%E3%82%B5%E3%82%A6%E3%83%8A%E5%88%B8%E3%82%92%E4%BD%BF%E3%81%84%E5%88%86%E3%81%91%E3%82%8B">English guide</a></p><p>既存記事の位置情報。入口・駐車場の位置は未確認。 / Existing article location, not a verified entrance or parking location.</p>]]></description>
+      <Point><coordinates>6.980456,50.950693,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>2. アーヘン / Aachen — Carolus Thermen</name>
+      <description><![CDATA[<p>2. アーヘン｜Carolus Thermenで旧市街歩きの後にひと休み</p><p>2. Aachen | A long soak at Carolus Thermen after the old town</p><p><a href="https://j-connect-global.com/germany/ja/living/germany-therme-spa-guide/#2-%E3%82%A2%E3%83%BC%E3%83%98%E3%83%B3-carolus-thermen%E3%81%A7%E6%97%A7%E5%B8%82%E8%A1%97%E6%AD%A9%E3%81%8D%E3%81%AE%E5%BE%8C%E3%81%AB%E3%81%B2%E3%81%A8%E4%BC%91%E3%81%BF">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/germany-therme-spa-guide/#2-%E3%82%A2%E3%83%BC%E3%83%98%E3%83%B3-carolus-thermen%E3%81%A7%E6%97%A7%E5%B8%82%E8%A1%97%E6%AD%A9%E3%81%8D%E3%81%AE%E5%BE%8C%E3%81%AB%E3%81%B2%E3%81%A8%E4%BC%91%E3%81%BF">English guide</a></p><p>既存記事の位置情報。入口・駐車場の位置は未確認。 / Existing article location, not a verified entrance or parking location.</p>]]></description>
+      <Point><coordinates>6.0975208,50.782937,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>3. デュッセルドルフ / Düsseldorf — vabali spa</name>
+      <description><![CDATA[<p>3. デュッセルドルフ｜vabali spaでエルプ湖を眺める半日</p><p>3. Düsseldorf | Half a day by Elbsee at vabali spa</p><p><a href="https://j-connect-global.com/germany/ja/living/germany-therme-spa-guide/#3-%E3%83%87%E3%83%A5%E3%83%83%E3%82%BB%E3%83%AB%E3%83%89%E3%83%AB%E3%83%95-vabali-spa%E3%81%A7%E3%82%A8%E3%83%AB%E3%83%97%E6%B9%96%E3%82%92%E7%9C%BA%E3%82%81%E3%82%8B%E5%8D%8A%E6%97%A5">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/germany-therme-spa-guide/#3-%E3%83%87%E3%83%A5%E3%83%83%E3%82%BB%E3%83%AB%E3%83%89%E3%83%AB%E3%83%95-vabali-spa%E3%81%A7%E3%82%A8%E3%83%AB%E3%83%97%E6%B9%96%E3%82%92%E7%9C%BA%E3%82%81%E3%82%8B%E5%8D%8A%E6%97%A5">English guide</a></p><p>既存記事の位置情報。入口・駐車場の位置は未確認。 / Existing article location, not a verified entrance or parking location.</p>]]></description>
+      <Point><coordinates>6.9103533,51.183203,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>4. オイスキルヒェン / Euskirchen — Therme Euskirchen</name>
+      <description><![CDATA[<p>4. オイスキルヒェン｜Therme Euskirchenの家族日を選ぶ</p><p>4. Euskirchen | Picking a family day at Therme Euskirchen</p><p><a href="https://j-connect-global.com/germany/ja/living/germany-therme-spa-guide/#4-%E3%82%AA%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%AB%E3%83%92%E3%82%A7%E3%83%B3-therme-euskirchen%E3%81%AE%E5%AE%B6%E6%97%8F%E6%97%A5%E3%82%92%E9%81%B8%E3%81%B6">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/germany-therme-spa-guide/#4-%E3%82%AA%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%AB%E3%83%92%E3%82%A7%E3%83%B3-therme-euskirchen%E3%81%AE%E5%AE%B6%E6%97%8F%E6%97%A5%E3%82%92%E9%81%B8%E3%81%B6">English guide</a></p><p>既存記事の位置情報。入口・駐車場の位置は未確認。 / Existing article location, not a verified entrance or parking location.</p>]]></description>
+      <Point><coordinates>6.802214,50.666345,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>5. バート・ヴィルトバート / Bad Wildbad — Palais Thermal</name>
+      <description><![CDATA[<p>5. バート・ヴィルトバート｜Palais Thermalで過ごす火曜日</p><p>5. Bad Wildbad | A Tuesday at Palais Thermal</p><p><a href="https://j-connect-global.com/germany/ja/living/germany-therme-spa-guide/#5-%E3%83%90%E3%83%BC%E3%83%88-%E3%83%B4%E3%82%A3%E3%83%AB%E3%83%88%E3%83%90%E3%83%BC%E3%83%88-palais-thermal%E3%81%A7%E9%81%8E%E3%81%94%E3%81%99%E7%81%AB%E6%9B%9C%E6%97%A5">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/germany-therme-spa-guide/#5-%E3%83%90%E3%83%BC%E3%83%88-%E3%83%B4%E3%82%A3%E3%83%AB%E3%83%88%E3%83%90%E3%83%BC%E3%83%88-palais-thermal%E3%81%A7%E9%81%8E%E3%81%94%E3%81%99%E7%81%AB%E6%9B%9C%E6%97%A5">English guide</a></p><p>既存記事の位置情報。入口・駐車場の位置は未確認。 / Existing article location, not a verified entrance or parking location.</p>]]></description>
+      <Point><coordinates>8.550747,48.749689,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>6. エルディング / Erding — Therme Erding</name>
+      <description><![CDATA[<p>6. エルディング｜Therme Erdingの三つの区画を読み分ける</p><p>6. Erding | Three ways to spend the day at Therme Erding</p><p><a href="https://j-connect-global.com/germany/ja/living/germany-therme-spa-guide/#6-%E3%82%A8%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0-therme-erding%E3%81%AE%E4%B8%89%E3%81%A4%E3%81%AE%E5%8C%BA%E7%94%BB%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/germany-therme-spa-guide/#6-%E3%82%A8%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0-therme-erding%E3%81%AE%E4%B8%89%E3%81%A4%E3%81%AE%E5%8C%BA%E7%94%BB%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B">English guide</a></p><p>既存記事の位置情報。入口・駐車場の位置は未確認。 / Existing article location, not a verified entrance or parking location.</p>]]></description>
+      <Point><coordinates>11.8867194,48.2902944,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

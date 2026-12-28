@@ -9,7 +9,7 @@ summary: "ドイツから直行便で約4時間。トビリシの旧市街、ス
 status: "published"
 published: true
 published_at: "2026-12-01"
-updated_at: "2026-12-23"
+updated_at: "2026-12-28"
 last_verified: "2026-12-01"
 next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/georgia-travel-guide/"
@@ -77,14 +77,16 @@ official_sources:
 
 ![ジョージアの西部・東部の旅行拠点の位置関係](/assets/images/living/georgia-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
+地点名は外部地図を開き、右欄のリンクは本文の関連する案内へ移動します。
+
 | 地図の番号・地点 | 旅程での使い方 |
 | --- | --- |
-| [① トビリシ](https://www.google.com/maps/search/?api=1&query=Tbilisi+Georgia) | 東部の宿泊拠点 |
-| [② ムツヘタ](https://www.google.com/maps/search/?api=1&query=Historical+Monuments+of+Mtskheta) | 首都近郊の歴史文化 |
-| [③ クタイシ](https://www.google.com/maps/search/?api=1&query=Kutaisi+Georgia) | 西部の宿泊候補 |
-| [④ ズグディディ](https://www.google.com/maps/search/?api=1&query=Zugdidi+Georgia) | 西部から山岳地方への位置関係をつかむ目印 |
-| [⑤ メスティア](https://www.google.com/maps/search/?api=1&query=Mestia+Georgia) | 石塔と山岳景観を見る拠点 |
-| [⑥ バトゥミ](https://www.google.com/maps/search/?api=1&query=Batumi+Georgia) | 黒海沿いの滞在拠点 |
+| [① トビリシ](https://www.google.com/maps/search/?api=1&query=Tbilisi+Georgia) | [東部の宿泊拠点](#トビリシ-tbilisi-歴史と現代のデザインが交わる首都) |
+| [② ムツヘタ](https://www.google.com/maps/search/?api=1&query=Historical+Monuments+of+Mtskheta) | [首都近郊の歴史文化](#古都ムツヘタ-mtskheta-の日帰り旅行) |
+| [③ クタイシ](https://www.google.com/maps/search/?api=1&query=Kutaisi+Georgia) | [西部の宿泊候補](#クタイシ-kutaisi-西部の歴史都市と自然) |
+| [④ ズグディディ](https://www.google.com/maps/search/?api=1&query=Zugdidi+Georgia) | [西部から山岳地方への位置関係をつかむ目印](#現地の交通と予算を組み立てる) |
+| [⑤ メスティア](https://www.google.com/maps/search/?api=1&query=Mestia+Georgia) | [石塔と山岳景観を見る拠点](#メスティア-mestia-を拠点にする) |
+| [⑥ バトゥミ](https://www.google.com/maps/search/?api=1&query=Batumi+Georgia) | [黒海沿いの滞在拠点](#バトゥミ-batumi-黒海に面する港町) |
 
 地図で拠点を選んでから宿を探します。トビリシ中心なら近郊の日帰りを一つ、西部を巡るならクタイシか黒海沿岸を別の宿泊拠点にするのが基本形です。山岳地方を含める場合は、帰路に必要な移動日を先に確保してください。
 

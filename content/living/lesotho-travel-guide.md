@@ -9,7 +9,7 @@ summary: "南アフリカに囲まれた山の国レソトを写真で紹介。�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-24"
+updated_at: "2026-12-28"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/lesotho-travel-guide/"
@@ -50,6 +50,14 @@ official_sources:
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
 ![主な拠点の位置関係](/assets/images/living/lesotho-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
+
+地図の番号を選ぶと、本文の関連する案内へ移動できます。番号は位置を比較する目印で、訪問順ではありません。
+
+- [① マセル](#マセル発の半日-文化村と山上遺跡の選び方)
+- [② タバ・ボシウ](#タバ-ボシウ-国の成り立ちを知る)
+- [③ カッツェ・ダム](#セアラバセベ国立公園とカッツェ-ダム)
+- [④ セモンコン](#セモンコンとマレツニャネ滝)
+- [⑤ セアラバセベ](#セアラバセベ国立公園とカッツェ-ダム)
 
 ## 日帰りより、目的を絞って数泊
 

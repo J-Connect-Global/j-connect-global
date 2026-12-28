@@ -9,7 +9,7 @@ summary: "ジンバブエ側のビクトリアの滝、歴史遺産とサファ�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-24"
+updated_at: "2026-12-28"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/zimbabwe-travel-guide/"
@@ -48,6 +48,13 @@ official_sources:
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
 ![主な拠点の位置関係](/assets/images/living/zimbabwe-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
+
+地図の番号を選ぶと、本文の関連する案内へ移動できます。番号は位置を比較する目印で、訪問順ではありません。
+
+- [① ビクトリアの滝](#ビクトリア滝-ザンビア側との違いを考える)
+- [② マナ・プールズ](#マナ-プールズ-ザンベジ川の氾濫原)
+- [③ ハラレ](#ドイツからのアクセス)
+- [④ グレート・ジンバブエ](#グレート-ジンバブエ-石造都市が伝える歴史)
 
 ## 目的別の組み方
 

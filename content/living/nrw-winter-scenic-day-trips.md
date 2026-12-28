@@ -7,7 +7,7 @@ summary: "NRWで冬景色を楽しむ4コース。デュイスブルクの工場
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 next_review: "2027-01-08"
 canonical_url: "/germany/ja/living/nrw-winter-scenic-day-trips/"
@@ -28,6 +28,8 @@ official_sources:
     url: "https://www.winterberg.de/poi-detail/der-kahle-asten-5455"
   - title: "デュイスブルク北景観公園｜年末年始の休館・特別点灯"
     url: "https://www.landschaftspark.de/news/offnungszeiten-im-dezember-2026/"
+  - title: "デュイスブルク北景観公園｜路面・身障者用駐車場・車いす対応設備（2026年12月28日確認）"
+    url: "https://www.landschaftspark.de/besucherinformationen/barrierfreiheit/"
   - title: "アイフェル国立公園｜ケルメターのレンジャー散策"
     url: "https://www.nationalpark-eifel.de/de/nationalpark-erleben/gefuehrte-wanderungen/ranger-touren/detail/Rangertour-Wilder-Kermeter-7G/"
   - title: "ヴィンターベルク観光局｜カーラー・アステンのライブカメラ"
@@ -83,19 +85,21 @@ official_sources:
 
 公園は24時間開放され、入園も展望台も無料です。照明は暗さを感知して点くので、決まった時刻に一斉に始まるショーではありません。年末に暖かい場所で夕食をとるなら、園内レストランも12月21日から1月13日まで休みのため、別の店を探しておきましょう。
 
-1月6日までは園の特別点灯が毎晩あります。1月7日以降に高炉まで照らされる景色を見たいなら、通常の全面点灯日である金〜日曜、祝日またはその前日を選びます。園内レストランは1月13日まで休業なので、暗くなる前に暖かい休憩場所も決めておきましょう。
+1月7日以降に高炉の照明を見たいなら、通常の全面点灯日である金〜日曜、祝日またはその前日を選びます。
 
 [年末年始の営業と点灯](https://www.landschaftspark.de/news/offnungszeiten-im-dezember-2026/) · [通常の点灯日](https://www.landschaftspark.de/freizeitangebote/lichtinstallation/) · [煙突の色と再点灯](https://www.landschaftspark.de/aktuelles/kaminringe-erhellen-den-lichtermarkt/) · [通常の開館時間](https://www.landschaftspark.de/besucherinformationen/offnungszeiten/)
 
-### ベビーカーなら地上で折り返す
+### 車いすやベビーカーで、高炉を地上から見る
 
 正面入口から旧配電所のビジターセンター（Hauptschalthaus）を目印に歩き、明るいうちに帰り道を確かめます。第5高炉の展望台までは鉄階段が252段。上り下りに自信があれば、先に展望台から見た第2高炉を、地上に戻ってから探す楽しみ方もあります。
 
 デュッセルドルフ中央駅からデュイスブルク中央駅へ。路面電車903番で「Landschaftspark-Nord」下車後、入口まで約700mです。歩く距離を減らしたいときは、入口前のバス停「Landschaftspark Haupteingang」に停まる936番の接続も候補です。車なら正面入口向かいの無料駐車場へ。住所は Emscherstraße 71, 47137 Duisburg (Meiderich)。同じ通り名のあるFahrn地区と間違えないようにしましょう。
 
+車いすやベビーカーで路面の段差が気になる場合は、正面入口から主要エリアへ進み、第2高炉を地上から見上げて同じ道で戻ると、階段を上らずに照明を楽しめます。公園は主要エリアの外では路面が変わり、介助が必要と案内しています。身障者用駐車区画はEmscherstraßeの主駐車場とLösorter Straßeの駐車場で計10台分。入口までの目安はそれぞれ約10mと約50mです。
+
 ビジターセンターとレストランが休みの日は、園内のトイレの場所も先に確認しておきましょう。公園は、ヒュッテンマガツィーン脇のビオトープにある屋外トイレの冬季利用時間を9〜19時と案内しています。同館の車いす対応トイレは施錠されており、鍵の受取先は正面入口の守衛所です。
 
-[公園のトイレ・車いす対応設備](https://www.landschaftspark.de/besucherinformationen/toiletten/)
+[公園のトイレ・車いす対応設備](https://www.landschaftspark.de/besucherinformationen/toiletten/) · [路面と車いす対応駐車区画](https://www.landschaftspark.de/besucherinformationen/barrierfreiheit/)
 
 [展望台の階段と閉鎖条件](https://www.landschaftspark.de/freizeitangebote/aussichtsplattform/) · [園内の散策路](https://www.landschaftspark.de/freizeitangebote/wanderwege/) · [電車・バスと駐車場](https://www.landschaftspark.de/besucherinformationen/anfahrt/)
 

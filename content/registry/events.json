@@ -1801,7 +1801,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "tags": [
       "公開文化財の日",
@@ -1829,6 +1829,22 @@
       {
         "title": "Deutsche Stiftung Denkmalschutz：2026年開催案内",
         "url": "https://www.denkmalschutz.de/denkmale-erleben/tag-des-offenen-denkmals/tag-des-offenen-denkmals-2026.html"
+      },
+      {
+        "title": "公開文化財の日：2027年テーマ（2026年12月28日確認）",
+        "url": "https://www.tag-des-offenen-denkmals.de/motto"
+      },
+      {
+        "title": "ケルン市立博物館：2027年9月11・12日の開催案内（2026年12月28日確認）",
+        "url": "https://www.koelnisches-stadtmuseum.de/entdecken/tag-des-offenen-denkmals/"
+      },
+      {
+        "title": "アーヘン市：2027年9月12日の開催案内（2026年12月28日確認）",
+        "url": "https://www.aachen.de/in-aachen-leben/planen-bauen/denkmalpflege-und-archaeologie/news/tag-des-offenen-denkmals/"
+      },
+      {
+        "title": "ツォルフェアアイン財団：旧ボイラー棟の新しい用途（2026年12月28日確認）",
+        "url": "https://www.zollverein.de/erleben/faszination-unesco-welterbe-zollverein/stachelhaus-kesselhaus/"
       }
     ],
     "disclaimer_type": "event",
@@ -1860,7 +1876,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "tags": [
       "Düsseldorf",
@@ -1892,6 +1908,18 @@
       {
         "title": "Visit Düsseldorf：イベントカレンダー（2026年の開催ページは会期終了後に削除されました）",
         "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen"
+      },
+      {
+        "title": "デュッセルドルフ・オクトーバーフェスト主催者：2027年開催日と会場（2026年12月28日確認）",
+        "url": "https://www.das-duesseldorfer-oktoberfest.de/?lang=de"
+      },
+      {
+        "title": "主催者公式チケットショップ：2027年日別プログラム（2026年12月28日確認）",
+        "url": "https://tickets.das-duesseldorfer-oktoberfest.de/p/programm-2027"
+      },
+      {
+        "title": "主催者公式：2027年券種・年齢・座席条件（2026年12月28日確認）",
+        "url": "https://www.das-duesseldorfer-oktoberfest.de/oktoberfest-tickets-duesseldorf/"
       }
     ],
     "disclaimer_type": "event",
@@ -7410,6 +7438,14 @@
       {
         "title": "公式調査：最古の記録は1678年（2026年12月6日確認）",
         "url": "https://www.christkindlesmarkt.de/der-markt/geschichte-des-marktes/neue-erkenntnisse-zur-geschichte-des-nurnberger-christkindlesmarkts-1.14862745"
+      },
+      {
+        "title": "ニュルンベルク市公報：2027年メイン市の営業条件（2026年12月28日確認）",
+        "url": "https://www.nuernberg.de/imperia/md/zentral/dokumente/amtsblatt/2026_26_amtsblatt.pdf#page=12"
+      },
+      {
+        "title": "ニュルンベルク市広報：2027年開幕の口上・開催概要（2026年12月28日確認）",
+        "url": "https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/ckm_2027_ausblick.pdf"
       }
     ],
     "related_articles": [
@@ -7436,7 +7472,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/",
     "official_url": "https://www.christkindlesmarkt.de/",
@@ -11355,6 +11391,22 @@
       {
         "title": "連邦住民登録法第19条：入居証明（2026年12月16日確認）",
         "url": "https://www.gesetze-im-internet.de/bmg/__19.html"
+      },
+      {
+        "title": "デュッセルドルフ市：主住居の位置づけ変更（2026年12月28日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/204/show"
+      },
+      {
+        "title": "デュッセルドルフ市：住居登録の窓口・必要書類（2026年12月28日確認）",
+        "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show"
+      },
+      {
+        "title": "連邦住民登録法第21条：複数住居と主住居の変更（2026年12月28日確認）",
+        "url": "https://www.gesetze-im-internet.de/bmg/__21.html"
+      },
+      {
+        "title": "連邦住民登録法第22条：主住居の決定（2026年12月28日確認）",
+        "url": "https://www.gesetze-im-internet.de/bmg/__22.html"
       }
     ],
     "related_articles": [
@@ -11378,7 +11430,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-12-16",
-    "updated_at": "2026-12-16",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-16",
     "canonical_url": "/germany/ja/events/news/duesseldorf-secondary-residence-online-2026/",
     "official_url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/wohnsitz-digital-anmelden-ab-sofort-auch-zweitwohnungen-online-an-und-ummelden",

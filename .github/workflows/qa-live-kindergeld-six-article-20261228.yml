@@ -1,0 +1,125 @@
+name: Verify all six edited articles on the current Pages deployment
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-kindergeld-six-article-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-kindergeld-six-article-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium --only-shell
+          fi
+      - name: Check Japanese and English at 390, 768 and 1440 pixels
+        run: |
+          deployed=''
+          for attempt in $(seq 1 36); do
+            deployed=$(curl --fail --silent --show-error --max-time 8 https://j-connect-global.com/deployment-manifest.json | jq -r '.commit_sha') || true
+            if [ "$deployed" = 'b5ba68ee715d0542615e83c7b5c92111eb372e3d' ]; then break; fi
+            sleep 5
+          done
+          test "$deployed" = 'b5ba68ee715d0542615e83c7b5c92111eb372e3d'
+          printf 'start manifest %s\n' "$deployed"
+          cat > article-evidence.cjs <<'CHECK_ARTICLES'
+          const { chromium } = require('@playwright/test');
+          const assert = require('node:assert/strict');
+          
+          const origin = process.argv[2];
+          const mode = process.argv[3];
+          const items = mode === 'published' ? [
+            ['living','anmeldung-guide'],
+            ['living','kindergeld-application-germany'],
+            ['living','kindergeld-auszahlungstermine-2027'],
+            ['living','residence-permit-renewal-germany'],
+            ['events/columns','christmas-tree-origin-germany'],
+            ['events/columns','online-shopping-returns-germany'],
+          ] : mode === 'markets' ? [
+            ['events','christmas-markets-duesseldorf'],
+            ['events','nuremberg-christkindlesmarkt-2026-guide'],
+            ['events','stuttgart-christmas-market-2026-guide'],
+          ] : [['events','beethovenfest-bonn-2026-guide']];
+          
+          (async () => {
+          const browser = await chromium.launch({...(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {}), args:['--no-sandbox']});
+          try {
+            for (const [section, slug] of items) for (const lang of ['ja','en']) for (const width of [390,768,1440]) {
+              const page = await browser.newPage({viewport:{width,height:880}});
+              const errors = [], maps = [];
+              page.on('pageerror', e => errors.push(e.message));
+              page.on('request', r => { if (/maps\.google|maps\.googleapis|www\.google\.com\/maps/.test(r.url())) maps.push(r.url()); });
+              try {
+                const expectedPath = '/germany/'+lang+'/'+section+'/'+slug+'/';
+                const response = await page.goto(origin+expectedPath,{waitUntil:'domcontentloaded',timeout:45000});
+                assert.equal(response.status(),200);
+                assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                assert.equal(new URL(await page.locator('link[rel="canonical"]').getAttribute('href'),origin).pathname,expectedPath);
+                assert.equal(await page.locator('main h1').count(),1);
+                const content = page.locator('.article-body');
+                await content.waitFor({state:'visible'});
+                const shown = await content.textContent();
+                const tocSummary = page.locator('.article-mobile-toc summary');
+                if(await tocSummary.isVisible()) await tocSummary.click();
+                const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                if(await toc.count()) await toc.click({timeout:8000});
+                if(await toc.count()) assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
+                if (mode === 'bonn') {
+                  for (const value of (lang==='ja'?['2027年に行くなら','20%割引','4月29日','淡いピンク色']:['Which ticket should you buy for 2027','20% off','29 April','pale pink'])) {
+                    if (value.includes('ピンク')||value.includes('pink')) assert((await content.locator('img[src*="beethoven-house-bonn-2025"]').getAttribute('alt')).includes(value));
+                    else assert(shown.includes(value),value);
+                  }
+                  assert(await content.locator('a[href="https://creativecommons.org/licenses/by/4.0/"]').count());
+                }
+                if (mode === 'published' && slug.startsWith('kindergeld-')) {
+                  assert(shown.includes('259'));assert(shown.includes('267'));assert(shown.includes('272'));
+                }
+                if (mode === 'markets') {
+                  const words = {'christmas-markets-duesseldorf':'Haus Meer','nuremberg-christkindlesmarkt-2026-guide':'WinterDorf','stuttgart-christmas-market-2026-guide':'Charlottenplatz'};
+                  assert(shown.includes(words[slug]));
+                }
+                const inline = content.locator(mode==='bonn'?'a.article-inline-image-zoom[href*="beethoven-house-bonn-2025"]':'a.article-inline-image-zoom').filter({visible:true}).first();
+                const hasZoom = await inline.count() > 0;
+                const photo = hasZoom ? inline.locator('img').first() : page.locator('main .article-hero-media img, main img.article-hero-image, .article-body img').filter({visible:true}).first();
+                await photo.scrollIntoViewIfNeeded({timeout:12000});
+                const photoWidth = await photo.evaluate(async img => { await img.decode(); return img.naturalWidth; });
+                assert(photoWidth>0);
+                if (hasZoom) {
+                  await inline.click();
+                  const dialog = page.locator('#jc-article-image-dialog[open]');
+                  await dialog.waitFor();
+                  await dialog.locator('img').evaluate(async img => { await img.decode(); });
+                  if (mode==='markets') {
+                    const more = dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+                    if(await more.isVisible()) { const src = await dialog.locator('img').getAttribute('src'); await more.click(); assert.notEqual(await dialog.locator('img').getAttribute('src'),src); }
+                  }
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({state:'hidden',timeout:8000});
+                }
+                assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'horizontal overflow');
+                assert.deepEqual(errors,[]);
+                assert.deepEqual(maps,[]);
+                process.stdout.write(JSON.stringify({slug,lang,width,photoWidth,hasZoom})+'\n');
+              } finally { await page.close(); }
+            }
+          } finally { await browser.close(); }
+          })().catch(err=>{process.stderr.write(String(err.stack||err)+'\n');process.exitCode=1;});
+          CHECK_ARTICLES
+          node article-evidence.cjs 'https://j-connect-global.com' 'published'
+          deployed=$(curl -fsS https://j-connect-global.com/deployment-manifest.json | jq -r .commit_sha)
+          printf 'end manifest %s\n' "$deployed"
+          test "$deployed" = 'b5ba68ee715d0542615e83c7b5c92111eb372e3d'

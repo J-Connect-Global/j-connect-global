@@ -1,0 +1,200 @@
+name: Verify retirement account certification on production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-altersvorsorgedepot-certification-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-altersvorsorgedepot-certification-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify 1 affected articles in both languages and three widths
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { chromium } from '@playwright/test';
+          const origin = 'https://j-connect-global.com';
+          const merge = '4e26668f03fdc61e7f1f5ead7508339921c99a59';
+          async function manifest() {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(), {cache:'no-store',signal:AbortSignal.timeout(15000)});
+            assert(response.ok);
+            return (await response.json()).commit_sha;
+          }
+          let deployed;
+          for(let n=0;n<180;n++){
+            try{if(await manifest()===merge){deployed=merge;break;}}catch{}
+            await new Promise(resolve=>setTimeout(resolve,4000));
+          }
+          assert.equal(deployed,merge,'Expected merge SHA is not deployed');
+          // Only sitemap-eligible pages receive reciprocal indexed hreflang
+          // from english-edition-release.mjs. Expired but readable event
+          // pages must retain noindex and the exact source alternate set.
+          const extractLocs=xml=>new Set([...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(m=>m[1]));
+          const sourceSitemap=extractLocs(await readFile('sitemap.xml','utf8'));
+          const sitemapResponse=await fetch(origin+'/sitemap.xml?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+          assert(sitemapResponse.ok);
+          const liveSitemap=extractLocs(await sitemapResponse.text());
+          const cases = [{"id":"N028","slug":"events/news/altersvorsorgedepot-2027","bodyImages":2,"sourceSuffixes":[],"ja":["2028年末","4年間","6か月","不適切な資金使用"],"en":["end of 2028","four years","six months","harmful use of funds"]}];
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
+          let conditions=0,images=0,zoom=0;
+          try {
+            for(const article of cases) for(const lang of ['ja','en']) for(const width of [390,768,1440]){
+              const page=await browser.newPage({viewport:{width,height:900}});
+              const errors=[];const maps=[];
+              page.on('pageerror',error=>errors.push(error.message));
+              page.on('request',req=>{const url=new URL(req.url());if(['maps.googleapis.com','maps.google.com'].includes(url.hostname)||url.hostname==='www.google.com'&&url.pathname.startsWith('/maps'))maps.push(url.href);});
+              try {
+                const url='/germany/'+lang+'/'+article.slug+'/';
+                const local=await readFile('.'+url+'index.html','utf8');
+                const response=await page.goto(origin+url,{waitUntil:'domcontentloaded'});
+                assert.equal(response.status(),200);
+                assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                const body=page.locator('.article-body');
+                assert.equal(await body.count(),1);
+                const actual=await body.innerText();
+                for(const phrase of article[lang]) assert(actual.includes(phrase),article.id+' '+lang+' '+phrase);
+                for(const suffix of article.sourceSuffixes) assert(await page.locator('a[href$="'+suffix+'"]').count(),suffix);
+                // The runtime reader intentionally moves authored source chapters to a deduplicated
+                // source panel (assets/js/reader-sources.js). Verify the raw article and the
+                // rendered article separately, including every accessible source label and target.
+                const deployedHtml=await response.text();
+                await page.locator('.official-source-section.reader-sources').waitFor({state:'attached',timeout:15000});
+                const comparison=await page.evaluate(({raw,deployedHtml})=>{
+                  const expected=new DOMParser().parseFromString(raw,'text/html');
+                  const deployed=new DOMParser().parseFromString(deployedHtml,'text/html');
+                  function data(doc){
+                    const body=doc.querySelector('.article-body');
+                    return {
+                      text:body.textContent.replace(/\s+/gu,''),
+                      headings:Array.from(body.querySelectorAll('h2,h3'),e=>e.textContent),
+                      links:Array.from(body.querySelectorAll('a[href]'),e=>e.getAttribute('href')),
+                      images:Array.from(doc.querySelectorAll('.article-body img,.article-hero-image'),e=>[e.getAttribute('src'),e.getAttribute('alt')]),
+                      title:doc.title,
+                      description:doc.querySelector('meta[name=description]')?.content,
+                      canonical:doc.querySelector('link[rel=canonical]')?.getAttribute('href'),
+                      languages:Array.from(doc.querySelectorAll('link[rel=alternate][hreflang]'),e=>[e.getAttribute('hreflang'),e.getAttribute('href')])
+                    };
+                  }
+                  const staticExpected=data(expected), staticActual=data(deployed);
+                  const cardSnapshot=doc=>[...doc.querySelectorAll('.reader-related-card')].map(a=>[a.getAttribute('href'),a.textContent.replace(/\s+/gu,' ').trim(),a.querySelector('img')?.getAttribute('alt')||'']);
+                  const expectedCards=cardSnapshot(expected),actualCards=cardSnapshot(deployed);
+                  const section=expected.querySelector('.official-source-section');
+                  const inline=[...expected.querySelectorAll('.article-body > h2[id^="公式情報"]')].find(node=>/^公式情報(?:-|と確認日|$)/.test(node.id));
+                  const refs=[],inlineRefs=[];
+                  const collect=(container,target)=>{ if(container) for(const a of container.querySelectorAll('a[href]'))target.push([a.getAttribute('href'),a.textContent.trim()]); };
+                  collect(section,refs);
+                  let sourceHeading='';
+                  if(inline){
+                    sourceHeading=inline.textContent;
+                    while(inline.nextElementSibling?.matches('ul, p:not(:has(.article-back-link))')){
+                      collect(inline.nextElementSibling,inlineRefs);
+                      inline.nextElementSibling.remove();
+                    }
+                    inline.remove();
+                  }
+                  const liveSection=document.querySelector('.official-source-section.reader-sources');
+                  const liveRefs=[...liveSection.querySelectorAll('a[href]')].map(a=>[a.getAttribute('href'),a.getAttribute('aria-label')||a.textContent.trim(),Boolean(a.getClientRects().length)]);
+                  const generic=/^(公式情報を確認する|Visit the official event listing|(?:Check|Verify|View|See) (?:the )?official information)$/i;
+                  const requiredRefs=[...inlineRefs,...refs.filter(([href,name])=>!inlineRefs.some(([inlineHref])=>inlineHref===href)&&(!generic.test(name)||!refs.some(([otherHref,otherName])=>otherHref===href&&otherName!==name)))];
+                  const missingRefs=requiredRefs.filter(([href,name])=>!liveRefs.some(([liveHref,liveName,visible])=>href===liveHref&&name===liveName&&visible));
+                  // Runtime pronunciation examples are intentionally added by learn-german-article.js.
+                  // Verify the exact authored template/spoken phrase and controls before removing
+                  // only those generated UI nodes from the content parity snapshot.
+                  const speechExamples=[...document.querySelectorAll('.article-body .learn-spoken-example')];
+                  const invalidSpeechExamples=speechExamples.filter(example=>{
+                    const expectedPhrase=example.parentElement.querySelector('[data-learn-spoken]');
+                    return !expectedPhrase || example.querySelector('p[lang=de]')?.textContent!==(expectedPhrase.dataset.learnTemplate||expectedPhrase.dataset.learnSpoken) || !example.querySelector('summary')?.textContent.trim();
+                  }).length;
+                  const liveNormalized=document.cloneNode(true);
+                  liveNormalized.querySelectorAll('.article-body .learn-spoken-example,.article-body .learn-inline-actions').forEach(node=>node.remove());
+                  return {expected:data(expected),actual:data(liveNormalized),staticExpected,staticActual,missingRefs,sourceHeading,liveHeading:liveSection.querySelector(':scope > h2')?.textContent,requiredRefs:requiredRefs.length,liveRefs:liveRefs.length,invalidSpeechExamples,expectedCards,actualCards};
+                },{raw:local,deployedHtml});
+                const {languages:staticLocalLanguages,...staticLocal}=comparison.staticExpected;
+                const {languages:staticLiveLanguages,...staticLive}=comparison.staticActual;
+                assert.deepEqual(staticLive,staticLocal,article.id+' raw deployed article equals exact main HTML');
+                assert.deepEqual(comparison.actualCards,comparison.expectedCards,article.id+' deployed related-card links and labels');
+                assert.deepEqual(comparison.missingRefs,[],article.id+' official sources preserved with visible exact accessible labels');
+                assert.equal(comparison.invalidSpeechExamples,0,article.id+' runtime pronunciation examples match authored templates');
+                assert(comparison.requiredRefs>0 && comparison.liveRefs>0);
+                if(comparison.sourceHeading)assert.equal(comparison.liveHeading,comparison.sourceHeading);
+                // The Pages builder deliberately adds the reciprocal language link:
+                // scripts/english-edition-release.mjs, setAlternates.
+                const {languages:localLanguages,...expectedContent}=comparison.expected;
+                const {languages:publicLanguages,...actualContent}=comparison.actual;
+                assert.deepEqual(actualContent,expectedContent,article.id+' live canonical/body/SEO/image attributes');
+                assert.equal(actualContent.canonical,origin+url);
+                const ja=origin+'/germany/ja/'+article.slug+'/';
+                const en=origin+'/germany/en/'+article.slug+'/';
+                const required=[['ja',ja],['en',en],['x-default',ja]];
+                const eligible=sourceSitemap.has(ja);
+                const robotsTokens=(await page.locator('meta[name=robots]').getAttribute('content')).toLowerCase().split(/[\s,]+/);
+                assert.equal(liveSitemap.has(ja),eligible,article.id+' JA sitemap state matches registry-generated source');
+                assert.equal(liveSitemap.has(en),eligible,article.id+' EN sitemap state matches registry-generated source');
+                if(eligible){
+                  assert.deepEqual(publicLanguages,required,'Deployed reciprocal hreflang targets');
+                  assert(robotsTokens.includes('index')&&robotsTokens.includes('follow')&&!robotsTokens.includes('noindex')&&!robotsTokens.includes('nofollow'),'Eligible page must be indexable');
+                  for(const alternate of localLanguages)assert(required.some(pair=>pair[0]===alternate[0]&&pair[1]===alternate[1]),'Unexpected generated hreflang');
+                }else{
+                  assert.deepEqual(publicLanguages,localLanguages,'Excluded page retains exact source alternates');
+                  assert(robotsTokens.includes('noindex')&&robotsTokens.includes('follow'),'Expired/excluded event must remain noindex, follow');
+                }
+                const tocSummary=page.locator('.article-mobile-toc summary');
+                if(await tocSummary.isVisible())await tocSummary.click();
+                const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                assert(await toc.isVisible(),'TOC not visible');
+                const target=await toc.getAttribute('href');
+                await toc.click({timeout:8000});
+                assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(target));
+                const hero=page.locator('.article-hero-image');
+                assert.equal(await hero.count(),1);
+                await hero.scrollIntoViewIfNeeded();
+                await hero.evaluate(async img=>{await img.decode();if(!img.naturalWidth)throw Error('hero failed');});
+                images++;
+                const inline=body.locator('a.article-inline-image-zoom');
+                assert.equal(await inline.count(),article.bodyImages);
+                for(const launch of await inline.all()){
+                  await launch.scrollIntoViewIfNeeded();
+                  const href=await launch.getAttribute('href');
+                  await launch.locator('img').evaluate(async img=>{await img.decode();if(!img.naturalWidth)throw Error('body photo failed');});
+                  images++;
+                  await launch.click();
+                  const dialog=page.locator('#jc-article-image-dialog[open]');
+                  const shown=await dialog.locator('img').evaluate(async img=>{await img.decode();return new URL(img.src).pathname;});
+                  assert.equal(shown,href);
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({state:'hidden',timeout:8000});
+                  zoom++;
+                }
+                assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
+                assert.deepEqual(errors,[]);
+                assert.deepEqual(maps,[]);
+                conditions++;
+                console.log(JSON.stringify({id:article.id,lang,width,bodyImages:article.bodyImages,bodyAndMetadata:true,staticArticle:true,officialSources:true,toc:true,zoom:true}));
+              }finally{await page.close();}
+            }
+          }finally{await browser.close();}
+          assert.equal(await manifest(),merge,'Production changed during QA');
+          assert.equal(conditions,6);
+          assert.equal(images,18);
+          assert.equal(zoom,12);
+          console.log(JSON.stringify({deployment:deployed,conditions,images,zoom,manifestStable:true}));
+          JS

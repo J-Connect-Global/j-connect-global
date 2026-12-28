@@ -84,7 +84,7 @@ jobs:
                       const ebody=expected.querySelector('.article-body');
                       const mapAnchors=[...ebody.querySelectorAll('a[href^="#"]')].map(a=>{
                         const row=a.closest('tr,[role=row]'), external=row?.querySelector('a[href*="google.com/maps/search/"]');
-                        return {href:a.getAttribute('href'),label:clean(a.textContent),qid:external?.getAttribute('href'),target:decodeURIComponent(a.getAttribute('href').slice(1))};
+                        return {href:a.getAttribute('href'),label:clean(a.textContent),kind:row?'row':'list',numberLabel:clean((external||a).textContent),qid:external?.getAttribute('href'),target:decodeURIComponent(a.getAttribute('href').slice(1))};
                       });
                       const rendered=[...document.querySelectorAll('.article-body a[href^="#"]')].map(a=>({href:decodeURIComponent(a.getAttribute('href')),label:clean(a.textContent),visible:!!a.getClientRects().length,qid:a.closest('tr,[role=row]')?.querySelector('a[href*="google.com/maps/search/"]')?.getAttribute('href')}));
                       const mapImg=document.querySelector('.article-body img[src="'+map+'"]');
@@ -111,7 +111,12 @@ jobs:
                     assert(compared.requiredRefs>0);
                     assert.deepEqual(compared.missingRefs,[],c.id+' source labels and targets preserved');
                     for(const [i,a] of compared.mapAnchors.entries()){
-                      assert(a.qid&&a.label&&a.target,'map row lacks external link/anchor label or target');
+                      assert(a.label&&a.target,c.id+' map anchor label and target');
+            const table=['T025','T023','T031'].includes(c.id);
+            assert.equal(a.kind,table?'row':'list');
+            assert.equal(Boolean(a.qid),table,'Only authored table rows pair a Google Maps search URL');
+            const ordinal=table&&c.lang==='en'?String(i+1)+'.':'①②③④⑤⑥'[i];
+            assert(a.numberLabel.startsWith(ordinal),'Map pin number mismatch: '+a.numberLabel);
                       const rendered=compared.rendered.find(r=>r.href==='#'+a.target&&r.label===a.label&&r.qid===a.qid);
                       assert(rendered?.visible,c.id+' missing visible map anchor '+a.target);
                       const matches=body.locator('a[href^="#"]');

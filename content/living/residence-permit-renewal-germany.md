@@ -4,7 +4,7 @@ title: "ドイツの滞在許可を申請・更新する方法｜期限、必要
 slug: "residence-permit-renewal-germany"
 category: "役所・滞在"
 tags: ["滞在許可", "更新", "外国人局", "電子滞在カード", "就労条件", "審査中"]
-summary: "ドイツの滞在許可を申請・更新するときに、現在の許可条件、管轄、申請日、必要書類、審査中の滞在・就労・旅行をどう確認するかを整理します。"
+summary: "ドイツの滞在許可を申請・更新する際の管轄、期限、必要書類、Fiktionsbescheinigung、審査中の滞在・就労・旅行の確認点を整理します。"
 status: "published"
 published: true
 published_at: "2026-08-02"

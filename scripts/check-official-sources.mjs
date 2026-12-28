@@ -110,6 +110,26 @@ function auditArticle(article, base) {
 
 const labels = { date: '日付', time: '時刻', cost: '料金', exception: '例外', proposal: '未確定', text: '本文' };
 
+// The Issue is bounded and intentionally only alerts for consecutive failures.
+// Keep every failure and the extracted differences in the job log, without page bodies.
+export function reviewLog({ checked, changed, unavailable, broken, skipped }) {
+  const repeated = new Set(broken.map(row => row.url));
+  function source(url) {
+    try {
+      const parsed = new URL(url);
+      return parsed.origin + parsed.pathname;
+    } catch { return '[invalid source URL]'; }
+  }
+  return [
+    { checked, changed: changed.length, unavailable: unavailable.length, repeated: broken.length, skipped: skipped.length },
+    ...unavailable.map(({ url, error }) => ({
+      unavailable: source(url), repeated: repeated.has(url),
+      reason: /^(HTTP \d{3}|timeout|empty response)$/.test(error) ? error : 'fetch error'
+    })),
+    ...changed.map(({ url, fields, changes }) => ({ changed: source(url), fields, changes }))
+  ];
+}
+
 export function formatReport(report, max = 62000) {
   const { checkedAt, checked, changed, broken, skipped, unavailable, catalogs } = report;
   const lines = [
@@ -256,6 +276,7 @@ if (import.meta.main) {
     : path.join(path.dirname(reportPath), path.parse(reportPath).name + '.json');
   const review = await runCheck({ json: path.resolve(argValue('--json', fallback)) });
   if (review && process.env.GITHUB_STEP_SUMMARY) {
+    for (const row of reviewLog(review)) console.log('Official source review: ' + JSON.stringify(row));
     let summary = '### 要確認の出典 / Sources to review\n\n';
     for (const item of [...review.changed, ...review.broken]) {
       const line = '    ' + JSON.stringify([item.url, item.fields || ['unavailable'], item.articles.map(a => a.url)]) + '\n';

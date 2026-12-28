@@ -47,6 +47,7 @@ jobs:
           done
       - run: node scripts/build-pages-artifact.mjs --site-dir _site --commit-sha "${{ github.sha }}"
       - run: npx --no-install playwright install chromium --only-shell
+      - run: npx --no-install playwright install --with-deps webkit
       - run: node scripts/rehearse-pages-free.mjs
   preview-access:
     if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && vars.AD_PREVIEW_ENABLED == 'true'

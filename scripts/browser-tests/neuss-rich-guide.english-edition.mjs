@@ -56,9 +56,25 @@ for (const edition of ['ja','en']) {
       expect(text).toContain('12月21〜23日');
       expect(text).not.toContain('12月6日（日）は④北部のニコラウス市の最終日です');
     }
-    const alternateEvent = main.getByRole('link', { name: edition === 'ja' ? /ノイスのクリスマスサーカス/ : /Neuss Christmas Circus/i });
+    // The article recommendation and the formal source list intentionally link to the same organiser.
+    const alternateEvent = main.getByRole('link', {
+      name: edition === 'ja' ? 'ノイスのクリスマスサーカス（主催者案内）' : 'Neuss Christmas Circus (organiser’s website)',
+      exact: true
+    });
+    await expect(alternateEvent).toHaveCount(1);
+    await expect(alternateEvent).toBeVisible();
     await expect(alternateEvent).toHaveAttribute('href', 'https://neusser-weihnachtscircus.de/');
-    await expect(alternateEvent.locator('xpath=..')).toContainText('16:00');
+    const alternateEventDetails = alternateEvent.locator('xpath=..');
+    for (const time of ['15:00', '16:00', '18:30']) await expect(alternateEventDetails).toContainText(time);
+    const alternateEventSource = main.locator('.official-source-section').getByRole('link', {
+      name: edition === 'ja'
+        ? 'ノイスのクリスマスサーカス主催者：公演時間・年齢別料金・予約条件（2026年12月28日確認）'
+        : 'Neuss Christmas Circus organiser: show times, age-based pricing and booking conditions (checked 28 December 2026)',
+      exact: true
+    });
+    await expect(alternateEventSource).toHaveCount(1);
+    await expect(alternateEventSource).toBeVisible();
+    await expect(alternateEventSource).toHaveAttribute('href', 'https://neusser-weihnachtscircus.de/');
     const zoom=main.locator('a.article-inline-image-zoom[href="/assets/images/events/neuss-muensterplatz-market-2007.webp"]');
     await expect(zoom).toHaveAttribute('aria-haspopup','dialog');
     await zoom.click();

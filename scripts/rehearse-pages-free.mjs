@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { parse } from 'parse5';
-import { chromium } from '@playwright/test';
+import { chromium, webkit } from '@playwright/test';
 import { familySlugs, routeSlot, resolveAd, validateConfig } from '../assets/js/advertising-policy.mjs';
 
 
@@ -564,6 +564,105 @@ async function checkPosters(local,get,identical) {
     }
   } finally {await browser.close();}
 }
+// Linux WebKit is a compatibility check, not a result for branded Safari or iOS.
+// Read only the temporary local Pages site and never use a real speech service.
+async function checkWebKit(local) {
+  const browser=await webkit.launch();
+  try {
+    const sample=Object.keys(clips).filter(k=>k.startsWith('standard:')&&index[clips[k]][1]>0)
+      .sort((a,b)=>a.length-b.length)[0];
+    assert(sample);
+    const [pack]=index[clips[sample]];
+    for(const width of [1440,768,360]) {
+      const touch=width<1000;
+      const page=await browser.newPage({viewport:{width,height:900},hasTouch:touch,isMobile:touch,serviceWorkers:'block'});
+      await page.addInitScript(()=>{
+        localStorage.setItem('jconnect_cookie_consent','denied');
+        localStorage.setItem('jconnect_analytics_optout','true');
+      });
+      await page.route('**/*',route=>{
+        const req=route.request(), url=new URL(req.url());
+        if(url.origin!==local || req.method()!=='GET')return route.abort();
+        if(url.pathname==='/test-clip')return route.fulfill({contentType:'text/html',body:
+          '<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><button>Play</button>'+
+          '<script src="/assets/audio/de/catalog.js"></script><script src="'+playerUrl+'"></script>'});
+        return route.continue();
+      });
+      for(const lang of ['ja','en']) {
+        const root=local+'/germany/'+lang+'/';
+        const guide='/germany/'+lang+'/advertising/';
+        for(const path of ['living/?category='+encodeURIComponent('家族・子育て'),'living/nrw-family-day-trips/']) {
+          const res=await page.goto(root+path,{waitUntil:'load'});
+          assert.equal(res.status(),200);
+          const link=page.locator('.jc-ad--house .jc-ad__link');
+          await link.waitFor({timeout:15000});
+          assert.equal(await link.getAttribute('href'),guide);
+          assert.equal(await page.locator('.jc-ad').count(),1);
+          const box=await link.boundingBox();
+          assert(box && box.width>0 && box.height>0 && box.x>=-1 && box.x+box.width<=width+1,JSON.stringify({lang,width,path,box}));
+        }
+        const target=page.locator('.jc-ad--house .jc-ad__link');
+        if(touch)await target.tap(); else await target.click();
+        await page.waitForURL(local+guide,{waitUntil:'load',timeout:15000});
+        assert.equal(await page.locator('.ad-plan').count(),3);
+        assert.equal(await page.locator('.ad-inquiry').getAttribute('href'),'/germany/'+lang+'/contact/');
+        assert.match(await page.locator('meta[name=robots]').first().getAttribute('content'),/noindex/i);
+        const layout=await page.evaluate(()=>[innerWidth,document.documentElement.scrollWidth]);
+        assert(layout[0]===width && layout[1]<=width+1,JSON.stringify({lang,width,layout}));
+        console.log('WebKit local recruitment and guide passed',lang,width,touch?'tap':'click');
+      }
+      await page.goto(local+'/test-clip');
+      await page.evaluate(text=>{
+        Object.defineProperty(window,'speechSynthesis',{value:undefined});
+        document.querySelector('button').onclick=()=>{
+          window.JCGermanAudio.play(text,{ended(){document.title='ended'},failed(){document.title='failed'}});
+        };
+      },sample.slice('standard:'.length));
+      const reply=page.waitForResponse(local+'/'+base+pack,{timeout:15000});
+      const button=page.locator('button');
+      if(touch)await button.tap(); else await button.click();
+      const status=(await reply).status();
+      assert([200,206].includes(status));
+      await page.waitForFunction(()=>['ended','failed'].includes(document.title),null,{timeout:15000});
+      assert.equal(await page.title(),'ended','WebKit packed audio did not finish');
+      console.log('WebKit local packed audio passed',width,status);
+      await page.close();
+    }
+    // A real local HTTP 200 on a range request can prevent seeking. Report each
+    // asset independently so that a codec limitation does not hide other results.
+    for(const film of videos){
+      const page=await browser.newPage({serviceWorkers:'block'});
+      await page.route('**/*',route=>{
+        const req=route.request();
+        if(req.url()===local+'/test-video')return route.fulfill({contentType:'text/html',body:'<!doctype html><video muted playsinline></video>'});
+        if(req.url()!==local+'/'+film.path||!['GET','HEAD'].includes(req.method()))return route.abort();
+        return route.continue();
+      });
+      await page.goto(local+'/test-video');
+      const result=await page.evaluate(path=>new Promise(resolve=>{
+        const video=document.querySelector('video');
+        let phase='start', goal=0;
+        const finish=status=>{clearTimeout(timer);resolve({status,phase,code:video.error?.code||0});};
+        const timer=setTimeout(()=>finish('timeout'),15000);
+        video.onerror=()=>finish('media-error');
+        video.onplaying=()=>{
+          if(phase==='start' && Number.isFinite(video.duration) && video.duration>2) {
+            video.pause(); goal=video.duration*0.65; phase='seek'; video.currentTime=goal;
+          }
+        };
+        video.onseeked=()=>{
+          if(phase!=='seek'||Math.abs(video.currentTime-goal)>1)return;
+          phase='resume'; video.play().catch(()=>finish('resume-error'));
+        };
+        video.ontimeupdate=()=>{if(phase==='resume'&&!video.paused&&video.currentTime>goal+0.15)finish('passed');};
+        video.muted=true;video.src=path;video.play().catch(()=>finish('play-error'));
+      }),'/'+film.path);
+      console.log('WebKit local video diagnostic',film.path,JSON.stringify(result));
+      if(result.status!=='passed')console.warn('Video migration blocked: WebKit did not complete playback and seek.');
+      await page.close();
+    }
+  } finally {await browser.close();}
+}
 async function rehearseHttp(stills=false) {
   const port=stills?'8789':'8788';
   const local='http://127.0.0.1:'+port;
@@ -651,6 +750,7 @@ async function rehearseHttp(stills=false) {
       if(path.endsWith('.bin')) assert(data.length-length<packLimit,'Excessive fallback download');
       console.log('Local Pages media',path.split('.').at(-1),type,response.status,'requested',length,'received',data.length);
     }
+    if(!stills) await checkWebKit(local);
     if(stills) await checkPosters(local,get,identical);
     else for(const v of videos) await segment(v.path,v.bytes-4096,4096);
     const parts=Object.values(index).filter(entry=>entry[1]>0);

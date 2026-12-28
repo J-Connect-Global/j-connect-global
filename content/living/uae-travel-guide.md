@@ -9,7 +9,7 @@ summary: "UAEのドバイとアブダビを歴史・建築・食文化から知�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-24"
+updated_at: "2026-12-28"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/uae-travel-guide/"
@@ -49,6 +49,12 @@ UAEには、高層建築だけでなく、交易の町、風を取り込む建�
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
 ![主な拠点の位置関係](/assets/images/living/uae-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
+
+地図の番号を選ぶと、本文の関連する案内へ移動できます。番号は位置を比較する目印で、訪問順ではありません。
+
+- [① ドバイ](#アル-ファヒディとクリーク-高層ビル以前の都市)
+- [② アブダビ](#アブダビ-宗教建築と美術を読む)
+- [③ アル・アイン](#アル-アインと砂漠-水と暮らしの関係)
 
 ## ドバイとアブダビを区別する
 

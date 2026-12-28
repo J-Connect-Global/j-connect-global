@@ -9,7 +9,7 @@ summary: "南アフリカのケープタウン、ケープ半島、サファリ�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-02"
+updated_at: "2026-12-28"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/south-africa-travel-guide/"
@@ -53,6 +53,13 @@ official_sources:
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
 ![主な拠点の位置関係](/assets/images/living/south-africa-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
+
+地図の番号を選ぶと、本文の関連する案内へ移動できます。番号は位置を比較する目印で、訪問順ではありません。
+
+- [① ヨハネスブルク](#ドイツからのアクセスと空港選び)
+- [② クルーガー国立公園](#クルーガー-動物を見る時間を確保する)
+- [③ ケープタウン](#ケープタウン-景観だけで終わらせない街歩き)
+- [④ ガーデンルート（クニスナ）](#ガーデンルート-毎日ホテルを変えすぎない)
 
 ## 最初に知っておきたい安全上の条件
 

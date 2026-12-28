@@ -1,0 +1,88 @@
+name: Verify the Düsseldorf Japanese Film Festival reservation guide in production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-japanese-film-booking-20261228-ddcdf8b6.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-japanese-film-booking-20261228-ddcdf8b6'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts && npx playwright install --with-deps chromium
+      - name: Check both articles at 390, 768 and 1440 pixels
+        run: |
+          set -euo pipefail
+          expected='ddcdf8b62d1a4773a70441cd550ccf36e2b24871'
+          for attempt in $(seq 1 95); do
+            current=$(curl -fsS --max-time 8 https://j-connect-global.com/deployment-manifest.json | jq -r .commit_sha) || true
+            if [ "$current" = "$expected" ]; then break; fi
+            sleep 5
+          done
+          test "$current" = "$expected"
+          echo "Start production manifest $current"
+          node <<'JS'
+          const { chromium } = require('@playwright/test');
+          const assert = require('node:assert/strict');
+
+          (async () => {
+            const browser = await chromium.launch();
+            try {
+              for (const lang of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({ viewport: { width, height: 900 } });
+                const errors = [], maps = [];
+                page.on('pageerror', e => errors.push(e.message));
+                page.on('request', r => { if (/maps\.google|maps\.googleapis|www\.google\.com\/maps/.test(r.url())) maps.push(r.url()); });
+                try {
+                  const path = '/germany/' + lang + '/events/duesseldorf-eyes-on-japan-2027/';
+                  const response = await page.goto('https://j-connect-global.com' + path, { waitUntil: 'domcontentloaded' });
+                  assert.equal(response.status(), 200);
+                  assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                  assert.equal(new URL(await page.locator('link[rel=canonical]').getAttribute('href')).pathname, path);
+                  await page.evaluate(() => document.fonts.ready);
+                  const article = page.locator('.article-body');
+                  const plain = await article.innerText();
+                  const facts = lang === 'ja'
+                    ? ['件名に「仁太坊」と1月19日', '18:00〜20:10', '代表者名と自分を含めた合計人数', '迷惑メール', '1月13日18:00にBlack Box', '車いすや移動に配慮が必要な方へ']
+                    : ['in the subject line', '18:00–20:10', 'total number of people, including yourself', 'spam folders', '13 January', 'wheelchair'];
+                  for (const fact of facts) assert(plain.includes(fact), fact);
+                  for (const url of ['https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/', 'https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html']) {
+                    assert(await page.locator('a[href="' + url + '"]').count());
+                  }
+                  const mobile = page.locator('.article-mobile-toc summary');
+                  if (await mobile.isVisible()) await mobile.click();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({ visible: true }).first();
+                  const hash = await toc.getAttribute('href');
+                  await toc.click();
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash), decodeURIComponent(hash));
+                  const photo = article.locator('a.article-inline-image-zoom[href*="duesseldorf-eyes-on-japan-2027-stadtmuseum"]');
+                  await photo.scrollIntoViewIfNeeded();
+                  await photo.locator('img').evaluate(i => i.decode());
+                  await photo.click();
+                  const modal = page.locator('#jc-article-image-dialog[open]');
+                  await modal.waitFor();
+                  assert(await modal.locator('img').evaluate(async i => { await i.decode(); return i.naturalWidth > 0; }));
+                  await page.keyboard.press('Escape');
+                  await modal.waitFor({ state: 'hidden' });
+                  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+                  assert.deepEqual(errors, []);
+                  assert.deepEqual(maps, []);
+                  console.log(JSON.stringify({ lang, width, facts: 6, officialSources: 2, toc: true, zoom: true, overflow: 0, earlyMaps: 0 }));
+                } finally { await page.close(); }
+              }
+            } finally { await browser.close(); }
+          })().catch(err => { console.error(err); process.exitCode = 1; });
+          JS
+          current=$(curl -fsS --max-time 10 https://j-connect-global.com/deployment-manifest.json | jq -r .commit_sha)
+          test "$current" = "$expected"
+          echo "End production manifest $current"

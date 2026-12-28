@@ -6,10 +6,12 @@ category: "季節行事"
 title: "フランクフルトのクリスマスマーケット完全ガイド"
 summary: "フランクフルトのクリスマスマーケット2026は11月23日〜12月22日。6エリアの写真と地図、営業時間、名物ベートマンヒェン、金管演奏、Rosa Weihnacht、Mainkaiの工作・無料船上プログラム、空港・中央駅からの行き方を紹介します。"
 official_sources:
-  - title: "フランクフルト観光局：2026年の会期・営業時間・会場図・プログラム・FAQ（2026年12月6日確認）"
+  - title: "フランクフルト観光局：2027年の会期・通常営業時間と会場（2026年12月28日確認）"
     url: "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
   - title: "フランクフルト観光局：2026年11月12日プレス発表（2026年12月6日確認）"
     url: "https://www.visitfrankfurt.travel/presse/pressemeldungen/details/frankfurter-weihnachtsmarkt-2026"
+  - title: "フランクフルト市：2026年開催の総括・1月6日までのツリー展示（2026年12月28日確認）"
+    url: "https://frankfurt.de/de-de/aktuelle-meldung/meldungen/bilanz-weihnachtsmarkt/"
   - title: "フランクフルト観光局：イベント案内・無料入場（2026年12月6日確認）"
     url: "https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt"
   - title: "Rosa Weihnacht主催者：2026年開催情報・屋台・座席（2026年12月6日確認）"
@@ -40,7 +42,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-12-06"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/frankfurt-christmas-market-2026-guide/"
 official_url: "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
@@ -52,7 +54,13 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 
 # フランクフルトのクリスマスマーケット完全ガイド
 
-フランクフルトの市は12月22日に終了し、レーマーのホールとパウロ教会の屋内展示も21日に終了しました。年末の旧市街散策では、広場からマイン川へ下る区間を歩き、写真にある季節の屋台や展示は次回の候補としてご覧ください。
+2026年の屋台市場は12月22日、レーマーホールとパウロ教会の屋内展示は12月21日に終了しました。年末年始に旧市街を歩くなら、レーマーベルク広場のツリー「ニコラウス」は市の案内では2027年1月6日まで残ります。広場からマイン川までの散策に組み込めます。
+
+[市の年末案内：ツリーの展示期間（2026年12月21日発表）](https://frankfurt.de/de-de/aktuelle-meldung/meldungen/bilanz-weihnachtsmarkt/)
+
+2027年は11月22日（月）から12月22日（水）まで。観光局の通常営業時間は月〜土曜10:00〜21:00、日曜11:00〜21:00です。会場ごとの催し、屋内展、船や工作の日程は、2027年版のプログラムが出てから確認してください。下の表は2026年の開催記録です。
+
+[観光局の2027年日程・営業時間（2026年12月28日確認）](https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt)
 
 フランクフルトの冬の楽しみは、高層ビルのある繁華街から木組みの旧市街、マイン川へと続くクリスマスマーケットです。初めてならレーマーベルク広場のツリー、名物ベートマンヒェン、塔から響く金管演奏を軸に、ピンクの灯りのRosa Weihnachtや川沿いの子ども向け企画を組み合わせてみましょう。6エリアの写真と地図から、短い立ち寄りにも半日の散策にも合う訪ね方を選べます。
 
@@ -78,7 +86,7 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 | ①・②の屋内アート展 | Römerhallen：12月4〜21日／Paulskirche：11月24日〜12月21日 | 12:00〜20:00、12月21日は18:00まで | 入場無料。屋台とは別の開催条件 |
 :::
 
-[観光局の2026年開催案内](https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt) ／ [Rosa Weihnacht主催者](https://www.regenbogenevents.de/rosa-weihnacht) ／ [アート展主催者BBK](https://bbk-frankfurt.de/index.php/home)
+[観光局の2026年開催資料](https://www.visitfrankfurt.travel/presse/pressemeldungen/details/frankfurter-weihnachtsmarkt-2026) ／ [Rosa Weihnacht主催者](https://www.regenbogenevents.de/rosa-weihnacht) ／ [アート展主催者BBK](https://bbk-frankfurt.de/index.php/home)
 
 **屋台市場は12月22日で終了し、12月24日や年末年始には営業しません。** 11月23日の開幕式は終了済みです。Paulskircheのアート展は観光局に12月20日までとの記載もありますが、ここでは主催者BBKの12月21日までの告知を採用しています。最終日を目当てにする場合は主催者の更新も確認してください。
 

@@ -12,6 +12,12 @@ official_sources:
     url: "https://spielzeugmuseum-seiffen.de/spielzeugmuseum_geschichte.cfm"
   - title: "エルツ山地観光協会：クリスマス文化と世界遺産（2019年11月26日発表、2026年12月3日確認）"
     url: "https://news.erzgebirge-tourismus.de/pressreleases/weihnachtsland-erzgebirge-feiert-welterbe-2946678"
+  - title: "ザイフェン木のおもちゃ博物館：開館時間・祝日・入館設備（2026年12月28日確認）"
+    url: "https://www.spielzeugmuseum-seiffen.de/oeffnungszeiten_spielzeugmuseum_seiffen.cfm?s=d"
+  - title: "ザイフェン木のおもちゃ博物館：入館料（2026年12月28日確認）"
+    url: "https://spielzeugmuseum-seiffen.de/preise_spielzeugmuseum_seiffen.cfm?s=d"
+  - title: "ザイフェン町公式観光案内：木のおもちゃ博物館（2026年12月28日確認）"
+    url: "https://seiffen.de/museum/erzgebirgisches-spielzeugmuseum/"
 related_articles: ["dresden-striezelmarkt-2026-guide","christmas-tree-origin-germany","advent-wreath-calendar-origin","christmas-lights-candles-safety-germany"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -23,7 +29,7 @@ published: true
 status: "published"
 published_at: "2026-12-03"
 source_type: "manual"
-updated_at: "2026-12-03"
+updated_at: "2026-12-28"
 last_verified: "2026-12-03"
 canonical_url: "/germany/ja/events/columns/german-christmas-pyramid-erzgebirge/"
 official_url: "https://www.spielzeugmuseum-seiffen.de/weihnacht_im_museum.cfm"
@@ -70,6 +76,10 @@ image_credit: "Wikimedia Commons / Richard Huber / CC BY-SA 3.0"
 
 歴史資料の参考写真：[1830年頃のピラミッド、シェーンハイデの博物館で2013年撮影](https://commons.wikimedia.org/wiki/File:Weihnachtspyramide_aus_Sch%C3%B6nheide_im_Erzgebirge.jpg)（Klaaschwotzer、[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)）。段ごとに異なる人形が並ぶ様子を確認できます。
 
+実際に工芸品の歴史を見に行くなら、ザイフェン木のおもちゃ博物館（Erzgebirgisches Spielzeugmuseum、Hauptstraße 73, 09548 Seiffen）が候補です。館内にはエレベーターがあり、チケットは現地でもオンラインでも購入できます。博物館の案内では通常10時〜17時、大人10.70ユーロ、16歳以下の子どもは入館料を支払う親または祖父母と一緒なら無料です（2026年12月28日確認）。
+
+年末年始の2026年12月31日は博物館公式案内で10時〜13時です。2027年1月1日は博物館公式が13時〜17時、町の観光案内は12時からと異なるため、13時以降を目安に当日の開館時間を確認してください。別施設の野外博物館（Freilichtmuseum）は12月31日と1月1日は休館で、冬期は天候によって開館状況が変わります。
+
 ## 家庭用とクリスマスマーケットの飾り、何が違う？
 
 | 種類 | 特徴 | 楽しみ方 |
@@ -103,5 +113,8 @@ image_credit: "Wikimedia Commons / Richard Huber / CC BY-SA 3.0"
 - [ザイフェン木のおもちゃ博物館：クリスマス展示（2026年12月3日確認）](https://www.spielzeugmuseum-seiffen.de/weihnacht_im_museum.cfm)
 - [ザイフェン木のおもちゃ博物館：博物館の歴史（2026年12月3日確認）](https://spielzeugmuseum-seiffen.de/spielzeugmuseum_geschichte.cfm)
 - [エルツ山地観光協会：クリスマス文化と世界遺産（2019年11月26日発表、2026年12月3日確認）](https://news.erzgebirge-tourismus.de/pressreleases/weihnachtsland-erzgebirge-feiert-welterbe-2946678)
+- [ザイフェン木のおもちゃ博物館：開館時間・祝日・入館設備（2026年12月28日確認）](https://www.spielzeugmuseum-seiffen.de/oeffnungszeiten_spielzeugmuseum_seiffen.cfm?s=d)
+- [ザイフェン木のおもちゃ博物館：入館料（2026年12月28日確認）](https://spielzeugmuseum-seiffen.de/preise_spielzeugmuseum_seiffen.cfm?s=d)
+- [ザイフェン町公式観光案内：木のおもちゃ博物館（2026年12月28日確認）](https://seiffen.de/museum/erzgebirgisches-spielzeugmuseum/)
 
 写真の出典・作者・撮影年・ライセンスは各写真へのリンクに記載しています。

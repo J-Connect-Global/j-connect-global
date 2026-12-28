@@ -78,7 +78,7 @@ jobs:
             return {status:response.status,challenge};
           }
           const domain=project+'.pages.dev';
-          for(const prefix of ['preview-1300','5313a5ec']){
+          for(const prefix of ['preview-1418','ea020825']){
             for(const path of paths){
               const {status,challenge}=await check(prefix+'.'+domain,path);
               console.log(prefix,path.split('?')[0],status);

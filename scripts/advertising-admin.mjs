@@ -15,6 +15,10 @@ const host='127.0.0.1';
 const origin='http://'+host+':'+port;
 const csrf=randomBytes(32).toString('hex');
 const {config,slugs}=await readAdvertising(root);
+async function loadForEditing() {
+  const saved=await readStore(dir);
+  return validateStore(saved,slugs,config.house,saved);
+}
 const send=(res,status,data,type='application/json; charset=utf-8')=>{
   res.writeHead(status,{'Content-Type':type,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','Content-Security-Policy':"default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; form-action 'none'; frame-ancestors 'none'; base-uri 'none'"});
   res.end(typeof data==='string'?data:JSON.stringify(data));
@@ -34,19 +38,23 @@ createServer(async(req,res)=>{
     }
     if(req.headers['x-jconnect-admin']!==csrf || (req.headers.origin&&req.headers.origin!==origin))return send(res,403,{error:'Invalid session'});
     if(req.method==='GET'&&url.pathname==='/api/data') {
-      const store=validateStore(await readStore(dir),slugs,config.house);
+      const store=await loadForEditing();
       return send(res,200,{store,slugs,house:config.house,totals:reportTotals(store.reports)});
     }
     if(req.method==='POST'&&url.pathname==='/api/save') {
       if(req.headers.origin!==origin)return send(res,403,{error:'Invalid origin'});
       const chunks=[];let size=0;
       for await(const chunk of req){size+=chunk.length;if(size>2*1024*1024)return send(res,413,{error:'File too large'});chunks.push(chunk);}
-      const store=validateStore(JSON.parse(Buffer.concat(chunks).toString()),slugs,config.house);
-      const task=writeQueue.then(()=>saveStore(dir,store));writeQueue=task.catch(()=>{});await task;
+      const store=JSON.parse(Buffer.concat(chunks).toString());
+      const task=writeQueue.then(async()=>{
+        validateStore(store,slugs,config.house,await readStore(dir));
+        await saveStore(dir,store);
+      });
+      writeQueue=task.catch(()=>{});await task;
       return send(res,200,{ok:true,totals:reportTotals(store.reports)});
     }
     if(req.method==='GET'&&url.pathname==='/api/public-export') {
-      const store=validateStore(await readStore(dir),slugs,config.house);
+      const store=await loadForEditing();
       return send(res,200,publicExport(store,slugs,config.house));
     }
     return send(res,404,{error:'Not found'});

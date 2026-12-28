@@ -77,7 +77,7 @@ jobs:
                 const body=page.locator('.article-body');assert.equal(await body.count(),1);
                 const visible=await body.innerText();
                 for(const keyword of want.texts)assert(visible.includes(keyword),path+' '+keyword);
-                await page.locator('.official-source-section.reader-sources').waitFor({state:'attached',timeout:15000});
+                await page.locator('.official-source-section:is(.reader-sources,.cologne-sources)').waitFor({state:'attached',timeout:15000});
                 const links=await page.evaluate(()=>[...document.querySelectorAll('a[href]')].filter(a=>a.getClientRects().length).map(a=>a.getAttribute('href')));
                 for(const href of want.sources)assert(links.includes(href),path+' missing visible source '+href);
                 sourceLinks+=want.sources.length;

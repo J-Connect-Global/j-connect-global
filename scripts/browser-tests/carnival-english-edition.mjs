@@ -12,15 +12,15 @@ for (const lang of ['ja','en']) {
       await expect(page.locator('.ks-plus').first()).toBeVisible();
       const photos = page.locator('.ks-places img.ks-preview, .ks-places img.ks-photo');
       await expect(photos).toHaveCount(region ? 7 : ['cologne','duesseldorf'].includes(city) ? 10 : 8);
-      await photos.evaluateAll(images => Promise.all(images.map(img => {
+      await page.locator('.ks-places img.ks-preview, .ks-places img.ks-photo, .article-inline-figure img').evaluateAll(images => Promise.all(images.map(img => {
         img.loading = 'eager';
         return img.decode();
       })));
       await page.evaluate(async () => {
         const urls = [...document.querySelectorAll('.ks-map svg image')].map(el => el.getAttribute('href'));
-        const frame = getComputedStyle(document.querySelector('.ks-title')).backgroundImage.match(/url\\("([^"]+)"\\)/);
+        const frame = getComputedStyle(document.querySelector('.ks-title')).backgroundImage.split('url("')[1]?.split('")')[0];
         if (!frame || !urls.length) throw Error('Missing map or frame');
-        await Promise.all([...urls,frame[1]].map(src => {
+        await Promise.all([...urls,frame].map(src => {
           const img = new Image();
           img.src = src;
           return img.decode();
@@ -37,7 +37,7 @@ for (const lang of ['ja','en']) {
           await expect(headings.first()).toHaveCSS('border-left-width','3px');
         }
         const issues = await page.evaluate(() => {
-          const nodes = document.querySelectorAll('.ks-chart, .ks-map, .ks-map svg image, .ks-places img.ks-preview, .ks-places img.ks-photo, .article-body h3.venue-heading');
+          const nodes = document.querySelectorAll('.ks-chart, .ks-map, .ks-map svg image, .ks-places img.ks-preview, .ks-places img.ks-photo, .article-inline-figure img, .article-body h3.venue-heading');
           return [...nodes].filter(el => {
             const r = el.getBoundingClientRect();
             return !r.width || !r.height || r.left < -1 || r.right > innerWidth+1 ||

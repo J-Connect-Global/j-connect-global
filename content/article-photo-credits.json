@@ -16951,21 +16951,11 @@
       "author": "iMahesh",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "建築上部を切り出し・縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "modifications": "建築上部を切り出し・縮小・WebP変換。共有用JPEGは追加トリミング。同じCC BY-SA 4.0で掲載",
       "files": [
         "/assets/images/living/brussels-royal-galleries-roof-2026-commons.webp",
         "/assets/images/living/brussels-royal-galleries-roof-2026-commons-768w.webp",
-        "/assets/images/living/brussels-royal-galleries-roof-2026-commons-480w.webp"
-      ]
-    },
-    {
-      "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Galeries_Royales_Saint-Hubert_(Brussels)_-_Interior_view_of_the_Italianate_arcade_with_a_glass-paned_barrel-vaulted_roof_(1).jpg",
-      "author": "iMahesh",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "王室回廊の建築上部をプレビュー比率に切り出し・JPEG変換。同じCC BY-SA 4.0で掲載",
-      "files": [
+        "/assets/images/living/brussels-royal-galleries-roof-2026-commons-480w.webp",
         "/assets/images/living/brussels-royal-galleries-roof-2026-commons-og.jpg"
       ]
     },

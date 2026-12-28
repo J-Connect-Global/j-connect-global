@@ -7,7 +7,7 @@ summary: "ドイツで出産準備をする家庭向けに、ベビーカー5点
 status: "published"
 published: true
 published_at: "2026-10-11"
-updated_at: "2026-10-17"
+updated_at: "2026-12-29"
 last_verified: "2026-10-11"
 next_review: "2027-01-11"
 canonical_url: "/germany/ja/living/stroller-buying-guide-germany/"
@@ -31,6 +31,10 @@ official_sources:
     url: "https://www.abc-design.de/universal-babyschalen-adapter-fuer-kinderwagen-salsa-samba-zoom"
   - title: "Rheinbahn：ベビーカー利用時のバス乗車口"
     url: "https://www.rheinbahn.de/fahren/gut-zu-wissen/buseinstieg"
+  - title: "ADAC：中古チャイルドシートの選び方・使用期間"
+    url: "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/kindersitze/kindersitzberater/kindersitze-wie-alt/"
+  - title: "ADAC：乳児の車内での安全な固定（PDF）"
+    url: "https://assets.adac.de/image/upload/v1763706825/ADAC-eV/KOR/Text/PDF/2024_ADAC_SIA_2832970_DieRichtigeKindersicherung_final_mczfcr.pdf#page=8"
 ---
 
 # ドイツのベビーカーの選び方｜5点セット・車との適合・購入チェック
@@ -131,7 +135,7 @@ official_sources:
 
 ADACは車用シートの比較試験を行う団体であり、法的な製品認可を与える機関ではありません。「ADAC承認済み」と言われたら、正確な型番、試験年、総合評価、安全性の項目、ベースを含む試験かを確認します。似た名前の新モデルへ、旧モデルの点数をそのまま当てはめないでください。
 
-乳児用カーシートは後ろ向きに使い、助手席に設置する場合は前方エアバッグの無効化など、車とシート両方の説明書に従います。購入前に実車で取り付けを試すことが重要です。ベビーカーの押し心地と、車用シートの衝突安全性は、それぞれ別に判断します。
+乳児用カーシートは後ろ向きに使います。助手席の前方エアバッグが有効なまま、後ろ向きのカーシートを設置してはいけません。エアバッグの無効化を確認できない場合は助手席を使わず、車とシート両方の説明書に従って認められた別の座席を選びます。購入前に実車で取り付けを試すことが重要です。ベビーカーの押し心地と、車用シートの衝突安全性は、それぞれ別に判断します。
 
 ## セットと単品、どちらがお得？
 
@@ -179,7 +183,11 @@ BIÖGの[ベビーカー安全チェックリスト](https://www.kindergesundhei
 
 ### 中古で買ってもよい？
 
-ベビーカーはブレーキ、フレーム、ロック、ハーネス、車輪、説明書や交換部品の入手を確認します。車用シートは事故歴や内部損傷を外見だけで判断できないため、履歴が不明なものを安さだけで選ばないでください。使用可能期間やリコールも正確な型番で確認します。
+ベビーカーはブレーキ、フレーム、ロック、ハーネス、車輪、説明書や交換部品の入手を確認します。車用シートは事故による見えない損傷があり得るため、事故歴があるものや履歴の分からないものは避けます。
+
+認可ラベルの規格を確認します。現在も使用できる規格はUN R129、ECE R44/03・44/04です。R44/01・44/02は使用できません。ただし使用可能な規格でも、それだけで安全性が保証されるわけではありません。
+
+正確な型番と製造時期から、メーカー指定の使用期間内か、リコール対象でないかを確認します。説明書・ベース等の必要部品がそろい、ベルトやバックル、シェルに劣化や損傷がないか確認します。安全性を確かめられない場合は購入を見送ってください。
 
 ### 第2子にも使うなら、何を先に考える？
 
@@ -194,3 +202,6 @@ BIÖGの[ベビーカー安全チェックリスト](https://www.kindergesundhei
 参照日：2026年10月11日。安全規格・適合情報は記事に掲載した公式情報をもとにし、住まい・移動・見積もりの比較手順はJ-Connectが日本人家庭向けに整理しました。製品の乗り心地を実測したランキングではありません。購入する型番の最新の説明書と、メーカーの適合情報を優先してください。
 
 本文の写真はAI生成の編集イメージです。製品の形状・装着手順は、メーカーの案内と説明書で確認してください。
+
+- [ADAC：中古チャイルドシートの選び方・使用期間](https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/kindersitze/kindersitzberater/kindersitze-wie-alt/)
+- [ADAC：乳児の車内での安全な固定（PDF）](https://assets.adac.de/image/upload/v1763706825/ADAC-eV/KOR/Text/PDF/2024_ADAC_SIA_2832970_DieRichtigeKindersicherung_final_mczfcr.pdf#page=8)

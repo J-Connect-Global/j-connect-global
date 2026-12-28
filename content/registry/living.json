@@ -4384,7 +4384,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-11",
-    "updated_at": "2026-10-17",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-10-11",
     "home_visible": true,
     "home_order": 15,
@@ -4442,6 +4442,14 @@
       {
         "title": "Rheinbahn：ベビーカー利用時のバス乗車口",
         "url": "https://www.rheinbahn.de/fahren/gut-zu-wissen/buseinstieg"
+      },
+      {
+        "title": "ADAC：中古チャイルドシートの選び方・使用期間",
+        "url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/kindersitze/kindersitzberater/kindersitze-wie-alt/"
+      },
+      {
+        "title": "ADAC：乳児の車内での安全な固定（PDF）",
+        "url": "https://assets.adac.de/image/upload/v1763706825/ADAC-eV/KOR/Text/PDF/2024_ADAC_SIA_2832970_DieRichtigeKindersicherung_final_mczfcr.pdf#page=8"
       }
     ],
     "image_url": "/assets/images/living/stroller-germany-thumbnail.webp",
@@ -8799,7 +8807,7 @@
     "category": "家族・子育て",
     "summary": "ドイツで出産する家庭向けに、新生児用品をおむつ替え・授乳・お風呂と体調・衣類と移動の4つに分け、ドラッグストアのdmやRossmannで探せるドイツ語の商品名と並べました。退院時に車で帰るなら乳児用チャイルドシートが必要なことなど、買い忘れやすい点もまとめます。",
     "published_at": "2026-11-14",
-    "updated_at": "2026-11-14",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-11-14",
     "next_review": "2027-05-14",
     "canonical_url": "/germany/ja/living/newborn-items-checklist-germany/",
@@ -8821,6 +8829,18 @@
       {
         "title": "道路交通規則第21条第1a項：子どもの乗車時のチャイルドシート",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/__21.html"
+      },
+      {
+        "title": "dm：新生児おむつのサイズ表示例",
+        "url": "https://www.dm.de/p/d/1638403/babylove-windeln-premium-gr-1-newborn-2-5-kg"
+      },
+      {
+        "title": "Rossmann：新生児おむつのサイズ表示例",
+        "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-premium-protection-new-baby-windeln-gr1-newborn-2-5kg/p/8006530131629"
+      },
+      {
+        "title": "BIÖG：赤ちゃんの安全な睡眠環境",
+        "url": "https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/sicher-schlafen"
       }
     ],
     "image_url": "/assets/images/living/birth-procedures-germany.webp",

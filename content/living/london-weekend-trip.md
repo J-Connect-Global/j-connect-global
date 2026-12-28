@@ -8,7 +8,7 @@ summary: "ロンドンを、王権、議会、帝国、公共文化、多民族�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-27"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/london-weekend-trip/"

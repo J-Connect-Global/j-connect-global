@@ -1,0 +1,77 @@
+name: Rebuild Cologne Cathedral and Sternsinger practical guidance
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-rebuild-cologne-cathedral-sternsinger-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/rebuild-cologne-cathedral-sternsinger-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Record regenerated public files and validate two articles
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = {"sitemap.xml", "assets/data/search-index-en.json", "assets/data/search-index.json"}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
+          expected = json.loads("{\"germany/ja/events/columns/cologne-cathedral-632-years/index.html\":{\"title\":\"ケルン大聖堂の歴史｜632年の建設と見学・南塔の登り方 | J-Connect Germany\",\"description\":\"1248年の起工から1880年の完成までを古写真と年表で解説。300年以上の工事中断、南塔のクレーン、内部見学・533段の塔・車椅子アクセスを紹介します。\",\"sources\":[\"https://www.koelner-dom.de/besuchen/barrierefreiheit\",\"https://www.koelner-dom.de/besuchen/turmbesteigung\"],\"texts\":[\"1868年に解体されるまで\",\"Domgässchen\",\"533段\",\"エレベーターはありません\",\"ベビーカー置き場もない\",\"2026年12月28日\"]},\"germany/en/events/columns/cologne-cathedral-632-years/index.html\":{\"title\":\"Cologne Cathedral history: 632 years and visiting tips | J-Connect Germany\",\"description\":\"Explore Cologne Cathedral’s 632-year construction history, archival photos, the unfinished tower and practical tips for visiting, climbing the 533 steps or wheelchair access.\",\"sources\":[\"https://www.koelner-dom.de/besuchen/barrierefreiheit\",\"https://www.koelner-dom.de/besuchen/turmbesteigung\"],\"texts\":[\"dismantled in 1868\",\"Domgässchen\",\"533 stairs\",\"no lift\",\"no lockers or stroller parking\",\"28 December 2026\"]},\"germany/ja/events/columns/three-kings-day-sternsinger/index.html\":{\"title\":\"ドイツの三賢王の日｜20*C+M+B+27の意味・祝福の受け方 | J-Connect Germany\",\"description\":\"2027年1月6日の三賢王の日。玄関の20*C+M+B+27の意味、シュテルンジンガーの訪問、1月中旬以降に申し込める祝福シールと州別の祝日を紹介します。\",\"sources\":[\"https://www.sternsinger.de/sternsingen/digitaler-segen/\"],\"texts\":[\"動画による祝福\",\"1月中旬\",\"祝福シール\",\"発送には最長2週間\",\"2026年12月28日\"]},\"germany/en/events/columns/three-kings-day-sternsinger/index.html\":{\"title\":\"Epiphany in Germany: 20*C+M+B+27 and the Sternsinger | J-Connect Germany\",\"description\":\"Discover what 20*C+M+B+27 means, how Germany’s Sternsinger visit homes, where 6 January is a public holiday, and how to request a blessing sticker from mid-January 2027.\",\"sources\":[\"https://www.sternsinger.de/sternsingen/digitaler-segen/\"],\"texts\":[\"video blessing\",\"mid-January\",\"blessing sticker\",\"shipping may take up to two weeks\",\"28 December 2026\"]}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == want['title'], path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want['description'], path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<img\b[^>]*>', r'<table\b[^>]*>.*?</table>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              assert all(x in unescape(page) for x in want['texts']), (path,want['texts'])
+              assert all(x in page for x in want['sources']), (path,want['sources'])
+              print('ARTICLE_TARGET_OK', path, len(want['title']), len(want['description']))
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate

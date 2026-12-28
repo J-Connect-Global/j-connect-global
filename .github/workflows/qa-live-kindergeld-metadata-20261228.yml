@@ -114,12 +114,23 @@ jobs:
                   const generic=/^(公式情報を確認する|Visit the official event listing|(?:Check|Verify|View|See) (?:the )?official information)$/i;
                   const requiredRefs=[...inlineRefs,...refs.filter(([href,name])=>!inlineRefs.some(([inlineHref])=>inlineHref===href)&&(!generic.test(name)||!refs.some(([otherHref,otherName])=>otherHref===href&&otherName!==name)))];
                   const missingRefs=requiredRefs.filter(([href,name])=>!liveRefs.some(([liveHref,liveName,visible])=>href===liveHref&&name===liveName&&visible));
-                  return {expected:data(expected),actual:data(document),staticExpected,staticActual,missingRefs,sourceHeading,liveHeading:liveSection.querySelector(':scope > h2')?.textContent,requiredRefs:requiredRefs.length,liveRefs:liveRefs.length};
+                  // Runtime pronunciation examples are intentionally added by learn-german-article.js.
+                  // Verify the exact authored template/spoken phrase and controls before removing
+                  // only those generated UI nodes from the content parity snapshot.
+                  const speechExamples=[...document.querySelectorAll('.article-body .learn-spoken-example')];
+                  const invalidSpeechExamples=speechExamples.filter(example=>{
+                    const expectedPhrase=example.parentElement.querySelector('[data-learn-spoken]');
+                    return !expectedPhrase || example.querySelector('p[lang=de]')?.textContent!==(expectedPhrase.dataset.learnTemplate||expectedPhrase.dataset.learnSpoken) || !example.querySelector('summary')?.textContent.trim();
+                  }).length;
+                  const liveNormalized=document.cloneNode(true);
+                  liveNormalized.querySelectorAll('.article-body .learn-spoken-example,.article-body .learn-inline-actions').forEach(node=>node.remove());
+                  return {expected:data(expected),actual:data(liveNormalized),staticExpected,staticActual,missingRefs,sourceHeading,liveHeading:liveSection.querySelector(':scope > h2')?.textContent,requiredRefs:requiredRefs.length,liveRefs:liveRefs.length,invalidSpeechExamples};
                 },{raw:local,deployedHtml});
                 const {languages:staticLocalLanguages,...staticLocal}=comparison.staticExpected;
                 const {languages:staticLiveLanguages,...staticLive}=comparison.staticActual;
                 assert.deepEqual(staticLive,staticLocal,article.id+' raw deployed article equals exact main HTML');
                 assert.deepEqual(comparison.missingRefs,[],article.id+' official sources preserved with visible exact accessible labels');
+                assert.equal(comparison.invalidSpeechExamples,0,article.id+' runtime pronunciation examples match authored templates');
                 assert(comparison.requiredRefs>0 && comparison.liveRefs>0);
                 if(comparison.sourceHeading)assert.equal(comparison.liveHeading,comparison.sourceHeading);
                 // The Pages builder deliberately adds the reciprocal language link:

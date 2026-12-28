@@ -7,7 +7,7 @@ summary: "出生届や住民登録、滞在許可で外国語の書類を出す�
 status: "published"
 published: true
 published_at: "2026-11-14"
-updated_at: "2026-11-16"
+updated_at: "2026-12-28"
 last_verified: "2026-11-16"
 next_review: "2027-02-16"
 canonical_url: "/germany/ja/living/certified-translation-germany/"
@@ -25,6 +25,12 @@ official_sources:
     url: "https://www.justiz.nrw/Gerichte_Behoerden/anschriften/dolmetscher__u_uebersetzer"
   - title: "州司法当局の通訳・翻訳者データベース"
     url: "https://www.justiz-dolmetscher.de/"
+  - title: "戸籍法第18条：出生の通知期限"
+    url: "https://www.gesetze-im-internet.de/pstg/__18.html"
+  - title: "戸籍法第20条：医療機関等での出生通知"
+    url: "https://www.gesetze-im-internet.de/pstg/__20.html"
+  - title: "連邦情報セキュリティ庁（BSI）：電子メールの安全な利用（PDF）"
+    url: "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Internetsicherheit/isi_mail_client_leitlinie_pdf.pdf?__blob=publicationFile&v=1"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
@@ -35,7 +41,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ## まず結論
 
 - 何を：提出先が求める条件（翻訳者の資格、原本かコピーか、認証の要否）を確かめてから、州の裁判所に認定された翻訳者に頼む。
-- いつまでに：翻訳は原本がそろってから始まる。出生届のように期限が短い手続き（出生から**1週間以内**）は、出産前に翻訳まで済ませる。
+- いつまでに：ドイツの出生通知は原則として出生から1週間以内です（戸籍法第18条）。病院等で出産したときは施設が通知する義務を負います（第20条）。この通知期限は、出生証明書の発行やすべての翻訳の完了期限とは別です。出産前に取得できる親の書類は早めに準備し、出生後に発行される証明や不足書類の提出時期は戸籍登録所に確認しましょう。
 - どこで：州の司法当局の検索サイトで、言語と地域から翻訳者を探す。NRW州では、翻訳者の認定の申請は州内の上級地方裁判所（OLG）が受け付ける。
 - 費用と期間：料金は翻訳者ごとに違う。2〜3人に見積もりを頼み、納期とスキャン受付の可否もあわせて比べる。
 
@@ -66,10 +72,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 1. 提出先に条件を聞く：翻訳者の資格（ドイツの州で認定された翻訳者か）、翻訳の元は原本かコピーか、アポスティーユなどの認証が要るかを、メールで確認して記録を残す。
 2. 原本をそろえる：発行国の証明書の原本を手元に置く。翻訳者が原本を見る必要があるか、スキャンでよいかは翻訳者によって違う。
-3. 翻訳者を探す：州の司法当局の通訳・翻訳者データベースで、言語と地域を選んで探す。NRW州は司法のページから検索できる。翻訳者は州の裁判所に認定されており、自分の認定を証明文に書く。
-4. 見積もりを頼む：2〜3人に、書類の種類、ページ数、スキャン画像、希望の納期を送る。料金の数え方（行数・文字数・ページ）、スキャンで受け付けるか、原本の郵送が必要か、仕上がりを郵送するかを聞く。
-5. 依頼する：条件の合う翻訳者に、提出先と用途（例：出生届）を伝えて依頼する。人名や地名の綴りは、パスポートの表記に合わせるよう頼む。
-6. 受け取って確認する：訳文に、正確で完全であることの証明、場所と日付、翻訳者の資格の記載、署名が付いているかを確認する（民事訴訟法第142条第3項の形式。押印する翻訳者が多い）。名前と日付の綴りを原本と照らし合わせる。
+3. 翻訳者を探す：州の司法当局の通訳・翻訳者データベースで、言語と地域を選んで探す。通訳者（Dolmetscher）だけでなく、必要な言語の書面翻訳を扱う翻訳者（Übersetzer）であることと、検索結果の資格・連絡先を確認する。提出先が指定する資格の条件に合うかは依頼前に確認する。
+4. 見積もりを頼む：最初は書類の種類・言語・ページ数・希望納期を2〜3人に伝える。料金の数え方（行数・文字数・ページ）、スキャンの可否、原本の郵送の要否、完成品の受け取り方を聞く。見積もりにスキャンが必要なら、送付先と安全な送信方法を確認してから送る。
+5. 依頼する：条件の合う翻訳者に提出先と用途（例：出生通知に関わる手続き）を伝える。人名の原文表記とパスポート表記が異なる場合は、どちらも翻訳者に伝え、原文を勝手に書き換えるのではなく、訳文での扱いと提出先の確認方法を相談する。
+6. 受け取って確認する：訳文に正確性・完全性の証明、場所と日付、翻訳者の資格、署名があるかを確認する。民事訴訟法第142条第3項は裁判所で提出を命じる訳文の証明方法を定めるもので、すべての行政窓口の書式を一律に決める規定ではない。押印や電子署名などは提出先の指定を確認し、名前と日付を原本と照らし合わせる。
 7. 提出する：原本、翻訳、コピーのどれを出すかを提出先の指示どおりに分ける。
 
 :::article-info
@@ -80,7 +86,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - **1. 原本をそろえる** — 発行国の証明書の原本。電子発行なら提出先に要否を確認
 - **2. 認定翻訳者を探す** — 州の裁判所が認定した翻訳者。司法の検索サイトで言語と地域から探す
 - **3. 見積もりを比べる** — 2〜3人に依頼。 ／ スキャンで受け付けるか、原本の郵送が要るか、納期を聞く
-- **4. 翻訳と証明文** — 訳文に、正確であることの証明、日付、翻訳者の署名と押印が付く
+- **4. 翻訳と証明文** — 証明文、日付、翻訳者の署名を確認し、押印や電子形式は提出先の指定を確認
 - **5. 提出する** — 提出先が原本・翻訳・コピーのどれを求めるかを確認して出す
 
 整理：J-Connect編集部。翻訳者の条件と認証の要否は、提出先の窓口ごとに確認してください。
@@ -88,10 +94,14 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 認定翻訳を頼む流れ。提出先の条件を先に確認します。
 :::
 
+### 個人情報のある書類を安全に送る
+
+見積もり段階で出生証明書やパスポートの全文を複数の相手に一斉送信する必要はありません。まず公的データベースの連絡先と依頼先を照合し、必要な場合だけ個人情報の少ない見積もり用コピーで足りるか相談しましょう。正式な翻訳では印影・番号・欄外の記載まで必要になることがあるため、提出用の原本を加工するのではなく、必要な完全な書類を合意した安全な経路で渡します。連邦情報セキュリティ庁（BSI）も機密性のあるメールの暗号化を案内しています。
+
 ## 落とし穴
 
 - 自分で訳してしまう：内容が正しくても、認定翻訳者の訳を求める窓口では受け付けられない。先に条件を聞く。
-- 綴りの不一致：翻訳での名前の綴りがパスポートと違うと、出生証明書などに違う綴りが載ることがある。依頼時にパスポートの写しを渡す。
+- 綴りの不一致：翻訳での名前の綴りがパスポートと違うと、提出先での確認に時間がかかることがある。まず正確な表記を伝え、証明書としてパスポートの写しが必要か、必要な部分と送信方法を翻訳者に確認する。
 - 原本の郵送で時間を失う：原本を見ないと訳せない翻訳者もいる。スキャンで受け付ける翻訳者もいたので、急ぐときは最初に確認する。
 - 認証の順番：アポスティーユが要る場合、認証を受けた後の書類（認証部分も含めて）を訳すよう求められることがある。順番を提出先に確認する。
 - 用途の違い：ある窓口で使えた翻訳が、別の窓口や別の国でも使えるとは限らない。
@@ -102,19 +112,19 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 | --- | --- | --- |
 | 提出先に条件を聞く | Muss die Übersetzung von einem in Deutschland ermächtigten Übersetzer angefertigt werden? | 翻訳は、ドイツで認定された翻訳者が作ったものでなければなりませんか。 |
 | 翻訳者にスキャン可否を聞く | Können Sie die Übersetzung anhand eines Scans anfertigen, oder benötigen Sie das Original? | スキャンから翻訳できますか、それとも原本が必要ですか。 |
-| 綴りを指定する | Bitte übernehmen Sie die Schreibweise der Namen aus dem beigefügten Reisepass. | 名前の綴りは、添付したパスポートの表記に合わせてください。 |
+| 綴りを指定する | Im Reisepass ist der Name so geschrieben: [Schreibweise]. Wie wird die Abweichung vom Original in der Übersetzung berücksichtigt? | パスポートでは名前がこのように表記されています。原本との違いを訳文でどのように扱うか教えてください。 |
 
 見積もり依頼のメール：
 
 > 件名：Anfrage beglaubigte Übersetzung – Geburtsurkunde ([Sprache] → Deutsch)
 > Sehr geehrte Damen und Herren,
-> ich benötige eine beglaubigte Übersetzung einer Geburtsurkunde aus dem [Sprache] ins Deutsche für die Vorlage beim Standesamt.
-> Die Urkunde umfasst [Anzahl] Seite(n). Einen Scan habe ich beigefügt.
+> ich benötige für die Vorlage beim Standesamt eine beglaubigte Übersetzung einer Geburtsurkunde ins Deutsche. Die Ausgangssprache ist [Sprache].
+> Die Urkunde umfasst [Anzahl] Seite(n). Falls Sie für Ihr Angebot einen Scan benötigen, teilen Sie mir bitte einen sicheren Übermittlungsweg mit.
 > Könnten Sie mir bitte ein Angebot mit Preis und Lieferzeit schicken und mitteilen, ob Sie die Übersetzung anhand des Scans anfertigen können oder das Original benötigen?
 > Mit freundlichen Grüßen
 > [Name]
 
-和訳：件名「認定翻訳の見積もり依頼（出生証明書、〇〇語→ドイツ語）」。戸籍登録所に出すため、出生証明書を〇〇語からドイツ語へ認定翻訳していただきたいです。証明書は〇ページで、スキャンを添付しました。料金と納期の見積もりを送っていただけますか。また、スキャンから翻訳できるか、原本が必要かを教えてください。
+和訳：件名「認定翻訳の見積もり依頼（出生証明書、〇〇語→ドイツ語）」。戸籍登録所に出すため、出生証明書を〇〇語からドイツ語へ認定翻訳していただきたいです。証明書は〇ページです。見積もりにスキャンが必要なら、安全な送信方法を教えてください。料金と納期の見積もりと、スキャンから翻訳できるか原本が必要かを教えてください。
 
 ## 翻訳を依頼する前に確認する項目
 
@@ -136,3 +146,6 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - [戸籍法施行令第2条：外国語の書類の翻訳](https://www.gesetze-im-internet.de/pstv/__2.html)（2026年11月14日確認）
 - [NRW州司法：通訳・翻訳者](https://www.justiz.nrw/Gerichte_Behoerden/anschriften/dolmetscher__u_uebersetzer)：NRW州では、翻訳者の認定（Ermächtigung）の申請と問い合わせは州内の上級地方裁判所が受け付ける。根拠はNRW州司法法第33〜39条と裁判所通訳者法（2026年11月15日確認）
 - [州司法当局の通訳・翻訳者データベース](https://www.justiz-dolmetscher.de/)：全国の認定翻訳者を、名前・地域・言語で検索できる（2026年11月15日確認）
+- [戸籍法第18条：出生の通知期限](https://www.gesetze-im-internet.de/pstg/__18.html)（2026年12月28日個別確認）
+- [戸籍法第20条：医療機関等での出生通知](https://www.gesetze-im-internet.de/pstg/__20.html)（2026年12月28日個別確認）
+- [連邦情報セキュリティ庁（BSI）：電子メールの安全な利用（PDF）](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Internetsicherheit/isi_mail_client_leitlinie_pdf.pdf?__blob=publicationFile&v=1)（2026年12月28日個別確認）

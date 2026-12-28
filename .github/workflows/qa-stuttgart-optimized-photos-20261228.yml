@@ -1,0 +1,96 @@
+name: Verify optimized Stuttgart market photographs
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-stuttgart-optimized-photos-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/stuttgart-optimized-photos-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts && npx playwright install --with-deps chromium
+      - name: Verify all nine pictures in both editions at three widths
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8769 --bind 127.0.0.1 >/tmp/qa-http.log 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          for n in 1 2 3 4 5; do
+            if curl -fsS http://127.0.0.1:8769/ >/dev/null; then break; fi
+            sleep 1
+          done
+          cat > article-evidence.cjs <<'CHECK_ARTICLE'
+          const { chromium } = require('@playwright/test');
+          const assert = require('node:assert/strict');
+          
+          (async () => {
+            const browser = await chromium.launch({});
+            try {
+              for (const lang of ['ja','en']) for (const width of [390,768,1440]) {
+                const page = await browser.newPage({viewport:{width,height:900}});
+                const errors = [], maps = [];
+                page.on('pageerror', e => errors.push(e.message));
+                page.on('request', r => {if (/maps\.google|maps\.googleapis|www\.google\.com\/maps/.test(r.url())) maps.push(r.url());});
+                try {
+                  const path = '/germany/'+lang+'/events/stuttgart-christmas-market-2026-guide/';
+                  assert.equal((await page.goto('http://127.0.0.1:8769'+path,{waitUntil:'domcontentloaded'})).status(),200);
+                  assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                  assert.equal(new URL(await page.locator('link[rel=canonical]').getAttribute('href')).pathname,path);
+                  const article = page.locator('.article-body');
+                  const plain = await article.innerText();
+                  assert(plain.includes('Charlottenplatz'));
+                  const tocMobile=page.locator('.article-mobile-toc summary');
+                  if(await tocMobile.isVisible())await tocMobile.click();
+                  const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                  const href=await toc.getAttribute('href');
+                  await toc.click();
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(href));
+                  const gallery=article.locator('[data-article-gallery]').first();
+                  await gallery.scrollIntoViewIfNeeded();
+                  await article.locator('[data-article-gallery].is-gallery-ready').first().waitFor({state:'visible',timeout:15000});
+                  const entry=gallery.locator('a.article-inline-image-zoom').filter({visible:true}).first();
+                  assert(await entry.locator('img').evaluate(async img=>{await img.decode();return img.naturalWidth>0&&img.alt.length>0;}));
+                  await entry.click();
+                  const dialog=page.locator('#jc-article-image-dialog[open]');
+                  const image=dialog.locator('img');
+                  const next=dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+                  await image.waitFor();
+                  const seen=new Set();
+                  const optimized = {
+                    'stuttgart-marktplatz-rathaus-overlook-2024.webp':1440,
+                    'stuttgart-marktplatz-decorated-roofs-2008.webp':1440,
+                    'stuttgart-marktplatz-wooden-gifts-2014.webp':1280
+                  };
+                  let verified=0;
+                  for (let n=0; n<9; n++) {
+                    const pic=await image.evaluate(async img=>{await img.decode();return {width:img.naturalWidth,src:img.currentSrc};});
+                    const name=new URL(pic.src).pathname.split('/').pop();
+                    seen.add(name);
+                    assert(pic.width>0);
+                    if(Object.hasOwn(optimized,name)) {assert.equal(pic.width,optimized[name]); verified++;}
+                    if(n<8) await next.click();
+                  }
+                  assert.equal(seen.size,9);
+                  assert.equal(verified,3);
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({state:'hidden'});
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth));
+                  assert.deepEqual(errors,[]);
+                  assert.deepEqual(maps,[]);
+                  console.log(JSON.stringify({lang,width,toc:true,gallery:true,distinctPhotos:9,optimizedPhotos:3,earlyGoogleRequests:0,overflow:0}));
+                } finally {await page.close();}
+              }
+            } finally {await browser.close();}
+          })().catch(err=>{console.error(err);process.exitCode=1;});
+          CHECK_ARTICLE
+          node article-evidence.cjs

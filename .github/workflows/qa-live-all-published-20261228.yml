@@ -1,0 +1,302 @@
+name: Verify all published article HTML on production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-all-published-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.head_ref == 'qa/live-all-published-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: becf882bf716f316da2bca593aa429701022b21e
+          persist-credentials: false
+          sparse-checkout: |
+            content/registry
+            germany
+      - name: Compare live static HTML, sources and sitemap against exact deployed main
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures
+          import json
+          import pathlib
+          import re
+          import subprocess
+          import threading
+          import time
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from collections import Counter
+          from html.parser import HTMLParser
+          
+          ORIGIN = 'https://j-connect-global.com'
+          EXPECTED = 'becf882bf716f316da2bca593aa429701022b21e'
+          VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
+          SKIP = {'script', 'style', 'template'}
+          LIMIT = 4 * 1024 * 1024
+          lock = threading.Lock()
+          last_start = 0.0
+          
+          
+          def norm(value):
+              return re.sub(r'\s+', ' ', value or '').strip()
+          
+          
+          class Snapshot(HTMLParser):
+              def __init__(self, source):
+                  super().__init__(convert_charrefs=True)
+                  self.stack = []
+                  self.body_count = 0
+                  self.title = []
+                  self.text = []
+                  self.meta = []
+                  self.seo_links = []
+                  self.body_links = []
+                  self.all_links = []
+                  self.body_images = []
+                  self.headings = []
+                  self.jsonld = []
+                  self.feed(source)
+                  self.close()
+          
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  is_body = 'article-body' in (a.get('class') or '').split()
+                  if is_body:
+                      self.body_count += 1
+                  inside = is_body or any(f[1] for f in self.stack)
+                  skip = tag in SKIP or any(f[2] for f in self.stack)
+                  heading = None
+                  if tag in {'h1','h2','h3','h4','h5','h6'} and (inside or tag == 'h1'):
+                      heading = [tag, a.get('id', ''), []]
+                      self.headings.append(heading)
+                  ld = [] if tag == 'script' and a.get('type') == 'application/ld+json' else None
+                  if ld is not None:
+                      self.jsonld.append(ld)
+                  if tag == 'meta':
+                      name = (a.get('name') or a.get('property') or '').lower()
+                      if name in {'description','robots','og:title','og:description','og:image','og:url','og:type','twitter:card','twitter:image'}:
+                          self.meta.append((name, a.get('content', '')))
+                  if tag == 'link':
+                      rel = (a.get('rel') or '').lower().split()
+                      if 'canonical' in rel or ('alternate' in rel and a.get('hreflang')):
+                          self.seo_links.append((tuple(rel), a.get('hreflang',''), a.get('href','')))
+                  if tag == 'a' and 'href' in a:
+                      self.all_links.append(a['href'])
+                      if inside and not skip:
+                          self.body_links.append(a['href'])
+                  if tag == 'img' and inside and not skip:
+                      self.body_images.append((a.get('src'), a.get('alt'), a.get('srcset')))
+                  if tag not in VOID:
+                      self.stack.append((tag, inside, skip, heading, ld))
+          
+              def handle_startendtag(self, tag, attrs):
+                  self.handle_starttag(tag, attrs)
+                  if tag not in VOID:
+                      self.handle_endtag(tag)
+          
+              def handle_endtag(self, tag):
+                  for i in range(len(self.stack)-1, -1, -1):
+                      if self.stack[i][0] == tag:
+                          del self.stack[i:]
+                          break
+          
+              def handle_data(self, data):
+                  if not self.stack:
+                      return
+                  for tag, inside, skip, head, ld in self.stack:
+                      if ld is not None:
+                          ld.append(data)
+                  value = norm(data)
+                  if not value:
+                      return
+                  if self.stack[-1][0] == 'title':
+                      self.title.append(value)
+                  if self.stack[-1][1] and not self.stack[-1][2]:
+                      self.text.append(value)
+                  if not self.stack[-1][2]:
+                      for f in self.stack:
+                          if f[3] is not None:
+                              f[3][2].append(value)
+          
+              def article_types(self):
+                  def walk(v):
+                      if isinstance(v, dict):
+                          t = v.get('@type', [])
+                          if isinstance(t, str):
+                              t = [t]
+                          yield from (x for x in t if isinstance(x,str) and x in {'Article','NewsArticle','BlogPosting','TechArticle','LearningResource'})
+                          for x in v.values():
+                              if isinstance(x,(dict,list)):
+                                  yield from walk(x)
+                      elif isinstance(v, list):
+                          for x in v:
+                              yield from walk(x)
+                  return sorted(t for ld in self.jsonld for t in walk(json.loads(''.join(ld))))
+          
+              def comparable(self):
+                  return {
+                      'title': self.title,
+                      'metadata': sorted(self.meta),
+                      'canonical_hreflang': sorted(self.seo_links),
+                      'article_schema_types': self.article_types(),
+                      'article_body_count': self.body_count,
+                      'body_text': self.text,
+                      'body_links': self.body_links,
+                      'body_images': self.body_images,
+                      'headings': self.headings,
+                  }
+          
+          
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+          
+          
+          def fetch(path, expected_type):
+              global last_start
+              u = urllib.parse.urlsplit(ORIGIN + path)
+              if u.scheme != 'https' or u.netloc != 'j-connect-global.com' or not path.startswith('/'):
+                  raise ValueError('Refused non-production URL')
+              for attempt in range(2):
+                  with lock:
+                      delay = 0.45 - (time.monotonic() - last_start)
+                      if delay > 0:
+                          time.sleep(delay)
+                      last_start = time.monotonic()
+                  req = urllib.request.Request(u.geturl(), headers={'User-Agent':'J-Connect static production QA', 'Cache-Control':'no-cache', 'Accept-Encoding':'identity'})
+                  try:
+                      with urllib.request.build_opener(NoRedirect()).open(req, timeout=20) as res:
+                          if res.status != 200 or res.geturl() != u.geturl():
+                              raise ValueError('Unexpected HTTP status or URL')
+                          content_type = res.headers.get_content_type()
+                          if content_type not in expected_type:
+                              raise ValueError('Unexpected content type: '+content_type)
+                          data = res.read(LIMIT+1)
+                          if len(data) > LIMIT:
+                              raise ValueError('Response exceeds QA byte limit')
+                          return data
+                  except urllib.error.HTTPError as e:
+                      if e.code not in {429,500,502,503,504} or attempt == 1:
+                          raise
+                      time.sleep(3)
+                  except (urllib.error.URLError, TimeoutError):
+                      if attempt == 1:
+                          raise
+                      time.sleep(3)
+          
+          
+          def manifest():
+              nonce = str(time.time_ns())
+              m = json.loads(fetch('/deployment-manifest.json?deployment_check='+nonce, {'application/json','text/plain'}))
+              if m.get('commit_sha') != EXPECTED:
+                  raise RuntimeError('Deployment changed or not yet available: '+str(m.get('commit_sha')))
+              return m['commit_sha']
+          
+          
+          def comparable_href(url):
+              parsed = urllib.parse.urlsplit(url)
+              if parsed.scheme not in {'http','https'}:
+                  return url
+              return urllib.parse.urlunsplit((parsed.scheme.lower(), parsed.netloc.lower(), parsed.path.rstrip('/'), parsed.query, parsed.fragment))
+          
+          
+          def examine(item, sitemap):
+              ident, lang, url, visible, sources = item
+              result = Counter(pages_attempted=1)
+              issues = []
+              try:
+                  file = pathlib.Path(url.strip('/')) / 'index.html'
+                  local = Snapshot(file.read_text(encoding='utf-8'))
+                  live = Snapshot(fetch(url, {'text/html'}).decode('utf-8'))
+                  result['http_200'] += 1
+                  if local.body_count != 1 or live.body_count != 1 or not live.text:
+                      issues.append('article-body missing/duplicated/empty')
+                  a, b = local.comparable(), live.comparable()
+                  for key in a:
+                      result[key+'_checks'] += 1
+                      if a[key] != b[key]:
+                          issues.append(key+' differs')
+                      else:
+                          result[key+'_matches'] += 1
+                  canon = [href for rel, _, href in live.seo_links if 'canonical' in rel]
+                  if canon != [ORIGIN+url]:
+                      issues.append('canonical not exact URL')
+                  actual = set(map(comparable_href, live.all_links))
+                  for source in sources:
+                      result['source_checks'] += 1
+                      if comparable_href(source) in actual:
+                          result['source_matches'] += 1
+                      else:
+                          issues.append('missing registry source '+source)
+                  result['sitemap_checks'] += 1
+                  if ((ORIGIN+url) in sitemap) != visible:
+                      issues.append('sitemap flag mismatch')
+                  else:
+                      result['sitemap_matches'] += 1
+                  result['body_image_tags'] += len(live.body_images)
+                  result['body_link_tags'] += len(live.body_links)
+              except Exception as e:
+                  issues.append(type(e).__name__+': '+str(e)[:500])
+              if issues:
+                  result['pages_with_issues'] += 1
+              else:
+                  result['pages_passed'] += 1
+              return result, ident, lang, url, issues
+          
+          
+          def main():
+              actual = subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+              if actual != EXPECTED:
+                  raise RuntimeError('Wrong repository checkout: '+actual)
+              records = []
+              for section in ('living','events','learn-german'):
+                  records.extend(json.loads(pathlib.Path(f'content/registry/{section}.json').read_text(encoding='utf-8')))
+              ids = set()
+              paths = set()
+              items = []
+              for row in records:
+                  if row.get('status') != 'published' or row.get('published') is not True:
+                      continue
+                  ident, ja = row['id'], row['url']
+                  if ident in ids or not ja.startswith('/germany/ja/') or not ja.endswith('/'):
+                      raise RuntimeError('Invalid registry record: '+ident)
+                  ids.add(ident)
+                  for lang, url in [('ja', ja), ('en', ja.replace('/germany/ja/','/germany/en/',1))]:
+                      if url in paths:
+                          raise RuntimeError('Duplicate published URL: '+url)
+                      paths.add(url)
+                      items.append((ident, lang, url, row.get('sitemap_visible') is True, [s['url'] for s in row.get('official_sources',[])]))
+              if len(ids) != 315 or len(items) != 630:
+                  raise RuntimeError('Unexpected published inventory')
+              print('MANIFEST_BEFORE', manifest(), flush=True)
+              s = ET.fromstring(fetch('/sitemap.xml', {'application/xml','text/xml'}))
+              sitemap = {norm(x.text) for x in s.findall('.//{*}url/{*}loc')}
+              if not sitemap:
+                  raise RuntimeError('Empty sitemap')
+              totals = Counter(published_ids=len(ids), published_pages=len(items), sitemap_entries=len(sitemap))
+              problems = []
+              with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+                  for start in range(0,len(items),70):
+                      for result, ident, lang, url, issues in pool.map(lambda item: examine(item,sitemap),items[start:start+70]):
+                          totals.update(result)
+                          if issues:
+                              problems.append((ident,lang,url,issues))
+                              print('ARTICLE_ISSUE',json.dumps([ident,lang,url,issues],ensure_ascii=False),flush=True)
+                      print('MANIFEST_PROGRESS',totals['pages_attempted'],manifest(),flush=True)
+              print('MANIFEST_AFTER',manifest(),flush=True)
+              print('LIVE_ARTICLE_AUDIT_TOTALS',json.dumps(dict(totals),ensure_ascii=False),flush=True)
+              if problems or totals['pages_passed'] != len(items):
+                  raise RuntimeError(f'{len(problems)} pages need investigation; no all-page pass claimed')
+          
+          
+          if __name__ == '__main__':
+              main()
+          PY

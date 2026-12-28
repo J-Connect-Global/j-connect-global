@@ -7,6 +7,7 @@ import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { parse } from 'parse5';
 import { chromium } from '@playwright/test';
+import { familySlugs, routeSlot, resolveAd, validateConfig } from '../assets/js/advertising-policy.mjs';
 
 
 const root = await mkdtemp(join(tmpdir(), 'jc-pages-rehearsal-'));
@@ -23,6 +24,7 @@ async function inventory(dir) {
     if (!name.isFile()) continue;
     const path = format(relative(dir, file));
     assert(!/(^|\/)(?:private-records.*|advertising-admin.*|\.env.*|.*\.pem|_worker\.js|_routes\.json)$/i.test(path), path);
+    assert(!/(^|\/)tools\/advertising\/|(^|\/)\.jconnect-advertising\/|(^|\/)metrics\.mjs$/i.test(path), path);
     paths.push(path);
   }
   return paths.sort();
@@ -292,7 +294,24 @@ const capacity={
 };
 console.log('Capacity scenarios (not forecasts)',JSON.stringify(capacity));
 if (currentBytes>=0.95*sourceLimit) console.log('Recheck GitHub Pages size before increasing stored media.');
-assert.equal(JSON.parse(await read('assets/data/advertising.json')).config.campaigns.length,0);
+const adManifest=JSON.parse(await read('assets/data/advertising.json'));
+const eligible=familySlugs(JSON.parse(await readFile('content/registry/living.json','utf8')));
+assert.deepEqual(adManifest.familySlugs,eligible);
+const adConfig=validateConfig(adManifest.config,eligible);
+assert.deepEqual(adConfig.campaigns,[]);
+assert.equal(adConfig.approval,null);
+for(const lang of ['ja','en']) {
+  const placements=[];
+  for(const slug of eligible) {
+    const path='/germany/'+lang+'/living/'+slug+'/';
+    const html=await read(path.slice(1)+'index.html');
+    assert(html.includes('article-opening-context') && html.includes('/assets/js/advertising.mjs'),path);
+    const slot=resolveAd(adConfig,routeSlot(path,'',eligible));
+    if(slot) placements.push([slug,slot.type]);
+  }
+  assert.deepEqual(placements,[['nrw-family-day-trips','house']]);
+  console.log('Family article scope checked',lang,eligible.length,'articles; one trial');
+}
 console.log(JSON.stringify({before:before.length,after:after.length,clips:ids.length,packs,biggest,largestSharedPack,standalone,maxOverfetch,max,total,videos,html:after.filter(p=>p.endsWith('.html')).length,allClipSlicesIdentical:true}));
 execFileSync(process.execPath,['scripts/validate-production-seo.mjs','--site-dir',site],{stdio:'inherit'});
 

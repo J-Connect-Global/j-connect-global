@@ -133,6 +133,8 @@ jobs:
           assert.equal(data.config.house.list,true);
           assert.deepEqual(data.config.house.articleSlugs,['nrw-family-day-trips']);
           assert(data.familySlugs.includes('nrw-family-day-trips'));
+          const nonTrial='germany-new-year-family-trips';
+          assert(data.familySlugs.includes(nonTrial) && !data.config.house.articleSlugs.includes(nonTrial));
           for(const asset of ['assets/css/advertising.css','assets/js/advertising-policy.mjs']){
             const expected=await readFile(asset,'utf8');
             assert((await (await get('/'+asset)).text())===expected,'Production asset mismatch: '+asset);
@@ -184,6 +186,21 @@ jobs:
                   const box=await slot.boundingBox();
                   assert(box && box.x>=-1 && box.x+box.width<=width+1 && box.height>0);
                 }
+                // Do not pass an absent-slot check until the article, renderer,
+                // manifest and dynamic ad stylesheet have actually loaded.
+                const [article,settings]=await Promise.all([
+                  page.goto(origin+base+'living/'+nonTrial+'/',{waitUntil:'load'}),
+                  page.waitForResponse(r=>r.url()===origin+'/assets/data/advertising.json',{timeout:15000})
+                ]);
+                assert.equal(article.status(),200);
+                assert.equal(new URL(page.url()).pathname,base+'living/'+nonTrial+'/');
+                assert.equal(settings.status(),200);
+                assert.deepEqual(await settings.json(),data);
+                await page.locator('main .article-opening-context').first().waitFor({state:'attached'});
+                await page.waitForFunction(()=>!!document.querySelector('link[href="/assets/css/advertising.css"]')?.sheet);
+                await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done()))));
+                assert.equal(await page.locator('.jc-ad').count(),0,'Unexpected ad on non-trial family article');
+                console.log('Non-trial family article passed',lang,width);
                 await page.goto(origin+base+'advertising/',{waitUntil:'domcontentloaded'});
                 assert.equal(await page.locator('.ad-plan').count(),3);
                 assert.equal(await page.locator('.ad-inquiry').getAttribute('href'),base+'contact/');
@@ -214,7 +231,7 @@ jobs:
                 }
                 console.log('Production recruitment and guide passed',lang,width);
               }
-              assert(verifiedModules>=4 && (await Promise.all(moduleChecks)).every(Boolean),'Unexpected ad JS in browser');
+              assert(verifiedModules>=6 && (await Promise.all(moduleChecks)).every(Boolean),'Unexpected ad JS in browser');
               await page.close();
             }
           } finally { await browser.close(); }

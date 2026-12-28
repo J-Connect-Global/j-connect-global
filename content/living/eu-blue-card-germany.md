@@ -1,9 +1,9 @@
 ---
 id: "L072"
-title: "ドイツのEUブルーカードとは｜2026年の年収の条件、ほかの滞在許可との違い、家族と永住"
+title: "ドイツのEUブルーカード｜2026・2027年の年収条件、滞在許可、家族と永住"
 slug: "eu-blue-card-germany"
 category: "役所・滞在"
-summary: "EUブルーカードの2026年年収条件、2027年の公表状況、6か月以上の雇用、最初の12か月の転職届、家族の呼び寄せ、21・27か月で永住を申請する条件を整理します。"
+summary: "2026年・2027年の公表済み年収基準、6か月以上の雇用、最初の12か月の転職届、家族の呼び寄せ、21・27か月で永住を申請する条件を解説します。"
 status: "published"
 published: true
 published_at: "2026-10-29"
@@ -36,7 +36,7 @@ official_sources:
     url: "https://www.bamf.de/DE/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Familie/NachzugZuDrittstaatlern/nachzug-zu-drittstaatlern-node.html"
 ---
 
-# ドイツのEUブルーカードとは｜2026年の年収の条件、ほかの滞在許可との違い、家族と永住
+# ドイツのEUブルーカード｜2026・2027年の年収条件、滞在許可、家族と永住
 
 EUブルーカード（Blaue Karte EU）は、大学などを卒業した専門職の人が、一定以上の年収でドイツで働くための滞在許可です。現地採用で働く日本人がよく使う滞在許可の一つです。
 

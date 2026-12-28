@@ -1,0 +1,24 @@
+name: Check mobile news archive navigation
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-news-pagination-archive-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  archive:
+    if: github.head_ref == 'qa/news-pagination-archive-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser -- scripts/browser-tests/christmas-together-news.english-edition.mjs --retries=0

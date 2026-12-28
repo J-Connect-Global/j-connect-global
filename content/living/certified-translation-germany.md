@@ -146,6 +146,6 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - [戸籍法施行令第2条：外国語の書類の翻訳](https://www.gesetze-im-internet.de/pstv/__2.html)（2026年11月14日確認）
 - [NRW州司法：通訳・翻訳者](https://www.justiz.nrw/Gerichte_Behoerden/anschriften/dolmetscher__u_uebersetzer)：NRW州では、翻訳者の認定（Ermächtigung）の申請と問い合わせは州内の上級地方裁判所が受け付ける。根拠はNRW州司法法第33〜39条と裁判所通訳者法（2026年11月15日確認）
 - [州司法当局の通訳・翻訳者データベース](https://www.justiz-dolmetscher.de/)：全国の認定翻訳者を、名前・地域・言語で検索できる（2026年11月15日確認）
-- [戸籍法第18条：出生の通知期限](https://www.gesetze-im-internet.de/pstg/__18.html)（2026年12月28日個別確認）
-- [戸籍法第20条：医療機関等での出生通知](https://www.gesetze-im-internet.de/pstg/__20.html)（2026年12月28日個別確認）
-- [連邦情報セキュリティ庁（BSI）：電子メールの安全な利用（PDF）](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Internetsicherheit/isi_mail_client_leitlinie_pdf.pdf?__blob=publicationFile&v=1)（2026年12月28日個別確認）
+- [戸籍法第18条：出生の通知期限](https://www.gesetze-im-internet.de/pstg/__18.html)（2026年12月28日確認）
+- [戸籍法第20条：医療機関等での出生通知](https://www.gesetze-im-internet.de/pstg/__20.html)（2026年12月28日確認）
+- [連邦情報セキュリティ庁（BSI）：電子メールの安全な利用（PDF）](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Internetsicherheit/isi_mail_client_leitlinie_pdf.pdf?__blob=publicationFile&v=1)（2026年12月28日確認）

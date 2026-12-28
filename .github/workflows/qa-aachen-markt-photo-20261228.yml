@@ -1,0 +1,98 @@
+name: Verify the Aachen market gallery
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-aachen-markt-photo-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/aachen-markt-photo-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts && npx playwright install --with-deps chromium
+      - name: Verify the Aachen Markt photograph in both editions
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8769 --bind 127.0.0.1 >/tmp/qa-http.log 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          for n in 1 2 3 4 5; do
+            if curl -fsS http://127.0.0.1:8769/ >/dev/null; then break; fi
+            sleep 1
+          done
+          cat > article-evidence.cjs <<'CHECK_ARTICLE'
+          const { chromium } = require('@playwright/test');
+          const assert = require('node:assert/strict');
+          
+          (async () => {
+            const browser = await chromium.launch({});
+            try {
+              for (const lang of ['ja','en']) for (const width of [390,768,1440]) {
+                const page = await browser.newPage({viewport:{width,height:900}});
+                const errors = [], maps = [];
+                page.on('pageerror', e => errors.push(e.message));
+                page.on('request', r => {if (/maps\.google|maps\.googleapis|www\.google\.com\/maps/.test(r.url())) maps.push(r.url());});
+                try {
+                  const path = '/germany/'+lang+'/events/aachen-christmas-market-2026-guide/';
+                  assert.equal((await page.goto('http://127.0.0.1:8769'+path,{waitUntil:'domcontentloaded'})).status(),200);
+                  assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                  assert.equal(new URL(await page.locator('link[rel=canonical]').getAttribute('href')).pathname,path);
+                  const article = page.locator('.article-body');
+                  const plain = await article.innerText();
+                  for (const token of (lang==='ja'?['2027年1月1日10:00〜18:00は入館無料','2027年11月19日〜12月23日','Katschhof 1']:['free admission from 10:00 to 18:00 on 1 January 2027','19 November to 23 December 2027','Katschhof 1'])) assert(plain.includes(token),token);
+                  for (const href of ['https://www.aachen.de/externe-datenquellen/kulturkalender-aachen/centrecharlemagne-13499%3A0/','https://centre-charlemagne.eu/besuch/oeffnungszeiten-und-eintrittspreise/','https://www.aachen-tourismus.de/aachenfuehrungen/guide/detail/TUR00020111086722590?lang=en']) assert(await article.locator('a[href="'+href+'"]').count(),href);
+                  const tocMobile=page.locator('.article-mobile-toc summary');
+                  if(await tocMobile.isVisible())await tocMobile.click();
+                  const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                  const href=await toc.getAttribute('href');
+                  await toc.click();
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(href));
+                  const gallery=article.locator('[data-article-gallery]').first();
+                  await gallery.scrollIntoViewIfNeeded();
+                  await article.locator('[data-article-gallery].is-gallery-ready').first().waitFor({state:'visible',timeout:15000});
+                  const entry=gallery.locator('a.article-inline-image-zoom').filter({visible:true}).first();
+                  assert(await entry.locator('img').evaluate(async img=>{await img.decode();return img.naturalWidth>0&&img.alt.length>0;}));
+                  await entry.click();
+                  const dialog=page.locator('#jc-article-image-dialog[open]');
+                  const image=dialog.locator('img');
+                  await image.waitFor();
+                  const first=await image.getAttribute('src');
+                  await dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true}).click();
+                  assert.notEqual(await image.getAttribute('src'),first);
+                  await page.keyboard.press('ArrowLeft');
+                  assert.equal(await image.getAttribute('src'),first);
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({state:'hidden'});
+                  await page.route(/aachen-christmas-market-2026-guide-venue-galleries/, route => route.continue());
+                  const creditLink='https://commons.wikimedia.org/wiki/File:Aachen_Rathaus_Karlsbrunnen_Winter.jpg';
+                  const newPhoto=article.locator('a.article-inline-image-zoom[href$="/aachen-venue-1-markt-karlsbrunnen-2010.webp"]');
+                  const morePhotos=gallery.locator('button, summary').filter({hasText:lang==='ja'?/写真をもっと|すべての写真|写真を見る|写真/ :/photos|gallery/i}).filter({visible:true}).first();
+                  if(!(await newPhoto.filter({visible:true}).count()) && await morePhotos.isVisible()) await morePhotos.click();
+                  await newPhoto.first().scrollIntoViewIfNeeded();
+                  assert(await newPhoto.locator('img').first().evaluate(async img=>{await img.decode();return img.naturalWidth>=480&&img.alt.length>0;}));
+                  assert(await article.locator('a[href="'+creditLink+'"]').count());
+                  await newPhoto.first().click();
+                  const newLarge=dialog.locator('img');
+                  await newLarge.waitFor();
+                  assert.equal(await newLarge.evaluate(async img=>{await img.decode();return img.naturalWidth;}),960);
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({state:'hidden'});
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth));
+                  assert.deepEqual(errors,[]);
+                  assert.deepEqual(maps,[]);
+                  console.log(JSON.stringify({lang,width,toc:true,gallery:true,karlsbrunnen:true,officialLinks:3,earlyGoogleRequests:0,overflow:0}));
+                } finally {await page.close();}
+              }
+            } finally {await browser.close();}
+          })().catch(err=>{console.error(err);process.exitCode=1;});
+          CHECK_ARTICLE
+          node article-evidence.cjs

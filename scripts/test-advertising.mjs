@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import {mkdtemp,writeFile,mkdir,readFile,rm,cp} from 'node:fs/promises';
+import {mkdtemp,writeFile,mkdir,rm,cp} from 'node:fs/promises';
+import {crc32,deflateSync} from 'node:zlib';
 import os from 'node:os';
 import path from 'node:path';
 import {generateKeyPairSync,sign} from 'node:crypto';
@@ -44,17 +45,62 @@ const dir=await mkdtemp(path.join(os.tmpdir(),'jc-ads-'));
 try{
   for(const file of protectedFiles){await mkdir(path.dirname(path.join(dir,file)),{recursive:true});await cp(file,path.join(dir,file));}
   await mkdir(path.join(dir,'assets/img/advertising'),{recursive:true});
-  // Minimal header fixtures for deterministic format/dimension validation only.
-  for(const [suffix,w,h] of [['desktop',728,90],['mobile',320,100]]) {
-    const b=Buffer.alloc(32);Buffer.from([137,80,78,71,13,10,26,10]).copy(b);b.writeUInt32BE(w,16);b.writeUInt32BE(h,20);
-    await writeFile(path.join(dir,'assets/img/advertising/test-'+suffix+'.png'),b);
+  function pngChunk(type,data) {
+    const chunk=Buffer.alloc(12+data.length);
+    chunk.writeUInt32BE(data.length);chunk.write(type,4);data.copy(chunk,8);
+    chunk.writeUInt32BE(crc32(chunk.subarray(4,-4)),8+data.length);
+    return chunk;
   }
+  function png(w,h,extra=[]) {
+    const header=Buffer.alloc(13);
+    header.writeUInt32BE(w);header.writeUInt32BE(h,4);header[8]=8; // grayscale
+    return Buffer.concat([Buffer.from([137,80,78,71,13,10,26,10]),pngChunk('IHDR',header),...extra,
+      pngChunk('IDAT',deflateSync(Buffer.alloc((w+1)*h))),pngChunk('IEND',Buffer.alloc(0))]);
+  }
+  const mobileFile=path.join(dir,'assets/img/advertising/test-mobile.png');
+  await writeFile(path.join(dir,'assets/img/advertising/test-desktop.png'),png(728,90));
+  async function checkMobile(file,data,rejection) {
+    const sample=structuredClone(candidate);
+    sample.campaigns[0].creatives.ja.mobile='/assets/img/advertising/'+file;
+    await writeFile(path.join(dir,'assets/img/advertising',file),data);
+    if(rejection)await assert.rejects(approvalPayload(sample,dir),rejection);
+    else await approvalPayload(sample,dir);
+  }
+  const control=Buffer.alloc(8);control.writeUInt32BE(2);
+  await checkMobile('test-mobile.png',png(320,100,[pngChunk('acTL',control)]),/Animated PNG/);
+  await checkMobile('test-mobile.png',png(320,100).subarray(0,-1),/Invalid PNG/);
+  await checkMobile('test-mobile.webp',png(320,100),/Unsupported/);
+  // Structural WebP fixtures exercise the container parser, not a pixel decoder.
+  function riffChunk(type,data) {
+    const chunk=Buffer.alloc(8+data.length+data.length%2);
+    chunk.write(type);chunk.writeUInt32LE(data.length,4);data.copy(chunk,8);
+    return chunk;
+  }
+  function webp(flags,extra=[]) {
+    const header=Buffer.alloc(12),canvas=Buffer.alloc(10);
+    header.write('RIFF');header.write('WEBP',8);
+    canvas[0]=flags;canvas.writeUIntLE(319,4,3);canvas.writeUIntLE(99,7,3);
+    const image=Buffer.concat([header,riffChunk('VP8X',canvas),...extra,riffChunk('VP8L',Buffer.from([47,63,193,24,0]))]);
+    image.writeUInt32LE(image.length-8,4);
+    return image;
+  }
+  // JPEG SOF0 header with the same mobile dimensions.
+  const jpeg=Buffer.alloc(32);Buffer.from([255,216,255,192,0,11,8,0,100,1,64]).copy(jpeg);
+  await checkMobile('test-mobile.jpg',jpeg,null);
+  await checkMobile('test-mobile.webp',webp(0),null);
+  await checkMobile('test-mobile.webp',webp(2),/Animated WebP/);
+  for(const type of ['ANIM','ANMF']) {
+    await checkMobile('test-mobile.webp',webp(0,[riffChunk('JUNK',Buffer.alloc(1)),riffChunk(type,Buffer.alloc(6))]),/Animated WebP/);
+  }
+  await checkMobile('test-mobile.webp',webp(0,[riffChunk('JUNK',Buffer.from('ANIM ANMF'))]),null);
+  await checkMobile('test-mobile.webp',webp(0).subarray(0,-1),/Invalid WebP/);
+  await writeFile(mobileFile,png(320,100,[pngChunk('tEXt',Buffer.from('Comment\0acTL'))]));
   const {privateKey,publicKey}=generateKeyPairSync('ed25519');
   const signed={...candidate,approval:sign(null,await approvalPayload(candidate,dir),privateKey).toString('base64')};
   const key=publicKey.export({type:'spki',format:'pem'});
   await requireAdvertisingApproval(signed,{rootDir:dir,publicKey:key});
   await assert.rejects(requireAdvertisingApproval({...signed,campaigns:[{...demo,endsAt:'2027-05-01T00:00:00Z'}]},{rootDir:dir,publicKey:key}),/signature/);
-  const bytes=await readFile(path.join(dir,'assets/img/advertising/test-mobile.png')); bytes[29]=1;await writeFile(path.join(dir,'assets/img/advertising/test-mobile.png'),bytes);
+  await writeFile(mobileFile,png(320,100));
   await assert.rejects(requireAdvertisingApproval(signed,{rootDir:dir,publicKey:key}),/signature/);
   const store=emptyStore();store.contracts.push({id:demo.id,advertiser:'Private example',contact:'example@example.com',kind:'banner',status:'agreed',amountCents:3000,start:'2027-01-01',end:'2027-04-01',renewal:'2027-03-01',invoiceNumber:'TEST',invoiceStatus:'issued',note:'Private note',campaign:demo});
   store.reports.push({campaign:demo.id,placement:'family-list',language:'ja',start:'2027-01-01',end:'2027-01-07',impressions:200,clicks:5});

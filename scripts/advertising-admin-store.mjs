@@ -6,8 +6,13 @@ export const emptyStore=()=>({version:1,contracts:[],reports:[]});
 const isoDate=/^\d{4}-\d{2}-\d{2}$/;
 const day=v=>typeof v==='string'&&isoDate.test(v)&&!Number.isNaN(Date.parse(v))&&new Date(v).toISOString().slice(0,10)===v;
 const short=(v,n=250)=>typeof v==='string'&&v.length<=n&&!/[\x00-\x1f\x7f]/.test(v);
-export function validateStore(store,slugs,house) {
+const berlinDay=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'});
+const berlin=iso=>berlinDay.format(new Date(iso));
+export function validateStore(store,slugs,house,previous=null) {
   if(!store||store.version!==1||!Array.isArray(store.contracts)||!Array.isArray(store.reports)||store.contracts.length>2000||store.reports.length>10000)throw Error('Invalid private record file');
+  // Only the local server supplies previous records from disk. Keep old dates
+  // editable without silently extending them or blocking unrelated corrections.
+  const saved=new Map((previous?.contracts??[]).map(item=>[item.id,item]));
   const ids=new Set();
   for(const item of store.contracts) {
     if(!item||!short(item.id,80)||!item.id||ids.has(item.id)||!short(item.advertiser)||!item.advertiser||
@@ -21,10 +26,17 @@ export function validateStore(store,slugs,house) {
     if(item.campaign!==null) {
       if(item.kind!=='banner'||item.campaign.id!==item.id)throw Error('Campaign ID does not match the contract');
       validateConfig({schemaVersion:1,house,campaigns:[item.campaign],approval:null},slugs);
-      // Dates in the contract are Berlin business dates; campaign exact UTC times
-      // must refer to the same calendar days or the following exclusive end.
-      const berlin=iso=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(iso));
-      if(berlin(item.campaign.startsAt)!==item.start || ![item.end,new Date(Date.parse(item.end)+86400000).toISOString().slice(0,10)].includes(berlin(item.campaign.endsAt)))throw Error('Campaign dates disagree with contract '+item.id);
+      const {startsAt,endsAt}=item.campaign;
+      const prior=saved.get(item.id);
+      const unchanged=prior?.end===item.end && prior.start===item.start &&
+        prior.campaign?.endsAt===endsAt && prior.campaign.startsAt===startsAt;
+      // Preserve same-day cutoffs. The only allowed later instant is the
+      // following local midnight: its preceding millisecond is still on end.
+      const lastDay=berlin(endsAt);
+      const validEnd=lastDay===item.end || berlin(Date.parse(endsAt)-1)===item.end;
+      const legacyEnd=unchanged && lastDay===new Date(Date.parse(item.end)+86400000).toISOString().slice(0,10);
+      if(berlin(startsAt)!==item.start || !(validEnd || legacyEnd))
+        throw Error('Campaign dates: '+item.id+' の配信期間を確認してください。終了はベルリン時間の契約終了日当日か、その翌日0時ちょうどまでです。');
     }
   }
   for(const row of store.reports) {
@@ -37,8 +49,10 @@ export function validateStore(store,slugs,house) {
 export function publicExport(store,slugs,house) {
   // A record cannot publish itself: an owner explicitly exports the candidate,
   // then the release signer approves exact config and creative bytes.
-  const campaigns=store.contracts.filter(c=>c.kind==='banner'&&c.campaign&&['agreed','active'].includes(c.status))
-    .map(c=>({...c.campaign,enabled:true}));
+  const selected=store.contracts.filter(c=>c.kind==='banner'&&c.campaign&&['agreed','active'].includes(c.status));
+  // No legacy allowance when exporting a release candidate.
+  validateStore({...emptyStore(),contracts:selected},slugs,house);
+  const campaigns=selected.map(c=>({...c.campaign,enabled:true}));
   return validateConfig({schemaVersion:1,house,campaigns,approval:null},slugs);
 }
 export function reportTotals(rows) {

@@ -6,9 +6,25 @@ for (const language of ['ja', 'en']) {
     const hub = `/germany/${language}/events/`;
     const route = `${hub}news/nrw-christmas-together-2026/`;
     await openRoute(page, hub);
-    await expect(page.locator(`a[href="${route}"]`).first()).toBeVisible();
+    const grid = page.locator('#newsGrid');
+    const link = grid.locator(`a[href="${route}"]`);
+    await expect(link).toHaveCount(1);
 
-    await openRoute(page, route);
+    // Mobile news lists show twelve eligible cards at a time. An older article
+    // must remain reachable through the actual list controls as newer items arrive.
+    const more = page.locator('#newsGrid + .jc-show-more');
+    const maxExpansions = Math.ceil(await grid.locator('[data-news-card]').count() / 12);
+    for (let i = 0; i < maxExpansions && !(await link.isVisible()); i++) {
+      await expect(more).toBeVisible();
+      await more.click();
+    }
+    await expect(link).toBeVisible();
+    const [response] = await Promise.all([
+      page.waitForNavigation({ waitUntil: 'load' }),
+      link.click(),
+    ]);
+    expect(response?.ok(), `Opening ${route} from the news list failed`).toBe(true);
+    await expect(page).toHaveURL(new URL(route, page.url()).href);
     const body = page.locator('.article-body');
     await expect(body).toBeVisible();
     const venues = body.locator('table').first();

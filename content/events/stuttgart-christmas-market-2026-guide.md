@@ -128,12 +128,11 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 ### ① マルクト広場（Marktplatz）：屋根飾りと街のにぎわい [Google マップ](https://www.google.com/maps/search/?api=1&query=48.77516,9.17843)
 
 :::market-venue-gallery
-![マルクト広場を囲む建物、大きなクリスマスツリー、飾り付けた屋台の屋根を見渡す実写真](/assets/img/events/stuttgart-marktplatz-real-20261206.webp "① マルクト広場。広場全体に屋台が並び、屋根の上にも飾りが広がります。")
+![市庁舎から見渡したマルクト広場。飾りを載せた屋台の屋根が広場を埋める（2024年撮影）](/assets/images/events/stuttgart-marktplatz-rathaus-overlook-2024.webp "① マルクト広場。市庁舎から見下ろすと、飾りを載せた屋台の屋根が広場を埋めます（2024年撮影）。")
 ![シュトゥットガルトのマルクト広場で屋台の屋根に並ぶサンタと飾り（2019年撮影）](/assets/images/events/stuttgart-market-gallery-09.webp "シュトゥットガルトのマルクト広場で屋台の屋根に並ぶサンタと飾り（2019年撮影）")
 ![シュトゥットガルトのマルクト広場で青く光る屋台の屋根飾り（2023年撮影）](/assets/images/events/stuttgart-market-gallery-10.webp "シュトゥットガルトのマルクト広場で青く光る屋台の屋根飾り（2023年撮影）")
 ![シュトゥットガルトのマルクト広場。市庁舎の足元に並ぶ屋台と灯り（2013年撮影）](/assets/images/events/stuttgart-venue-1-marktplatz-lit-stalls-20261223.webp "シュトゥットガルトのマルクト広場。市庁舎の足元に並ぶ屋台と灯り（2013年撮影）")
 ![マルクト広場の屋台越しに見上げた市庁舎の時計塔（2013年撮影）](/assets/images/events/stuttgart-venue-1-marktplatz-town-hall-tower-20261223.webp "マルクト広場の屋台越しに見上げた市庁舎の時計塔（2013年撮影）")
-![市庁舎から見渡したマルクト広場。飾りを載せた屋台の屋根が広場を埋める（2024年撮影）](/assets/images/events/stuttgart-marktplatz-rathaus-overlook-2024.webp "市庁舎から見渡したマルクト広場。飾りを載せた屋台の屋根が広場を埋める（2024年撮影）")
 ![屋台が並ぶマルクト広場への通りから見た市庁舎の時計塔。正面の窓がアドベントカレンダーに（2014年撮影）](/assets/images/events/stuttgart-marktplatz-clocktower-stalls-2014.webp "屋台が並ぶマルクト広場への通りから見た市庁舎の時計塔。正面の窓がアドベントカレンダーに（2014年撮影）")
 ![マルクト広場の屋台越しに見える市庁舎。夜は窓のアドベントカレンダーとツリーに灯りがともる（2018年撮影）](/assets/images/events/stuttgart-marktplatz-advent-windows-2018.webp "マルクト広場の屋台越しに見える市庁舎。夜は窓のアドベントカレンダーとツリーに灯りがともる（2018年撮影）")
 ![マルクト広場に並ぶ常緑樹や白い馬で飾った屋台の屋根。奥にシュティフト教会の塔（2008年撮影）](/assets/images/events/stuttgart-marktplatz-decorated-roofs-2008.webp "マルクト広場に並ぶ常緑樹や白い馬で飾った屋台の屋根。奥にシュティフト教会の塔（2008年撮影）")

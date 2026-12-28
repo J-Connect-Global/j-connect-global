@@ -7,7 +7,7 @@ city: "NRW・ドイツ全土"
 location: "参加する歴史建築・産業遺産・インフラ施設"
 event_date: "2026-09-13"
 published_at: "2026-08-29"
-updated_at: "2026-08-30"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 next_review: "2027-03-01"
 summary: "2026年9月13日のドイツ公開文化財の日を、普段入れない建物を見るだけでなく、保存の理由、働いた人、都市を支えた交通・水道・産業のつながりから楽しむガイドです。"
@@ -26,6 +26,14 @@ official_sources:
     url: "https://www.tag-des-offenen-denkmals.de/"
   - title: "Deutsche Stiftung Denkmalschutz：2026年開催案内"
     url: "https://www.denkmalschutz.de/denkmale-erleben/tag-des-offenen-denkmals/tag-des-offenen-denkmals-2026.html"
+  - title: "公開文化財の日：2027年テーマ（2026年12月28日確認）"
+    url: "https://www.tag-des-offenen-denkmals.de/motto"
+  - title: "ケルン市立博物館：2027年9月11・12日の開催案内（2026年12月28日確認）"
+    url: "https://www.koelnisches-stadtmuseum.de/entdecken/tag-des-offenen-denkmals/"
+  - title: "アーヘン市：2027年9月12日の開催案内（2026年12月28日確認）"
+    url: "https://www.aachen.de/in-aachen-leben/planen-bauen/denkmalpflege-und-archaeologie/news/tag-des-offenen-denkmals/"
+  - title: "ツォルフェアアイン財団：旧ボイラー棟の新しい用途（2026年12月28日確認）"
+    url: "https://www.zollverein.de/erleben/faszination-unesco-welterbe-zollverein/stachelhaus-kesselhaus/"
 ---
 
 # ドイツ公開文化財の日2026｜建物の向こうにある暮らしとインフラを読む
@@ -35,6 +43,16 @@ official_sources:
 [公開文化財の日の次回テーマ](https://www.tag-des-offenen-denkmals.de/)
 
 この記事は、2026年9月13日のドイツ公開文化財の日を、普段入れない建物を数多く回る催しではなく、建物を残す理由と、その場所を使った人々の暮らしを知る一日として紹介します。建築の専門知識がない人、家族で地域史に触れたい人にも向くガイドです。2026年のテーマであるインフラの「つながり」を、駅、橋、水道、工場、住宅などからどう読むかが分かります。
+
+## 2027年に初めて行くなら
+
+2027年の全国開催日は9月12日（日）です。ケルン市立博物館は9月11日（土）と12日（日）の2日間、アーヘン市は12日（日）に予定していると案内しています。2026年の地図やプログラムは過去の参加施設を調べる資料として使えますが、2027年の公開時間や入場資格が同じとは限りません。
+
+2027年のテーマは「Gemeinschaftsräume: Kirchen in Gefahr（集いの場：危機にある教会）」です。教会だけでなく、地域の会館や旧学校、食堂など、人が集まってきた場所の用途がどう変わるかも見る視点になります。信仰の有無を問わず、建物を使ってきた人と今後の維持を支える人に着目すると、建築の見学が地域社会の理解につながります。
+
+例えばケルンで土曜と日曜に分けるなら、まず短いガイドツアーを1件予約し、同じ地区の自由見学をもう1件候補にします。子ども連れや段差が気になる場合は、2027年の公開情報が出てから所要時間・トイレ・階段・予約条件を確認し、無理のない組合せにしましょう。
+
+[ケルンの2027年案内](https://www.koelnisches-stadtmuseum.de/entdecken/tag-des-offenen-denkmals/)・[アーヘンの2027年案内](https://www.aachen.de/in-aachen-leben/planen-bauen/denkmalpflege-und-archaeologie/news/tag-des-offenen-denkmals/)
 
 ## どんな日？
 
@@ -69,6 +87,10 @@ official_sources:
 NRWには、炭鉱、製鉄、港、運河、鉄道など産業化の記憶が多く残ります。巨大な機械やレンガ建築だけでなく、そこで働いた人の移住、労働、住宅、余暇まで含めて一つの文化景観です。
 
 現在は美術館、公園、創作拠点として使われる施設もあります。保存とは時間を止めることではなく、新しい用途を与えながら、過去の痕跡をどこまで読めるようにするかという選択です。
+
+実例：エッセンのツォルフェアアインでは、かつて蒸気を生み出すために使われたボイラー棟に、現在はRed Dot Design Museumが入っています。巻上機などの設備が働いていた時代の用途と、新しい用途を比べると、産業遺産の保存が設備の展示だけではないことが分かります。これは建物の見方の例で、2027年の公開文化財の日への参加や特別見学を示すものではありません。
+
+![エッセンのツォルフェアアイン炭鉱に残る巻上機](/assets/images/living/weekend-travel-01-03.webp "2013年撮影の実写真。ツォルフェアアイン炭鉱の巻上機。2027年の公開イベントを示す写真ではありません。")
 
 ## ガイドの言葉が全部分からなくても
 

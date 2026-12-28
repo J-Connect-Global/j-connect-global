@@ -78,5 +78,15 @@
   "オンライン住民登録の公式窓口": "official online registration portal",
   "と": " with the ",
   "住民登録の持ち物一覧": "address registration checklist",
-  "を見比べ、オンラインで入力する情報と窓口に持参する原本に分けて準備しましょう。": ". Separate information to enter online from originals to bring to an appointment."
+  "を見比べ、オンラインで入力する情報と窓口に持参する原本に分けて準備しましょう。": ". Separate information to enter online from originals to bring to an appointment.",
+  "デュッセルドルフ市：主住居の位置づけ変更（2026年12月28日確認）": "City of Düsseldorf: changing primary residence status (checked 28 December 2026)",
+  "デュッセルドルフ市：住居登録の窓口・必要書類（2026年12月28日確認）": "City of Düsseldorf: residence registration appointments and documents (checked 28 December 2026)",
+  "連邦住民登録法第21条：複数住居と主住居の変更（2026年12月28日確認）": "Federal Registration Act, section 21: multiple residences and changes of primary residence (checked 28 December 2026)",
+  "連邦住民登録法第22条：主住居の決定（2026年12月28日確認）": "Federal Registration Act, section 22: determining primary residence (checked 28 December 2026)",
+  "すでに登録した2つの住居の位置づけが変わったら": "What if the status of two already registered homes changes?",
+  "例えば、結婚していない人がドイツ国内の自宅とデュッセルドルフの仕事用の部屋をともに登録し、その後デュッセルドルフで過ごす時間が長くなったとします。新しい住居に入居する手続きではなく、主住居の変更（Statuswechsel）が必要かを確認しましょう。別居状態にない既婚者などは、家族が主に使用する住居を基準とする特則があるため、単純に本人の滞在日数だけでは判断できません。": "For example, an unmarried person has registered both a home elsewhere in Germany and a room in Düsseldorf for work, and later starts spending more time in Düsseldorf. Instead of registering a new home, check whether you need to change your primary residence status (Statuswechsel). For married people who are not permanently separated, special rules generally use the family's predominantly used home, so an individual's number of nights alone does not determine the answer.",
+  "主住居が変わった場合は、新しい主住居を担当する登録当局へ2週間以内に届け出ます。デュッセルドルフ市は、すでに登録済みの住居の位置づけを変更するだけなら、入居証明書を取り直す必要はないと案内しています。": "If the primary residence changes, notify the registration authority responsible for the new primary residence within two weeks. Düsseldorf states that another housing-provider move-in confirmation is not required merely to change the status of homes already registered.",
+  "一方、副住居だけを退去し、新たな住居へ入居しない場合は、連邦住民登録法第21条により、副住居または主住居（唯一の住居）の登録当局へ届け出ます。新規登録、位置づけ変更、退去の届出を区別して、該当する窓口を選んでください。": "If you leave only a secondary home and do not move into a new one, section 21 of the Federal Registration Act requires you to notify the authority responsible for either the secondary home or your primary (or sole remaining) residence. Distinguish a new registration, a status change and a notice of departure when choosing the relevant service.",
+  "オンラインが使えない場合の窓口": "Where to go if the online service is unavailable",
+  "デュッセルドルフで新しい部屋を登録する場合は、市のBürgerbüro（住民サービス窓口）の予約案内を確認してください。入居証明書と身分証明書を準備します。本人が来庁できない場合は、本人署名済みの登録用紙と委任状を持った代理人による提出も市の案内にあります。代理人の身分証明書など、持参書類は予約前に確認しましょう。": "To register a new room in Düsseldorf, consult the city's Bürgerbüro (citizens' service office) appointment information. Prepare your housing-provider confirmation and identification. If you cannot attend in person, the city also describes submission by an authorised representative with your signed registration form and written authorisation. Check the required documents, including the representative's identification, before booking."
 }

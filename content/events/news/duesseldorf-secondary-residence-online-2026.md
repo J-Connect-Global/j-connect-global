@@ -16,6 +16,14 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/bmg/__27.html"
   - title: "連邦住民登録法第19条：入居証明（2026年12月16日確認）"
     url: "https://www.gesetze-im-internet.de/bmg/__19.html"
+  - title: "デュッセルドルフ市：主住居の位置づけ変更（2026年12月28日確認）"
+    url: "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/204/show"
+  - title: "デュッセルドルフ市：住居登録の窓口・必要書類（2026年12月28日確認）"
+    url: "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show"
+  - title: "連邦住民登録法第21条：複数住居と主住居の変更（2026年12月28日確認）"
+    url: "https://www.gesetze-im-internet.de/bmg/__21.html"
+  - title: "連邦住民登録法第22条：主住居の決定（2026年12月28日確認）"
+    url: "https://www.gesetze-im-internet.de/bmg/__22.html"
 related_articles: ["anmeldung-guide", "bundid-eat-registration-germany", "germany-first-30-days"]
 city: "デュッセルドルフ"
 area: "Düsseldorf・NRW"
@@ -27,7 +35,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-12-16"
-updated_at: "2026-12-16"
+updated_at: "2026-12-28"
 last_verified: "2026-12-16"
 canonical_url: "/germany/ja/events/news/duesseldorf-secondary-residence-online-2026/"
 official_url: "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/wohnsitz-digital-anmelden-ab-sofort-auch-zweitwohnungen-online-an-und-ummelden"
@@ -80,6 +88,18 @@ image_credit: "J-Connect"
 3. 必要情報を送信し、処理後の登録確認書を保存する。オンラインで進められない場合は窓口に相談する。
 
 主住居の変更に伴う身分証の住所更新と、副住居の登録は別です。今回の発表では、主住居または唯一の住居を登録した際の身分証住所更新と、後日郵送される住所シールも説明されています。
+
+## すでに登録した2つの住居の位置づけが変わったら
+
+例えば、結婚していない人がドイツ国内の自宅とデュッセルドルフの仕事用の部屋をともに登録し、その後デュッセルドルフで過ごす時間が長くなったとします。新しい住居に入居する手続きではなく、主住居の変更（Statuswechsel）が必要かを確認しましょう。別居状態にない既婚者などは、家族が主に使用する住居を基準とする特則があるため、単純に本人の滞在日数だけでは判断できません。
+
+主住居が変わった場合は、新しい主住居を担当する登録当局へ2週間以内に届け出ます。デュッセルドルフ市は、すでに登録済みの住居の位置づけを変更するだけなら、入居証明書を取り直す必要はないと案内しています。
+
+一方、副住居だけを退去し、新たな住居へ入居しない場合は、連邦住民登録法第21条により、副住居または主住居（唯一の住居）の登録当局へ届け出ます。新規登録、位置づけ変更、退去の届出を区別して、該当する窓口を選んでください。
+
+## オンラインが使えない場合の窓口
+
+デュッセルドルフで新しい部屋を登録する場合は、市のBürgerbüro（住民サービス窓口）の予約案内を確認してください。入居証明書と身分証明書を準備します。本人が来庁できない場合は、本人署名済みの登録用紙と委任状を持った代理人による提出も市の案内にあります。代理人の身分証明書など、持参書類は予約前に確認しましょう。
 
 ## 入居証明書はどこを見る？
 

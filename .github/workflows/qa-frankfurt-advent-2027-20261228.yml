@@ -1,0 +1,92 @@
+name: Verify Frankfurt market archive and next season
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-frankfurt-advent-2027-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/frankfurt-advent-2027-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts && npx playwright install --with-deps chromium
+      - name: Check both articles at 390, 768 and 1440 pixels
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8769 --bind 127.0.0.1 >/tmp/qa-http.log 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          for n in 1 2 3 4 5; do
+            if curl -fsS http://127.0.0.1:8769/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node <<'JS'
+          const { chromium } = require('@playwright/test');
+          const assert = require('node:assert/strict');
+
+          (async () => {
+            const browser = await chromium.launch();
+            try {
+              for (const lang of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({ viewport: { width, height: 900 } });
+                const errors = [], mapRequests = [];
+                page.on('pageerror', error => errors.push(error.message));
+                page.on('request', request => {
+                  if (/maps\.google|maps\.googleapis|www\.google\.com\/maps/.test(request.url())) mapRequests.push(request.url());
+                });
+                try {
+                  const path = `/germany/${lang}/events/frankfurt-christmas-market-2026-guide/`;
+                  const response = await page.goto(`http://127.0.0.1:8769${path}`, { waitUntil: 'domcontentloaded' });
+                  assert.equal(response.status(), 200);
+                  assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                  assert.equal(new URL(await page.locator('link[rel=canonical]').getAttribute('href')).pathname, path);
+                  const article = page.locator('.article-body');
+                  const plain = await article.innerText();
+                  const expected = lang === 'ja'
+                    ? ['2027年1月6日まで', '2027年は11月22日（月）から12月22日（水）', '2026年の開催記録']
+                    : ['until 6 January 2027', 'Monday 22 November to Wednesday 22 December', 'records the 2026 season'];
+                  for (const text of expected) assert(plain.includes(text), text);
+                  for (const href of ['https://frankfurt.de/de-de/aktuelle-meldung/meldungen/bilanz-weihnachtsmarkt/', 'https://www.visitfrankfurt.travel/presse/pressemeldungen/details/frankfurter-weihnachtsmarkt-2026', 'https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt']) {
+                    assert(await article.locator(`a[href="${href}"]`).count() >= 1, href);
+                  }
+                  const mobileToc = page.locator('.article-mobile-toc summary');
+                  if (await mobileToc.isVisible()) await mobileToc.click();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({ visible: true }).first();
+                  const anchor = await toc.getAttribute('href');
+                  await toc.click();
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash), decodeURIComponent(anchor));
+                  const group = article.locator('[data-article-gallery]').first();
+                  await group.scrollIntoViewIfNeeded({ timeout: 12000 });
+                  await page.locator('[data-article-gallery].is-gallery-ready').first().waitFor({ state: 'visible', timeout: 15000 });
+                  const picture = group.locator('a.article-inline-image-zoom').filter({ visible: true }).first();
+                  await picture.scrollIntoViewIfNeeded({ timeout: 12000 });
+                  assert(await picture.locator('img').evaluate(async img => { await img.decode(); return img.naturalWidth > 0 && img.alt.length > 0; }));
+                  await picture.click();
+                  const dialog = page.locator('#jc-article-image-dialog[open]');
+                  await dialog.waitFor();
+                  assert(await dialog.locator('img').evaluate(async img => { await img.decode(); return img.naturalWidth > 0; }));
+                  const first = await dialog.locator('img').getAttribute('src');
+                  await dialog.getByRole('button', { name: lang === 'ja' ? '次の写真' : 'Next photo', exact: true }).click();
+                  assert.notEqual(await dialog.locator('img').getAttribute('src'), first);
+                  await page.keyboard.press('ArrowLeft');
+                  assert.equal(await dialog.locator('img').getAttribute('src'), first);
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({ state: 'hidden' });
+                  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+                  assert.deepEqual(errors, []);
+                  assert.deepEqual(mapRequests, []);
+                  console.log(JSON.stringify({ lang, width, canonical: true, toc: true, photoZoom: true, officialLinks: 3, overflow: 0, earlyMapRequests: 0 }));
+                } finally { await page.close(); }
+              }
+            } finally { await browser.close(); }
+          })().catch(error => { console.error(error); process.exitCode = 1; });
+          JS

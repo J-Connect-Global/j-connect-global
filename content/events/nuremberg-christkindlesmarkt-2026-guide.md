@@ -34,6 +34,10 @@ official_sources:
     url: "https://www.christkindlesmarkt.de/ihr-besuch/anreise/mit-dem-opnv-vor-ort-unterwegs-1.2231233"
   - title: "公式調査：最古の記録は1678年（2026年12月6日確認）"
     url: "https://www.christkindlesmarkt.de/der-markt/geschichte-des-marktes/neue-erkenntnisse-zur-geschichte-des-nurnberger-christkindlesmarkts-1.14862745"
+  - title: "ニュルンベルク市公報：2027年メイン市の営業条件（2026年12月28日確認）"
+    url: "https://www.nuernberg.de/imperia/md/zentral/dokumente/amtsblatt/2026_26_amtsblatt.pdf#page=12"
+  - title: "ニュルンベルク市広報：2027年開幕の口上・開催概要（2026年12月28日確認）"
+    url: "https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/ckm_2027_ausblick.pdf"
 related_articles: ["christmas-market-phrases", "christmas-market-food-guide", "gluehwein-christmas-market-guide", "germany-train-travel-guide", "cologne-christmas-markets-2026-guide", "aachen-christmas-market-2026-guide", "munich-weekend-trip"]
 city: "ニュルンベルク"
 location: "中央広場（Hauptmarkt）、Hans-Sachs-Platz、Rathausplatz、St. Sebald、Fleischbrücke周辺"
@@ -44,7 +48,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-27"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/"
 official_url: "https://www.christkindlesmarkt.de/"
@@ -184,7 +188,17 @@ image_credit: "© Florian Trykowski"
 
 ### ⑤ フォイヤーツァンゲンボウレ（Feuerzangenbowle・Fleischbrücke） [Google マップ](https://www.google.com/maps/search/?api=1&query=49.4530101,11.0763508)
 
-![フライシュ橋近くの川沿いにあるフォイヤーツァンゲンボウレの会場](/assets/images/events/nuremberg-feuerzangenbowle-real-20261206.webp "川沿いの大鍋と灯りが目印の、飲み物を主役にした冬イベント。")
+:::market-venue-gallery
+![フライシュ橋近くの川沿いにあるフォイヤーツァンゲンボウレの会場](/assets/images/events/nuremberg-feuerzangenbowle-real-20261206.webp "川沿いの大鍋と赤い灯りに囲まれた会場（2023年撮影）。")
+![フライシュ橋近くのペグニッツ川越しに見える赤い灯りの会場](/assets/images/events/nuremberg-feuerzangenbowle-2023-34.webp "2023年撮影。川面に灯りが映る⑤の会場と橋。")
+![「Zwischen den Fleischbänken」の通り名と炎を上げる大鍋](/assets/images/events/nuremberg-feuerzangenbowle-2023-29.webp "2023年撮影。通り名の看板と大鍋が会場を見つける目印。")
+![手前のツリー越しに見える炎の大鍋と来場者](/assets/images/events/nuremberg-feuerzangenbowle-2023-26.webp "2023年撮影。ツリーの向こうに大鍋と来場者が見える。")
+![赤いランタンと調味料の容器が並ぶ屋台のカウンター](/assets/images/events/nuremberg-feuerzangenbowle-2023-7.webp "2023年撮影。赤い照明とランタンが店先を彩る。")
+![赤く縁取られた屋台の前に並ぶ来場者](/assets/images/events/nuremberg-feuerzangenbowle-2023-35.webp "2023年撮影。飲食を求める人が屋台の前に集まる。")
+![メニュー看板と飾りがある赤い屋台のカウンター](/assets/images/events/nuremberg-feuerzangenbowle-2023-27.webp "2023年撮影。照明の下に飲食屋台のカウンターが見える。")
+:::
+
+写真は2023年の⑤の会場記録です。現在の屋台の配置や営業状況を示すものではありません。
 
 ①から南西へ、フライシュ橋の北岸に下ると、大鍋を囲む冬のイベントがあります。フォイヤーツァンゲンボウレは、スパイス入りの温かいワインの上で、ラム酒を含ませた砂糖を燃やして溶かし入れる飲み物。大鍋の炎や川沿いの灯りに、中央広場とは違う雰囲気があります。
 
@@ -308,9 +322,17 @@ image_credit: "© Florian Trykowski"
 
 ①の中央広場とは別に、地下鉄U1のWeißer Turm駅そばのヤコプ広場（Jakobsplatz）にWinterDorfがあります。2027年1月9日までで、12月31日と1月1日は休み。通常11〜21時、金・土は22時までです。1月2日（土）以降はこの広場を目的地にして、観覧車と旧市街の散策を組み合わせられます。
 
-広場への入場は無料。観覧車は大人6ユーロ、身長1.40mまでの子ども4ユーロで、切符は現地の窓口で買います。主催者によれば全ゴンドラが車いす対応です。次の中央広場の本市は、公式案内では2027年11月26日〜12月24日です。
+広場への入場は無料。観覧車は大人6ユーロ、身長1.40mまでの子ども4ユーロで、切符は現地の窓口で買います。主催者によれば全ゴンドラが車いす対応です。
 
 [WinterDorfの営業日・観覧車料金](https://www.winterdorf-nuernberg.de/) ／ [中央広場の2027年開催予定](https://www.christkindlesmarkt.de/en/)（2026年12月27日確認）
+
+### 2027年の中央広場を訪ねるなら
+
+2027年の①中央広場は11月26日（金）〜12月24日（金）の予定で、開幕の口上は11月26日17:30です。市の2026年12月16日付公報は、開幕日10:00〜22:00（17:25〜18:00は販売中断）、通常日10:00〜21:00、12月24日は10:00〜14:00としています。一方、市の報道資料では11月26日〜12月23日の営業時間を10:00〜21:00と案内しています。開幕日に夜まで滞在する場合は、21時以降の営業を当日の公式案内で再確認してください。
+
+開幕の口上が目的なら、混雑を見込んで早めに広場へ。屋台をゆっくり回りたい人や小さな子ども連れなら、翌日以降の昼間を選ぶのも一案です。宿泊や列車を早めに手配する場合も、変更可能な条件を選び、②〜⑤の2027年の会期・営業時間はそれぞれの発表を待って確認しましょう。上記は①の予定であり、周辺会場にそのまま当てはまりません。
+
+[市公報（2027年の営業条件）](https://www.nuernberg.de/imperia/md/zentral/dokumente/amtsblatt/2026_26_amtsblatt.pdf#page=12) ／ [市の2027年開催案内（開幕口上）](https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/ckm_2027_ausblick.pdf)（2026年12月28日確認）
 
 ## 赤白の屋根とクリストキントの伝統
 

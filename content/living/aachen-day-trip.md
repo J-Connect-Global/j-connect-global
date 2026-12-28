@@ -56,7 +56,6 @@ official_sources:
     url: "https://www.aachen-tourismus.de/wp-content/uploads/2024/04/Printen.pdf"
   - title: "プリンテン専門店クライン｜焼き上がりと食感（2026年12月15日確認）"
     url: "https://printen.de/printen-tipps/"
-
   - title: "アーヘン市庁舎｜開館時間と見学制限（2026年12月23日確認）"
     url: "https://rathaus-aachen.de/besuch/besucherinformationen/"
   - title: "アーヘン市庁舎｜戴冠の間（2026年12月23日確認）"
@@ -65,7 +64,6 @@ official_sources:
     url: "https://www.aachen.de/services/presse/pressemitteilungen/2026/dezember/151226-oeffnungszeiten-der-staedtischen-museen/"
   - title: "センター・シャルルマーニュ｜開館時間と入館料（2026年12月28日確認）"
     url: "https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/"
-
 image_alt: "アーヘン大聖堂の外観"
 image_caption: "旧市街から見たアーヘン大聖堂｜J-Connect編集部撮影"
 image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"

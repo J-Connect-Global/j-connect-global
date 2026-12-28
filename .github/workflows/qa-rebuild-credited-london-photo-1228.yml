@@ -35,7 +35,7 @@ jobs:
           allowed = set(json.loads("[\"germany/ja/living/london-weekend-trip/index.html\",\"germany/en/living/london-weekend-trip/index.html\",\"germany/ja/living/index.html\",\"germany/en/living/index.html\",\"germany/ja/index.html\",\"germany/en/index.html\",\"assets/data/search-index.json\",\"assets/data/search-index-en.json\",\"sitemap.xml\"]"))
           changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
           assert set(changed) <= allowed, changed
-          assert set(allowed[:2]) <= set(changed), changed
+          assert {'germany/ja/living/london-weekend-trip/index.html', 'germany/en/living/london-weekend-trip/index.html'} <= set(changed), changed
           def field(page, pattern):
               match = re.search(pattern, page, re.S)
               assert match, pattern

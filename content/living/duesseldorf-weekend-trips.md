@@ -8,7 +8,7 @@ summary: "デュッセルドルフから車・鉄道で行ける週末旅行先3
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-28"
 last_verified: "2026-12-15"
 canonical_url: "/germany/ja/living/duesseldorf-weekend-trips/"
 image: "/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp"
@@ -205,7 +205,7 @@ official_sources:
 
 ### モンシャウ｜織物商の館と木組みの町
 
-ルール川の小橋から木組みの家並みへ。織物商の邸宅Rotes Hausは冬季休館。冬は川沿いと広場の街歩きにし、館内が目当てなら4月以降に。
+冬はルール川の小橋から織物商の邸宅Rotes Haus、マルクト広場の織工の噴水へ。市の散策路15は2.3kmで坂上も回ります。短く歩くなら川沿いと広場だけに。
 
 :::market-venue-gallery
 ![モンシャウの川沿いの木組み家屋と赤い花](/assets/images/living/monschau-half-timbered-houses-editorial-photo.webp "モンシャウの川沿いに並ぶ木組み家屋（2025年撮影）（撮影：J-Connect編集部）")
@@ -216,9 +216,9 @@ official_sources:
 :::
 
 - **ドイツ・片道**　車 1時間15分〜1時間55分。鉄道・バス 2時間30分〜3時間30分。Aachen-Rothe Erdeから急行バスでMonschau Altstadtへ。
-- **おすすめの季節・子連れ**　春〜秋／冬は街歩き。谷底の石畳と坂上の城跡では歩きやすさが違う。乳幼児連れは川沿いに絞ると休憩場所を確保しやすい。
-- **現地予算と予約**　大人1人1日€20〜40。大人€5、18歳未満は証明書提示で無料。通常シーズンは4〜11月、入場枠は正時。10人以上は事前連絡。
-- **現地の目印**　Museum Rotes Haus、Laufenstraße 10、Monschau。[施設・観光局の公式案内](https://rotes-haus-monschau.de/besucherinfos/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Museum%20Rotes%20Haus%E3%80%81Laufenstra%C3%9Fe%2010%E3%80%81Monschau%20%E3%83%89%E3%82%A4%E3%83%84)
+- **おすすめの季節・子連れ**　春〜秋／冬は街歩き。Rotes Hausは入口・館内とも階段で、エレベーターはありません。ベビーカー連れは石畳の川沿いで休憩をはさむと歩きやすいです。
+- **現地予算と予約**　大人1人1日€20〜40。Rotes Hausは4月1日〜11月30日の火〜日10〜13時・14〜17時。大人€5、18歳未満は証明書提示で無料。館内40人まで、10人以上は事前連絡。
+- **現地の目印**　Museum Rotes Haus、Laufenstraße 10、Monschau。[館の開館・バリア情報](https://rotes-haus-monschau.de/besucherinfos/) ／ [市の散策路15](https://www.monschau.de/pdf/tourismus/wanderweg-nr.-15-druckdatei.pdf?cid=15v#page=2) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Museum%20Rotes%20Haus%E3%80%81Laufenstra%C3%9Fe%2010%E3%80%81Monschau%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### フェンロー（Venlo）
 

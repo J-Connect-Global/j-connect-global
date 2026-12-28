@@ -31,9 +31,24 @@ jobs:
           def git(*args):
               return subprocess.check_output(['git', *args])
 
-          allowed = {"sitemap.xml", "assets/data/search-index-en.json", "assets/data/search-index.json"}
+          allowed = {"sitemap.xml", "assets/data/search-index-en.json", "assets/data/search-index.json", "content/registry/living.json"}
           changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
           assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
+          registry_path = "content/registry/living.json"
+          if registry_path in changed:
+              old = json.loads(git('show', 'HEAD:' + registry_path))
+              new = json.loads(Path(registry_path).read_text())
+              assert [r['id'] for r in old] == [r['id'] for r in new]
+              for a,b in zip(old,new):
+                  if a == b:
+                      continue
+                  keys = [k for k in set(a) | set(b) if a.get(k) != b.get(k)]
+                  print('REGISTRY_DELTA', a['id'], keys)
+                  assert a['id'] in {'T003','T-THERME'}, (a['id'], keys)
+                  assert set(keys) <= {'official_sources'}, (a['id'], keys)
+                  sa = sorted((s['url'],s['title']) for s in a['official_sources'])
+                  sb = sorted((s['url'],s['title']) for s in b['official_sources'])
+                  assert sa == sb, (a['id'], 'source content changed', sa, sb)
           expected = json.loads("{\"germany/ja/living/germany-therme-spa-guide/index.html\":{\"texts\":[\"Kochkulturも31日は休業\",\"次の通常家族日は1月2日（土）と3日（日）\",\"12月28〜30日と1月2〜10日の全日が10〜22時\",\"16時40分が目安\",\"1月1日の朝食メニューが限定\"],\"sources\":[\"https://www.claudius-therme.de/sonderoeffnungszeiten-weihnachten-silvester-neujahr/\",\"https://carolus-thermen.de/oeffnungszeiten/\",\"https://www.palais-thermal.de/sonderoeffnungszeiten\"]},\"germany/en/living/germany-therme-spa-guide/index.html\":{\"texts\":[\"Kochkultur restaurant is also closed on 31 December\",\"Saturday 2 and Sunday 3 January\",\"28–30 December and 2–10 January\",\"16:40 for the 17:00 closing time\",\"limited breakfast offering on 1 January\"],\"sources\":[\"https://www.claudius-therme.de/sonderoeffnungszeiten-weihnachten-silvester-neujahr/\",\"https://carolus-thermen.de/oeffnungszeiten/\",\"https://www.palais-thermal.de/sonderoeffnungszeiten\"]},\"germany/ja/living/aachen-day-trip/index.html\":{\"texts\":[\"10:00〜18:00で入館無料\",\"1月6日は11:30〜18:00\",\"13:30〜15:30は見学不可\",\"通常の入館料は大人10ユーロ\",\"旅行者は一律無料と思わず\"],\"sources\":[\"https://www.aachen.de/services/presse/pressemitteilungen/2026/dezember/151226-oeffnungszeiten-der-staedtischen-museen/\",\"https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/\",\"https://rathaus-aachen.de/besuch/besucherinformationen/\"]},\"germany/en/living/aachen-day-trip/index.html\":{\"texts\":[\"10:00–18:00 with free admission\",\"On 6 January, sightseeing is 11:30–18:00\",\"no sightseeing from 13:30 to 15:30\",\"€10 for adults or €6\",\"verify eligibility for free entry\"],\"sources\":[\"https://www.aachen.de/services/presse/pressemitteilungen/2026/dezember/151226-oeffnungszeiten-der-staedtischen-museen/\",\"https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/\",\"https://rathaus-aachen.de/besuch/besucherinformationen/\"]}}")
           assert set(expected) <= set(changed), changed
           def field(page, pattern):

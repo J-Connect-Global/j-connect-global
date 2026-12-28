@@ -39,6 +39,20 @@ for (const lang of ['ja', 'en']) {
   const en = lang === 'en';
   const unfollow = en ? 'Unfollow' : 'フォローを解除';
 
+  test(lang + ' · public transport finds the Bremen train home and links to the heading', async ({page})=>{
+    await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));
+    await openRoute(page, base+'living/bremen-weekend-trip/');
+    const interests=page.locator('#trip-interests');
+    await interests.locator('summary').click();
+    const transit=interests.getByRole('button',{name:en?'Public transport':'公共交通'});
+    await transit.click();
+    await expect(interests.getByRole('link',{name:en?/Hauptbahnhof/i:/中央駅/})).toBeVisible();
+    const result=interests.getByRole('link',{name:en?/train home/i:/帰りの列車/});
+    await expect(result).toBeVisible();
+    await result.click();
+    await expect(page.locator('.article-body h2:target')).toHaveText(en?/train home/i:/帰りの列車/);
+  });
+
   test(lang + ' · keep the family date on the device and review only changes for that visit', async ({page})=>{
     await page.clock.setFixedTime(new Date('2026-12-23T09:00:00Z'));
     await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));

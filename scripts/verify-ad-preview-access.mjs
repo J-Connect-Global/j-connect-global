@@ -8,7 +8,12 @@ assert(['before','after'].includes(phase) && /^jconnect-preview-[a-z0-9-]+$/.tes
 assert(token && /^[a-f0-9]{32}$/i.test(account) && /^\d+$/.test(pr) && /^[a-f0-9]{40}$/.test(sha));
 const branch='preview-'+pr;
 const domain=project+'.pages.dev';
-const routes=['/assets/data/advertising.json'];
+const routes=[
+  '/assets/data/advertising.json',
+  '/assets/js/advertising.mjs',
+  '/assets/js/advertising-policy.mjs',
+  '/assets/css/advertising.css'
+];
 for (const lang of ['ja','en']) {
   for (const path of ['living/?category=家族・子育て','living/nrw-family-day-trips/','advertising/']) {
     routes.push('/germany/'+lang+'/'+path);

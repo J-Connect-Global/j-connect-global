@@ -9,7 +9,7 @@ summary: "ドイツからモロッコへ。マラケシュ、歴史都市、ア�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-23"
+updated_at: "2026-12-28"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/morocco-travel-guide/"
@@ -48,12 +48,14 @@ official_sources:
 
 ![主な拠点の位置関係](/assets/images/living/morocco-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
+地点名は外部地図を開き、右欄のリンクは本文の関連する案内へ移動します。
+
 | 地図の番号・地点 | 旅程での使い方 |
 | --- | --- |
-| [① フェズ](https://www.google.com/maps/search/?api=1&query=Bab+Bou+Jeloud+Fes) | 工房や旧市街の街歩き |
-| [② マラケシュ](https://www.google.com/maps/search/?api=1&query=Jemaa+el-Fnaa) | 広場・スーク・中庭を歩く拠点 |
-| [③ アイット・ベン・ハドゥ](https://www.google.com/maps/search/?api=1&query=Ait+Ben+Haddou) | 山越えで訪れる集落 |
-| [④ メルズーガ](https://www.google.com/maps/search/?api=1&query=Merzouga+Morocco) | 砂丘方面を訪れる場合の目印 |
+| [① フェズ](https://www.google.com/maps/search/?api=1&query=Bab+Bou+Jeloud+Fes) | [工房や旧市街の街歩き](#フェズ-職人の町をゆっくり読む) |
+| [② マラケシュ](https://www.google.com/maps/search/?api=1&query=Jemaa+el-Fnaa) | [広場・スーク・中庭を歩く拠点](#マラケシュ-旧市街の中庭と広場) |
+| [③ アイット・ベン・ハドゥ](https://www.google.com/maps/search/?api=1&query=Ait+Ben+Haddou) | [山越えで訪れる集落](#山と砂漠-短い旅行に無理に加えない) |
+| [④ メルズーガ](https://www.google.com/maps/search/?api=1&query=Merzouga+Morocco) | [砂丘方面を訪れる場合の目印](#山と砂漠-短い旅行に無理に加えない) |
 
 ## 日数と目的で選ぶ旅程
 

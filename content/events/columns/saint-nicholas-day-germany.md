@@ -18,18 +18,20 @@ official_sources:
     url: "https://www.lvr.de/de/nav_main/derlvr/presse_1/pressemeldungen/press_report_archiv_31360.jsp"
   - title: "LVR 方言地図：ヴェックマン"
     url: "https://dat-portal.lvr.de/orte/regiolektkarten/wortkarten-regiolekt/weckmann"
+  - title: "ケルン大司教区：2027年・2028年の移動祝日（2026年12月28日確認）"
+    url: "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/"
 related_articles: ["advent-wreath-calendar-origin", "kommern-saint-martin-2026-guide", "christmas-tree-origin-germany", "barbara-branches-germany"]
 city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
-event_date: "2026-12-06 聖ニコラウスの日"
+event_date: "2027-12-06 聖ニコラウスの日"
 next_review: "2027-11-01"
 tags: ["聖ニコラウス", "12月6日", "クリスマス", "アドベント", "ヴェックマン", "ドイツ雑学", "季節文化", "ラインラント"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-01"
+updated_at: "2026-12-28"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/saint-nicholas-day-germany/"
 official_url: "https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus/nikolaus-die-wichtigsten-fakten"
@@ -65,7 +67,7 @@ image_credit: "AI生成画像／J-Connect編集部"
 
 今では、家の玄関や子ども部屋のドアの前に、きれいに磨いた靴や長靴を置くのが一般的です。中に入るのは、みかん、くるみ、ピーナッツ、チョコレートのニコラウス人形などです。幼稚園や学校でも、ニコラウスの格好をした人が来てお菓子を配る行事がよく行われます。
 
-2026年の12月6日は日曜日で、第2アドベントと同じ日です。アドベントの習慣は「[アドベントクランツとアドベントカレンダーはドイツ生まれ？](/germany/ja/events/columns/advent-wreath-calendar-origin/)」で紹介しています。
+2026年の12月6日は第2アドベントの日曜日でしたが、2027年は月曜日です。第2アドベントは12月5日（日）なので、靴を出す夜と重なります。アドベントの習慣は「[アドベントクランツとアドベントカレンダーはドイツ生まれ？](/germany/ja/events/columns/advent-wreath-calendar-origin/)」で紹介しています。
 
 :::article-info
 **聖ニコラウスの日（12月6日）**
@@ -78,7 +80,7 @@ image_credit: "AI生成画像／J-Connect編集部"
 - **12月6日の朝** — 靴にみかん・ナッツ・お菓子
 - **由来** — 紙の船を置いた昔の習慣
 
-出典：katholisch.de、ケルン大司教区（2026年10月29日参照）。2026年の12月6日は日曜日（第2アドベント）
+出典：katholisch.de、ケルン大司教区（2026年10月29日参照）。2027年の第2アドベントは12月5日（暦は2026年12月28日確認）。
 
 整理：J-Connect。katholisch.deとケルン大司教区の資料に基づく（2026年10月29日参照）。
 :::
@@ -126,6 +128,8 @@ image_credit: "AI生成画像／J-Connect編集部"
 
 12月4日の[バルバラの枝を飾る風習](/germany/ja/events/columns/barbara-branches-germany/)も、アドベントの家庭で楽しめる季節の習慣です。
 
+2027年は12月5日の日曜日の夜に靴を準備し、6日（月）の朝にのぞく流れです。保育施設や学校の行事では、家庭から何か持参するのか、参加や写真撮影のルールがあるのかを案内で確認してください。家庭の習慣と施設の催しは別です。
+
 ## 参考情報（2026年10月29日参照・一部2026年12月1日再確認）
 
 - [katholisch.de：ニコラウスの重要な事実（2026年12月1日再確認）](https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus/nikolaus-die-wichtigsten-fakten)
@@ -136,5 +140,6 @@ image_credit: "AI生成画像／J-Connect編集部"
 - [LVR：ヴェックマンのラインラントの祖先](https://www.lvr.de/de/nav_main/derlvr/presse_1/pressemeldungen/press_report_archiv_31360.jsp)
 - [LVR 方言地図：ヴェックマン](https://dat-portal.lvr.de/orte/regiolektkarten/wortkarten-regiolekt/weckmann)
 - [LVR 地域研究所：お菓子と砂糖](https://rheinische-landeskunde.lvr.de/de/institut/adventskalender_1/08_gebaeck.html)
+- [ケルン大司教区：2027年・2028年の移動祝日（2026年12月28日確認）](https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/)
 
 本記事は公開情報をもとにした文化紹介です。習慣の始まりには諸説あり、地域や家庭によって過ごし方は異なります。

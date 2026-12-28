@@ -1,0 +1,140 @@
+name: Verify bilingual year-end market guides on production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-year-end-market-hours-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-year-end-market-hours-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify 2 updated article pairs at three widths
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { chromium } from '@playwright/test';
+          const origin='https://j-connect-global.com';
+          const expectedSha='1203fbff211e6588342577ccfb5f68e8743325ec';
+          const expected={"germany/ja/events/germany-christmas-markets-2026/index.html":{"texts":["2026年12月28日〜2027年1月10日の営業を比較","12月28〜30日はデュッセルドルフの主要会場が11〜20時（30日が最終日）。一部の店は22時まで延長できると観光局が案内していますが、20時以降はすべての屋台が開いているとは限りません。","ケルン・ホイマルクトの屋台市は1月10日まで毎日11〜21時。チョコレート博物館隣の港の年末年始市場は12月27日〜1月3日で、12月31日と1月3日は11〜21時、1月1・2日は11〜22時です。スケートや観覧車などの時間は個別に確認してください。","ベルリンのジャンダルメンマルクトは12月31日に11〜24時で終了します。通常入場は2ユーロ、12歳未満は無料。大みそかは平日昼の無料入場の対象外です。深夜まで滞在する場合は、別の年越し催事や帰りの交通も確認しましょう。","上記は2026/27年冬の年末年始の案内です。翌年も同じ日程とは限りません。"],"sources":["https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf","https://www.koelnerweihnachtsmarkt.com/de/faq-items/zu-welchen-uhrzeiten-ist-der-weihnachtsmarkt-am-koelner-dom-geoeffnet/","https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/","https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt","https://www.christkindlesmarkt.de/","https://www.sachsen-tourismus.de/event/dresdner-striezelmarkt","https://www.stuttgarter-weihnachtsmarkt.de/","https://www.christkindlmarkt-muenchen.de/informationen/muenchner-christkindlmarkt-2026-oeffnungszeiten-und-anreise","https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092","https://www.weihnachtsmarkt-berlin.de/kontakt/","https://www.rothenburg-tourismus.de/reiterlesmarkt","https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-weihnachtsmarkt","https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht","https://neuss-city.de/veranstaltung/neusser-weihnachtsmarkt/","https://www.leipzig.travel/entdecken/weihnachten-in-leipzig-region","https://www.erfurt-tourismus.de/veranstaltungen/hoehepunkte/erfurter-weihnachtsmarkt/","https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/","https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht/tickets","https://www.heinzels-wintermaerchen.de/eislaufen/","https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-eisbahn","https://striezelmarkt.dresden.de/media/pdf/striezelmarkt/Striezelmarkt_2019_DT_WEB.pdf#page=3","https://www.nuernberg.de/presse/mitteilungen/pm_26328.html","https://www.kirche-hamburg.de/themen-engagement/alle-themen/artikel/adventszeit-und-adventskranz-erklaert","https://www.his-j.com/theme/christmasmarket/location.html","https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf","https://www.nrw-tourismus.de/events/koelner-hafen-weihnachtsmarkt"],"groupType":"static","groups":[3],"zoomCount":5,"bodyImageCount":21},"germany/en/events/germany-christmas-markets-2026/index.html":{"texts":["Opening hours from 28 December 2026 to 10 January 2027","Düsseldorf’s main markets open from 11:00 to 20:00 on 28–30 December, with 30 December the last day. The tourist office says individual traders can extend their hours until 22:00, so do not assume every stall will still be open after 20:00.","Cologne’s Heumarkt market opens daily from 11:00 to 21:00 through 10 January. The New Year market beside the Chocolate Museum at the harbour runs from 27 December to 3 January: 11:00–21:00 on 31 December and 3 January, and 11:00–22:00 on 1 and 2 January. Check the ice rink and Ferris wheel hours separately.","Berlin’s Gendarmenmarkt market ends on 31 December, opening from 11:00 until midnight. Standard admission is €2, with free entry for children under 12; the normal weekday free-admission period does not apply on New Year’s Eve. If staying out late, check separate New Year celebrations and return transport.","These are the published year-end arrangements for winter 2026/27; later editions may differ."],"sources":["https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf","https://www.koelnerweihnachtsmarkt.com/de/faq-items/zu-welchen-uhrzeiten-ist-der-weihnachtsmarkt-am-koelner-dom-geoeffnet/","https://www.aachen.de/kalender/2026/q4/weihnachten/2026-11-20-aachener-weihnachtsmarkt/","https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt","https://www.christkindlesmarkt.de/","https://www.sachsen-tourismus.de/event/dresdner-striezelmarkt","https://www.stuttgarter-weihnachtsmarkt.de/","https://www.christkindlmarkt-muenchen.de/informationen/muenchner-christkindlmarkt-2026-oeffnungszeiten-und-anreise","https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092","https://www.weihnachtsmarkt-berlin.de/kontakt/","https://www.rothenburg-tourismus.de/reiterlesmarkt","https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-weihnachtsmarkt","https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht","https://neuss-city.de/veranstaltung/neusser-weihnachtsmarkt/","https://www.leipzig.travel/entdecken/weihnachten-in-leipzig-region","https://www.erfurt-tourismus.de/veranstaltungen/hoehepunkte/erfurter-weihnachtsmarkt/","https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/","https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht/tickets","https://www.heinzels-wintermaerchen.de/eislaufen/","https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-eisbahn","https://striezelmarkt.dresden.de/media/pdf/striezelmarkt/Striezelmarkt_2019_DT_WEB.pdf#page=3","https://www.nuernberg.de/presse/mitteilungen/pm_26328.html","https://www.kirche-hamburg.de/themen-engagement/alle-themen/artikel/adventszeit-und-adventskranz-erklaert","https://www.his-j.com/theme/christmasmarket/location.html","https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf","https://www.nrw-tourismus.de/events/koelner-hafen-weihnachtsmarkt"],"groupType":"static","groups":[3],"zoomCount":5,"bodyImageCount":21},"germany/ja/events/europe-christmas-markets-2026/index.html":{"texts":["2026年大みそか・2027年年始の営業を比較","ベルギーのブリュッセルは1月3日まで通常12〜22時ですが、12月31日と1月3日は18時閉場。市内のWinter Wondersの散策は無料で、乗り物などの個別料金は別です。大みそかに夜まで屋台を楽しみたいなら、この短縮営業に注意しましょう。","ブルージュはマルクト広場とシモン・ステヴィン広場の市が1月3日まで。通常は日〜木11〜22時、金・土11〜23時30分ですが、大みそかは翌1月1日の午前3時まで開くと観光局が案内しています。市の屋台とスケートリンクの営業時間は別々に確認してください。","プラハ旧市街広場の市は1月6日まで通常10〜22時です。12月31日には17時から子ども向けの催しと音楽の年越しプログラムが別途予定されていますが、ライブが深夜まで続くことは屋台がすべて開いているという意味ではありません。","上記は2026/27年冬の公式案内です。ほかの年の訪問には開催日と営業時間を改めて確認しましょう。"],"sources":["https://parisjetaime.com/evenement/la-magie-de-noel-aux-tuileries-e2680","https://noel.strasbourg.eu/en/frequently-asked-questions","https://www.marne.fr/agenda/marche-de-noel-de-reims/","https://noel-colmar.com/en/colmar-the-magic-of-christmas/practical","https://www.salzburg.info/de/salzburg/advent-stille-nacht/salzburger-christkindlmarkt","https://www.christkindlmarkt.at/en/your-visit/","https://prague.eu/en/christmas-markets","https://www.ckrumlov.info/en/events-18086-christmas-market-2026/","https://www.kerstmarktgemeentegrot.nl/en/information/information/","https://www.magischmaastrichtvrijthof.nl/plan-je-bezoek","https://www.winterinantwerpen.be/en/frequently-asked-questions","https://www.winterwonders.be/en/practical-info","https://www.visitbruges.be/en/winter-glow/christmas-markets","https://www.bern.ch/themen/freizeit-und-sport/markte/weihnachtsmarkt","https://www.montreuxriviera.com/fr/E1141","https://www.basel.com/en/visit-basel/events/christmas/christmas-market","https://www.weihnachtsmarkt-luzern.com/datum-und-zeit","https://tuomaanmarkkinat.fi/en/","https://www.tivoli.dk/en/opening-hours-and-seasons/christmas-in-tivoli","https://adventbazilika.hu/en/contact","https://www.his-j.com/theme/christmasmarket/location.html","https://prague.eu/cs/akce/vanocni-trhy-staromestske-namesti","https://prague.eu/en/akce/new-years-eve-at-old-town-square-2"],"groupType":"static","groups":[],"zoomCount":1,"bodyImageCount":21},"germany/en/events/europe-christmas-markets-2026/index.html":{"texts":["Comparing opening hours around New Year 2026/27","Brussels’ Winter Wonders usually opens from 12:00 to 22:00 through 3 January, but closes at 18:00 on both 31 December and 3 January. Access to the trail is free; individual attractions can cost extra. If you want market stalls late on New Year’s Eve, bear the earlier closing time in mind.","Both Bruges markets, on Markt and Simon Stevinplein, run until 3 January. Their usual hours are 11:00–22:00 from Sunday to Thursday and 11:00–23:30 on Friday and Saturday; the tourist office lists a special New Year’s Eve closing time of 03:00 on 1 January. Check the market and ice rink hours separately.","Prague’s Old Town Square market normally opens from 10:00 to 22:00 through 6 January. A separate New Year’s Eve programme on 31 December starts at 17:00 with children’s entertainment followed by music. The late-night programme does not mean that every market stall stays open until midnight.","These are the official arrangements for winter 2026/27. For a different year, check the dates and opening hours again."],"sources":["https://parisjetaime.com/evenement/la-magie-de-noel-aux-tuileries-e2680","https://noel.strasbourg.eu/en/frequently-asked-questions","https://www.marne.fr/agenda/marche-de-noel-de-reims/","https://noel-colmar.com/en/colmar-the-magic-of-christmas/practical","https://www.salzburg.info/de/salzburg/advent-stille-nacht/salzburger-christkindlmarkt","https://www.christkindlmarkt.at/en/your-visit/","https://prague.eu/en/christmas-markets","https://www.ckrumlov.info/en/events-18086-christmas-market-2026/","https://www.kerstmarktgemeentegrot.nl/en/information/information/","https://www.magischmaastrichtvrijthof.nl/plan-je-bezoek","https://www.winterinantwerpen.be/en/frequently-asked-questions","https://www.winterwonders.be/en/practical-info","https://www.visitbruges.be/en/winter-glow/christmas-markets","https://www.bern.ch/themen/freizeit-und-sport/markte/weihnachtsmarkt","https://www.montreuxriviera.com/fr/E1141","https://www.basel.com/en/visit-basel/events/christmas/christmas-market","https://www.weihnachtsmarkt-luzern.com/datum-und-zeit","https://tuomaanmarkkinat.fi/en/","https://www.tivoli.dk/en/opening-hours-and-seasons/christmas-in-tivoli","https://adventbazilika.hu/en/contact","https://www.his-j.com/theme/christmasmarket/location.html","https://prague.eu/cs/akce/vanocni-trhy-staromestske-namesti","https://prague.eu/en/akce/new-years-eve-at-old-town-square-2"],"groupType":"static","groups":[],"zoomCount":1,"bodyImageCount":21}};
+          async function manifest(){
+            const response=await fetch(origin+'/deployment-manifest.json?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+            assert(response.ok);return (await response.json()).commit_sha;
+          }
+          let deployed;
+          for(let n=0;n<240;n++){try{if(await manifest()===expectedSha){deployed=expectedSha;break;}}catch{}await new Promise(r=>setTimeout(r,4000));}
+          assert.equal(deployed,expectedSha,'Expected merge not deployed');
+          console.log('START_DEPLOYMENT',deployed);
+          const extractLocs=xml=>new Set([...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(m=>m[1]));
+          const localSitemap=extractLocs(await readFile('sitemap.xml','utf8'));
+          const liveResponse=await fetch(origin+'/sitemap.xml?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+          assert(liveResponse.ok);const liveSitemap=extractLocs(await liveResponse.text());
+          const browser=await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
+          let conditions=0,images=0,groups=0,zooms=0,sourceLinks=0;
+          try{
+            for(const [path,want] of Object.entries(expected)) for(const width of [390,768,1440]){
+              const lang=path.split('/')[1],url=origin+'/'+path.replace(/index\.html$/,''),page=await browser.newPage({viewport:{width,height:900}});
+              const errors=[],maps=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              page.on('request',req=>{const u=new URL(req.url());if(['maps.googleapis.com','maps.google.com'].includes(u.hostname)||u.hostname==='www.google.com'&&u.pathname.startsWith('/maps'))maps.push(u.href);});
+              try{
+                const local=await readFile(path,'utf8');
+                const response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:45000});
+                assert.equal(response.status(),200);
+                const html=await response.text();
+                assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                const content=await page.evaluate(({local,html})=>{
+                  const parse=s=>new DOMParser().parseFromString(s,'text/html');
+                  const snap=d=>{const body=d.querySelector('.article-body');if(!body)throw Error('article body absent');return {text:body.textContent.replace(/\s+/gu,''),headings:[...body.querySelectorAll('h2,h3')].map(e=>e.textContent.replace(/\s+/gu,'')),links:[...body.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')),images:[...d.querySelectorAll('.article-body img,.article-hero-image')].map(e=>[e.getAttribute('src'),e.getAttribute('alt')]),title:d.title,description:d.querySelector('meta[name=description]')?.content,canonical:d.querySelector('link[rel=canonical]')?.getAttribute('href'),related:[...d.querySelectorAll('.reader-related-card')].map(a=>[a.getAttribute('href'),a.textContent.replace(/\s+/gu,' ').trim(),a.querySelector('img')?.getAttribute('alt')||'']),alternates:[...d.querySelectorAll('link[rel=alternate][hreflang]')].map(e=>[e.getAttribute('hreflang'),e.getAttribute('href')])}};
+                  return {source:snap(parse(local)),deployed:snap(parse(html))};
+                },{local,html});
+                const {alternates:sourceAlt,...reference}=content.source,{alternates:liveAlt,...live}=content.deployed;
+                assert.deepEqual(live,reference,'Exact main static article, source links, image attributes and related cards: '+path);
+                assert.equal(live.canonical,url);
+                const ja=url.replace('/en/','/ja/'),en=url.replace('/ja/','/en/'),eligible=localSitemap.has(ja);
+                assert.equal(liveSitemap.has(ja),eligible);assert.equal(liveSitemap.has(en),eligible);
+                const robots=(await page.locator('meta[name=robots]').getAttribute('content')).toLowerCase().split(/[\s,]+/);
+                if(eligible){assert.deepEqual(liveAlt,[['ja',ja],['en',en],['x-default',ja]]);assert(robots.includes('index')&&robots.includes('follow')&&!robots.includes('noindex'));}
+                else {assert.deepEqual(liveAlt,sourceAlt);assert(robots.includes('noindex')&&robots.includes('follow'));}
+                const body=page.locator('.article-body');assert.equal(await body.count(),1);
+                const sourcePanel=page.locator('.official-source-section');assert.equal(await sourcePanel.count(),1);
+                await sourcePanel.waitFor({state:'visible',timeout:15000});
+                const visible=((await body.innerText())+' '+(await sourcePanel.innerText())).replace(/\s+/gu,' ');
+                const groupedNames=await sourcePanel.locator('a[aria-label]').evaluateAll(anchors=>anchors.filter(a=>a.getClientRects().length).map(a=>({name:a.getAttribute('aria-label'),label:a.innerText.trim(),heading:a.closest('.reader-source-grid > div')?.querySelector('h3')?.innerText.trim()||''})));
+                for(const keyword of want.texts){
+                  const grouped=groupedNames.find(a=>a.name.includes(keyword));
+                  if(!visible.includes(keyword)&&grouped){
+                    assert(grouped.heading&&grouped.label&&visible.includes(grouped.heading)&&visible.includes(grouped.label),path+' missing grouped visible source label');
+                    assert(grouped.name.includes(grouped.label),path+' accessible source label mismatch');
+                    continue;
+                  }
+                  assert(visible.includes(keyword),path+' '+keyword);
+                }
+                const links=await page.evaluate(()=>[...document.querySelectorAll('a[href]')].filter(a=>a.getClientRects().length).map(a=>a.getAttribute('href')));
+                for(const href of want.sources)assert(links.includes(href),path+' missing visible source '+href);
+                sourceLinks+=want.sources.length;
+                const mobile=page.locator('.article-mobile-toc summary');if(await mobile.isVisible())await mobile.click();
+                const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                const anchor=await toc.getAttribute('href');await toc.click();
+                assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(anchor));
+                const hero=page.locator('.article-hero-image');assert.equal(await hero.count(),1);await hero.scrollIntoViewIfNeeded();
+                assert(await hero.evaluate(async img=>{await img.decode();return img.naturalWidth>0}));images++;
+                async function zoom(launch,withNext){
+                  await launch.scrollIntoViewIfNeeded();
+                  assert(await launch.locator('img').evaluate(async img=>{await img.decode();return img.naturalWidth>0&&img.alt.trim().length>0}));
+                  await launch.click();const dialog=page.locator('#jc-article-image-dialog[open]');await dialog.waitFor();
+                  const img=dialog.locator('img');const initial=await img.getAttribute('src');
+                  assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>0}));zooms++;
+                  if(withNext){await dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true}).click();assert.notEqual(await img.getAttribute('src'),initial);await page.keyboard.press('ArrowLeft');assert.equal(await img.getAttribute('src'),initial);}
+                  await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden',timeout:8000});
+                }
+                const galleries=body.locator(want.groupType==='lazy'?'[data-article-gallery]':want.groupType==='guide'?'[data-guide-gallery]':'.article-editorial-photo-gallery');
+                assert.equal(await galleries.count(),want.groups.length);
+                if(want.groups.length){for(let i=0;i<want.groups.length;i++){
+                  const group=galleries.nth(i);await group.scrollIntoViewIfNeeded();
+                  if(want.groupType!=='static')await page.waitForFunction(e=>e.classList.contains('is-gallery-ready'),await group.elementHandle(),{timeout:15000});
+                  const list=group.locator('a.article-inline-image-zoom');
+                  const hrefs=await list.evaluateAll(links=>[...new Set(links.map(a=>a.getAttribute('href')))]);
+                  assert.equal(hrefs.length,want.groups[i],path+' gallery '+i+' unique images');
+                  groups++;
+                }}
+                const photos=body.locator('a.article-inline-image-zoom').filter({visible:true});assert.equal(await photos.count(),want.zoomCount);for(const photo of await photos.all())await zoom(photo,false);
+                const articleImages=body.locator('img');assert.equal(await articleImages.count(),want.bodyImageCount);
+                for(const img of await articleImages.all()){await img.scrollIntoViewIfNeeded();assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>0&&e.alt.trim().length>0}));images++;}
+                const detail=body.locator('details').first();assert(await detail.count());const summary=detail.locator('summary');await summary.scrollIntoViewIfNeeded();await summary.click();assert(await detail.evaluate(e=>e.open));await summary.click();assert(!(await detail.evaluate(e=>e.open)));
+                if(want.extraImage){
+                  const photo=body.locator('figure').filter({has:page.locator('img[src="'+want.extraImage+'"]')});
+                  assert.equal(await photo.count(),1);
+                  assert((await photo.innerText()).includes(want.credit.author));
+                  const hrefs=await photo.locator('a[href]').evaluateAll(anchors=>anchors.map(a=>a.getAttribute('href')));
+                  for(const href of [want.extraImage,want.credit.source,want.credit.license])assert(hrefs.includes(href),path+' photo attribution '+href);
+                  assert.equal(await photo.locator('a.article-inline-image-zoom').count(),1);
+                }
+                assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Horizontal overflow '+path);
+                assert.deepEqual(errors,[]);assert.deepEqual(maps,[],'No map requests before deliberate activation');
+                conditions++;console.log('CASE_OK',JSON.stringify({path,width,sources:want.sources.length,galleries:want.groups.length,toc:true,images:true,zoom:true}));
+              }finally{await page.close();}
+            }
+          }finally{await browser.close();}
+          assert.equal(conditions,12);assert.equal(groups,6);assert.equal(sourceLinks,294);assert.equal(images,264);assert.equal(zooms,36);
+          assert.equal(await manifest(),expectedSha,'Production SHA changed during QA');
+          console.log('LIVE_QA_OK',JSON.stringify({deployment:expectedSha,conditions,images,groups,zooms,sourceLinks,manifestStable:true}));
+          JS

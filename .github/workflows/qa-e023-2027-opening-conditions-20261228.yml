@@ -66,7 +66,7 @@ jobs:
               visible = page + '\n' + '\n'.join(current)
               before_visible = old + '\n' + '\n'.join(previous)
               def img_paths(s):
-                  return set(re.findall(r'<img\\b[^>]*\\bsrc="(/assets/[^"]+)"', s))
+                  return set(re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s))
               new_paths = set(json.loads("[\"/assets/images/events/nuremberg-feuerzangenbowle-2023-34.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-29.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-26.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-7.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-35.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-27.webp\"]"))
               assert img_paths(visible) - img_paths(before_visible) == new_paths, (path, img_paths(visible) - img_paths(before_visible))
               assert img_paths(before_visible) <= img_paths(visible), (path, img_paths(before_visible)-img_paths(visible))

@@ -188,7 +188,17 @@ image_credit: "© Florian Trykowski"
 
 ### ⑤ フォイヤーツァンゲンボウレ（Feuerzangenbowle・Fleischbrücke） [Google マップ](https://www.google.com/maps/search/?api=1&query=49.4530101,11.0763508)
 
-![フライシュ橋近くの川沿いにあるフォイヤーツァンゲンボウレの会場](/assets/images/events/nuremberg-feuerzangenbowle-real-20261206.webp "川沿いの大鍋と灯りが目印の、飲み物を主役にした冬イベント。")
+:::market-venue-gallery
+![フライシュ橋近くの川沿いにあるフォイヤーツァンゲンボウレの会場](/assets/images/events/nuremberg-feuerzangenbowle-real-20261206.webp "川沿いの大鍋と赤い灯りに囲まれた会場（2023年撮影）。")
+![フライシュ橋近くのペグニッツ川越しに見える赤い灯りの会場](/assets/images/events/nuremberg-feuerzangenbowle-2023-34.webp "2023年撮影。川面に灯りが映る⑤の会場と橋。")
+![「Zwischen den Fleischbänken」の通り名と炎を上げる大鍋](/assets/images/events/nuremberg-feuerzangenbowle-2023-29.webp "2023年撮影。通り名の看板と大鍋が会場を見つける目印。")
+![手前のツリー越しに見える炎の大鍋と来場者](/assets/images/events/nuremberg-feuerzangenbowle-2023-26.webp "2023年撮影。ツリーの向こうに大鍋と来場者が見える。")
+![赤いランタンと調味料の容器が並ぶ屋台のカウンター](/assets/images/events/nuremberg-feuerzangenbowle-2023-7.webp "2023年撮影。赤い照明とランタンが店先を彩る。")
+![赤く縁取られた屋台の前に並ぶ来場者](/assets/images/events/nuremberg-feuerzangenbowle-2023-35.webp "2023年撮影。飲食を求める人が屋台の前に集まる。")
+![メニュー看板と飾りがある赤い屋台のカウンター](/assets/images/events/nuremberg-feuerzangenbowle-2023-27.webp "2023年撮影。照明の下に飲食屋台のカウンターが見える。")
+:::
+
+写真は2023年の⑤の会場記録です。現在の屋台の配置や営業状況を示すものではありません。
 
 ①から南西へ、フライシュ橋の北岸に下ると、大鍋を囲む冬のイベントがあります。フォイヤーツァンゲンボウレは、スパイス入りの温かいワインの上で、ラム酒を含ませた砂糖を燃やして溶かし入れる飲み物。大鍋の炎や川沿いの灯りに、中央広場とは違う雰囲気があります。
 

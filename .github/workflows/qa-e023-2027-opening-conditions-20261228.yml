@@ -1,4 +1,4 @@
-name: Prepare verified Nuremberg 2023 editorial photo variants
+name: Verify E023 2027 opening conditions and actual 2023 venue gallery
 on:
   pull_request:
     types: [opened, synchronize]
@@ -7,64 +7,121 @@ on:
 permissions:
   contents: read
 jobs:
-  photo-variants:
+  rebuild:
     if: github.head_ref == 'qa/e023-2027-opening-conditions-20261228'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           persist-credentials: false
-      - run: python3 -m pip install --quiet Pillow
-      - name: Verify originals, compare representative, prepare loss-limited uncropped WebP
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Record regenerated public files and validate E023 bilingual source and layout
         run: |
           python3 - <<'PY'
-          import urllib.request, json, re, hashlib, io, base64, math
-          from PIL import Image, ImageOps, ImageChops, ImageStat
-          items=json.loads("[{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2834%29.jpg\",\"size\":[1900,1267],\"bytes\":260481,\"sha256\":\"c30d0c7b657b5eb5c162547a829fb48b0089fc190b404759eaa25679d4f002dd\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"},{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2823%29.jpg\",\"size\":[1900,1267],\"bytes\":365311,\"sha256\":\"5ad527fe42b21b3a815f31170b2276df880fcbac9bee27b00ead5a94de9d852a\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"},{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2829%29.jpg\",\"size\":[1900,1267],\"bytes\":351041,\"sha256\":\"44155c7677b4e7f6972ec860fe1360ad3f5811a4a4fe34113693a603af2ffd76\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"},{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2826%29.jpg\",\"size\":[1267,1900],\"bytes\":300734,\"sha256\":\"4234f78e5c60c157337742e7bf4abdb56a404dc321bb70c5219aa7ebffcc2b19\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"},{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%287%29.jpg\",\"size\":[1900,1267],\"bytes\":387776,\"sha256\":\"3aa567b527d94ae62814c1b840dbb6c0da0b714a1b486d7296873d815423d30b\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"},{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2835%29.jpg\",\"size\":[1900,1267],\"bytes\":380232,\"sha256\":\"64fe32aa9d3d937786354cac5ea50c7e804c2882afb8e3b7b5f81fed053cb19b\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"},{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2827%29.jpg\",\"size\":[1267,1900],\"bytes\":360604,\"sha256\":\"46dd819816b6d2b794659d6f59be8af1931b4bada882844e816a01cf68f55f62\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"}]")
-          existing=Image.open('assets/images/events/nuremberg-feuerzangenbowle-real-20261206.webp').convert('RGB')
-          def read(u):
-              with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'J-Connect editorial photo verification/1.0'}),timeout=20) as res:
-                  data=res.read(16*1024*1024+1)
-                  assert len(data)<=16*1024*1024 and res.headers.get_content_type()=='image/jpeg'
-                  return data
-          def dist(a,b):
-              a=a.resize((64,64),Image.Resampling.LANCZOS)
-              b=b.resize((64,64),Image.Resampling.LANCZOS)
-              return sum(ImageStat.Stat(ImageChops.difference(a,b)).mean)/3
-          def emit(name,data):
-              encoded=base64.b64encode(data).decode()
-              print('E023VARIANT_BEGIN',name)
-              for i in range(0,len(encoded),3000): print('E023VARIANT_CHUNK',encoded[i:i+3000])
-              print('E023VARIANT_END',name)
-          def variant(im,w,q):
-              resized=im.resize((w,round(im.height*w/im.width)),Image.Resampling.LANCZOS)
-              buf=io.BytesIO(); resized.save(buf,'WEBP',quality=q,method=6)
-              data=buf.getvalue()
-              chk=Image.open(io.BytesIO(data)); assert chk.size==resized.size
-              return data,chk.size
-          preview=existing.copy();preview.thumbnail((500,500))
-          buf=io.BytesIO();preview.save(buf,'JPEG',quality=90);emit('existing-preview.jpg',buf.getvalue())
-          total=0
-          previous=[]
-          for item in items:
-              u=item['url'];data=read(u);assert hashlib.sha256(data).hexdigest()==item['sha256']
-              raw=Image.open(io.BytesIO(data)); assert list(raw.size)==item['size'] and str(raw.getexif().get(33432,'')).startswith('CTZ N')
-              im=ImageOps.exif_transpose(raw).convert('RGB')
-              num=re.search(r'%28(\d+)%29',u).group(1)
-              distance=dist(existing,im); aspect=abs(existing.width/existing.height-im.width/im.height)
-              print('E023VARIANT_SOURCE',num, 'distance', round(distance,3),'aspectDifference',round(aspect,4),'previous',[(a,round(dist(im,b),3)) for a,b in previous])
-              preview=im.copy();preview.thumbnail((500,500));buf=io.BytesIO();preview.save(buf,'JPEG',quality=90);emit('source-'+num+'.jpg',buf.getvalue())
-              previous.append((num,im))
-              if distance < 8 and aspect < .05:
-                  print('E023VARIANT_DUPLICATE',num);continue
-              for w,q,suffix in ((768,76,''),(480,73,'-480w')):
-                  data,size=variant(im,w,q)
-                  path='assets/images/events/nuremberg-feuerzangenbowle-2023-'+num+suffix+'.webp'
-                  total+=len(data)
-                  sha=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
-                  print('E023VARIANT_META',json.dumps({'path':path,'id':num,'size':size,'bytes':len(data),'sha':sha}))
-                  emit(path,data)
-          print('E023VARIANT_TOTAL',total)
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = set(json.loads("[\"assets/data/search-index-en.json\",\"assets/data/search-index.json\",\"germany/ja/events/index.html\",\"germany/en/events/index.html\",\"germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/index.html\",\"germany/en/events/nuremberg-christkindlesmarkt-2026-guide/index.html\",\"sitemap.xml\",\"germany/ja/living/index.html\",\"germany/en/living/index.html\",\"assets/data/nuremberg-christkindlesmarkt-2026-guide-venue-galleries-ja.json\",\"assets/data/nuremberg-christkindlesmarkt-2026-guide-venue-galleries-en.json\"]"))
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert set(changed) <= allowed, changed
+          expected = json.loads("{\"germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/index.html\":{\"texts\":[\"2027年の①中央広場は11月26日（金）〜12月24日（金）の予定で、開幕の口上は11月26日17:30です。市の2026年12月16日付公報は、開幕日10:00〜22:00（17:25〜18:00は販売中断）、通常日10:00〜21:00、12月24日は10:00〜14:00としています。一方、市の報道資料では11月26日〜12月23日の営業時間を10:00〜21:00と案内しています。開幕日に夜まで滞在する場合は、21時以降の営業を当日の公式案内で再確認してください。\",\"開幕の口上が目的なら、混雑を見込んで早めに広場へ。屋台をゆっくり回りたい人や小さな子ども連れなら、翌日以降の昼間を選ぶのも一案です。宿泊や列車を早めに手配する場合も、変更可能な条件を選び、②〜⑤の2027年の会期・営業時間はそれぞれの発表を待って確認しましょう。上記は①の予定であり、周辺会場にそのまま当てはまりません。\",\"写真は2023年の⑤の会場記録です。現在の屋台の配置や営業状況を示すものではありません。\"],\"sources\":[\"https://www.winterdorf-nuernberg.de/\",\"https://www.christkindlesmarkt.de/en/\",\"https://www.christkindlesmarkt.de/\",\"https://www.christkindlesmarkt.de/fuer-kinder/kinderweihnacht/offnungszeiten-nurnberger-kinderweihnacht-1.8331273\",\"https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html\",\"https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/markt-der-partnerstaedte/\",\"https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt\",\"https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/original-regional/\",\"https://www.nuernberger-feuerzangenbowle.de/\",\"https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_ProPro2026_D_Web.pdf\",\"https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf\",\"https://www.nuernberg.de/internet/marktamt/christkindlesmarkt.html\",\"https://www.christkindlesmarkt.de/ihr-besuch/anreise/mit-dem-opnv-vor-ort-unterwegs-1.2231233\",\"https://www.christkindlesmarkt.de/der-markt/geschichte-des-marktes/neue-erkenntnisse-zur-geschichte-des-nurnberger-christkindlesmarkts-1.14862745\",\"https://www.nuernberg.de/imperia/md/zentral/dokumente/amtsblatt/2026_26_amtsblatt.pdf#page=12\",\"https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/ckm_2027_ausblick.pdf\"]},\"germany/en/events/nuremberg-christkindlesmarkt-2026-guide/index.html\":{\"texts\":[\"The main market at venue ① Hauptmarkt is planned for Friday 26 November to Friday 24 December 2027, with the opening prologue at 17:30 on 26 November. The city's official gazette of 16 December 2026 lists 10:00–22:00 on opening day (sales suspended from 17:25 to 18:00), 10:00–21:00 on ordinary days and 10:00–14:00 on 24 December. The city's press information instead lists 10:00–21:00 from 26 November to 23 December. If planning to stay late on opening day, recheck the official information for trading after 21:00.\",\"If the opening prologue is your main reason for travelling, allow extra time to reach the square because of crowds. For a quieter look at the stalls, especially with young children, a daytime visit from the following day may be more convenient. If booking accommodation or rail travel early, consider flexible bookings and wait for each venue's own 2027 dates and hours for ②–⑤. The schedule above applies to venue ①, not automatically to the surrounding markets.\",\"These photographs document venue ⑤ in 2023; they do not represent the current layout of stalls or operating conditions.\"],\"sources\":[\"https://www.winterdorf-nuernberg.de/\",\"https://www.christkindlesmarkt.de/en/\",\"https://www.christkindlesmarkt.de/\",\"https://www.christkindlesmarkt.de/fuer-kinder/kinderweihnacht/offnungszeiten-nurnberger-kinderweihnacht-1.8331273\",\"https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html\",\"https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/markt-der-partnerstaedte/\",\"https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt\",\"https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/original-regional/\",\"https://www.nuernberger-feuerzangenbowle.de/\",\"https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_ProPro2026_D_Web.pdf\",\"https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf\",\"https://www.nuernberg.de/internet/marktamt/christkindlesmarkt.html\",\"https://www.christkindlesmarkt.de/ihr-besuch/anreise/mit-dem-opnv-vor-ort-unterwegs-1.2231233\",\"https://www.christkindlesmarkt.de/der-markt/geschichte-des-marktes/neue-erkenntnisse-zur-geschichte-des-nurnberger-christkindlesmarkts-1.14862745\",\"https://www.nuernberg.de/imperia/md/zentral/dokumente/amtsblatt/2026_26_amtsblatt.pdf#page=12\",\"https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/ckm_2027_ausblick.pdf\"]}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == field(old, r'<title>(.*?)</title>'), path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == field(old, r'<meta name="description" content="([^"]*)"'), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              lang = 'ja' if '/ja/' in path else 'en'
+              gallery_path = f'assets/data/nuremberg-christkindlesmarkt-2026-guide-venue-galleries-{lang}.json'
+              previous = json.loads(git('show', 'HEAD:' + gallery_path))
+              current = json.loads(Path(gallery_path).read_text())
+              assert len(current) == len(previous) + 1 and current[:len(previous)] == previous, (path, len(previous), len(current))
+              visible = page + '\n' + '\n'.join(current)
+              before_visible = old + '\n' + '\n'.join(previous)
+              def img_paths(s):
+                  return set(re.findall(r'<img\\b[^>]*\\bsrc="(/assets/[^"]+)"', s))
+              new_paths = set(json.loads("[\"/assets/images/events/nuremberg-feuerzangenbowle-2023-34.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-29.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-26.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-7.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-35.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-27.webp\"]"))
+              assert img_paths(visible) - img_paths(before_visible) == new_paths, (path, img_paths(visible) - img_paths(before_visible))
+              assert img_paths(before_visible) <= img_paths(visible), (path, img_paths(before_visible)-img_paths(visible))
+              gallery = current[-1]
+              section = page.split('5-フォイヤーツァンゲンボウレ-feuerzangenbowle-fleischbrücke',1)[1]
+              assert 'nuremberg-feuerzangenbowle-real-20261206.webp' in section
+              for u in json.loads("[\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2834%29.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2823%29.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2829%29.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2826%29.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%287%29.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2835%29.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2827%29.jpg\"]"):
+                  assert u in visible, (path,u)
+              for item in new_paths:
+                  assert item in section or item in gallery, (path,item)
+              assert len(new_paths) == 6 and 'Kristof Göttling' in visible
+              assert all(text in visible for text in json.loads("[\"2023年撮影。川面に灯りが映る⑤の会場と橋。\",\"2023年撮影。通り名の看板と大鍋が会場を見つける目印。\",\"2023年撮影。ツリーの向こうに大鍋と来場者が見える。\",\"2023年撮影。赤い照明とランタンが店先を彩る。\",\"2023年撮影。飲食を求める人が屋台の前に集まる。\",\"2023年撮影。照明の下に飲食屋台のカウンターが見える。\"]")) if lang == 'ja' else all(text in visible for text in json.loads("[\"The riverside venue ⑤ and bridge reflected in the water, photographed in 2023.\",\"The street sign and cauldron are landmarks for the venue (2023 photo).\",\"Visitors and the cauldron beyond a Christmas tree, photographed in 2023.\",\"Red lighting and a lantern decorate the stall, photographed in 2023.\",\"Visitors gathering in front of food and drink stalls, photographed in 2023.\",\"A food stall counter under the lights, photographed in 2023.\"]"))
+              print('E023_GALLERY_OK',lang,len(current),len(new_paths))
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, want['texts'])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
           PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

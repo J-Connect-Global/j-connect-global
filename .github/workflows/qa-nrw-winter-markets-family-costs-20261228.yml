@@ -1,0 +1,102 @@
+name: Verify winter market family and indoor guidance in Japanese and English
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-nrw-winter-markets-family-costs-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/nrw-winter-markets-family-costs-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium --only-shell
+          fi
+      - name: Check Japanese and English at 390, 768 and 1440 pixels
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/qa-http.log 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 10); do
+            if curl -fsS http://127.0.0.1:8765/ >/dev/null; then break; fi
+            sleep 1
+          done
+          cat > article-evidence.cjs <<'CHECK_ARTICLES'
+          const { chromium } = require('@playwright/test');
+          const assert = require('node:assert/strict');
+          const origin = process.argv[2];
+          const items = [{"section":"events","slug":"nrw-christmas-markets-after-christmas-2026","ja":["15時までに入館","11歳未満","57ユーロ"],"en":["enter the museum by 15:00","under-11s","€57"],"sources":["https://www.schokoladenmuseum.de/besuch-planen/","https://deg-winterwelt.de/eislaufen"],"photo":"duesseldorf-maerchen-real","gallery":true}];
+          
+          (async () => {
+            const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
+            try {
+              for (const article of items) for (const lang of ['ja','en']) for (const width of [390,768,1440]) {
+                const page = await browser.newPage({viewport:{width,height:900}});
+                const errors = [], externalMaps = [];
+                page.on('pageerror', e => errors.push(e.message));
+                page.on('request', r => {
+                  const u=new URL(r.url());
+                  if (['maps.googleapis.com','maps.google.com'].includes(u.hostname) || (u.hostname==='www.google.com'&&u.pathname.startsWith('/maps'))) externalMaps.push(r.url());
+                });
+                try {
+                  const path = '/germany/'+lang+'/'+article.section+'/'+article.slug+'/';
+                  const response = await page.goto(origin+path,{waitUntil:'domcontentloaded'});
+                  assert.equal(response.status(),200);
+                  assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                  assert.equal(new URL(await page.locator('link[rel=canonical]').getAttribute('href'),origin).pathname,path);
+                  assert.equal(await page.locator('main h1').count(),1);
+                  const content=page.locator('.article-body');
+                  await content.waitFor({state:'visible'});
+                  const text=await content.textContent();
+                  for (const word of article[lang]) assert(text.includes(word), word);
+                  for (const href of article.sources ?? []) assert(await content.locator('a[href="'+href+'"]').count(),href);
+                  const mobile=page.locator('.article-mobile-toc summary');
+                  if(await mobile.isVisible()) await mobile.click();
+                  const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                  await toc.click({timeout:8000});
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
+                  const photo = content.locator(article.photo?'a.article-inline-image-zoom[href*="'+article.photo+'"]':'a.article-inline-image-zoom').filter({visible:true}).first();
+                  await photo.scrollIntoViewIfNeeded();
+                  const image=photo.locator('img');
+                  assert(await image.evaluate(async img=>{await img.decode(); return img.naturalWidth>0&&img.alt.length>0;}));
+                  await photo.click();
+                  const dialog=page.locator('#jc-article-image-dialog[open]');
+                  await dialog.waitFor();
+                  const shown=dialog.locator('img');
+                  await shown.evaluate(async img=>{await img.decode();});
+                  const next=dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+                  const nextVisible=await next.isVisible();
+                  if (article.gallery) assert(nextVisible);
+                  if(nextVisible) {
+                    const first=await shown.getAttribute('src');
+                    await next.click();
+                    await shown.evaluate(async img=>{await img.decode();});
+                    assert.notEqual(await shown.getAttribute('src'),first);
+                    await page.keyboard.press('ArrowLeft');
+                    assert.equal(await shown.getAttribute('src'),first);
+                  }
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({state:'hidden',timeout:8000});
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'horizontal overflow');
+                  assert.deepEqual(errors,[]);
+                  assert.deepEqual(externalMaps,[]);
+                  console.log(JSON.stringify({slug:article.slug,lang,width,photo:true,gallery:nextVisible,toc:true}));
+                } finally { await page.close(); }
+              }
+            } finally { await browser.close(); }
+          })().catch(err=>{console.error(err);process.exitCode=1;});
+          CHECK_ARTICLES
+          node article-evidence.cjs 'http://127.0.0.1:8765'

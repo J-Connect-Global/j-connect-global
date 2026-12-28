@@ -1,0 +1,100 @@
+name: Verify the landlord repair email in JA and EN
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-landlord-repair-email-practice-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/landlord-repair-email-practice-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium --only-shell
+          fi
+      - name: Check Japanese and English at 390, 768 and 1440 pixels
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/qa-http.log 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 10); do
+            if curl -fsS http://127.0.0.1:8765/ >/dev/null; then break; fi
+            sleep 1
+          done
+          cat > article-evidence.cjs <<'CHECK_ARTICLES'
+          const assert = require('node:assert/strict');
+          const { chromium } = require('@playwright/test');
+          const origin = process.argv[2];
+          const slug = 'landlord-housing-email-phrases';
+          const sentence = 'Der Heizkörper im Schlafzimmer bleibt kalt.';
+          
+          (async () => {
+            const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
+            try {
+              for (const locale of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+                const context = await browser.newContext({viewport:{width,height:900}, permissions:['clipboard-read','clipboard-write']});
+                const page = await context.newPage();
+                const pageErrors = [], remoteSpeech = [];
+                page.on('pageerror', error => pageErrors.push(error.message));
+                page.on('request', request => {
+                  if (request.method() === 'POST' && /tts|speech|audio/i.test(request.url())) remoteSpeech.push(request.url());
+                });
+                try {
+                  await page.addInitScript(() => {
+                    window.editorialSpeech = [];
+                    Object.defineProperty(window, 'SpeechSynthesisUtterance', {configurable:true,value:class {
+                      constructor(text) { this.text = text; }
+                    }});
+                    Object.defineProperty(window, 'speechSynthesis', {configurable:true,value:{
+                      getVoices:()=>[], cancel:()=>{}, speak:utterance=>{
+                        window.editorialSpeech.push(utterance.text);
+                        setTimeout(()=>utterance.onend?.(),0);
+                      },
+                    }});
+                  });
+                  await page.route('**/assets/audio/de/catalog.js*', route => route.fulfill({ contentType:'application/javascript', body:'window.JCGermanClips = {};' }));
+                  const path = '/germany/'+locale+'/learn-german/'+slug+'/';
+                  const response = await page.goto(origin+path,{waitUntil:'domcontentloaded'});
+                  assert.equal(response.status(),200);
+                  assert.equal(await page.locator('html').getAttribute('lang'),locale);
+                  assert.equal(new URL(await page.locator('link[rel=canonical]').getAttribute('href'),origin).pathname,path);
+                  const heading = page.getByRole('heading', {name: locale==='ja'?'修理メールを書く練習':'Practice writing a repair email',exact:true});
+                  await heading.waitFor({state:'visible'});
+                  const body = page.locator('.article-body');
+                  assert((await body.textContent()).includes('Seit gestern tritt unter dem Waschbecken Wasser aus.'));
+                  const template = body.locator('[data-learn-mail]').filter({hasText:sentence});
+                  assert.equal(await template.count(),1);
+                  assert((await template.locator('[data-learn-device-speech]').getAttribute('data-learn-spoken')).includes('von 10 Uhr bis 14 Uhr'));
+                  await template.getByRole('button',{name:locale==='ja'?'ドイツ語を聞く':'Listen in German',exact:true}).click();
+                  await page.waitForFunction(()=>window.editorialSpeech.length === 1);
+                  const heard = await page.evaluate(()=>window.editorialSpeech[0]);
+                  assert(heard.includes(sentence));
+                  assert(heard.includes('von 10 Uhr bis 14 Uhr'));
+                  await template.getByRole('button',{name:locale==='ja'?'メール文をコピー':'Copy email text',exact:true}).click();
+                  await page.waitForFunction(async()=> (await navigator.clipboard.readText()).includes('von [Uhrzeit] bis [Uhrzeit]'));
+                  const copied = await page.evaluate(()=>navigator.clipboard.readText());
+                  assert(copied.includes(sentence));
+                  assert(copied.includes('Betreff: Reparaturanfrage'));
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'horizontal overflow');
+                  assert.deepEqual(remoteSpeech,[]);
+                  assert.deepEqual(pageErrors,[]);
+                  console.log(JSON.stringify({slug,lang:locale,width,copy:true,deviceSpeech:true}));
+                } finally { await context.close(); }
+              }
+            } finally { await browser.close(); }
+          })().catch(err=>{console.error(err);process.exitCode=1;});
+          CHECK_ARTICLES
+          node article-evidence.cjs 'http://127.0.0.1:8765' 'landlord'

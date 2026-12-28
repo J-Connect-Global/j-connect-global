@@ -77,7 +77,8 @@ jobs:
                 const body=page.locator('.article-body');assert.equal(await body.count(),1);
                 const sourcePanel=page.locator('.official-source-section');assert.equal(await sourcePanel.count(),1);
                 await sourcePanel.waitFor({state:'visible',timeout:15000});
-                const visible=((await body.innerText())+' '+(await sourcePanel.innerText())).replace(/\s+/gu,' ');
+                const summary=page.locator('.article-summary');assert.equal(await summary.count(),1,path+' visible summary missing');assert(await summary.isVisible(),path+' summary not visible');
+                const visible=((await summary.innerText())+' '+(await body.innerText())+' '+(await sourcePanel.innerText())).replace(/\s+/gu,' ');
                 const groupedNames=await sourcePanel.locator('a[aria-label]').evaluateAll(anchors=>anchors.filter(a=>a.getClientRects().length).map(a=>({name:a.getAttribute('aria-label'),label:a.innerText.trim(),heading:a.closest('.reader-source-grid > div')?.querySelector('h3')?.innerText.trim()||''})));
                 for(const keyword of want.texts){
                   const grouped=groupedNames.find(a=>a.name.includes(keyword));

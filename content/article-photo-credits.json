@@ -2505,6 +2505,7 @@
       "license": "公式プレス写真（編集用途限定）",
       "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
       "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "archived": true,
       "files": [
         "/assets/img/events/stuttgart-marktplatz-real-20261206.webp",
         "/assets/img/events/stuttgart-marktplatz-real-20261206-768w.webp",

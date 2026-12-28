@@ -220,15 +220,39 @@ jobs:
                   if local.body_count != 1 or live.body_count != 1 or not live.text:
                       issues.append('article-body missing/duplicated/empty')
                   a, b = local.comparable(), live.comparable()
+                  # Exact main's scripts/english-edition-release.mjs, enabled=true,
+                  # promotes ONLY indexed catalogue pairs in the production artifact.
+                  # Compare the documented production values rather than preview HTML.
+                  if visible:
+                      ja = ORIGIN+url.replace('/germany/en/','/germany/ja/',1)
+                      en = ja.replace('/germany/ja/','/germany/en/',1)
+                      a['canonical_hreflang'] = sorted([
+                          x for x in a['canonical_hreflang'] if not ('alternate' in x[0] and x[1])
+                      ] + [(('alternate',), 'ja', ja), (('alternate',), 'en', en), (('alternate',), 'x-default', ja)])
+                      if lang == 'en':
+                          if sum(1 for name, val in a['metadata'] if name == 'robots') != 1:
+                              issues.append('committed English robots count not one')
+                          a['metadata'] = sorted((name, 'index, follow' if name == 'robots' else val) for name, val in a['metadata'])
                   for key in a:
                       result[key+'_checks'] += 1
                       if a[key] != b[key]:
                           issues.append(key+' differs')
+                          if key in {'metadata','canonical_hreflang'}:
+                              issues.append('expected='+repr(a[key])+' live='+repr(b[key]))
                       else:
                           result[key+'_matches'] += 1
                   canon = [href for rel, _, href in live.seo_links if 'canonical' in rel]
                   if canon != [ORIGIN+url]:
                       issues.append('canonical not exact URL')
+                  robots = [v for k,v in live.meta if k == 'robots']
+                  if len(robots) != 1:
+                      issues.append('live robots count not one')
+                  else:
+                      tokens = set(re.split(r'[\s,]+',robots[0].lower()))
+                      if visible and not ({'index','follow'} <= tokens and not ({'noindex','nofollow'} & tokens)):
+                          issues.append('indexed article is not indexable')
+                      if not visible and lang == 'en' and 'noindex' not in tokens:
+                          issues.append('excluded English article is not noindex')
                   actual = set(map(comparable_href, live.all_links))
                   for source in sources:
                       result['source_checks'] += 1

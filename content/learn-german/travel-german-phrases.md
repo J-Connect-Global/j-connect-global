@@ -9,11 +9,13 @@ tags: ["旅行", "駅", "ホテル", "観光案内所", "ドイツ語フレー�
 status: "published"
 published: true
 published_at: "2026-07-19"
-updated_at: "2026-12-23"
+updated_at: "2026-12-28"
 last_verified: "2026-07-19"
 official_sources:
   - title: "DB公式の運休・遅延案内"
     url: "https://www.bahn.de/faq/zugausfall-verspaetung"
+  - title: "DB公式：移動に不安がある人の旅行準備・乗降支援（2026年12月28日確認）"
+    url: "https://www.bahn.de/service/individuelle-reise/barrierefrei/eingeschraenkte-mobilitaet"
 canonical_url: "/germany/ja/learn-german/travel-german-phrases/"
 image: "/assets/img/learn-german/travel-german-phrases.webp"
 image_alt: "ホテルの受付で地図を指して道を尋ねる旅行者"
@@ -45,6 +47,10 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 | 接続確認 | Erreiche ich den Anschluss? | 接続に間に合いますか | `ja/nein`、`warten`（待つ）、別の列車番号 |
 
 DB Navigatorの経路を開いて `Meinen Sie diese Verbindung?`（この経路のことですか）と聞くと、駅名や似た時刻の取り違えを減らせます。
+
+ベビーカーや車いす、大きな荷物で移動するときは、Wo ist der Aufzug?（エレベーターはどこですか）、Ist der Aufzug in Betrieb?（エレベーターは使えますか）、Ist der Bahnsteig stufenfrei erreichbar?（段差なしでホームに行けますか）と尋ねます。ホームまで行けることと列車に乗り込めることは別なので、必要なら Können Sie mir beim Einsteigen helfen?（乗車を手伝っていただけますか）と頼みましょう。
+
+乗降などの支援が必要な場合は、出発前にDBの案内で対象の列車・駅と必要な支援を確認してください。 [DB公式：移動に不安がある人の旅行準備・乗降支援](https://www.bahn.de/service/individuelle-reise/barrierefrei/eingeschraenkte-mobilitaet) （2026年12月28日確認）
 
 ## 運休・代行バス・列車変更を聞く
 

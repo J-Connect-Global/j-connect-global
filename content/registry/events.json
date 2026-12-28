@@ -8872,7 +8872,7 @@
       "アドベント",
       "冬"
     ],
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "berlin-weekend-trip",
       "christmas-market-phrases",
@@ -8958,6 +8958,10 @@
       {
         "title": "BVG：M45の停留所・乗車時間（2026年12月6日確認）",
         "url": "https://www.bvg.de/de/verbindungen/linienuebersicht/m45"
+      },
+      {
+        "title": "ベルリン交通情報センター（VIZ）：2026〜27年末年始のS-Bahn・BVG特別ダイヤ（2026年12月28日確認）",
+        "url": "https://viz.berlin.de/aktuelle-meldungen/fahrplan-weihnachten/"
       }
     ],
     "image": "/assets/img/events/berlin-christmas-markets-real-20261206.webp",
@@ -9520,7 +9524,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-23",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "tags": [
       "ノイス",
@@ -9575,6 +9579,18 @@
       {
         "title": "VRR：鉄道工事情報（12月9日確認）",
         "url": "https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/"
+      },
+      {
+        "title": "ZIN：12月31日の日別イベントカレンダー（2026年12月28日確認）",
+        "url": "https://neuss-city.de/veranstaltungen/2026-12-31/"
+      },
+      {
+        "title": "ZIN：1月1日の日別イベントカレンダー（2026年12月28日確認）",
+        "url": "https://neuss-city.de/veranstaltungen/2027-01-01/"
+      },
+      {
+        "title": "ノイスのクリスマスサーカス主催者：公演時間・年齢別料金・予約条件（2026年12月28日確認）",
+        "url": "https://neusser-weihnachtscircus.de/"
       }
     ],
     "disclaimer_type": "event",
@@ -11535,7 +11551,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-20",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-27",
     "next_review": "2026-12-29",
     "canonical_url": "/germany/ja/events/duesseldorf-eyes-on-japan-2027/",
@@ -11561,6 +11577,26 @@
       {
         "title": "ハインリヒ・ハイネ大学：1月22日の上映と専門家トーク",
         "url": "https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf"
+      },
+      {
+        "title": "デュッセルドルフ映画博物館：Black Boxの座席・車いす席",
+        "url": "https://www.duesseldorf.de/filmmuseum/black-box/das-kino"
+      },
+      {
+        "title": "デュッセルドルフ市立博物館：入口・館内設備",
+        "url": "https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete/zugaenge"
+      },
+      {
+        "title": "デュッセルドルフ市立博物館：Berger Allee工事・迂回案内",
+        "url": "https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete"
+      },
+      {
+        "title": "ハインリヒ・ハイネ大学：会場アクセス・車いす用リフト",
+        "url": "https://www.hdu.hhu.de/kontakt"
+      },
+      {
+        "title": "EKŌ-Haus：来館情報・移動に関する相談",
+        "url": "https://eko-haus.de/ueber-uns/besucherinfo/"
       }
     ],
     "source_type": "manual",

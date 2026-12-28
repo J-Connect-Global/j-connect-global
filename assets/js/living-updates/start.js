@@ -270,10 +270,12 @@ async function init(){
       const box=panel(body,t('旅の条件から記事内を探す','Find sections for your trip'),'trip-interests',true);
       const controls=el('div',undefined,'jcu-row'), hits=status(box);
       hits.before(controls);
+      // Match the whole railway term so bigrams like 中央 in 中央広場 do not count as transit.
+      const searchHeadings=headings.map(h=>h.textContent.replace(/中央駅|地下鉄/g,'鉄道'));
       const choices=[
         [t('雨の日','Rainy day'),'雨天 雨の日 屋内 室内 美術館 博物館 rainy rain indoor indoors museum museums'],
         [t('子連れ','With children'),'子連れ 子ども ベビーカー family children kids stroller'],
-        [t('公共交通','Public transport'),'アクセス 電車 鉄道 バス 最寄駅 train trains bus transport station'],
+        [t('公共交通','Public transport'),'アクセス 交通 電車 列車 鉄道 バス トラム 最寄駅 乗換 train trains bus transport station tram subway metro'],
         [t('予算','Budget'),'無料 料金 予算 入場料 cost costs budget prices free tickets']
       ];
       for(const [label,terms] of choices){
@@ -283,7 +285,7 @@ async function init(){
           for(const b of controls.children)b.textContent=(b.getAttribute('aria-pressed')==='true'?'✓ ':'')+b.textContent.replace(/^✓ /,'');
           hits.replaceChildren();
           if(!query)return;
-          const ranked=suggestQuestions(headings.map(h=>h.textContent),query);
+          const ranked=suggestQuestions(searchHeadings,query);
           if(!ranked.length)hits.textContent=t('該当する見出しがありません。','No matching headings.');
           for(const i of ranked){
             const h=headings[i];

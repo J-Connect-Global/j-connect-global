@@ -4193,7 +4193,7 @@
     },
     "title": "アドベントクランツとアドベントカレンダーはドイツ生まれ？｜ろうそく4本と24の扉の物語",
     "category": "季節・文化",
-    "summary": "クリスマス前の4週間、ドイツの家庭や街を彩るアドベントクランツとアドベントカレンダー。どちらもドイツで生まれた習慣です。1839年にハンブルクで生まれたろうそくの輪、20世紀初頭に登場した印刷のカレンダー、2026年のアドベントの日程を紹介します。",
+    "summary": "クリスマスを待つアドベントクランツとカレンダーのドイツでの起源。2027年の4回の日曜日、準備の目安、家庭での楽しみ方を紹介します。",
     "published_at": "2026-10-27",
     "last_verified": "2026-10-27",
     "tags": [
@@ -4205,7 +4205,7 @@
       "季節文化",
       "ハンブルク"
     ],
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "christmas-markets-duesseldorf",
       "rhineland-carnival-11-11",
@@ -4216,7 +4216,7 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026-11-29 第1アドベント",
+    "event_date": "2027-11-28 第1アドベント",
     "official_url": "https://katholisch.de/artikel/15632-der-erfinder-des-adventskranzes",
     "official_sources": [
       {
@@ -4240,7 +4240,7 @@
         "url": "https://www.ekd.de/news_081128_adventskalender.htm"
       },
       {
-        "title": "ケルン大司教区：2026年と2027年の移動祝日",
+        "title": "ケルン大司教区：2027年・2028年の移動祝日（2026年12月28日確認）",
         "url": "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/"
       }
     ],
@@ -5158,7 +5158,7 @@
       "季節文化",
       "ラインラント"
     ],
-    "updated_at": "2026-12-01",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "advent-wreath-calendar-origin",
       "kommern-saint-martin-2026-guide",
@@ -5167,7 +5167,7 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026-12-06 聖ニコラウスの日",
+    "event_date": "2027-12-06 聖ニコラウスの日",
     "official_url": "https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus/nikolaus-die-wichtigsten-fakten",
     "official_sources": [
       {
@@ -5193,6 +5193,10 @@
       {
         "title": "LVR 方言地図：ヴェックマン",
         "url": "https://dat-portal.lvr.de/orte/regiolektkarten/wortkarten-regiolekt/weckmann"
+      },
+      {
+        "title": "ケルン大司教区：2027年・2028年の移動祝日（2026年12月28日確認）",
+        "url": "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/"
       }
     ],
     "image": "/assets/img/events/saint-nicholas-day-germany.webp",
@@ -7024,10 +7028,10 @@
     },
     "title": "ドイツの聖マルティン祭とは？｜11月11日のランタン行列と参加前の確認",
     "category": "季節・文化",
-    "summary": "聖マルティン祭は毎年11月11日。2026年のNRWの行列は11月13日までに終わりました。行列の日程の探し方、一般参加の確認方法、子どものランタンの安全を、2026年の開催例とともに整理します。",
+    "summary": "聖マルティン祭の記念日は2027年も11月11日。行列は主催者ごとの日程です。2026年の開催例を参考に、2027年の情報の探し方と一般参加・安全の確認を整理します。",
     "published_at": "2026-11-01",
     "last_verified": "2026-11-15",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-28",
     "next_review": "2027-10-15",
     "canonical_url": "/germany/ja/events/columns/st-martin-day-germany/",
     "tags": [
@@ -7071,7 +7075,7 @@
     "city": "ドイツ全土（2026年の開催例はNRW）",
     "area": "ドイツ全土",
     "location": "",
-    "event_date": "2026-11-11 Martinstag",
+    "event_date": "2027-11-11 Martinstag（記念日）",
     "image_url": "/assets/img/events/st-martin-day-germany.webp",
     "image_alt": "聖マルティン祭の夕方、色とりどりのランタンを手に歩く子どもたち",
     "image": "/assets/img/events/st-martin-day-germany.webp",

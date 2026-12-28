@@ -1,0 +1,116 @@
+name: Verify seasonal calendar and moving guidance updates (JA/EN)
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-seasonal-calendar-moving-guide-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/seasonal-calendar-moving-guide-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Record regenerated public files and validate bilingual calendar and moving guidance
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = set(json.loads("[\"germany/ja/events/columns/advent-wreath-calendar-origin/index.html\",\"germany/en/events/columns/advent-wreath-calendar-origin/index.html\",\"germany/ja/events/columns/saint-nicholas-day-germany/index.html\",\"germany/en/events/columns/saint-nicholas-day-germany/index.html\",\"germany/ja/events/columns/st-martin-day-germany/index.html\",\"germany/en/events/columns/st-martin-day-germany/index.html\",\"germany/ja/living/moving-checklist-germany/index.html\",\"germany/en/living/moving-checklist-germany/index.html\",\"assets/data/search-index-en.json\",\"assets/data/search-index.json\",\"germany/ja/events/index.html\",\"germany/en/events/index.html\",\"sitemap.xml\",\"germany/ja/living/index.html\",\"germany/en/living/index.html\",\"germany/ja/index.html\",\"germany/en/index.html\"]"))
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert set(changed) <= allowed, changed
+          expected = json.loads("{\"germany/ja/events/columns/advent-wreath-calendar-origin/index.html\":{\"texts\":[\"ろうそくの輪もカレンダーも、ドイツで生まれた習慣です。始まりには、クリスマスを待ちきれない子どもたちを喜ばせたいという、身近な思いがありました。2つの習慣がどう生まれたかをたどり、次の2027年のアドベントの日程もまとめました。\",\"アドベントの長さは、クリスマスイブの曜日によって変わります。2026年は11月29日から12月24日までの26日間でした。2027年は11月28日から12月24日までの27日間です。\",\"2027年は、11月28日の日曜日までにクランツを用意し、12月1日の水曜日からカレンダーの扉を開け始めると、二つの習慣の開始日を取り違えずに済みます。クリスマスマーケットや教会の行事日程は、アドベントの日曜日とは別に主催者の最新案内で確認しましょう。\",\"2027年の第1アドベントは11月28日、第2は12月5日、第3は12月12日、第4は12月19日です\"],\"sources\":[\"https://katholisch.de/artikel/15632-der-erfinder-des-adventskranzes\",\"https://www.rauheshaus.de/ueber-uns/geschichte-des-rauhen-hauses/\",\"https://www.ekd.de/news_2009_11_27_2_wichern_adventskranz.htm\",\"https://katholisch.de/artikel/42099-die-geschichte-des-adventskalenders\",\"https://www.ekd.de/news_081128_adventskalender.htm\",\"https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/\"],\"description\":\"クリスマスを待つアドベントクランツとカレンダーのドイツでの起源。2027年の4回の日曜日、準備の目安、家庭での楽しみ方を紹介します。\"},\"germany/en/events/columns/advent-wreath-calendar-origin/index.html\":{\"texts\":[\"Both the wreath and the calendar have their roots in Germany. Each helped children count the days until Christmas. Here are their stories and the Advent dates for 2027.\",\"The length of Advent depends on the weekday on which Christmas Eve falls. In 2026 it ran for 26 days, from 29 November to 24 December inclusive. In 2027 it runs for 27 days, from 28 November to 24 December inclusive.\",\"For 2027, have the wreath ready by Sunday 28 November, then start opening the calendar doors on Wednesday 1 December. Christmas markets and church events may follow different schedules, so check the organiser’s announcements separately.\",\"28 November, 5 December, 12 December and 19 December\"],\"sources\":[\"https://katholisch.de/artikel/15632-der-erfinder-des-adventskranzes\",\"https://www.rauheshaus.de/ueber-uns/geschichte-des-rauhen-hauses/\",\"https://www.ekd.de/news_2009_11_27_2_wichern_adventskranz.htm\",\"https://katholisch.de/artikel/42099-die-geschichte-des-adventskalenders\",\"https://www.ekd.de/news_081128_adventskalender.htm\",\"https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/\"],\"description\":\"Discover the German roots of Advent wreaths and calendars, the four Sundays of Advent in 2027, when to prepare and how to enjoy the traditions at home.\"},\"germany/ja/events/columns/saint-nicholas-day-germany/index.html\":{\"texts\":[\"出典：katholisch.de、ケルン大司教区（2026年10月29日参照）。2027年の第2アドベントは12月5日（暦は2026年12月28日確認）。\",\"2027年は12月5日の日曜日の夜に靴を準備し、6日（月）の朝にのぞく流れです。保育施設や学校の行事では、家庭から何か持参するのか、参加や写真撮影のルールがあるのかを案内で確認してください。家庭の習慣と施設の催しは別です。\"],\"sources\":[\"https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus/nikolaus-die-wichtigsten-fakten\",\"https://www.katholisch.de/artikel/15722-nikolaus-die-harten-fakten\",\"https://www.erzbistum-koeln.de/presse_und_medien/magazin/Nikolaus-von-Myra-Drei-Geschichten-aus-dem-Leben-des-Heiligen/\",\"https://katholisch.de/artikel/4466-nicht-immer-das-christkind\",\"https://www.lvr.de/de/nav_main/derlvr/presse_1/pressemeldungen/press_report_archiv_31360.jsp\",\"https://dat-portal.lvr.de/orte/regiolektkarten/wortkarten-regiolekt/weckmann\",\"https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/\"]},\"germany/en/events/columns/saint-nicholas-day-germany/index.html\":{\"texts\":[\"Sources: katholisch.de and Archdiocese of Cologne (accessed 29 October 2026). The second Sunday of Advent in 2027 is 5 December (calendar checked 28 December 2026).\",\"In 2027, put the shoes out on Sunday evening, 5 December, and look inside on Monday morning, 6 December. For childcare or school celebrations, check whether families need to bring anything and whether there are rules about attendance or photography. A household custom is not the same as an organised event.\"],\"sources\":[\"https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus/nikolaus-die-wichtigsten-fakten\",\"https://www.katholisch.de/artikel/15722-nikolaus-die-harten-fakten\",\"https://www.erzbistum-koeln.de/presse_und_medien/magazin/Nikolaus-von-Myra-Drei-Geschichten-aus-dem-Leben-des-Heiligen/\",\"https://katholisch.de/artikel/4466-nicht-immer-das-christkind\",\"https://www.lvr.de/de/nav_main/derlvr/presse_1/pressemeldungen/press_report_archiv_31360.jsp\",\"https://dat-portal.lvr.de/orte/regiolektkarten/wortkarten-regiolekt/weckmann\",\"https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/\"]},\"germany/ja/events/columns/st-martin-day-germany/index.html\":{\"texts\":[\"ドイツの聖マルティン祭（Martinstag）は、毎年11月11日に聖マルティンを記念する行事で、子どもたちが灯りを持って歩くランタン行列（Laternenumzug）がよく知られています。2027年11月11日は木曜日です。行列の実際の日は地域によって異なります。ここでは、2026年の自治体発表を参考に、2027年の参加先の探し方と安全上のポイントを紹介します。\",\"表は2026年の自治体発表の記録です。2026年の一覧は10月中旬から11月上旬に公表されました。2026年12月28日に確認した市の資料は2026年版であり、翌年の行列の開催日時・ルートは確認できていません。2027年秋に自治体や主催者から改めて発表される案内を確認してください。\",\"参加先が見つかったら、行列の主催者が地域住民向けなのか園の関係者向けなのかをまず確認します。ドイツ語では Ist der Martinszug öffentlich?（行列は一般参加できますか？）や Wo treffen wir uns?（集合場所はどこですか？）と尋ねられます。途中参加や途中退出を考えている場合も、集合場所だけでなくコースと帰りの交通を確認しましょう。\",\"Martinszug 2027\",\"Laternenumzug 2027\"],\"sources\":[\"https://www.erzbistum-koeln.de/presse_und_medien/magazin/Sankt-Martin-Braeuche-zum-Martinsfest-mit-Laternen-Liedern-und-Gaensen/\",\"https://meerbusch.de/aktuelles/nachrichten/details/sankt-martin-in-meerbusch-starten-die-zuege-am-sonntag\",\"https://www.duisburg.de/pressemitteilungen/pm/2026/oktober/st.martinszuege-lichterglanz-in-der-duisburger-innenstadt-und-in-den-stadtteilen\",\"https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/sankt-martin-reitet-wieder-durch-die-stadt-12\",\"https://www.feuerwehr-bergkamen.de/buergerinformationen/verhalten-im-notfall/sicherheitstipps-zum-martinstag/\"],\"description\":\"聖マルティン祭の記念日は2027年も11月11日。行列は主催者ごとの日程です。2026年の開催例を参考に、2027年の情報の探し方と一般参加・安全の確認を整理します。\"},\"germany/en/events/columns/st-martin-day-germany/index.html\":{\"texts\":[\"St Martin’s Day (Martinstag) is celebrated on 11 November and is known for processions of children carrying lanterns (Laternenumzug). In 2027 the feast falls on Thursday 11 November. Local processions may take place on different dates. Use the 2026 municipal announcements as examples when finding a 2027 event and preparing for a safe visit.\",\"The table records municipal announcements for 2026, published from mid-October to early November. The city material checked on 28 December 2026 covers the 2026 season; it does not confirm the dates and routes for 2027. Check new announcements from municipalities and organisers in autumn 2027.\",\"Once you find a procession, first check whether it welcomes the public or is intended for families connected with a childcare provider. Ask Ist der Martinszug öffentlich? (Is the procession open to the public?) or Wo treffen wir uns? (Where do we meet?). If joining or leaving partway, check the route and transport home as well as the meeting point.\",\"Martinszug 2027\",\"Laternenumzug 2027\"],\"sources\":[\"https://www.erzbistum-koeln.de/presse_und_medien/magazin/Sankt-Martin-Braeuche-zum-Martinsfest-mit-Laternen-Liedern-und-Gaensen/\",\"https://meerbusch.de/aktuelles/nachrichten/details/sankt-martin-in-meerbusch-starten-die-zuege-am-sonntag\",\"https://www.duisburg.de/pressemitteilungen/pm/2026/oktober/st.martinszuege-lichterglanz-in-der-duisburger-innenstadt-und-in-den-stadtteilen\",\"https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/sankt-martin-reitet-wieder-durch-die-stadt-12\",\"https://www.feuerwehr-bergkamen.de/buergerinformationen/verhalten-im-notfall/sicherheitstipps-zum-martinstag/\"],\"description\":\"St Martin’s Day is on 11 November in 2027. Processions have local schedules: use the 2026 municipal examples to find 2027 announcements and check public admission and safety.\"},\"germany/ja/living/moving-checklist-germany/index.html\":{\"texts\":[\"転居時の供給地点を間違えないために、連邦ネットワーク庁の案内（2026年12月28日確認）では、電気契約の識別に Marktlokations-ID（MaLo-ID）を伝える方法が推奨されています。MaLo-ID はメーター番号とは別の情報で、電気・ガスの請求書に記載されています。新居の番号が分からない場合は、供給会社に住所とメーター番号等の情報を伝え、特定に必要な項目を確認してください。\",\"電気・ガス契約は退去だけで自動的に終了しません。引っ越しを理由に特別解約する場合は、原則として6週間の通知期限があり、供給会社が2週間以内に新居でも同じ条件で供給できると提示した場合は、その特別解約が成立しないことがあります。基本供給など契約形態が異なる場合は期限も違うため、自分の契約と連邦ネットワーク庁の案内を確認してください。解約・移転の受付回答は新旧住所ごとに保存します。\",\"たとえば旧居を2月28日に返し、新居の鍵を2月20日に受け取るケースでは、二つのメーターを別々に記録し、使い始める日と旧居の供給終了日をそれぞれ確認します。鍵を受け取る日だけで契約が終了したと判断しないようにしましょう。\"],\"sources\":[\"https://www.gesetze-im-internet.de/bgb/__568.html\",\"https://www.gesetze-im-internet.de/bgb/__573c.html\",\"https://www.gesetze-im-internet.de/bmg/__17.html\",\"https://www.gesetze-im-internet.de/bmg/__19.html\",\"https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html\",\"https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/artikel.html\",\"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/208/show\",\"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show\",\"https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/_FAQ_Lieferantenwechsel/table1.html\",\"https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/_FAQ_Lieferantenwechsel/table2.html\",\"https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Kuendigung/start.html\"]},\"germany/en/living/moving-checklist-germany/index.html\":{\"texts\":[\"To avoid identifying the wrong supply point when moving, the Federal Network Agency’s guidance (checked 28 December 2026) recommends providing the Marktlokations-ID (MaLo-ID). This market location ID is different from the meter number and appears on electricity or gas bills. If you do not know the ID for your new address, give the supplier the address and meter details and ask what further information is needed.\",\"Electricity and gas contracts do not end automatically when you leave a property. A special termination because of a move generally requires six weeks’ notice; it may not apply if the supplier offers the same terms at the new address within two weeks. Default supply and other contract types may have different notice periods, so check your contract and the Federal Network Agency’s guidance. Keep the written confirmation for each address.\",\"For example, if you return your old home on 28 February and receive the keys to your new one on 20 February, record both meters separately and confirm the supply start date and the end date at the old address. Do not assume the former contract ends on the day you receive the new keys.\"],\"sources\":[\"https://www.gesetze-im-internet.de/bgb/__568.html\",\"https://www.gesetze-im-internet.de/bgb/__573c.html\",\"https://www.gesetze-im-internet.de/bmg/__17.html\",\"https://www.gesetze-im-internet.de/bmg/__19.html\",\"https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html\",\"https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/artikel.html\",\"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/208/show\",\"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show\",\"https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/_FAQ_Lieferantenwechsel/table1.html\",\"https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/_FAQ_Lieferantenwechsel/table2.html\",\"https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Kuendigung/start.html\"]}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == field(old, r'<title>(.*?)</title>'), path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want.get('description', field(old, r'<meta name="description" content="([^"]*)"')), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              if want.get('extraImage'):
+                  from collections import Counter
+                  old_images, new_images = Counter(imgs(old)), Counter(imgs(page))
+                  assert not (old_images - new_images), (path, 'existing images lost')
+                  assert new_images - old_images == Counter([want['extraImage']]), (path, 'unexpected extra images')
+              else:
+                  assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, [x for x in want['texts'] if x not in text])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              if want.get('credit'):
+                  assert {want['credit']['source'],want['credit']['license']} <= links.hrefs and want['credit']['author'] in page, (path, 'photo credit missing')
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

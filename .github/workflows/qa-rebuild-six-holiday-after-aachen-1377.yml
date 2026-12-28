@@ -1,0 +1,102 @@
+name: Rebuild six holiday updates after Aachen #1377
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-rebuild-six-holiday-after-aachen-1377.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/rebuild-six-holiday-after-aachen-1377'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Record regenerated public files and validate six article pairs
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = {"sitemap.xml", "assets/data/search-index-en.json", "assets/data/search-index.json"}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
+          expected = json.loads("{\"germany/ja/events/berlin-christmas-markets-2026-guide/index.html\":{\"texts\":[\"12月28〜30日に訪れるなら\",\"リュック・スーツケース・瓶・持参した花火\",\"環状線S41・S42は10分間隔\"],\"sources\":[\"https://www.weihnachtsmarkt-berlin.de/faq/\",\"https://www.weihnachtsmarkt-berlin.de/silvester/\",\"https://www.weihnachtsmarkt-berlin.de/kunsthandwerk/\",\"https://www.schloss-weihnachtsmarkt.de/\",\"https://www.visitberlin.de/de/weihnachtsmarkt-am-schloss-charlottenburg-berlin\",\"https://www.spsg.de/schloesser-gaerten/objekt/schloss-charlottenburg-altes-schloss/\",\"https://www.spsg.de/aktuelles/weihnachtsprogramm\",\"https://www.berlinerweihnachtszeit.de/oeffnungszeiten/\",\"https://www.berlinerweihnachtszeit.de/wp-content/uploads/2026/10/Besucherlageplan-Berliner-Weihnachtszeit-2026.pdf\",\"https://www.berlinerweihnachtszeit.de/uebersicht/\",\"https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html\",\"https://www.berlin.de/en/attractions-and-sights/4999992-3104052-golden-crack-memorial-victims-terrorist-.en.html\",\"https://www.lucia-weihnachtsmarkt.de/\",\"https://www.lucia-weihnachtsmarkt.de/staende/\",\"https://www.lucia-weihnachtsmarkt.de/programm/\",\"https://www.lucia-weihnachtsmarkt.de/anfahrt/\",\"https://www.bvg.de/de/verbindungen/linienuebersicht/u2\",\"https://www.bvg.de/de/verbindungen/linienuebersicht/m45\",\"https://viz.berlin.de/aktuelle-meldungen/fahrplan-weihnachten/\"]},\"germany/en/events/berlin-christmas-markets-2026-guide/index.html\":{\"texts\":[\"For visits from 28 to 30 December\",\"suitcases\",\"S41 and S42 ring lines run every 10 minutes\"],\"sources\":[\"https://www.weihnachtsmarkt-berlin.de/faq/\",\"https://www.weihnachtsmarkt-berlin.de/silvester/\",\"https://www.weihnachtsmarkt-berlin.de/kunsthandwerk/\",\"https://www.schloss-weihnachtsmarkt.de/\",\"https://www.visitberlin.de/de/weihnachtsmarkt-am-schloss-charlottenburg-berlin\",\"https://www.spsg.de/schloesser-gaerten/objekt/schloss-charlottenburg-altes-schloss/\",\"https://www.spsg.de/aktuelles/weihnachtsprogramm\",\"https://www.berlinerweihnachtszeit.de/oeffnungszeiten/\",\"https://www.berlinerweihnachtszeit.de/wp-content/uploads/2026/10/Besucherlageplan-Berliner-Weihnachtszeit-2026.pdf\",\"https://www.berlinerweihnachtszeit.de/uebersicht/\",\"https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html\",\"https://www.berlin.de/en/attractions-and-sights/4999992-3104052-golden-crack-memorial-victims-terrorist-.en.html\",\"https://www.lucia-weihnachtsmarkt.de/\",\"https://www.lucia-weihnachtsmarkt.de/staende/\",\"https://www.lucia-weihnachtsmarkt.de/programm/\",\"https://www.lucia-weihnachtsmarkt.de/anfahrt/\",\"https://www.bvg.de/de/verbindungen/linienuebersicht/u2\",\"https://www.bvg.de/de/verbindungen/linienuebersicht/m45\",\"https://viz.berlin.de/aktuelle-meldungen/fahrplan-weihnachten/\"]},\"germany/ja/events/neuss-christmas-markets-2026-guide/index.html\":{\"texts\":[\"屋台の特別営業時間は明記されていません\",\"両日16:00開演\",\"開演30分前まで\"],\"sources\":[\"https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026\",\"https://neuss-city.de/veranstaltung/advent-am-konvent/\",\"https://www.neussfeiert.de/rennbahn-weihnacht\",\"https://www.neuss.de/erleben/geschichte/neuss-historisch/quirinus-muenster\",\"https://www.neuss-marketing.de/veranstaltungskalender/\",\"https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss/\",\"https://regio-bahn.de/aktuelles/\",\"https://www.regio-bahn.de/data/pressetexte/regionbahn_baumassnahmen_01_12_2026_14_48.pdf\",\"https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/\",\"https://neuss-city.de/veranstaltungen/2026-12-31/\",\"https://neuss-city.de/veranstaltungen/2027-01-01/\",\"https://neusser-weihnachtscircus.de/\"]},\"germany/en/events/neuss-christmas-markets-2026-guide/index.html\":{\"texts\":[\"rather than specifying stall opening hours\",\"a 16:00 show on both days\",\"30 minutes before the performance\"],\"sources\":[\"https://www.neuss.de/news/2026/11/17/neusser-weihnachtsmaerkte-2026\",\"https://neuss-city.de/veranstaltung/advent-am-konvent/\",\"https://www.neussfeiert.de/rennbahn-weihnacht\",\"https://www.neuss.de/erleben/geschichte/neuss-historisch/quirinus-muenster\",\"https://www.neuss-marketing.de/veranstaltungskalender/\",\"https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss/\",\"https://regio-bahn.de/aktuelles/\",\"https://www.regio-bahn.de/data/pressetexte/regionbahn_baumassnahmen_01_12_2026_14_48.pdf\",\"https://www.vrr.de/fahrplan-mobilitaet/baustellen-im-spnv/\",\"https://neuss-city.de/veranstaltungen/2026-12-31/\",\"https://neuss-city.de/veranstaltungen/2027-01-01/\",\"https://neusser-weihnachtscircus.de/\"]},\"germany/ja/events/duesseldorf-eyes-on-japan-2027/index.html\":{\"texts\":[\"12月28日に公式案内で申込開始日を再確認\",\"1月13日18:00にBlack Box\",\"車いす席は公式案内上1席\",\"CitadellstraßeまたはBäckerstraße\",\"最大200kg対応\"],\"sources\":[\"https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html\",\"https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/\",\"https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/20-japanische-filmtage-eyes-on-japan\",\"https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf\",\"https://www.duesseldorf.de/filmmuseum/black-box/das-kino\",\"https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete/zugaenge\",\"https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete\",\"https://www.hdu.hhu.de/kontakt\",\"https://eko-haus.de/ueber-uns/besucherinfo/\"]},\"germany/en/events/duesseldorf-eyes-on-japan-2027/index.html\":{\"texts\":[\"we rechecked the advertised registration opening date\",\"at 18:00 on 13 January\",\"one wheelchair space\",\"Citadellstraße or Bäckerstraße\",\"maximum load of 200 kg\"],\"sources\":[\"https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html\",\"https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/\",\"https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/20-japanische-filmtage-eyes-on-japan\",\"https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf\",\"https://www.duesseldorf.de/filmmuseum/black-box/das-kino\",\"https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete/zugaenge\",\"https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete\",\"https://www.hdu.hhu.de/kontakt\",\"https://eko-haus.de/ueber-uns/besucherinfo/\"]},\"germany/ja/living/nrw-christmas-opening-hours-2026/index.html\":{\"texts\":[\"空港の特別時間表が6:00〜22:00\",\"共通する6:00〜22:00\",\"1月4日（月）から通常業務\"],\"sources\":[\"https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/\",\"https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/\",\"https://bass.schule.nrw/191.htm\",\"https://www.aponet.de/notdienstsuche\",\"https://www.rheinbahn.de/\",\"https://int.bahn.de/en/booking-information/db-navigator\",\"https://www.rheinbahn.de/fahren/verbindungen/weihnachten\",\"https://www.dus.com/de-de/shoppen-und-genie%C3%9Fen/%C3%B6ffnungszeiten-an-den-feiertagen\",\"https://www.rewe.de/marktseite/duesseldorf/1940223/rewe-markt-zentralgebaeude-terminal-ring-1/\",\"https://www.dus.com/de-de/shoppen-und-genie%C3%9Fen/shops/rewe-city\",\"https://www.duesseldorf.de/umweltamt/aktuell/detailseite/newsdetail/zwischen-weihnachten-und-neujahr-ist-die-stadtverwaltung-eingeschraenkt-im-dienst-15\"]},\"germany/en/living/nrw-christmas-opening-hours-2026/index.html\":{\"texts\":[\"public arrivals area\",\"06:00–22:00 window\",\"Monday 4 January\"],\"sources\":[\"https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/\",\"https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/\",\"https://bass.schule.nrw/191.htm\",\"https://www.aponet.de/notdienstsuche\",\"https://www.rheinbahn.de/\",\"https://int.bahn.de/en/booking-information/db-navigator\",\"https://www.rheinbahn.de/fahren/verbindungen/weihnachten\",\"https://www.dus.com/de-de/shoppen-und-genie%C3%9Fen/%C3%B6ffnungszeiten-an-den-feiertagen\",\"https://www.rewe.de/marktseite/duesseldorf/1940223/rewe-markt-zentralgebaeude-terminal-ring-1/\",\"https://www.dus.com/de-de/shoppen-und-genie%C3%9Fen/shops/rewe-city\",\"https://www.duesseldorf.de/umweltamt/aktuell/detailseite/newsdetail/zwischen-weihnachten-und-neujahr-ist-die-stadtverwaltung-eingeschraenkt-im-dienst-15\"]},\"germany/ja/living/aachen-day-trip/index.html\":{\"texts\":[\"1月6日は11:30〜18:00\",\"通常の入館料は大人10ユーロ\",\"旅行者は一律無料と思わず\"],\"sources\":[\"https://www.aachenerdom.de/oeffnungszeiten/\",\"https://www.aachenerdom.de/ort-der-besichtigung/\",\"https://www.aachenerdom.de/ort-der-besichtigung/faqs/\",\"https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/\",\"https://www.aachener-domschatz.de/ihr-besuch-bei-uns/preise/\",\"https://www.aachener-domschatz.de/\",\"https://www.aachener-domschatz.de/highlights/\",\"https://www.aachen-tourismus.de/service/faq/\",\"https://www.aseag.de/mova-app\",\"https://www.aseag.de/service/downloads/plaene\",\"https://www.aachen.de/aachen-entdecken/anreise/zu-fuss-unterwegs/\",\"https://www.aachen-tourismus.de/aachen-entdecken/details/poi/tourist-info-elisenbrunnen/\",\"https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/elisenbrunnen/\",\"https://www.aachen-tourismus.de/stadtrundgaenge/kleine-stadtfuehrung/\",\"https://www.aachenerdom.de/ort-der-geschichte/\",\"https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/\",\"https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/der-dom-in-zahlen/\",\"https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/katschhof/\",\"https://rathaus-aachen.de/wp-content/uploads/2013/08/Das-Rathaus_DE_web.pdf\",\"https://www.aachen-tourismus.de/wp-content/uploads/2024/04/Printen.pdf\",\"https://printen.de/printen-tipps/\",\"https://rathaus-aachen.de/besuch/besucherinformationen/\",\"https://rathaus-aachen.de/rundgang/kronungssaal/\",\"https://www.aachen.de/services/presse/pressemitteilungen/2026/dezember/151226-oeffnungszeiten-der-staedtischen-museen/\",\"https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/\"]},\"germany/en/living/aachen-day-trip/index.html\":{\"texts\":[\"On 6 January, sightseeing is 11:30–18:00\",\"no sightseeing from 13:30 to 15:30\",\"verify eligibility for free entry\"],\"sources\":[\"https://www.aachenerdom.de/oeffnungszeiten/\",\"https://www.aachenerdom.de/ort-der-besichtigung/\",\"https://www.aachenerdom.de/ort-der-besichtigung/faqs/\",\"https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/\",\"https://www.aachener-domschatz.de/ihr-besuch-bei-uns/preise/\",\"https://www.aachener-domschatz.de/\",\"https://www.aachener-domschatz.de/highlights/\",\"https://www.aachen-tourismus.de/service/faq/\",\"https://www.aseag.de/mova-app\",\"https://www.aseag.de/service/downloads/plaene\",\"https://www.aachen.de/aachen-entdecken/anreise/zu-fuss-unterwegs/\",\"https://www.aachen-tourismus.de/aachen-entdecken/details/poi/tourist-info-elisenbrunnen/\",\"https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/elisenbrunnen/\",\"https://www.aachen-tourismus.de/stadtrundgaenge/kleine-stadtfuehrung/\",\"https://www.aachenerdom.de/ort-der-geschichte/\",\"https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/\",\"https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/der-dom-in-zahlen/\",\"https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/katschhof/\",\"https://rathaus-aachen.de/wp-content/uploads/2013/08/Das-Rathaus_DE_web.pdf\",\"https://www.aachen-tourismus.de/wp-content/uploads/2024/04/Printen.pdf\",\"https://printen.de/printen-tipps/\",\"https://rathaus-aachen.de/besuch/besucherinformationen/\",\"https://rathaus-aachen.de/rundgang/kronungssaal/\",\"https://www.aachen.de/services/presse/pressemitteilungen/2026/dezember/151226-oeffnungszeiten-der-staedtischen-museen/\",\"https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/\"]},\"germany/ja/living/germany-therme-spa-guide/index.html\":{\"texts\":[\"最終入館12時30分、入浴終了13時30分\",\"Kochkulturも31日は休業\",\"VR体験が一時休止中\"],\"sources\":[\"https://www.vabali.de/duesseldorf/\",\"https://www.vabali.de/faq/\",\"https://www.claudius-therme.de/oeffnungszeiten-preise/\",\"https://www.claudius-therme.de/sauna-knigge/\",\"https://www.claudius-therme.de/sauna/saunainnenbereich/\",\"https://carolus-thermen.de/preise/\",\"https://carolus-thermen.de/faq/\",\"https://www.badewelt-euskirchen.de/de/informationen/oeffnungszeiten-tarife/\",\"https://www.badewelt-euskirchen.de/de/informationen/faq.php\",\"https://www.palais-thermal.de/preise-infos/\",\"https://www.bad-wildbad.de/de/palais-thermal/\",\"https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/\",\"https://shop.therme-erding.de/2-stunden-therme\",\"https://www.claudius-therme.de/sonderoeffnungszeiten-weihnachten-silvester-neujahr/\",\"https://carolus-thermen.de/oeffnungszeiten/\",\"https://www.palais-thermal.de/sonderoeffnungszeiten\"]},\"germany/en/living/germany-therme-spa-guide/index.html\":{\"texts\":[\"Kochkultur restaurant is also closed on 31 December\",\"The next regular weekend family days\",\"VR experience\"],\"sources\":[\"https://www.vabali.de/duesseldorf/\",\"https://www.vabali.de/faq/\",\"https://www.claudius-therme.de/oeffnungszeiten-preise/\",\"https://www.claudius-therme.de/sauna-knigge/\",\"https://www.claudius-therme.de/sauna/saunainnenbereich/\",\"https://carolus-thermen.de/preise/\",\"https://carolus-thermen.de/faq/\",\"https://www.badewelt-euskirchen.de/de/informationen/oeffnungszeiten-tarife/\",\"https://www.badewelt-euskirchen.de/de/informationen/faq.php\",\"https://www.palais-thermal.de/preise-infos/\",\"https://www.bad-wildbad.de/de/palais-thermal/\",\"https://www.therme-erding.de/infos/preise-oeffnungszeiten-revisionen/\",\"https://shop.therme-erding.de/2-stunden-therme\",\"https://www.claudius-therme.de/sonderoeffnungszeiten-weihnachten-silvester-neujahr/\",\"https://carolus-thermen.de/oeffnungszeiten/\",\"https://www.palais-thermal.de/sonderoeffnungszeiten\"]}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == field(old, r'<title>(.*?)</title>'), path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == field(old, r'<meta name="description" content="([^"]*)"'), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<img\b[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              assert all(x in unescape(page) for x in want['texts']), (path,want['texts'])
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

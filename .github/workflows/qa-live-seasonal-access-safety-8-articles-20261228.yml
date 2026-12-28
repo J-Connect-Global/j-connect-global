@@ -45,6 +45,14 @@ jobs:
             await new Promise(resolve=>setTimeout(resolve,4000));
           }
           assert.equal(deployed,merge,'Expected merge SHA is not deployed');
+          // Only sitemap-eligible pages receive reciprocal indexed hreflang
+          // from english-edition-release.mjs. Expired but readable event
+          // pages must retain noindex and the exact source alternate set.
+          const extractLocs=xml=>new Set([...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(m=>m[1]));
+          const sourceSitemap=extractLocs(await readFile('sitemap.xml','utf8'));
+          const sitemapResponse=await fetch(origin+'/sitemap.xml?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+          assert(sitemapResponse.ok);
+          const liveSitemap=extractLocs(await sitemapResponse.text());
           const cases = [{"id":"C025","slug":"events/columns/berlin-wall-history","bodyImages":8,"sourceSuffixes":[],"ja":[],"en":[]},{"id":"C017","slug":"events/columns/german-wine-regions-guide","bodyImages":22,"sourceSuffixes":[],"ja":[],"en":[]},{"id":"C008","slug":"events/columns/germany-autobahn-speed-limit","bodyImages":2,"sourceSuffixes":[],"ja":[],"en":[]},{"id":"C004","slug":"events/columns/germany-autumn-forest-walk","bodyImages":2,"sourceSuffixes":[],"ja":[],"en":[]},{"id":"C012","slug":"events/columns/germany-public-holidays-by-state","bodyImages":1,"sourceSuffixes":[],"ja":[],"en":[]},{"id":"C007","slug":"events/columns/germany-sunday-rest-shops-closed","bodyImages":2,"sourceSuffixes":[],"ja":[],"en":[]},{"id":"C011","slug":"events/columns/germany-tap-water-drinkable","bodyImages":2,"sourceSuffixes":[],"ja":[],"en":[]},{"id":"C006","slug":"events/columns/germany-winter-mold-ventilation","bodyImages":3,"sourceSuffixes":[],"ja":[],"en":[]},{"id":"C005","slug":"events/columns/germany-winter-time-2026","bodyImages":2,"sourceSuffixes":[],"ja":[],"en":[]},{"id":"C029","slug":"events/columns/quiet-holidays-november-germany","bodyImages":2,"sourceSuffixes":[],"ja":[],"en":[]},{"id":"E019","slug":"events/spiel-essen-2026-guide","bodyImages":2,"sourceSuffixes":[],"ja":[],"en":[]},{"id":"L048","slug":"living/dhl-delivered-but-not-received","bodyImages":1,"sourceSuffixes":[],"ja":[],"en":[]}];
           const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
           let conditions=0,images=0,zoom=0;
@@ -164,8 +172,18 @@ jobs:
                 const ja=origin+'/germany/ja/'+article.slug+'/';
                 const en=origin+'/germany/en/'+article.slug+'/';
                 const required=[['ja',ja],['en',en],['x-default',ja]];
-                assert.deepEqual(publicLanguages,required,'Deployed reciprocal hreflang targets');
-                for(const alternate of localLanguages)assert(required.some(pair=>pair[0]===alternate[0]&&pair[1]===alternate[1]),'Unexpected generated hreflang');
+                const eligible=sourceSitemap.has(ja);
+                const robotsTokens=(await page.locator('meta[name=robots]').getAttribute('content')).toLowerCase().split(/[\s,]+/);
+                assert.equal(liveSitemap.has(ja),eligible,article.id+' JA sitemap state matches registry-generated source');
+                assert.equal(liveSitemap.has(en),eligible,article.id+' EN sitemap state matches registry-generated source');
+                if(eligible){
+                  assert.deepEqual(publicLanguages,required,'Deployed reciprocal hreflang targets');
+                  assert(robotsTokens.includes('index')&&robotsTokens.includes('follow')&&!robotsTokens.includes('noindex')&&!robotsTokens.includes('nofollow'),'Eligible page must be indexable');
+                  for(const alternate of localLanguages)assert(required.some(pair=>pair[0]===alternate[0]&&pair[1]===alternate[1]),'Unexpected generated hreflang');
+                }else{
+                  assert.deepEqual(publicLanguages,localLanguages,'Excluded page retains exact source alternates');
+                  assert(robotsTokens.includes('noindex')&&robotsTokens.includes('follow'),'Expired/excluded event must remain noindex, follow');
+                }
                 const tocSummary=page.locator('.article-mobile-toc summary');
                 if(await tocSummary.isVisible())await tocSummary.click();
                 const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
@@ -216,7 +234,7 @@ jobs:
                   assert.equal(await root.getByRole('tab').nth(0).getAttribute('aria-selected'),'true');
                 }
                 conditions++;
-                console.log(JSON.stringify({id:article.id,lang,width,bodyImages:article.bodyImages,bodyAndMetadata:true,staticArticle:true,officialSources:true,toc:true,zoom:true,mapUi:comparison.expectedStops.length?true:null}));
+                console.log(JSON.stringify({id:article.id,lang,width,bodyImages:article.bodyImages,bodyAndMetadata:true,staticArticle:true,officialSources:true,toc:true,zoom:true,mapUi:comparison.expectedStops.length?true:null,indexEligible:eligible}));
               }finally{await page.close();}
             }
           }finally{await browser.close();}

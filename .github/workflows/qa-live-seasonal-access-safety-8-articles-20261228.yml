@@ -118,7 +118,33 @@ jobs:
                   }).length;
                   const liveNormalized=document.cloneNode(true);
                   liveNormalized.querySelectorAll('.article-body .learn-spoken-example,.article-body .learn-inline-actions').forEach(node=>node.remove());
-                  return {expected:data(expected),actual:data(liveNormalized),staticExpected,staticActual,missingRefs,sourceHeading,liveHeading:liveSection.querySelector(':scope > h2')?.textContent,requiredRefs:requiredRefs.length,liveRefs:liveRefs.length,invalidSpeechExamples,expectedCards,actualCards};
+                  // The exact main guide-media.js wraps (but does not replace) the authored
+                  // illustration with a lazy map selector. Check the generated controls
+                  // against the authored heading links before excluding only those controls.
+                  const authoredMap=expected.querySelector('script[data-guide-media]')?.dataset.guideMedia;
+                  const expectedStops=[...expected.querySelectorAll('.article-body a.article-heading-map')].map(a=>({
+                    name:expected.getElementById(a.getAttribute('aria-describedby'))?.textContent.trim(),
+                    href:a.getAttribute('href'),
+                    query:new URL(a.href,'https://j-connect-global.com').searchParams.get('query')
+                  })).filter(x=>x.query&&x.name);
+                  const guideMaps=[...document.querySelectorAll('.article-body .guide-map')];
+                  let invalidMapUi=0;
+                  if(authoredMap&&expectedStops.length){
+                    if(guideMaps.length!==1) invalidMapUi++;
+                    const m=guideMaps[0];
+                    const tabs=m?[...m.querySelectorAll('.cologne-map-switches [role=tab]')]:[];
+                    const panels=m?[...m.querySelectorAll(':scope > [role=tabpanel]')]:[];
+                    const options=m?[...m.querySelectorAll('.guide-map-links select option')]:[];
+                    const labels=document.documentElement.lang==='en'?['Illustrated map','Google Maps']:['イラストマップ','Google マップ'];
+                    if(tabs.length!==2||panels.length!==2||JSON.stringify(tabs.map(t=>t.textContent))!==JSON.stringify(labels)
+                      ||tabs[0]?.getAttribute('aria-selected')!=='true'||tabs[1]?.getAttribute('aria-selected')!=='false'
+                      ||panels[0]?.hidden||!panels[1]?.hidden||panels[1]?.querySelector('iframe')
+                      ||panels[0]?.querySelector('figure img')?.getAttribute('src')!==authoredMap
+                      ||JSON.stringify(options.map(o=>o.textContent))!==JSON.stringify(expectedStops.map(s=>s.name))
+                      ||m?.querySelector('.guide-map-links a')?.hasAttribute('href'))invalidMapUi++;
+                    liveNormalized.querySelectorAll('.article-body .guide-map > .cologne-map-switches,.article-body .guide-map > .cologne-map-google').forEach(node=>node.remove());
+                  }else if(guideMaps.length!==0)invalidMapUi++;
+                  return {expected:data(expected),actual:data(liveNormalized),staticExpected,staticActual,missingRefs,sourceHeading,liveHeading:liveSection.querySelector(':scope > h2')?.textContent,requiredRefs:requiredRefs.length,liveRefs:liveRefs.length,invalidSpeechExamples,expectedCards,actualCards,invalidMapUi,expectedStops:authoredMap?expectedStops:[]};
                 },{raw:local,deployedHtml});
                 const {languages:staticLocalLanguages,...staticLocal}=comparison.staticExpected;
                 const {languages:staticLiveLanguages,...staticLive}=comparison.staticActual;
@@ -126,6 +152,7 @@ jobs:
                 assert.deepEqual(comparison.actualCards,comparison.expectedCards,article.id+' deployed related-card links and labels');
                 assert.deepEqual(comparison.missingRefs,[],article.id+' official sources preserved with visible exact accessible labels');
                 assert.equal(comparison.invalidSpeechExamples,0,article.id+' runtime pronunciation examples match authored templates');
+                assert.equal(comparison.invalidMapUi,0,article.id+' map UI matches authored stops and default privacy state');
                 assert(comparison.requiredRefs>0 && comparison.liveRefs>0);
                 if(comparison.sourceHeading)assert.equal(comparison.liveHeading,comparison.sourceHeading);
                 // The Pages builder deliberately adds the reciprocal language link:
@@ -168,9 +195,28 @@ jobs:
                 }
                 assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
                 assert.deepEqual(errors,[]);
-                assert.deepEqual(maps,[]);
+                assert.deepEqual(maps,[],'No map request before deliberate activation');
+                // Test tab/selection wiring with the external map intercepted; never
+                // request a real external map or claim the iframe service itself was verified.
+                if(comparison.expectedStops.length){
+                  const root=page.locator('.article-body .guide-map');
+                  await page.route('https://www.google.com/maps?**',route=>route.fulfill({status:200,contentType:'text/html',body:'<!doctype html><title>QA intercepted map</title>'}));
+                  await root.getByRole('tab').nth(1).click();
+                  const selector=root.locator('.guide-map-links select');
+                  for(let i=0;i<comparison.expectedStops.length;i++){
+                    if(i)await selector.selectOption(String(i));
+                    const stop=comparison.expectedStops[i],frame=root.locator('iframe');
+                    await frame.waitFor({state:'attached'});
+                    const src=new URL(await frame.getAttribute('src'));
+                    assert.equal(src.searchParams.get('q'),stop.query);
+                    assert.equal(src.searchParams.get('output'),'embed');
+                    assert.equal(await root.locator('.guide-map-links a').getAttribute('href'),stop.href);
+                  }
+                  await root.getByRole('tab').nth(0).click();
+                  assert.equal(await root.getByRole('tab').nth(0).getAttribute('aria-selected'),'true');
+                }
                 conditions++;
-                console.log(JSON.stringify({id:article.id,lang,width,bodyImages:article.bodyImages,bodyAndMetadata:true,staticArticle:true,officialSources:true,toc:true,zoom:true}));
+                console.log(JSON.stringify({id:article.id,lang,width,bodyImages:article.bodyImages,bodyAndMetadata:true,staticArticle:true,officialSources:true,toc:true,zoom:true,mapUi:comparison.expectedStops.length?true:null}));
               }finally{await page.close();}
             }
           }finally{await browser.close();}

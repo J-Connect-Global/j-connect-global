@@ -1395,7 +1395,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "tags": [
       "子連れ",
@@ -1475,6 +1475,14 @@
       {
         "title": "ケルン市立博物館｜旧洋品店から博物館へ（2026年12月15日確認）",
         "url": "https://www.koelnisches-stadtmuseum.de/ausstellung/neuer-standort/"
+      },
+      {
+        "title": "ケルン動物園｜年末年始の営業時間・水族館（2026年12月28日確認）",
+        "url": "https://koelnerzoo.de/aktuell/"
+      },
+      {
+        "title": "ケルン交通局｜大みそか・元日の運行ダイヤ（2026年12月28日確認）",
+        "url": "https://www.kvb.koeln/aktuelles/weihnachten.html"
       }
     ],
     "disclaimer_type": "tourism",
@@ -6463,7 +6471,7 @@
       "税関",
       "2026年"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "dhl-packstation-guide",
       "dhl-delivered-but-not-received",
@@ -6509,6 +6517,22 @@
       {
         "title": "ドイツ税関：EU域外への郵便物の手続き",
         "url": "https://www.zoll.de/DE/Privatpersonen/Postsendungen-Internetbestellungen/Sendungen-in-einen-Nicht-EU-Staat/Verfahren/verfahren_node.html"
+      },
+      {
+        "title": "DHL：日本向け料金・標準所要日数・税関申告書の言語",
+        "url": "https://www.dhl.de/de/privatkunden/pakete-versenden/weltweit-versenden/land/japan.html"
+      },
+      {
+        "title": "日本郵便：2026年度の年末年始の配達予定",
+        "url": "https://www.post.japanpost.jp/newsrelease/pressrelease/31700310498.html"
+      },
+      {
+        "title": "DHL：国際小包の追跡・問題発生時の対応",
+        "url": "https://www.dhl.de/de/privatkunden/hilfe-kundenservice/themen/international/probleme-loesungen.html"
+      },
+      {
+        "title": "日本郵便：郵便追跡サービス",
+        "url": "https://www.post.japanpost.jp/receive/tracking/"
       }
     ],
     "image": "/assets/img/living/christmas-post-germany-to-japan-2026.webp",
@@ -10487,11 +10511,11 @@
     "title": "デュッセルドルフ発の冬のアウトレット3選｜年末の営業時間と交通費で選ぶ",
     "slug": "nrw-winter-outlet-shopping",
     "category": "暮らし・買い物",
-    "summary": "12月26・27日に開くのは3施設のどこか。デュッセルドルフからの冬の買い物を、日別の営業時間、WMFの新旧の特売価格、駐車代や往復の交通費で比べます。",
+    "summary": "12月31日の閉店時刻と1月2・3日の営業を比較。デュッセルドルフから冬のアウトレットへ行く前に、店舗の割引条件、駐車代、往復の交通費を確認できます。",
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-24",
     "canonical_url": "/germany/ja/living/nrw-winter-outlet-shopping/",
     "tags": [
@@ -10525,6 +10549,18 @@
       "next_review_due": "2027-01-04"
     },
     "official_sources": [
+      {
+        "title": "オホトルプ｜最新の冬セール告知",
+        "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/"
+      },
+      {
+        "title": "バート・ミュンスターアイフェル｜ウィンターツァウバーの開催日",
+        "url": "https://www.cityoutletbadmuenstereifel.com/veranstaltungen/winterzauber-weihnachtsmarkt-2026/"
+      },
+      {
+        "title": "ルールモント｜1月2・3日の特別営業時間",
+        "url": "https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/"
+      },
       {
         "title": "オホトルプ｜冬セールと年末年始の営業時間",
         "url": "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachten/"

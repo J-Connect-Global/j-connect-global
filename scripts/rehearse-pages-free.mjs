@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { parse } from 'parse5';
-import { createServer } from 'node:http';
+import { mkdir } from 'node:fs/promises';
 import { chromium, webkit } from '@playwright/test';
 import { familySlugs, routeSlot, resolveAd, validateConfig } from '../assets/js/advertising-policy.mjs';
 
@@ -567,6 +567,25 @@ async function checkPosters(local,get,identical) {
 }
 // Linux WebKit is a compatibility check, not a result for branded Safari or iOS.
 // Read only the temporary local Pages site and never use a real speech service.
+// Serialized only into an isolated local Wrangler fixture. No remote bindings.
+async function videoRange(request,env) {
+  const url=new URL(request.url);
+  if(!films.has(url.pathname)||!['GET','HEAD'].includes(request.method))return env.ASSETS.fetch(request);
+  const original=await env.ASSETS.fetch(new Request(url.href,{headers:{'Accept-Encoding':'identity'}}));
+  if(original.status!==200)return original;
+  const bytes=await original.arrayBuffer();
+  const size=bytes.byteLength;
+  const headers=new Headers({'Content-Type':'video/mp4','Accept-Ranges':'bytes','Content-Length':String(size),'Cache-Control':'no-store'});
+  if(request.method==='HEAD')return new Response(null,{headers});
+  const m=/^bytes=(\d*)-(\d*)$/.exec(request.headers.get('Range')||'');
+  if(!m||(!m[1]&&!m[2])||request.headers.has('If-Range'))return new Response(bytes,{headers});
+  const start=m[1]?Number(m[1]):Math.max(0,size-Number(m[2]));
+  const end=m[1]&&m[2]?Math.min(size-1,Number(m[2])):size-1;
+  if(start>end)return new Response(null,{status:416,headers:{'Content-Range':'bytes */'+size}});
+  headers.set('Content-Range','bytes '+start+'-'+end+'/'+size);
+  headers.set('Content-Length',String(end-start+1));
+  return new Response(bytes.slice(start,end+1),{status:206,headers});
+}
 async function checkWebKit(local) {
   const browser=await webkit.launch();
   try {
@@ -633,42 +652,54 @@ async function checkWebKit(local) {
     // The control server exposes only the same four local MP4s, with byte ranges.
     const mp4s=new Map();
     for(const film of videos) mp4s.set('/'+film.path,await readFile(join(site,film.path)));
-    const server=createServer((req,res)=>{
-      if(req.url==='/robots.txt') {
-        res.writeHead(200,{'Content-Type':'text/plain'}).end('User-agent: *\nDisallow: /');
-        return;
-      }
-      const data=mp4s.get(req.url);
-      if(!data || !['HEAD','GET'].includes(req.method)) {res.writeHead(404).end();return;}
-      const headers={'Content-Type':'video/mp4','Accept-Ranges':'bytes','Cache-Control':'no-store'};
-      const range=req.headers.range;
-      let first=0,last=data.length-1;
-      if(range){
-        const m=/^bytes=(\d+)-(\d*)$/.exec(range);
-        if(m){first=Number(m[1]);if(m[2])last=Math.min(Number(m[2]),last);}
-        if(!m || first>last) {
-          res.writeHead(416,{'Content-Range':'bytes */'+data.length}).end();return;
-        }
-        headers['Content-Range']='bytes '+first+'-'+last+'/'+data.length;
-      }
-      headers['Content-Length']=String(last-first+1);
-      res.writeHead(range?206:200,headers);
-      res.end(req.method==='HEAD'?undefined:data.subarray(first,last+1));
+    const lab=join(root,'local-video-only');
+    await mkdir(lab);
+    await writeFile(join(lab,'robots.txt'),'User-agent: *\nDisallow: /');
+    for(const [path,data] of mp4s) {
+      assert(/^\/assets\/video\/[\w.-]+\.mp4$/.test(path) && data.length<=10*mib);
+      await mkdir(join(lab,'assets/video'),{recursive:true});
+      await writeFile(join(lab,path),data);
+    }
+    // Never put this experiment in _site, the migration candidate or the preview.
+    const paths=[...mp4s.keys()];
+    await writeFile(join(lab,'_routes.json'),JSON.stringify({version:1,include:paths,exclude:[]}));
+    await writeFile(join(lab,'_worker.js'),'const films=new Set('+JSON.stringify(paths)+');\nexport default {fetch:'+videoRange.toString()+'};\n');
+    const control='http://127.0.0.1:8790';
+    const proc=spawn('npx',['--yes','wrangler@4.53.0','pages','dev',lab,'--ip','127.0.0.1','--port','8790','--compatibility-date','2025-11-01'],{
+      cwd:lab,detached:true,stdio:['ignore','pipe','pipe'],
+      env:{PATH:process.env.PATH,HOME:root,CI:'true',WRANGLER_SEND_METRICS:'false'}
     });
-    await new Promise((ok,fail)=>{server.once('error',fail);server.listen(0,'127.0.0.1',ok);});
-    const control='http://127.0.0.1:'+server.address().port;
+    let tail='';
+    const append=chunk=>{tail=(tail+chunk).slice(-1800)};
+    proc.stdout.on('data',append);proc.stderr.on('data',append);proc.on('error',append);
     try {
-      assert(mp4s.size>0);
-      for(const path of mp4s.keys()){
-        const probe=await fetch(control+path,{headers:{Range:'bytes=0-1'}});
-        assert.equal(probe.status,206);
-        assert(Buffer.from(await probe.arrayBuffer()).equals(mp4s.get(path).subarray(0,2)));
+      let ready=false;
+      for(let n=0;n<60 && proc.exitCode===null;n++) {
+        const res=await fetch(control+'/robots.txt',{signal:AbortSignal.timeout(3000)}).catch(()=>null);
+        if(res?.ok && (await res.text()).includes('Disallow: /')) {ready=true;break;}
+        await delay(500);
       }
-      for(const mode of ['pages','range-control','full-blob']){
+      assert(ready,'Local video lab not ready: '+tail);
+      assert(mp4s.size>0);
+      for(const [path,data] of mp4s){
+        for(const [range,start,end] of [['0-1',0,1],['-4096',data.length-4096,data.length-1],['8192-',8192,data.length-1],['500-999',500,999]]) {
+          const probe=await fetch(control+path,{headers:{Range:'bytes='+range},signal:AbortSignal.timeout(15000)});
+          assert.equal(probe.status,206,range+' '+tail);
+          assert.equal(probe.headers.get('content-range'),'bytes '+start+'-'+end+'/'+data.length);
+          assert.equal(probe.headers.get('content-type').split(';')[0],'video/mp4');
+          assert(Buffer.from(await probe.arrayBuffer()).equals(data.subarray(start,end+1)));
+        }
+        const bad=await fetch(control+path,{headers:{Range:'bytes='+data.length+'-'}});
+        assert.equal(bad.status,416);
+        assert.equal(bad.headers.get('content-range'),'bytes */'+data.length);
+        await bad.body?.cancel();
+      }
+      console.log('Isolated Pages video range checks passed',mp4s.size,'files');
+      for(const mode of ['pages','pages-function','full-blob']){
         let passed=0;
         for(const [path,data] of mp4s) {
           const page=await browser.newPage({serviceWorkers:'block'});
-          const host=mode==='range-control'?control:local;
+          const host=mode==='pages-function'?control:local;
           const doc=await page.goto(host+'/robots.txt');
           assert.equal(doc.status(),200);
           assert.equal(new URL(page.url()).origin,host);
@@ -712,7 +743,9 @@ async function checkWebKit(local) {
         console.log('WebKit video summary',mode,passed,'of',mp4s.size);
         if(mode==='pages'&&passed!==mp4s.size)console.warn('Video migration blocked: WebKit did not complete playback and seek.');
       }
-    } finally {server.close();server.closeAllConnections();}
+    } finally {
+      if(proc.pid)try {process.kill(-proc.pid,'SIGTERM');} catch(e) {if(e.code!=='ESRCH') throw e;}
+    }
   } finally {await browser.close();}
 }
 async function rehearseHttp(stills=false) {

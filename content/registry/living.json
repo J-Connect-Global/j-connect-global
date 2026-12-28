@@ -2150,7 +2150,7 @@
         "url": "https://www.visit.brussels/en/visitors/plan-your-trip/the-sablon-and-marolles-districts-antiques-and-tradition"
       },
       {
-        "title": "STIB-MIVB - Bank card as ticket",
+        "title": "STIB-MIVB：銀行カード乗車と空港バスの運賃（2026年12月27日確認）",
         "url": "https://www.stib-mivb.be/buy/your-bank-card-is-your-ticket"
       },
       {
@@ -2160,6 +2160,10 @@
       {
         "title": "Royal Museums of Fine Arts - Visitors requiring assistance",
         "url": "https://fine-arts-museum.be/en/visit/planning-my-visit/visitors-requiring-assistance"
+      },
+      {
+        "title": "ブリュッセル観光局：ジュ・ド・バル広場の古物市（2026年12月27日確認）",
+        "url": "https://www.visit.brussels/en/visitors/venue-details.Flea-market-on-the-Jeu-de-Balle-Square.270993"
       }
     ],
     "disclaimer_type": "tourism",
@@ -3645,7 +3649,7 @@
     "image_url": "/assets/img/living/anmeldung-guide-cover-v2.webp",
     "image_alt": "ドイツの住民登録窓口で書類を渡す日本人の住民と職員（AI生成イメージ）",
     "category": "役所・滞在",
-    "summary": "ドイツの住民登録は一般則として入居後2週間以内です。国外に通常居住しドイツ国内で未登録の人は、入居時点で3か月を超える滞在が決まっているか、滞在中に延長したかで期限が異なります。必要書類、入居証明、予約が取れないときの対応を整理します。",
+    "summary": "ドイツの住民登録（Anmeldung）の期限と短期滞在の例外、必要書類、入居証明、役所の予約が取れないときの対応を解説します。",
     "url": "/germany/ja/living/anmeldung-guide/",
     "markdown_path": "/content/living/anmeldung-guide.md",
     "published": true,
@@ -3720,7 +3724,8 @@
       "last_reviewed_at": "2026-11-16",
       "next_review_due": "2027-02-16"
     },
-    "image_caption": "画像：J-Connect編集部。住民登録の窓口手続きを描いたAI生成の編集イメージ。実在の人物・施設・書類を記録したものではありません。"
+    "image_caption": "画像：J-Connect編集部。住民登録の窓口手続きを描いたAI生成の編集イメージ。実在の人物・施設・書類を記録したものではありません。",
+    "meta_title": "ドイツの住民登録（Anmeldung）｜期限・必要書類・予約"
   },
   {
     "id": "L002",
@@ -4078,7 +4083,7 @@
     "title": "ドイツの滞在許可を申請・更新する方法｜期限、必要書類、審査中の証明（Fiktionsbescheinigung）",
     "slug": "residence-permit-renewal-germany",
     "category": "役所・滞在",
-    "summary": "ドイツの滞在許可を申請・更新するときに、現在の許可条件、管轄、申請日、必要書類、審査中の滞在・就労・旅行をどう確認するかを整理します。",
+    "summary": "ドイツの滞在許可を申請・更新する際の管轄、期限、必要書類、Fiktionsbescheinigung、審査中の滞在・就労・旅行の確認点を整理します。",
     "url": "/germany/ja/living/residence-permit-renewal-germany/",
     "markdown_path": "/content/living/residence-permit-renewal-germany.md",
     "published": true,
@@ -4148,7 +4153,8 @@
       "next_review_due": "2027-01-26"
     },
     "image_alt": "ドイツの滞在許可に関する書類を自宅で整理する日本人の住民",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。",
+    "meta_title": "ドイツの滞在許可申請・更新｜期限・書類・審査中の証明"
   },
   {
     "id": "L035",
@@ -4863,7 +4869,7 @@
       "2027年",
       "出産後の手続き"
     ],
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "birth-procedures-germany",
       "pregnancy-birth-germany",
@@ -4902,6 +4908,14 @@
       {
         "title": "連邦議会：2027年所得税改革法案の審議状況",
         "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-de-einkommensteuerreform-1217520"
+      },
+      {
+        "title": "所得税法第66条：児童手当の額（2026年12月27日確認）",
+        "url": "https://www.gesetze-im-internet.de/estg/__66.html"
+      },
+      {
+        "title": "連邦政府：所得税改革2027の法案審議状況（2026年12月18日更新、12月27日確認）",
+        "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/einkommensteuerreform-2027-2451192"
       }
     ],
     "image": "/assets/img/living/kindergeld-auszahlungstermine-2027-photo-20261202.webp"
@@ -6000,13 +6014,13 @@
     "slug": "buying-registering-car-germany",
     "title": "ドイツで車を買う・登録する・TÜV｜保険の番号、登録に必要な書類、車検の間隔",
     "category": "交通・車",
-    "summary": "ドイツで車を使うには、自動車保険に入って番号（eVB）を受け取り、住んでいる市の登録窓口で車を登録します。新車は3年後、その後は2年ごとに車検（HU、通称TÜV）を受けます。中古車を買うときの確認、登録に必要な書類、自動車税の払い方を順番にまとめました。",
+    "summary": "ドイツで車を購入・登録する流れを、中古車の確認、eVB保険番号、必要書類、オンライン登録、車検（HU）、自動車税の順に解説します。",
     "url": "/germany/ja/living/buying-registering-car-germany/",
     "markdown_path": "/content/living/buying-registering-car-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-11-14",
     "next_review": "2027-10-29",
     "home_visible": false,
@@ -6067,12 +6081,49 @@
       {
         "title": "EU規則2024/1257：Euro 7",
         "url": "https://eur-lex.europa.eu/eli/reg/2024/1257/oj"
+      },
+      {
+        "title": "連邦ポータル：登録証明書Teil IIと所有権証明の違い",
+        "url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99036012012000/herausgeber/HE-8962114/region/060000000000"
+      },
+      {
+        "title": "連邦交通省：i-Kfzの手続き",
+        "url": "https://www.bmv.de/i-Kfz"
+      },
+      {
+        "title": "車両登録規則（FZV）第26条",
+        "url": "https://www.gesetze-im-internet.de/fzv_2023/__26.html"
+      },
+      {
+        "title": "車両登録規則（FZV）第31条",
+        "url": "https://www.gesetze-im-internet.de/fzv_2023/__31.html"
+      },
+      {
+        "title": "車両登録規則（FZV）第32条",
+        "url": "https://www.gesetze-im-internet.de/fzv_2023/__32.html"
+      },
+      {
+        "title": "道路交通認可規則（StVZO）付表VIII（2.1.2.1・3.1.2）",
+        "url": "https://www.gesetze-im-internet.de/stvzo_2012/BJNR067910012.html"
+      },
+      {
+        "title": "過料規則（BKatV）付表186.2",
+        "url": "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+      },
+      {
+        "title": "道路交通認可規則（StVZO）付表VIIIa（2.2）",
+        "url": "https://www.gesetze-im-internet.de/stvzo_2012/anlage_viiia.html"
+      },
+      {
+        "title": "道路交通手数料規則（GebOSt）付表：HUの追加検査",
+        "url": "https://www.gesetze-im-internet.de/stgebo_2011/anlage.html"
       }
     ],
     "image_alt": "自動車整備工場で車両を点検する技術者",
     "image_caption": "AI生成の編集イメージ。自動車整備工場で車両を点検する技術者。",
     "image_credit": "J-Connect",
-    "image": "/assets/img/living/buying-registering-car-germany.webp"
+    "image": "/assets/img/living/buying-registering-car-germany.webp",
+    "meta_title": "ドイツの車購入・登録・車検（TÜV）｜eVBと必要書類"
   },
   {
     "id": "L070",
@@ -6517,7 +6568,7 @@
     "canonical_url": "/germany/ja/living/permanent-residence-germany/",
     "title": "ドイツの永住許可（Niederlassungserlaubnis）｜5年・3年・21か月の条件、日本人が確認したい点、失効の注意",
     "category": "役所・滞在",
-    "summary": "ドイツの無期限の滞在許可（永住許可）は、一般的には5年・年金60か月・ドイツ語B1が目安ですが、専門人材は3年、EUブルーカードは最短21か月、ドイツ人の配偶者は3年の特例があります。日本国籍者向けの就労許可では特例が使えない場合があること、原則として出国から6か月以内に戻らないと失効する点、手数料113ユーロと申請の流れを、滞在法の条文に沿って整理します。",
+    "summary": "一般の永住許可と専門人材・EUブルーカードなどの特例を比較。申請条件、手続き、日本国籍者が確認したい点、出国による失効の注意を整理します。",
     "published_at": "2026-11-05",
     "last_verified": "2026-11-05",
     "tags": [
@@ -6594,7 +6645,8 @@
     "image": "/assets/img/living/permanent-residence-germany.webp",
     "image_alt": "ドイツの住宅街を自宅のバルコニーから眺める夫婦",
     "image_caption": "AI生成の編集イメージ。ドイツの住宅街を自宅のバルコニーから眺める夫婦。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツの永住許可｜申請条件・手続き・失効"
   },
   {
     "id": "L076",
@@ -7574,7 +7626,7 @@
     "canonical_url": "/germany/ja/living/kindergeld-application-germany/",
     "title": "ドイツの児童手当（Kindergeld）の申請｜月259ユーロ・必要書類・6か月の遡及・日本人の条件",
     "category": "家族・子育て",
-    "summary": "ドイツに住む家族は、子ども1人につき月259ユーロ（2026年）の児童手当を受け取れます。日本国籍の親は、就労できる滞在許可などを持っていることが条件です。留学や卒業後の求職の滞在許可は、働いていない場合などに対象外になり、最初のチャンスカードは対象外です。家族手当金庫への申請方法、税番号などの必要書類、申請が遅れたときの6か月の遡及、18歳以降の延長、日本に住む子どもの扱い、2027年からの申請なしの支給を整理します。",
+    "summary": "Kindergeldの申請方法、必要書類、外国籍の親の滞在許可条件、6か月の遡及、18歳以降や日本に住む子どもの取扱いを整理します。",
     "published_at": "2026-11-06",
     "last_verified": "2026-12-03",
     "tags": [
@@ -7586,7 +7638,7 @@
       "滞在許可",
       "税番号"
     ],
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "kindergeld-auszahlungstermine-2027",
       "birth-procedures-germany",
@@ -7638,12 +7690,17 @@
       {
         "title": "ドイツ連邦議会・連邦参議院：申請なしの児童手当の法律の成立・公布",
         "url": "https://dip.bundestag.de/vorgang/gesetz-zur-einf%C3%BChrung-eines-antragslosen-kindergeldes/333136"
+      },
+      {
+        "title": "連邦政府：所得税改革2027の法案審議状況（2026年12月18日更新、12月27日確認）",
+        "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/einkommensteuerreform-2027-2451192"
       }
     ],
     "image": "/assets/img/living/kindergeld-application-germany.webp",
     "image_alt": "子どもと自宅で児童手当の書類を確認する親",
     "image_caption": "AI生成の編集イメージ。子どもと自宅で児童手当の書類を確認する親。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツの児童手当（Kindergeld）｜申請・条件・必要書類"
   },
   {
     "id": "L087",
@@ -7817,7 +7874,7 @@
     "canonical_url": "/germany/ja/living/leaving-japan-before-moving-germany/",
     "title": "ドイツへ引っ越す前に日本でする手続き｜海外転出届、マイナンバーカードの継続利用、年金・健康保険・住民税、運転免許、在留届のチェックリスト",
     "category": "役所・滞在",
-    "summary": "日本からドイツへ1年以上引っ越すときは、出国の14日前から海外転出届を出せます。マイナンバーカードを国外でも使い続けるための手続き、国民年金の任意加入、国民健康保険の脱退、1月1日の住所で決まる住民税と納税管理人、運転免許の更新と国外運転免許証、ドイツ到着後の在留届まで、出発の3か月前から到着後までにする手続きを時期別に整理します。",
+    "summary": "海外転出届、マイナンバーカード、年金・健康保険、住民税、運転免許、到着後の在留届。渡独前後の手続きを時期別に整理します。",
     "published_at": "2026-11-06",
     "last_verified": "2026-11-06",
     "tags": [
@@ -7862,7 +7919,8 @@
     "image": "/assets/img/living/leaving-japan-before-moving-germany.webp",
     "image_alt": "日本の住まいで渡独に向けてスーツケースと段ボールを準備する人",
     "image_caption": "AI生成の編集イメージ。日本の住まいで渡独に向けてスーツケースと段ボールを準備する人。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "渡独前の日本の手続き｜海外転出届・年金・マイナンバー"
   },
   {
     "id": "L092",
@@ -7886,7 +7944,7 @@
     "canonical_url": "/germany/ja/living/japanese-passport-consulate-germany/",
     "title": "ドイツで日本のパスポートを更新する｜オンライン申請、2026年7月からの手数料引き下げと5年旅券の廃止、大使館・総領事館の管轄と証明書",
     "category": "役所・滞在",
-    "summary": "ドイツに住む日本人は、住所を管轄する大使館・総領事館で日本のパスポートを更新できます。在留届をオンラインで出していれば、更新の申請もオンラインででき、受け取りだけ窓口に行きます。2026年7月からの手数料の引き下げと18歳以上の5年旅券の廃止、ベルリン・デュッセルドルフ・フランクフルト・ハンブルク・ミュンヘンの管轄、在留証明・署名証明・運転免許証の抜粋証明などの証明書を整理します。",
+    "summary": "ドイツ在住者向け。オンライン申請・窓口申請、必要書類、受け取り、管轄の大使館・総領事館、手数料の確認先、紛失時の手続きを解説します。",
     "published_at": "2026-11-06",
     "last_verified": "2026-11-06",
     "tags": [
@@ -7939,7 +7997,8 @@
     "image": "/assets/img/living/japanese-passport-consulate-germany.webp",
     "image_alt": "領事館を訪れる準備としてパスポートと封筒を持つ旅行者",
     "image_caption": "AI生成の編集イメージ。領事館を訪れる準備としてパスポートと封筒を持つ旅行者。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツで日本のパスポート更新｜申請方法・領事館"
   },
   {
     "id": "L093",
@@ -10933,7 +10992,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/namibia-travel-guide/",
@@ -10978,6 +11037,14 @@
       {
         "title": "ドイツ外務省：ナミビアとの関係（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/bilateral-208320"
+      },
+      {
+        "title": "在ナミビア日本国大使館：査証と入国書類の準備（2026年12月27日確認）",
+        "url": "https://www.na.emb-japan.go.jp/itpr_ja/11_000001_00805.html"
+      },
+      {
+        "title": "ナミビア内務・移民・安全保障省：査証制度の概要・入国地点（2025年5月28日版、2026年12月27日確認）",
+        "url": "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf"
       }
     ],
     "url": "/germany/ja/living/namibia-travel-guide/",

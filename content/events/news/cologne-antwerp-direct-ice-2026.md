@@ -12,6 +12,10 @@ official_sources:
     url: "https://press.brusselsairlines.com/deutsche-bahns-first-high-speed-train-at-brussels-airport-in-collaboration-with-brussels-airlines"
   - title: "ドイツ鉄道：全国交通券の利用範囲"
     url: "https://www.bahn.de/angebot/regio/deutschland-ticket"
+  - title: "ベルギー国鉄国際列車：アントワープ―ケルンの経路と乗り換え"
+    url: "https://www.b-europe.com/EN/Routes/Antwerp-Cologne"
+  - title: "ベルギー国鉄：ブリュッセル空港駅の追加料金と改札"
+    url: "https://www.belgiantrain.be/en/tickets-and-railcards/airports/brussels-airport/"
 related_articles: ["germany-autumn-forest-walk", "db-2027-timetable-family-ticket", "deutsche-bahn-delays-why"]
 city: "ケルン・ベルギー"
 area: "ドイツ西部・ベルギー"
@@ -23,7 +27,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-09-18"
-updated_at: "2026-09-18"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/news/cologne-antwerp-direct-ice-2026/"
 official_url: "https://www.b-europe.com/EN/Trains/ICE"
@@ -51,6 +55,10 @@ image_credit: "Rolf Heinrich, Köln / CC BY 3.0 / Wikimedia Commons"
 
 ![アントワープ中央駅の大きなホールと装飾](/assets/images/events/october2026-antwerp-4.webp "2023年のアントワープ中央駅。駅の空間そのものも、鉄道で訪れる旅の見どころです。")
 
+直通便の時刻が合わない場合、アントワープからの帰路はブリュッセル北駅（Bruxelles-Nord / Brussel-Noord）でICEに、またはブリュッセル南駅（Bruxelles-Midi / Brussel-Zuid）でケルン方面のEurostarに乗り換える経路も候補です。出発日ごとに乗り換え駅と接続時間を確認し、直通便だけでなく経由便も比較してください。
+
+[ベルギー国鉄の経路別案内](https://www.b-europe.com/EN/Routes/Antwerp-Cologne)
+
 ## アントワープは、駅に着くところから旅が始まる
 
 新しい終点はアントワープ中央駅です。掲載写真のような大きなホールや駅舎そのものに見どころがあり、鉄道で到着する体験も街歩きの一部になります。到着したらすぐ次の移動へ急ぐのではなく、建物の細部や空間を眺める時間を持てるのが、中心駅へ着く旅の良さです。
@@ -66,6 +74,12 @@ image_credit: "Rolf Heinrich, Köln / CC BY 3.0 / Wikimedia Commons"
 ここでいう空港は、ザベンテムにあるブリュッセル空港です。別の空港であるシャルルロワ空港とは異なります。航空券を比較している人は、都市名だけでなく空港名までそろえて見る必要があります。
 
 同社は、ドイツ鉄道との連携で列車と飛行機を一つの予約にまとめる商品も案内しています。ただし、全ての航空券に自動で付くサービスではありません。別々に購入する場合との違いや、接続に関する条件は、実際に選ぶ予約内容で確かめてください。
+
+空港駅で乗り降りする際は、ブリュッセル空港追加料金（Brussels Airport Supplement、旧Diabolo）の扱いも確認してください。空港発着の乗車券の多くには含まれますが、券種によって別途必要です。国際乗車券も含め、購入時に料金内訳を確かめましょう。
+
+駅は空港ターミナルの下にあります。改札では紙または電子乗車券のバーコードなどを読み取るため、スマートフォンに券を保存して取り出せるようにしておくと安心です。乗降支援用の改札や現地係員への案内もあり、車椅子や荷物が多い場合は係員に相談できます。
+
+[ベルギー国鉄の空港駅・改札案内（2026年12月27日確認）](https://www.belgiantrain.be/en/tickets-and-railcards/airports/brussels-airport/)
 
 ![ブリュッセル空港駅のコンコース](/assets/images/events/october2026-airport3-5.webp "2021年撮影、ザベンテムのブリュッセル空港駅。新路線の停車する空港です。")
 

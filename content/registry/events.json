@@ -3656,7 +3656,7 @@
     },
     "title": "アウトバーンは本当に速度無制限？｜「推奨130km/h」の意味と、最初のアウトバーンがケルンにあった話",
     "category": "交通・車",
-    "summary": "「ドイツの高速道路は速度無制限」は半分正解です。一般の乗用車には推奨速度130km/hがあり、2015年調査では工事区間を除く約70%が制限なしでした。標識・車種・視界で変わる上限、2026年の国会審議、ケルン〜ボン道路の歴史を整理します。",
+    "summary": "アウトバーンの速度制限の標識、車種、視界や路面に応じた速度の判断、130km/hの推奨速度とケルン〜ボン道路の歴史を整理します。",
     "published_at": "2026-10-26",
     "last_verified": "2026-12-15",
     "tags": [
@@ -3708,7 +3708,8 @@
     "image": "/assets/img/events/germany-autobahn-speed-limit.webp",
     "image_alt": "緑の丘陵地帯を通るドイツのアウトバーンと車両",
     "image_caption": "AI生成の編集イメージ。緑の丘陵地帯を通るドイツのアウトバーンと車両。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "アウトバーンの速度制限｜推奨130km/hと標識・車種別のルール"
   },
   {
     "slug": "german-beer-purity-law",
@@ -3994,7 +3995,7 @@
     },
     "title": "ドイツの祝日は州ごとに違う？｜国が決めた祝日は1日だけの理由と、州ごとの珍しい祝日",
     "category": "季節・文化",
-    "summary": "ドイツで国の法律が決めている祝日は10月3日の「ドイツ統一の日」だけ。ほかの祝日はすべて州が決めています。11月1日の万聖節がNRWでは休みなのに隣の州では平日、という違いの理由と、州ごとの珍しい祝日を紹介します。NRWの2027年の日付は生活ガイドの一覧にまとめています。",
+    "summary": "全国共通の祝日と州独自の祝日を比較。万聖節など州による違い、NRWの2027年の日付、学校や買い物・旅行前の確認点を整理します。",
     "published_at": "2026-10-27",
     "last_verified": "2026-10-27",
     "tags": [
@@ -4056,7 +4057,8 @@
     "image": "/assets/img/events/germany-public-holidays-by-state.webp",
     "image_alt": "休日のドイツの歴史ある街の広場を散歩する家族",
     "image_caption": "AI生成の編集イメージ。休日のドイツの歴史ある街の広場を散歩する家族。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツの祝日｜州別の違い・全国共通の祝日・NRW2027年"
   },
   {
     "slug": "advent-wreath-calendar-origin",
@@ -4409,7 +4411,7 @@
     },
     "title": "ドイツワインは「白」の国？｜13の産地、リースリング、ラベルの「カビネット」「シュペートレーゼ」の読み方",
     "category": "季節・文化",
-    "summary": "辛口を探すなら、まずtrockenの文字を。同じRiesling Spätleseでも甘さの違う2本のラベルを比べ、産地名からドイツの13のワイン産地を地図でたどります。",
+    "summary": "ドイツの13ワイン産地を地図で比較。リースリング、カビネット・シュペートレーゼ、甘口・辛口のラベルの読み方を実物写真で解説します。",
     "published_at": "2026-10-27",
     "last_verified": "2026-12-15",
     "tags": [
@@ -4500,7 +4502,8 @@
     "image": "/assets/img/events/german-wine-regions-guide.webp",
     "image_alt": "ブレムの集落の横でモーゼル川が大きく曲がり、斜面のブドウ畑が紅葉する風景",
     "image_caption": "⑥ モーゼル。ブレムで川が大きく折り返すところを、ブドウ畑の斜面から望む（2015年10月撮影）。",
-    "image_credit": "Kiefer. / Wikimedia Commons / CC BY 2.0"
+    "image_credit": "Kiefer. / Wikimedia Commons / CC BY 2.0",
+    "meta_title": "ドイツワイン13産地｜リースリング・甘口辛口とラベルの読み方"
   },
   {
     "slug": "germany-winery-tours",

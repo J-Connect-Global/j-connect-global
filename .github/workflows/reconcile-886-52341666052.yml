@@ -1,0 +1,57 @@
+name: Read saved 28 December monitor results
+on:
+  push:
+    branches: [audit/886-weekly-52341666052]
+permissions:
+  contents: read
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 8af4bc4d5e1b0ac7d08dc975fae1b986445af30c
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /scripts/official-source-review.mjs
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache/official-sources.json
+          key: official-sources-50837252704
+          fail-on-cache-miss: true
+      - run: mv .cache/official-sources.json previous.json
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache/official-sources.json
+          key: official-sources-52341666052
+          fail-on-cache-miss: true
+      - name: Identify failures and compare extracted fields without fetching any source
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import {createHash} from 'node:crypto';
+          import {inspectSource} from './scripts/official-source-review.mjs';
+          const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
+          const old=read('previous.json'), current=read('.cache/official-sources.json');
+          const output=[];
+          for (const [url,row] of Object.entries(current)) {
+            if (!/^https?:\/\//.test(url)) continue;
+            const prev=old[url], id=createHash('sha256').update(url).digest('hex').slice(0,20);
+            const u=new URL(url);
+            const source=u.origin+u.pathname;
+            if(row.lastErrorAt?.startsWith('2026-12-28T16:55:')) {
+              const reason=/^(HTTP \d{3}|timeout|empty response|fetch failed)$/.test(row.lastError)?row.lastError:'fetch error';
+              output.push([prev?.lastError?'repeat':'first',id,source,reason]);
+            } else if(row.checkedAt?.startsWith('2026-12-28T16:55:') && prev?.hash && prev.hash!==row.hash) {
+              const review=inspectSource(prev,row.excerpt||'',row.checkedAt).review;
+              if(review?.changes.length) output.push(['tokens',id,source,review.changes]);
+            }
+          }
+          for(const data of output) console.log('REVIEW886 '+JSON.stringify(data));
+          for(const [type,total] of [['first',388],['repeat',198]]) {
+            const count=output.filter(x=>x[0]===type).length;
+            console.log(type,count);
+            if(count!==total) throw Error('Unexpected weekly count');
+          }
+          JS

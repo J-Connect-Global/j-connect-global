@@ -244,5 +244,19 @@
   "はい、服用時の注意点を一緒に確認しましょう。": "Yes, let's go through the instructions together.",
   "明日もう一度保険証を持ってきますか。": "Should I bring my insurance card again tomorrow?",
   "受け取り時に必要なものをお伝えします。": "We'll tell you what you'll need when collecting it.",
-  "掲載記事": "Related article"
+  "掲載記事": "Related article",
+  "私の電子処方箋は複数件、呼び出せますか。": "Are there several e-prescriptions available to retrieve for me?",
+  "eGKには処方内容そのものは保存されません。医師が処方を電子署名し、専用システムに登録したあと、薬局がカードを使って呼び出します。薬局のカードリーダーで受け取る方法ではPINは不要です。紙の印刷物も処方内容の保存先ではなく、処方を呼び出すコードです。呼び出せない場合は、薬剤師にカードの読み取りを確認し、診療所に電子署名・登録が済んだかを聞きましょう。": "The eGK does not store the prescription itself. Once the doctor has digitally signed it and it is registered in the dedicated service, the pharmacy can retrieve it using the card. No PIN is needed when using the card reader at the pharmacy. A paper printout contains a code for retrieving the prescription; it is not where the prescription itself is stored. If retrieval fails, ask the pharmacist to check the card reading and the practice to confirm whether the prescription has been digitally signed and registered.",
+  "診療所の営業時間外で、生命にかかわらないものの次の診療時間まで待てない症状は、医師の当番サービス116117へ相談してください。生命にかかわる緊急時は112です。薬局ではなく医療機関につながる番号なので、薬の在庫や営業中の薬局を探すときとは使い分けます。": "Outside practice opening hours, contact the medical on-call service at 116117 for non-life-threatening problems that cannot wait until the next regular consultation. For a life-threatening emergency, call 112. These numbers connect you with medical services, not with pharmacies; use the pharmacy duty finder or call a pharmacy to check opening times and stock.",
+  "正確な用量は、こちらの服用計画に書いてあります。": "The exact dose is written here on the medication schedule.",
+  "私の理解は合っていますか。1回量と1日の回数を示していただけますか。": "Have I understood correctly? Could you show me how much to take at a time and how many times a day?",
+  "この会話は架空の学習例です。zweimal täglich（1日2回）は頻度、zwei Tabletten（2錠）は量を表す言い方です。個別の薬については、薬剤師や医師から受けた指示を復唱し、書面と照らし合わせましょう。": "This is a fictional language-learning dialogue. Zweimal täglich means twice a day (frequency); zwei Tabletten means two tablets (quantity). For your own medicine, repeat back the instructions you received from your pharmacist or doctor and check them against the written instructions.",
+  "はい、ここに書かれた指示に印を付けます。": "Yes, I’ll highlight the instructions here for you.",
+  "処方箋が見つからないときに診療所へ聞く": "When your prescription is missing: what to ask the practice",
+  "Wurde das E-Rezept schon elektronisch signiert?（電子処方箋にはもう電子署名がされていますか。）": "Wurde das E-Rezept schon elektronisch signiert? (Has the e-prescription been digitally signed yet?)",
+  "Können Sie mir bitte einen Ausdruck mit dem Rezeptcode geben?（処方箋のコードが印刷された用紙をいただけますか。）": "Können Sie mir bitte einen Ausdruck mit dem Rezeptcode geben? (Could you give me a printout with the prescription code?)",
+  "Ich habe mehrere E-Rezepte. Ich möchte zunächst nur das hier einlösen.（電子処方箋が複数あります。まずはこちらだけを受け取りたいです。）": "Ich habe mehrere E-Rezepte. Ich möchte zunächst nur das hier einlösen. (I have several e-prescriptions. For now, I’d like to redeem just this one.)",
+  "連邦保健省：E-Rezeptの受取方法と電子健康保険証（FAQ）": "Federal Ministry of Health: e-prescription redemption and the electronic health card (FAQ)",
+  "116117：医師の当番サービスと救急番号の使い分け": "116117: medical on-call service and emergency numbers",
+  "更新: 2026-12-28": "Updated: 2026-12-28"
 }

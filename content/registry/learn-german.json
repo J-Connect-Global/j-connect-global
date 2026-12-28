@@ -1368,7 +1368,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-08-01",
     "tags": ["薬局", "処方箋", "E-Rezept", "薬", "A1", "A2"],
     "home_visible": true,
@@ -1394,6 +1394,14 @@
       {
         "title": "aponet：公式データによる夜間・休日薬局検索",
         "url": "https://www.aponet.de/notdienstsuche"
+      },
+      {
+        "title": "連邦保健省：E-Rezeptの受取方法と電子健康保険証（FAQ）",
+        "url": "https://www.bundesgesundheitsministerium.de/e-rezept/faq-e-rezept-egk/"
+      },
+      {
+        "title": "116117：医師の当番サービスと救急番号の使い分け",
+        "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
       }
     ],
     "disclaimer_type": "medical_language",

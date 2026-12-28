@@ -97,7 +97,7 @@
       "引っ越し",
       "生活立ち上げ"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "germany-pfand-return-guide",
       "moving-checklist-germany",
@@ -143,6 +143,26 @@
       {
         "title": "AWISTA Kommunal：生ごみ容器の回収頻度",
         "url": "https://www.awista-kommunal.de/privathaushalte/biotonne"
+      },
+      {
+        "title": "AWISTA Kommunal：2026/27年末年始の収集日変更（2026年12月16日発表）",
+        "url": "https://www.awista-kommunal.de/aktuelles/weihnachten-terminverschiebung-durch-die-feiertage"
+      },
+      {
+        "title": "AWISTA Kommunal：2027年の隔週回収と暦週の変更（2026年12月14日発表）",
+        "url": "https://www.awista-kommunal.de/aktuelles/besonderheit-zum-jahreswechsel-aenderung-der-kalenderwoche-bei-14-taegiger-leerung"
+      },
+      {
+        "title": "AWISTA Kommunal：2027年のクリスマスツリー回収日と出し方（2026年12月14日発表）",
+        "url": "https://www.awista-kommunal.de/aktuelles/awista-kommunal-holt-weihnachtsbaeume-ab-termine-2026"
+      },
+      {
+        "title": "AWISTA Kommunal：2027年地区別クリスマスツリー回収表",
+        "url": "https://www.awista-kommunal.de/weihnachtsbaum"
+      },
+      {
+        "title": "AWISTA Kommunal：2026年末と2027年1月2日の持ち込み施設営業案内",
+        "url": "https://www.awista-kommunal.de/aktuelles/recyclinghoefe-zentraldeponie-hubbelrath-und-kompostierungsanlagen-sind-heiligabend-und-silvester-geschlossen"
       }
     ],
     "image": "/assets/img/living/germany-waste-sorting-guide.webp",
@@ -8521,7 +8541,7 @@
     "category": "役所・滞在",
     "summary": "出生届や住民登録、滞在許可で外国語の書類を出すときに求められる認定翻訳について、州の公的検索サイト、見積もりで確認する項目、依頼メールの文例を整理します。提出先が求める資格や書式を確認する手順も解説します。",
     "published_at": "2026-11-14",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-11-16",
     "next_review": "2027-05-14",
     "canonical_url": "/germany/ja/living/certified-translation-germany/",
@@ -8555,6 +8575,18 @@
       {
         "title": "州司法当局の通訳・翻訳者データベース",
         "url": "https://www.justiz-dolmetscher.de/"
+      },
+      {
+        "title": "戸籍法第18条：出生の通知期限",
+        "url": "https://www.gesetze-im-internet.de/pstg/__18.html"
+      },
+      {
+        "title": "戸籍法第20条：医療機関等での出生通知",
+        "url": "https://www.gesetze-im-internet.de/pstg/__20.html"
+      },
+      {
+        "title": "連邦情報セキュリティ庁（BSI）：電子メールの安全な利用（PDF）",
+        "url": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Internetsicherheit/isi_mail_client_leitlinie_pdf.pdf?__blob=publicationFile&v=1"
       }
     ],
     "image_url": "/assets/images/living/japanese-resident-paperwork-editorial-v1.webp",

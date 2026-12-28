@@ -1,4 +1,4 @@
-name: Rebuild credited London article photo
+name: Rebuild credited London photo and practical utilities guide
 on:
   pull_request:
     types: [opened, synchronize]
@@ -21,7 +21,7 @@ jobs:
           node-version: '24'
       - run: npm ci --ignore-scripts
       - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
-      - name: Record regenerated public files and verify bilingual London photo
+      - name: Record regenerated public files and verify bilingual London photo and utilities guide
         run: |
           python3 - <<'PY'
           import base64, difflib, json, subprocess, re
@@ -33,6 +33,7 @@ jobs:
               return subprocess.check_output(['git', *args])
 
           allowed = set(json.loads("[\"germany/ja/living/london-weekend-trip/index.html\",\"germany/en/living/london-weekend-trip/index.html\",\"germany/ja/living/index.html\",\"germany/en/living/index.html\",\"germany/ja/index.html\",\"germany/en/index.html\",\"assets/data/search-index.json\",\"assets/data/search-index-en.json\",\"sitemap.xml\"]"))
+          allowed.update(['germany/ja/living/electricity-internet-contracts-germany/index.html', 'germany/en/living/electricity-internet-contracts-germany/index.html'])
           changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
           assert set(changed) <= allowed, changed
           assert {'germany/ja/living/london-weekend-trip/index.html', 'germany/en/living/london-weekend-trip/index.html'} <= set(changed), changed
@@ -73,6 +74,40 @@ jobs:
                   assert wanted['file'] in parser.hrefs and wanted['license'] in parser.hrefs and wanted['author'] in page and wanted['year'] in page, (path,'credit')
                   assert oldparser.hrefs <= parser.hrefs, (path,'lost old links', sorted(oldparser.hrefs-parser.hrefs))
                   print('PHOTO_TARGET_OK',path,git('hash-object',path).decode().strip(),wanted['src'],wanted['author'], wanted['year'])
+
+          utility='electricity-internet-contracts-germany'
+          source="https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Internetgeschwindigkeit/start.html"
+          expected={
+              'ja':['MaLo-ID','Zählernummer','Zählerstand','2,500 kWh','895ユーロ','905ユーロ','805ユーロ','Breitbandmessung','架空の料金例'],
+              'en':['MaLo-ID','Zählernummer','Zählerstand','2,500 kWh','€895','€905','€805','Breitbandmessung','hypothetical prices'],
+          }
+          reg=json.loads(Path('content/registry/living.json').read_text())
+          utility_reg=[entry for entry in reg if entry['id']=='L036']
+          assert len(utility_reg)==1 and utility_reg[0]['updated_at']=='2026-12-28'
+          assert utility_reg[0]['last_verified']=='2026-12-26' and utility_reg[0]['review']['next_review_due']=='2027-01-26'
+          assert len(utility_reg[0]['official_sources'])==6 and utility_reg[0]['official_sources'][-1]['url']==source
+          class ContentCheck(PhotoCheck):
+              def __init__(self):
+                  super().__init__()
+                  self.text=[]
+              def handle_data(self,data):
+                  self.text.append(data)
+          for lang in ['ja','en']:
+              path='germany/'+lang+'/living/'+utility+'/index.html'
+              assert path in changed, path
+              old=git('show','HEAD:'+path).decode()
+              page=Path(path).read_text()
+              for pattern in [r'<title>(.*?)</title>',r'<meta name="description" content="([^"]*)"',r'<h1[^>]*>(.*?)</h1>']:
+                  assert field(page,pattern)==field(old,pattern), (path,pattern)
+              oldparser=ContentCheck(); oldparser.feed(old)
+              parser=ContentCheck(); parser.feed(page)
+              body=' '.join(parser.text)
+              assert all(term in body for term in expected[lang]), (path,[term for term in expected[lang] if term not in body])
+              assert oldparser.hrefs <= parser.hrefs and source in parser.hrefs, (path,'source links')
+              assert all(img in parser.images for img in oldparser.images), (path,'lost existing photo')
+              assert all(img.get('alt','').strip() for img in parser.images if img not in oldparser.images), (path,'missing image alt')
+              print('UTILITY_TARGET_OK', path, git('hash-object',path).decode().strip(), len(utility_reg[0]['official_sources']),len(expected[lang]))
+
           for path in changed:
               before = git('show', 'HEAD:' + path)
               after = Path(path).read_bytes()

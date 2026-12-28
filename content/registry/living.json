@@ -4293,7 +4293,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "tags": [
       "電気契約",
@@ -4337,6 +4337,10 @@
       {
         "title": "消費者センター：引っ越し時の電気・ガス契約",
         "url": "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/was-passiert-beim-umzug-mit-stromvertrag-oder-gasvertrag-10915"
+      },
+      {
+        "title": "連邦ネットワーク庁：インターネット速度の測定",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Internetgeschwindigkeit/start.html"
       }
     ],
     "disclaimer_type": "consumer_contract",

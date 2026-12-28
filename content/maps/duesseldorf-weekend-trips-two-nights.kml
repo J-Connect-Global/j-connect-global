@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>2泊3日（4か所） / 2 nights, 3 days (4) — Düsseldorf weekend trips · J-Connect</name>
+    <description><![CDATA[<p>日英記事で既存の通し番号を保持。各地を別々に選ぶための概略位置で、巡回ルート・入口の案内ではありません。/ Existing consecutive article numbers. These are approximate destinations to choose from, not a single itinerary or verified entrances.</p><p>Coordinates: J-Connect content/travel-atlases.json at main 10d348bb8ea4b0be57c9caf767245fd7095c235c. No coordinate re-survey. Existing illustrated map remains available.</p>]]></description>
+    <Placemark>
+      <name>30 ハールレム / Haarlem</name>
+      <description><![CDATA[<p>30 ハールレム（Haarlem）</p><p>30 Haarlem</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%8F%E3%83%BC%E3%83%AB%E3%83%AC%E3%83%A0-haarlem">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%8F%E3%83%BC%E3%83%AB%E3%83%AC%E3%83%A0-haarlem">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>4.637,52.381,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>31 ブルージュ / Bruges</name>
+      <description><![CDATA[<p>31 ブルージュ（Brugge）</p><p>31 Bruges</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%96%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%A5-brugge">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%96%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%A5-brugge">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>3.225,51.209,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>32 ナンシー / Nancy</name>
+      <description><![CDATA[<p>32 ナンシー（Nancy）</p><p>32 Nancy</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%8A%E3%83%B3%E3%82%B7%E3%83%BC-nancy">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%8A%E3%83%B3%E3%82%B7%E3%83%BC-nancy">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>6.183,48.693,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>33 ストラスブール / Strasbourg</name>
+      <description><![CDATA[<p>33 ストラスブール（Strasbourg）</p><p>33 Strasbourg</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%82%B9%E3%83%88%E3%83%A9%E3%82%B9%E3%83%96%E3%83%BC%E3%83%AB-strasbourg">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%82%B9%E3%83%88%E3%83%A9%E3%82%B9%E3%83%96%E3%83%BC%E3%83%AB-strasbourg">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>7.752,48.583,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

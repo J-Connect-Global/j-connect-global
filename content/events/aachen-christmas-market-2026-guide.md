@@ -68,6 +68,12 @@ official_sources:
     url: "https://geoserver.aachen.de/DenkmalDetail/Info?id=4248"
   - title: "Centre Charlemagne：プリンテンの歴史（2021年展覧会の解説）（2026年12月6日確認）"
     url: "https://centre-charlemagne.eu/ausstellungen/much-more-than-a-christmas-treat-the-printe-of-aachen/"
+  - title: "アーヘン市：2027年元日の無料開館（2026年12月28日確認）"
+    url: "https://www.aachen.de/externe-datenquellen/kulturkalender-aachen/centrecharlemagne-13499%3A0/"
+  - title: "市立博物館：大晦日・元日の開館時間（2026年12月28日確認）"
+    url: "https://centre-charlemagne.eu/besuch/oeffnungszeiten-und-eintrittspreise/"
+  - title: "アーヘン観光局：2027年クリスマスガイドの実施日（2026年12月28日確認）"
+    url: "https://www.aachen-tourismus.de/aachenfuehrungen/guide/detail/TUR00020111086722590?lang=en"
 related_articles: ["nrw-christmas-markets-after-christmas-2026","aachen-day-trip","cologne-christmas-markets-2026-guide","christmas-markets-duesseldorf","christmas-market-phrases","christmas-market-food-guide","gluehwein-christmas-market-guide","nrw-christmas-opening-hours-2026"]
 city: "アーヘン"
 location: "①市庁舎前広場（Markt）、②カッチュホーフ、③ミュンスター広場と周辺の通り"
@@ -78,7 +84,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-06"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/aachen-christmas-market-2026-guide/"
 official_url: "https://aachenweihnachtsmarkt.de/"
@@ -90,9 +96,9 @@ image_credit: "Corradox"
 
 # アーヘンのクリスマスマーケット完全ガイド
 
-2026年の市は12月23日に終了しました。年末に街を歩く場合、カッチュホーフは大聖堂と市庁舎の外観を見比べる場所として立ち寄れます。12月31日と1月1日は宝物館と市庁舎の館内見学を旅程から外してください。
+2026年の市は12月23日に終了しました。年末に旧市街を歩くなら、大聖堂と市庁舎の間のカッチュホーフへ。広場に面する市立博物館 Centre Charlemagne は12月31日休館、2027年1月1日10:00〜18:00は入館無料です。宝物館と市庁舎の館内は両日休館です。
 
-アーヘンのクリスマスマーケットは、2026年11月20日〜12月23日、大聖堂と市庁舎の周りで開催されます。初めてなら中央駅から南側の③ミュンスター広場へ入り、②カッチュホーフ、①市庁舎前広場へ歩くと、歴史ある街並みと屋台をまとめて楽しめます。名物プリンテンを味わう短い散策にも、大聖堂の見学と組み合わせる半日旅にも向く、コンパクトな旧市街のマーケットです。
+2026年のクリスマスマーケットは11月20日〜12月23日に大聖堂と市庁舎の周りで開催されました。初めてなら中央駅から南側の③ミュンスター広場へ入り、②カッチュホーフ、①市庁舎前広場へ歩くと、歴史ある街並みと屋台をまとめて楽しめます。名物プリンテンを味わう短い散策にも、大聖堂の見学と組み合わせる半日旅にも向く、コンパクトな旧市街のマーケットです。
 
 **開催情報・施設情報は2026年12月6日に確認。** 掲載写真には過去の風景も含まれ、2026年の屋台配置や装飾とは異なる場合があります。
 
@@ -423,11 +429,22 @@ image_credit: "Corradox"
 | 大聖堂 | 礼拝・特別行事を優先。12月24〜26日の通常観光を確約せず、公式カレンダーを確認 |
 | 大聖堂宝物館 | 12月24〜26日・31日、1月1日休館 |
 | 市庁舎館内 | 12月24〜26日・31日、1月1日全館休館 |
+| 市立博物館 Centre Charlemagne | 12月31日は休館。2027年1月1日は10:00〜18:00、入館無料 |
 | プリンテン店・カフェ | 市場と別営業。各店舗のクリスマス営業時間を確認 |
+
+元日は、②カッチュホーフで大聖堂と市庁舎の外観を見たあと、広場の Katschhof 1 にある Centre Charlemagne でアーヘンの街の成り立ちをたどれます。大晦日に同じ順路を歩く場合は屋外散策を中心に組み、館内を見たい施設の開館日を別途確認してください。
 
 プリンテンはクリスマスマーケットだけのお菓子ではなく、旧市街の店でも購入できます。ただし、通年店舗ということと12月24〜26日に開いていることは別です。滞在日が決まってから店の告知を確認してください。
 
 [公式：大聖堂の見学時間](https://www.aachenerdom.de/oeffnungszeiten/) ／ [公式：宝物館の休館日](https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/) ／ [公式：市庁舎の休館日](https://www.aachen.de/in-aachen-leben/politik-und-verwaltung/aachener-rathaus/) ／ [関連記事：ドイツのクリスマス休暇前の営業日チェック](/germany/ja/living/nrw-christmas-opening-hours-2026/)
+
+[アーヘン市：2027年元日の無料開館（2026年12月28日確認）](https://www.aachen.de/externe-datenquellen/kulturkalender-aachen/centrecharlemagne-13499%3A0/) ／ [市立博物館：大晦日・元日の開館時間（2026年12月28日確認）](https://centre-charlemagne.eu/besuch/oeffnungszeiten-und-eintrittspreise/)
+
+## 2027年のクリスマス時期を計画するなら
+
+アーヘン観光局のクリスマスマーケット期間限定ガイドは、2027年11月19日〜12月23日を案内しています。宿や交通を手配する際は、主催者の開催概要と日別の営業時間も確認してください。このページの会場写真と営業時間表は2026年版です。
+
+[アーヘン観光局：2027年クリスマスガイドの実施日（2026年12月28日確認）](https://www.aachen-tourismus.de/aachenfuehrungen/guide/detail/TUR00020111086722590?lang=en)
 
 ## よくある質問（FAQ）
 

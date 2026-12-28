@@ -624,7 +624,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "tags": [
       "アーヘン",
@@ -729,6 +729,22 @@
       {
         "title": "プリンテン専門店クライン｜焼き上がりと食感（2026年12月15日確認）",
         "url": "https://printen.de/printen-tipps/"
+      },
+      {
+        "title": "アーヘン市庁舎｜開館時間と見学制限（2026年12月23日確認）",
+        "url": "https://rathaus-aachen.de/besuch/besucherinformationen/"
+      },
+      {
+        "title": "アーヘン市庁舎｜戴冠の間（2026年12月23日確認）",
+        "url": "https://rathaus-aachen.de/rundgang/kronungssaal/"
+      },
+      {
+        "title": "アーヘン市｜市立博物館の元日無料入館（2026年12月28日確認）",
+        "url": "https://www.aachen.de/services/presse/pressemitteilungen/2026/dezember/151226-oeffnungszeiten-der-staedtischen-museen/"
+      },
+      {
+        "title": "センター・シャルルマーニュ｜開館時間と入館料（2026年12月28日確認）",
+        "url": "https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/"
       }
     ],
     "disclaimer_type": "tourism",
@@ -791,7 +807,7 @@
       "子連れ",
       "スパ"
     ],
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "aachen-day-trip",
       "cologne-family-trip",
@@ -850,6 +866,18 @@
       {
         "title": "Therme Erding｜家族向けエリアのギフト券",
         "url": "https://shop.therme-erding.de/2-stunden-therme"
+      },
+      {
+        "title": "Claudius Therme｜2026/27年末年始の特別営業（2026年12月28日確認）",
+        "url": "https://www.claudius-therme.de/sonderoeffnungszeiten-weihnachten-silvester-neujahr/"
+      },
+      {
+        "title": "Carolus Thermen｜最終入館・レストラン別の特別営業（2026年12月28日確認）",
+        "url": "https://carolus-thermen.de/oeffnungszeiten/"
+      },
+      {
+        "title": "Palais Thermal｜2026/27年冬休みの日別営業・水着必須日（2026年12月28日確認）",
+        "url": "https://www.palais-thermal.de/sonderoeffnungszeiten"
       }
     ],
     "image_url": "/assets/img/living/germany-therme-spa-guide.webp",
@@ -5301,7 +5329,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-28",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-15",
     "next_review": "2026-12-15",
     "home_visible": true,
@@ -5361,6 +5389,22 @@
       {
         "title": "ラインバーン：クリスマス・大晦日・元日の特別ダイヤ",
         "url": "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
+      },
+      {
+        "title": "デュッセルドルフ空港：年末年始の店舗別特別営業時間",
+        "url": "https://www.dus.com/de-de/shoppen-und-genie%C3%9Fen/%C3%B6ffnungszeiten-an-den-feiertagen"
+      },
+      {
+        "title": "REWE：デュッセルドルフ空港店の特別営業時間",
+        "url": "https://www.rewe.de/marktseite/duesseldorf/1940223/rewe-markt-zentralgebaeude-terminal-ring-1/"
+      },
+      {
+        "title": "デュッセルドルフ空港：REWE Cityの所在地・店舗情報",
+        "url": "https://www.dus.com/de-de/shoppen-und-genie%C3%9Fen/shops/rewe-city"
+      },
+      {
+        "title": "デュッセルドルフ市：12月24日〜1月1日の市役所・公共施設の運用",
+        "url": "https://www.duesseldorf.de/umweltamt/aktuell/detailseite/newsdetail/zwischen-weihnachten-und-neujahr-ist-die-stadtverwaltung-eingeschraenkt-im-dienst-15"
       }
     ],
     "image_url": "/assets/img/living/nrw-christmas-opening-hours-2026.webp",

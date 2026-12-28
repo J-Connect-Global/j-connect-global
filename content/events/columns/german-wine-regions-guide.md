@@ -4,7 +4,7 @@ id: "C017"
 content_type: "column"
 category: "季節・文化"
 title: "ドイツワインは「白」の国？｜13の産地、リースリング、ラベルの「カビネット」「シュペートレーゼ」の読み方"
-summary: "辛口を探すなら、まずtrockenの文字を。同じRiesling Spätleseでも甘さの違う2本のラベルを比べ、産地名からドイツの13のワイン産地を地図でたどります。"
+summary: "ドイツの13ワイン産地を地図で比較。リースリング、カビネット・シュペートレーゼ、甘口・辛口のラベルの読み方を実物写真で解説します。"
 official_sources:
   - title: "EU委任規則2019/33付属書III、31〜32ページ｜発泡性と非発泡性の糖分表示（PDF）（2026年12月15日確認）"
     url: "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32019R0033_lblwine_annex_3_part_A.pdf"

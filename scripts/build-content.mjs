@@ -2977,7 +2977,7 @@ function updateEventsHub(items) {
     .filter(item => !['news', 'column'].includes(item.content_type))
     .map((item) => renderHubCard('events', item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
-  const newsCards = homeNewsItems(items, items.length)
+  const newsCards = newsArchiveItems(items, items.length)
     .map(item => renderManualNewsHubCard(item).replace(/^[ \t]+/gm, ''))
     .join('\n\n');
   const columnCards = archive
@@ -3008,7 +3008,7 @@ function updateEventsHub(items) {
   );
 
   for (const [section, records] of [
-    ['news', homeNewsItems(items, items.length)],
+    ['news', newsArchiveItems(items, items.length)],
     ['columns', archive.filter(item => item.content_type === 'column')],
     ['events', archive.filter(item => !['news', 'column'].includes(item.content_type))]
   ]) {
@@ -3329,7 +3329,7 @@ function renderManualNewsHubCard(item) {
   const mediaClass = media ? ' card--has-media' : '';
   const topic = headerNewsTopic(item);
   const label = headerNewsLabels[topic] || 'その他';
-  const date = getPreferredHomeDateValue(item).slice(0, 10);
+  const date = newsPublicationDate(item);
 
   return `<article class="news-card manual-news-card${mediaClass}" data-news-card data-published="${escapeAttribute(item.published_at || '')}" data-news-topic="${escapeAttribute(topic)}" data-title="${escapeAttribute(item.title)}" data-search="${escapeAttribute(searchText)}" data-news-category="${escapeAttribute(newsFilters.category.join(' '))}" data-news-date="${escapeAttribute(date)}">
 ${media ? indent(media, 2) : ''}
@@ -3651,13 +3651,17 @@ function selectFrontPageNews(items, windows, today, limit) {
   return eligible.sort((a, b) => rank(b).localeCompare(rank(a)) || position(a) - position(b)).slice(0, limit);
 }
 
-function homeNewsItems(items, limit) {
+// News archive dates represent the original publication, not editorial reviews.
+function newsPublicationDate(item) {
+  return String(item.published_at || '').slice(0, 10);
+}
+
+function newsArchiveItems(items, limit) {
   return items
-    .map((item, index) => ({ item, index }))
-    .filter(({ item }) => item.published && item.content_type === 'news')
-    .sort(compareHomeItemEntries)
-    .slice(0, limit)
-    .map(({ item }) => item);
+    .filter(item => item.published && item.content_type === 'news')
+    .sort((a, b) => compareDateDesc(newsPublicationDate(a), newsPublicationDate(b))
+      || a.slug.localeCompare(b.slug))
+    .slice(0, limit);
 }
 
 function latestContentDate(items) {
@@ -3668,29 +3672,6 @@ function latestContentDate(items) {
     }
     return latest;
   }, '');
-}
-
-function compareHomeItemEntries(a, b) {
-  const aTime = getHomeDateTimestamp(a.item);
-  const bTime = getHomeDateTimestamp(b.item);
-  const aHasDate = Number.isFinite(aTime);
-  const bHasDate = Number.isFinite(bTime);
-  if (aHasDate && bHasDate && aTime !== bTime) return bTime - aTime;
-  if (aHasDate !== bHasDate) return aHasDate ? -1 : 1;
-  return a.index - b.index;
-}
-
-function getPreferredHomeDateValue(item) {
-  for (const field of ['lastModifiedAt', 'last_modified_at', 'updatedAt', 'updated_at', 'publishedAt', 'published_at', 'postedAt', 'posted_at', 'date', 'createdAt', 'created_at']) {
-    const value = String(item?.[field] || '').trim();
-    if (value && Number.isFinite(Date.parse(value))) return value;
-  }
-  return '';
-}
-
-function getHomeDateTimestamp(item) {
-  const value = getPreferredHomeDateValue(item);
-  return value ? Date.parse(value) : NaN;
 }
 
 function sortForHub(items) {

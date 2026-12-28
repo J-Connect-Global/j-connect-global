@@ -3,6 +3,19 @@
   "images": [
     {
       "source_name": "Wikimedia Commons",
+      "source_title": "Aachen Rathaus Karlsbrunnen Winter.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_Rathaus_Karlsbrunnen_Winter.jpg",
+      "author": "© Geolina",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/aachen-venue-1-markt-karlsbrunnen-2010.webp",
+        "/assets/images/events/aachen-venue-1-markt-karlsbrunnen-2010-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Neanderkirche,_Portal_Bolkerstra%C3%9Fe,_D%C3%BCsseldorf-Altstadt.jpg",
       "author": "Jula2812",
       "license": "CC BY-SA 4.0",

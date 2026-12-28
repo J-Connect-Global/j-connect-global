@@ -8,7 +8,7 @@ summary: "ドイツの賃貸住宅で電気とインターネットを準備す�
 status: "published"
 published: true
 published_at: "2026-08-01"
-updated_at: "2026-08-30"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 next_review: "2027-01-26"
 canonical_url: "/germany/ja/living/electricity-internet-contracts-germany/"
@@ -25,6 +25,8 @@ official_sources:
     url: "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Vertrag/start.html"
   - title: "消費者センター：引っ越し時の電気・ガス契約"
     url: "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/was-passiert-beim-umzug-mit-stromvertrag-oder-gasvertrag-10915"
+  - title: "連邦ネットワーク庁：インターネット速度の測定"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Internetgeschwindigkeit/start.html"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
@@ -57,6 +59,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 この写真は、前の入居者の使用分を請求されたり、別の住戸のメーターを登録したりするのを防ぐ根拠になります。引き渡し記録にも数値を書き、大家や前の入居者と確認できれば、双方が分かる形で残します。
 
+電力会社からMarktlokations-ID（MaLo-ID）を求められたら、メーター番号（Zählernummer）や検針値（Zählerstand）とは区別します。MaLo-IDは電気を供給する場所の識別番号で、電気料金の請求書などに記載されています。メーター番号は機器を識別する番号、検針値はそのメーターが示すkWhの数値です。
+
+新居のMaLo-IDが不明なら、正確な住所とメーター番号を伝え、供給会社に確認します。以前から自分名義の契約があれば、自分の旧供給会社名と顧客番号も用意してください。前の入居者の個人情報を集めたり、別の部屋の番号を推測したりせず、確定した供給開始日と書面の契約確認を保存します。
+
 ## 電気契約を決めていないとき
 
 入居後に電気を使い始めると、多くの場合は地域の基本供給事業者との契約が成立します。正式名称は **Grundversorgung** です。電気が使えるから手続き不要という意味ではなく、氏名、住所、入居日、メーター番号、検針値を供給会社へ知らせます。
@@ -74,6 +80,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - ボーナスを除いた初年度と二年目の総額
 
 毎月の引き落とし額は、実際の請求額ではなく予想使用量にもとづく前払いです。年次精算で差額が出るため、請求書では検針値、使用量、単価、前払い済み額を分けて見ます。使用量が想定と大きく違う場合は、月額の調整を相談できます。
+
+たとえば年間2,500 kWh使うと仮定すると、A社が31セント/kWh・年間基本料金120ユーロなら895ユーロ、B社が29セント/kWh・年間基本料金180ユーロなら905ユーロです。B社の単価は安くても、この使用量では年間総額が10ユーロ高くなります。
+
+B社に条件を満たした場合だけ受け取れる初年度ボーナス100ユーロがあれば、初年度は805ユーロ、同じ使用量と料金が続くと仮定した二年目は905ユーロです。これは比較方法の説明用の架空の料金例で、実際の見積もりではありません。月々の前払い（Abschlag）だけでなく、ボーナスの受取条件と二年目の総額を確認します。
 
 ## 「24時間切り替え」の意味
 
@@ -131,7 +141,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 まず、契約開始日、対象住所、メーター番号、使用期間を照合します。次に、単価、使用量、基本料金、割引、前払い済み額を分けます。インターネットでは、初期費用、ルーター代、割引終了後の月額も確認します。
 
-数字が合わないときは、請求書、契約確認、メーター写真を添えて書面で問い合わせます。通信速度が契約内容を大きく下回る場合は、連邦ネットワーク庁の公式測定方法を使うと、事業者への申し立てに必要な記録を残せます。
+数字が合わないときは、請求書、契約確認、メーター写真を添えて書面で問い合わせます。固定回線の通信速度が契約内容を大きく下回る場合は、連邦ネットワーク庁のBreitbandmessungデスクトップアプリで、案内に従って測定キャンペーンを行います。単発のWi-Fi速度テストだけを正式な測定結果とみなさず、アプリが作成する測定記録、契約概要書、通信会社への問い合わせ記録を保存します。
 
 問い合わせの表現は[電気・インターネット契約で使うドイツ語](/germany/ja/learn-german/utilities-internet-contract-phrases/)にまとめています。この記事では、制度と判断順を日本語で理解することを優先してください。
 
@@ -146,5 +156,6 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - [連邦ネットワーク庁：電力会社の切り替え](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html)
 - [連邦ネットワーク庁：電話・インターネットの事業者変更と引っ越し](https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/artikel.html)
 - [連邦ネットワーク庁：通信契約](https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Vertrag/start.html)
+- [連邦ネットワーク庁：インターネット速度の測定](https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Internetgeschwindigkeit/start.html)
 
 料金、提供エリア、解約条件は契約先と住所で変わります。申し込み時は各社の契約概要書と連邦ネットワーク庁の最新案内を優先してください。

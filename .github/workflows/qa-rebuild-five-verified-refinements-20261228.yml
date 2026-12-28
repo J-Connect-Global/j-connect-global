@@ -1,0 +1,277 @@
+name: Rebuild five verified bilingual refinements together
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-rebuild-five-verified-refinements-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/rebuild-five-verified-refinements-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Revalidate all accepted source and gallery conditions
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = set(["assets/data/search-index-en.json","assets/data/search-index.json","germany/ja/events/index.html","germany/en/events/index.html","germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/index.html","germany/en/events/nuremberg-christkindlesmarkt-2026-guide/index.html","sitemap.xml","germany/ja/living/index.html","germany/en/living/index.html","assets/data/nuremberg-christkindlesmarkt-2026-guide-venue-galleries-ja.json","assets/data/nuremberg-christkindlesmarkt-2026-guide-venue-galleries-en.json","germany/ja/events/news/duesseldorf-secondary-residence-online-2026/index.html","germany/en/events/news/duesseldorf-secondary-residence-online-2026/index.html","germany/ja/events/news/index.html","germany/en/events/news/index.html","germany/ja/index.html","germany/en/index.html","germany/ja/events/tag-des-offenen-denkmals-2026-guide/index.html","germany/en/events/tag-des-offenen-denkmals-2026-guide/index.html","germany/ja/events/duesseldorf-oktoberfest-2026-guide/index.html","germany/en/events/duesseldorf-oktoberfest-2026-guide/index.html","germany/ja/living/electricity-internet-contracts-germany/index.html","germany/en/living/electricity-internet-contracts-germany/index.html"])
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert set(changed) <= allowed, changed
+          expected = json.loads("{\"germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/index.html\":{\"texts\":[\"2027年の①中央広場は11月26日（金）〜12月24日（金）の予定で、開幕の口上は11月26日17:30です。市の2026年12月16日付公報は、開幕日10:00〜22:00（17:25〜18:00は販売中断）、通常日10:00〜21:00、12月24日は10:00〜14:00としています。一方、市の報道資料では11月26日〜12月23日の営業時間を10:00〜21:00と案内しています。開幕日に夜まで滞在する場合は、21時以降の営業を当日の公式案内で再確認してください。\",\"開幕の口上が目的なら、混雑を見込んで早めに広場へ。屋台をゆっくり回りたい人や小さな子ども連れなら、翌日以降の昼間を選ぶのも一案です。宿泊や列車を早めに手配する場合も、変更可能な条件を選び、②〜⑤の2027年の会期・営業時間はそれぞれの発表を待って確認しましょう。上記は①の予定であり、周辺会場にそのまま当てはまりません。\",\"写真は2023年の⑤の会場記録です。現在の屋台の配置や営業状況を示すものではありません。\"],\"sources\":[\"https://www.winterdorf-nuernberg.de/\",\"https://www.christkindlesmarkt.de/en/\",\"https://www.christkindlesmarkt.de/\",\"https://www.christkindlesmarkt.de/fuer-kinder/kinderweihnacht/offnungszeiten-nurnberger-kinderweihnacht-1.8331273\",\"https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html\",\"https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/markt-der-partnerstaedte/\",\"https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt\",\"https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/original-regional/\",\"https://www.nuernberger-feuerzangenbowle.de/\",\"https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_ProPro2026_D_Web.pdf\",\"https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf\",\"https://www.nuernberg.de/internet/marktamt/christkindlesmarkt.html\",\"https://www.christkindlesmarkt.de/ihr-besuch/anreise/mit-dem-opnv-vor-ort-unterwegs-1.2231233\",\"https://www.christkindlesmarkt.de/der-markt/geschichte-des-marktes/neue-erkenntnisse-zur-geschichte-des-nurnberger-christkindlesmarkts-1.14862745\",\"https://www.nuernberg.de/imperia/md/zentral/dokumente/amtsblatt/2026_26_amtsblatt.pdf#page=12\",\"https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/ckm_2027_ausblick.pdf\"]},\"germany/en/events/nuremberg-christkindlesmarkt-2026-guide/index.html\":{\"texts\":[\"The main market at venue ① Hauptmarkt is planned for Friday 26 November to Friday 24 December 2027, with the opening prologue at 17:30 on 26 November. The city's official gazette of 16 December 2026 lists 10:00–22:00 on opening day (sales suspended from 17:25 to 18:00), 10:00–21:00 on ordinary days and 10:00–14:00 on 24 December. The city's press information instead lists 10:00–21:00 from 26 November to 23 December. If planning to stay late on opening day, recheck the official information for trading after 21:00.\",\"If the opening prologue is your main reason for travelling, allow extra time to reach the square because of crowds. For a quieter look at the stalls, especially with young children, a daytime visit from the following day may be more convenient. If booking accommodation or rail travel early, consider flexible bookings and wait for each venue's own 2027 dates and hours for ②–⑤. The schedule above applies to venue ①, not automatically to the surrounding markets.\",\"These photographs document venue ⑤ in 2023; they do not represent the current layout of stalls or operating conditions.\"],\"sources\":[\"https://www.winterdorf-nuernberg.de/\",\"https://www.christkindlesmarkt.de/en/\",\"https://www.christkindlesmarkt.de/\",\"https://www.christkindlesmarkt.de/fuer-kinder/kinderweihnacht/offnungszeiten-nurnberger-kinderweihnacht-1.8331273\",\"https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html\",\"https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/markt-der-partnerstaedte/\",\"https://original-regional.metropolregionnuernberg.de/erleben/christkindlesmarkt\",\"https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/original-regional/\",\"https://www.nuernberger-feuerzangenbowle.de/\",\"https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_ProPro2026_D_Web.pdf\",\"https://tourismus.nuernberg.de/fileadmin/dokumente/CKM/CKM_2026/CKM_Budenplan2026_408x207_Web.pdf\",\"https://www.nuernberg.de/internet/marktamt/christkindlesmarkt.html\",\"https://www.christkindlesmarkt.de/ihr-besuch/anreise/mit-dem-opnv-vor-ort-unterwegs-1.2231233\",\"https://www.christkindlesmarkt.de/der-markt/geschichte-des-marktes/neue-erkenntnisse-zur-geschichte-des-nurnberger-christkindlesmarkts-1.14862745\",\"https://www.nuernberg.de/imperia/md/zentral/dokumente/amtsblatt/2026_26_amtsblatt.pdf#page=12\",\"https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/ckm_2027_ausblick.pdf\"]}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == field(old, r'<title>(.*?)</title>'), path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == field(old, r'<meta name="description" content="([^"]*)"'), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              lang = 'ja' if '/ja/' in path else 'en'
+              gallery_path = f'assets/data/nuremberg-christkindlesmarkt-2026-guide-venue-galleries-{lang}.json'
+              previous = json.loads(git('show', 'HEAD:' + gallery_path))
+              current = json.loads(Path(gallery_path).read_text())
+              assert len(current) == len(previous) + 1 and current[:len(previous)] == previous, (path, len(previous), len(current))
+              visible = page + '\n' + '\n'.join(current)
+              before_visible = old + '\n' + '\n'.join(previous)
+              def img_paths(s):
+                  return set(re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s))
+              new_paths = set(json.loads("[\"/assets/images/events/nuremberg-feuerzangenbowle-2023-34.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-29.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-26.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-7.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-35.webp\",\"/assets/images/events/nuremberg-feuerzangenbowle-2023-27.webp\"]"))
+              assert img_paths(visible) - img_paths(before_visible) == new_paths, (path, img_paths(visible) - img_paths(before_visible))
+              assert img_paths(before_visible) <= img_paths(visible), (path, img_paths(before_visible)-img_paths(visible))
+              gallery = current[-1]
+              section = page.split('5-フォイヤーツァンゲンボウレ-feuerzangenbowle-fleischbrücke',1)[1]
+              assert 'nuremberg-feuerzangenbowle-real-20261206.webp' in section
+              for u in json.loads("[\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2834%29.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2823%29.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2829%29.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2826%29.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%287%29.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2835%29.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2827%29.jpg\"]"):
+                  assert u in visible, (path,u)
+              for item in new_paths:
+                  assert item in section or item in gallery, (path,item)
+              assert len(new_paths) == 6 and 'Kristof Göttling' in visible
+              assert all(text in visible for text in json.loads("[\"2023年撮影。川面に灯りが映る⑤の会場と橋。\",\"2023年撮影。通り名の看板と大鍋が会場を見つける目印。\",\"2023年撮影。ツリーの向こうに大鍋と来場者が見える。\",\"2023年撮影。赤い照明とランタンが店先を彩る。\",\"2023年撮影。飲食を求める人が屋台の前に集まる。\",\"2023年撮影。照明の下に飲食屋台のカウンターが見える。\"]")) if lang == 'ja' else all(text in visible for text in json.loads("[\"The riverside venue ⑤ and bridge reflected in the water, photographed in 2023.\",\"The street sign and cauldron are landmarks for the venue (2023 photo).\",\"Visitors and the cauldron beyond a Christmas tree, photographed in 2023.\",\"Red lighting and a lantern decorate the stall, photographed in 2023.\",\"Visitors gathering in front of food and drink stalls, photographed in 2023.\",\"A food stall counter under the lights, photographed in 2023.\"]"))
+              print('E023_GALLERY_OK',lang,len(current),len(new_paths))
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, want['texts'])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = set(["assets/data/search-index-en.json","assets/data/search-index.json","germany/ja/events/index.html","germany/en/events/index.html","germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/index.html","germany/en/events/nuremberg-christkindlesmarkt-2026-guide/index.html","sitemap.xml","germany/ja/living/index.html","germany/en/living/index.html","assets/data/nuremberg-christkindlesmarkt-2026-guide-venue-galleries-ja.json","assets/data/nuremberg-christkindlesmarkt-2026-guide-venue-galleries-en.json","germany/ja/events/news/duesseldorf-secondary-residence-online-2026/index.html","germany/en/events/news/duesseldorf-secondary-residence-online-2026/index.html","germany/ja/events/news/index.html","germany/en/events/news/index.html","germany/ja/index.html","germany/en/index.html","germany/ja/events/tag-des-offenen-denkmals-2026-guide/index.html","germany/en/events/tag-des-offenen-denkmals-2026-guide/index.html","germany/ja/events/duesseldorf-oktoberfest-2026-guide/index.html","germany/en/events/duesseldorf-oktoberfest-2026-guide/index.html","germany/ja/living/electricity-internet-contracts-germany/index.html","germany/en/living/electricity-internet-contracts-germany/index.html"])
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert set(changed) <= allowed, changed
+          expected = json.loads("{\"germany/ja/events/news/duesseldorf-secondary-residence-online-2026/index.html\":{\"texts\":[\"すでに登録した2つの住居の位置づけが変わったら\",\"例えば、結婚していない人がドイツ国内の自宅とデュッセルドルフの仕事用の部屋をともに登録し、その後デュッセルドルフで過ごす時間が長くなったとします。新しい住居に入居する手続きではなく、主住居の変更（Statuswechsel）が必要かを確認しましょう。別居状態にない既婚者などは、家族が主に使用する住居を基準とする特則があるため、単純に本人の滞在日数だけでは判断できません。\",\"主住居が変わった場合は、新しい主住居を担当する登録当局へ2週間以内に届け出ます。デュッセルドルフ市は、すでに登録済みの住居の位置づけを変更するだけなら、入居証明書を取り直す必要はないと案内しています。\",\"一方、副住居だけを退去し、新たな住居へ入居しない場合は、連邦住民登録法第21条により、副住居または主住居（唯一の住居）の登録当局へ届け出ます。新規登録、位置づけ変更、退去の届出を区別して、該当する窓口を選んでください。\",\"オンラインが使えない場合の窓口\",\"デュッセルドルフで新しい部屋を登録する場合は、市のBürgerbüro（住民サービス窓口）の予約案内を確認してください。入居証明書と身分証明書を準備します。本人が来庁できない場合は、本人署名済みの登録用紙と委任状を持った代理人による提出も市の案内にあります。代理人の身分証明書など、持参書類は予約前に確認しましょう。\"],\"sources\":[\"https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/wohnsitz-digital-anmelden-ab-sofort-auch-zweitwohnungen-online-an-und-ummelden\",\"https://wohnsitzanmeldung.gov.de/\",\"https://www.gesetze-im-internet.de/bmg/__17.html\",\"https://www.gesetze-im-internet.de/bmg/__27.html\",\"https://www.gesetze-im-internet.de/bmg/__19.html\",\"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/204/show\",\"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show\",\"https://www.gesetze-im-internet.de/bmg/__21.html\",\"https://www.gesetze-im-internet.de/bmg/__22.html\"]},\"germany/en/events/news/duesseldorf-secondary-residence-online-2026/index.html\":{\"texts\":[\"What if the status of two already registered homes changes?\",\"For example, an unmarried person has registered both a home elsewhere in Germany and a room in Düsseldorf for work, and later starts spending more time in Düsseldorf. Instead of registering a new home, check whether you need to change your primary residence status (Statuswechsel). For married people who are not permanently separated, special rules generally use the family's predominantly used home, so an individual's number of nights alone does not determine the answer.\",\"If the primary residence changes, notify the registration authority responsible for the new primary residence within two weeks. Düsseldorf states that another housing-provider move-in confirmation is not required merely to change the status of homes already registered.\",\"If you leave only a secondary home and do not move into a new one, section 21 of the Federal Registration Act requires you to notify the authority responsible for either the secondary home or your primary (or sole remaining) residence. Distinguish a new registration, a status change and a notice of departure when choosing the relevant service.\",\"Where to go if the online service is unavailable\",\"To register a new room in Düsseldorf, consult the city's Bürgerbüro (citizens' service office) appointment information. Prepare your housing-provider confirmation and identification. If you cannot attend in person, the city also describes submission by an authorised representative with your signed registration form and written authorisation. Check the required documents, including the representative's identification, before booking.\"],\"sources\":[\"https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/wohnsitz-digital-anmelden-ab-sofort-auch-zweitwohnungen-online-an-und-ummelden\",\"https://wohnsitzanmeldung.gov.de/\",\"https://www.gesetze-im-internet.de/bmg/__17.html\",\"https://www.gesetze-im-internet.de/bmg/__27.html\",\"https://www.gesetze-im-internet.de/bmg/__19.html\",\"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/204/show\",\"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show\",\"https://www.gesetze-im-internet.de/bmg/__21.html\",\"https://www.gesetze-im-internet.de/bmg/__22.html\"]}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == field(old, r'<title>(.*?)</title>'), path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == field(old, r'<meta name="description" content="([^"]*)"'), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, want['texts'])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = set(["assets/data/search-index-en.json","assets/data/search-index.json","germany/ja/events/index.html","germany/en/events/index.html","germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/index.html","germany/en/events/nuremberg-christkindlesmarkt-2026-guide/index.html","sitemap.xml","germany/ja/living/index.html","germany/en/living/index.html","assets/data/nuremberg-christkindlesmarkt-2026-guide-venue-galleries-ja.json","assets/data/nuremberg-christkindlesmarkt-2026-guide-venue-galleries-en.json","germany/ja/events/news/duesseldorf-secondary-residence-online-2026/index.html","germany/en/events/news/duesseldorf-secondary-residence-online-2026/index.html","germany/ja/events/news/index.html","germany/en/events/news/index.html","germany/ja/index.html","germany/en/index.html","germany/ja/events/tag-des-offenen-denkmals-2026-guide/index.html","germany/en/events/tag-des-offenen-denkmals-2026-guide/index.html","germany/ja/events/duesseldorf-oktoberfest-2026-guide/index.html","germany/en/events/duesseldorf-oktoberfest-2026-guide/index.html","germany/ja/living/electricity-internet-contracts-germany/index.html","germany/en/living/electricity-internet-contracts-germany/index.html"])
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert set(changed) <= allowed, changed
+          expected = json.loads("{\"germany/ja/events/tag-des-offenen-denkmals-2026-guide/index.html\":{\"texts\":[\"2027年に初めて行くなら\",\"2027年の全国開催日は9月12日（日）です。ケルン市立博物館は9月11日（土）と12日（日）の2日間、アーヘン市は12日（日）に予定していると案内しています。2026年の地図やプログラムは過去の参加施設を調べる資料として使えますが、2027年の公開時間や入場資格が同じとは限りません。\",\"2027年のテーマは「Gemeinschaftsräume: Kirchen in Gefahr（集いの場：危機にある教会）」です。教会だけでなく、地域の会館や旧学校、食堂など、人が集まってきた場所の用途がどう変わるかも見る視点になります。信仰の有無を問わず、建物を使ってきた人と今後の維持を支える人に着目すると、建築の見学が地域社会の理解につながります。\",\"例えばケルンで土曜と日曜に分けるなら、まず短いガイドツアーを1件予約し、同じ地区の自由見学をもう1件候補にします。子ども連れや段差が気になる場合は、2027年の公開情報が出てから所要時間・トイレ・階段・予約条件を確認し、無理のない組合せにしましょう。\",\"ケルンの2027年案内\",\"アーヘンの2027年案内\",\"実例：エッセンのツォルフェアアインでは、かつて蒸気を生み出すために使われたボイラー棟に、現在はRed Dot Design Museumが入っています。巻上機などの設備が働いていた時代の用途と、新しい用途を比べると、産業遺産の保存が設備の展示だけではないことが分かります。これは建物の見方の例で、2027年の公開文化財の日への参加や特別見学を示すものではありません。\",\"2013年撮影の実写真。ツォルフェアアイン炭鉱の巻上機。2027年の公開イベントを示す写真ではありません。\"],\"sources\":[\"https://www.tag-des-offenen-denkmals.de/\",\"https://www.denkmalschutz.de/denkmale-erleben/tag-des-offenen-denkmals/tag-des-offenen-denkmals-2026.html\",\"https://www.tag-des-offenen-denkmals.de/motto\",\"https://www.koelnisches-stadtmuseum.de/entdecken/tag-des-offenen-denkmals/\",\"https://www.aachen.de/in-aachen-leben/planen-bauen/denkmalpflege-und-archaeologie/news/tag-des-offenen-denkmals/\",\"https://www.zollverein.de/erleben/faszination-unesco-welterbe-zollverein/stachelhaus-kesselhaus/\"],\"extraImage\":\"/assets/images/living/weekend-travel-01-03.webp\"},\"germany/en/events/tag-des-offenen-denkmals-2026-guide/index.html\":{\"texts\":[\"Planning a first visit in 2027\",\"The nationwide date in 2027 is Sunday, 12 September. Cologne City Museum announces a two-day event on Saturday 11 and Sunday 12 September, while Aachen announces Sunday 12 September. Maps and programmes from 2026 are useful for researching past participants, but do not assume the same opening hours or admission conditions in 2027.\",\"The 2027 theme is “Gemeinschaftsräume: Kirchen in Gefahr” (community spaces: churches at risk). It invites visitors to consider not just churches but also shared spaces such as community halls, former schools and dining halls, and how their uses have changed. Regardless of religious affiliation, considering past users and the people sustaining these buildings today helps connect architecture to local community life.\",\"For a two-day visit in Cologne, for example, book one short guided tour and choose another self-guided site in the same neighbourhood. If travelling with children or concerned about steps, wait for the 2027 listings before checking tour length, toilets, stairs and booking conditions, then choose a manageable combination.\",\"Cologne's 2027 announcement\",\"Aachen's 2027 announcement\",\"A real example is Zollverein in Essen: the former boiler house, once used to generate steam, now houses the Red Dot Design Museum. Comparing original functions, including machinery such as mine winders, with new uses shows how industrial heritage preservation goes beyond displaying old equipment. This illustrates how to look at a site; it does not confirm participation or a special tour on Open Monument Day 2027.\",\"Real photograph taken in 2013 of mine winding machinery at Zollverein. It is not a photograph of the 2027 open day.\"],\"sources\":[\"https://www.tag-des-offenen-denkmals.de/\",\"https://www.denkmalschutz.de/denkmale-erleben/tag-des-offenen-denkmals/tag-des-offenen-denkmals-2026.html\",\"https://www.tag-des-offenen-denkmals.de/motto\",\"https://www.koelnisches-stadtmuseum.de/entdecken/tag-des-offenen-denkmals/\",\"https://www.aachen.de/in-aachen-leben/planen-bauen/denkmalpflege-und-archaeologie/news/tag-des-offenen-denkmals/\",\"https://www.zollverein.de/erleben/faszination-unesco-welterbe-zollverein/stachelhaus-kesselhaus/\"],\"extraImage\":\"/assets/images/living/weekend-travel-01-03.webp\"},\"germany/ja/events/duesseldorf-oktoberfest-2026-guide/index.html\":{\"texts\":[\"2027年はいつ？チケットを買う前の確認\",\"主催者は2027年9月16日（木）・17日（金）・18日（土）・24日（金）・25日（土）の5日間を発表済みです。連続10日間の開催ではありません。会場はSchützenplatz Eller（Heidelberger Str. 4, 40229 Düsseldorf）。2026年の開催概要と区別して日程を選んでください。\",\"入場開始は木・金曜16:00、土曜14:00の予定です。公式チケット案内では、9月16日の立席券（Laufkarte）は5ユーロから、金・土曜の立席券は24.90ユーロ、指定席は29.90ユーロからで、予約手数料は別です。立席券には座席の確保が含まれないので、座って食事をすることを重視する場合は指定席の条件を確認しましょう。\",\"金・土曜に2人で参加する例では、立席券は合計49.80ユーロ、最も安い指定席なら59.80ユーロから（どちらも予約手数料・飲食代・交通費を除く）です。グループ席は人数分の券とテーブル条件を確認し、飲食代を含むかは選択した券種の明細で判断してください。\",\"公式券種案内では18歳以上でチケットと身分証明書が必要です。子ども同伴の秋祭りを探している場合は別の催しを選びましょう。予約済み席は原則19:00まで、土曜は17:30まで確保されると案内されているため、仕事や移動が長引きそうなら入場時刻を先に確認します。購入後の取消不可とも案内されています。出演者・料金・条件は購入直前に再確認してください。\",\"2027年の日別プログラム\",\"2027年の券種と条件\"],\"sources\":[\"https://www.oktoberfest.de/en/magazine/tradition/the-history-of-oktoberfest\",\"https://www.muenchen.de/en/events/oktoberfest/outfit-costumes-dresses-lederhosen\",\"https://www.visitduesseldorf.de/erleben/veranstaltungen\",\"https://www.das-duesseldorfer-oktoberfest.de/?lang=de\",\"https://tickets.das-duesseldorfer-oktoberfest.de/p/programm-2027\",\"https://www.das-duesseldorfer-oktoberfest.de/oktoberfest-tickets-duesseldorf/\"],\"extraImage\":null},\"germany/en/events/duesseldorf-oktoberfest-2026-guide/index.html\":{\"texts\":[\"When is the 2027 event? Checks before buying a ticket\",\"The organiser has announced five dates in 2027: Thursday 16, Friday 17, Saturday 18, Friday 24 and Saturday 25 September. The event is not held on ten consecutive days. The venue is Schützenplatz Eller (Heidelberger Str. 4, 40229 Düsseldorf). Keep these dates separate from the 2026 event overview.\",\"Admission is scheduled from 16:00 on Thursday and Fridays and 14:00 on Saturdays. The official ticket information lists standing tickets (Laufkarte) from €5 on 16 September and €24.90 on Fridays and Saturdays, with reserved seating from €29.90, excluding booking fees. Standing tickets do not guarantee a seat, so check the reserved-seat conditions if sitting down to eat matters to you.\",\"For two people attending on a Friday or Saturday, standing tickets would total €49.80, while the cheapest reserved seats would start at €59.80, both excluding booking fees, food, drinks and transport. For groups, verify the number of tickets and table arrangements, and check the chosen ticket's details to see whether food or drinks are included.\",\"The official ticket information states that admission is restricted to people aged 18 or over, with a ticket and ID required. Families looking for an autumn festival to attend with children should choose another event. Reserved seats are normally held until 19:00, with a guarantee until 17:30 on Saturdays, so check arrival times if work or travel could run late. The organiser also states that purchased tickets cannot be cancelled. Recheck performers, prices and conditions immediately before buying.\",\"2027 daily programme\",\"2027 ticket types and conditions\"],\"sources\":[\"https://www.oktoberfest.de/en/magazine/tradition/the-history-of-oktoberfest\",\"https://www.muenchen.de/en/events/oktoberfest/outfit-costumes-dresses-lederhosen\",\"https://www.visitduesseldorf.de/erleben/veranstaltungen\",\"https://www.das-duesseldorfer-oktoberfest.de/?lang=de\",\"https://tickets.das-duesseldorfer-oktoberfest.de/p/programm-2027\",\"https://www.das-duesseldorfer-oktoberfest.de/oktoberfest-tickets-duesseldorf/\"],\"extraImage\":null}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == field(old, r'<title>(.*?)</title>'), path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == field(old, r'<meta name="description" content="([^"]*)"'), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              prior_imgs, current_imgs = set(imgs(old)), set(imgs(page))
+              assert prior_imgs <= current_imgs, (path, prior_imgs - current_imgs)
+              if want['extraImage']:
+                  assert current_imgs - prior_imgs == {want['extraImage']}, (path, current_imgs - prior_imgs)
+                  assert 'Avda' in page and 'https://creativecommons.org/licenses/by-sa/3.0' in page, path
+              else:
+                  assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, want['texts'])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class PhotoCheck(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.images=[]
+                  self.hrefs=set()
+              def handle_starttag(self,tag,attrs):
+                  kv=dict(attrs)
+                  if tag=='img': self.images.append(kv)
+                  if tag=='a' and kv.get('href'): self.hrefs.add(kv['href'])
+          
+          utility='electricity-internet-contracts-germany'
+          source="https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Internetgeschwindigkeit/start.html"
+          expected={
+              'ja':['MaLo-ID','Zählernummer','Zählerstand','2,500 kWh','895ユーロ','905ユーロ','805ユーロ','Breitbandmessung','架空の料金例'],
+              'en':['MaLo-ID','Zählernummer','Zählerstand','2,500 kWh','€895','€905','€805','Breitbandmessung','hypothetical prices'],
+          }
+          reg=json.loads(Path('content/registry/living.json').read_text())
+          utility_reg=[entry for entry in reg if entry['id']=='L036']
+          assert len(utility_reg)==1 and utility_reg[0]['updated_at']=='2026-12-28'
+          assert utility_reg[0]['last_verified']=='2026-12-26' and utility_reg[0]['review']['next_review_due']=='2027-01-26'
+          assert len(utility_reg[0]['official_sources'])==6 and utility_reg[0]['official_sources'][-1]['url']==source
+          class ContentCheck(PhotoCheck):
+              def __init__(self):
+                  super().__init__()
+                  self.text=[]
+              def handle_data(self,data):
+                  self.text.append(data)
+          for lang in ['ja','en']:
+              path='germany/'+lang+'/living/'+utility+'/index.html'
+              assert path in changed, path
+              old=git('show','HEAD:'+path).decode()
+              page=Path(path).read_text()
+              for pattern in [r'<title>(.*?)</title>',r'<meta name="description" content="([^"]*)"',r'<h1[^>]*>(.*?)</h1>']:
+                  assert field(page,pattern)==field(old,pattern), (path,pattern)
+              oldparser=ContentCheck(); oldparser.feed(old)
+              parser=ContentCheck(); parser.feed(page)
+              body=' '.join(parser.text)
+              assert all(term in body for term in expected[lang]), (path,[term for term in expected[lang] if term not in body])
+              assert oldparser.hrefs <= parser.hrefs and source in parser.hrefs, (path,'source links')
+              assert all(img in parser.images for img in oldparser.images), (path,'lost existing photo')
+              assert all(img.get('alt','').strip() for img in parser.images if img not in oldparser.images), (path,'missing image alt')
+              print('UTILITY_TARGET_OK', path, git('hash-object',path).decode().strip(), len(utility_reg[0]['official_sources']),len(expected[lang]))
+
+
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY

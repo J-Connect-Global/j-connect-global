@@ -36,7 +36,7 @@ function edit(c){
   for(const lang of ['ja','en']){el(lang).checked=!!campaign?.languages.includes(lang);for(const field of ['Desktop','Mobile','Alt','Url'])el(lang+field).value=campaign?.creatives[lang]?.[field.toLowerCase()]||'';}
   editor.hidden=false;editor.scrollIntoView({block:'start'});
 }
-async function persist(next){const response=await api('/api/save',{method:'POST',body:JSON.stringify(next)});store=next;totals=response.totals;render();message('非公開台帳を保存しました。');}
+async function persist(next){const response=await api('/api/save',{method:'POST',body:JSON.stringify(next)});store=next;totals=response.totals;render();message(response.metricsError||'非公開台帳を保存しました。',!!response.metricsError);}
 form.addEventListener('submit',async e=>{
   e.preventDefault();try{
     const c={};for(const name of ['id','advertiser','contact','kind','status','start','end','renewal','invoiceNumber','invoiceStatus','note'])c[name]=el(name).value.trim();
@@ -57,12 +57,10 @@ byId('public-export').onclick=async()=>{try{download('campaigns.json',await api(
 byId('metrics').onchange=async e=>{
   try{
     const file=e.target.files[0];if(!file)return;
-    const lines=(await file.text()).replace(/^\uFEFF/,'').trim().split(/\r?\n/);const fields='campaign,placement,language,start,end,impressions,clicks';
-    if(lines.shift()!==fields)throw Error('CSVの列が仕様と一致しません。');
-    const rows=lines.filter(Boolean).map(line=>{const a=line.split(',');if(a.length!==7)throw Error('CSV列数エラー');return{campaign:a[0],placement:a[1],language:a[2],start:a[3],end:a[4],impressions:Number(a[5]),clicks:Number(a[6])};});
-    const next=[...store.reports];
-    for(const row of rows){const conflict=next.findIndex(v=>v.campaign===row.campaign&&v.placement===row.placement&&v.language===row.language&&v.start<=row.end&&row.start<=v.end);if(conflict>=0){const prev=next[conflict];if(prev.start!==row.start||prev.end!==row.end)throw Error('重複する集計期間があります。');next[conflict]=row;}else next.push(row);}
+    const {mergeReports}=await import('./metrics.mjs');
+    const csv=await file.text();
+    const next=mergeReports(store.reports,csv);
     await persist({...store,reports:next});
   }catch(e){message(e.message,true);}finally{byId('metrics').value='';}
 };
-(async()=>{try{const data=await api('/api/data');({store,slugs,house,totals}=data);for(const slug of slugs){const option=document.createElement('option');option.value=option.textContent=slug;el('articleSlugs').append(option);}render();message('ローカル台帳を読み込みました。');}catch(e){message(e.message,true);}})();
+(async()=>{try{const data=await api('/api/data');({store,slugs,house,totals}=data);for(const slug of slugs){const option=document.createElement('option');option.value=option.textContent=slug;el('articleSlugs').append(option);}render();message(data.metricsError||'ローカル台帳を読み込みました。',!!data.metricsError);}catch(e){message(e.message,true);}})();

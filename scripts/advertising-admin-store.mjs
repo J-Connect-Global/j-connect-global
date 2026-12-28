@@ -1,6 +1,7 @@
 import {mkdir,readFile,rename,writeFile,stat} from 'node:fs/promises';
 import {randomUUID} from 'node:crypto';
 import path from 'node:path';
+import {checkPeriods} from '../tools/advertising/metrics.mjs';
 import {validateConfig} from '../assets/js/advertising-policy.mjs';
 export const emptyStore=()=>({version:1,contracts:[],reports:[]});
 const isoDate=/^\d{4}-\d{2}-\d{2}$/;
@@ -44,6 +45,9 @@ export function validateStore(store,slugs,house,previous=null) {
        !day(row.start)||!day(row.end)||row.end<row.start||!Number.isSafeInteger(row.impressions)||row.impressions<0||
        !Number.isSafeInteger(row.clicks)||row.clicks<0)throw Error('Invalid aggregate metrics');
   }
+  // Permit unchanged historical reports for unrelated edits only. Totals
+  // are always checked independently, including on the read path.
+  if(!previous || JSON.stringify(previous.reports)!==JSON.stringify(store.reports))checkPeriods(store.reports);
   return store;
 }
 export function publicExport(store,slugs,house) {
@@ -56,11 +60,14 @@ export function publicExport(store,slugs,house) {
   return validateConfig({schemaVersion:1,house,campaigns,approval:null},slugs);
 }
 export function reportTotals(rows) {
+  checkPeriods(rows);
   const sums=new Map();
   for(const row of rows) {
     const key=[row.campaign,row.placement,row.language].join('|');
     const data=sums.get(key)||{campaign:row.campaign,placement:row.placement,language:row.language,impressions:0,clicks:0};
-    data.impressions+=row.impressions;data.clicks+=row.clicks;sums.set(key,data);
+    data.impressions+=row.impressions;data.clicks+=row.clicks;
+    if(!Number.isSafeInteger(data.impressions)||!Number.isSafeInteger(data.clicks))throw Error('合計が安全に集計できる整数の範囲を超えています。');
+    sums.set(key,data);
   }
   return [...sums.values()].map(v=>({...v,ctr:v.impressions?100*v.clicks/v.impressions:null}));
 }

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>ジョージア · J-Connect destination overview</name>
+    <description><![CDATA[<p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p>Coordinates: existing <code>scripts/generate-country-overview-maps.py</code> (main 10d348bb8ea4b0be57c9caf767245fd7095c235c), representative places, not surveyed entrances. Numbering and labels match the existing Japanese and English SVG map legends. No coordinate re-survey.</p>]]></description>
+    <Placemark>
+      <name>1 トビリシ / Tbilisi</name>
+      <description><![CDATA[<p>1 トビリシ / Tbilisi</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/georgia-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/georgia-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Tbilisi+Georgia">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>44.793,41.716,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>2 ムツヘタ / Mtskheta</name>
+      <description><![CDATA[<p>2 ムツヘタ / Mtskheta</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/georgia-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/georgia-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Historical+Monuments+of+Mtskheta">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>44.72,41.846,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>3 クタイシ / Kutaisi</name>
+      <description><![CDATA[<p>3 クタイシ / Kutaisi</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/georgia-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/georgia-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Kutaisi+Georgia">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>42.697,42.267,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>4 ズグディディ / Zugdidi</name>
+      <description><![CDATA[<p>4 ズグディディ / Zugdidi</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/georgia-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/georgia-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Zugdidi+Georgia">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>41.87,42.508,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>5 メスティア / Mestia</name>
+      <description><![CDATA[<p>5 メスティア / Mestia</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/georgia-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/georgia-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Mestia+Georgia">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>42.729,43.044,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>6 バトゥミ / Batumi</name>
+      <description><![CDATA[<p>6 バトゥミ / Batumi</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/georgia-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/georgia-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Batumi+Georgia">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>41.636,41.651,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

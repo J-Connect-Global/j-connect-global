@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>トルコ · J-Connect destination overview</name>
+    <description><![CDATA[<p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p>Coordinates: existing <code>scripts/generate-country-overview-maps.py</code> (main 10d348bb8ea4b0be57c9caf767245fd7095c235c), representative places, not surveyed entrances. Numbering and labels match the existing Japanese and English SVG map legends. No coordinate re-survey.</p>]]></description>
+    <Placemark>
+      <name>1 イスタンブール / Istanbul</name>
+      <description><![CDATA[<p>1 イスタンブール / Istanbul</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/turkey-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/turkey-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p>]]></description>
+      <Point><coordinates>28.978,41.009,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>2 カッパドキア / Cappadocia</name>
+      <description><![CDATA[<p>2 カッパドキア / Cappadocia</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/turkey-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/turkey-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p>]]></description>
+      <Point><coordinates>34.829,38.644,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>3 エフェソス / Ephesus</name>
+      <description><![CDATA[<p>3 エフェソス / Ephesus</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/turkey-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/turkey-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p>]]></description>
+      <Point><coordinates>27.342,37.939,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>4 パムッカレ / Pamukkale</name>
+      <description><![CDATA[<p>4 パムッカレ / Pamukkale</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/turkey-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/turkey-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p>]]></description>
+      <Point><coordinates>29.12,37.92,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

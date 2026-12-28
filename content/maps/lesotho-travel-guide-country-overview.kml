@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>レソト · J-Connect destination overview</name>
+    <description><![CDATA[<p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p>Coordinates: existing <code>scripts/generate-country-overview-maps.py</code> (main 10d348bb8ea4b0be57c9caf767245fd7095c235c), representative places, not surveyed entrances. Numbering and labels match the existing Japanese and English SVG map legends. No coordinate re-survey.</p>]]></description>
+    <Placemark>
+      <name>1 マセル / Maseru</name>
+      <description><![CDATA[<p>1 マセル / Maseru</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/lesotho-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/lesotho-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p>]]></description>
+      <Point><coordinates>27.483,-29.316,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>2 タバ・ボシウ / Thaba Bosiu</name>
+      <description><![CDATA[<p>2 タバ・ボシウ / Thaba Bosiu</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/lesotho-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/lesotho-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p>]]></description>
+      <Point><coordinates>27.669,-29.366,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>3 カッツェ・ダム / Katse Dam</name>
+      <description><![CDATA[<p>3 カッツェ・ダム / Katse Dam</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/lesotho-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/lesotho-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p>]]></description>
+      <Point><coordinates>28.505,-29.339,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>4 セモンコン / Semonkong</name>
+      <description><![CDATA[<p>4 セモンコン / Semonkong</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/lesotho-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/lesotho-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p>]]></description>
+      <Point><coordinates>28.05,-29.833,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>5 セアラバセベ / Sehlabathebe</name>
+      <description><![CDATA[<p>5 セアラバセベ / Sehlabathebe</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/lesotho-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/lesotho-travel-guide/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English map section</a></p>]]></description>
+      <Point><coordinates>29.12,-29.88,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

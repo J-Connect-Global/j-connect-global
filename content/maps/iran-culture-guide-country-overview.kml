@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>イラン · J-Connect cultural reference locations</name>
+    <description><![CDATA[<p>都市・遺跡の位置関係を示す文化資料です。渡航や現地移動を勧めません。 / Cultural reference for the relative locations of cities and sites; not a recommendation to travel or move locally.</p><p>Coordinates: existing <code>scripts/generate-country-overview-maps.py</code> (main 10d348bb8ea4b0be57c9caf767245fd7095c235c), representative places, not surveyed entrances. Numbering and labels match the existing Japanese and English SVG map legends. No coordinate re-survey.</p>]]></description>
+    <Placemark>
+      <name>1 イスファハン / Isfahan</name>
+      <description><![CDATA[<p>1 イスファハン / Isfahan</p><p>都市・遺跡の位置関係を示す文化資料です。渡航や現地移動を勧めません。 / Cultural reference for the relative locations of cities and sites; not a recommendation to travel or move locally.</p><p><a href="https://j-connect-global.com/germany/ja/living/iran-culture-guide/#%E5%9C%B0%E5%9B%B3%E3%81%A7%E9%83%BD%E5%B8%82-%E9%81%BA%E8%B7%A1%E3%81%AE%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%82%92%E7%9F%A5%E3%82%8B">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/iran-culture-guide/#%E5%9C%B0%E5%9B%B3%E3%81%A7%E9%83%BD%E5%B8%82-%E9%81%BA%E8%B7%A1%E3%81%AE%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%82%92%E7%9F%A5%E3%82%8B">English map section</a></p>]]></description>
+      <Point><coordinates>51.667,32.655,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>2 ヤズド / Yazd</name>
+      <description><![CDATA[<p>2 ヤズド / Yazd</p><p>都市・遺跡の位置関係を示す文化資料です。渡航や現地移動を勧めません。 / Cultural reference for the relative locations of cities and sites; not a recommendation to travel or move locally.</p><p><a href="https://j-connect-global.com/germany/ja/living/iran-culture-guide/#%E5%9C%B0%E5%9B%B3%E3%81%A7%E9%83%BD%E5%B8%82-%E9%81%BA%E8%B7%A1%E3%81%AE%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%82%92%E7%9F%A5%E3%82%8B">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/iran-culture-guide/#%E5%9C%B0%E5%9B%B3%E3%81%A7%E9%83%BD%E5%B8%82-%E9%81%BA%E8%B7%A1%E3%81%AE%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%82%92%E7%9F%A5%E3%82%8B">English map section</a></p>]]></description>
+      <Point><coordinates>54.367,31.897,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>3 ペルセポリス / Persepolis</name>
+      <description><![CDATA[<p>3 ペルセポリス / Persepolis</p><p>都市・遺跡の位置関係を示す文化資料です。渡航や現地移動を勧めません。 / Cultural reference for the relative locations of cities and sites; not a recommendation to travel or move locally.</p><p><a href="https://j-connect-global.com/germany/ja/living/iran-culture-guide/#%E5%9C%B0%E5%9B%B3%E3%81%A7%E9%83%BD%E5%B8%82-%E9%81%BA%E8%B7%A1%E3%81%AE%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%82%92%E7%9F%A5%E3%82%8B">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/iran-culture-guide/#%E5%9C%B0%E5%9B%B3%E3%81%A7%E9%83%BD%E5%B8%82-%E9%81%BA%E8%B7%A1%E3%81%AE%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%82%92%E7%9F%A5%E3%82%8B">English map section</a></p>]]></description>
+      <Point><coordinates>52.891,29.935,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>4 シーラーズ / Shiraz</name>
+      <description><![CDATA[<p>4 シーラーズ / Shiraz</p><p>都市・遺跡の位置関係を示す文化資料です。渡航や現地移動を勧めません。 / Cultural reference for the relative locations of cities and sites; not a recommendation to travel or move locally.</p><p><a href="https://j-connect-global.com/germany/ja/living/iran-culture-guide/#%E5%9C%B0%E5%9B%B3%E3%81%A7%E9%83%BD%E5%B8%82-%E9%81%BA%E8%B7%A1%E3%81%AE%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%82%92%E7%9F%A5%E3%82%8B">日本語の地図説明</a> · <a href="https://j-connect-global.com/germany/en/living/iran-culture-guide/#%E5%9C%B0%E5%9B%B3%E3%81%A7%E9%83%BD%E5%B8%82-%E9%81%BA%E8%B7%A1%E3%81%AE%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%82%92%E7%9F%A5%E3%82%8B">English map section</a></p>]]></description>
+      <Point><coordinates>52.583,29.591,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

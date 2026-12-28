@@ -24,15 +24,7 @@ for (const language of ['ja', 'en']) {
       link.click(),
     ]);
     expect(response?.ok(), `Opening ${route} from the news list failed`).toBe(true);
-    await expect(page).toHaveURL(new RegExp(`${route}import { expect, test } from '@playwright/test';
-import { assertNoHorizontalOverflow, openRoute } from './support.mjs';
-
-for (const language of ['ja', 'en']) {
-  test(`Christmas Eve explainer is listed with two venues and credited archive photos (${language})`, async ({ page }) => {
-    const hub = `/germany/${language}/events/`;
-    const route = `${hub}news/nrw-christmas-together-2026/`;
-    await openRoute(page, hub);
-));
+    await expect(page).toHaveURL(new URL(route, page.url()).href);
     const body = page.locator('.article-body');
     await expect(body).toBeVisible();
     const venues = body.locator('table').first();

@@ -1484,7 +1484,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-05",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "tags": ["クリスマス", "年末年始", "あいさつ", "カード", "メール", "A1", "A2"],
     "home_visible": true,
@@ -1518,6 +1518,14 @@
       {
         "title": "Goethe-Institut：人称代名詞の与格（A1、2026年12月27日確認）",
         "url": "https://lernen.goethe.de/deutschonline/A1/PDF/DE/deutschonline_Redemittel_und_Grammatik_11.pdf#page=4"
+      },
+      {
+        "title": "Goethe-Institut：仕事のメールの呼びかけと結び（2026年12月28日確認）",
+        "url": "https://www.goethe.de/prj/mwd/bs/deu/tzs/email/ber.html"
+      },
+      {
+        "title": "Duden：手紙の呼びかけと結びの句読点（2026年12月28日確認）",
+        "url": "https://www.duden.de/sprachwissen/rechtschreibregeln/komma"
       }
     ],
     "disclaimer_type": "language_learning",

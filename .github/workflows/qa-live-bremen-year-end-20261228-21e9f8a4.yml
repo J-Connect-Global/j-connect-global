@@ -1,0 +1,96 @@
+name: Verify Bremen year-end visitor information in production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-bremen-year-end-20261228-21e9f8a4.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-bremen-year-end-20261228-21e9f8a4'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts && npx playwright install --with-deps chromium
+      - name: Check both articles at 390, 768 and 1440 pixels
+        run: |
+          set -euo pipefail
+          expected='21e9f8a4d9a669ef690a5a061dc88e0393c7f6c6'
+          for attempt in $(seq 1 95); do
+            current=$(curl -fsS --max-time 8 https://j-connect-global.com/deployment-manifest.json | jq -r .commit_sha) || true
+            if [ "$current" = "$expected" ]; then break; fi
+            sleep 5
+          done
+          test "$current" = "$expected"
+          echo "Start production manifest $current"
+          node <<'JS'
+          const { chromium } = require('@playwright/test');
+          const assert = require('node:assert/strict');
+
+          (async () => {
+            const browser = await chromium.launch();
+            try {
+              for (const lang of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({ viewport: { width, height: 900 } });
+                const errors = [], mapRequests = [];
+                page.on('pageerror', error => errors.push(error.message));
+                page.on('request', request => {
+                  if (/maps\.google|maps\.googleapis|www\.google\.com\/maps/.test(request.url())) mapRequests.push(request.url());
+                });
+                try {
+                  const path = `/germany/${lang}/living/bremen-weekend-trip/`;
+                  const response = await page.goto(`https://j-connect-global.com${path}`, { waitUntil: 'domcontentloaded' });
+                  assert.equal(response.status(), 200);
+                  assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                  assert.equal(new URL(await page.locator('link[rel=canonical]').getAttribute('href')).pathname, path);
+                  const article = page.locator('.article-body');
+                  const plain = await article.innerText();
+                  const expected = lang === 'ja'
+                    ? ['2027年1月1日', '2026年12月31日', '14時ごろから特別ダイヤ', '1.90ユーロ', '日曜ダイヤ']
+                    : ['1 January 2027', '31 December 2026', 'special timetable at around 14:00', '€1.90', 'Sunday timetable'];
+                  for (const text of expected) assert(plain.includes(text), text);
+                  for (const href of ['https://www.bsag.de/unternehmen/aktuelles/meldung/sonderfahrplaene-zum-jahreswechsel-2', 'https://www.bsag.de/tickets/details/einzel-kurzstrecke']) {
+                    assert.equal(await article.locator(`a[href="${href}"]`).count(), 1, href);
+                  }
+                  const mobileToc = page.locator('.article-mobile-toc summary');
+                  if (await mobileToc.isVisible()) await mobileToc.click();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({ visible: true }).first();
+                  const anchor = await toc.getAttribute('href');
+                  await toc.click();
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash), decodeURIComponent(anchor));
+                  const picture = article.locator('a.article-inline-image-zoom[href*="bremen-station-front-2026"]');
+                  await picture.scrollIntoViewIfNeeded({ timeout: 12000 });
+                  await article.locator('[data-article-gallery].is-gallery-ready').filter({ has: page.locator('a.article-inline-image-zoom[href*="bremen-station-front-2026"]') }).waitFor({ state: 'visible', timeout: 15000 });
+                  assert(await picture.locator('img').evaluate(async img => { await img.decode(); return img.naturalWidth > 0 && img.alt.length > 0; }));
+                  await picture.click();
+                  const dialog = page.locator('#jc-article-image-dialog[open]');
+                  await dialog.waitFor();
+                  assert(await dialog.locator('img').evaluate(async img => { await img.decode(); return img.naturalWidth > 0; }));
+                  const image = dialog.locator('img');
+                  const original = await image.getAttribute('src');
+                  await dialog.getByRole('button', { name: lang === 'ja' ? '次の写真' : 'Next photo', exact: true }).click();
+                  assert.notEqual(await image.getAttribute('src'), original);
+                  await page.keyboard.press('ArrowLeft');
+                  assert.equal(await image.getAttribute('src'), original);
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({ state: 'hidden' });
+                  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+                  assert.deepEqual(errors, []);
+                  assert.deepEqual(mapRequests, []);
+                  console.log(JSON.stringify({ lang, width, canonical: true, toc: true, photoZoom: true, nextAndBack: true, officialLinks: 2, overflow: 0, earlyMapRequests: 0 }));
+                } finally { await page.close(); }
+              }
+            } finally { await browser.close(); }
+          })().catch(error => { console.error(error); process.exitCode = 1; });
+          JS
+          current=$(curl -fsS --max-time 10 https://j-connect-global.com/deployment-manifest.json | jq -r .commit_sha)
+          test "$current" = "$expected"
+          echo "End production manifest $current"

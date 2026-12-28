@@ -7,7 +7,7 @@ city: "Bonn"
 location: "Beethovenhalleほかボン市内各会場"
 event_date: "2026-09-03〜2026-10-03"
 published_at: "2026-08-01"
-updated_at: "2026-12-27"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 next_review: "2027-01-07"
 summary: "2026年9月3日〜10月3日のベートーヴェン音楽祭を、生誕地ボンと作曲家の遺産、現代音楽・屋外公演・家族企画との対話から紹介。クラシック初心者の入口も案内します。"
@@ -31,6 +31,12 @@ official_sources:
     url: "https://www.beethovenfest.de/en/barrierefreiheit"
   - title: "Beethoven Frühling 2027 公式プログラム"
     url: "https://www.beethovenfest.de/de/beethoven-fruehling"
+  - title: "Beethovenfest Bonn｜秋の先行販売（2026年12月28日確認）"
+    url: "https://www.beethovenfest.de/de/weihnachtsabo"
+  - title: "主催者共同発表｜2027年春の主な公演と会場（2026年12月28日確認）"
+    url: "https://www.beethovenfest.de/media/filer_public/61/bd/61bd4d73-0c77-4c8c-ac41-46f7ac7c6961/20261029_medieninfo_beethoven-fruhling.pdf"
+  - title: "Beethoven-Haus｜特別展と入館案内（2026年12月28日確認）"
+    url: "https://internet.beethoven.de/beethoven-by-warhol/"
 ---
 
 # ベートーヴェン音楽祭ボン2026｜生誕の街で音楽を聴き直す1か月
@@ -39,9 +45,25 @@ official_sources:
 
 [主催者の会期と前売り案内](https://www.beethovenfest.de/de/ticketinfos)
 
-2027年春の公演は前売り中です。3月18日〜4月4日にボンで聴くなら、春企画の公式プログラムで会場と公演時間を確認できます。年末年始は2026年12月23日から2027年1月6日まで電話窓口が休みです。
+## 2027年に行くなら、春・秋のどの券を買う？
 
-[Beethoven Frühling 2027 公式プログラム](https://www.beethovenfest.de/de/beethoven-fruehling)
+電話窓口は2027年1月6日まで休みです。年末年始に購入する場合は、主催者の販売ページで公演名と空席を確認してください。
+
+| 希望 | 日程・会場の選び方 | 購入の目安 |
+| --- | --- | --- |
+| 春にまず1公演 | 3月18日〜4月4日のBeethoven Frühling。たとえば3月25日の《ミサ・ソレムニス》はベートーヴェンホール、3月25日・27日の舞踊《Beethoven 7》はオペラ・ボン。 | 公演別に販売中。日付・会場・空席を公式プログラムで確認。 |
+| 秋に公演を選んでから買いたい | 9月2日〜10月2日のBeethovenfest Bonn。 | 一般前売りは4月29日から。 |
+| 秋の先行公演をまとめて予約したい | 先行販売の対象は7公演。 | 対象のうち5〜7公演を一緒に予約すると各券が20%割引。対象外の公演や春公演には適用されません。 |
+
+[春の公演一覧](https://www.beethovenfest.de/de/beethoven-fruehling) ／ [秋の一般前売り](https://www.beethovenfest.de/de/ticketinfos) ／ [秋の先行販売と割引条件](https://www.beethovenfest.de/de/weihnachtsabo)
+
+### 開演前に生家へ寄る
+
+ベートーヴェンの生家は旧市街のボンガッセ20番地にあります。博物館と演奏会は入場が別なので、両方を回る日は来館枠と開演時刻を別々に確認してください。特別展《Beethoven by Warhol》は2027年4月5日まで。主催者は常設展と特別展を合わせて少なくとも45分を見込むよう案内しています。
+
+[ベートーヴェン・ハウスの開館・予約案内](https://internet.beethoven.de/beethoven-by-warhol/)
+
+![ボンガッセに面したベートーヴェンの生家。淡いピンク色の外壁と緑の鎧戸](/assets/images/events/beethoven-house-bonn-2025.webp "ボンのベートーヴェン・ハウス（2025年11月撮影）。コンサート会場を特定するときは公演券の会場欄も確認してください。")
 
 この記事は、2026年9月3日〜10月3日のベートーヴェン音楽祭を、有名な作曲家の名曲を並べる催しではなく、生誕地ボンがその遺産を現代へ問い直す一か月として紹介します。クラシック初心者、家族、普段コンサートへ行かない人にも向く企画の選び方を説明します。会場、演奏形式、他ジャンルとの組合せから、何を聴くと面白いかが分かります。
 

@@ -85,9 +85,17 @@ jobs:
                   }
                   return {expected:data(expected),actual:data(document)};
                 },local);
-                assert.deepEqual(comparison.actual,comparison.expected,article.id+' live canonical/body/SEO/image attributes');
-                assert.equal(comparison.actual.canonical,origin+url);
-                assert.equal(comparison.actual.languages.length,2);
+                // The Pages builder deliberately adds the reciprocal language link:
+                // scripts/english-edition-release.mjs, setAlternates.
+                const {languages:localLanguages,...expectedContent}=comparison.expected;
+                const {languages:publicLanguages,...actualContent}=comparison.actual;
+                assert.deepEqual(actualContent,expectedContent,article.id+' live canonical/body/SEO/image attributes');
+                assert.equal(actualContent.canonical,origin+url);
+                const ja=origin+'/germany/ja/'+article.slug+'/';
+                const en=origin+'/germany/en/'+article.slug+'/';
+                const required=[['ja',ja],['en',en],['x-default',ja]];
+                assert.deepEqual(publicLanguages,required,'Deployed reciprocal hreflang targets');
+                for(const alternate of localLanguages)assert(required.some(pair=>pair[0]===alternate[0]&&pair[1]===alternate[1]),'Unexpected generated hreflang');
                 const tocSummary=page.locator('.article-mobile-toc summary');
                 if(await tocSummary.isVisible())await tocSummary.click();
                 const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();

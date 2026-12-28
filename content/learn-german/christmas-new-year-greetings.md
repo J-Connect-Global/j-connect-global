@@ -7,7 +7,7 @@ summary: "Frohe Weihnachten、Guten Rutsch、Frohes neues Jahrをいつまで使
 status: "published"
 published: true
 published_at: "2026-11-05"
-updated_at: "2026-12-24"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 tags: ["クリスマス", "年末年始", "あいさつ", "カード", "メール", "A1", "A2"]
 canonical_url: "/germany/ja/learn-german/christmas-new-year-greetings/"
@@ -25,6 +25,10 @@ official_sources:
     url: "https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-veroeffentlicht-weihnachtsfristen.html"
   - title: "Goethe-Institut：人称代名詞の与格（A1、2026年12月27日確認）"
     url: "https://lernen.goethe.de/deutschonline/A1/PDF/DE/deutschonline_Redemittel_und_Grammatik_11.pdf#page=4"
+  - title: "Goethe-Institut：仕事のメールの呼びかけと結び（2026年12月28日確認）"
+    url: "https://www.goethe.de/prj/mwd/bs/deu/tzs/email/ber.html"
+  - title: "Duden：手紙の呼びかけと結びの句読点（2026年12月28日確認）"
+    url: "https://www.duden.de/sprachwissen/rechtschreibregeln/komma"
 related_articles: ["work-email-phrases", "workplace-conversation-phrases", "kita-school-inquiry-phrases", "landlord-housing-email-phrases"]
 image: "/assets/img/learn-german/christmas-new-year-greetings.webp"
 ---
@@ -115,6 +119,8 @@ image: "/assets/img/learn-german/christmas-new-year-greetings.webp"
 
 `Liebe`は女性、`lieber`は男性に使います。家族全体には「Liebe Familie Schmidt,」と書きます。
 
+上のカードは親しい2人に宛てているので euch を使います。友人1人なら Wir wünschen dir frohe Weihnachten!、2人以上の親しい相手なら Wir wünschen euch frohe Weihnachten! です。書き手が1人の場合は Wir wünschen を Ich wünsche に替えます。
+
 ### 先生・大家さん・お世話になった人（Sie）
 
 > Liebe Frau Becker,
@@ -129,6 +135,10 @@ image: "/assets/img/learn-german/christmas-new-year-greetings.webp"
 > 佐藤家より
 
 Kitaや学校の先生へは、子どもの名前を入れて「Danke, dass Mia sich bei Ihnen so wohlfühlt.（ミアがここで楽しく過ごせていることに感謝します）」と一文添えると、気持ちが伝わります。
+
+Liebe Frau Becker, は以前から付き合いのある相手に向く呼びかけです。初めて連絡する先生や大家さん、形式的な相手には Sehr geehrte Frau Becker,（男性なら Sehr geehrter Herr Becker,）を選ぶと丁寧です。いずれも本文では Sie・Ihnen・Ihre を使います。
+
+ドイツでは呼びかけの末尾にコンマを置き、次の行は通常小文字で始めます。ただし Sie など、もともと大文字で書く語はそのままです。結びの Herzliche Grüße や Mit freundlichen Grüßen の後には通常コンマを付けず、その下に自分の名前を書きます。
 
 ### 日本の家族・友人へドイツ語で送るなら
 

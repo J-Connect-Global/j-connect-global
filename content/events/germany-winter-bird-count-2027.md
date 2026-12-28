@@ -12,7 +12,7 @@ tags: ["野鳥","冬","自然観察","市民科学","NABU","子連れ","2027年"
 status: "published"
 published: true
 published_at: "2026-12-20"
-updated_at: "2026-12-27"
+updated_at: "2026-12-28"
 last_verified: "2026-12-20"
 next_review: "2027-01-05"
 canonical_url: "/germany/ja/events/germany-winter-bird-count-2027/"
@@ -23,7 +23,7 @@ official_sources:
     url: "https://aktionen.nabu.de/"
   - title: "NABU NRW：2027年の冬の野鳥調査・報告期限（2026年12月20日確認）"
     url: "https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027"
-  - title: "LBV：2027年の調査方法・報告（2026年12月20日確認）"
+  - title: "LBV：2027年バイエルン州のオンライン・郵送・ファクス報告（2026年12月28日確認）"
     url: "https://www.lbv.de/mitmachen/stunde-der-wintervoegel/"
   - title: "NAJU：子ども・学校向け観察資料（2026年12月20日確認）"
     url: "https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/"
@@ -57,10 +57,10 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 | 観察場所 | 住宅地の庭、ベランダから見える範囲、近所の公園など |
 | 持ち物 | 紙とペン、時計。双眼鏡はあれば便利 |
 | 費用 | 参加無料。道具の購入は必須ではない |
-| 報告 | NRWなどバイエルン州外はNABU、バイエルン州はLBVへ。NABUの報告期限は1月18日 |
+| 報告 | バイエルン州外はNABU（1月18日締切）。バイエルン州はLBV（オンラインは1月8日から、郵送は1月18日まで） |
 :::
 
-集計するのは1時間に現れた鳥の延べ羽数ではなく、種類ごとに同時に見えた最大羽数です。参加するために野鳥の専門知識は必要ありません。NABUは2027年版の公式ページでオンライン報告を案内しており、NABU NRWは報告期限を1月18日と案内しています。バイエルン州では1月8日からLBVのオンライン報告が始まり、郵送報告の期限は1月18日です。オンライン以外の詳しい方法は地域の公式案内で確認してください。
+1時間に現れた鳥を足し上げず、種類ごとに同時に見えた最大羽数を記録します。報告先は観察地点の州で選びます。たとえばNRWからバイエルン州へ旅行して現地で数えた場合は、バイエルン州のLBVへ送ります。
 
 ## あなたはどのケース？
 
@@ -78,7 +78,9 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 1. **観察地点を決める。** 住宅地やその周辺の公園など、見渡せる一角を選び、日付、開始時刻、観察場所を記録します。鳥を追って歩き回るのではなく、同じ場所を見続けます。住宅地外の森林・野原などは原則対象外ですが、住居から直接見える林縁や水辺などは観察対象にできます。
 2. **鳥の名前を調べる。** 事前にNABUの識別資料や、[ドイツ・NRWの野鳥ガイド](/germany/ja/living/germany-wild-birds-guide/)を参照します。鳥に近づき過ぎず、形、色、動きなどを手掛かりにします。
 3. **1時間、種類別に最大数を更新する。** 同じ種類が同時に何羽見えるかを記録し、以前より多くなったときだけ数字を書き換えます。
-4. **観察が終わったら報告する。** NRWなどバイエルン州外は[NABUの参加・報告ページ](https://aktionen.nabu.de/)、バイエルン州は[LBVの参加・報告ページ](https://www.lbv.de/mitmachen/stunde-der-wintervoegel/)へ。観察場所・時間・種類別の数を入力し、1月18日までに提出してください。バイエルン州のオンライン受付は1月8日開始です。
+4. **観察が終わったら報告する。** NRWなどバイエルン州外は[NABUの参加・報告ページ](https://aktionen.nabu.de/)、バイエルン州は[LBVの参加・報告ページ](https://www.lbv.de/mitmachen/stunde-der-wintervoegel/)へ。記録した観察地点・時間・種類ごとの数を用意します。NABUの締切は1月18日です。LBVのオンライン受付は1月8日開始。郵送は1月18日までで、公式案内にはファクスの提出先も載っています。
+
+LBVの報告フォームは2026年版の終了案内が表示されることがあります。受付開始前なら、観察した数を手元に控え、1月8日以降に参加案内からフォームを開き直してください。
 
 ## 数え方の例：合計ではなく、同時に見えた最多数
 
@@ -145,7 +147,7 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 
 - [NABU：2027年の開催日・参加方法・数え方（2026年12月20日確認）](https://aktionen.nabu.de/)
 - [NABU NRW：2027年の冬の野鳥調査・報告期限（2026年12月20日確認）](https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027)
-- [LBV：2027年の調査方法・報告（2026年12月20日確認）](https://www.lbv.de/mitmachen/stunde-der-wintervoegel/)
+- [LBV：2027年バイエルン州のオンライン・郵送・ファクス報告（2026年12月28日確認）](https://www.lbv.de/mitmachen/stunde-der-wintervoegel/)
 - [NAJU：子ども・学校向け観察資料（2026年12月20日確認）](https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/)
 - [NABU：冬の野鳥調査のFAQ（飛行中の鳥、複数地点、観察時間）](https://aktionen.nabu.de/faq)
 - [NABU：絵入りカウント用紙（PDF・年度共通）](https://medienbibliothek.nabu.de/cdn/iqhVVUCQklFB/sdw2026-zaehlhilfe.pdf)

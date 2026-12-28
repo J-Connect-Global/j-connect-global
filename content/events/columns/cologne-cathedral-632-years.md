@@ -4,7 +4,7 @@ id: "C022"
 content_type: "column"
 category: "季節・文化"
 title: "ケルン大聖堂は完成までに632年かかった？｜300年以上止まった工事と、塔の上に残ったクレーン"
-summary: "ケルン中央駅を出ると目の前にそびえるケルン大聖堂。1248年に工事が始まり、完成したのは1880年でした。工事が300年以上止まっていた理由、塔の上に残された木のクレーン、19世紀の完成を支えた市民、世界遺産と「危機遺産」の話、東方三博士の聖遺物まで紹介します。"
+summary: "1248年の起工から1880年の完成までを古写真と年表で解説。300年以上の工事中断、南塔のクレーン、内部見学・533段の塔・車椅子アクセスを紹介します。"
 official_sources:
   - title: "ケルン大聖堂：歴史"
     url: "https://www.koelner-dom.de/erleben/geschichte"
@@ -22,6 +22,10 @@ official_sources:
     url: "https://www.koelner-dom.de/besuchen/neue-besichtigungsgebuehr-ab-dem-1-juli-2026"
   - title: "ケルン大聖堂｜塔のチケットと入口"
     url: "https://tickets.koelner-dom.de/turmbesteigung"
+  - title: "ケルン大聖堂｜車椅子アクセス・バリアフリー案内（2026年12月28日確認）"
+    url: "https://www.koelner-dom.de/besuchen/barrierefreiheit"
+  - title: "ケルン大聖堂｜南塔の階段・子ども連れ・荷物のFAQ（2026年12月28日確認）"
+    url: "https://www.koelner-dom.de/besuchen/turmbesteigung"
 related_articles: ["cologne-city-guide", "cologne-family-trip", "rhineland-carnival-11-11", "berlin-wall-history"]
 city: "ケルン"
 area: "ケルン"
@@ -33,7 +37,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-28"
 last_verified: "2026-12-15"
 canonical_url: "/germany/ja/events/columns/cologne-cathedral-632-years/"
 official_url: "https://www.koelner-dom.de/erleben/geschichte"
@@ -45,7 +49,7 @@ image_credit: "J-Connect"
 
 # ケルン大聖堂は完成までに632年かかった？｜300年以上止まった工事と、塔の上に残ったクレーン
 
-ケルン大聖堂の正面に立って、向かって右の塔を下から三分の一ほど見上げてみてください。そこに木のクレーンが一台。何世代ものケルンの人が見慣れていたのは、そんな姿の大聖堂でした。
+ケルン大聖堂の正面に立って、向かって右の塔を下から三分の一ほど見上げてみてください。1868年に解体されるまで、そこには木のクレーンが一台立っていました。何世代ものケルンの人が見慣れていたのは、そんな姿の大聖堂でした。
 
 最初の礎石を据えたのは1248年、二つの尖塔がそろったのは1880年。確かに632年がたっています。その半分近くは建設が止まっていた時期で、最後に塔を完成させるために工事を再開してからは、わずか38年でした。
 
@@ -127,5 +131,16 @@ image_credit: "J-Connect"
 | 南塔に上る | 南側の売店（Domshop）の隣 | 別券。11〜2月9:00〜16:00、3〜10月9:00〜18:00。最終入場は各30分前。 |
 
 料金・時間は2026年12月15日確認。礼拝が優先され、工事などで入場が変わる場合もあります。当日は[大聖堂の見学時間](https://www.koelner-dom.de/besuchen/oeffnungszeiten)をご確認ください。
+
+### 車椅子・ベビーカーで見学する場合
+
+車椅子で大聖堂前の広場（Domplatte）へ向かう場合はDomgässchenを通ります。公式案内では大聖堂内部と宝物館はバリアフリーです。必要に応じて入口の係員（Domschweizer）に相談してください。
+
+南塔は展望台まで533段で、エレベーターはありません。子どもは保護者同伴でも自力で階段を上れることが条件です。塔の券売所にはロッカーもベビーカー置き場もないため、塔を上る人と地上で見学する人を分けるなど、先に予定を決めておくと安心です。
+
+アクセス情報は2026年12月28日に以下の公式案内で確認しました。
+
+- [ケルン大聖堂｜車椅子アクセス・バリアフリー案内（2026年12月28日確認）](https://www.koelner-dom.de/besuchen/barrierefreiheit)
+- [ケルン大聖堂｜南塔の階段・子ども連れ・荷物のFAQ（2026年12月28日確認）](https://www.koelner-dom.de/besuchen/turmbesteigung)
 
 橋と旧市街をつないで歩くなら[ケルン観光ガイド](/germany/ja/living/cologne-city-guide/)を、対岸のライン公園へ足を延ばすなら[子連れケルン](/germany/ja/living/cologne-family-trip/)をご覧ください。

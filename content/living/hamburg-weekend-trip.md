@@ -8,12 +8,16 @@ summary: "1日目は内アルスター湖から市庁舎、倉庫街、エルプ
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-24"
+updated_at: "2026-12-28"
 last_verified: "2026-12-15"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/hamburg-weekend-trip/"
 related_articles: ["bremen-weekend-trip", "cologne-city-guide", "germany-train-travel-guide"]
 official_sources:
+  - title: "国際海事博物館の開館日・料金・アクセス（2026年12月28日確認）"
+    url: "https://imm-hamburg.de/preise-infos/"
+  - title: "国際海事博物館の家族向け案内・所要時間（2026年12月28日確認）"
+    url: "https://imm-hamburg.de/faq/"
   - title: "ハンブルク市｜中央駅の構造と駅のホール（2026年12月15日確認）"
     url: "https://www.hamburg.com/visitors/getting-here/stations-22580"
   - title: "ハンブルク市｜中央駅から旧市街への歩行者通り（2026年12月15日確認）"
@@ -159,6 +163,14 @@ image_credit: "Tony Webster / Wikimedia Commons / CC BY 2.0"
 同じ倉庫街で子どもと模型を楽しむなら、ミニチュア・ワンダーランド（Kehrwieder 2、D棟）へ。2026年12月31日は7〜20時、2027年1月1日は10時〜翌1時。年末年始は待ち時間が長くなりやすいので、先に入場枠を確保すると次の見学を組みやすくなります。[ミニチュア館の営業日・予約（2026年12月27日確認）](https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/)
 
 通常券は大人€22、16歳未満€13。保護者同伴で身長1m未満の子どもは無料です。[入館料（2026年12月27日確認）](https://www.miniatur-wunderland.com/visiting/plan-your-visit/admission-fees)
+
+### 元日の朝から屋内で過ごすなら
+
+2027年1月1日の午前中に倉庫街へ行くなら、国際海事博物館（Internationales Maritimes Museum）は10:00〜18:00に開館します。倉庫街博物館が開く正午まで待てないときや、船の模型と航海の歴史をじっくり見たいときの候補です。12月31日は終日休館なので、大みそかは上記のミニチュア館の入場枠を確認してください。
+
+国際海事博物館は大人€18。家族券は大人1人と6〜17歳の子ども最大4人で€21、大人2人と同じ条件の子どもで€38。6歳未満は無料です。展示は9フロアあり、館は2〜3時間を勧めています。U4のÜberseequartier駅から約450m。⑤エルプフィルハーモニーとは徒歩約15分なので、同じ半日に組み合わせられます。
+
+[国際海事博物館の開館日・料金・アクセス（2026年12月28日確認）](https://imm-hamburg.de/preise-infos/) · [国際海事博物館の家族向け案内・所要時間（2026年12月28日確認）](https://imm-hamburg.de/faq/)
 
 ## ⑤ エルプフィルハーモニー｜倉庫とガラスの間に上がる [Google マップ](https://www.google.com/maps/search/?api=1&query=53.5412491%2C9.9841054)
 

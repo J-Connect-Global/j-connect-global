@@ -1584,7 +1584,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-15",
     "tags": [
       "ハンブルク",
@@ -1604,6 +1604,14 @@
       "germany-train-travel-guide"
     ],
     "official_sources": [
+      {
+        "title": "国際海事博物館の開館日・料金・アクセス（2026年12月28日確認）",
+        "url": "https://imm-hamburg.de/preise-infos/"
+      },
+      {
+        "title": "国際海事博物館の家族向け案内・所要時間（2026年12月28日確認）",
+        "url": "https://imm-hamburg.de/faq/"
+      },
       {
         "title": "ハンブルク市｜中央駅の構造と駅のホール（2026年12月15日確認）",
         "url": "https://www.hamburg.com/visitors/getting-here/stations-22580"

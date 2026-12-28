@@ -18,6 +18,14 @@ official_sources:
     url: "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX:61984CJ0178"
   - title: "連邦統計局：2025年のビール販売量"
     url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_037_73.html"
+  - title: "ビール令 第1条（名称の保護・輸入品）"
+    url: "https://www.gesetze-im-internet.de/bierv/__1.html"
+  - title: "ドイツ醸造者連盟：特別なビールと例外"
+    url: "https://brauer-bund.de/biervielfalt/besondere-biere/"
+  - title: "青少年保護法 第9条"
+    url: "https://www.gesetze-im-internet.de/juschg/__9.html"
+  - title: "青少年保護法 第1条（年齢と保護者の定義）"
+    url: "https://www.gesetze-im-internet.de/juschg/__1.html"
 related_articles: ["german-bread-culture", "cologne-city-guide", "duesseldorf-city-guide"]
 city: "ドイツ全土"
 area: "ドイツの食文化"
@@ -29,7 +37,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-26"
-updated_at: "2026-12-02"
+updated_at: "2026-12-28"
 last_verified: "2026-10-26"
 canonical_url: "/germany/ja/events/columns/german-beer-purity-law/"
 official_url: "https://brauer-bund.de/reinheitsgebot/fragen-und-antworten/"
@@ -82,7 +90,9 @@ image_credit: "J-Connect"
 
 「下面発酵」と「上面発酵」は、使う酵母の違いです。下面発酵の酵母は低めの温度でタンクの底に沈みながら発酵し、すっきりした味になりやすいとされます。上面発酵の酵母は比較的高い温度で、液面に浮かびながら発酵し、果物のような香りが出やすいビールになります。
 
-さらに、「ビール」という名前で売れるのは、この第9条の決まりに従って作られた飲み物だけです（ビール令 第1条）。
+「ビール」という販売名の保護は、ビール令第1条で定められています。国内製造品には原則としてこの原料規定などが適用されますが、外国で製造され、その国でビールとして適法に販売できるものには例外があります（[ビール令 第1条（名称の保護・輸入品）](https://www.gesetze-im-internet.de/bierv/__1.html)）。
+
+国内でも、ベルリーナー・ヴァイセやライプツィガー・ゴーゼなどの特別なビール（besondere Biere）には、州当局の許可を受けて原則と異なる材料を使う例外があります。ただしバイエルン州ではこの特別ビールの例外は適用されません（[ドイツ醸造者連盟：特別なビールと例外](https://brauer-bund.de/biervielfalt/besondere-biere/)）。
 
 ### バイエルンはさらに厳しい
 
@@ -96,7 +106,7 @@ image_credit: "J-Connect"
 
 当時のドイツは、ビール純粋令に従っていない外国のビールを「ビール」という名前で売ることを認めていませんでした。欧州委員会はこれがEU域内の自由な取引をさまたげるとしてドイツを訴え、裁判所はドイツの決まりがEUのルールに反すると判断しました。ほかの加盟国で認められた添加物を使ったビールについて、ドイツが輸入を止めたいなら、それが健康に害があることをドイツ側が示さなければならない、ともしています。
 
-この判決のあと、外国で作られたビールは、ドイツの基準と違う材料でも「ビール」としてドイツで売れるようになりました。一方で、ドイツ国内のビール醸造所は、今も暫定ビール法の決まりに従ってビールを作っています。「1516年の純粋令に従って醸造」という表示は、今では法律上の義務というより、作り手の誇りを伝える言葉になっているのです。
+この判決のあと、条件を満たす輸入ビールもドイツで「ビール」として売れるようになりました。国内醸造では現在も原料規定と許可による例外が適用されます。瓶の「1516年の純粋令に従って醸造」という表示は歴史的な製法を伝える言葉で、原料規定自体がなくなったという意味ではありません。
 
 ## 「純粋」なのに、こんなに種類がある
 
@@ -139,7 +149,7 @@ NRWに住んでいるなら、ぜひ試したいのが地元のビールです�
 
 ## 飲むときに知っておきたいこと
 
-ドイツでは、ビールやワインは16歳から、お店や飲食店で買ったり飲んだりできます。蒸留酒や、蒸留酒を使ったミックス飲料は18歳からです（[青少年保護法 第9条](https://www.gesetze-im-internet.de/juschg/__9.html)・[連邦の啓発キャンペーン](https://www.kenn-dein-limit.de/alkoholberatung/informationen-fuer-eltern/jugendschutzgesetz-alkohol/)）。日本の20歳とは違うので、子どもがいる家庭では覚えておきましょう。
+ドイツでは店・飲食店など公共の場でのビールやワインの提供は原則16歳以上、蒸留酒や蒸留酒入り飲料は18歳以上です。青少年保護法には保護者同伴の限定的な例外もあるため、詳しくは同法を確認してください（[青少年保護法 第9条](https://www.gesetze-im-internet.de/juschg/__9.html)・[連邦の啓発キャンペーン](https://www.kenn-dein-limit.de/alkoholberatung/informationen-fuer-eltern/jugendschutzgesetz-alkohol/)）。日本の20歳とは違うので、子どもがいる家庭では覚えておきましょう。
 
 瓶ビールの瓶には、たいてい返却するとお金が戻る「デポジット」が付いています。返し方は「[ドイツのPfand返却方法](/germany/ja/living/germany-pfand-return-guide/)」で紹介しています。
 
@@ -160,6 +170,9 @@ NRWに住んでいるなら、ぜひ試したいのが地元のビールです�
 - [欧州司法裁判所：1987年3月12日判決（178/84）](https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX:61984CJ0178)
 - [連邦統計局：2025年のビール販売量](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_037_73.html)
 - [連邦統計局：醸造所の数](https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_32_p002.html)
+- [ビール令 第1条（名称の保護・輸入品）](https://www.gesetze-im-internet.de/bierv/__1.html)
+- [ドイツ醸造者連盟：特別なビールと例外](https://brauer-bund.de/biervielfalt/besondere-biere/)
+- [青少年保護法 第1条（年齢と保護者の定義）](https://www.gesetze-im-internet.de/juschg/__1.html)
 - [青少年保護法 第9条](https://www.gesetze-im-internet.de/juschg/__9.html)
 
 本記事は公開情報をもとにした一般的な情報です。お酒は適量を守り、飲んだら運転しないでください。

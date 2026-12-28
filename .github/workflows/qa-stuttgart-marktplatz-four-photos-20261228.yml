@@ -1,0 +1,99 @@
+name: Verify all eight Stuttgart Marktplatz gallery images in JA and EN
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-stuttgart-marktplatz-four-photos-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/stuttgart-marktplatz-four-photos-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium --only-shell
+          fi
+      - name: Check Japanese and English at 390, 768 and 1440 pixels
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/qa-http.log 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 10); do
+            if curl -fsS http://127.0.0.1:8765/ >/dev/null; then break; fi
+            sleep 1
+          done
+          cat > article-evidence.cjs <<'CHECK_ARTICLES'
+          const assert = require('node:assert/strict');
+          const { chromium } = require('@playwright/test');
+          const origin = process.argv[2];
+          (async () => {
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});
+          try {
+            for (const article of [{slug:'stuttgart-christmas-market-2026-guide'}]) for (const lang of ['ja', 'en']) {
+              for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({viewport:{width,height:900}});
+                const errors = [], maps = [];
+                page.on('pageerror', error => errors.push(error.message));
+                page.on('request', request => {
+                  const url = new URL(request.url());
+                  if (['maps.googleapis.com','maps.google.com'].includes(url.hostname) ||
+                      url.hostname === 'www.google.com' && url.pathname.startsWith('/maps')) maps.push(url.href);
+                });
+                try {
+                  const response = await page.goto(origin+'/germany/'+lang+'/events/'+article.slug+'/',{waitUntil:'domcontentloaded'});
+                  assert.equal(response.status(),200);
+                  assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                  const text = page.locator('.article-body');
+                  const summary = page.locator('.article-mobile-toc summary');
+                  if (await summary.isVisible()) await summary.click();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                  if(await toc.count()) await toc.click({timeout:8000});
+                  if(await toc.count()) assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
+                  const group = text.locator('[data-gallery-asset="stuttgart-christmas-market-2026-guide-venue-galleries"]').first();
+                  await group.scrollIntoViewIfNeeded({timeout:8000});
+                  const links = group.locator('a.article-inline-image-zoom');
+                  await links.nth(8).waitFor({state:'attached',timeout:15000});
+                  assert.equal(await links.count(),9);
+                  assert.equal(await group.locator('[data-gallery-more]').getAttribute('data-gallery-more'),'5');
+                  await links.nth(4).click();
+                  const dialog = page.locator('#jc-article-image-dialog[open]');
+                  const next = dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
+                  const photo = async () => new URL(await dialog.locator('img').evaluate(async img=>{await img.decode();return img.src;})).pathname;
+                  const photoCounts = [];
+                  for (const photoSpec of [{"name":"stuttgart-marktplatz-rathaus-overlook-2024","source":"https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Stuttgart_vom_Rathaus_aus_gesehen.jpg","licence":"https://creativecommons.org/licenses/by-sa/4.0/","author":"Laserlicht"},{"name":"stuttgart-marktplatz-clocktower-stalls-2014","source":"https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_vor_dem_Rathaus.jpg","licence":"https://creativecommons.org/licenses/by-sa/3.0/","author":"Marek Śliwecki"},{"name":"stuttgart-marktplatz-advent-windows-2018","source":"https://commons.wikimedia.org/wiki/File:Stuttgarter_Rathaus_in_Weihnachtskleid.jpg","licence":"https://creativecommons.org/licenses/by-sa/4.0/","author":"BohunkaNika"},{"name":"stuttgart-marktplatz-decorated-roofs-2008","source":"https://commons.wikimedia.org/wiki/File:Stuttgarter_Weihnachtsmarkt_(mit_Spielwarten_Kurtz)_-_panoramio.jpg","licence":"https://creativecommons.org/licenses/by/3.0/","author":"qwesy qwesy"}]) {
+                    await next.click();
+                    const shown = await photo();
+                    assert(shown.endsWith('/'+photoSpec.name+'.webp'),shown);
+                    const caption = dialog.locator('.jc-article-gallery-caption, figcaption, .jc-article-image-caption').filter({hasText:photoSpec.author});
+                    assert(await caption.count(),photoSpec.author);
+                    assert(await caption.locator('a[href="'+photoSpec.source+'"]').count(),photoSpec.source);
+                    assert(await caption.locator('a[href="'+photoSpec.licence+'"]').count(),photoSpec.licence);
+                    photoCounts.push(photoSpec.name);
+                  }
+                  await page.keyboard.press('ArrowLeft');
+                  assert((await photo()).endsWith('/stuttgart-marktplatz-advent-windows-2018.webp'));
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({state:'hidden',timeout:8000});
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
+                  assert.deepEqual(errors,[]);
+                  assert.deepEqual(maps,[]);
+                  console.log(JSON.stringify({slug:article.slug,lang,width,photos:photoCounts,toc:true,gallery:true}));
+                } finally { await page.close(); }
+              }
+            }
+          } finally { await browser.close(); }
+          })().catch(err => { console.error(err); process.exitCode = 1; });
+          CHECK_ARTICLES
+          node article-evidence.cjs 'http://127.0.0.1:8765' 'stuttgart'

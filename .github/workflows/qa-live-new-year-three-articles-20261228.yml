@@ -96,11 +96,11 @@ jobs:
                   if(withNext){await dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true}).click();assert.notEqual(await img.getAttribute('src'),initial);await page.keyboard.press('ArrowLeft');assert.equal(await img.getAttribute('src'),initial);}
                   await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden',timeout:8000});
                 }
-                const galleries=body.locator(want.groupType==='lazy'?'[data-article-gallery]':'.article-editorial-photo-gallery');
+                const galleries=body.locator(want.groupType==='lazy'?'[data-article-gallery]':'[data-guide-gallery]');
                 assert.equal(await galleries.count(),want.groups.length);
                 if(want.groups.length){for(let i=0;i<want.groups.length;i++){
                   const group=galleries.nth(i);await group.scrollIntoViewIfNeeded();
-                  if(want.groupType==='lazy') await page.waitForFunction(e=>e.classList.contains('is-gallery-ready'),await group.elementHandle(),{timeout:15000});
+                  await page.waitForFunction(e=>e.classList.contains('is-gallery-ready'),await group.elementHandle(),{timeout:15000});
                   const list=group.locator('a.article-inline-image-zoom');
                   const hrefs=await list.evaluateAll(links=>[...new Set(links.map(a=>a.getAttribute('href')))]);
                   assert.equal(hrefs.length,want.groups[i],path+' gallery '+i+' unique images');

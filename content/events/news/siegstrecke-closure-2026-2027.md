@@ -14,6 +14,10 @@ official_sources:
     url: "https://bahnbau-nrw.deutschebahn.com/projekte/gebuendelte-baumassnahmen-2027-die-siegstrecke.html"
   - title: "NRW鉄道運行情報：工事と代替交通"
     url: "https://www.zuginfo.nrw/?msg=141105"
+  - title: "DB InfraGO：代行バスの乗車券とDeutschlandticket（2026年12月16日発表）"
+    url: "https://bahnbau-nrw.deutschebahn.com/projekte/gebuendelte-baumassnahmen-2027-die-siegstrecke/aktuelles/es-wird-gebaut-sieben-monate-sperren-wir-die-siegstrecke-und-fassen-etliche-baumassnahmen-an.html"
+  - title: "DB：ケルン中央駅の一般代行バス乗り場案内図（PDF）"
+    url: "https://db.info/downloads/replacement-service-maps/3320.pdf"
 related_articles: ["db-2027-timetable-family-ticket", "germany-train-travel-guide", "deutsche-bahn-delays-why"]
 city: "ケルン・ジーゲン"
 area: "NRW・ラインラント＝プファルツ"
@@ -25,7 +29,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-12-16"
-updated_at: "2026-12-16"
+updated_at: "2026-12-27"
 last_verified: "2026-12-16"
 canonical_url: "/germany/ja/events/news/siegstrecke-closure-2026-2027/"
 official_url: "https://www1.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Troisdorf-Hennef-Siegen-DB-InfraGO-beginnt-im-Dezember-2026-mit-umfassender-Modernisierung-der-Siegstrecke-14101224"
@@ -68,6 +72,10 @@ image_credit: "J-Connect"
 
 直行バスは途中駅に止まらないため、途中の町へ向かう方は各駅停車型の代行バスを選ぶ必要があります。ヘンネフからジーゲン方面のRE 9代行バスは30分間隔が基本ですが、一部はヴィッセン止まりです。大型荷物やベビーカーなどを持つ場合は、バスの輸送条件と乗り換え時間も確認してください。
 
+DB InfraGOの12月16日の案内によると、この工事の代行バスでもDeutschlandticketは引き続き利用でき、乗車券が必要な場合はDB Navigatorで購入できます。代行バスの運行状況は、DBが案内するDB Busradarで確認できます（リアルタイム情報の配信状況によります）。
+
+ケルン中央駅の一般の代行バス案内図は、Breslauer Platz側の出口から右へ進み、バスターミナルのF乗り場へ向かう経路を示しています。ただし、RE 9Xの当日の指定乗り場は経路検索と現地の案内で確認してください。車いすやベビーカーで利用する場合は、乗車する便の設備や積載条件を運行会社へ確認しましょう。自転車は持ち込めない場合もあるため、事前に問い合わせておくと安心です。
+
 ## 出発前に確認する順番
 
 1. 乗車日を指定してDBの経路検索で代替経路を調べる。
@@ -76,9 +84,11 @@ image_credit: "J-Connect"
 
 工事期間は2026年12月16日確認時点の予定です。駅ごとの案内は下記の公式情報が優先されます。
 
-## 12月18〜21日は乗り換え駅に注意
+## 延長運転日の乗り換え駅
 
-12月18日（金）に出発し、21日（月）に戻る旅行では、往復とも延長運転の期間に入ります。通常ヘンネフで終わる代行バスは、この期間はジークブルク／ボンまで走る計画です。ケルン発の直行便とは分けて確認してください。
+2027年1月15〜18日は、ジーク線の代行バス延長とケルンの信号設備工事が重なる予定です。途中駅へ向かうなら、まず乗車日を指定し、通常のヘンネフと延長時のジークブルク／ボンのどちらで乗り換えるかを確認。ケルンからジーゲンまでの直行代行バスRE 9Xは別に探し、帰りの便も同じ手順で確認します。
+
+[DB InfraGOの区間別案内（2026-12-26確認）](https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Troisdorf-Hennef-Siegen-DB-InfraGO-beginnt-im-Dezember-2026-mit-umfassender-Modernisierung-der-Siegstrecke-14100914)
 
 :::article-info
 | 対象日 | 通常ヘンネフ止まりの代行バス |

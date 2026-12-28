@@ -7,11 +7,11 @@ summary: "HelloTalkをドイツ語のチャット、音声メッセージ、投�
 status: "published"
 published: true
 published_at: "2026-06-20"
-last_verified: "2026-06-28"
+last_verified: "2026-12-27"
 tags: ["HelloTalk","言語交換","チャット","会話練習"]
 canonical_url: "/germany/ja/learn-german/hellotalk-language-exchange-guide/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-12-15"
+updated_at: "2026-12-27"
 ---
 
 # HelloTalkとは？チャットと通話でドイツ語を練習する方法
@@ -289,6 +289,18 @@ HelloTalkは便利ですが、相手は一般ユーザーです。特にドイ�
 * WhatsApp、電話番号、個人SNSの早すぎる共有
 
 相手がすぐに外部アプリへ移動したがる場合、投資、送金、恋愛、仕事紹介などを強く持ちかける場合は、会話を止めてください。不快な相手は返信せず、アプリ内のブロック・通報機能を使います。
+
+### 個人情報を聞かれたときの断り方
+
+相手に連絡先や送金を求められても、学習のために応じる必要はありません。次の短い文で境界を伝えます。相手が繰り返し要求する場合は、返信せずに会話を終了し、必要に応じてアプリ内のブロック・通報を使います。
+
+| ドイツ語 | 日本語 |
+| --- | --- |
+| Ich möchte lieber hier in der App schreiben. | このアプリの中でやり取りしたいです。 |
+| Meine Telefonnummer gebe ich nicht weiter. | 電話番号は教えません。 |
+| Ich möchte das Gespräch beenden. | 会話を終わりにしたいです。 |
+
+公式の安全案内（出典欄）では、金銭の要求、不審なリンク、他のアプリへの移動を促すQRコードなどに注意するよう案内されています。訂正や発音の練習は、個人情報の共有なしで行えます。
 
 ## 料金・有料機能について
 

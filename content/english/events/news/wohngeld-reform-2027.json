@@ -87,7 +87,7 @@
   "施行を目指す。家賃水準も見直し。": "Target date for implementation, including revised rent categories",
   "出典：連邦議会、DIP（2026年10月29日参照）": "Sources: Bundestag and DIP legislative records, checked on 29 October 2026",
   "申請は今まで通りできる": "You can still apply",
-  "：法律が変わっても、住宅手当そのものがなくなるわけではありません。家賃の負担が重いと感じたら、市町村の窓口で受け取れるか確認してみましょう。": " — The proposal would change the calculation and administration of housing benefit. If rent is difficult to afford, ask your municipal office whether you could qualify.",
+  "：法律が変わっても、住宅手当そのものがなくなるわけではありません。家賃の負担が重いと感じたら、市町村の窓口で受け取れるか確認してみましょう。": " — The change in law does not abolish housing benefit. If rent is difficult to afford, ask your municipal office whether you could qualify.",
   "更新の時期を確認": "Check when your award ends",
   "：住宅手当は、ふつう決まった期間ごとに支給されます。支給期間の終わりが近い場合は、早めに次の申請を出すのが大切です。": " — Housing benefit is normally awarded for a fixed period. Submit a renewal application in good time before that period ends.",
   "滞在許可との関係は窓口で確認": "Check any implications for your residence permit",
@@ -153,5 +153,16 @@
   "2027年1月1日の改定を一度見送る（第43条第11項）": "Skips the January 1, 2027 adjustment once (Section 43(11))",
   "所得の確認で定額控除を使うなど、事務手続きを簡素化": "Simplifies administration, including by using standard deductions when assessing income",
   "連邦参議院の12月18日の議決（PDF）": "Bundesrat decision of 18 December (PDF)",
-  "連邦政府の住宅手当改正の解説": "Federal government guide to the reform"
+  "連邦政府の住宅手当改正の解説": "Federal government guide to the reform",
+  "連邦政府：住宅手当改正と手続き簡素化（12月18日）": "Federal government: housing benefit reform and simpler procedures (18 December)",
+  "2027年初めの決定通知で確認すること": "What to check in your notice at the start of 2027",
+  "定期改定の見送りは、一律の支給基準を2027年1月に引き上げないという意味です。引っ越し、所得や世帯構成の変化、支給期間の満了による個別の再計算まで止まるわけではありません。通知の月額（monatlicher Wohngeldbetrag）、支給期間（Bewilligungszeitraum）、申告すべき変更の案内を確認し、個別の変更は自治体に相談してください。": "Suspending the scheduled adjustment means that the general benefit parameters will not be increased in January 2027. It does not prevent individual recalculation after a move, a change in income or household composition, or expiry of an award. Check the monthly benefit amount (monatlicher Wohngeldbetrag), the award period (Bewilligungszeitraum) and the instructions on reporting changes; discuss individual changes with your municipal office.",
+  "連邦政府の12月18日の案内によると、重度障害・要介護を証明する書類や、別居する両親の間で交互に暮らす子どもの審査にかかる事務負担も軽減されます。該当する世帯は、提出書類がどう変わるかを申請先に確認すると安心です。": "According to the federal government's guidance of 18 December, administrative checks are also simplified for evidence of severe disability or care needs and for children who alternate between the homes of separated parents. If this applies to your household, ask the office which supporting documents it requires.",
+  "2026年12月27日追記：連邦参議院の同意を示す決議738/26と連邦政府の案内を照合し、成立した法律と原案の違い、決定通知の確認事項を補いました。": "Updated 27 December 2026: Bundesrat decision 738/26 and federal government guidance were checked to clarify the differences between the adopted law and the original bill and what to check on your award notice.",
+  "ドイツの住宅手当改正法が公布｜暖房費加算を維持、2027年1月の定期改定は見送り": "German housing benefit reform published: heating component retained, January 2027 adjustment suspended",
+  "ドイツの住宅手当改正法が公布｜暖房費加算を維持、2027年1月の定期改定は見送り | J-Connect Germany": "German housing benefit reform published: heating component retained, January 2027 adjustment suspended | J-Connect Germany",
+  "最終更新: 2026-12-27": "Last updated: 27 December 2026",
+  "対象日: 2026-12-23 公布・2027-01-01 施行": "Date: published 23 December 2026; effective 1 January 2027",
+  "2026-12-23 公布・2027-01-01 施行": "Published 23 December 2026; effective 1 January 2027",
+  "ドイツの住宅手当改正法が公布｜暖房費加算を維持、2027年1月の定期改定は見送り　AI生成の編集イメージ。冬の自宅で家賃と暖房費の書類を確認する家族。": "German housing benefit reform published: heating component retained, January 2027 adjustment suspended. AI-generated editorial illustration of a family reviewing rent and heating bills in winter."
 }

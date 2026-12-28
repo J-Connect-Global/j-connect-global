@@ -12,7 +12,7 @@ tags: ["小麦粉","薄力粉","強力粉","お菓子作り","スーパー"]
 status: "published"
 published: true
 published_at: "2026-12-22"
-updated_at: "2026-12-22"
+updated_at: "2026-12-27"
 last_verified: "2026-12-22"
 next_review: "2027-11-15"
 canonical_url: "/germany/ja/events/columns/germany-flour-types-405-550/"

@@ -9,10 +9,19 @@ tags: ["ニュース","読解","B1-B2"]
 status: "published"
 published: true
 published_at: "2026-06-28"
-last_verified: "2026-07-16"
+last_verified: "2026-12-27"
 canonical_url: "/germany/ja/learn-german/german-news-reading-guide/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-12-15"
+updated_at: "2026-12-27"
+official_sources:
+  - title: "ARD：Tagesschau in Einfacher Sprache（やさしい言葉のニュース）"
+    url: "https://www.tagesschau.de/tagesschau_in_einfacher_sprache"
+  - title: "ARD：11月25日の提供方法・対象者の案内（2026年12月27日確認）"
+    url: "https://www.tagesschau.de/inland/gesellschaft/einfache-sprache-102.html"
+  - title: "Deutschlandfunk：Nachrichtenleichtの読み方・音声・語彙解説"
+    url: "https://www.nachrichtenleicht.de/benutzung-100.html"
+  - title: "Deutschlandfunk：11月29日の平日放送の案内（2026年12月27日確認）"
+    url: "https://www.nachrichtenleicht.de/nachrichtenleicht-taeglich-im-deutschlandfunk-100.html"
 ---
 
 # ドイツ語ニュースを読んで語彙と読解力を伸ばす
@@ -29,8 +38,13 @@ updated_at: "2026-12-15"
 | B2 | 同じ話題を扱う二つの資料。 | 事実、引用、評価の違いを区別する。 |
 :::
 
-学習素材としては[tagesschau in Einfacher Sprache（やさしい言葉のニュース）](https://www.tagesschau.de/tagesschau_in_einfacher_sprache)も利用できます。2026年12月15日に公式の提供ページを確認しました。読みやすいニュースは語学試験に対応した教材とは限らないため、難易度は記事ごとに判断してください。
+学習素材としては[tagesschau in Einfacher Sprache（やさしい言葉のニュース）](https://www.tagesschau.de/tagesschau_in_einfacher_sprache)も利用できます。2026年12月27日に公式の提供ページを確認しました。読みやすいニュースは語学試験に対応した教材とは限らないため、難易度は記事ごとに判断してください。
 
+### 読む・聞く素材を使い分ける
+
+DeutschlandfunkのNachrichtenleichtは、記事本文のほか、音声の再生・停止・ダウンロードと難しい語の解説も提供しています。最初は1本の記事を読み、次に同じ記事の音声で聞き取れなかった箇所を見直すと、読解と聞き取りを結び付けられます。公式案内では2026年11月29日から平日19時のラジオ放送も紹介されています。
+
+教科書のように全部を訳す必要はありません。例えば、1日目はNachrichtenleichtで見出しと日付、要点3つ、2日目はTagesschauの同じ話題で主語と述語を拾います。記事が同日・同じ出来事かどうかを確かめ、情報が追加されていたら「前回の記事にはなかった」と記録します。動画や音声は自由な時間に公式サイトで利用できる範囲で選び、放送予定に合わせる必要はありません。
 
 ## まず見出しとリードだけ読む
 
@@ -91,7 +105,7 @@ Wegen Bauarbeiten wird die Bushaltestelle am Marktplatz vom 4. bis zum 8. Mai ve
 | Wo? | vor der Bibliothek | 図書館前の代替バス停。 |
 :::
 
-2文要約の練習例：Vom 4. bis zum 8. Mai wird die Bushaltestelle verlegt. Der Ersatz ist vor der Bibliothek. 地図上の位置、路線番号、正確な発着時刻はこの架空文に書いていないため、要約に加えないようにします。
+2文要約の練習例：Vom 4. bis zum 8. Mai wird die Bushaltestelle verlegt. Die Ersatzhaltestelle befindet sich vor der Bibliothek. 地図上の位置、路線番号、正確な発着時刻はこの架空文に書いていないため、要約に加えないようにします。
 
 :::article-info
 | 読み方 | 文で見分ける目安 | 要約するとき |

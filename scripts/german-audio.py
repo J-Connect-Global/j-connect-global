@@ -43,7 +43,7 @@ class ArticlePhrases(HTMLParser):
         attrs = dict(attrs)
         if tag == "li":
             self.own = "is-own" in attrs.get("class", "").split()
-        if "data-learn-de" in attrs:
+        if "data-learn-de" in attrs and "data-learn-device-speech" not in attrs:
             self.end_tag = tag
             self.parts = []
             self.voice_role = attrs.get("data-learn-voice")

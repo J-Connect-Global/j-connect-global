@@ -2,91 +2,143 @@ import { readFileSync } from 'node:fs';
 
 const read = file => JSON.parse(readFileSync(new URL('../content/carnival/' + file + '.json', import.meta.url), 'utf8'));
 const records = read('guides');
-const rivers = read('geography');
+const spotPhotos = read('spot-photos');
+const {maps: sheets} = read('parades');
 export const carnivalGuide = slug => records[slug];
 
-// Local equirectangular projection. Only the captions are displaced, never the positions.
-function project(points){
- const mean=points.reduce((s,p)=>s+p[0],0)/points.length;
- const f=Math.cos(mean*Math.PI/180);
- const xs=points.map(p=>p[1]*f),ys=points.map(p=>p[0]);
- const west=Math.min(...xs),east=Math.max(...xs),south=Math.min(...ys),north=Math.max(...ys);
- const scale=Math.min(570/(east-west),336/(north-south));
- return ([lat,lon])=>[Math.round(420+(lon*f-(west+east)/2)*scale),Math.round(286- (lat-(north+south)/2)*scale)];
+const titles = {
+  "nrw": [
+    "7都市の会場マップ",
+    "番号を選ぶと、各都市の開催日と見どころに移動します。"
+  ],
+  "cologne": [
+    "バラの月曜日｜例年のルート",
+    "主催者が案内する通常のコースです。2月8日の最新情報は出発前にご確認ください。③ラーテナウ広場は11月の開幕日の関連スポットです。"
+  ],
+  "duesseldorf": [
+    "2月8日（月）バラの月曜日",
+    "①から出発し、ケーニヒスアレーの東側から旧市街へ。西側に戻った後、⑤で楽隊と徒歩のグループが解散します。"
+  ],
+  "kids": [
+    "2月6日（土）子どもパレード",
+    "ブルク広場から③と④を通って②へ。水路の東側を北上し、コルネリウス広場で解散します。"
+  ],
+  "beuel": [
+    "ボンと周辺地区の4会場",
+    "木曜は①ボイエル、日曜は②バート・ゴーデスベルクへ。月曜の中心街のルートは次の地図でご覧ください。"
+  ],
+  "bonn": [
+    "2月8日（月）バラの月曜日",
+    "トーマス・マン通りを出発。③ミュンスター広場や④旧市庁舎前を通り、ドロテーン通りで解散します。"
+  ],
+  "muenster": [
+    "2月8日（月）バラの月曜日の新ルート",
+    "①宮殿前の通りから②エギディー通り、③ルドゲリ通り、④市庁舎前を経て、宮殿前に戻ります。"
+  ],
+  "dortmund": [
+    "バラの月曜日｜主催者の案内ルート",
+    "赤線は山車のルートです。紫の破線は徒歩のグループと王子・王女の山車が②フリーデンス広場へ向かう区間です。③と④は別の催しの会場です。"
+  ],
+  "aachen": [
+    "月曜のパレード｜2026年の参考ルート",
+    "2027年2月8日のルートは未確定です。日曜の子どもパレードとは経路が異なります。"
+  ],
+  "moenchengladbach": [
+    "火曜のパレード｜2026年の参考ルート",
+    "2027年2月9日のルートは未確定です。④アプタイ市庁舎は木曜の行事の会場です。"
+  ]
+};
+
+// Use the exact Web Mercator bounds of each basemap.de raster.
+function point([lat,lon], {w,h,bbox:[left,bottom,right,top]}) {
+  const x = 6378137 * Math.PI * lon / 180;
+  const y = 6378137 * Math.log(Math.tan(Math.PI/4 + lat*Math.PI/360));
+  return [Math.round(w*(x-left)/(right-left)), Math.round(h*(top-y)/(top-bottom))];
 }
 
-function renderArt(record,escape) {
-  const pos = project(record.points);
-  const region = record.id === 'nrw';
-  const geometry = region ? Object.entries(rivers).map(([id,line]) => {
-    const d = 'M' + line.map(pos).join('L');
-    return id==='nrw' ? '<path d="'+d+'Z" fill="#227992" fill-opacity=".41" stroke="#fdde91" stroke-width="2.4"/>'
-      : '<path d="'+d+'" stroke="#8feaff" fill="none" stroke-width="'+(id==='rhine'?6:3)+'" stroke-linecap="round" stroke-linejoin="round"/>';
-  }).join('') : '';
-  const leads=[], shapes=[];
-  record.points.forEach((point,i)=>{
-    const [x,y] = pos(point);
-    const [cx,cy,label] = record.labels[i];
-    const w=Math.max(138,Math.round(label.length*13.8+63));
-    const dx=Math.abs(cx-x)>w/2?Math.sign(x-cx)*(w/2-24):0;
-    leads.push(`<path d="M${x},${y} L${cx+dx},${cy}" stroke="#16223b" stroke-width="6"/><path d="M${x},${y} L${cx+dx},${cy}" stroke="#ffe8a6" stroke-width="3"/><circle cx="${x}" cy="${y}" r="6" fill="#e32044" stroke="#fff4c2" stroke-width="3"/>`);
-    shapes.push(`<a href="#ks-${i+1}" aria-label="${i+1} · ${escape(point[2])}" transform="translate(${cx-w/2} ${cy})">
-      <rect x="0" y="-25" width="${w}" height="54" rx="25" fill="#301b2c" opacity=".8"/>
-      <rect class="ks-plaque" x="0" y="-28" width="${w}" height="52" rx="26" fill="#fff5d8" stroke="#edba64" stroke-width="3"/>
-      <circle cx="24" cy="-2" r="22" fill="#b21139" stroke="#ffcf83" stroke-width="2"/>
-      <text x="24" y="6" fill="white" font-size="25">${i+1}</text>
-      <text x="${w/2+21}" y="6" fill="#152143" font-size="23" textLength="${w-62}" lengthAdjust="spacingAndGlyphs">${escape(label)}</text>
-    </a>`);
-  });
-  return `<div class="ks-art">
-    <svg class="ks-map" viewBox="0 0 840 560" xmlns="http://www.w3.org/2000/svg" aria-label="番号で見るカーニバルの見どころ">
-      <g aria-hidden="true">
-        <defs><radialGradient id="ks-vignette"><stop stop-color="#081630" stop-opacity=".73"/><stop offset="1" stop-color="#172456" stop-opacity=".2"/></radialGradient></defs>
-        <rect width="840" height="560" fill="url(#ks-vignette)"/>
-        ${geometry}
-        <g transform="translate(788 45)" fill="#fff4d2"><path d="M0 -10 L12 23 0 16 -12 23Z"/><text y="-15" font-size="17">N</text></g>
-        <path d="M22 22H72L63 43 72 63H22L31 43Z M409 22H459L450 43 459 63H409L420 43Z" fill="#b51138" stroke="#ebbf65" stroke-width="2"/>
-        <rect x="44" y="12" width="393" height="48" rx="5" fill="#122746" stroke="#ffdf91" stroke-width="2"/>
-        <text x="241" y="44" font-size="24" fill="#fff2c2" textLength="359" lengthAdjust="spacingAndGlyphs">${escape(record.city)} · KARNEVAL 2027</text>
-        ${leads.join('')}
-      </g>
-      ${shapes.join('')}
-    </svg>
+function renderSheet(id, record, escape) {
+  const sheet = sheets[id];
+  const {w,h,line,branch,pins,source} = sheet;
+  const [title,description] = titles[id];
+  const path = (points,extra='')=>{
+    if (!points) return '';
+    const d = 'M'+points.map(p=>point(p,sheet).join(',')).join(' L');
+    return `<path class="ks-casing" d="${d}"/><path class="ks-line${extra}" d="${d}"/>`;
+  };
+  const labels = pins.map(n => {
+    const [x,y] = point(record.points[n-1],sheet);
+    const name = escape(record.labels[n-1][2]);
+    return `<a href="#ks-${n}" aria-label="${n} · ${name}" data-x="${x}" data-y="${y}" data-name="${name}" transform="translate(${x} ${y})"><circle r="28" fill="#112e55" stroke="white" stroke-width="4"/><text fill="white" font-size="33" y="11" text-anchor="middle">${n}</text></a>`;
+  }).join('');
+  const key = pins.map(n=>`<a href="#ks-${n}"><span>${n}</span>${escape(record.labels[n-1][2])}</a>`).join('');
+  return `<div class="ks-chart${w<h?' ks-portrait':''}">
+    <div class="ks-title"><span>${escape(record.city)}</span><strong>${title}</strong></div>
+    <div class="ks-layout">
+      <div class="ks-stage">
+      <div class="ks-map" style="aspect-ratio:${w}/${h}" data-sheet="${id}">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" tabindex="0" role="group" aria-label="${title}">
+          <image href="/assets/images/events/karneval-2027/maps/${id}.webp" width="${w}" height="${h}"/>
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">${path(line)}${path(branch,' ks-branch')}</g>
+          <g class="ks-marks"></g>${labels}
+        </svg>
+        <div class="ks-tools" hidden>
+          <button type="button" class="ks-plus" aria-label="地図を拡大">+</button>
+          <button type="button" class="ks-minus" aria-label="地図を縮小">−</button>
+          <button type="button" class="ks-home" aria-label="全体を表示">全体</button>
+        </div>
+      </div>
+      </div>
+      <div class="ks-notes">
+        ${line?'<div class="ks-direction"><i></i><span>パレードの進行方向</span></div>':''}
+        <p>${description}</p>
+        <div class="ks-key">${key}</div>
+        ${source?`<a class="ks-source" href="${escape(source)}">経路の出典を見る</a>`:''}
+      </div>
+    </div>
   </div>`;
+}
+
+function renderSpotPhotos(record, index, {escape, imageAttributes, photoCredit}) {
+  const spot = record.points[index][2];
+  const pair = spotPhotos[record.id][spot];
+  if (pair?.length !== 2) throw new Error('Missing photo pair for ' + record.id + ' / ' + spot);
+  const pictures = pair.map(({src, label, alt, panorama, focusTop})=>{
+    const thumb = panorama ? src : src.replace(/\.webp$/, '-480w.webp');
+    if (!photoCredit(src) || !photoCredit(thumb)) throw new Error('Missing photo credit for ' + src);
+    return `<figure><a class="article-inline-image-zoom ks-snap" href="${escape(src)}" target="_blank" rel="noopener noreferrer">
+      <img ${imageAttributes(thumb, alt, 'ks-preview' + (focusTop ? ' ks-top' : panorama ? ' ks-panorama' : ''))}>
+      <span>${escape(label)}</span>
+    </a>
+    <figcaption><details><summary>写真の出典</summary>
+      <div><strong>${escape(alt)}</strong>${photoCredit(src)}</div>
+    </details></figcaption></figure>`;
+  }).join('');
+  return `<div class="ks-pair ks-duo">${pictures}</div>`;
 }
 
 export function renderCarnival(record, {escape, imageAttributes, photoCredit}) {
   const region=record.id==='nrw';
   const maps=p=>'https://www.google.com/maps/search/?api=1&amp;query='+p[0]+'%2C'+p[1];
-  const options=record.points.map((p,i)=>`<option value="${p[0]},${p[1]}">${i+1} · ${escape(p[2])}</option>`).join('');
   const cards=record.points.map((p,i)=>{
     const n=i+1;
     const badge=`<span class="ks-number">${n}</span>`;
     const card=record.cards?.[i];
     const title=`<strong>${escape(p[3])}</strong>`;
     const links=card?`<a href="/germany/ja/events/${card.slug}/" class="ks-read">都市ガイドを読む</a>`:'';
-    const photo=card?`<figure><img ${imageAttributes(card.image,card.alt,'ks-photo')}><figcaption><details><summary>写真の出典</summary>${photoCredit(card.image)}</details></figcaption></figure>`:'';
+    const photo=card?`<figure><img ${imageAttributes(card.image,card.alt,'ks-photo')}><figcaption><details><summary>写真の出典</summary>${photoCredit(card.image)}</details></figcaption></figure>`:renderSpotPhotos(record, i, {escape, imageAttributes, photoCredit});
     return `<section class="ks-point" id="ks-${n}" tabindex="-1">${photo}
     <div class="ks-copy"><div class="ks-name">${badge}${title}</div>
     <div class="ks-meta"><span>${escape(p[2])}</span><b>${escape(p[5])}</b></div>
     <p>${escape(p[6])}</p>
     <div class="ks-links">${links}<a href="${maps(p)}" aria-label="Google Maps · ${escape(p[2])}">Google マップ</a></div></div></section>`;
   }).join('\n');
-  const attribution=region?` · © GeoBasis-DE / BKG (2021) · <a href="https://gdz.bkg.bund.de/index.php/default/verwaltungsgebiete-1-5-000-000-stand-01-01-vg5000-01-01.html">VG5000, vereinfacht</a> · <a href="https://www.govdata.de/dl-de/by-2-0">dl-de/by-2-0</a> · <a href="https://www.naturalearthdata.com/">Natural Earth</a>`:'';
-  return `<div class="cologne-market-map ks-panel" data-cologne-map>
-    <div class="cologne-map-switches" data-map-switches role="tablist" aria-label="会場マップの表示切り替え" hidden>
-      <button type="button" role="tab" id="cologne-map-illustration-tab" aria-controls="cologne-map-illustration" aria-selected="true">イラストマップ</button>
-      <button type="button" role="tab" id="cologne-map-google-tab" aria-controls="cologne-map-google" aria-selected="false" tabindex="-1">Google マップ</button>
-    </div>
-    <div id="cologne-map-illustration" role="tabpanel" aria-labelledby="cologne-map-illustration-tab">
-      ${renderArt(record,escape)}
-      <small><span>番号を選ぶと詳細へ移動します。点は位置の目安です。背景はAI生成のイメージで、行列の経路や実際の街並みとは異なります。</span>${attribution}</small>
-    </div>
-    <div id="cologne-map-google" class="cologne-map-google" role="tabpanel" aria-labelledby="cologne-map-google-tab" hidden>
-      <label><span>表示する地点</span> <select data-ks-select>${options}</select></label>
-      <div data-ks-frame></div>
-      <a data-ks-link href="${maps(record.points[0])}">選んだ地点をGoogle マップで開く</a>
-    </div>
+  const ids = {duesseldorf:['duesseldorf','kids'], bonn:['beuel','bonn']}[record.id] || [record.id];
+  return `<div class="ks-panel ks-festival">
+    ${ids.map(id=>renderSheet(id,record,escape)).join('\n')}
+    <small>拡大した地図はドラッグか矢印キーで動かせます。番号を選ぶと各スポットの説明に移動します。</small>
+    ${region?'':'<small>公表された経路と街路データを基に編集部が作図しました。広場や交差点の通り方は目安です。</small>'}
+    <small>© GeoBasis-DE / <a href="https://www.bkg.bund.de/">BKG</a> (2026) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <span>${region?'地図を切り出し、地点を追記。':'地図を切り出し、地点と経路を追記。'}</span>${region?'':' · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://github.com/J-Connect-Global/j-connect-global/blob/main/content/carnival/parades.json">経路データ</a> (ODbL)'}</small>
   </div>
+  ${region?'':'<p class="ks-photo-tip">過去のカーニバルや会場の写真は、タップすると拡大できます。仮装や山車の写真には、市内の別の場所で撮影したものもあります。</p>'}
   <div class="ks-places ${region?'ks-cities':''}">${cards}</div>`;
 }

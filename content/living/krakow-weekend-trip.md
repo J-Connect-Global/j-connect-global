@@ -8,7 +8,7 @@ summary: "クラクフを、王都、中世の市場、大学文化、ユダヤ�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/krakow-weekend-trip/"
@@ -89,7 +89,7 @@ image_caption: "中央市場広場にある織物会館｜J-Connect編集部撮�
 
 ## カジミエシュを「雰囲気」で消費しない
 
-![クラクフのカジミエシュ地区で、シナゴーグ、住宅、中庭が残す生活の記憶を静かに歩く人々](/assets/images/living/krakow-kazimierz-courtyard-editorial-v1.webp "人気の飲食地区となった現在と、失われたユダヤ人社会の歴史を切り離さずに見る。AI生成の編集イメージ。実際の現地写真ではありません。")
+![カジミエシュ地区の石畳のシェロカ通りと両側の歴史的建物](/assets/images/living/krakow-szeroka-street-2020.webp "カジミエシュ地区のシェロカ通りを南から望む（2020年4月撮影）。撮影時の風景であり、現在の混雑状況を示すものではありません。")
 
 カジミエシュは、長くキリスト教徒とユダヤ人の地域が隣り合った街でした。シナゴーグ、墓地、学校、商店がユダヤ人社会の宗教と日常を支えました。第二次世界大戦中、ナチ・ドイツの占領とホロコーストによって、その社会は破壊されました。
 

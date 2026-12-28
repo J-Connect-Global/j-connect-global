@@ -4,7 +4,7 @@ id: "C015"
 content_type: "column"
 category: "季節・文化"
 title: "クリスマスツリーはドイツから広まった？｜リンゴを飾った「楽園の木」と、年に2,000万本以上の今"
-summary: "ツリーの赤い玉は、かつてのリンゴの名残でしょうか。アルザスの会計簿やストラスブールの手稿、英国王室の日記から、クリスマスツリーが広まった道のりをたどります。ドイツの生木の産地、飾りに合う木の選び方、水やりと回収のコツも紹介します。"
+summary: "アルザスとストラスブールの史料、英国王室の日記からツリーの歴史をたどり、ドイツの生木の産地、選び方、水やりと回収のコツを紹介します。"
 official_sources:
   - title: "セレスタ市公文書館｜1521年の会計簿（CC53、PDF）"
     url: "https://www.selestat.fr/fileadmin/user_upload/Archives_municipales/documents/Les_tr%C3%A9sors_d_archives_du_16e_si%C3%A8cle.pdf"

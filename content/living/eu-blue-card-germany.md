@@ -1,13 +1,13 @@
 ---
 id: "L072"
-title: "ドイツのEUブルーカードとは｜2026年の年収の条件、ほかの滞在許可との違い、家族と永住"
+title: "ドイツのEUブルーカード｜2026・2027年の年収条件、滞在許可、家族と永住"
 slug: "eu-blue-card-germany"
 category: "役所・滞在"
-summary: "EUブルーカードの2026年年収条件、2027年の公表状況、6か月以上の雇用、最初の12か月の転職届、家族の呼び寄せ、21・27か月で永住を申請する条件を整理します。"
+summary: "2026年・2027年の公表済み年収基準、6か月以上の雇用、最初の12か月の転職届、家族の呼び寄せ、21・27か月で永住を申請する条件を解説します。"
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-12-20"
+updated_at: "2026-12-26"
 last_verified: "2026-12-20"
 next_review: "2027-01-05"
 canonical_url: "/germany/ja/living/eu-blue-card-germany/"
@@ -24,6 +24,8 @@ official_sources:
     url: "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/BMWE_Fragen_und_Antworten_zur_Blauen_Karte_EU_DE.pdf"
   - title: "連邦官報：2026年のEUブルーカード最低年収の告示（2025年12月18日）"
     url: "https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf"
+  - title: "連邦官報：2027年のEUブルーカード最低年収の告示（2026年12月26日確認）"
+    url: "https://www.bundesanzeiger.de/pub/publication/A27XnceQ8Ml0GZYYyQ9/content/A27XnceQ8Ml0GZYYyQ9/BAnz%20AT%2022.12.2026%20B2.pdf?inline="
   - title: "滞在法 第18g条（EUブルーカード）"
     url: "https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html"
   - title: "滞在法 第18c条（EUブルーカードから永住）"
@@ -34,11 +36,11 @@ official_sources:
     url: "https://www.bamf.de/DE/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Familie/NachzugZuDrittstaatlern/nachzug-zu-drittstaatlern-node.html"
 ---
 
-# ドイツのEUブルーカードとは｜2026年の年収の条件、ほかの滞在許可との違い、家族と永住
+# ドイツのEUブルーカード｜2026・2027年の年収条件、滞在許可、家族と永住
 
 EUブルーカード（Blaue Karte EU）は、大学などを卒業した専門職の人が、一定以上の年収でドイツで働くための滞在許可です。現地採用で働く日本人がよく使う滞在許可の一つです。
 
-**2026年中の申請は原則5万700ユーロ、対象となる人手不足職種・卒業後3年以内などは4万5,934.20ユーロが基準です。** 2027年の基礎となる年金保険の上限は12月18日に公布されました。一方、Make it in Germanyのブルーカード公式案内は12月20日時点で2026年額を掲載しています。2027年に申請・更新する人は、下の試算だけで判断せず、連邦官報の2027年告示額を確認してください。
+**2026年中の申請は原則5万700ユーロ、対象となる人手不足職種・卒業後3年以内などは4万5,934.20ユーロが基準です。** 2027年は原則5万3,100ユーロ、対象となる人手不足職種・卒業から3年以内などの軽減基準は4万8,108.60ユーロです。いずれも12月22日付の連邦官報に掲載された額面年収です。
 
 ## 2026年の年収の条件
 
@@ -65,13 +67,16 @@ Make it in Germanyによると、2026年のEUブルーカードの年収（額�
 整理：J-Connect。Make it in Germanyの資料に基づく（2026年12月20日参照）。
 :::
 
-### 2027年の年収条件｜計算の基礎は確定、正式告示は待つ
+### 2027年の年収条件｜連邦官報で告示済み
 
-滞在法第18g条7項は、連邦内務省が翌年分を12月31日までに告示すると定めています。Make it in Germanyのブルーカード公式案内は、2026年12月20日時点で2026年額を掲載しています。2027年分を確認するときは、連邦官報の告示年と公式ポータルの更新を確認してください。2026年分は2025年12月18日に[連邦官報（Bundesanzeiger）](https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf)で告示されました。
+滞在法第18g条7項に基づき、連邦内務省は2026年12月22日に2027年の最低額面年収を告示しました。出典は[2027年の連邦官報（BAnz AT 22.12.2026 B2）](https://www.bundesanzeiger.de/pub/publication/A27XnceQ8Ml0GZYYyQ9/content/A27XnceQ8Ml0GZYYyQ9/BAnz%20AT%2022.12.2026%20B2.pdf?inline=)です（2026年12月26日確認）。
 
-年収条件は、年金保険の保険料算定上限（年額）の50%（対象となる人手不足職種などは45.3%）です。[連邦労働社会省の2027年計算基準](https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html)は2026年12月18日に公布され、上限は年10万6,200ユーロになりました。この法定率を掛けると原則5万3,100ユーロ、軽減基準4万8,108.60ユーロです。ただし、これはJ-Connectの計算であり、申請に使う正式告示の引用ではありません。
+| 対象 | 年収（額面）の条件 |
+| --- | --- |
+| 原則 | 5万3,100ユーロ以上 |
+| 人手不足職種・卒業から3年以内などの軽減基準 | 4万8,108.60ユーロ以上 |
 
-2027年1月以降に申請や更新をする人で、年収がこの境目に近い場合は、外国人局の予約前に告示された金額を確認してください。転職や昇給の交渉で年収を決めるときも、2027年の金額を前提に考えると安全です。
+申請が年をまたぐ場合や給与が境目に近い場合は、どの年の基準が適用されるか、額面年収をどう算定するかを外国人局に確認してください。
 
 ![ドイツのオフィスで面接を受けるビジネスパーソン](/assets/images/living/eu-blue-card-germany-scene-20261202.webp "AI生成の編集イメージ。ドイツのオフィスで面接を受けるビジネスパーソン。")
 
@@ -79,7 +84,7 @@ Make it in Germanyによると、2026年のEUブルーカードの年収（額�
 
 - **学歴**：ドイツの大学と同等と認められる大学の卒業（IT分野などでは、職業経験で代えられる場合がある）
 - **仕事の内容**：学歴に合った専門職の仕事であること
-- **年収**：上の表の条件を満たすこと
+- **年収**：申請に適用される年の最低額面年収を満たすこと
 - **雇用契約**：ドイツの会社との具体的な雇用契約、または6か月以上の仕事の内定
 
 日本の大学の学位がドイツで認められているかは、ドイツの外国の学位のデータベース（anabin）などで確認できます。分からないときは、勤め先や外国人局に相談しましょう。
@@ -109,6 +114,7 @@ Make it in Germanyによると、2026年のEUブルーカードの年収（額�
 
 - [Make it in Germany：EUブルーカードの概要（PDF）](https://www.make-it-in-germany.com/pdf-blaue-karte-eu)
 - [連邦経済エネルギー省：EUブルーカードのよくある質問（PDF）](https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/BMWE_Fragen_und_Antworten_zur_Blauen_Karte_EU_DE.pdf)
+- [連邦官報：2027年のEUブルーカード最低年収の告示（2026年12月26日確認）](https://www.bundesanzeiger.de/pub/publication/A27XnceQ8Ml0GZYYyQ9/content/A27XnceQ8Ml0GZYYyQ9/BAnz%20AT%2022.12.2026%20B2.pdf?inline=)
 - [滞在法 第18g条](https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html)
 - [滞在法 第18c条（EUブルーカードから永住）](https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html)
 - [連邦労働社会省：2027年の社会保険計算基準](https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html)

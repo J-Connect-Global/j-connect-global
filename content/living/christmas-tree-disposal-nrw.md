@@ -7,7 +7,7 @@ summary: "生木のクリスマスツリーはどこへ出す？ NRWの3都市�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-15"
+updated_at: "2026-12-27"
 last_verified: "2026-12-15"
 next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/christmas-tree-disposal-nrw/"
@@ -34,6 +34,16 @@ official_sources:
     url: "https://www.bonnorange.de/service/privatpersonen/abfall-abc/weihnachtsbaum"
   - title: "bonnorange｜住所別回収日"
     url: "https://www.bonnorange.de/service/privatpersonen/abfuhrtermine/termine"
+  - title: "AWISTA Kommunal｜2027年の地区別回収日（HTML）"
+    url: "https://www.awista-kommunal.de/weihnachtsbaum"
+  - title: "AWISTA Kommunal｜緑ごみの持込先・受付条件"
+    url: "https://www.awista-kommunal.de/privathaushalte/abgabemoeglichkeiten/gruenschnitt"
+  - title: "AWB Köln｜資源回収施設の所在地・受付条件"
+    url: "https://www.awbkoeln.de/wertstoff-center"
+  - title: "bonnorange｜資源回収施設の所在地"
+    url: "https://www.bonnorange.de/service/privatpersonen/was-kann-ich-wo-entsorgen/wertstoffhoefe"
+  - title: "bonnorange｜緑ごみコンテナの場所・利用条件"
+    url: "https://www.bonnorange.de/service/privatpersonen/was-kann-ich-wo-entsorgen/gruencontainer"
 image_credit: "J-Connect"
 ---
 
@@ -51,7 +61,7 @@ image_credit: "J-Connect"
 | ケルン | 午前7時まで | 2m以内、幹の直径15cm以内、飾りなし、プラスチック袋・鉢などなし | 指定集積場所または資源回収施設 |
 | ボン | 午前6時30分まで | 2m以内、飾りなし | 資源回収施設または指定の緑ごみコンテナ |
 
-**2027年の日程（12月15日確認）**：ケルンは1月7〜22日に無料の戸別回収を実施し、専用集積場所は1月4日〜2月13日に利用できるとAWBが案内しています。ボンは2027年を選んで住所検索できます。デュッセルドルフも12月11日に2027年版を公開したため、[AWISTAの住所別カレンダー](https://www.awista-kommunal.de/abfallkalender)に通り名と番地を入力し、「Weihnachtsbaumabholung」を確認してください。地区別ページの表題が「2026」のままでも、その前年の日付を2027年用に読み替えないでください。
+**2027年の日程（12月15日確認）**：ケルンは1月7〜22日に無料の戸別回収を実施し、専用集積場所は1月4日〜2月13日に利用できるとAWBが案内しています。ボンは2027年を選んで住所検索できます。デュッセルドルフも12月11日に2027年版を公開したため、[AWISTAの住所別カレンダー](https://www.awista-kommunal.de/abfallkalender)に通り名と番地を入力し、「Weihnachtsbaumabholung」を確認してください。2027年1月11〜20日の地区別日程も公式ページで確認できます。
 
 **デュッセルドルフの地区別回収日（2027年1月）**
 
@@ -69,6 +79,8 @@ image_credit: "J-Connect"
 | 1月20日 | Eller, Garath, Hellerhof, Lierenfeld, Vennhausen |
 
 [AWISTA Kommunal｜2027年版回収カレンダー（印刷32頁）](https://www.awista-kommunal.de/media/Abfallkalender-2027_web-Version.pdf#page=17)（2026年12月15日確認）
+
+地区一覧は2026年12月27日に[AWISTA Kommunal｜2027年の地区別回収日（HTML）](https://www.awista-kommunal.de/weihnachtsbaum)と照合し、全8日程が一致することを確認しました。住所別カレンダーも併せて確認してください。
 
 ![生木の長さ2m以内とケルンの幹の直径15cm以内を示す図](/assets/images/living/christmas-tree-disposal-size.svg "図解：J-Connect編集部。3都市の公式回収条件に基づく（2026年12月2日確認）。")
 
@@ -104,9 +116,24 @@ image_credit: "J-Connect"
 整理：J-Connect編集部。住所別の回収日は公式カレンダーで確認。
 :::
 
+## 回収日を逃したとき｜持込先への直接リンク
+
+**デュッセルドルフ：** AWISTAの緑ごみ受入案内では、Flingern、Garath、Lohausenの回収施設などが掲載されています。一般の緑ごみには量や大きさの条件があり、年末年始は休業日もあるため、木の持込条件と最新の受付時間を確認してください。
+
+- [AWISTA Kommunal｜緑ごみの持込先・受付条件](https://www.awista-kommunal.de/privathaushalte/abgabemoeglichkeiten/gruenschnitt)
+
+**ケルン：** AWBは2027年1月4日〜2月13日の指定集積場所に加え、2か所の資源回収施設への持込みを案内しています。専用集積場所はツリーの公式ページのSammelstellen一覧から探せます。一般の資源ごみコンテナの横に置かないでください。
+
+- [AWB Köln｜資源回収施設の所在地・受付条件](https://www.awbkoeln.de/wertstoff-center)
+
+**ボン：** 住所別の2回の回収を逃しても、資源回収施設または指定の固定緑ごみコンテナを利用できます。持込む場合も2mを超える木は短くし、受入施設の時間・条件を確認してください。
+
+- [bonnorange｜資源回収施設の所在地](https://www.bonnorange.de/service/privatpersonen/was-kann-ich-wo-entsorgen/wertstoffhoefe)
+- [bonnorange｜緑ごみコンテナの場所・利用条件](https://www.bonnorange.de/service/privatpersonen/was-kann-ich-wo-entsorgen/gruencontainer)
+
 ## 落とし穴｜回収されない主な理由
 
-- **地区別ページの2026年表を、2027年の日程と読み違える。** 2027年は住所別カレンダーで通り名・番地と年を確認しましょう。
+- **以前の年の回収表を、2027年の日程と読み違える。** 2027年は住所別カレンダーで通り名・番地と年を確認しましょう。
 - **ビニール袋に入れたまま出す。** デュッセルドルフとケルンの案内ではプラスチック袋を付けた状態の木は対象外です。
 - **人工ツリーを生木と一緒に出す。** 素材が違うため同じ扱いとは限りません。自治体の分別辞典で調べてください。
 - **資源回収コンテナの横に置く。** ケルンは一般の資源ごみコンテナの場所に置かないよう案内しています。持ち込みは指定施設へ。
@@ -141,3 +168,8 @@ image_credit: "J-Connect"
 - [AWB Köln｜住所別回収カレンダー](https://www.awbkoeln.de/abfuhrkalender)（2026年12月2日確認）
 - [bonnorange｜クリスマスツリーの回収条件](https://www.bonnorange.de/service/privatpersonen/abfall-abc/weihnachtsbaum)（2026年12月2日確認）
 - [bonnorange｜住所別回収日](https://www.bonnorange.de/service/privatpersonen/abfuhrtermine/termine)（2026年12月2日確認）
+- [AWISTA Kommunal｜2027年の地区別回収日（HTML）](https://www.awista-kommunal.de/weihnachtsbaum)（2026年12月27日確認）
+- [AWISTA Kommunal｜緑ごみの持込先・受付条件](https://www.awista-kommunal.de/privathaushalte/abgabemoeglichkeiten/gruenschnitt)（2026年12月27日確認）
+- [AWB Köln｜資源回収施設の所在地・受付条件](https://www.awbkoeln.de/wertstoff-center)（2026年12月27日確認）
+- [bonnorange｜資源回収施設の所在地](https://www.bonnorange.de/service/privatpersonen/was-kann-ich-wo-entsorgen/wertstoffhoefe)（2026年12月27日確認）
+- [bonnorange｜緑ごみコンテナの場所・利用条件](https://www.bonnorange.de/service/privatpersonen/was-kann-ich-wo-entsorgen/gruencontainer)（2026年12月27日確認）

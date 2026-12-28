@@ -6,6 +6,10 @@ category: "季節行事"
 title: "ニュルンベルクのクリスマスマーケット完全ガイド"
 summary: "ニュルンベルクのクリストキンドレスマルクト2026を5会場の地図と写真で紹介。中央広場、子どもの市、姉妹都市、地域産品、フォイヤーツァンゲンボウレの会期・営業時間、名物、徒歩コース、子連れの体験と年末の営業を案内します。"
 official_sources:
+  - title: "WinterDorf運営者：年末休業、観覧車の券と車いす対応（2026年12月27日確認）"
+    url: "https://www.winterdorf-nuernberg.de/"
+  - title: "ニュルンベルク公式案内：中央広場の2027年開催期間（2026年12月27日確認）"
+    url: "https://www.christkindlesmarkt.de/en/"
   - title: "メイン市：2026年の会期・営業時間（2026年12月6日確認）"
     url: "https://www.christkindlesmarkt.de/"
   - title: "子どもの市：2026年の通常・年末営業時間（2026年12月6日確認）"
@@ -40,7 +44,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-23"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/"
 official_url: "https://www.christkindlesmarkt.de/"
@@ -299,6 +303,14 @@ image_credit: "© Florian Trykowski"
 12月25・26日の⑤は主催者が11:00〜23:00と案内しています。[主催者の営業時間（12月24日確認）](https://www.nuernberger-feuerzangenbowle.de/)
 
 ⑤の12月31日は主催者が「Open End」としています。翌年1月に通常営業するという意味ではなく、**2027年1月の継続開催は案内されていません**。当日の変更や特別な参加条件は[主催者サイト](https://www.nuernberger-feuerzangenbowle.de/)で確認してください。
+
+### 1月2日〜9日ならヤコプ広場の観覧車へ
+
+①の中央広場とは別に、地下鉄U1のWeißer Turm駅そばのヤコプ広場（Jakobsplatz）にWinterDorfがあります。2027年1月9日までで、12月31日と1月1日は休み。通常11〜21時、金・土は22時までです。1月2日（土）以降はこの広場を目的地にして、観覧車と旧市街の散策を組み合わせられます。
+
+広場への入場は無料。観覧車は大人6ユーロ、身長1.40mまでの子ども4ユーロで、切符は現地の窓口で買います。主催者によれば全ゴンドラが車いす対応です。次の中央広場の本市は、公式案内では2027年11月26日〜12月24日です。
+
+[WinterDorfの営業日・観覧車料金](https://www.winterdorf-nuernberg.de/) ／ [中央広場の2027年開催予定](https://www.christkindlesmarkt.de/en/)（2026年12月27日確認）
 
 ## 赤白の屋根とクリストキントの伝統
 

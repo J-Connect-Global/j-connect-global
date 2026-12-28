@@ -168,6 +168,10 @@
   "市街地から見たベルリン大聖堂のドーム": "The dome of Berlin Cathedral seen from the city",
   "博物館島付近のシュプレー川を進む観光船": "Sightseeing boat on the Spree near Museum Island",
   "閉館が近ければ、川辺から大聖堂のドームや橋を眺めて初日を終えてもいいでしょう。さらに東へ歩くときは、テレビ塔が方角の目印です。地下鉄ならムゼウムスインゼル駅からU5で次のローテス・ラートハウス駅へ。駅名は赤れんがの市庁舎に由来します。": "If the museums are about to close, finish the afternoon by the Spree, with views of the bridges and the cathedral dome. The TV Tower is a useful landmark if you continue east. Alternatively, ride the U5 one stop from Museumsinsel to Rotes Rathaus, named for the red-brick town hall.",
+  "大聖堂から南へ橋を渡ると、フンボルト・フォーラムです。建物は2026年12月31日10:30〜16:00、2027年1月1日12:00〜18:30。大晦日は常設展「BERLIN GLOBAL」が休みなので、入る展示を先に選びましょう。": "Cross the bridge south from the cathedral to the Humboldt Forum. The building opens 10:30–16:00 on 31 December 2026 and 12:00–18:30 on 1 January 2027. BERLIN GLOBAL is closed on New Year’s Eve, so check which exhibition you want before setting out.",
+  "館内の年末年始案内": " Building holiday hours",
+  "大聖堂を上から眺める屋上はエレベーターで行けます。通常券は12月中€3、元日から€5。雪や凍結で閉まることがあるため、建物の開館時間と屋上券の空き枠をそれぞれ確認。": "Take the lift to the rooftop terrace for a view over the cathedral. A standard ticket costs €3 through December and €5 from New Year’s Day. Snow or ice can close the terrace, so check the building hours and available rooftop slots separately.",
+  "屋上の料金・予約": " Rooftop tickets and access",
   "青空にそびえるベルリンのテレビ塔": "Berlin’s television tower against a blue sky",
   "赤レンガのベルリン市庁舎": "Berlin’s red-brick Town Hall",
   "⑦ ベルリンの壁記念館｜玄関の前が国境になった通り": "7. Berlin Wall Memorial – a border on the doorstep",
@@ -207,6 +211,8 @@
   "アイゼンバーン通り42・43番地にあるマルクトハレ・ノインの外観（2012年撮影）。": "Markthalle Neun at Eisenbahnstraße 42–43, photographed in 2012.",
   "街の今の暮らしに触れるなら、市場を目的地にする方法もあります。地下鉄U1のゲルリッツァー・バーンホーフ駅（Görlitzer Bahnhof）が最寄りのマルクトハレ・ノインは、最初の開業から120年後の2011年に再び開いた屋内市場です。": "For a slice of everyday life, make the market your destination. Take the U1 to Görlitzer Bahnhof for Markthalle Neun. This covered market reopened in 2011, 120 years after it first opened its doors.",
   "野菜やパンを見て歩くなら、公式サイトの「Marktzeiten」（市場の時間）で「Wochenmarkt」（週市）のある日を選びます。「Türzeiten」は建物の扉が開いている時間で、すべての店が営業する時間とは限りません。土曜に市場、日曜に①から⑥の順に入れ替えるのも一案です。": "For stalls selling produce and bread, look for “Wochenmarkt” under “Marktzeiten” on the market’s website. “Türzeiten” tells you when the doors are open. Some stalls keep shorter hours. You could swap the days, taking in the market on Saturday and walking ① to ⑥ on Sunday.",
+  "2026年12月31日は小規模な市場が10〜16時、2027年1月1日は休みです。1月2日（土）は10〜18時の大きな市場へ。元日に市場を予定していたら、⑦ベルナウアー通りの屋外展示を先に回し、市場は翌日に組み替えられます。": "On 31 December 2026, the smaller market runs from 10:00 to 16:00. The hall is closed on 1 January 2027, and the larger Saturday market runs from 10:00 to 18:00 on 2 January. If you had planned to visit the market on New Year’s Day, walk the outdoor exhibition on Bernauer Strasse at ⑦ first and save the market for the next day.",
+  "マルクトハレ・ノインの市場カレンダー（2026年12月26日確認）": "Markthalle Neun market calendar (checked 26 December 2026)",
   "年末年始の休館と最終入場": "Christmas and New Year closures and last admission",
   "施設": "Venue",
   "2026年12月24〜28日": "24–28 December 2026",
@@ -257,5 +263,7 @@
   "VBBの2027年運賃表（PDF）": "VBB’s 2027 fares (PDF)",
   "（12月24日確認）": " (checked 24 December)",
   "／ 作者：JoachimKohler-HB ／ 利用条件：": " / Creator: JoachimKohler-HB / Licence: ",
-  "最終更新: 2026-12-24": "Last updated: 24 December 2026"
+  "最終更新: 2026-12-24": "Last updated: 24 December 2026",
+  "フンボルト・フォーラム｜年末年始の館内開館（2026年12月27日確認）": "Humboldt Forum – holiday opening hours (checked 27 December 2026)",
+  "フンボルト・フォーラム｜屋上券の料金・積雪時の案内（2026年12月27日確認）": "Humboldt Forum – rooftop tickets and winter access (checked 27 December 2026)"
 }

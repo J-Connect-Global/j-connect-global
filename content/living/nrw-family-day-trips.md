@@ -8,7 +8,7 @@ summary: "NRWの子連れお出かけ先30施設の料金・駐車場・ベビ�
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
+updated_at: "2026-12-27"
 last_verified: "2026-11-29"
 next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/nrw-family-day-trips/"
@@ -54,9 +54,11 @@ official_sources:
 
 | 過ごし方 | 家族4人の入場予算 | 冬の開館時間と注意点 |
 | --- | --- | --- |
-| デュッセルドルフのアクアツォーで魚を観察 | 実子・孫の家族券は窓口€22、前売€24（いずれも任意の保護寄付€2込み） | 通常10〜18時。12月24・25・31日と1月1日は休館。雨が強ければ北公園を組み込まず帰れる |
-| K20の「Playground」で登る、組む、想像する | 遊び場のみ大人各€5、子ども無料で計€10 | 2027年5月9日までの企画。土日祝の通常枠は11〜13時、13時30分〜15時30分、16〜18時。12月24・25・31日は美術館休館 |
-| ドルトムントのDASAで仕事の道具・機械を見比べる | 大人各€6、18歳以下無料で計€12 | 通常は平日9〜17時、土日祝10〜18時。2026年12月24・25・31日は休館、26日は開館 |
+| デュッセルドルフのアクアツォーで魚を観察 | 実子・孫の家族券は窓口€22、前売€24（いずれも任意の保護寄付€2込み） | 通常10〜18時。12月24・25・31日と1月1日は休館。1月2日は通常営業 |
+| K20の「Playground」で登る、組む、想像する | 遊び場のみ大人各€5、子ども無料で計€10 | 2027年5月9日まで。土日祝の通常枠は11〜13時、13時30分〜15時30分、16〜18時。遊び場は12月24・25・26・31日と2027年1月1日は休み |
+| ドルトムントのDASAで仕事の道具・機械を見比べる | 大人各€6、18歳以下無料で計€12 | 12月24・25・31日と2027年1月1日は休館。2027年からNRWの学校休暇中は10〜18時（臨時休館日を除く） |
+
+12月31日・1月1日はアクアツォーとDASA、K20のPlaygroundが休みです。1月2日（土）なら、幼児と魚を見るアクアツォー、小学生と仕事の道具を試せるDASAが候補です。3〜10歳とK20で遊ぶなら、出発前に人数分の時間指定券を確保しましょう。3施設の年末年始の営業時間は2026年12月27日に確認しました。 [アクアツォーの営業時間](https://aquazoo-duesseldorf.de/besuchen) ／ [K20と遊び場の開館日](https://www.kunstsammlung.de/de/visit/opening-hours) ／ [DASAの祝日・学校休暇の営業時間](https://www.dasa-dortmund.de/besuch)
 
 ### 幼児と市内で遊ぶなら、K20の靴下を忘れずに
 
@@ -68,7 +70,7 @@ official_sources:
 
 アクアツォーはNordpark/Aquazoo停留所から入館し、水槽を中心に見て同じ停留所から戻る半日案が組めます。館内にカフェはありません。食事の時間をまたぐなら先に食べてから入りましょう。改修中の陸上展示は一部のカエルやヤモリなどを見られないため、子どもの目当てが爬虫類なら出発前に展示状況を確認してください。[アクアツォーの来館・工事案内](https://aquazoo-duesseldorf.de/besuchen)
 
-DASAは、家族で普段の仕事について話しながら道具や機械を見るコース。車ならA40のDortmund-Barop出口から案内標識に従い、来館者用無料駐車場へ。電車ならS1のDortmund-Dorstfeld Südから徒歩数分ですが、**この駅は段差なしで移動できません**。ベビーカーなら447番バスの「Bundesanstalt für Arbeitsschutz und Arbeitsmedizin」停留所を目的地にして、往復の乗り継ぎを先に調べてください。12月26日は祝日ダイヤ。見たい展示がある日は休止区画も確認しましょう。[DASAの行き方・祝日と展示休止](https://www.dasa-dortmund.de/besuchsinfos/anfahrt-und-oeffnungszeiten) ／ [家族の入場予算](https://www.dasa-dortmund.de/besuchsinfos/preise)
+DASAは、家族で普段の仕事について話しながら道具や機械を見るコース。車ならA40のDortmund-Barop出口から案内標識に従い、来館者用無料駐車場へ。電車ならS1のDortmund-Dorstfeld Südから徒歩数分ですが、**この駅は段差なしで移動できません**。ベビーカーなら447番バスの「Bundesanstalt für Arbeitsschutz und Arbeitsmedizin」停留所を目的地にして、往復の乗り継ぎを先に調べてください。年末年始は日付を指定して休日ダイヤを確認してください。見たい展示がある日は休止区画も確認しましょう。[DASAの行き方・祝日と展示休止](https://www.dasa-dortmund.de/besuchsinfos/anfahrt-und-oeffnungszeiten) ／ [家族の入場予算](https://www.dasa-dortmund.de/besuchsinfos/preise)
 
 施設・料金・休館日の確認日は2026年11月29日です。冬休みの日取りは[NRWの学校休暇カレンダー](/germany/ja/living/nrw-school-holidays-2026-2027/)、休日に食事や買い物も予定している方は[クリスマス前後の営業日](/germany/ja/living/nrw-christmas-opening-hours-2026/)もご覧ください。
 
@@ -117,7 +119,7 @@ DASAは、家族で普段の仕事について話しながら道具や機械を�
 
 **幼児・小学生｜晴天・屋外中心｜車で30〜50分**
 
-コアラとふれあい動物園を先に地図上で選んでおくと、歩き疲れる前に目的の展示へ行ける。雨を避けられる水族館や動物舎は、冬季には園全体より先に閉まる。
+コアラやふれあい動物園は歩き疲れる前に。大晦日は窓口12時30分、動物舎13時、園14時まで。元日も開園し、冬季の通常時刻は窓口15時30分、動物舎16時、園16時30分までです。雨の日は9時30分開館の水族館を先に。年末年始の営業時間は2026年12月27日に公式案内で確認しました。
 
 - **施設・所在地**　Zoo Duisburg · Mülheimer Straße 273, 47058 Duisburg [地図](https://maps.google.com/?q=M%C3%BClheimer%20Stra%C3%9Fe%20273%2C%2047058%20Duisburg)
 - **料金・予約**　オンラインは大人€20、3〜17歳€11.50、大人2人＋子1人€49.50。窓口は入場券1枚につき手数料€1。表示額には任意の保護寄付を含む。 公式料金ページからオンラインショップへ。窓口購入可。
@@ -125,7 +127,7 @@ DASAは、家族で普段の仕事について話しながら道具や機械を�
 - **ベビーカー**　園内持込可。
 - **おむつ交換・授乳**　公式園内図に交換場所の表示あり。 専用室の有無は正門横の来園者窓口へ。
 
-公式案内　[料金・アクセス](https://zoo-duisburg.de/preise-oeffnungszeiten) ／ [園内図](https://zoo-duisburg.de/en/zooplan) ／ [来園者窓口](https://zoo-duisburg.de/kontakt)
+公式案内　[料金・アクセス](https://zoo-duisburg.de/preise-oeffnungszeiten) ／ [動物園の年末年始案内](https://zoo-duisburg.de/unser-zoo/aktuelles/detailansicht?cHash=1481df19e44310ef8ee227842136f50e&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=515) ／ [園内図](https://zoo-duisburg.de/en/zooplan) ／ [来園者窓口](https://zoo-duisburg.de/kontakt)
 
 ### ケルン動物園
 
@@ -314,7 +316,7 @@ KlimaErlebnisParkで身近な自然を観察する日と、体験館MutReiferei�
 
 **小学生、糸や工作に興味のある幼児｜屋内／晴天は公園も｜車で25〜40分**
 
-綿が糸になるまでを、紡績工場を営んだ一家の邸宅Herrenhausで見学。工場棟Hohe Fabrikは改修中で、2026年12月4日から屋根裏の光と糸の展示を部分公開予定。紡績機の常設展を目的にするなら公開範囲を確認したい。
+綿が糸になる実演は改修中も邸宅Herrenhausで見られます。工場棟Hohe Fabrikは2026年12月4日に屋根裏を部分公開。全館は2026年12月23日から2027年1月1日まで休館し、1月2日に再開。光と糸の展示「Entgrenzungen」は開館する土日祝に11時30分〜16時30分の毎時30分から。屋根裏へは工場棟の新しい屋外エレベーターを利用できます。紡績機の常設展は改修中です。展示の公開範囲と時刻は2026年12月27日にLVRで確認しました。
 
 - **施設・所在地**　Textilfabrik Cromford · Cromforder Allee 24, 40878 Ratingen [地図](https://maps.google.com/?q=Cromforder%20Allee%2024%2C%2040878%20Ratingen)
 - **料金・予約**　改修期間は金額を来館者が決める方式（Zahl, was Du willst）。有料ワークショップは別。 一般券は公式ショップまたは窓口。家族向け講座はイベント欄から日付を選ぶ。
@@ -322,7 +324,7 @@ KlimaErlebnisParkで身近な自然を観察する日と、体験館MutReiferei�
 - **ベビーカー**　邸宅裏にスロープ・エレベーター。中庭は石畳、邸宅の屋根裏の教室は階段のみ。
 - **おむつ交換・授乳**　交換台の公表を確認できず。 授乳室と交換台は窓口へ（02102 86449-205）。
 
-公式案内　[料金・家族向けプログラム](https://www.lvr.de/industriemuseum/textilfabrik-cromford/) ／ [アクセス・建物内の段差](https://www.lvr.de/industriemuseum/textilfabrik-cromford/besuch/) ／ [工場棟の部分公開](https://www.lvr.de/industriemuseum/textilfabrik-cromford/ausstellungen/entgrenzungen/)
+公式案内　[料金・家族向けプログラム](https://www.lvr.de/industriemuseum/textilfabrik-cromford/) ／ [アクセス・建物内の段差](https://www.lvr.de/industriemuseum/textilfabrik-cromford/besuch/) ／ [工場棟の部分公開](https://www.lvr.de/industriemuseum/textilfabrik-cromford/ausstellungen/entgrenzungen/) ／ [年末年始の休館・再開案内](https://www.lintorfer.eu/textilfabrik-letzte-oeffentliche-fuehrung/)
 
 ### アルテ・ドムバッハ製紙博物館
 

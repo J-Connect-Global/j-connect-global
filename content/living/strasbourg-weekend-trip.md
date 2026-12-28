@@ -8,7 +8,7 @@ summary: "ストラスブールを、大聖堂、川の産業、フランスと�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/strasbourg-weekend-trip/"
@@ -32,7 +32,10 @@ official_sources:
     url: "https://www.batorama.com/en/informations/access-and-contact"
   - title: "Visit Strasbourg：天文時計の見学案内（2026年12月15日確認）"
     url: "https://www.visitstrasbourg.fr/en/things-to-see-and-do/visiting/places-to-visit/other-places-to-visit/f223007613_the-astronomical-clock-strasbourg/"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+image_caption: "ヴォーバン堰から見たイル川とポン・クヴェール。三つの塔を目印にプティット・フランスへ歩けます。2015年7月撮影。"
+image: "/assets/img/living/strasbourg-vauban.webp"
+image_alt: "ヴォーバン堰から見たストラスブールの屋根付き橋とイル川"
+image_credit: "Elizaveta Butryn / Wikimedia Commons / CC BY-SA 4.0"
 ---
 
 # ストラスブール1泊2日｜旧市街とフランス・ドイツ文化をたどる
@@ -67,9 +70,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ヴォーバン堰と橋の塔は、水運だけでなく都市防衛を伝えます。川の流れを利用し、場合によっては周辺を冠水させて敵を防ぐ仕組みがありました。穏やかな遊覧船の風景の背後に、国境都市の緊張が残ります。
 
+:::photo-gallery
 ![ストラスブールの川沿いに建つ木組みの建物](/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp "プティット・フランス地区の川と伝統的な木組み家屋（2026年撮影）（撮影：J-Connect編集部）")
-
 ![プティット・フランス地区の花で飾られた木組み家屋](/assets/images/living/petite-france-flowers-editorial-photo.webp "プティット・フランス地区の花で飾られた木組み家屋（2026年撮影）（撮影：J-Connect編集部）")
+:::
 
 ## 大聖堂は市民が見上げた宇宙
 
@@ -79,9 +83,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 周辺の広場には商人の家や旧薬局などが並び、教会と日常の商業が近接します。大聖堂を孤立した名所としてではなく、職人、巡礼者、市場、政治を集めた都市の中心として眺めると、巨大さの意味が分かります。
 
+:::photo-gallery
 ![ストラスブール大聖堂の彫刻が並ぶ正面とバラ窓](/assets/images/living/strasbourg-cathedral-rose-window-editorial-photo.webp "ストラスブール大聖堂の正面に見える精緻な彫刻とバラ窓（2026年撮影）（撮影：J-Connect編集部）")
-
 ![木組みの建物の向こうに見えるストラスブール大聖堂](/assets/images/living/cathedral-square-street-editorial-photo.webp "木組みの建物の向こうに見えるストラスブール大聖堂（2026年撮影）（撮影：J-Connect編集部）")
+:::
 
 ## 所属が変わるたび、街は建て足された
 
@@ -105,13 +110,14 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 欧州地区の現代建築は、中世の旧市街とは大きく異なります。しかし、川、橋、国境を越える路面電車まで含めると、街が閉じた要塞から越境協力の拠点へ変化したことが見えます。制度に詳しくなくても、「なぜこの街なのか」という問いから欧州の歴史へ入れます。
 
+:::photo-gallery
 ![ストラスブールの欧州議会議事堂と加盟国旗](/assets/images/living/strasbourg-european-parliament-flags-editorial-photo.webp "ストラスブールの欧州議会の外観（2026年撮影）（撮影：J-Connect編集部）")
-
 ![欧州議会議事堂の円形の中庭](/assets/images/living/parliament-circular-courtyard-editorial-photo.webp "欧州議会議事堂の円形の中庭（2026年撮影）（撮影：J-Connect編集部）")
+:::
 
 ## 路面電車で歴史地区をつなぐ
 
-![ストラスブールの低床路面電車から降り、旧市街と新市街を歩く週末旅行者](/assets/images/living/strasbourg-tram-arrival-editorial-v1.webp "路面電車は中世の島、十九世紀の新市街、現代の国境地域を日常的につなぐ。AI生成の編集イメージ。実際の現地写真ではありません。")
+![夜のオム・ド・フェール電停で、交差する線路と円形の屋根](/assets/images/living/strasbourg-homme-de-fer-tram-stop-2022.webp "旧市街のトラム乗換地点、オム・ド・フェール。円い屋根の周りに乗り場があるので、案内板には行き先も表示されているか確かめましょう。2022年4月撮影。")
 
 ストラスブールの路面電車は、中心部の自動車交通を減らし、公共空間を歩行者へ戻す都市政策と結び付いています。路線の一部はライン川を越えてドイツ側へ続き、かつて争われた国境を日常の通勤・買物で越えられます。
 

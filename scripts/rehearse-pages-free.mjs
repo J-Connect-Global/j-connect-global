@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { parse } from 'parse5';
+import { createServer } from 'node:http';
 import { chromium, webkit } from '@playwright/test';
 import { familySlugs, routeSlot, resolveAd, validateConfig } from '../assets/js/advertising-policy.mjs';
 
@@ -628,39 +629,90 @@ async function checkWebKit(local) {
       console.log('WebKit local packed audio passed',width,status);
       await page.close();
     }
-    // A real local HTTP 200 on a range request can prevent seeking. Report each
-    // asset independently so that a codec limitation does not hide other results.
-    for(const film of videos){
-      const page=await browser.newPage({serviceWorkers:'block'});
-      await page.route('**/*',route=>{
-        const req=route.request();
-        if(req.url()===local+'/test-video')return route.fulfill({contentType:'text/html',body:'<!doctype html><video muted playsinline></video>'});
-        if(req.url()!==local+'/'+film.path||!['GET','HEAD'].includes(req.method()))return route.abort();
-        return route.continue();
-      });
-      await page.goto(local+'/test-video');
-      const result=await page.evaluate(path=>new Promise(resolve=>{
-        const video=document.querySelector('video');
-        let phase='start', goal=0;
-        const finish=status=>{clearTimeout(timer);resolve({status,phase,code:video.error?.code||0});};
-        const timer=setTimeout(()=>finish('timeout'),15000);
-        video.onerror=()=>finish('media-error');
-        video.onplaying=()=>{
-          if(phase==='start' && Number.isFinite(video.duration) && video.duration>2) {
-            video.pause(); goal=video.duration*0.65; phase='seek'; video.currentTime=goal;
-          }
-        };
-        video.onseeked=()=>{
-          if(phase!=='seek'||Math.abs(video.currentTime-goal)>1)return;
-          phase='resume'; video.play().catch(()=>finish('resume-error'));
-        };
-        video.ontimeupdate=()=>{if(phase==='resume'&&!video.paused&&video.currentTime>goal+0.15)finish('passed');};
-        video.muted=true;video.src=path;video.play().catch(()=>finish('play-error'));
-      }),'/'+film.path);
-      console.log('WebKit local video diagnostic',film.path,JSON.stringify(result));
-      if(result.status!=='passed')console.warn('Video migration blocked: WebKit did not complete playback and seek.');
-      await page.close();
-    }
+    // Exercise native media networking without Playwright request interception.
+    // The control server exposes only the same four local MP4s, with byte ranges.
+    const mp4s=new Map();
+    for(const film of videos) mp4s.set('/'+film.path,await readFile(join(site,film.path)));
+    const server=createServer((req,res)=>{
+      if(req.url==='/robots.txt') {
+        res.writeHead(200,{'Content-Type':'text/plain'}).end('User-agent: *\nDisallow: /');
+        return;
+      }
+      const data=mp4s.get(req.url);
+      if(!data || !['HEAD','GET'].includes(req.method)) {res.writeHead(404).end();return;}
+      const headers={'Content-Type':'video/mp4','Accept-Ranges':'bytes','Cache-Control':'no-store'};
+      const range=req.headers.range;
+      let first=0,last=data.length-1;
+      if(range){
+        const m=/^bytes=(\d+)-(\d*)$/.exec(range);
+        if(m){first=Number(m[1]);if(m[2])last=Math.min(Number(m[2]),last);}
+        if(!m || first>last) {
+          res.writeHead(416,{'Content-Range':'bytes */'+data.length}).end();return;
+        }
+        headers['Content-Range']='bytes '+first+'-'+last+'/'+data.length;
+      }
+      headers['Content-Length']=String(last-first+1);
+      res.writeHead(range?206:200,headers);
+      res.end(req.method==='HEAD'?undefined:data.subarray(first,last+1));
+    });
+    await new Promise((ok,fail)=>{server.once('error',fail);server.listen(0,'127.0.0.1',ok);});
+    const control='http://127.0.0.1:'+server.address().port;
+    try {
+      assert(mp4s.size>0);
+      for(const path of mp4s.keys()){
+        const probe=await fetch(control+path,{headers:{Range:'bytes=0-1'}});
+        assert.equal(probe.status,206);
+        assert(Buffer.from(await probe.arrayBuffer()).equals(mp4s.get(path).subarray(0,2)));
+      }
+      for(const mode of ['pages','range-control','full-blob']){
+        let passed=0;
+        for(const [path,data] of mp4s) {
+          const page=await browser.newPage({serviceWorkers:'block'});
+          const host=mode==='range-control'?control:local;
+          const doc=await page.goto(host+'/robots.txt');
+          assert.equal(doc.status(),200);
+          assert.equal(new URL(page.url()).origin,host);
+          await page.setContent('<!doctype html><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; connect-src \'self\'; media-src \'self\' blob:"><video muted playsinline></video>');
+          const result=await page.evaluate(async({path,mode,bytes})=>{
+            const video=document.querySelector('video');
+            let src=path;
+            if(mode==='full-blob'){
+              const response=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(20000)});
+              const blob=await response.blob();
+              if(response.status!==200||blob.size!==bytes||blob.type!=='video/mp4')throw Error('Unexpected full MP4');
+              src=URL.createObjectURL(blob);
+            }
+            try {
+              return await new Promise(resolve=>{
+                let phase='start', goal=0;
+                const finish=status=>{clearTimeout(timer);resolve({status,phase,code:video.error?.code||0});};
+                const timer=setTimeout(()=>finish('timeout'),15000);
+                video.onerror=()=>finish('media-error');
+                video.onplaying=()=>{
+                  if(phase==='start' && Number.isFinite(video.duration) && video.duration>2) {
+                    video.pause(); goal=video.duration*0.65; phase='seek'; video.currentTime=goal;
+                  }
+                };
+                video.onseeked=()=>{
+                  if(phase!=='seek'||Math.abs(video.currentTime-goal)>1)return;
+                  phase='resume'; video.play().catch(()=>finish('resume-error'));
+                };
+                video.ontimeupdate=()=>{if(phase==='resume'&&!video.paused&&video.currentTime>goal+0.15)finish('passed');};
+                video.muted=true;video.src=src;video.play().catch(()=>finish('play-error'));
+              });
+            } finally {
+              video.pause();video.removeAttribute('src');video.load();
+              if(mode==='full-blob')URL.revokeObjectURL(src);
+            }
+          },{path,mode,bytes:data.length});
+          console.log('WebKit local video diagnostic',mode,path,JSON.stringify(result));
+          if(result.status==='passed')passed++;
+          await page.close();
+        }
+        console.log('WebKit video summary',mode,passed,'of',mp4s.size);
+        if(mode==='pages'&&passed!==mp4s.size)console.warn('Video migration blocked: WebKit did not complete playback and seek.');
+      }
+    } finally {server.close();server.closeAllConnections();}
   } finally {await browser.close();}
 }
 async function rehearseHttp(stills=false) {

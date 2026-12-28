@@ -1,0 +1,88 @@
+name: Read-only public Christmas My Maps pin verification
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-public-christmas-map-pins-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  public-map-kml:
+    if: github.head_ref == 'qa/public-christmas-map-pins-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch publicly linked KML without credentials and compare numbered venues
+        run: |
+          python3 - <<'PY'
+          import json, io, re, sys, time, unicodedata, zipfile, urllib.request, urllib.error, urllib.parse, xml.etree.ElementTree as ET
+          cases=json.loads("[{\"id\":\"E004\",\"path\":\"/germany/ja/events/christmas-markets-duesseldorf/\",\"mid\":\"1oi9NfE9pHRwYlFsv1cGOKJPPT44f7gc\",\"expected\":7,\"bounds\":[51.22528,6.7712849378586,51.2276,6.7835],\"aliases\":[[\"Burgplatz\",\"Wheel of Vision\",\"ブルク広場\"],[\"Roncalli\",\"Weihnachtspromenade\",\"ロンカリ\"],[\"Altstadt-Markt\",\"Altstadt Markt\",\"旧市街マーケット\"],[\"Märchen-Markt\",\"Märchenmarkt\",\"メルヘン\"],[\"Kö-Bogen\",\"Kö Bogen\",\"ケーボーゲン\"],[\"Schadow\",\"シャドー\"],[\"Winter Village\",\"ウィンター・ヴィレッジ\",\"Königsallee\"]]},{\"id\":\"E021\",\"path\":\"/germany/ja/events/cologne-christmas-markets-2026-guide/\",\"mid\":\"1MeGmEzPOmwPvip1HJgMSfRJ8yp7K45w\",\"expected\":9,\"bounds\":[50.9318753,6.93515,50.947876,6.9639858],\"aliases\":[[\"Kölner Dom\",\"Cologne Cathedral\",\"ケルン大聖堂\"],[\"Alter Markt\",\"アルター・マルクト\"],[\"Heumarkt\",\"ホイマルクト\"],[\"Schokoladenmuseum\",\"Chocolate Museum\",\"チョコレート博物館\"],[\"Markt der Engel\",\"Angels’ Market\",\"天使の市場\"],[\"Nikolausdorf\",\"Rudolfplatz\",\"ニコラウス村\"],[\"Stadtgarten\",\"シュタットガルテン\"],[\"MediaPark\",\"メディアパーク\"],[\"HEAVENUE\",\"Friesenplatz\"]]},{\"id\":\"E022\",\"path\":\"/germany/ja/events/aachen-christmas-market-2026-guide/\",\"mid\":\"170slenKyVrj6dm5KRlP4-mrBuxbPBfs\",\"expected\":3,\"bounds\":[50.77448,6.0836944,50.7763889,6.08406],\"aliases\":[[\"市庁舎\",\"Markt\",\"Town Hall\"],[\"Katschhof\",\"カッチュホーフ\"],[\"Münsterplatz\",\"ミュンスター広場\"]]},{\"id\":\"E023\",\"path\":\"/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/\",\"mid\":\"1_pcjyhwmUjmFGyyzKeEc5lUDdieiBjE\",\"expected\":5,\"bounds\":[49.4530101,11.0763508,49.4552303,11.08006],\"aliases\":[[\"Hauptmarkt\",\"中央広場\"],[\"Hans-Sachs-Platz\",\"Kinderweihnacht\",\"子どものクリスマス\"],[\"Rathausplatz\",\"Sister Cities\",\"姉妹都市\"],[\"Original Regional\",\"St. Sebald\",\"地域産品\"],[\"Feuerzangenbowle\",\"Fleischbrücke\",\"フォイヤーツァンゲンボウレ\"]]},{\"id\":\"E030\",\"path\":\"/germany/ja/events/frankfurt-christmas-market-2026-guide/\",\"mid\":\"1HhngWnZMyrOkRQdI4XOBQOVcP_36tjY\",\"expected\":6,\"bounds\":[50.10934,8.67669,50.11349,8.6822],\"aliases\":[[\"Römerberg\",\"レーマーベルク\"],[\"Paulsplatz\",\"パウルス\"],[\"Hauptwache\",\"ハウプトヴァッヘ\"],[\"Roßmarkt\",\"Roß Markt\",\"Rossmarkt\",\"ロスマルクト\"],[\"Friedrich-Stoltze\",\"Rosa Weihnacht\",\"シュトルツェ\"],[\"Mainkai\",\"Fahrtor\",\"マイン川沿い\"]]},{\"id\":\"E031\",\"path\":\"/germany/ja/events/stuttgart-christmas-market-2026-guide/\",\"mid\":\"1A_pI6KPX-zMxG-7TH6mzYzyW9gL2jpw\",\"expected\":4,\"bounds\":[48.77516,9.17843,48.77847,9.18093],\"aliases\":[[\"Marktplatz\",\"マルクト広場\"],[\"Schillerplatz\",\"シラー広場\"],[\"Schlossplatz\",\"シュロス広場\"],[\"Karlsplatz\",\"カール広場\"]]},{\"id\":\"E032\",\"path\":\"/germany/ja/events/dresden-striezelmarkt-2026-guide/\",\"mid\":\"18T-3RryEDjrhRttzYRpPvOy50TNIPq4\",\"expected\":5,\"bounds\":[51.0458531,13.7364725,51.05811,13.74131],\"aliases\":[[\"Striezelmarkt\",\"Altmarkt\",\"シュトリーツェル\"],[\"Neumarkt\",\"ノイマルクト\"],[\"Stallhof\",\"Adventsspektakel\",\"中世のクリスマス\"],[\"Augustusmarkt\",\"Hauptstraße\",\"アウグストゥス\"],[\"Winterlichter\",\"Prager Straße\",\"イルミネーション\"]]},{\"id\":\"E035\",\"path\":\"/germany/ja/events/munich-christmas-markets-2026-guide/\",\"mid\":\"10_fsJQzHYUyk9w2j7KzgnPku10BcNi8\",\"expected\":7,\"bounds\":[48.13098,11.55114,48.1628785,11.5870169],\"aliases\":[[\"Marienplatz\",\"マリエン広場\"],[\"Petersplatz\",\"Kripperlmarkt\",\"クリッペ市\"],[\"Residenz\",\"Kaiserhof\",\"レジデンツ\"],[\"Wittelsbacherplatz\",\"中世風\"],[\"Tollwood\",\"Theresienwiese\",\"トールウッド\"],[\"Pink Christmas\",\"Stephansplatz\",\"ピンク・クリスマス\"],[\"Münchner Freiheit\",\"Schwabing\",\"シュヴァービング\"]]},{\"id\":\"E036\",\"path\":\"/germany/ja/events/berlin-christmas-markets-2026-guide/\",\"mid\":\"1TVjOm3fi9Z3t3mA0TIqOwut9gD45DQ8\",\"expected\":5,\"bounds\":[52.50488,13.29526,52.53929,13.41371],\"aliases\":[[\"Gendarmenmarkt\",\"ジャンダルメンマルクト\"],[\"Schloss Charlottenburg\",\"Charlottenburg Palace\",\"シャルロッテンブルク\"],[\"Rotes Rathaus\",\"Neptunbrunnen\",\"赤の市庁舎\"],[\"Breitscheidplatz\",\"Gedächtniskirche\",\"記念教会\"],[\"Kulturbrauerei\",\"Lucia\",\"ルチア\"]]},{\"id\":\"E037\",\"path\":\"/germany/ja/events/hamburg-christmas-markets-2026-guide/\",\"mid\":\"1iqijwGGl87Lk-XwngB9NwAuCpuHAXbs\",\"expected\":5,\"bounds\":[53.5492266,9.96475,53.55338,9.99675],\"aliases\":[[\"Rathausmarkt\",\"市庁舎前\"],[\"Jungfernstieg\",\"White Magic\",\"白いクリスマス\"],[\"Spielbudenplatz\",\"Santa Pauli\",\"サンタ・パウリ\"],[\"St. Petri\",\"聖ペトリ\"],[\"Fleetinsel\",\"フレートインゼル\"]]},{\"id\":\"E039\",\"path\":\"/germany/ja/events/neuss-christmas-markets-2026-guide/\",\"mid\":\"1pgwupJmgFHibg04b5uYku4ZyVmuJRnQ\",\"expected\":5,\"bounds\":[51.1974153,6.66303,51.21726,6.6993397],\"aliases\":[[\"Münsterplatz\",\"ミュンスター広場\"],[\"Am Konvent\",\"アム・コンヴェント\"],[\"Freithof\",\"フライトホーフ\"],[\"Further Nikolausmarkt\",\"ファーター・ニコラウス\"],[\"Rennbahn-Weihnacht\",\"レンバーン・ヴァイナハト\"]]}]")
+          def norm(s):
+              s=unicodedata.normalize("NFKD",s.casefold())
+              return "".join(c for c in s if c.isalnum() and not unicodedata.combining(c))
+          def get(url):
+              req=urllib.request.Request(url,headers={"User-Agent":"J-Connect-Global public map link QA (read-only)"})
+              with urllib.request.urlopen(req,timeout=20) as res:
+                  host=urllib.parse.urlparse(res.geturl()).hostname or ""
+                  if not (host=="google.com" or host.endswith(".google.com") or host.endswith(".googleusercontent.com")):
+                      raise ValueError("unexpected redirect host")
+                  data=res.read(4194305)
+                  if len(data)>4194304: raise ValueError("response exceeds 4 MiB")
+                  return data, res.status, res.headers.get("Content-Type","")
+          def tag(e): return e.tag.rsplit("}",1)[-1]
+          def inspect(case):
+              url="https://www.google.com/maps/d/kml?"+urllib.parse.urlencode({"mid":case["mid"],"forcekml":1})
+              try:
+                  data,status,ct=get(url)
+                  if data.startswith(b"PK"):
+                      with zipfile.ZipFile(io.BytesIO(data)) as z:
+                          file=next(i for i in z.infolist() if i.filename.lower().endswith(".kml"))
+                          if file.file_size>4194304: raise ValueError("KML exceeds 4 MiB")
+                          data=z.read(file)
+                  root=ET.fromstring(data)
+                  if tag(root)!="kml": raise ValueError("not a KML document")
+                  found=[]
+                  for p in root.iter():
+                      if tag(p)!="Placemark": continue
+                      pts=[c for c in p.iter() if tag(c)=="Point"]
+                      if not pts: continue
+                      label=next((c.text or "" for c in p if tag(c)=="name"), "")
+                      for point in pts:
+                          co=next((c.text or "" for c in point.iter() if tag(c)=="coordinates"),"")
+                          if not co.strip(): continue
+                          try:
+                              lon,lat=map(float,co.strip().split()[0].split(",")[:2])
+                          except Exception: continue
+                          found.append((label,lat,lon))
+                  bounds=case["bounds"]
+                  matched=[]; ambiguous=[]; numbered=[]; out=[]; unmatched=0
+                  for label,lat,lon in found:
+                      key=norm(label)
+                      match=[i+1 for i,als in enumerate(case["aliases"]) if any(norm(a) in key for a in als)]
+                      # When a generic name is also a substring of a more specific venue, prefer the unique longest matching alias.
+                      if len(match)>1:
+                          lens={i:max(len(norm(a)) for a in case["aliases"][i-1] if norm(a) in key) for i in match}
+                          top=max(lens.values())
+                          match=[i for i in match if lens[i]==top]
+                      if len(match)!=1:
+                          unmatched+=1
+                          if len(match)>1: ambiguous.append(match)
+                          continue
+                      num=match[0]; matched.append(num)
+                      n=re.match(r"^\s*([0-9]+)(?=\D|$)",unicodedata.normalize("NFKC",label))
+                      if n and int(n.group(1))==num: numbered.append(num)
+                      if not (bounds[0]-.003<=lat<=bounds[2]+.003 and bounds[1]-.003<=lon<=bounds[3]+.003): out.append(num)
+                  expected=list(range(1,case["expected"]+1))
+                  ok=sorted(matched)==expected and sorted(numbered)==expected and not unmatched and not out and len(found)==case["expected"]
+                  return {"id":case["id"],"http":status,"kml":True,"expected":case["expected"],"points":len(found),"matched":sorted(matched),"numbered":sorted(numbered),"unmatchedPoints":unmatched,"ambiguous":ambiguous,"outsideBounds":out,"pass":ok}
+              except urllib.error.HTTPError as e: return {"id":case["id"],"http":e.code,"kml":False,"pass":False,"error":"HTTP access failed"}
+              except Exception as e: return {"id":case["id"],"kml":False,"pass":False,"error":type(e).__name__}
+          results=[]
+          for case in cases:
+              result=inspect(case)
+              results.append(result)
+              print(json.dumps(result,ensure_ascii=False),flush=True)
+              time.sleep(.5)
+          print(json.dumps({"maps":len(results),"usableKml":sum(bool(r.get("kml")) for r in results),"fullyMatched":sum(r["pass"] for r in results),"expectedPoints":sum(c["expected"] for c in cases),"pointCount":sum(r.get("points",0) for r in results),"matchedVenueCount":sum(len(r.get("matched",[])) for r in results),"numberedVenueCount":sum(len(r.get("numbered",[])) for r in results)}),flush=True)
+          sys.exit(0 if all(r["pass"] for r in results) else 1)
+          PY

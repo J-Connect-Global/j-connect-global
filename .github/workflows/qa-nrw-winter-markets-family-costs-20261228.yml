@@ -69,7 +69,7 @@ jobs:
                   await toc.click({timeout:8000});
                   assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(await toc.getAttribute('href')));
                   const photo = content.locator(article.photo?'a.article-inline-image-zoom[href*="'+article.photo+'"]':'a.article-inline-image-zoom').filter({visible:true}).first();
-                  if (article.gallery) await content.locator('.is-gallery-ready[data-article-gallery]').filter({has:photo}).first().waitFor({state:'visible',timeout:15000});
+                  if (article.gallery) await content.locator('.is-gallery-ready[data-article-gallery]').filter({has:page.locator('a.article-inline-image-zoom[href*="'+article.photo+'"]')}).first().waitFor({state:'visible',timeout:15000});
         await photo.scrollIntoViewIfNeeded();
                   const image=photo.locator('img');
                   assert(await image.evaluate(async img=>{await img.decode(); return img.naturalWidth>0&&img.alt.length>0;}));

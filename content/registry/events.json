@@ -2701,6 +2701,14 @@
       {
         "title": "ドイツ鉄道：全国交通券の利用範囲",
         "url": "https://www.bahn.de/angebot/regio/deutschland-ticket"
+      },
+      {
+        "title": "ベルギー国鉄国際列車：アントワープ―ケルンの経路と乗り換え",
+        "url": "https://www.b-europe.com/EN/Routes/Antwerp-Cologne"
+      },
+      {
+        "title": "ベルギー国鉄：ブリュッセル空港駅の追加料金と改札",
+        "url": "https://www.belgiantrain.be/en/tickets-and-railcards/airports/brussels-airport/"
       }
     ],
     "related_articles": [
@@ -2725,7 +2733,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-09-18",
-    "updated_at": "2026-09-18",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/cologne-antwerp-direct-ice-2026/",
     "official_url": "https://www.b-europe.com/EN/Trains/ICE",
@@ -3561,7 +3569,7 @@
     },
     "title": "ドイツの日曜日はなぜこんなに静か？｜お店が閉まる理由と、日曜に開いている場所",
     "category": "暮らし・買い物",
-    "summary": "ドイツでは日曜日にスーパーも洋服店も閉まります。その背景にある憲法の「日曜日の保護」、州ごとの閉店法、年に数回の日曜営業日、芝刈り機の音まで含めた「静かな日曜」の仕組みを、ノルトライン＝ヴェストファーレン州（NRW）を例に紹介します。",
+    "summary": "ドイツの日曜・祝日の買い物事情をNRWの例で解説。駅の売店、パン屋、当番薬局、日曜営業日の確認方法と、店が閉まる理由を整理します。",
     "published_at": "2026-10-26",
     "last_verified": "2026-10-26",
     "tags": [
@@ -3573,7 +3581,7 @@
       "NRW",
       "祝日"
     ],
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "germany-winter-time-2026",
       "german-bread-culture",
@@ -3618,12 +3626,21 @@
       {
         "title": "バイエルン州：閉店法の施行日・第13条",
         "url": "https://www.gesetze-bayern.de/Content/Document/BayLadSchlG/True"
+      },
+      {
+        "title": "dm：デュッセルドルフ中央駅店の営業時間（2026年12月27日確認）",
+        "url": "https://www.dm.de/store/D10G/D%C3%BCsseldorf"
+      },
+      {
+        "title": "aponet：連邦薬剤師会の当番薬局データによる検索（2026年12月27日確認）",
+        "url": "https://www.aponet.de/notdienstsuche"
       }
     ],
     "image": "/assets/img/events/germany-sunday-rest-shops-closed.webp",
     "image_alt": "日曜の朝、店が閉まったドイツの旧市街の通り",
     "image_caption": "AI生成の編集イメージ。日曜の朝、店が閉まったドイツの旧市街の通り。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツの日曜日｜開いている店・スーパーの閉店と例外"
   },
   {
     "slug": "germany-autobahn-speed-limit",
@@ -4323,7 +4340,7 @@
     },
     "title": "ドイツの鉄道はなぜ遅れる？｜長距離列車の定時率60%の意味と、遅れたときにお金が戻るしくみ",
     "category": "交通・車",
-    "summary": "「ドイツの電車は時間どおりに来ない」とよく言われます。ドイツ鉄道によると、2025年の長距離列車の定時率は60.1%。「6分未満」という定時の基準、遅れの主な原因、進行中の大規模改修、そして60分以上遅れたときに運賃の一部が戻るEUの乗客の権利まで、数字で整理します。",
+    "summary": "ドイツ鉄道の2025年定時率60.1%の意味、遅れの原因、60分・120分遅延時の補償、乗り継ぎや申請の注意点を整理します。",
     "published_at": "2026-10-27",
     "last_verified": "2026-12-15",
     "tags": [
@@ -4376,7 +4393,8 @@
     "image": "/assets/img/events/deutsche-bahn-delays-why.webp",
     "image_alt": "ドイツの鉄道駅で運行状況を確認しながら待つ旅行者",
     "image_caption": "AI生成の編集イメージ。ドイツの鉄道駅で運行状況を確認しながら待つ旅行者。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツ鉄道の遅延｜理由・定時率・補償請求"
   },
   {
     "slug": "german-wine-regions-guide",
@@ -11746,7 +11764,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-22",
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-22",
     "next_review": "2027-11-15",
     "canonical_url": "/germany/ja/events/columns/germany-flour-types-405-550/",

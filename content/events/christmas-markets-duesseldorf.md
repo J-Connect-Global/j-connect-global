@@ -42,7 +42,7 @@ tags: ["クリスマスマーケット", "デュッセルドルフ", "2026年12�
 published: true
 status: "published"
 source_type: "manual"
-updated_at: "2026-12-06"
+updated_at: "2026-12-27"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/christmas-markets-duesseldorf/"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
@@ -346,6 +346,12 @@ image_credit: "Düsseldorf Tourismus"
 車なら、市内中心部に入る前にパーク・アンド・ライドも検討しましょう。市は西側のHaus MeerやHeerdter Krankenhaus、南側のSüdparkなどから公共交通へ乗り換える方法を案内しています。利用日・駐車条件と乗車券を確認し、駐車場だけを目的地に設定しないことが大切です。
 
 12月12日・19日・28日には、ケーニヒスアレー周辺などで交通規制が予定されています。中心部の駐車場を使う場合は、[市の最新アクセス案内](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2)と[駐車場の空き状況](https://vtmanager.duesseldorf.de/info/?parkquartier#main)を出発前に確認してください。帰りの経路は行き先の会場に合わせて選び、必ずしも出発駅まで歩いて戻る必要はありません。
+
+### 12月28日に西側から来るなら、中心部の手前で乗り換える
+
+市は12月28日、ケーニヒスアレー北側などでおおむね11〜19時に車の通行を規制します。ライン川の西側から車で来るなら、市が案内するHaus Meer（メーアブッシュ）のP+RでU70・U76に乗り換え、Heinrich-Heine-Alleeへ。オペラ座側へ回る路線バスなど、当日の変更は下の案内で確認できます。
+
+[市の規制とP+Rの案内](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2) ／ [12月28日の停留所と年末年始の交通](/germany/ja/events/nrw-christmas-markets-after-christmas-2026/)（2026年12月27日確認）
 
 ## 混雑・防寒・子ども連れの実用情報
 

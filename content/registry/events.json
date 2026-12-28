@@ -98,7 +98,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "tags": [
       "クリスマスマーケット",
@@ -7348,6 +7348,14 @@
     "summary": "ニュルンベルクのクリストキンドレスマルクト2026を5会場の地図と写真で紹介。中央広場、子どもの市、姉妹都市、地域産品、フォイヤーツァンゲンボウレの会期・営業時間、名物、徒歩コース、子連れの体験と年末の営業を案内します。",
     "official_sources": [
       {
+        "title": "WinterDorf運営者：年末休業、観覧車の券と車いす対応（2026年12月27日確認）",
+        "url": "https://www.winterdorf-nuernberg.de/"
+      },
+      {
+        "title": "ニュルンベルク公式案内：中央広場の2027年開催期間（2026年12月27日確認）",
+        "url": "https://www.christkindlesmarkt.de/en/"
+      },
+      {
         "title": "メイン市：2026年の会期・営業時間（2026年12月6日確認）",
         "url": "https://www.christkindlesmarkt.de/"
       },
@@ -7420,7 +7428,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/",
     "official_url": "https://www.christkindlesmarkt.de/",
@@ -8226,7 +8234,7 @@
       "アドベント",
       "冬"
     ],
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "christmas-market-phrases",
       "christmas-market-food-guide",
@@ -8242,6 +8250,10 @@
     "event_date": "2026-11-25〜2026-12-23",
     "official_url": "https://www.stuttgarter-weihnachtsmarkt.de/",
     "official_sources": [
+      {
+        "title": "VVS：大みそかのSchlossplatz駅通過・代替駅（2026年12月27日確認）",
+        "url": "https://www.vvs.de/en/connections-and-mobility/current-notes/timetable-changes/detail?cHash=cc0712cfd3d1c70dab65abf3248b031a&tx_vvsems_ems%5Baction%5D=showDetail&tx_vvsems_ems%5Bcontroller%5D=Main&tx_vvsems_ems%5BemsId%5D=ems-29723"
+      },
       {
         "title": "主催者：2026年の会期・営業時間（2026年12月6日確認）",
         "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/"

@@ -44,6 +44,10 @@ official_sources:
     url: "https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2026/2026.12.09_0229-01_av_mitfuehrverbot_pyrotechnik.pdf"
   - title: "ドイツ連邦環境庁｜花火と粒子状物質（12月17日更新・12月27日確認）"
     url: "https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk"
+  - title: "ケルン市｜大晦日の道路・橋の通行規制（12月28日確認）"
+    url: "https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester"
+  - title: "KVB｜大晦日のシェア車両の貸出・返却制限（12月28日確認）"
+    url: "https://www.kvb.koeln/unternehmen/presse/pressemitteilungen.html?view=1903"
 related_articles: ["germany-events-2027", "germany-public-holidays-by-state", "nrw-christmas-opening-hours-2026", "germany-new-year-family-trips", "christmas-new-year-greetings"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -55,7 +59,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-27"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/columns/germany-silvester-fireworks-rules/"
 official_url: "https://www.duesseldorf.de/stadtrecht/3/32/2023"
@@ -77,8 +81,8 @@ image_credit: "J-Connect"
 
 | どんな夜にしたい？ | 場所と現地時刻 | 料金・予約 |
 | --- | --- | --- |
-| デュッセルドルフで夕食前に第九を聴く | Tonhalle、19:00開演、20:30ごろ終演 | 完売（12月26日確認）。[主催者の公演詳細](https://www.heinersdorff-konzerte.de/de/konzerte/silvesterkonzert/1819) |
-| ケルンでオーケストラを聴く | Kölner Philharmonie、17:00開場、18:00開演、20:00ごろ終演 | 12〜97ユーロ、販売手数料込み。[公演・座席を選ぶ](https://www.koelner-philharmonie.de/de/konzerte/silvesterkonzert/9336) |
+| デュッセルドルフで夕食前に第九を聴く | Tonhalle、19:00開演、20:30ごろ終演 | 完売（12月28日再確認）。主催者のキャンセル待ちあり。[主催者の公演詳細](https://www.heinersdorff-konzerte.de/de/konzerte/silvesterkonzert/1819) |
+| ケルンでオーケストラを聴く | Kölner Philharmonie、17:00開場、18:00開演、20:00ごろ終演 | 12〜97ユーロ、立ち見21ユーロ（手数料込み）。空席は予約画面で確認。[公演・座席を選ぶ](https://www.koelner-philharmonie.de/de/konzerte/silvesterkonzert/9336) |
 | 食事と午前0時のライン川を楽しむ | デュッセルドルフ発着のKD年越し船、19:00乗船開始、20:00出航、翌1:00帰港予定、2:00終了 | 完売（12月26日確認）。[KDの乗船案内](https://www.k-d.com/produkt/all-inclusive-silvesterfahrt-duesseldorf/) |
 | 大聖堂周辺を歩く | 大聖堂周辺のローマ・ゲルマン博物館とDomhotelの外壁への光の投影。18:30〜翌1:00ごろ、午前0時に特別な演出 | ステージ・音楽プログラムはありません。[12月22日のケルン市の詳細発表](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/gemeinsam-leuchten-zusammen-leben) |
 
@@ -148,8 +152,10 @@ image_credit: "J-Connect"
 
 デュッセルドルフ：Rheinbahnは多くのバスで21時〜翌5時に特別ダイヤを予定しています。U76の夜間便はクレーフェルト（Rheinstraße）まで、U79はデュイスブルク方面に30分間隔で運行する案内です。
 
-ケルン：KVBの路面電車は夕方の15分間隔を翌2時15分ごろまで延長し、その後は夜間30分間隔の予定です。ドイツァー橋（Deutzer Brücke）は22時30分〜翌1時30分に閉鎖される可能性があり、閉鎖時は1・7・9番が分断されます。ライン川を渡る際は運行案内を確認し、3・4番（Neumarkt／Bf Deutz/Messeで乗り換え）も候補にしてください。
+ケルン：KVBの路面電車は夕方の15分間隔を翌2時15分ごろまで延長し、その後は夜間30分間隔の予定です。KVBによると、ドイツァー橋（Deutzer Brücke）の路面電車は22時30分〜翌1時30分に運行が分断される可能性があり、対象は1・7・9番です。ライン川を渡る際は運行案内を確認し、3・4番（Neumarkt／Bf Deutz/Messeで乗り換え）も候補にしてください。 バス132・133番は翌1時45分まで15分間隔、その後は132番のみ30分間隔です。
 
-[Rheinbahn｜年末年始の運行情報](https://www.rheinbahn.de/fahren/verbindungen/weihnachten) · [KVB｜年末年始の運行情報](https://www.kvb.koeln/aktuelles/weihnachten.html)
+市の規制案内によると、ホーエンツォレルン橋は31日18時から歩行者・自転車の通行が両方向とも禁止されます。ドイツァー橋は20時ごろからHeumarkt方面の自動車通行が止まり、混雑次第で歩行者・自転車と橋の南側も規制されます。車・徒歩・路面電車では規制時間が異なります。シェア自転車や電動キックボードなども大聖堂・旧市街、Deutzの川辺、対象の橋周辺で貸出・返却が制限されます。移動の直前に公式の規制地図と乗換案内を確認してください。
 
-**情報確認日：2026年12月26日。** デュッセルドルフは市の12月21日付案内、ケルンは市の当年案内と区域図を照合しました。12月27日にケルンの照明時刻、両市の交通、連邦環境庁の排出量を追加確認しました。完売表示と交通の案内は変更されることがあるため、出発前に最新情報を確認してください。
+[Rheinbahn｜年末年始の運行情報](https://www.rheinbahn.de/fahren/verbindungen/weihnachten) · [KVB｜年末年始の運行情報](https://www.kvb.koeln/aktuelles/weihnachten.html) · [ケルン市の通行規制地図](https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester) · [KVBのシェア車両制限](https://www.kvb.koeln/unternehmen/presse/pressemitteilungen.html?view=1903)
+
+**情報確認日：2026年12月26日。** デュッセルドルフは市の12月21日付案内、ケルンは市の当年案内と区域図を照合しました。12月27日にケルンの照明時刻、両市の交通、連邦環境庁の排出量を追加確認しました。12月28日に公演の販売案内とケルン市の歩行者・車両規制、KVBの追加運行・シェア車両の制限を再照合しました。完売表示と交通の案内は変更されることがあるため、出発前に最新情報を確認してください。

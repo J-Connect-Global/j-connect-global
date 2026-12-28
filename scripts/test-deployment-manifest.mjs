@@ -41,6 +41,11 @@ try {
     ["en/events/columns/story", article, compact],
     ["en/events/news/not-an-article", "<main>\n   <p>List</p></main>", null],
     ["ja/events/columns/damaged", article + "\uFFFD", null],
+    ["ja/learn-german/hospital-phrases", article, compact],
+    ["en/learn-german/telephone-phrases", article, compact],
+    ["ja/learn-german", article, null],
+    ["en/learn-german/flashcards", "<main>\n   <div>Cards</div></main>", null],
+    ["ja/learn-german/tools/deck", article, null],
     ["ja/living/routes/family", article, null],
     ["en/advertising/example", article, null]
   ];

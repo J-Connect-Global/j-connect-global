@@ -1395,7 +1395,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "tags": [
       "子連れ",
@@ -1475,6 +1475,14 @@
       {
         "title": "ケルン市立博物館｜旧洋品店から博物館へ（2026年12月15日確認）",
         "url": "https://www.koelnisches-stadtmuseum.de/ausstellung/neuer-standort/"
+      },
+      {
+        "title": "ケルン動物園｜年末年始の営業時間・水族館（2026年12月28日確認）",
+        "url": "https://koelnerzoo.de/aktuell/"
+      },
+      {
+        "title": "ケルン交通局｜大みそか・元日の運行ダイヤ（2026年12月28日確認）",
+        "url": "https://www.kvb.koeln/aktuelles/weihnachten.html"
       }
     ],
     "disclaimer_type": "tourism",
@@ -6461,7 +6469,7 @@
       "税関",
       "2026年"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "dhl-packstation-guide",
       "dhl-delivered-but-not-received",
@@ -6507,6 +6515,22 @@
       {
         "title": "ドイツ税関：EU域外への郵便物の手続き",
         "url": "https://www.zoll.de/DE/Privatpersonen/Postsendungen-Internetbestellungen/Sendungen-in-einen-Nicht-EU-Staat/Verfahren/verfahren_node.html"
+      },
+      {
+        "title": "DHL：日本向け料金・標準所要日数・税関申告書の言語",
+        "url": "https://www.dhl.de/de/privatkunden/pakete-versenden/weltweit-versenden/land/japan.html"
+      },
+      {
+        "title": "日本郵便：2026年度の年末年始の配達予定",
+        "url": "https://www.post.japanpost.jp/newsrelease/pressrelease/31700310498.html"
+      },
+      {
+        "title": "DHL：国際小包の追跡・問題発生時の対応",
+        "url": "https://www.dhl.de/de/privatkunden/hilfe-kundenservice/themen/international/probleme-loesungen.html"
+      },
+      {
+        "title": "日本郵便：郵便追跡サービス",
+        "url": "https://www.post.japanpost.jp/receive/tracking/"
       }
     ],
     "image": "/assets/img/living/christmas-post-germany-to-japan-2026.webp",

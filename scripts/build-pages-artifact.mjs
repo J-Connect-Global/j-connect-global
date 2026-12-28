@@ -83,7 +83,7 @@ export async function compactStagedArticles(siteDir) {
   for (const lang of ["ja", "en"]) {
     // News and columns have one extra path level. Keep the scope explicit
     // so unrelated pages and other nested directories are never traversed.
-    for (const section of ["living", "events", "events/news", "events/columns"]) {
+    for (const section of ["living", "events", "events/news", "events/columns", "learn-german"]) {
       const dir = path.join(siteDir, "germany", lang, section);
       if (!await existsType(dir, "directory")) continue;
       for (const item of await readdir(dir, {withFileTypes: true})) {

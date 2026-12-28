@@ -112,7 +112,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 | --- | --- | --- |
 | 提出先に条件を聞く | Muss die Übersetzung von einem in Deutschland ermächtigten Übersetzer angefertigt werden? | 翻訳は、ドイツで認定された翻訳者が作ったものでなければなりませんか。 |
 | 翻訳者にスキャン可否を聞く | Können Sie die Übersetzung anhand eines Scans anfertigen, oder benötigen Sie das Original? | スキャンから翻訳できますか、それとも原本が必要ですか。 |
-| 綴りを指定する | Im Reisepass ist der Name so geschrieben: [Schreibweise]. Wie wird die Abweichung vom Original in der Übersetzung berücksichtigt? | パスポートでは名前がこのように表記されています。原本との違いを訳文でどのように扱うか教えてください。 |
+| 綴りを指定する | Die Schreibweise des Namens im Reisepass weicht vom Original ab. Wie wird das in der Übersetzung berücksichtigt? | パスポートの名前表記が原本と異なります。訳文ではこの違いをどう扱いますか。 |
 
 見積もり依頼のメール：
 

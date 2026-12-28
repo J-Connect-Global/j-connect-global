@@ -1,0 +1,97 @@
+name: Audit official source front matter consistency
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-audit-official-source-frontmatter-1228.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.head_ref == 'qa/audit-official-source-frontmatter-1228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+          sparse-checkout: content
+      - name: Compare article registry and complete front matter source lists without modifying data
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from collections import Counter
+          from pathlib import Path
+          totals=Counter()
+          def unquote(s):
+              s=s.strip()
+              if s.startswith('"') and s.endswith('"'):
+                  return json.loads(s)
+              if s.startswith("'") and s.endswith("'"):
+                  return s[1:-1].replace("''","'")
+              return s
+          ids=set()
+          for registry in ('living','events','learn-german'):
+              for item in json.loads(Path('content/registry/'+registry+'.json').read_text()):
+                  ident=item['id']
+                  assert ident not in ids, ident
+                  ids.add(ident)
+                  status=item.get('status','unknown')
+                  totals['registered']+=1
+                  totals['status:'+status]+=1
+                  path=Path(item.get('markdown_path','').lstrip('/'))
+                  if not path.is_file():
+                      print('NO_MARKDOWN',ident,status,str(path))
+                      totals['no_markdown']+=1
+                      continue
+                  lines=path.read_text().splitlines()
+                  if not lines or lines[0].strip()!='---' or '---' not in lines[1:]:
+                      print('NO_FRONT_MATTER',ident,status,str(path))
+                      totals['no_front_matter']+=1
+                      continue
+                  fm=lines[1:lines[1:].index('---')+1]
+                  found=[]; block=[]; active=False; rawfield=None
+                  for line in fm:
+                      if re.match(r'^official_sources\s*:',line):
+                          active=True
+                          rawfield=line.split(':',1)[1].strip()
+                          continue
+                      if active:
+                          if line and not line.startswith((' ','\t')):
+                              break
+                          block.append(line)
+                  title=None; blank=False; blank_inside=False; unusual=[]
+                  for line in block:
+                      if not line.strip():
+                          blank=True
+                          continue
+                      m=re.fullmatch(r'\s+-\s+title:\s*(.+)',line)
+                      if m:
+                          if blank and found:
+                              blank_inside=True
+                          title=unquote(m.group(1))
+                          blank=False
+                          continue
+                      m=re.fullmatch(r'\s+url:\s*(.+)',line)
+                      if m and title is not None:
+                          found.append((unquote(m.group(1)),title))
+                          title=None
+                          continue
+                      unusual.append(line)
+                  if rawfield not in (None,'','[]') or unusual or title is not None:
+                      print('UNPARSED',ident,status,str(path),json.dumps({'field':rawfield,'unusual':unusual,'dangling':title},ensure_ascii=False))
+                      totals['unparsed']+=1
+                      continue
+                  totals['parsed']+=1
+                  canonical=[(str(s.get('url','')),str(s.get('title',''))) for s in item.get('official_sources',[]) if isinstance(s,dict)]
+                  lost=list((Counter(found)-Counter(canonical)).elements())
+                  extra=list((Counter(canonical)-Counter(found)).elements())
+                  if blank_inside or lost or extra:
+                      totals['mismatch' if lost or extra else 'blank_only']+=1
+                      totals['blank_inside']+=int(blank_inside)
+                      totals['frontmatter_only']+=len(lost)
+                      totals['registry_only']+=len(extra)
+                      print('SOURCE_AUDIT',json.dumps({'id':ident,'status':status,'path':str(path),'frontmatter':len(found),'registry':len(canonical),'blank_inside':blank_inside,'frontmatter_only':lost,'registry_only':extra},ensure_ascii=False))
+          print('SOURCE_AUDIT_TOTALS',json.dumps(dict(totals),ensure_ascii=False))
+          PY

@@ -78,7 +78,12 @@ jobs:
                 const sourcePanel=page.locator('.official-source-section');assert.equal(await sourcePanel.count(),1);
                 await sourcePanel.waitFor({state:'visible',timeout:15000});
                 const visible=((await body.innerText())+' '+(await sourcePanel.innerText())).replace(/\s+/gu,' ');
-                for(const keyword of want.texts)assert(visible.includes(keyword),path+' '+keyword);
+                for(const keyword of want.texts){
+                  if(!visible.includes(keyword)){
+                    console.log('KEYWORD_DIAGNOSTIC',JSON.stringify({path,width,keyword,bodyTail:(await body.innerText()).slice(-4000),sourcePanel:await sourcePanel.innerText(),sourceLinks:await sourcePanel.locator('a').evaluateAll(a=>a.map(x=>({text:x.textContent,visible:x.innerText,href:x.getAttribute('href'),rects:x.getClientRects().length})))}));
+                  }
+                  assert(visible.includes(keyword),path+' '+keyword);
+                }
                 const links=await page.evaluate(()=>[...document.querySelectorAll('a[href]')].filter(a=>a.getClientRects().length).map(a=>a.getAttribute('href')));
                 for(const href of want.sources)assert(links.includes(href),path+' missing visible source '+href);
                 sourceLinks+=want.sources.length;

@@ -9,7 +9,7 @@ tags: ["薬局", "処方箋", "E-Rezept", "薬", "A1", "A2"]
 status: "published"
 published: true
 published_at: "2026-08-01"
-updated_at: "2026-12-02"
+updated_at: "2026-12-28"
 last_verified: "2026-08-01"
 canonical_url: "/germany/ja/learn-german/pharmacy-prescription-phrases/"
 image_alt: "ドイツの薬局で電子健康保険証を提示し薬剤師から薬の説明を受ける様子"
@@ -20,6 +20,10 @@ official_sources:
     url: "https://www.bundesgesundheitsministerium.de/e-rezept"
   - title: "aponet：公式データによる夜間・休日薬局検索"
     url: "https://www.aponet.de/notdienstsuche"
+  - title: "連邦保健省：E-Rezeptの受取方法と電子健康保険証（FAQ）"
+    url: "https://www.bundesgesundheitsministerium.de/e-rezept/faq-e-rezept-egk/"
+  - title: "116117：医師の当番サービスと救急番号の使い分け"
+    url: "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
@@ -60,10 +64,18 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 | アプリ | Ich habe das E-Rezept in der App. | E-Rezeptはアプリにあります。 |
 | 紙 | Hier ist der Ausdruck aus der Arztpraxis. | こちらが診療所でもらった紙です。 |
 | 見つからない | Das Rezept wird nicht angezeigt. Was soll ich tun? | 処方箋が表示されません。どうすればよいですか。 |
-| 複数 | Sind auf meiner Karte mehrere Rezepte gespeichert? | 私のカードには複数の処方がありますか。 |
+| 複数 | Sind für mich mehrere E-Rezepte abrufbar? | 私の電子処方箋は複数件、呼び出せますか。 |
 | 一部だけ | Ich möchte heute nur dieses Medikament abholen. | 今日はこの薬だけ受け取りたいです。 |
 
-eGKに処方内容そのものが保存されているわけではなく、薬局がE-Rezeptのシステムから処方を呼び出します。読み取りに失敗した場合は、カード、処方の発行状況、診療所の送信完了を一つずつ確認します。
+eGKには処方内容そのものは保存されません。医師が処方を電子署名し、専用システムに登録したあと、薬局がカードを使って呼び出します。薬局のカードリーダーで受け取る方法ではPINは不要です。紙の印刷物も処方内容の保存先ではなく、処方を呼び出すコードです。呼び出せない場合は、薬剤師にカードの読み取りを確認し、診療所に電子署名・登録が済んだかを聞きましょう。
+
+### 処方箋が見つからないときに診療所へ聞く
+
+Wurde das E-Rezept schon elektronisch signiert?（電子処方箋にはもう電子署名がされていますか。）
+
+Können Sie mir bitte einen Ausdruck mit dem Rezeptcode geben?（処方箋のコードが印刷された用紙をいただけますか。）
+
+Ich habe mehrere E-Rezepte. Ich möchte zunächst nur das hier einlösen.（電子処方箋が複数あります。まずはこちらだけを受け取りたいです。）
 
 ## 在庫・取り寄せ・別製品
 
@@ -146,7 +158,7 @@ eGKに処方内容そのものが保存されているわけではなく、薬�
 | 緊急 | Bei welchen Symptomen ist es ein Notfall? | どの症状なら緊急ですか。 |
 | 相談先 | Wen kann ich außerhalb der Öffnungszeiten anrufen? | 営業時間外はどこへ連絡できますか。 |
 
-強い症状がすでにある場合は、薬局で長く待つより、116117や112など適切な医療窓口を使います。
+診療所の営業時間外で、生命にかかわらないものの次の診療時間まで待てない症状は、医師の当番サービス116117へ相談してください。生命にかかわる緊急時は112です。薬局ではなく医療機関につながる番号なので、薬の在庫や営業中の薬局を探すときとは使い分けます。
 
 ## 支払い・Zuzahlung
 
@@ -181,11 +193,11 @@ eGKに処方内容そのものが保存されているわけではなく、薬�
 | 患者 | Können Sie es bestellen? Wann kann ich es abholen? | 注文できますか。いつ受け取りに来られますか。 |
 | 薬剤師 | Morgen ab 11 Uhr. | 明日の11時以降です。 |
 | 患者 | Danke. Können Sie mir bitte noch sagen, wie ich es einnehmen soll? | ありがとうございます。服用方法も教えていただけますか。 |
-| 薬剤師 | Zweimal täglich eine Tablette, jeweils nach dem Essen. | 1日2回、食後に1錠ずつです。 |
-| 患者 | Also morgens und abends je eine Tablette nach dem Essen. Ist das richtig? | では、朝と夜の食後に1錠ずつですね。合っていますか。 |
-| 薬剤師 | Ja, genau. | はい、そのとおりです。 |
+| 薬剤師 | Die genaue Dosierung steht hier auf dem Einnahmeplan. | 正確な用量は、こちらの服用計画に書いてあります。 |
+| 患者 | Habe ich Sie richtig verstanden? Können Sie mir zeigen, wie viel ich auf einmal nehmen soll und wie oft am Tag? | 私の理解は合っていますか。1回量と1日の回数を示していただけますか。 |
+| 薬剤師 | Ja, ich markiere die Angaben hier für Sie. | はい、ここに書かれた指示に印を付けます。 |
 
-最後に用量を復唱することで、`zweimal täglich`（1日2回）と`zwei Tabletten`（2錠）の聞き違いを防げます。
+この会話は架空の学習例です。zweimal täglich（1日2回）は頻度、zwei Tabletten（2錠）は量を表す言い方です。個別の薬については、薬剤師や医師から受けた指示を復唱し、書面と照らし合わせましょう。
 
 ## 関連記事
 

@@ -1,0 +1,102 @@
+name: Verify Aachen market guide in production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-aachen-market-20261228-b5b23599.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-aachen-market-20261228-b5b23599'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts && npx playwright install --with-deps chromium
+      - name: Check both articles at 390, 768 and 1440 pixels
+        run: |
+          set -euo pipefail
+          expected='b5b235992903668f8b3657ba1858d3da34c53641'
+          for attempt in $(seq 1 95); do
+            current=$(curl -fsS --max-time 8 https://j-connect-global.com/deployment-manifest.json | jq -r .commit_sha) || true
+            if [ "$current" = "$expected" ]; then break; fi
+            sleep 5
+          done
+          test "$current" = "$expected"
+          echo "Start production manifest $current"
+          node <<'JS'
+          const { chromium } = require('@playwright/test');
+          const assert = require('node:assert/strict');
+
+          (async () => {
+            const browser = await chromium.launch();
+            try {
+              for (const lang of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({ viewport: { width, height: 900 } });
+                const errors = [], mapRequests = [];
+                page.on('pageerror', error => errors.push(error.message));
+                page.on('request', request => {
+                  if (/maps\.google|maps\.googleapis|www\.google\.com\/maps/.test(request.url())) mapRequests.push(request.url());
+                });
+                try {
+                  const path = `/germany/${lang}/events/aachen-christmas-market-2026-guide/`;
+                  const response = await page.goto(`https://j-connect-global.com${path}`, { waitUntil: 'domcontentloaded' });
+                  assert.equal(response.status(), 200);
+                  assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                  assert.equal(new URL(await page.locator('link[rel=canonical]').getAttribute('href')).pathname, path);
+                  const article = page.locator('.article-body');
+                  const plain = await article.innerText();
+                  const expected = lang === 'ja'
+                    ? ['市立博物館', '元日', '無料', '2027年']
+                    : ['Centre Charlemagne', '1 January 2027', '10:00 to 18:00', 'free admission'];
+                  for (const text of expected) assert(plain.includes(text), text);
+                  for (const href of ['https://www.aachen.de/externe-datenquellen/kulturkalender-aachen/centrecharlemagne-13499%3A0/', 'https://centre-charlemagne.eu/besuch/oeffnungszeiten-und-eintrittspreise/']) {
+                    assert(await article.locator(`a[href="${href}"]`).count() >= 1, href);
+                  }
+                  const mobileToc = page.locator('.article-mobile-toc summary');
+                  if (await mobileToc.isVisible()) await mobileToc.click();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({ visible: true }).first();
+                  const anchor = await toc.getAttribute('href');
+                  await toc.click();
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash), decodeURIComponent(anchor));
+                  const group = article.locator('[data-article-gallery]').first();
+                  await group.scrollIntoViewIfNeeded({ timeout: 12000 });
+                  await group.and(page.locator('.is-gallery-ready')).waitFor({ state: 'visible', timeout: 15000 });
+                  const picture = group.locator('a.article-inline-image-zoom').filter({ visible: true }).first();
+                  assert(await picture.locator('img').evaluate(async img => { await img.decode(); return img.naturalWidth > 0 && img.alt.length > 0; }));
+                  await picture.click();
+                  const dialog = page.locator('#jc-article-image-dialog[open]');
+                  await dialog.waitFor();
+                  const image = dialog.locator('img');
+                  const next = dialog.getByRole('button', { name: lang === 'ja' ? '次の写真' : 'Next photo', exact: true });
+                  const original = await image.getAttribute('src');
+                  await next.click();
+                  assert.notEqual(await image.getAttribute('src'), original);
+                  await page.keyboard.press('ArrowLeft');
+                  assert.equal(await image.getAttribute('src'), original);
+                  const isNewPhoto = async () => (await image.getAttribute('src')).includes('aachen-venue-1-markt-karlsbrunnen-2010.webp');
+                  for (let n = 0; n < 7 && !await isNewPhoto(); n++) await next.click();
+                  assert(await isNewPhoto(), 'Could not open the licensed Markt photo');
+                  assert(await image.evaluate(async img => { await img.decode(); return img.naturalWidth >= 700; }));
+                  assert((await group.locator('figcaption').allTextContents()).some(text => text.includes('Geolina')));
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({ state: 'hidden' });
+                  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+                  assert.deepEqual(errors, []);
+                  assert.deepEqual(mapRequests, []);
+                  console.log(JSON.stringify({ lang, width, canonical: true, toc: true, photoZoom: true, nextAndBack: true, officialLinks: 2, overflow: 0, earlyMapRequests: 0 }));
+                } finally { await page.close(); }
+              }
+            } finally { await browser.close(); }
+          })().catch(error => { console.error(error); process.exitCode = 1; });
+          JS
+          current=$(curl -fsS --max-time 10 https://j-connect-global.com/deployment-manifest.json | jq -r .commit_sha)
+          test "$current" = "$expected"
+          echo "End production manifest $current"

@@ -4221,7 +4221,7 @@
     },
     "title": "クリスマスツリーはドイツから広まった？｜リンゴを飾った「楽園の木」と、年に2,000万本以上の今",
     "category": "季節・文化",
-    "summary": "ツリーの赤い玉は、かつてのリンゴの名残でしょうか。アルザスの会計簿やストラスブールの手稿、英国王室の日記から、クリスマスツリーが広まった道のりをたどります。ドイツの生木の産地、飾りに合う木の選び方、水やりと回収のコツも紹介します。",
+    "summary": "アルザスとストラスブールの史料、英国王室の日記からツリーの歴史をたどり、ドイツの生木の産地、選び方、水やりと回収のコツを紹介します。",
     "published_at": "2026-10-27",
     "last_verified": "2026-12-23",
     "tags": [
@@ -4297,7 +4297,8 @@
     "image": "/assets/img/events/christmas-tree-origin-germany.webp",
     "image_alt": "2014年撮影のケムニッツのクリスマスツリーの装飾の実写真",
     "image_caption": "2014年に撮影されたケムニッツのクリスマスツリー装飾。クリスマスツリーの起源を記録した歴史写真ではありません。",
-    "image_credit": "Wikimedia Commons / Kora27 / CC BY-SA 4.0"
+    "image_credit": "Wikimedia Commons / Kora27 / CC BY-SA 4.0",
+    "meta_title": "ドイツのクリスマスツリー｜歴史・選び方・水やり・回収"
   },
   {
     "slug": "deutsche-bahn-delays-why",
@@ -6478,7 +6479,7 @@
     },
     "title": "ネットで買った物は14日以内なら返品できる？｜ドイツの「撤回の権利」と、ブラックフライデー前に知っておきたいこと",
     "category": "暮らし・買い物",
-    "summary": "ドイツでは、ネットで買った物の多くは、受け取ってから14日以内なら理由を言わずに契約をやめられます。返品の送料は誰が払うのか、元の箱がなくても返せるのか、返金はいつか、対象にならない物は何か。2026年6月に始まった「撤回ボタン」と、11月27日のブラックフライデーで気をつけたい値引き表示もあわせて紹介します。",
+    "summary": "ネット購入の撤回権、14日間の期限、対象外の商品、返送料、返金、2026年6月からの撤回ボタンについて整理します。",
     "published_at": "2026-10-29",
     "last_verified": "2026-12-15",
     "tags": [
@@ -6538,7 +6539,8 @@
     "image": "/assets/img/events/online-shopping-returns-germany.webp",
     "image_alt": "ネットで購入した衣類を返品用の段ボールに詰める人",
     "image_caption": "AI生成の編集イメージ。ネットで購入した衣類を返品用の段ボールに詰める人。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツのネット通販の返品｜14日間の撤回権と返金"
   },
   {
     "slug": "quiet-holidays-november-germany",
@@ -11353,6 +11355,14 @@
       {
         "title": "NRW鉄道運行情報：工事と代替交通",
         "url": "https://www.zuginfo.nrw/?msg=141105"
+      },
+      {
+        "title": "DB InfraGO：代行バスの乗車券とDeutschlandticket（2026年12月16日発表）",
+        "url": "https://bahnbau-nrw.deutschebahn.com/projekte/gebuendelte-baumassnahmen-2027-die-siegstrecke/aktuelles/es-wird-gebaut-sieben-monate-sperren-wir-die-siegstrecke-und-fassen-etliche-baumassnahmen-an.html"
+      },
+      {
+        "title": "DB：ケルン中央駅の一般代行バス乗り場案内図（PDF）",
+        "url": "https://db.info/downloads/replacement-service-maps/3320.pdf"
       }
     ],
     "related_articles": [
@@ -11376,7 +11386,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-12-16",
-    "updated_at": "2026-12-16",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-16",
     "canonical_url": "/germany/ja/events/news/siegstrecke-closure-2026-2027/",
     "official_url": "https://www1.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Troisdorf-Hennef-Siegen-DB-InfraGO-beginnt-im-Dezember-2026-mit-umfassender-Modernisierung-der-Siegstrecke-14101224",
@@ -11490,7 +11500,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-20",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-20",
     "next_review": "2027-01-05",
     "canonical_url": "/germany/ja/events/germany-winter-bird-count-2027/",
@@ -11516,6 +11526,18 @@
       {
         "title": "NAJU：子ども・学校向け観察資料（2026年12月20日確認）",
         "url": "https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/"
+      },
+      {
+        "title": "NABU：冬の野鳥調査のFAQ（飛行中の鳥、複数地点、観察時間）",
+        "url": "https://aktionen.nabu.de/faq"
+      },
+      {
+        "title": "NABU：絵入りカウント用紙（PDF・年度共通）",
+        "url": "https://medienbibliothek.nabu.de/cdn/iqhVVUCQklFB/sdw2026-zaehlhilfe.pdf"
+      },
+      {
+        "title": "NABU：似ている野鳥の識別資料",
+        "url": "https://www.nabu.de/natur-erleben/natur-kennenlernen/voegel-kennenlernen"
       }
     ],
     "source_type": "manual",

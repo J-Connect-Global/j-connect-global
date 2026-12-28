@@ -1,0 +1,90 @@
+name: Verify the winter outlet holiday guide in production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-winter-outlet-20261228-502921bc.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-winter-outlet-20261228-502921bc'
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts && npx playwright install --with-deps chromium
+      - name: Check both articles at 390, 768 and 1440 pixels
+        run: |
+          set -euo pipefail
+          expected='502921bc22beed09e2dd79c574b40c22cddc8eb3'
+          for attempt in $(seq 1 160); do
+            current=$(curl -fsS --max-time 8 https://j-connect-global.com/deployment-manifest.json | jq -r .commit_sha) || true
+            if [ "$current" = "$expected" ]; then break; fi
+            sleep 5
+          done
+          test "$current" = "$expected"
+          echo "Start production manifest $current"
+          node <<'JS'
+          const { chromium } = require('@playwright/test');
+          const assert = require('node:assert/strict');
+
+          (async () => {
+            const browser = await chromium.launch();
+            try {
+              for (const lang of ['ja', 'en']) for (const width of [390, 768, 1440]) {
+                const page = await browser.newPage({ viewport: { width, height: 900 } });
+                const errors = [], mapRequests = [];
+                page.on('pageerror', error => errors.push(error.message));
+                page.on('request', request => {
+                  if (/maps\.google|maps\.googleapis|www\.google\.com\/maps/.test(request.url())) mapRequests.push(request.url());
+                });
+                try {
+                  const path = `/germany/${lang}/living/nrw-winter-outlet-shopping/`;
+                  const response = await page.goto(`https://j-connect-global.com${path}`, { waitUntil: 'domcontentloaded' });
+                  assert.equal(response.status(), 200);
+                  assert.equal(await page.locator('html').getAttribute('lang'), lang);
+                  assert.equal(new URL(await page.locator('link[rel=canonical]').getAttribute('href')).pathname, path);
+                  const article = page.locator('.article-body');
+                  const plain = await article.innerText();
+                  const expected = lang === 'ja'
+                    ? ['2027年1月3日（日）','2027年1月28日','12月30日で終了']
+                    : ['Sunday, 3 January 2027','28 January 2027','ends on 30 December'];
+                  for (const text of expected) assert(plain.includes(text), text);
+                  const sourceUrls = ['https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/', 'https://www.cityoutletbadmuenstereifel.com/veranstaltungen/winterzauber-weihnachtsmarkt-2026/', 'https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/'];
+                  for (const href of sourceUrls) assert(await page.locator(`a[href="${href}"]`).count() >= 1, href);
+                  const mobileToc = page.locator('.article-mobile-toc summary');
+                  if (await mobileToc.isVisible()) await mobileToc.click();
+                  const toc = page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({ visible: true }).first();
+                  const anchor = await toc.getAttribute('href');
+                  await toc.click();
+                  assert.equal(decodeURIComponent(new URL(page.url()).hash), decodeURIComponent(anchor));
+                  for (const asset of ['winter-outlets-ochtrup', 'winter-outlets-bad-muenstereifel']) {
+                    const picture = article.locator(`a.article-inline-image-zoom[href$="/${asset}.webp"]`);
+                    await picture.scrollIntoViewIfNeeded({ timeout: 12000 });
+                    assert(await picture.locator('img').evaluate(async img => { await img.decode(); return img.naturalWidth > 0 && img.alt.length > 0; }));
+                    await picture.click();
+                    const dialog = page.locator('#jc-article-image-dialog[open]');
+                    await dialog.waitFor();
+                    assert(await dialog.locator('img').evaluate(async img => { await img.decode(); return img.naturalWidth > 0; }));
+                    await page.keyboard.press('Escape');
+                    await dialog.waitFor({ state: 'hidden' });
+                  }
+                  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+                  assert.deepEqual(errors, []);
+                  assert.deepEqual(mapRequests, []);
+                  console.log(JSON.stringify({ lang, width, canonical: true, toc: true, photoZoom: true, photosChecked: 2, officialLinks: 3, overflow: 0, earlyMapRequests: 0 }));
+                } finally { await page.close(); }
+              }
+            } finally { await browser.close(); }
+          })().catch(error => { console.error(error); process.exitCode = 1; });
+          JS
+          current=$(curl -fsS --max-time 10 https://j-connect-global.com/deployment-manifest.json | jq -r .commit_sha)
+          test "$current" = "$expected"
+          echo "End production manifest $current"

@@ -8,7 +8,7 @@ summary: "日曜の午前にアーヘンに着いたら、大聖堂を見渡せ�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-23"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 next_review: "2026-12-30"
 canonical_url: "/germany/ja/living/aachen-day-trip/"
@@ -56,12 +56,14 @@ official_sources:
     url: "https://www.aachen-tourismus.de/wp-content/uploads/2024/04/Printen.pdf"
   - title: "プリンテン専門店クライン｜焼き上がりと食感（2026年12月15日確認）"
     url: "https://printen.de/printen-tipps/"
-
   - title: "アーヘン市庁舎｜開館時間と見学制限（2026年12月23日確認）"
     url: "https://rathaus-aachen.de/besuch/besucherinformationen/"
   - title: "アーヘン市庁舎｜戴冠の間（2026年12月23日確認）"
     url: "https://rathaus-aachen.de/rundgang/kronungssaal/"
-
+  - title: "アーヘン市｜市立博物館の元日無料入館（2026年12月28日確認）"
+    url: "https://www.aachen.de/services/presse/pressemitteilungen/2026/dezember/151226-oeffnungszeiten-der-staedtischen-museen/"
+  - title: "センター・シャルルマーニュ｜開館時間と入館料（2026年12月28日確認）"
+    url: "https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/"
 image_alt: "アーヘン大聖堂の外観"
 image_caption: "旧市街から見たアーヘン大聖堂｜J-Connect編集部撮影"
 image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
@@ -107,6 +109,8 @@ image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
 [博物館の開館時間（2026年12月27日確認）](https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/)
 
 表は大聖堂の開館時間専用ページに従っています。公式の見学案内には日曜の終了時刻が17時45分と記載されたページもあるため、ここでは17時30分を目安に余裕を持ちます。結婚式のある金・土曜は開始が13時に変わる場合もあります。礼拝や行事で直前にも変わるので、出発前に「Sonderöffnungszeiten」（特別見学時間）の欄を確認してください。
+
+2027年1月に訪れる方は、通常の曜日別時間に加えて特別時間も確認してください。1月6日は11:30〜18:00、8日は11:00〜13:30と15:30〜19:00（13:30〜15:30は見学不可）、10日は13:00〜17:00、15日は11:00〜17:30、31日は12:00〜14:30です。8日の午後や31日の短い見学枠を狙う場合は、閉場直前ではなく早めに到着しましょう（大聖堂公式案内、12月28日確認）。
 
 [アーヘン大聖堂の通常・特別見学時間（2026年12月23日確認）](https://www.aachenerdom.de/oeffnungszeiten/)
 
@@ -212,7 +216,7 @@ image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
 
 ![石柱とリブ・ヴォールト天井が広がる市庁舎の戴冠の間](/assets/images/events/aachen-rathaus-coronation-hall-rich-20261206.webp "市庁舎の戴冠の間（2015年撮影）。外から見た市庁舎の建築とは異なる内部空間です。")
 
-市庁舎は通常10〜18時に見学できます。大聖堂がまだ開かない日曜の午前に選ぶのも一案ですが、市庁舎として現役で使われるため、催しや公式行事で一部の部屋に入れない場合があります。歴史建築が好きなら大聖堂と市庁舎、宝物に興味があれば大聖堂と宝物館の組み合わせにすると、時間を使いすぎずに済みます。市庁舎は別料金で、[公式来館案内](https://rathaus-aachen.de/besuch/besucherinformationen/)から開館・料金・利用可能な部屋を確認してください（2026年12月23日確認）。
+市庁舎は通常10〜18時に見学できます。大聖堂がまだ開かない日曜の午前に選ぶのも一案ですが、市庁舎として現役で使われるため、催しや公式行事で一部の部屋に入れない場合があります。歴史建築が好きなら大聖堂と市庁舎、宝物に興味があれば大聖堂と宝物館の組み合わせにすると、時間を使いすぎずに済みます。通常の入館料は大人10ユーロ、割引対象は6ユーロです。21歳以下の地元向け無料入館も案内されていますが、旅行者は一律無料と思わず、[公式来館案内](https://rathaus-aachen.de/besuch/besucherinformationen/)で無料入館の適用条件、開館・料金・利用可能な部屋を確認してください（2026年12月28日確認）。
 
 ## プリンテンは硬めと軟らかめを食べ比べる
 

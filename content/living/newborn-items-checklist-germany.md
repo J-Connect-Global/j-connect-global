@@ -149,8 +149,9 @@ BIÖGの公的な案内では、乳児期は親の寝室に赤ちゃん専用の
 ## 公式情報・参考ソース
 
 - [道路交通規則第21条第1a項：12歳未満・身長150cm未満の子のチャイルドシート](https://www.gesetze-im-internet.de/stvo_2013/__21.html)（2026年11月14日確認）
+
 商品の表示例と睡眠環境については、下記の各公式案内を参照してください。価格・店頭在庫の確認や製品の推奨は行っていません。
 
-- [dm：新生児おむつのサイズ表示例](https://www.dm.de/p/d/1638403/babylove-windeln-premium-gr-1-newborn-2-5-kg)
-- [Rossmann：新生児おむつのサイズ表示例](https://www.rossmann.de/de/baby-und-spielzeug-pampers-premium-protection-new-baby-windeln-gr1-newborn-2-5kg/p/8006530131629)
-- [BIÖG：赤ちゃんの安全な睡眠環境](https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/sicher-schlafen)
+- [dm：新生児おむつのサイズ表示例](https://www.dm.de/p/d/1638403/babylove-windeln-premium-gr-1-newborn-2-5-kg)（2026年12月29日確認）
+- [Rossmann：新生児おむつのサイズ表示例](https://www.rossmann.de/de/baby-und-spielzeug-pampers-premium-protection-new-baby-windeln-gr1-newborn-2-5kg/p/8006530131629)（2026年12月29日確認）
+- [BIÖG：赤ちゃんの安全な睡眠環境](https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/sicher-schlafen)（2026年12月29日確認）

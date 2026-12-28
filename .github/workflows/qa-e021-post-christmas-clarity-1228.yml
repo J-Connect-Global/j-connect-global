@@ -1,0 +1,113 @@
+name: E021 post-Christmas clarity verification (QA only)
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-e021-post-christmas-clarity-1228.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/e021-post-christmas-clarity-1228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Verify E021 seasonal route, FAQ and accessibility in both languages
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+          from urllib.parse import unquote
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+          expected = json.loads("{\"ja\":[\"2026年12月26日〜2027年1月3日に行くなら、③ ホイマルクトと④ 港（チョコレート博物館前）の2会場を選びましょう。1月4日〜10日は③のみです。中央駅から向かう場合も、12月23日に終了した隣のアルター・マルクトではなく、地図でHeumarktを指定してください。\",\"クリスマス前のおすすめも次回の計画用に残しています。12月26日以降の訪問では③・④の会期を優先し、すでに終了した大聖堂前や天使の市場、ニコラウス村は冬の街歩きの参考としてご覧ください。\",\"最初の5コースはクリスマス前の会期向けです。2026年12月26日以降は、最後の「12/26以降」のコースを選んでください。2027年1月4日からは港のマーケットも終了するため、ホイマルクトを中心に計画します。\",\"車いすやベビーカーで港へ向かう場合、地下駐車場からは赤色エリアの出口1.03のエレベーターを利用できます（1.01は最短の徒歩出口）。主催者によるとマラコフ塔付近にはスロープ付きの車いす対応トイレもあり、観覧車は標準的な車いすでスロープから利用できます。車いすのサイズや乗降時の介助が気になる場合は、利用前に現地係員に確認してください。\",\"12月26日以降のホイマルクトは11時〜21時、スケートは20時45分まで。港は1月3日まで11時〜21時（12月31日は20時まで）です。クリスマス前の各会場の通常営業時間は上の早見表で確認してください。\",\"クリスマス前なら大聖堂前や天使の市場が定番ですが、12月26日以降はホイマルクト、1月3日までは港もおすすめです。子連れなら昼間の港で観覧車や休憩場所を選ぶと回りやすいでしょう。\",\"クリスマス前の会期なら徒歩中心で3〜4会場が目安です。12月26日〜1月3日はホイマルクトと港の2会場、1月4日〜10日はホイマルクトだけを予定しましょう。\",\"はい。クリスマス前のニコラウス村、1月3日までの港は家族向きです。港はマラコフ塔付近におむつ交換スペースとスロープ付きの車いす対応トイレがあります。寒さや混雑に注意し、短時間の訪問から始めましょう。\"],\"en\":[\"For a visit from 26 December 2026 to 3 January 2027, choose ③ Heumarkt and ④ the harbour outside the Chocolate Museum. From 4 to 10 January, only ③ remains open. If arriving at Cologne Central Station, select Heumarkt on your map rather than neighbouring Alter Markt, whose market ended on 23 December.\",\"The pre-Christmas recommendations remain here for planning future visits. For visits from 26 December, prioritise the dates of ③ and ④. The cathedral market, Market of Angels and Nikolausdorf have already closed for the season; use those sections as background for a winter walk.\",\"The first five itineraries are for the period before Christmas. From 26 December 2026, choose the final itinerary for visits after Christmas. From 4 January 2027 the harbour market has also ended, so plan around Heumarkt.\",\"If arriving at the harbour with a wheelchair or pushchair, use the lift at exit 1.03 in the red area of the underground car park (1.01 is the shortest walking exit). The organiser also lists a wheelchair-accessible toilet with a ramp near Malakoff Tower, and ramp access to the Ferris wheel for standard wheelchairs. Ask staff before riding if you need to check wheelchair size or boarding assistance.\",\"From 26 December, Heumarkt is open 11:00–21:00, with skating until 20:45. The harbour is open 11:00–21:00 through 3 January, except on 31 December when it closes at 20:00. See the table above for the regular hours of the pre-Christmas markets.\",\"Before Christmas, the cathedral market and Market of Angels are classic choices. From 26 December, choose Heumarkt, with the harbour also an option until 3 January. Families may find a daytime visit to the harbour easier, with its Ferris wheel and places to take a break.\",\"Before Christmas, three or four markets on foot is a reasonable target. From 26 December to 3 January, plan for Heumarkt and the harbour; from 4 to 10 January, plan for Heumarkt alone.\",\"Yes. Nikolausdorf before Christmas and the harbour through 3 January are family-friendly choices. At the harbour there is a baby-changing area and a ramp-accessible toilet near Malakoff Tower. Watch out for cold weather and crowds, and start with a short visit.\"]}")
+          sources = json.loads("[\"https://www.koelnerweihnachtsmarkt.com/de/\",\"https://www.markt-der-engel.de/\",\"https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/\",\"https://www.heinzels-wintermaerchen.de/eislaufen/\",\"https://nikolausdorf.com/\",\"https://hafen-weihnachtsmarkt.de/de/besuch\",\"https://hafen-weihnachtsmarkt.de/de/programm/kinderaktivitaeten\",\"https://www.schokoladenmuseum.de/das-museum/schokoladenfabrik/\",\"https://www.weihnachtsmarkt-stadtgarten.de/\",\"https://www.heavenue.de/\",\"https://www.presseportal.de/pm/183483/40000187\",\"https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/santas-weihnachtsmarkt\",\"https://magazin.koelntourismus.de/koelle/weihnachtsmaerkte-koeln-2026/\",\"https://www.kvb.koeln/fahrtinfo/park_and_ride/index.html\",\"https://www.stadt-koeln.de/leben-in-koeln/verkehr/neugestaltung-der-noerdlichen-domumgebung\",\"https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/marktplan_2026.pdf\",\"https://www.koelnerweihnachtsmarkt.com/wp-content/uploads/2026/11/Highlights-Weihnachtsmarkt-Koelner-Dom-2026.pdf\",\"https://www.bimmelbahnen.de/\"]")
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          allowed = {"sitemap.xml", "assets/data/search-index-en.json", "assets/data/search-index.json"}
+          registry = "content/registry/events.json"
+          if registry in changed:
+              print(git('diff', '--', registry).decode())
+              before = json.loads(git('show', 'HEAD:' + registry))
+              after = json.loads(Path(registry).read_text())
+              assert before == after, "registry semantic change by generator"
+              allowed.add(registry)
+          assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.links, self.text = set(), []
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == 'a' and a.get('href'):
+                      self.links.add(a['href'])
+              def handle_data(self, data):
+                  self.text.append(data)
+          for lang in ['ja','en']:
+              path = f'germany/{lang}/events/cologne-christmas-markets-2026-guide/index.html'
+              assert path in changed, path
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == field(old, r'<title>(.*?)</title>'), path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == field(old, r'<meta name="description" content="([^"]*)"'), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<img\b[^>]*>', r'<table\b[^>]*>', r'<h[23][^>]*id="[^"]+"[^>]*>', r'<blockquote>[\s\S]*?</blockquote>', r'<figure\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              body, before = Page(), Page()
+              body.feed(page)
+              before.feed(old)
+              assert before.links <= body.links, (path, sorted(before.links-body.links))
+              assert not (set(sources)-body.links), (path, sorted(set(sources)-body.links))
+              text = ''.join(body.text)
+              for sentence in expected[lang]:
+                  assert sentence in text, (lang, sentence)
+              print('E021_TARGET_OK', path, 'NEW_NOTES',len(expected[lang]),'SOURCES',len(sources))
+          print('E021_TOTAL_OK',2,36,16)
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                (start, end, new_lines[new_start:new_end])
+                for tag, start, end, new_start, new_end in
+                difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                if tag != 'equal'
+              ]
+              payload = json.dumps({
+                'path': path,
+                'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                'after': git('hash-object', path).decode().strip(),
+                'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY

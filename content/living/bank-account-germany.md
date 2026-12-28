@@ -8,7 +8,7 @@ summary: "ドイツの銀行口座開設を日本語で解説。必要書類、G
 status: "published"
 published: true
 published_at: "2026-06-12"
-updated_at: "2026-11-15"
+updated_at: "2026-12-28"
 article_standard: "2026-11"
 last_verified: "2026-11-15"
 next_review: "2027-04-17"
@@ -23,6 +23,14 @@ official_sources:
     url: "https://www.bundesbank.de/en/tasks/financial-supervision/individual-aspects/deposit-protection-622748"
   - title: "欧州委員会：IBAN discrimination"
     url: "https://finance.ec.europa.eu/consumer-finance-and-payments/payment-services/payment-services/iban-discrimination_en"
+  - title: "ドイツ連邦銀行：即時振込と受取人照合（VoP）のFAQ"
+    url: "https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/veroeffentlichungen/fragen-und-antworten-zu-echtzeitueberweisungen-und-empfaengerueberpruefung"
+  - title: "決済口座法第31条：基本口座の契約提示と受領確認"
+    url: "https://www.gesetze-im-internet.de/zkg/__31.html"
+  - title: "決済口座法第33条：基本口座の申請用紙"
+    url: "https://www.gesetze-im-internet.de/zkg/__33.html"
+  - title: "決済口座法第35条：既存口座を理由とする拒否"
+    url: "https://www.gesetze-im-internet.de/zkg/__35.html"
 image_caption: "AI生成の編集イメージ。ドイツの銀行窓口で口座開設について相談する日本人の住民。"
 image: "/assets/img/living/bank-account-germany.webp"
 image_alt: "ドイツの銀行窓口で口座開設について相談する日本人の住民"
@@ -167,6 +175,16 @@ image_credit: "J-Connect"
 
 夫婦やパートナーの場合、すべてのお金を最初から共同口座へ集める必要はありません。各自の口座を持ち、家賃や食費だけを共同口座から出す方法なら、日常費と個人費を分けやすくなります。
 
+### 初めての家賃振込｜受取人照合で警告が出たら
+
+2025年10月9日から、ユーロ圏の決済サービス提供者は、決済口座間のSEPA通常振込と即時振込で受取人の名前とIBANを照合します。この仕組みをEmpfängerüberprüfung（VoP）と呼びます。受取人照合は振込承認前に行われます。
+
+名前のごく小さな相違なら登録上の名前が表示されることがあります。大きな不一致や照合できない表示が出たら、承認せずに請求書と受取人へ確認します。名前が一致しても、支払請求そのものが正当である保証ではありません。
+
+例えば家賃や敷金の振込先が突然メールで変更されたときは、そのメールの連絡先ではなく、既知の契約先の連絡手段で確認します。照合のためにメールやSMSのリンクから銀行のログイン情報や認証コードを入力しないでください。誤振込に気づいたらすぐに銀行へ連絡しますが、返金できるとは限りません。
+
+- [ドイツ連邦銀行：即時振込と受取人照合（VoP）のFAQ](https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/veroeffentlichungen/fragen-und-antworten-zu-echtzeitueberweisungen-und-empfaengerueberpruefung)
+
 ## Basiskonto：通常の口座を開けなかったとき
 
 住所確認や本人確認、銀行独自の審査などにより、通常口座の申込みが断られることがあります。まず入力した氏名・住所が証明書と一致しているかを確認し、可能なら別の本人確認方法や別の銀行を検討します。
@@ -174,6 +192,16 @@ image_credit: "J-Connect"
 EU域内に合法的に滞在し、ドイツで利用できる支払い口座をまだ持っていない人には、一定の条件で**基本口座（Basiskonto）**を申し込む権利があります。これは入出金、振込、口座引き落とし、カード払いなど、暮らしに必要な基本機能を備える口座です。ただし、残高を超えて借りる機能やクレジットカードが必ず付くわけではなく、無料とも限りません。
 
 通常のGirokontoへの申込みと、Basiskontoとしての正式な申請は分けて考えます。基本口座を希望する場合は、Basiskontoとして申請したことが分かる書類の控えを残してください。断られた場合は理由が書かれた通知を保管し、[BaFinの案内](https://www.bafin.de/DE/Verbraucher/Bank/Produkte/Basiskonto/basiskonto_node.html)で申立ての対象になるかを確認します。
+
+### 既存の口座がある場合の申請条件
+
+基本口座の申請には、ドイツ国内の金融機関に実際に利用できる決済口座があるかを正しく申告する必要があります。利用中の口座が既にある場合は拒否理由になり得ますが、解約済み又は閉鎖の通知を受けている口座を理由に拒否することはできません。
+
+銀行には法定の申請用紙を無料で交付する義務があります。必要事項を満たした申請を受理した日から最長10営業日以内に契約を提示する義務があり、受領確認と申請書の写しを受け取れます。10営業日は口座の利用開始を保証する期限ではありません。
+
+- [決済口座法第31条：基本口座の契約提示と受領確認](https://www.gesetze-im-internet.de/zkg/__31.html)
+- [決済口座法第33条：基本口座の申請用紙](https://www.gesetze-im-internet.de/zkg/__33.html)
+- [決済口座法第35条：既存口座を理由とする拒否](https://www.gesetze-im-internet.de/zkg/__35.html)
 
 ## 預けたお金を守る仕組み
 
@@ -240,20 +268,21 @@ SEPAの対象口座なら、IBANの国だけを理由に送金・引き落とし
 | 費用を聞く | Welche monatlichen Kosten fallen an, und unter welchen Bedingungen ist das Konto kostenlos? | 毎月の費用はいくらですか。どんな条件なら無料になりますか。 |
 | 書類がそろわないとき | Meine Steuer-ID habe ich noch nicht erhalten. Kann ich sie später nachreichen? | 税務識別番号がまだ届いていません。後から出してもいいですか。 |
 
-通常の口座を断られたときの、基本口座の申請（書面）：
+基本口座の法定用紙を取り寄せるとき：
 
-> 件名：Antrag auf Abschluss eines Basiskontovertrags
+口座の状況を正確に記入するため、先に用紙を求めるメールです。メールだけで正式な申請を代替するのではなく、銀行指定の法定用紙に必要事項を記入してください。
+
+> Betreff: Bitte um Antragsformular für ein Basiskonto
 > Sehr geehrte Damen und Herren,
-> hiermit beantrage ich den Abschluss eines Basiskontovertrags gemäß § 31 Zahlungskontengesetz. Ich halte mich rechtmäßig in Deutschland auf und habe bei Ihnen kein anderes Zahlungskonto.
-> Bitte bestätigen Sie mir den Eingang dieses Antrags.
+> bitte senden Sie mir das Antragsformular für ein Basiskonto gemäß § 33 Zahlungskontengesetz zu. Ich werde es mit den erforderlichen Angaben ausfüllen und einreichen.
 > Mit freundlichen Grüßen
-> [Name], geb. [Datum], [Adresse]
+> [Name]
 
-和訳：件名「基本口座の契約の申請」。決済口座法第31条に基づき、基本口座の契約を申請します。私はドイツに合法的に滞在しており、貴行にほかの決済口座を持っていません。この申請を受け付けたことを確認してください。
+和訳：基本口座の申請用紙をお願いします。決済口座法第33条による基本口座の申請用紙を送ってください。必要な情報を記入して提出します。
 
-## 在住者の実例
+## あなたの状況に合う申請の準備（架空例）
 
-この記事には、まだJ-Connect編集部や読者の実例を載せていません。申し込みから口座が使えるまでの日数や、本人確認で聞かれたことの体験を集めて追記します。
+例えば渡独直後で住民登録証明が未着なら、通常口座の担当者に何を後日提出できるか確認します。通常口座が難しければ、条件を満たすか確認して基本口座の法定用紙を求め、申請控えを保管しましょう。
 
 ## まとめ
 

@@ -3305,7 +3305,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-03-10",
-    "updated_at": "2026-10-17",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-10-17",
     "tags": [
       "信用情報",
@@ -3342,6 +3342,14 @@
       {
         "title": "データ保護監督当局：賃貸応募者の情報取得（2026年版）",
         "url": "https://datenschutz.hessen.de/sites/datenschutz.hessen.de/files/2026-06/oh_einholung_von_selbstauskuenften_mietinteressenten_01_2026.pdf"
+      },
+      {
+        "title": "SCHUFA：登録内容の訂正申請と処理状況（公式FAQ）",
+        "url": "https://www.schufa.de/faq/privatpersonen/account/ich-habe-unstimmige-daten-in-meinem-schufa-account-entdeckt-wie-kann-ich-sie-aendern-lassen.html"
+      },
+      {
+        "title": "EU一般データ保護規則：第12条・第16条（訂正と回答期限）",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679"
       }
     ],
     "disclaimer_type": "finance_contract",
@@ -3367,7 +3375,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-11-15",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-11-15",
     "tags": [
       "銀行口座",
@@ -3407,6 +3415,22 @@
       {
         "title": "欧州委員会：IBAN discrimination",
         "url": "https://finance.ec.europa.eu/consumer-finance-and-payments/payment-services/payment-services/iban-discrimination_en"
+      },
+      {
+        "title": "ドイツ連邦銀行：即時振込と受取人照合（VoP）のFAQ",
+        "url": "https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/veroeffentlichungen/fragen-und-antworten-zu-echtzeitueberweisungen-und-empfaengerueberpruefung"
+      },
+      {
+        "title": "決済口座法第31条：基本口座の契約提示と受領確認",
+        "url": "https://www.gesetze-im-internet.de/zkg/__31.html"
+      },
+      {
+        "title": "決済口座法第33条：基本口座の申請用紙",
+        "url": "https://www.gesetze-im-internet.de/zkg/__33.html"
+      },
+      {
+        "title": "決済口座法第35条：既存口座を理由とする拒否",
+        "url": "https://www.gesetze-im-internet.de/zkg/__35.html"
       }
     ],
     "disclaimer_type": "finance",
@@ -4408,7 +4432,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-11",
-    "updated_at": "2026-10-17",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-10-11",
     "home_visible": true,
     "home_order": 15,
@@ -4466,6 +4490,14 @@
       {
         "title": "Rheinbahn：ベビーカー利用時のバス乗車口",
         "url": "https://www.rheinbahn.de/fahren/gut-zu-wissen/buseinstieg"
+      },
+      {
+        "title": "ADAC：中古チャイルドシートの選び方・使用期間",
+        "url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/kindersitze/kindersitzberater/kindersitze-wie-alt/"
+      },
+      {
+        "title": "ADAC：乳児の車内での安全な固定（PDF）",
+        "url": "https://assets.adac.de/image/upload/v1763706825/ADAC-eV/KOR/Text/PDF/2024_ADAC_SIA_2832970_DieRichtigeKindersicherung_final_mczfcr.pdf#page=8"
       }
     ],
     "image_url": "/assets/images/living/stroller-germany-thumbnail.webp",
@@ -7683,7 +7715,7 @@
     "canonical_url": "/germany/ja/living/werkstudent-student-jobs-germany/",
     "title": "ドイツの学生の働き方｜ワークスチューデント・ミニジョブ・インターンの違い、週20時間の目安、社会保険と税金、留学生の日数の上限",
     "category": "仕事・お金",
-    "summary": "ドイツの大学生は、ワークスチューデント、ミニジョブ、インターンなどの形で働けます。講義期間中に週20時間までのワークスチューデントは健康保険・失業保険の保険料がかからず、年金の保険料だけを払います。それぞれの社会保険と税金の扱い、2026年の所得税の基礎控除1万2,348ユーロ、インターンの最低賃金、日本人留学生の年140日分の上限を整理します。",
+    "summary": "学生のワークスチューデント・ミニジョブ・インターンを比較し、給与からの社会保険料と別途必要な健康保険、20時間・26週の条件、所得税、留学生の年140日分の枠を整理します。",
     "published_at": "2026-11-06",
     "last_verified": "2026-11-06",
     "tags": [
@@ -7695,7 +7727,7 @@
       "インターン",
       "社会保険"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "study-in-germany-student-visa",
       "minijob-grenze-2027",
@@ -7731,6 +7763,22 @@
       {
         "title": "滞在法第16b条：留学生の働ける日数",
         "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html"
+      },
+      {
+        "title": "TK：講義のない期間・週20時間と26週の判定",
+        "url": "https://www.tk.de/firmenkunden/versicherung/versicherung-richtig-einstufen/haeufige-fragen-zu-studenten-und-praktikanten/mehrarbeit-20-std-werkstudent-vorlesungsfreie-zeit-2036718"
+      },
+      {
+        "title": "TK：26週の合算方法",
+        "url": "https://www.tk.de/firmenkunden/versicherung/versicherung-richtig-einstufen/haeufige-fragen-zu-studenten-und-praktikanten/wie-oft-duerfen-werkstudenten-ueber-20-std-arbeiten-2036712"
+      },
+      {
+        "title": "TK：在学中の必修実習の社会保険",
+        "url": "https://www.tk.de/firmenkunden/versicherung/versicherung-richtig-einstufen/praktikanten/wann-ist-ein-zwischenpraktikum-versicherungsfrei-2036554"
+      },
+      {
+        "title": "TK：入学前・卒業後の実習の社会保険",
+        "url": "https://www.tk.de/firmenkunden/versicherung/versicherung-richtig-einstufen/praktikanten/vor-und-nachpraktika-versicherungspflichtig-2036562"
       }
     ],
     "image": "/assets/img/living/werkstudent-student-jobs-germany.webp",
@@ -8823,7 +8871,7 @@
     "category": "家族・子育て",
     "summary": "ドイツで出産する家庭向けに、新生児用品をおむつ替え・授乳・お風呂と体調・衣類と移動の4つに分け、ドラッグストアのdmやRossmannで探せるドイツ語の商品名と並べました。退院時に車で帰るなら乳児用チャイルドシートが必要なことなど、買い忘れやすい点もまとめます。",
     "published_at": "2026-11-14",
-    "updated_at": "2026-11-14",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-11-14",
     "next_review": "2027-05-14",
     "canonical_url": "/germany/ja/living/newborn-items-checklist-germany/",
@@ -8845,6 +8893,18 @@
       {
         "title": "道路交通規則第21条第1a項：子どもの乗車時のチャイルドシート",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/__21.html"
+      },
+      {
+        "title": "dm：新生児おむつのサイズ表示例",
+        "url": "https://www.dm.de/p/d/1638403/babylove-windeln-premium-gr-1-newborn-2-5-kg"
+      },
+      {
+        "title": "Rossmann：新生児おむつのサイズ表示例",
+        "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-premium-protection-new-baby-windeln-gr1-newborn-2-5kg/p/8006530131629"
+      },
+      {
+        "title": "BIÖG：赤ちゃんの安全な睡眠環境",
+        "url": "https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/sicher-schlafen"
       }
     ],
     "image_url": "/assets/images/living/birth-procedures-germany.webp",

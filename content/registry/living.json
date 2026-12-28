@@ -169,7 +169,7 @@
     },
     "title": "ドイツのPfand返却方法｜ボトルを返せる店と返金券を使える店",
     "category": "暮らし・買い物",
-    "summary": "別の店で買ったボトルは返せる？ レジで買い物は必要？ 25セントの使い捨て容器と再利用瓶の見分け方、機械が受け付けないときの伝え方、返金券の使い方を実写真で紹介します。",
+    "summary": "ドイツでボトルを返す店の選び方、25セントの使い捨て容器とリユース瓶の違い、返却機の操作、返金券の使い方を実写真で紹介します。",
     "published_at": "2026-09-28",
     "last_verified": "2026-12-15",
     "canonical_url": "/germany/ja/living/germany-pfand-return-guide/",
@@ -202,7 +202,8 @@
     "image": "/assets/img/living/germany-pfand-return-guide.webp",
     "image_alt": "Pfandautomatと書かれた返却機の丸い投入口と発券ボタン",
     "image_credit": "Donald Trung / Wikimedia Commons / CC BY-SA 4.0",
-    "image_caption": "ニーダーザクセン州レーアのLidlで2018年4月に撮影。店舗によって機種が異なります。"
+    "image_caption": "ニーダーザクセン州レーアのLidlで2018年4月に撮影。店舗によって機種が異なります。",
+    "meta_title": "ドイツのPfand｜ボトル返却・返金券・返せる店"
   },
   {
     "id": "L041",
@@ -5076,7 +5077,7 @@
     },
     "title": "NRWの祝日2027年一覧｜連休・ブリッジデー・学校休暇との違い",
     "category": "暮らし・買い物",
-    "summary": "NRWの2027年の法定祝日11日を曜日つきで一覧化。休暇を1日取ると連休になる日、週末に重なる祝日の注意点、学校休暇やKitaの休園日との違いを整理します。",
+    "summary": "NRWの2027年の法定祝日11日を曜日つきで一覧化。有休で連休を作る日、週末に重なる祝日、学校休暇・Kitaとの違いを解説します。",
     "published_at": "2026-10-27",
     "last_verified": "2026-11-29",
     "next_review": "2027-01-27",
@@ -5122,7 +5123,8 @@
         "url": "https://www.kmk.org/service/ferienregelung/ferienkalender.html"
       }
     ],
-    "image": "/assets/img/living/nrw-public-holidays-2027-photo-20261202.webp"
+    "image": "/assets/img/living/nrw-public-holidays-2027-photo-20261202.webp",
+    "meta_title": "NRWの祝日2027年｜法定祝日11日・連休・ブリッジデー"
   },
   {
     "id": "L055",
@@ -6030,13 +6032,13 @@
     "slug": "buying-registering-car-germany",
     "title": "ドイツで車を買う・登録する・TÜV｜保険の番号、登録に必要な書類、車検の間隔",
     "category": "交通・車",
-    "summary": "ドイツで車を使うには、自動車保険に入って番号（eVB）を受け取り、住んでいる市の登録窓口で車を登録します。新車は3年後、その後は2年ごとに車検（HU、通称TÜV）を受けます。中古車を買うときの確認、登録に必要な書類、自動車税の払い方を順番にまとめました。",
+    "summary": "ドイツで車を購入・登録する流れを、中古車の確認、eVB保険番号、必要書類、オンライン登録、車検（HU）、自動車税の順に解説します。",
     "url": "/germany/ja/living/buying-registering-car-germany/",
     "markdown_path": "/content/living/buying-registering-car-germany.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-11-14",
     "next_review": "2027-10-29",
     "home_visible": false,
@@ -6097,12 +6099,49 @@
       {
         "title": "EU規則2024/1257：Euro 7",
         "url": "https://eur-lex.europa.eu/eli/reg/2024/1257/oj"
+      },
+      {
+        "title": "連邦ポータル：登録証明書Teil IIと所有権証明の違い",
+        "url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99036012012000/herausgeber/HE-8962114/region/060000000000"
+      },
+      {
+        "title": "連邦交通省：i-Kfzの手続き",
+        "url": "https://www.bmv.de/i-Kfz"
+      },
+      {
+        "title": "車両登録規則（FZV）第26条",
+        "url": "https://www.gesetze-im-internet.de/fzv_2023/__26.html"
+      },
+      {
+        "title": "車両登録規則（FZV）第31条",
+        "url": "https://www.gesetze-im-internet.de/fzv_2023/__31.html"
+      },
+      {
+        "title": "車両登録規則（FZV）第32条",
+        "url": "https://www.gesetze-im-internet.de/fzv_2023/__32.html"
+      },
+      {
+        "title": "道路交通認可規則（StVZO）付表VIII（2.1.2.1・3.1.2）",
+        "url": "https://www.gesetze-im-internet.de/stvzo_2012/BJNR067910012.html"
+      },
+      {
+        "title": "過料規則（BKatV）付表186.2",
+        "url": "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+      },
+      {
+        "title": "道路交通認可規則（StVZO）付表VIIIa（2.2）",
+        "url": "https://www.gesetze-im-internet.de/stvzo_2012/anlage_viiia.html"
+      },
+      {
+        "title": "道路交通手数料規則（GebOSt）付表：HUの追加検査",
+        "url": "https://www.gesetze-im-internet.de/stgebo_2011/anlage.html"
       }
     ],
     "image_alt": "自動車整備工場で車両を点検する技術者",
     "image_caption": "AI生成の編集イメージ。自動車整備工場で車両を点検する技術者。",
     "image_credit": "J-Connect",
-    "image": "/assets/img/living/buying-registering-car-germany.webp"
+    "image": "/assets/img/living/buying-registering-car-germany.webp",
+    "meta_title": "ドイツの車購入・登録・車検（TÜV）｜eVBと必要書類"
   },
   {
     "id": "L070",
@@ -6256,9 +6295,9 @@
   {
     "id": "L072",
     "slug": "eu-blue-card-germany",
-    "title": "ドイツのEUブルーカードとは｜2026年の年収の条件、ほかの滞在許可との違い、家族と永住",
+    "title": "ドイツのEUブルーカード｜2026・2027年の年収条件、滞在許可、家族と永住",
     "category": "役所・滞在",
-    "summary": "EUブルーカードの2026年年収条件、2027年の公表状況、6か月以上の雇用、最初の12か月の転職届、家族の呼び寄せ、21・27か月で永住を申請する条件を整理します。",
+    "summary": "2026年・2027年の公表済み年収基準、6か月以上の雇用、最初の12か月の転職届、家族の呼び寄せ、21・27か月で永住を申請する条件を解説します。",
     "url": "/germany/ja/living/eu-blue-card-germany/",
     "markdown_path": "/content/living/eu-blue-card-germany.md",
     "published": true,
@@ -6330,7 +6369,8 @@
     "image_alt": "ドイツのオフィスビルで青い身分証カードとノートパソコンを持つビジネスパーソン",
     "image_caption": "AI生成の編集イメージ。ドイツのオフィスビルで青い身分証カードとノートパソコンを持つビジネスパーソン。",
     "image_credit": "J-Connect",
-    "image": "/assets/img/living/eu-blue-card-germany.webp"
+    "image": "/assets/img/living/eu-blue-card-germany.webp",
+    "meta_title": "ドイツのEUブルーカード｜2026・2027年の年収・申請条件"
   },
   {
     "id": "L073",
@@ -6546,7 +6586,7 @@
     "canonical_url": "/germany/ja/living/permanent-residence-germany/",
     "title": "ドイツの永住許可（Niederlassungserlaubnis）｜5年・3年・21か月の条件、日本人が確認したい点、失効の注意",
     "category": "役所・滞在",
-    "summary": "ドイツの無期限の滞在許可（永住許可）は、一般的には5年・年金60か月・ドイツ語B1が目安ですが、専門人材は3年、EUブルーカードは最短21か月、ドイツ人の配偶者は3年の特例があります。日本国籍者向けの就労許可では特例が使えない場合があること、原則として出国から6か月以内に戻らないと失効する点、手数料113ユーロと申請の流れを、滞在法の条文に沿って整理します。",
+    "summary": "一般の永住許可と専門人材・EUブルーカードなどの特例を比較。申請条件、手続き、日本国籍者が確認したい点、出国による失効の注意を整理します。",
     "published_at": "2026-11-05",
     "last_verified": "2026-11-05",
     "tags": [
@@ -6623,7 +6663,8 @@
     "image": "/assets/img/living/permanent-residence-germany.webp",
     "image_alt": "ドイツの住宅街を自宅のバルコニーから眺める夫婦",
     "image_caption": "AI生成の編集イメージ。ドイツの住宅街を自宅のバルコニーから眺める夫婦。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツの永住許可｜申請条件・手続き・失効"
   },
   {
     "id": "L076",
@@ -7851,7 +7892,7 @@
     "canonical_url": "/germany/ja/living/leaving-japan-before-moving-germany/",
     "title": "ドイツへ引っ越す前に日本でする手続き｜海外転出届、マイナンバーカードの継続利用、年金・健康保険・住民税、運転免許、在留届のチェックリスト",
     "category": "役所・滞在",
-    "summary": "日本からドイツへ1年以上引っ越すときは、出国の14日前から海外転出届を出せます。マイナンバーカードを国外でも使い続けるための手続き、国民年金の任意加入、国民健康保険の脱退、1月1日の住所で決まる住民税と納税管理人、運転免許の更新と国外運転免許証、ドイツ到着後の在留届まで、出発の3か月前から到着後までにする手続きを時期別に整理します。",
+    "summary": "海外転出届、マイナンバーカード、年金・健康保険、住民税、運転免許、到着後の在留届。渡独前後の手続きを時期別に整理します。",
     "published_at": "2026-11-06",
     "last_verified": "2026-11-06",
     "tags": [
@@ -7896,7 +7937,8 @@
     "image": "/assets/img/living/leaving-japan-before-moving-germany.webp",
     "image_alt": "日本の住まいで渡独に向けてスーツケースと段ボールを準備する人",
     "image_caption": "AI生成の編集イメージ。日本の住まいで渡独に向けてスーツケースと段ボールを準備する人。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "渡独前の日本の手続き｜海外転出届・年金・マイナンバー"
   },
   {
     "id": "L092",
@@ -7920,7 +7962,7 @@
     "canonical_url": "/germany/ja/living/japanese-passport-consulate-germany/",
     "title": "ドイツで日本のパスポートを更新する｜オンライン申請、2026年7月からの手数料引き下げと5年旅券の廃止、大使館・総領事館の管轄と証明書",
     "category": "役所・滞在",
-    "summary": "ドイツに住む日本人は、住所を管轄する大使館・総領事館で日本のパスポートを更新できます。在留届をオンラインで出していれば、更新の申請もオンラインででき、受け取りだけ窓口に行きます。2026年7月からの手数料の引き下げと18歳以上の5年旅券の廃止、ベルリン・デュッセルドルフ・フランクフルト・ハンブルク・ミュンヘンの管轄、在留証明・署名証明・運転免許証の抜粋証明などの証明書を整理します。",
+    "summary": "ドイツ在住者向け。オンライン申請・窓口申請、必要書類、受け取り、管轄の大使館・総領事館、手数料の確認先、紛失時の手続きを解説します。",
     "published_at": "2026-11-06",
     "last_verified": "2026-11-06",
     "tags": [
@@ -7973,7 +8015,8 @@
     "image": "/assets/img/living/japanese-passport-consulate-germany.webp",
     "image_alt": "領事館を訪れる準備としてパスポートと封筒を持つ旅行者",
     "image_caption": "AI生成の編集イメージ。領事館を訪れる準備としてパスポートと封筒を持つ旅行者。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツで日本のパスポート更新｜申請方法・領事館"
   },
   {
     "id": "L093",
@@ -9165,7 +9208,7 @@
     "title": "ドイツのBundIDとは？日本人が電子滞在許可証（eAT）で登録する方法・PINと本人確認レベル",
     "slug": "bundid-eat-registration-germany",
     "category": "役所・滞在",
-    "summary": "ドイツの行政オンライン申請に使うBundIDを解説。日本人など非EU居住者が電子滞在許可証（eAT）で登録する条件、6桁PIN、NFC、本人確認レベル、Fiktionsbescheinigungやゲストログインの制限を整理します。",
+    "summary": "非EU居住者が電子滞在許可証（eAT）でBundIDを登録する方法。6桁PIN、NFC、本人確認レベル、PINを忘れた場合の確認先を解説します。",
     "url": "/germany/ja/living/bundid-eat-registration-germany/",
     "markdown_path": "/content/living/bundid-eat-registration-germany.md",
     "published": true,
@@ -9235,7 +9278,8 @@
     "image_alt": "スマートフォンと身分証明書を使ってオンライン本人確認を準備する様子",
     "image_url": "/assets/img/living/bundid-eat-registration-germany.webp",
     "image_caption": "AI生成の編集イメージ。実際の身分証や行政ポータル画面を撮影したものではありません。",
-    "image_credit": "J-Connect編集部（AI生成画像）"
+    "image_credit": "J-Connect編集部（AI生成画像）",
+    "meta_title": "ドイツのBundID登録｜電子滞在許可証・6桁PIN・NFC"
   },
   {
     "id": "L126",
@@ -10967,7 +11011,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/namibia-travel-guide/",
@@ -11012,6 +11056,14 @@
       {
         "title": "ドイツ外務省：ナミビアとの関係（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/bilateral-208320"
+      },
+      {
+        "title": "在ナミビア日本国大使館：査証と入国書類の準備（2026年12月27日確認）",
+        "url": "https://www.na.emb-japan.go.jp/itpr_ja/11_000001_00805.html"
+      },
+      {
+        "title": "ナミビア内務・移民・安全保障省：査証制度の概要・入国地点（2025年5月28日版、2026年12月27日確認）",
+        "url": "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf"
       }
     ],
     "url": "/germany/ja/living/namibia-travel-guide/",

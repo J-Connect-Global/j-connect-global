@@ -2701,6 +2701,14 @@
       {
         "title": "ドイツ鉄道：全国交通券の利用範囲",
         "url": "https://www.bahn.de/angebot/regio/deutschland-ticket"
+      },
+      {
+        "title": "ベルギー国鉄国際列車：アントワープ―ケルンの経路と乗り換え",
+        "url": "https://www.b-europe.com/EN/Routes/Antwerp-Cologne"
+      },
+      {
+        "title": "ベルギー国鉄：ブリュッセル空港駅の追加料金と改札",
+        "url": "https://www.belgiantrain.be/en/tickets-and-railcards/airports/brussels-airport/"
       }
     ],
     "related_articles": [
@@ -2725,7 +2733,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-09-18",
-    "updated_at": "2026-09-18",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/cologne-antwerp-direct-ice-2026/",
     "official_url": "https://www.b-europe.com/EN/Trains/ICE",
@@ -11734,7 +11742,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-22",
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-22",
     "next_review": "2027-11-15",
     "canonical_url": "/germany/ja/events/columns/germany-flour-types-405-550/",

@@ -86,5 +86,12 @@
   "ブリュッセルの週末プラン": "Brussels weekend itinerary",
   "から駅に戻るまでの時間を見積もり、最終日の観光を一つ減らした案も作っておきましょう。": " to estimate the time back to the station. Pick one stop to skip if time runs short.",
   "空港に行く人とアントワープ市内に行く人では、予約画面で選ぶ降車駅が異なります。空港利用ならBrussels Airport-Zaventem、市内観光ならAntwerpen-Centraalを検索し、往路と復路それぞれで乗り換え回数を確認してください。Bruxelles-Midiは空港駅とは別の駅です。": "For a flight, search for Brussels Airport-Zaventem. For central Antwerp, use Antwerpen-Centraal. Check the number of changes on the outbound and return journeys separately. Bruxelles-Midi is a different station from the airport stop.",
-  "ベルギー国鉄のICE路線案内": "SNCB International ICE routes"
+  "ベルギー国鉄のICE路線案内": "SNCB International ICE routes",
+  "ベルギー国鉄国際列車：アントワープ―ケルンの経路と乗り換え": "SNCB International: Antwerp–Cologne route and transfer options",
+  "ベルギー国鉄：ブリュッセル空港駅の追加料金と改札": "SNCB-NMBS: Brussels Airport rail supplement and station gates",
+  "直通便の時刻が合わない場合、アントワープからの帰路はブリュッセル北駅（Bruxelles-Nord / Brussel-Noord）でICEに、またはブリュッセル南駅（Bruxelles-Midi / Brussel-Zuid）でケルン方面のEurostarに乗り換える経路も候補です。出発日ごとに乗り換え駅と接続時間を確認し、直通便だけでなく経由便も比較してください。": "If the direct departure does not suit your schedule, consider alternatives for the trip back from Antwerp: change to an ICE at Brussels-North (Bruxelles-Nord / Brussel-Noord) or to a Cologne-bound Eurostar at Brussels-Midi (Bruxelles-Midi / Brussel-Zuid). Check the transfer station and connection time for your travel date, and compare connecting services alongside the direct train.",
+  "ベルギー国鉄の経路別案内": "SNCB International’s route guide",
+  "空港駅で乗り降りする際は、ブリュッセル空港追加料金（Brussels Airport Supplement、旧Diabolo）の扱いも確認してください。空港発着の乗車券の多くには含まれますが、券種によって別途必要です。国際乗車券も含め、購入時に料金内訳を確かめましょう。": "If you board or leave a train at the airport station, check whether you need the Brussels Airport Supplement (formerly Diabolo). Most tickets to or from the airport include it, but some fare types require it separately. Check the fare breakdown when booking, including for international tickets.",
+  "駅は空港ターミナルの下にあります。改札では紙または電子乗車券のバーコードなどを読み取るため、スマートフォンに券を保存して取り出せるようにしておくと安心です。乗降支援用の改札や現地係員への案内もあり、車椅子や荷物が多い場合は係員に相談できます。": "The railway station is below the airport terminal. Keep your paper or electronic ticket accessible because the gates scan the ticket barcode or another accepted pass. Save the ticket somewhere you can display it on your phone. Accessible gates and station staff are available; ask the staff for help if you use a wheelchair or have a lot of luggage.",
+  "ベルギー国鉄の空港駅・改札案内（2026年12月27日確認）": "SNCB-NMBS guide to the airport station and gates (checked 27 December 2026)"
 }

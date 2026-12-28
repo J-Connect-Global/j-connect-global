@@ -141,5 +141,12 @@
   "ドイツの賃貸・家探し｜必要書類・内見・契約・敷金": "Rental Housing and Home Search in Germany | Required documents, viewings, contract, and deposit",
   "ドイツの銀行口座開設｜必要書類・選び方・Basiskonto": "Opening a bank account in Germany: required documents, choosing an account and the basic payment account (Basiskonto)",
   "ドイツ移住後の手続きチェックリスト｜最初の30日にすること": "Moving to Germany: a checklist for your first 30 days",
-  "ドイツの個人賠償責任保険と家財保険｜入るべき理由・補償額の目安・選び方": "Personal liability and home contents insurance in Germany: what cover do you need?"
+  "ドイツの個人賠償責任保険と家財保険｜入るべき理由・補償額の目安・選び方": "Personal liability and home contents insurance in Germany: what cover do you need?",
+  "SCHUFA：登録内容の訂正申請と処理状況（公式FAQ）": "SCHUFA: correcting account records and tracking a request (official FAQ)",
+  "EU一般データ保護規則：第12条・第16条（訂正と回答期限）": "General Data Protection Regulation: Articles 12 and 16 (rectification and response deadline)",
+  "誤情報を訂正する｜申請してから確認するまで": "Correcting inaccurate records: from request to follow-up",
+  "例えば解約済みの契約が続いている表示なら、契約番号、解約確認書、現在の正しい情報を整理します。SCHUFAアカウントでは該当記録や個人データの詳細から公式の問い合わせ窓口に進み、必要な証拠だけを提出できます。アプリにも問い合わせ窓口があります。": "If a cancelled contract is still shown as active, for example, gather its reference number, the cancellation confirmation and the correct current information. In your SCHUFA account, open the relevant record or your personal details and use the official contact route to submit only the evidence needed. The app also has a support route.",
+  "訂正を依頼したら、申請番号と送信日、回答を記録します。処理状況はSCHUFA公式の訂正状況確認から追えます。賃貸の締切が近い場合は、訂正完了を確約せず、提出先に事情と代替の証明を相談しましょう。": "Keep the request reference, submission date and response. Use SCHUFA’s official correction-status service to check progress. If a rental application deadline is close, do not promise that the record will be corrected in time; discuss the circumstances and alternative evidence with the recipient.",
+  "GDPR第16条は不正確な個人データの訂正を求める権利を定めています。第12条では対応について原則1か月以内に知らせる必要があり、複雑さなどに応じて最大2か月延長できるものの、当初の1か月以内に理由の通知が必要です。これは必ず1か月でスコアが変わるという意味ではありません。": "Article 16 of the GDPR gives you the right to request correction of inaccurate personal data. Under Article 12, the controller must normally inform you of its action within one month. It may extend the period by up to two further months where necessary, for example because of complexity, but must explain the delay within the first month. This does not guarantee that your score will change within a month.",
+  "訂正と、正しく記録された情報の削除とは別の手続きです。回答がない、または理由に納得できないときは、データ保護監督当局への苦情申立ても検討できます。": "Correcting an error and deleting an accurate record are different processes. If you receive no response or disagree with the reasons given, consider lodging a complaint with a data protection supervisory authority."
 }

@@ -38,7 +38,7 @@ jobs:
           const { chromium } = require('@playwright/test');
           const assert = require('node:assert/strict');
           const origin = process.argv[2];
-          const items = [{"section":"events","slug":"nrw-christmas-markets-after-christmas-2026","ja":["15時までに入館","11歳未満","57ユーロ"],"en":["enter the museum by 15:00","under-11s","€57"],"sources":["https://www.schokoladenmuseum.de/besuch-planen/","https://deg-winterwelt.de/eislaufen"],"photo":"duesseldorf-maerchen-real","gallery":true}];
+          const items = [{"section":"events","slug":"nrw-christmas-markets-after-christmas-2026","ja":["15時までに入館","11歳未満","57ユーロ","18時から歩行者・自転車","1時45分まで"],"en":["enter the museum by 15:00","under-11s","€57","pedestrians and cyclists from 18:00","until 01:45"],"sources":["https://www.schokoladenmuseum.de/besuch-planen/","https://deg-winterwelt.de/eislaufen","https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester","https://www.kvb.koeln/aktuelles/weihnachten.html"],"photo":"duesseldorf-maerchen-real","gallery":true}];
           
           (async () => {
             const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL ? {channel:process.env.JC_BROWSER_CHANNEL} : {});

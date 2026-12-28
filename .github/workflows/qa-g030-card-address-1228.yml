@@ -35,6 +35,13 @@ jobs:
           sources = json.loads("[\"https://www.duden.de/rechtschreibung/Rutsch\",\"https://www.duden.de/weihnachtsgruesse-2026\",\"https://www.goethe.de/resources/files/pdf352/goethe-institut_mein-deutschlandheft-v1.pdf#page=67\",\"https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-veroeffentlicht-weihnachtsfristen.html\",\"https://lernen.goethe.de/deutschonline/A1/PDF/DE/deutschonline_Redemittel_und_Grammatik_11.pdf#page=4\",\"https://www.goethe.de/prj/mwd/bs/deu/tzs/email/ber.html\",\"https://www.duden.de/sprachwissen/rechtschreibregeln/komma\"]")
           changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
           allowed = {"sitemap.xml", "assets/data/search-index-en.json", "assets/data/search-index.json"}
+          registry = "content/registry/learn-german.json"
+          if registry in changed:
+              print(git('diff', '--', registry).decode())
+              before = json.loads(git('show', 'HEAD:' + registry))
+              after = json.loads(Path(registry).read_text())
+              assert before == after, "registry semantic change by generator"
+              allowed.add(registry)
           assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
           def field(page, pattern):
               match = re.search(pattern, page, re.S)

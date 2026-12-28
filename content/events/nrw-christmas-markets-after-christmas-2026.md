@@ -12,7 +12,7 @@ tags: ["クリスマスマーケット","ケルン","デュッセルドルフ","
 status: "published"
 published: true
 published_at: "2026-12-22"
-updated_at: "2026-12-27"
+updated_at: "2026-12-28"
 last_verified: "2026-12-22"
 next_review: "2026-12-30"
 canonical_url: "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/"
@@ -41,6 +41,10 @@ official_sources:
     url: "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2"
   - title: "Rheinbahn：大晦日・元日のダイヤ（2026年12月27日確認）"
     url: "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
+  - title: "チョコレート博物館：大晦日・元日の営業時間と最終入館（2026年12月28日確認）"
+    url: "https://www.schokoladenmuseum.de/besuch-planen/"
+  - title: "Kö on Ice：滑走料金・貸し靴と子ども料金の年齢条件（2026年12月28日確認）"
+    url: "https://deg-winterwelt.de/eislaufen"
 source_type: "manual"
 image: "/assets/images/events/cologne-heumarkt-real-20261205.webp"
 image_alt: "ケルン旧市街の屋台の間を縫うホイマルクトのスケートリンク"
@@ -164,6 +168,12 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 [大晦日の夜の過ごし方と花火のルール](/germany/ja/events/columns/germany-silvester-fireworks-rules/)
 
+### 雨や強風なら、港では屋内から回る
+
+港の屋台とは別に、チョコレート博物館も元日は10:00〜18:00に開きます。大晦日は10:00〜16:00で、最終入館は閉館の1時間前。上の16時に港へ着くプランを大晦日に使うなら、博物館に入りたい人は港を先に回って15時までに入館しましょう。1月4日以降も博物館を訪ねられますが、港の屋台は1月3日で終了します。
+
+[チョコレート博物館の開館時間と入館案内](https://www.schokoladenmuseum.de/besuch-planen/)
+
 ## 家族4人で滑るといくら？ 貸し靴だけで24ユーロ
 
 ![騎馬像のそばに広がる夕暮れのスケートリンク](/assets/images/events/cologne-gallery-heumarkt-2244123.webp "ホイマルクトのリンク。12月26日以降は屋台が閉まる15分前に滑走終了です。")
@@ -185,6 +195,12 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 1月4日以降に出かけるなら、港へ移動する時間をスケートに回せます。4日は月曜日で、5〜12歳の子どもは入場5ユーロの子どもデー。誰が実際に滑るかを決めてから、家族券と個別券を比べてください。
 
+### 8歳と11歳で比べると、デュッセルドルフの子ども料金は8歳だけ
+
+同じ大人2人と8歳・11歳の子どもが、デュッセルドルフのKö on Iceで滑る場合です。主催者の子ども料金6ユーロは11歳未満。11歳は通常料金9ユーロで計算すると、入場は33ユーロ、4人の貸し靴は計24ユーロで、合計57ユーロです。両都市を比べるときは、当日の年齢と借りる靴の数を先に確かめましょう。
+
+[デュッセルドルフの滑走料金・貸し靴を確認する](https://deg-winterwelt.de/eislaufen)
+
 [ケルンの会場マップと行き方](/germany/ja/events/cologne-christmas-markets-2026-guide/)
 
 [デュッセルドルフ中心部の会場写真と地図](/germany/ja/events/christmas-markets-duesseldorf/)
@@ -197,3 +213,5 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 - [ケルン大聖堂前の開催期間（2026年12月22日確認）](https://www.koelnerweihnachtsmarkt.com/de/)
 - [ホイマルクトの滑走時間・料金（2026年12月23日確認）](https://www.heinzels-wintermaerchen.de/eislaufen/)
 - [旧市街の年末年始プログラム（2026年12月22日確認）](https://www.heinzels-wintermaerchen.de/programm/)
+- [チョコレート博物館：大晦日・元日の営業時間と最終入館（2026年12月28日確認）](https://www.schokoladenmuseum.de/besuch-planen/)
+- [Kö on Ice：滑走料金・貸し靴と子ども料金の年齢条件（2026年12月28日確認）](https://deg-winterwelt.de/eislaufen)

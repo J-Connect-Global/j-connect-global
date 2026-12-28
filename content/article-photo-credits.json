@@ -20051,6 +20051,20 @@
         "/assets/images/events/stuttgart-marktplatz-wooden-gifts-2014.webp",
         "/assets/images/events/stuttgart-marktplatz-wooden-gifts-2014-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_and_Elizabeth_Tower_20250522.jpg",
+      "author": "Domob",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "作者による5枚の写真を合成したパノラマ。縮小されたプレビュー画像を使用し、縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/living/london-westminster-thames-2025.webp",
+        "/assets/images/living/london-westminster-thames-2025-768w.webp",
+        "/assets/images/living/london-westminster-thames-2025-480w.webp"
+      ],
+      "captured_at": "2025-05-22"
     }
   ]
 }

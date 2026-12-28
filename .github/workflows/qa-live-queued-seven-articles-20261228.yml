@@ -75,9 +75,10 @@ jobs:
                 if(eligible){assert.deepEqual(liveAlt,[['ja',ja],['en',en],['x-default',ja]]);assert(robots.includes('index')&&robots.includes('follow')&&!robots.includes('noindex'));}
                 else {assert.deepEqual(liveAlt,sourceAlt);assert(robots.includes('noindex')&&robots.includes('follow'));}
                 const body=page.locator('.article-body');assert.equal(await body.count(),1);
-                const visible=(await body.innerText()).replace(/\s+/gu,' ');
+                const sourcePanel=page.locator('.official-source-section');assert.equal(await sourcePanel.count(),1);
+                await sourcePanel.waitFor({state:'visible',timeout:15000});
+                const visible=((await body.innerText())+' '+(await sourcePanel.innerText())).replace(/\s+/gu,' ');
                 for(const keyword of want.texts)assert(visible.includes(keyword),path+' '+keyword);
-                await page.locator('.official-source-section').waitFor({state:'attached',timeout:15000});
                 const links=await page.evaluate(()=>[...document.querySelectorAll('a[href]')].filter(a=>a.getClientRects().length).map(a=>a.getAttribute('href')));
                 for(const href of want.sources)assert(links.includes(href),path+' missing visible source '+href);
                 sourceLinks+=want.sources.length;

@@ -65,6 +65,7 @@ jobs:
                   await toc.click();
                   assert.equal(decodeURIComponent(new URL(page.url()).hash), decodeURIComponent(anchor));
                   const picture = article.locator('a.article-inline-image-zoom[href*="hamburg-speicherstadtmuseum-entrance-2017"]');
+                  await picture.scrollIntoViewIfNeeded({ timeout: 12000 });
                   assert(await picture.locator('img').evaluate(async img => { await img.decode(); return img.naturalWidth > 0 && img.alt.length > 0; }));
                   await picture.click();
                   const dialog = page.locator('#jc-article-image-dialog[open]');

@@ -1,0 +1,118 @@
+name: Verify New Year travel, Silvester and Dresden articles on production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-new-year-three-articles-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-new-year-three-articles-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify 3 updated article pairs at three widths
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { chromium } from '@playwright/test';
+          const origin='https://j-connect-global.com';
+          const expectedSha='10d348bb8ea4b0be57c9caf767245fd7095c235c';
+          const expected={"germany/ja/living/germany-new-year-family-trips/index.html":{"texts":["7〜20時（公式カレンダーの12月28日確認時点）","10時〜翌2日1時","交通連合の乗車券では乗れません"],"sources":["https://bass.schule.nrw/191.htm","https://www.phantasialand.de/de/themenpark/wintertraum/","https://www.allwetterzoo.de/de/besuch-planen/oeffnungszeiten-anfahrt/","https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/","https://www.phantasialand.de/de/themenpark/oeffnungszeiten/","https://www.phantasialand.de/de/themenpark/informationen-und-anreise/anfahrt-und-shuttlebus/","https://www.allwetterzoo.de/de/besuch-planen/tickets-preise/","https://www.allwetterzoo.de/de/zoo-entdecken/tierwelten/merantihalle/","https://www.stadtwerke-muenster.de/hilfe/mobilitaet/unser-fahrplan-zum-jahreswechsel","https://www.miniatur-wunderland.de/tickets","https://www.miniatur-wunderland.de/besuchen/planen/preise/","https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/anfahrt/","https://www.miniatur-wunderland.de/wunderland-entdecken/welten/flughafen-knuffingen-airport","https://www.miniatur-wunderland.de/wunderland-entdecken/welten/hamburg","https://www.miniatur-wunderland.de/wunderland-entdecken/welten/knuffingen","https://www.phantasialand.de/de/themenpark/wintertraum/kindertraum/","https://www.phantasialand.de/de/themenpark/informationen-und-anreise/","https://www.allwetterzoo.de/de/zoo-erleben/familienausflug-in-nrw/","https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/service/","https://www.phantasialand.de/de/silvester/kaiser-silvester/","https://www.phantasialand.de/de/themenpark/faszinierende-shows/magic-symphony/"],"groups":[10,9,9],"groupType":"inline"},"germany/en/living/germany-new-year-family-trips/index.html":{"texts":["7 am–8 pm (calendar checked 28 December)","10 am–1 am the following morning (2 January)","local transport association tickets are not accepted"],"sources":["https://bass.schule.nrw/191.htm","https://www.phantasialand.de/de/themenpark/wintertraum/","https://www.allwetterzoo.de/de/besuch-planen/oeffnungszeiten-anfahrt/","https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/","https://www.phantasialand.de/de/themenpark/oeffnungszeiten/","https://www.phantasialand.de/de/themenpark/informationen-und-anreise/anfahrt-und-shuttlebus/","https://www.allwetterzoo.de/de/besuch-planen/tickets-preise/","https://www.allwetterzoo.de/de/zoo-entdecken/tierwelten/merantihalle/","https://www.stadtwerke-muenster.de/hilfe/mobilitaet/unser-fahrplan-zum-jahreswechsel","https://www.miniatur-wunderland.de/tickets","https://www.miniatur-wunderland.de/besuchen/planen/preise/","https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/anfahrt/","https://www.miniatur-wunderland.de/wunderland-entdecken/welten/flughafen-knuffingen-airport","https://www.miniatur-wunderland.de/wunderland-entdecken/welten/hamburg","https://www.miniatur-wunderland.de/wunderland-entdecken/welten/knuffingen","https://www.phantasialand.de/de/themenpark/wintertraum/kindertraum/","https://www.phantasialand.de/de/themenpark/informationen-und-anreise/","https://www.allwetterzoo.de/de/zoo-erleben/familienausflug-in-nrw/","https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/service/","https://www.phantasialand.de/de/silvester/kaiser-silvester/","https://www.phantasialand.de/de/themenpark/faszinierende-shows/magic-symphony/"],"groups":[10,9,9],"groupType":"inline"},"germany/ja/events/columns/germany-silvester-fireworks-rules/index.html":{"texts":["立ち見21ユーロ","キャンセル待ちあり","バス132・133番は翌1時45分まで15分間隔","ホーエンツォレルン橋は31日18時から"],"sources":["https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt","https://www.rheinbahn.de/fahren/verbindungen/weihnachten","https://www.kvb.koeln/aktuelles/weihnachten.html","https://www.gesetze-im-internet.de/sprengv_1/__20.html","https://www.gesetze-im-internet.de/sprengv_1/__22.html","https://www.gesetze-im-internet.de/sprengv_1/__23.html","https://www.gesetze-im-internet.de/sprengv_1/__24.html","https://www.duesseldorf.de/stadtrecht/3/32/2023","https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/28812/index.html","https://www.heinersdorff-konzerte.de/de/konzerte/silvesterkonzert/1819","https://www.koelner-philharmonie.de/de/konzerte/silvesterkonzert/9336","https://www1.wdr.de/orchester-und-chor/sinfonieorchester/konzerte/termine/silvesterkonzert-148.html","https://www.k-d.com/produkt/all-inclusive-silvesterfahrt-duesseldorf/","https://www.pasch-net.de/de/lernmaterial/kultur-musik/silvester-und-neujahr-in-dtl.html","https://www.ndr.de/fernsehen/programm/epg/Dinner-for-One-oder-Der-90-Geburtstag,sendung64956.html","https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/gemeinsam-leuchten-zusammen-leben","https://www.stadt-koeln.de/artikel/65003/index.html","https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2026/2026.12.09_0229-01_av_mitfuehrverbot_pyrotechnik.pdf","https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk","https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester","https://www.kvb.koeln/unternehmen/presse/pressemitteilungen.html?view=1903"],"groups":[],"groupType":"inline"},"germany/en/events/columns/germany-silvester-fireworks-rules/index.html":{"texts":["standing tickets €21","waiting list","Buses 132 and 133 run every 15 minutes until 01:45","18:00"],"sources":["https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt","https://www.rheinbahn.de/fahren/verbindungen/weihnachten","https://www.kvb.koeln/aktuelles/weihnachten.html","https://www.gesetze-im-internet.de/sprengv_1/__20.html","https://www.gesetze-im-internet.de/sprengv_1/__22.html","https://www.gesetze-im-internet.de/sprengv_1/__23.html","https://www.gesetze-im-internet.de/sprengv_1/__24.html","https://www.duesseldorf.de/stadtrecht/3/32/2023","https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/28812/index.html","https://www.heinersdorff-konzerte.de/de/konzerte/silvesterkonzert/1819","https://www.koelner-philharmonie.de/de/konzerte/silvesterkonzert/9336","https://www1.wdr.de/orchester-und-chor/sinfonieorchester/konzerte/termine/silvesterkonzert-148.html","https://www.k-d.com/produkt/all-inclusive-silvesterfahrt-duesseldorf/","https://www.pasch-net.de/de/lernmaterial/kultur-musik/silvester-und-neujahr-in-dtl.html","https://www.ndr.de/fernsehen/programm/epg/Dinner-for-One-oder-Der-90-Geburtstag,sendung64956.html","https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/gemeinsam-leuchten-zusammen-leben","https://www.stadt-koeln.de/artikel/65003/index.html","https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2026/2026.12.09_0229-01_av_mitfuehrverbot_pyrotechnik.pdf","https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk","https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester","https://www.kvb.koeln/unternehmen/presse/pressemitteilungen.html?view=1903"],"groups":[],"groupType":"inline"},"germany/ja/events/dresden-striezelmarkt-2026-guide/index.html":{"texts":["12月31日22時30分〜翌2時30分","翌0時15分ごろ","2時45分です","時刻表検索には迂回がまだ反映されていない場合"],"sources":["https://striezelmarkt.dresden.de/de/","https://www.dresden.de/de/tourismus/sehen/weihnachtszeit/weitere-weihnachtsmaerkte.php","https://www.weihnachtsmarkt-dresden-neumarkt.de/advent-auf-dem-neumarkt","https://www.mittelalter-weihnacht.de/oeffnungszeiten","https://www.mittelalter-weihnacht.de/","https://augustusmarkt.de/","https://www.dresdner-winterlichter.de/","https://striezelmarkt.dresden.de/de/markttreiben/Dresdner-Striezelmarkt-Geschichte-Tradition.php","https://www.dresdnerstollen.com/en/dresden-christmas-stollen/","https://www.dresdnerstollen.com/en/quality-seal/","https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/","https://striezelmarkt.dresden.de/de/markttreiben/erzgebirgische-handwerkskunst.php","https://www.dresden.de/de/rathaus/aktuelles/pressemitteilungen/2026/10/pm_077.php","https://www.dresden.de/de/rathaus/aktuelles/pressemitteilungen/2026/11/pm_038.php","https://striezelmarkt.dresden.de/de/markttreiben/Dresdner-Striezelmarkt-Essen-und-Trinken.php","https://www.dresden.de/de/stadtraum/verkehr/adventsverkehr.php","https://www.dvb.de/de-de/meta/aktuelle-meldungen/adventsverkehr-2026","https://www.mittelalter-weihnacht.de/mittelater-weihnacht/programm/rauhnaechte","https://www.vvo-online.de/de/fahrplan/fahrplanaenderungen?id=25263"],"groups":[9,9,9,9,9],"groupType":"lazy"},"germany/en/events/dresden-striezelmarkt-2026-guide/index.html":{"texts":["Lines 3, 4, 7 and 9","23:45–00:15","02:45","journey planner may not yet reflect the diversions"],"sources":["https://striezelmarkt.dresden.de/de/","https://www.dresden.de/de/tourismus/sehen/weihnachtszeit/weitere-weihnachtsmaerkte.php","https://www.weihnachtsmarkt-dresden-neumarkt.de/advent-auf-dem-neumarkt","https://www.mittelalter-weihnacht.de/oeffnungszeiten","https://www.mittelalter-weihnacht.de/","https://augustusmarkt.de/","https://www.dresdner-winterlichter.de/","https://striezelmarkt.dresden.de/de/markttreiben/Dresdner-Striezelmarkt-Geschichte-Tradition.php","https://www.dresdnerstollen.com/en/dresden-christmas-stollen/","https://www.dresdnerstollen.com/en/quality-seal/","https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/","https://striezelmarkt.dresden.de/de/markttreiben/erzgebirgische-handwerkskunst.php","https://www.dresden.de/de/rathaus/aktuelles/pressemitteilungen/2026/10/pm_077.php","https://www.dresden.de/de/rathaus/aktuelles/pressemitteilungen/2026/11/pm_038.php","https://striezelmarkt.dresden.de/de/markttreiben/Dresdner-Striezelmarkt-Essen-und-Trinken.php","https://www.dresden.de/de/stadtraum/verkehr/adventsverkehr.php","https://www.dvb.de/de-de/meta/aktuelle-meldungen/adventsverkehr-2026","https://www.mittelalter-weihnacht.de/mittelater-weihnacht/programm/rauhnaechte","https://www.vvo-online.de/de/fahrplan/fahrplanaenderungen?id=25263"],"groups":[9,9,9,9,9],"groupType":"lazy"}};
+          async function manifest(){
+            const response=await fetch(origin+'/deployment-manifest.json?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+            assert(response.ok);return (await response.json()).commit_sha;
+          }
+          let deployed;
+          for(let n=0;n<180;n++){try{if(await manifest()===expectedSha){deployed=expectedSha;break;}}catch{}await new Promise(r=>setTimeout(r,4000));}
+          assert.equal(deployed,expectedSha,'Expected merge not deployed');
+          console.log('START_DEPLOYMENT',deployed);
+          const extractLocs=xml=>new Set([...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(m=>m[1]));
+          const localSitemap=extractLocs(await readFile('sitemap.xml','utf8'));
+          const liveResponse=await fetch(origin+'/sitemap.xml?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+          assert(liveResponse.ok);const liveSitemap=extractLocs(await liveResponse.text());
+          const browser=await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
+          let conditions=0,images=0,groups=0,zooms=0,sourceLinks=0;
+          try{
+            for(const [path,want] of Object.entries(expected)) for(const width of [390,768,1440]){
+              const lang=path.split('/')[1],url=origin+'/'+path.replace(/index\.html$/,''),page=await browser.newPage({viewport:{width,height:900}});
+              const errors=[],maps=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              page.on('request',req=>{const u=new URL(req.url());if(['maps.googleapis.com','maps.google.com'].includes(u.hostname)||u.hostname==='www.google.com'&&u.pathname.startsWith('/maps'))maps.push(u.href);});
+              try{
+                const local=await readFile(path,'utf8');
+                const response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:45000});
+                assert.equal(response.status(),200);
+                const html=await response.text();
+                assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                const content=await page.evaluate(({local,html})=>{
+                  const parse=s=>new DOMParser().parseFromString(s,'text/html');
+                  const snap=d=>{const body=d.querySelector('.article-body');if(!body)throw Error('article body absent');return {text:body.textContent.replace(/\s+/gu,''),headings:[...body.querySelectorAll('h2,h3')].map(e=>e.textContent.replace(/\s+/gu,'')),links:[...body.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')),images:[...d.querySelectorAll('.article-body img,.article-hero-image')].map(e=>[e.getAttribute('src'),e.getAttribute('alt')]),title:d.title,description:d.querySelector('meta[name=description]')?.content,canonical:d.querySelector('link[rel=canonical]')?.getAttribute('href'),related:[...d.querySelectorAll('.reader-related-card')].map(a=>[a.getAttribute('href'),a.textContent.replace(/\s+/gu,' ').trim(),a.querySelector('img')?.getAttribute('alt')||'']),alternates:[...d.querySelectorAll('link[rel=alternate][hreflang]')].map(e=>[e.getAttribute('hreflang'),e.getAttribute('href')])}};
+                  return {source:snap(parse(local)),deployed:snap(parse(html))};
+                },{local,html});
+                const {alternates:sourceAlt,...reference}=content.source,{alternates:liveAlt,...live}=content.deployed;
+                assert.deepEqual(live,reference,'Exact main static article, source links, image attributes and related cards: '+path);
+                assert.equal(live.canonical,url);
+                const ja=url.replace('/en/','/ja/'),en=url.replace('/ja/','/en/'),eligible=localSitemap.has(ja);
+                assert.equal(liveSitemap.has(ja),eligible);assert.equal(liveSitemap.has(en),eligible);
+                const robots=(await page.locator('meta[name=robots]').getAttribute('content')).toLowerCase().split(/[\s,]+/);
+                if(eligible){assert.deepEqual(liveAlt,[['ja',ja],['en',en],['x-default',ja]]);assert(robots.includes('index')&&robots.includes('follow')&&!robots.includes('noindex'));}
+                else {assert.deepEqual(liveAlt,sourceAlt);assert(robots.includes('noindex')&&robots.includes('follow'));}
+                const body=page.locator('.article-body');assert.equal(await body.count(),1);
+                const visible=await body.innerText();
+                for(const keyword of want.texts)assert(visible.includes(keyword),path+' '+keyword);
+                await page.locator('.official-source-section.reader-sources').waitFor({state:'attached',timeout:15000});
+                const links=await page.evaluate(()=>[...document.querySelectorAll('a[href]')].filter(a=>a.getClientRects().length).map(a=>a.getAttribute('href')));
+                for(const href of want.sources)assert(links.includes(href),path+' missing visible source '+href);
+                sourceLinks+=want.sources.length;
+                const mobile=page.locator('.article-mobile-toc summary');if(await mobile.isVisible())await mobile.click();
+                const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                const anchor=await toc.getAttribute('href');await toc.click();
+                assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(anchor));
+                const hero=page.locator('.article-hero-image');assert.equal(await hero.count(),1);await hero.scrollIntoViewIfNeeded();
+                assert(await hero.evaluate(async img=>{await img.decode();return img.naturalWidth>0}));images++;
+                async function zoom(launch,withNext){
+                  await launch.scrollIntoViewIfNeeded();
+                  assert(await launch.locator('img').evaluate(async img=>{await img.decode();return img.naturalWidth>0&&img.alt.trim().length>0}));
+                  images++;await launch.click();const dialog=page.locator('#jc-article-image-dialog[open]');await dialog.waitFor();
+                  const img=dialog.locator('img');const initial=await img.getAttribute('src');
+                  assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>0}));zooms++;
+                  if(withNext){await dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true}).click();assert.notEqual(await img.getAttribute('src'),initial);await page.keyboard.press('ArrowLeft');assert.equal(await img.getAttribute('src'),initial);}
+                  await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden',timeout:8000});
+                }
+                const galleries=body.locator(want.groupType==='lazy'?'[data-article-gallery]':'.article-editorial-photo-gallery');
+                assert.equal(await galleries.count(),want.groups.length);
+                if(want.groups.length){for(let i=0;i<want.groups.length;i++){
+                  const group=galleries.nth(i);await group.scrollIntoViewIfNeeded();
+                  if(want.groupType==='lazy') await page.waitForFunction(e=>e.classList.contains('is-gallery-ready'),await group.elementHandle(),{timeout:15000});
+                  const list=group.locator('a.article-inline-image-zoom');
+                  const hrefs=await list.evaluateAll(links=>[...new Set(links.map(a=>a.getAttribute('href')))]);
+                  assert.equal(hrefs.length,want.groups[i],path+' gallery '+i+' unique images');
+                  await zoom(list.filter({visible:true}).first(),true);groups++;
+                }}else{await zoom(body.locator('a.article-inline-image-zoom').filter({visible:true}).first(),false);}
+                assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Horizontal overflow '+path);
+                assert.deepEqual(errors,[]);assert.deepEqual(maps,[],'No map requests before deliberate activation');
+                conditions++;console.log('CASE_OK',JSON.stringify({path,width,sources:want.sources.length,galleries:want.groups.length,toc:true,images:true,zoom:true}));
+              }finally{await page.close();}
+            }
+          }finally{await browser.close();}
+          assert.equal(conditions,18);assert.equal(groups,48);assert.equal(sourceLinks,366);
+          assert.equal(await manifest(),expectedSha,'Production SHA changed during QA');
+          console.log('LIVE_QA_OK',JSON.stringify({deployment:expectedSha,conditions,images,groups,zooms,sourceLinks,manifestStable:true}));
+          JS

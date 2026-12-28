@@ -271,11 +271,13 @@ async function init(){
       const controls=el('div',undefined,'jcu-row'), hits=status(box);
       hits.before(controls);
       // Match the whole railway term so bigrams like 中央 in 中央広場 do not count as transit.
-      const searchHeadings=headings.map(h=>h.textContent.replace(/中央駅|地下鉄/g,'鉄道'));
+      const searchHeadings=headings.map(h=>h.textContent
+        .replace(/中央駅|地下鉄/g,'鉄道')
+        .replace(/\bgetting (?:around|there)\b/gi,'transport'));
       const choices=[
         [t('雨の日','Rainy day'),'雨天 雨の日 屋内 室内 美術館 博物館 rainy rain indoor indoors museum museums'],
         [t('子連れ','With children'),'子連れ 子ども ベビーカー family children kids stroller'],
-        [t('公共交通','Public transport'),'アクセス 交通 電車 列車 鉄道 バス トラム 最寄駅 乗換 train trains bus transport station tram subway metro'],
+        [t('公共交通','Public transport'),'アクセス 交通 電車 列車 鉄道 バス トラム 最寄駅 乗換 train trains bus buses transport transportation transit station stations tram trams subway metro railway'],
         [t('予算','Budget'),'無料 料金 予算 入場料 cost costs budget prices free tickets']
       ];
       for(const [label,terms] of choices){

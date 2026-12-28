@@ -4,7 +4,8 @@ id: "C011"
 content_type: "column"
 category: "暮らし・買い物"
 title: "ドイツの水道水はそのまま飲める？｜「硬水」の正体と、古い建物で気をつけたいこと"
-summary: "ドイツの水道水は基本的に飲めますが、建物内の配管と長時間たまった水は別に確認が必要です。硬水と安全性の違い、4時間以上使わなかった蛇口、2026年の鉛管禁止、異臭・濁りや公式の使用制限が出たときの行動を整理します。"
+summary: "ドイツの水道水の安全性と硬度、ケルン・デュッセルドルフの水質の調べ方、古い建物の鉛管や長時間使わなかった蛇口の注意点を解説します。"
+meta_title: "ドイツの水道水は飲める？｜硬水・鉛管・安全の確認"
 official_sources:
   - title: "連邦環境庁（UBA）：水道水の水質"
     url: "https://www.umweltbundesamt.de/themen/wasser/trinkwasser/trinkwasserqualitaet"
@@ -20,6 +21,14 @@ official_sources:
     url: "https://www.swd-ag.de/pk/strom-gas-wasser/wasser/wasserhaerte/"
   - title: "消費者センター：水の硬さを調べる"
     url: "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wasser/wasserhaerte-bestimmen-habe-ich-weiches-oder-hartes-wasser-5532"
+  - title: "RheinEnergie：ケルン左岸の水質分析2026（2025年平均、2026年12月27日確認）"
+    url: "https://web.cdn.rheinenergie.com/cms/media/documents/trinkwasseranalyse/Trinkwasseranalyse_Linksrheinisch.pdf"
+  - title: "RheinEnergie：ケルン右岸の水質分析2026（2025年平均、2026年12月27日確認）"
+    url: "https://web.cdn.rheinenergie.com/cms/media/documents/trinkwasseranalyse/Trinkwasseranalyse_Koln-rechtsrheinisch-2020.pdf"
+  - title: "RheinEnergie：供給地域別の水質分析（2026年12月27日確認）"
+    url: "https://www.rheinenergie.com/privatkunden/wasser/wasserqualitaet/"
+  - title: "Stadtwerke Düsseldorf：水質分析（2026年12月27日確認）"
+    url: "https://www.swd-ag.de/pk/strom-gas-wasser/wasser/trinkwasseranalyse/"
 related_articles: ["germany-winter-mold-ventilation", "rent-apartment-germany", "germany-sunday-rest-shops-closed"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -31,7 +40,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-27"
-updated_at: "2026-12-15"
+updated_at: "2026-12-27"
 last_verified: "2026-12-15"
 canonical_url: "/germany/ja/events/columns/germany-tap-water-drinkable/"
 official_url: "https://www.umweltbundesamt.de/themen/wasser/trinkwasser/trinkwasserqualitaet"
@@ -84,7 +93,9 @@ image_credit: "J-Connect"
 NRWの大きな街の水は、どちらも「硬い」区分です。
 
 - **デュッセルドルフ**：デュッセルドルフ都市公社（Stadtwerke Düsseldorf）は、市の水の硬さを約14°dHで「硬い」区分としています（[デュッセルドルフ都市公社](https://www.swd-ag.de/pk/strom-gas-wasser/wasser/wasserhaerte/)）。
-- **ケルン**：ケルンの水道事業者ラインエネルギー（RheinEnergie）の水質分析（2025年の年間値）では、ライン川の左岸側で18.1°dH、右岸側で15.6°dHとなっています（[ラインエネルギー：水質分析](https://web.cdn.rheinenergie.com/cms/media/documents/trinkwasseranalyse/Trinkwasseranalyse_Linksrheinisch.pdf)）。
+- **ケルン**：ケルンの水道事業者ラインエネルギー（RheinEnergie）の2026年版水質分析（2025年の年間平均）では、[左岸側](https://web.cdn.rheinenergie.com/cms/media/documents/trinkwasseranalyse/Trinkwasseranalyse_Linksrheinisch.pdf)が18.1°dH、[右岸側](https://web.cdn.rheinenergie.com/cms/media/documents/trinkwasseranalyse/Trinkwasseranalyse_Koln-rechtsrheinisch-2020.pdf)が15.6°dHです。
+
+水道事業者の最新の分析は、[デュッセルドルフの水質分析](https://www.swd-ag.de/pk/strom-gas-wasser/wasser/trinkwasseranalyse/)や[ケルンの供給地域別資料](https://www.rheinenergie.com/privatkunden/wasser/wasserqualitaet/)から確認できます。年平均値は個々の家庭の蛇口を検査した結果ではありません。ケルンの事業者は責任範囲が水道メーターまでと説明しているため、建物内配管が心配なら大家・管理会社や保健所に相談してください。
 
 同じ街の中でも、どの浄水場から水が来るかで硬さが少しずつ違います。正確な値は、住所ごとに水道事業者の案内で確認してください。
 
@@ -143,7 +154,7 @@ NRWの大きな街の水は、どちらも「硬い」区分です。
 
 冬の住まいの湿気対策は「[ドイツの冬のカビ・結露対策](/germany/ja/events/columns/germany-winter-mold-ventilation/)」もあわせてどうぞ。
 
-## 参考情報（2026年12月15日参照）
+## 参考情報（既存資料は2026年12月15日参照、追加資料は個別記載）
 
 - [連邦環境庁：水道水の水質](https://www.umweltbundesamt.de/themen/wasser/trinkwasser/trinkwasserqualitaet)
 - [連邦保健省・連邦環境庁：水道水の水質報告（2020〜2022年）](https://www.umweltbundesamt.de/publikationen/bericht-des-bundesministeriums-fuer-gesundheit-des-5)
@@ -155,6 +166,9 @@ NRWの大きな街の水は、どちらも「硬い」区分です。
 - [消費者センター：水の硬さを調べる](https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wasser/wasserhaerte-bestimmen-habe-ich-weiches-oder-hartes-wasser-5532)
 - [消費者センター：鉛管の取り替え](https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wasser/bleileitungen-verboten-leitfaden-zum-austausch-von-bleirohren-ab-2026-116272)
 - [デュッセルドルフ都市公社：水の硬さ](https://www.swd-ag.de/pk/strom-gas-wasser/wasser/wasserhaerte/)
-- [ラインエネルギー：ケルン左岸の水質分析](https://web.cdn.rheinenergie.com/cms/media/documents/trinkwasseranalyse/Trinkwasseranalyse_Linksrheinisch.pdf)
+- [RheinEnergie：ケルン左岸の水質分析2026（2025年平均、2026年12月27日確認）](https://web.cdn.rheinenergie.com/cms/media/documents/trinkwasseranalyse/Trinkwasseranalyse_Linksrheinisch.pdf)
+- [RheinEnergie：ケルン右岸の水質分析2026（2025年平均、2026年12月27日確認）](https://web.cdn.rheinenergie.com/cms/media/documents/trinkwasseranalyse/Trinkwasseranalyse_Koln-rechtsrheinisch-2020.pdf)
+- [RheinEnergie：供給地域別の水質分析（2026年12月27日確認）](https://www.rheinenergie.com/privatkunden/wasser/wasserqualitaet/)
+- [Stadtwerke Düsseldorf：水質分析（2026年12月27日確認）](https://www.swd-ag.de/pk/strom-gas-wasser/wasser/trinkwasseranalyse/)
 
 本記事は公開情報をもとにした一般的な生活情報です。住まいの水質に不安がある場合は、大家さん、水道事業者、地域の保健所にご相談ください。

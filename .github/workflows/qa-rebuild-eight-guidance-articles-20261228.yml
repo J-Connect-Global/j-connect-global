@@ -1,0 +1,173 @@
+name: Rebuild eight previously verified bilingual guidance articles
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-rebuild-eight-guidance-articles-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/rebuild-eight-guidance-articles-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Record regenerated public files
+        run: |
+          python3 - <<'PY'
+          import base64
+          import difflib
+          import json
+          import subprocess
+          from pathlib import Path
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          import re
+          allowed = {"sitemap.xml", "content/registry/living.json", "content/registry/events.json", "content/registry/learn-german.json", "assets/data/search-index-en.json", "assets/data/search-index.json"}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(path in allowed or re.fullmatch(r"germany/(ja|en)/(?:[^/]+/)*index\.html", path) for path in changed), changed
+          from html import unescape
+          expected = json.loads("{\"germany/ja/events/columns/germany-winter-time-2026/index.html\":{\"title\":\"ドイツの夏時間・冬時間2027｜3月28日・10月31日と日本との時差 | J-Connect Germany\",\"description\":\"2027年のドイツは3月28日に夏時間、10月31日に標準時へ切り替わります。日本との時差7・8時間、時計の調整、深夜移動やオンライン会議の注意点を2026年の例とあわせて解説します。\",\"h1\":\"ドイツの夏時間・冬時間2027｜3月28日・10月31日と日本との時差\"},\"germany/en/events/columns/germany-winter-time-2026/index.html\":{\"title\":\"Germany’s clock changes in 2027: 28 March, 31 October and the time difference with Japan | J-Connect Germany\",\"description\":\"Germany switches to summer time on 28 March 2027 and standard time on 31 October. Compare the seven- and eight-hour differences with Japan and check clocks, overnight travel and online meetings.\",\"h1\":\"Germany’s clock changes in 2027: 28 March, 31 October and the time difference with Japan\"},\"germany/ja/events/columns/quiet-holidays-november-germany/index.html\":{\"title\":\"11月のドイツはなぜ静か？｜万聖節・国民哀悼の日・死者の日曜日と、ダンスが禁止される「静かな祝日」 | J-Connect Germany\",\"description\":\"NRWの2027年11月は1日の万聖節、14日の国民哀悼の日、21日の死者の日曜日。静かな祝日の市場・スポーツ・ダンスの時間制限、追悼の文化、イベントを確認する方法を紹介します。\",\"h1\":\"11月のドイツはなぜ静か？｜万聖節・国民哀悼の日・死者の日曜日と、ダンスが禁止される「静かな祝日」\"},\"germany/en/events/columns/quiet-holidays-november-germany/index.html\":{\"title\":\"Why is November so quiet in Germany? NRW’s three days of remembrance | J-Connect Germany\",\"description\":\"In North Rhine-Westphalia in November 2027, All Saints’ Day falls on the 1st, the National Day of Mourning on the 14th and Sunday of Remembrance on the 21st. Check the restricted hours for markets, sports and public dancing and the traditions of remembrance.\",\"h1\":\"Why is November so quiet in Germany? NRW’s three days of remembrance\"}}")
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          assert set(expected) <= set(changed), changed
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == want['title'], path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want['description'], path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == want['h1'], path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>']:
+                  assert re.findall(pattern, page) == re.findall(pattern, old), path
+              print('SEO_METADATA_OK', path, len(want['title']), len(want['description']))
+          for path in expected:
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              if 'germany-winter-time-2026' in path:
+                  urls = ["https://eur-lex.europa.eu/eli/C/2026/1660", "https://www.consilium.europa.eu/en/policies/seasonal-time-changes/"]
+                  words = ('28 March 2027', '31 October 2027', 'Japan is 7 hours ahead', 'Japan is 8 hours ahead') if '/en/' in path else ('2027年3月28日', '2027年10月31日', '7時間、日本が先', '8時間、日本が先')
+                  assert len(re.findall(r'<table\b', page)) >= len(re.findall(r'<table\b', old)) + 1, path
+              else:
+                  urls = ["https://www.volksbund.de/erinnern-gedenken/volkstrauertag", "https://kirchenjahr-evangelisch.de/ewigkeitssonntag/2027/"]
+                  words = ('2027', '5 am', '1 pm', '6 pm') if '/en/' in path else ('2027年', '5時', '13時', '18時')
+                  assert re.findall(r'<table\b[^>]*>.*?</table>', old, re.S) == re.findall(r'<table\b[^>]*>.*?</table>', page, re.S), path
+              assert all(x in page for x in urls), (path, urls)
+              assert all(x in page for x in words), (path, words)
+              print('PRIMARY_SOURCE_GUIDANCE_OK', path)
+
+          expected = json.loads("{\"germany/ja/events/columns/berlin-wall-history/index.html\":{\"title\":\"ベルリンの壁はどこにあった？｜地図・見学場所・崩壊の歴史 | J-Connect Germany\",\"description\":\"ベルリンの壁の位置を地図でたどり、ベルナウアー通りとイーストサイドギャラリーの見どころ・アクセス、1961年の建設と1989年の崩壊を写真と図で解説します。\"},\"germany/en/events/columns/berlin-wall-history/index.html\":{\"title\":\"Berlin Wall: map, memorials and the history of its fall | J-Connect Germany\",\"description\":\"Trace the Berlin Wall on a map, compare the Bernauer Strasse memorial and East Side Gallery, and understand the events of 1961 and 1989.\"},\"germany/ja/events/columns/germany-tap-water-drinkable/index.html\":{\"title\":\"ドイツの水道水は飲める？｜硬水・鉛管・安全の確認 | J-Connect Germany\",\"description\":\"ドイツの水道水の安全性と硬度、ケルン・デュッセルドルフの水質の調べ方、古い建物の鉛管や長時間使わなかった蛇口の注意点を解説します。\"},\"germany/en/events/columns/germany-tap-water-drinkable/index.html\":{\"title\":\"Can you drink tap water in Germany? Hard water and safety | J-Connect Germany\",\"description\":\"Learn about German tap water, hardness, local water quality reports in Cologne and Düsseldorf, and when lead pipes or stagnant water need attention.\"}}")
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          assert set(expected) <= set(changed), changed
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == want['title'], path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want['description'], path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>']:
+                  assert re.findall(pattern, page) == re.findall(pattern, old), path
+              print('SEO_METADATA_OK', path, len(want['title']), len(want['description']))
+          for path in expected:
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert re.findall(r'<table\b[^>]*>.*?</table>', old, re.S) == re.findall(r'<table\b[^>]*>.*?</table>', page, re.S), path
+              if 'berlin-wall-history' in path:
+                  urls = ["https://www.stiftung-berliner-mauer.de/de/gedenkstaette-berliner-mauer/besuch/informationen","https://www.stiftung-berliner-mauer.de/en/east-side-gallery/visit/map-information"]
+                  words = ('Eurokey', '500 m', 'baby-changing') if '/en/' in path else ('Euroschlüssel', '約500m', 'おむつ替え')
+              else:
+                  urls = ["https://web.cdn.rheinenergie.com/cms/media/documents/trinkwasseranalyse/Trinkwasseranalyse_Linksrheinisch.pdf","https://web.cdn.rheinenergie.com/cms/media/documents/trinkwasseranalyse/Trinkwasseranalyse_Koln-rechtsrheinisch-2020.pdf","https://www.rheinenergie.com/privatkunden/wasser/wasserqualitaet/","https://www.swd-ag.de/pk/strom-gas-wasser/wasser/trinkwasseranalyse/"]
+                  words = ('18.1°dH', '15.6°dH', 'water meter', '2025 annual averages') if '/en/' in path else ('18.1°dH', '15.6°dH', '水道メーター', '2025年の年間平均')
+              assert all(x in page for x in urls), path
+              assert all(x in page for x in words), path
+              print('PRIMARY_SOURCE_GUIDANCE_OK', path)
+
+          expected = json.loads("{\"germany/ja/living/dhl-delivered-but-not-received/index.html\":{\"title\":\"ドイツでDHLの荷物が届かない｜配達済み・追跡が止まった時の問い合わせ先 | J-Connect Germany\",\"description\":\"DHLで配達済みなのに荷物がないとき、追跡の受取人・返送・置き配を確認し、販売店やDHLへ連絡する順序を解説。追跡停止、破損・不足、郵便の紛争調停も紹介します。\",\"h1\":\"ドイツでDHLの荷物が届かない｜配達済み・追跡が止まった時の問い合わせ先\"},\"germany/en/living/dhl-delivered-but-not-received/index.html\":{\"title\":\"DHL parcel marked delivered but missing in Germany | J-Connect Germany\",\"description\":\"DHL says delivered but your parcel is missing? Check the recipient, return status and safe place, contact the seller, and find help with damage or disputes.\",\"h1\":\"DHL says delivered, but you have no parcel: how to check and who to contact\"}}")
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          assert set(expected) <= set(changed), changed
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == want['title'], path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want['description'], path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == want['h1'], path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>']:
+                  assert re.findall(pattern, page) == re.findall(pattern, old), path
+              print('SEO_METADATA_OK', path, len(want['title']), len(want['description']))
+          for path in expected:
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert re.findall(r'<table\b[^>]*>.*?</table>', old, re.S) == re.findall(r'<table\b[^>]*>.*?</table>', page, re.S), path
+              urls = ["https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083", "https://www.bundesnetzagentur.de/DE/Vportal/Schlichtung/Schlichtung_Post/artikel.html"]
+              words = ('Schadensanzeige', 'Schlichtungsstelle Post', '€2,500') if '/en/' in path else ('Schadensanzeige', 'Schlichtungsstelle Post', '2,500ユーロ')
+              assert all(x in page for x in urls), path
+              assert all(x in page for x in words), path
+              print('PRIMARY_SOURCE_GUIDANCE_OK', path)
+
+          expected = json.loads("{\"germany/ja/events/columns/german-wine-regions-guide/index.html\":{\"title\":\"ドイツワイン13産地｜リースリング・甘口辛口とラベルの読み方 | J-Connect Germany\",\"description\":\"ドイツの13ワイン産地を地図で比較。リースリング、カビネット・シュペートレーゼ、甘口・辛口のラベルの読み方を実物写真で解説します。\"},\"germany/en/events/columns/german-wine-regions-guide/index.html\":{\"title\":\"German wine regions: Riesling and how to read labels | J-Connect Germany\",\"description\":\"Explore Germany’s 13 wine regions and real bottle labels: Riesling, Kabinett, Spätlese and how to tell dry from sweet wines.\"},\"germany/ja/events/columns/germany-autobahn-speed-limit/index.html\":{\"title\":\"アウトバーンの速度制限｜推奨130km/hと標識・車種別のルール | J-Connect Germany\",\"description\":\"アウトバーンの速度制限の標識、車種、視界や路面に応じた速度の判断、130km/hの推奨速度とケルン〜ボン道路の歴史を整理します。\"},\"germany/en/events/columns/germany-autobahn-speed-limit/index.html\":{\"title\":\"Autobahn speed limits: signs and the 130 km/h guideline | J-Connect Germany\",\"description\":\"Understand Autobahn speed signs, the 130 km/h recommendation, vehicle and weather rules, and the Cologne–Bonn road’s history.\"},\"germany/ja/events/columns/germany-public-holidays-by-state/index.html\":{\"title\":\"ドイツの祝日｜州別の違い・全国共通の祝日・NRW2027年 | J-Connect Germany\",\"description\":\"全国共通の祝日と州独自の祝日を比較。万聖節など州による違い、NRWの2027年の日付、学校や買い物・旅行前の確認点を整理します。\"},\"germany/en/events/columns/germany-public-holidays-by-state/index.html\":{\"title\":\"German public holidays by state: NRW dates for 2027 | J-Connect Germany\",\"description\":\"Compare Germany’s nationwide and state-specific holidays, NRW dates for 2027, and what to check before shopping, school or travel.\"}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == want['title'], path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want['description'], path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<img\b[^>]*>', r'<table\b[^>]*>.*?</table>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              if 'germany-autobahn-speed-limit' in path:
+                  phrases = ['車両を常に制御でき','見通せる範囲で停止','3.5t以下','2026年12月28日に追加確認'] if '/ja/' in path else ['maintain control of their vehicle','stop within the visible distance','3.5 tonnes','28 December 2026']
+                  assert all(phrase in unescape(page) for phrase in phrases), (path,phrases)
+                  assert 'https://www.gesetze-im-internet.de/stvo_2013/__3.html' in page, path
+                  assert 'https://www.gesetze-im-internet.de/babrigeschwv_1978/BJNR018240978.html' in page, path
+                  assert ('140km/hや160km/h' if '/ja/' in path else '140 or 160 km/h') not in page, path
+              if 'germany-public-holidays-by-state' in path:
+                  lang = 'ja' if '/ja/' in path else 'en'
+                  assert 'href="/germany/'+lang+'/events/columns/quiet-holidays-november-germany/"' in page, path
+                  assert ('11月の静かな祝日・追悼日ガイド' if lang == 'ja' else 'guide to November’s quiet holidays and days of remembrance') in unescape(page), path
+              print('ARTICLE_TARGET_OK', path, len(want['title']), len(want['description']))
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate

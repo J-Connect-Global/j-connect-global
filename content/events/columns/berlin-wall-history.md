@@ -4,7 +4,8 @@ id: "C025"
 content_type: "column"
 category: "季節・文化"
 title: "ベルリンの壁はどこにあった？｜地図で探す壁の跡と1989年11月9日の歴史"
-summary: "ベルリンの壁は西ベルリンを約155kmにわたって囲んでいました。国境施設が残るベルナウアー通りと、壁画が続くイーストサイドギャラリーの違いを写真と断面図で紹介します。"
+summary: "ベルリンの壁の位置を地図でたどり、ベルナウアー通りとイーストサイドギャラリーの見どころ・アクセス、1961年の建設と1989年の崩壊を写真と図で解説します。"
+meta_title: "ベルリンの壁はどこにあった？｜地図・見学場所・崩壊の歴史"
 official_sources:
   - title: "ベルリンの壁財団：ベルリンの壁の歴史"
     url: "https://www.stiftung-berliner-mauer.de/de/ueber-uns/leichte-sprache/geschichte"
@@ -26,10 +27,12 @@ official_sources:
     url: "https://www.stiftung-berliner-mauer.de/de/themen/todesopfer-berliner-mauer"
   - title: "ベルリンの壁記念館｜開館時間・祝日・アクセス"
     url: "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/visit/information"
-  - title: "イーストサイドギャラリー｜屋外展示と案内所"
+  - title: "イーストサイドギャラリー｜屋外展示・案内所・アクセシビリティ（2026年12月27日確認）"
     url: "https://www.stiftung-berliner-mauer.de/en/east-side-gallery/visit/map-information"
   - title: "ベルリンの壁財団｜1990年の壁画資料"
     url: "https://www.stiftung-berliner-mauer.de/en/east-side-gallery"
+  - title: "ベルリンの壁記念館｜アクセシビリティ・設備（2026年12月27日確認）"
+    url: "https://www.stiftung-berliner-mauer.de/de/gedenkstaette-berliner-mauer/besuch/informationen"
 related_articles: ["berlin-weekend-trip", "germany-public-holidays-by-state", "ruhr-coal-mining-history"]
 city: "ベルリン"
 area: "ベルリン"
@@ -41,7 +44,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-27"
 last_verified: "2026-12-15"
 canonical_url: "/germany/ja/events/columns/berlin-wall-history/"
 official_url: "https://www.stiftung-berliner-mauer.de/de/ueber-uns/leichte-sprache/geschichte"
@@ -93,6 +96,10 @@ image_credit: "Wikimedia Commons / Domaine public / CC0 1.0"
 
 2026年12月24日・25日・31日は両センターとも休館。12月26日と2027年1月1日は両館とも開館し、ビジターセンターは12時〜18時です。資料センターの休日欄は開館とのみ記載されています。
 
+車椅子・ベビーカーで見学する場合、屋外展示の全1.4kmは部分的なバリアフリーで、主要区間はGartenstraßeからStrelitzer Straßeまでの約500mです。両センターはバリアフリーで、エレベーターの鍵は受付で借りられます。資料センターはEuroschlüssel（共通のアクセシビリティ用鍵）を使い、冬には展望塔のエレベーターが不安定なこともあります。
+
+両センターにはおむつ替えができるバリアフリートイレがあります。利用条件や当日の設備状況は[財団の見学案内（ドイツ語）](https://www.stiftung-berliner-mauer.de/de/gedenkstaette-berliner-mauer/besuch/informationen)で確認してください。
+
 [ベルリンの壁記念館の公式見学マップ](https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/visit/map)
 
 ## ② イーストサイドギャラリー｜川沿いの壁が絵になるまで [Google マップ](https://www.google.com/maps/search/?api=1&query=52.504577%2C13.441426)
@@ -102,6 +109,8 @@ image_credit: "Wikimedia Commons / Domaine public / CC0 1.0"
 東駅とオーバーバウム橋の間、ミューレン通りを歩くと、目の前の一枚を見ている間にも、視界の端から次の作品が入ってきます。1990年、21か国から集まった118人の作家がここに絵を描きました。遠くから長さを感じたら、今度は一つの作品を選んで、財団のオンライン展示に残る当時の姿と見比べてみてください。
 
 屋外の壁画は24時間見学できます。案内所はミューレン通り73番地、通常10時〜17時で、11月から金曜休み。2026年12月24日から2027年1月2日までは案内所が閉まります。年末に二つの施設を回る場合は、閉館の早い屋内展示を先にすると時間を使いやすくなります。
+
+車椅子で壁画を見学する場合、ミューレン通り沿いは通行できます。緑地の上側の道は利用できますが、シュプレー川岸の道は車椅子向きではありません。トイレはありますが、おむつ替え設備はないと[財団の見学案内](https://www.stiftung-berliner-mauer.de/en/east-side-gallery/visit/map-information)に記載されています。
 
 [壁画の原作と作家のインタビューを探す](https://www.stiftung-berliner-mauer.de/en/east-side-gallery)
 

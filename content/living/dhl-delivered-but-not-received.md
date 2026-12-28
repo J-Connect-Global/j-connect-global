@@ -3,11 +3,11 @@ id: "L048"
 title: "ドイツでDHLの荷物が届かない｜配達済み・追跡が止まった時の問い合わせ先"
 slug: "dhl-delivered-but-not-received"
 category: "暮らし・買い物"
-summary: "DHL Paketで配達済みなのに荷物がない場合の確認順序を解説。追跡の受取人・返送履歴、隣人・置き配・ロッカー、販売店への連絡、複数個口の一部未着、遅延との違いを整理します。"
+summary: "DHLで配達済みなのに荷物がないとき、追跡の受取人・返送・置き配を確認し、販売店やDHLへ連絡する順序を解説。追跡停止、破損・不足、郵便の紛争調停も紹介します。"
 status: "published"
 published: true
 published_at: "2026-10-19"
-updated_at: "2026-11-27"
+updated_at: "2026-12-27"
 last_verified: "2026-11-14"
 article_standard: "2026-11"
 next_review: "2027-01-19"
@@ -28,6 +28,10 @@ official_sources:
     url: "https://www.dhl.de/de/privatkunden/hilfe-kundenservice/empfangen/zustellung/ablageort.html"
   - title: "消費者センター：発送した荷物の紛失・調査依頼"
     url: "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/worauf-sie-achten-sollten-wenn-sie-ein-paket-verschicken-12323"
+  - title: "消費者センター：通販で注文した荷物が届かない場合（2026年12月27日確認）"
+    url: "https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083"
+  - title: "連邦ネットワーク庁：郵便・荷物の紛争調停（2026年12月27日確認）"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/Schlichtung/Schlichtung_Post/artikel.html"
 ---
 
 # ドイツでDHLの荷物が届かない｜配達済み・追跡が止まった時の問い合わせ先
@@ -39,7 +43,7 @@ DHLの追跡に「配達済み」と出ても、自分の手元に荷物がな�
 - 何を：追跡の詳細で「誰に届いたか（Zugestellt an）」と返送の履歴を見て、隣人・郵便受け・置き配場所を探す。見つからなければ、通販の販売店に未着を連絡する。
 - いつまでに：中身の不足や破損は、配達から**7日以内**にDHLへ申告する。「輸送中」のまま**5営業日**を超えて変わらなければ、調査（Nachforschung）を頼める（どちらもDHLの案内、2026年11月14日確認）。
 - どこで：通販の荷物は、まず販売店（差出人）へ。DHLも、受取人にはまず差出人への相談を勧めている。
-- 費用：確認と問い合わせに費用はかからない。返金や再送の条件は販売店ごとに違う。
+- 費用：追跡の確認・問い合わせは無料。返金・再送は販売店へ確認し、受取の事実や取引条件を整理する。
 
 ## あなたはどのケース？
 
@@ -109,7 +113,21 @@ DHLは、オンラインショップの注文が届かない場合、まず差�
 
 電話で話した場合も、受付番号や日時、案内された次の対応をメモします。ドイツ語で状況を伝える文章は、[買い物・配送のフレーズ集](/germany/ja/learn-german/shopping-phrases/#配送状況-未配達を問い合わせる)にあります。個人からの荷物なら、その差出人へ連絡し、発送控え・内容品・価格が分かる資料を確認してもらいます。
 
-調査依頼（Nachforschung）は荷物の所在を調べる手続きで、返金や再送の確約とは異なります。[消費者センターの発送時の案内](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/worauf-sie-achten-sollten-wenn-sie-ein-paket-verschicken-12323)も、紛失時には差出人が発送控えや内容品の資料を用意して調査を進める流れを説明しています。注文の返金・再送条件は販売店に確認し、責任や支払いを巡る争いが解決しなければ消費者センター等へ個別に相談してください。
+調査依頼（Nachforschung）は荷物の所在を調べる手続きで、返金や再送の確約とは異なります。[消費者センターの発送時の案内](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/worauf-sie-achten-sollten-wenn-sie-ein-paket-verschicken-12323)も、紛失時には差出人が発送控えや内容品の資料を用意して調査を進める流れを説明しています。販売店の回答が納得できないときは、次の窓口を確認してください。
+
+## 販売店・DHLで解決しないときの相談先
+
+消費者センターNRWの案内では、事業者との通販で発送後に商品が紛失した場合、商品を受け取っていない場合の代金負担と、再送を求められるかは別の問題です。家族がすでに受領した場合や住所の誤入力など、事情によって扱いが異なります。
+
+[消費者センターの購入品未着ガイド](https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083)（2026年12月27日確認）。購入代金の争いは、販売店との取引条件・受取の証拠も含めて、消費者センターの個別相談で確認してください。
+
+配送会社との紛失・盗難・破損の紛争では、まず配送会社と解決を試みた後、条件に合えば連邦ネットワーク庁の郵便調停を申請できます。差出人・受取人の双方が対象です（特別契約や対象外のケースを除く）。
+
+[連邦ネットワーク庁（Schlichtungsstelle Post）](https://www.bundesnetzagentur.de/DE/Vportal/Schlichtung/Schlichtung_Post/artikel.html)の公式案内を確認してください。
+
+2026年12月27日の公式案内では、争いの金額が10ユーロ未満または2,500ユーロを超える場合は対象外です。手続き自体の手数料は不要ですが、郵送などの自己負担はあり得ます。手続きはドイツ語で、現在は長い処理期間が案内されています。
+
+公式ページの申請条件を確認し、配送会社とのやり取り、追跡の記録、購入額・損害額の資料をそろえてください。調停は当事者の合意を目指す制度で、すぐに荷物が見つかることや返金を保証するものではありません。
 
 ## 複数の箱のうち一つだけ届いた場合
 
@@ -136,6 +154,10 @@ DHLは、オンラインショップの注文が届かない場合、まず差�
 
 箱が丸ごと未着なのか、開けた箱の中で部品が不足していたのかも区別します。内容品の不足・破損の場合は、外箱、ラベル、梱包材、届いた内容品を写真に残し、販売店へ速やかに伝えます。DHLが案内する内容品の不足・破損の申告期限は**配達から7日以内**なので、[公式の申告手順](https://www.dhl.de/de/privatkunden/hilfe-kundenservice/empfangen/zustellung/paket-geliefert.html)も確認し、包装等を処分しないでください。
 
+### 破損・中身の不足をDHLへ申告する手順
+
+DHL公式の破損・不足の手順では、申告書（Schadensanzeige）を記入して印刷し、現存する荷物・内容品・梱包材と一緒に店舗へ持って行くか、案内にある無料の回収を予約します。荷物が一箱丸ごと届かない場合の調査依頼とは異なる手順です。
+
 ## 「輸送中のまま更新されない」は別の確認手順
 
 まだ配達済みではなく、追跡が止まっている場合は遅延の案内を使います。DHLは、**追跡状況が5営業日を超えて変わらない場合**に調査を依頼できると説明し、受取人にはまず差出人への相談を勧めています。[DHLの追跡トラブルの案内](https://www.dhl.de/de/privatkunden/hilfe-kundenservice/sendungsverfolgung/probleme-loesungen.html)を確認してください。
@@ -147,7 +169,7 @@ DHLは、オンラインショップの注文が届かない場合、まず差�
 - 最後の1行だけ見る：返送の履歴や受取人の欄を見ずに「配達済み」と判断すると、差出人に戻った荷物を探し続けることになる。
 - 注文番号で追跡する：DHLの追跡には追跡番号（Sendungsnummer）を使う。注文番号では出てこない。
 - 破損・不足の申告が遅れる：中身の不足や破損は配達から7日以内。箱や梱包材を捨てずに写真を撮る。
-- 調査依頼を返金の約束と思う：調査は荷物の所在を調べる手続き。返金・再送は販売店の条件による。
+- 調査依頼を返金の約束と思う：調査は荷物の所在を調べる手続き。返金・再送の問題とは分けて、取引の条件と受取の状況を整理する。
 - 追跡番号や住所を公開の場に貼る：掲示板やSNSに追跡番号・住所を載せない。
 
 ## そのまま使えるドイツ語
@@ -183,3 +205,5 @@ DHLは、オンラインショップの注文が届かない場合、まず差�
 - [DHL：追跡の問題と調査依頼（5営業日）](https://www.dhl.de/de/privatkunden/hilfe-kundenservice/sendungsverfolgung/probleme-loesungen.html)（2026年11月14日確認）
 - [DHL：未配達の場合](https://www.dhl.de/de/privatkunden/hilfe-kundenservice/empfangen/zustellung/paket-nicht-geliefert.html)（2026年10月19日確認）
 - [消費者センター：発送した荷物の紛失・調査依頼](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/worauf-sie-achten-sollten-wenn-sie-ein-paket-verschicken-12323)（2026年10月19日確認）
+- [消費者センター：通販で注文した荷物が届かない場合（2026年12月27日確認）](https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083)
+- [連邦ネットワーク庁：郵便・荷物の紛争調停（2026年12月27日確認）](https://www.bundesnetzagentur.de/DE/Vportal/Schlichtung/Schlichtung_Post/artikel.html)

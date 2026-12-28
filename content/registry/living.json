@@ -2162,7 +2162,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "tags": [
       "ブリュッセル",
@@ -2201,6 +2201,14 @@
       {
         "title": "ブリュッセル観光局：ジュ・ド・バル広場の古物市（2026年12月27日確認）",
         "url": "https://www.visit.brussels/en/visitors/venue-details.Flea-market-on-the-Jeu-de-Balle-Square.270993"
+      },
+      {
+        "title": "ブリュッセル市立博物館：大晦日・元日と改修休館",
+        "url": "https://www.brusselscitymuseum.brussels/en/"
+      },
+      {
+        "title": "アトミウム公式：年末年始の営業時間・最終入場",
+        "url": "https://atomium.be/atomium-opening_hours"
       }
     ],
     "disclaimer_type": "tourism",
@@ -2221,7 +2229,9 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image": "/assets/images/living/brussels-royal-galleries-roof-2026-commons.webp",
+    "image_alt": "ブリュッセルの王室回廊を覆うアーチ型のガラス屋根と正面の時計"
   },
   {
     "id": "T014",

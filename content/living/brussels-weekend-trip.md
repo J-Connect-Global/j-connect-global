@@ -8,7 +8,7 @@ summary: "ブリュッセルを、ギルドの広場、職人街、多言語社�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-27"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/brussels-weekend-trip/"
@@ -24,7 +24,13 @@ official_sources:
     url: "https://fine-arts-museum.be/en/visit/planning-my-visit/visitors-requiring-assistance"
   - title: "ブリュッセル観光局：ジュ・ド・バル広場の古物市（2026年12月27日確認）"
     url: "https://www.visit.brussels/en/visitors/venue-details.Flea-market-on-the-Jeu-de-Balle-Square.270993"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+  - title: "ブリュッセル市立博物館：大晦日・元日と改修休館"
+    url: "https://www.brusselscitymuseum.brussels/en/"
+  - title: "アトミウム公式：年末年始の営業時間・最終入場"
+    url: "https://atomium.be/atomium-opening_hours"
+image: "/assets/images/living/brussels-royal-galleries-roof-2026-commons.webp"
+image_alt: "ブリュッセルの王室回廊を覆うアーチ型のガラス屋根と正面の時計"
+image_caption: "王室回廊のガラス屋根。雨天でも広場近くで見学できる建築です（2026年7月撮影）。"
 ---
 
 # ブリュッセル1泊2日｜広場、職人街、欧州都市の多層性を歩く
@@ -36,6 +42,13 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ブリュッセルの冬の催しは、2026年12月31日と最終日の2027年1月3日は18時に閉まります。夕方に着いたら、まず公式地図で目当ての屋台を一つ選びましょう。会場ごとに時間の違う催しは、当日のプログラムで確認できます。
 
 [会場地図と営業時間](https://www.winterwonders.be/en/practical-info) · [日別プログラム](https://www.winterwonders.be/en)
+
+**年末年始の屋内見学（2026年12月28日確認）**
+
+- **12月31日**はグラン・プラスの市立博物館が16時閉館。館内も見たいなら先に博物館へ行き、夕方は18時に閉まる冬の催しへ。途中で雨が降ったら近くの王室回廊へ移れます。
+- **1月1日**は市立博物館が休館。中心部だけならグラン・プラスの建築と屋根付きの王室回廊を組み合わせます。屋内展示も見たいなら、午後は地下鉄6号線のHeysel／Heizel駅からアトミウムへ。施設は12:00〜18:00、最終入場17:30です。
+
+[ブリュッセル市立博物館：年末年始の開館案内](https://www.brusselscitymuseum.brussels/en/) · [アトミウム：祝日の開館・最終入場](https://atomium.be/atomium-opening_hours)
 
 ![Bruxelles-CentralからMont des Arts、Grand-Place、Galeries Royalesを巡る観光案内図](/assets/images/living/brussels-weekend-trip-guide-map-v2.webp "ブリュッセル中心部の徒歩ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 

@@ -1801,7 +1801,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "tags": [
       "公開文化財の日",
@@ -1829,6 +1829,22 @@
       {
         "title": "Deutsche Stiftung Denkmalschutz：2026年開催案内",
         "url": "https://www.denkmalschutz.de/denkmale-erleben/tag-des-offenen-denkmals/tag-des-offenen-denkmals-2026.html"
+      },
+      {
+        "title": "公開文化財の日：2027年テーマ（2026年12月28日確認）",
+        "url": "https://www.tag-des-offenen-denkmals.de/motto"
+      },
+      {
+        "title": "ケルン市立博物館：2027年9月11・12日の開催案内（2026年12月28日確認）",
+        "url": "https://www.koelnisches-stadtmuseum.de/entdecken/tag-des-offenen-denkmals/"
+      },
+      {
+        "title": "アーヘン市：2027年9月12日の開催案内（2026年12月28日確認）",
+        "url": "https://www.aachen.de/in-aachen-leben/planen-bauen/denkmalpflege-und-archaeologie/news/tag-des-offenen-denkmals/"
+      },
+      {
+        "title": "ツォルフェアアイン財団：旧ボイラー棟の新しい用途（2026年12月28日確認）",
+        "url": "https://www.zollverein.de/erleben/faszination-unesco-welterbe-zollverein/stachelhaus-kesselhaus/"
       }
     ],
     "disclaimer_type": "event",
@@ -1860,7 +1876,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "tags": [
       "Düsseldorf",
@@ -1892,6 +1908,18 @@
       {
         "title": "Visit Düsseldorf：イベントカレンダー（2026年の開催ページは会期終了後に削除されました）",
         "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen"
+      },
+      {
+        "title": "デュッセルドルフ・オクトーバーフェスト主催者：2027年開催日と会場（2026年12月28日確認）",
+        "url": "https://www.das-duesseldorfer-oktoberfest.de/?lang=de"
+      },
+      {
+        "title": "主催者公式チケットショップ：2027年日別プログラム（2026年12月28日確認）",
+        "url": "https://tickets.das-duesseldorfer-oktoberfest.de/p/programm-2027"
+      },
+      {
+        "title": "主催者公式：2027年券種・年齢・座席条件（2026年12月28日確認）",
+        "url": "https://www.das-duesseldorfer-oktoberfest.de/oktoberfest-tickets-duesseldorf/"
       }
     ],
     "disclaimer_type": "event",

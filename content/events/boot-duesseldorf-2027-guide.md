@@ -42,6 +42,8 @@ official_sources:
     url: "https://www.messe-duesseldorf.de/Rheinbahn_Flyer_pdf"
   - title: "www.boot.de｜2026年の開催実績（PDF）"
     url: "https://www.boot.de/cgi-bin/md_boot/lib/pub/object/downloadfile.cgi/Web_boo2102_00044_DE.pdf?lang=1&oid=50968"
+  - title: "boot Düsseldorf｜バリアフリー設備・移動補助具・おむつ替え（2026年12月28日確認）"
+    url: "https://www.boot.de/de/Besuchen/Vorbereitung/Barrierefreiheit"
 related_articles: ["duesseldorf-city-guide", "family-weekend-events-nrw", "essen-motor-show-2026-guide"]
 city: "デュッセルドルフ"
 location: "デュッセルドルフ見本市会場"
@@ -52,7 +54,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-22"
+updated_at: "2026-12-28"
 last_verified: "2026-12-22"
 canonical_url: "/germany/ja/events/boot-duesseldorf-2027-guide/"
 official_url: "https://www.boot.de/"
@@ -175,6 +177,16 @@ image_credit: "Sir James / Wikimedia Commons / CC BY-SA 2.0 DE"
 車ならA44の29番出口「Messe/Arena」からP1・P2へ。駐車場から各入口へ無料シャトルが出ます。バスや電車で戻る人と車に戻る人がいる場合は、出口を出る前に、どこで別れるかを決めておくと安心です。
 
 [見本市の交通案内](https://www.boot.de/de/Besuchen/Vorbereitung/Anreise) · [ラインバーンの路線図（PDF）](https://www.messe-duesseldorf.de/Rheinbahn_Flyer_pdf) · [ラインバーンで時刻と乗車券を確認](https://www.rheinbahn.de/fahren/mehr-mobilitaet/rheinbahn-app)
+
+### 車いす・ベビーカーで回る｜15番に入る前に休憩
+
+会場公式案内（2026年12月28日確認）によると、展示ホールには段差のない入口があり、全ホールに車いす対応トイレがあります。ただし展示された船の乗り降りや水上体験の参加条件は別です。必要な介助や段差の有無は、体験を申し込む前に各出展者へ確認しましょう。
+
+おむつ替え設備は3番、7.0、15〜17番ホールにはありません。15番のセーリング体験へ向かう前に14番で済ませておくと、設備を探して戻る距離を減らせます。北入口からなら11番・12番を中心に短く回り、疲れたらホール内外の休憩席を利用するプランもおすすめです。
+
+車いす・電動スクーターは北入口の地上階、警察詰所の隣にある救護室で借りられます。手動車いすは障害者手帳がなくても無料、電動スクーターは手帳がなければ1日20ユーロ。写真付き身分証の預け入れが必要で、事前のメール予約が推奨されています。返却は当日18時30分まで。Arenastraßeの専用駐車場は障害者手帳のaGまたはBlの記載がある人向けで、駅のエレベーターを通ります。一般のP1・P2からも低床シャトルが運行されます。公共交通機関で向かう場合は、利用駅のエレベーターの稼働状況を出発前に確認してください。
+
+[会場のバリアフリー案内・貸出予約](https://www.boot.de/de/Besuchen/Vorbereitung/Barrierefreiheit)
 
 ## 1969年に始まった見本市の歴史｜大型ヨットはどうやって内陸へ？
 

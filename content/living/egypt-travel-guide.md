@@ -9,7 +9,7 @@ summary: "カイロ・ギザ、ルクソール、アスワンの違いからエ�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-02"
+updated_at: "2026-12-28"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/egypt-travel-guide/"
@@ -60,6 +60,13 @@ official_sources:
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
 ![主な拠点の位置関係](/assets/images/living/egypt-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
+
+地図の番号を選ぶと、本文の関連する案内へ移動できます。番号は位置を比較する目印で、訪問順ではありません。
+
+- [① カイロ・ギザ](#カイロ-ギザ-巨大建築と博物館を別日に)
+- [② ルクソール](#ルクソール-東岸と西岸で見学日を分ける)
+- [③ アスワン](#アスワンとアブシンベル-ヌビアとナイルの歴史)
+- [④ 紅海沿岸（ハルガダ）](#ドイツからのアクセス-caiと海辺の空港を分ける)
 
 ## まず結論｜遺跡巡りと海辺の滞在は別プランから考える
 

@@ -9,7 +9,7 @@ summary: "タンザニア本土とザンジバルの違いを解説。サファ�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-02"
+updated_at: "2026-12-28"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/tanzania-travel-guide/"
@@ -47,6 +47,14 @@ official_sources:
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
 ![主な拠点の位置関係](/assets/images/living/tanzania-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
+
+地図の番号を選ぶと、本文の関連する案内へ移動できます。番号は位置を比較する目印で、訪問順ではありません。
+
+- [① セレンゲティ](#セレンゲティ-大移動を確約しない旅の組み方)
+- [② ンゴロンゴロ](#ンゴロンゴロと北部の自然)
+- [③ キリマンジャロ](#ンゴロンゴロと北部の自然)
+- [④ ザンジバル](#ストーンタウン-海の交易がつくった都市)
+- [⑤ ダルエスサラーム](#到着空港を旅の目的で決める)
 
 ## 到着空港を旅の目的で決める
 

@@ -105,6 +105,30 @@ try{
   const store=emptyStore();store.contracts.push({id:demo.id,advertiser:'Private example',contact:'example@example.com',kind:'banner',status:'agreed',amountCents:3000,start:'2027-01-01',end:'2027-04-01',renewal:'2027-03-01',invoiceNumber:'TEST',invoiceStatus:'issued',note:'Private note',campaign:demo});
   store.reports.push({campaign:demo.id,placement:'family-list',language:'ja',start:'2027-01-01',end:'2027-01-07',impressions:200,clicks:5});
   validateStore(store,slugs,house);
+  // Berlin contract dates are inclusive. The following midnight is exclusive,
+  // even when a day lasts 23 or 25 hours. Use actual UTC instants, not +24h.
+  for(const [date,start,end] of [
+    ['2027-01-15','2027-01-14T23:00:00Z','2027-01-15T23:00:00Z'],
+    ['2027-07-15','2027-07-14T22:00:00Z','2027-07-15T22:00:00Z'],
+    ['2027-03-28','2027-03-27T23:00:00Z','2027-03-28T22:00:00Z'],
+    ['2027-10-31','2027-10-30T22:00:00Z','2027-10-31T23:00:00Z']
+  ]) {
+    const sample=structuredClone(store),item=sample.contracts[0];
+    item.start=date;item.end=date;item.campaign.startsAt=start;item.campaign.endsAt=end;
+    validateStore(sample,slugs,house);
+    assert.equal(publicExport(sample,slugs,house).campaigns.length,1);
+    item.campaign.endsAt=new Date(Date.parse(end)-1).toISOString();
+    validateStore(sample,slugs,house);
+    item.campaign.endsAt=new Date(Date.parse(end)+1).toISOString();
+    assert.throws(()=>validateStore(sample,slugs,house),/Campaign dates/);
+    assert.throws(()=>publicExport(sample,slugs,house),/Campaign dates/);
+    const previous=structuredClone(sample);
+    validateStore(sample,slugs,house,previous);
+    item.campaign.endsAt=new Date(Date.parse(end)+3600000).toISOString();
+    assert.throws(()=>validateStore(sample,slugs,house,previous),/Campaign dates/);
+    item.campaign.endsAt=end;
+    validateStore(sample,slugs,house,previous);
+  }
   const pub=publicExport(store,slugs,house);
   assert.equal(pub.campaigns.length,1);assert.equal(pub.approval,null);
   assert.ok(!JSON.stringify(pub).includes('Private example')&&!JSON.stringify(pub).includes('example@example.com'));

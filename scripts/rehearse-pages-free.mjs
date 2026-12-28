@@ -108,11 +108,10 @@ for (const group of groups.values()) {
 }
 assert.equal(Object.keys(index).length, ids.length);
 assert(maxOverfetch<packLimit);
-await writeFile(join(site,base,'catalog.js'), catalog+'\nwindow.JCPackIndex='+JSON.stringify(index)+';\n');
 
 // Only replace the temporary player. Keep cancellation, speed, and native speech fallback.
 async function packedClip(id,signal) {
-  const [name,start,length] = window.JCPackIndex[id];
+  const [name,start,length] = packIndex[id];
   const end=start+length-1;
   const response=await fetch('/assets/audio/de/'+name,{headers:{Range:'bytes='+start+'-'+end},signal});
   if (response.status!==206 && response.status!==200) throw Error('Clip unavailable');
@@ -129,11 +128,32 @@ function patch(from,to) {
   assert.equal(player.split(from).length,2,'Unexpected player revision: '+from);
   player=player.replace(from,()=>to);
 }
-patch("  let active;", "  "+packedClip.toString()+"\n  let active;");
+// The existing catalogue must work even when cached before packing.
+patch("  let active;", "  const packIndex="+JSON.stringify(index)+";\n  "+packedClip.toString()+"\n  let active;");
 patch("'/assets/audio/de/' + file + '.mp3'", "await packedClip(file,session.controller.signal)");
 patch("      callback(event);", "      session.controller.abort();\n      callback(event);");
 patch("          recovered = true;", "          recovered = true;\n          session.controller.abort();");
 await writeFile(join(site,'assets/js/german-audio.js'),player);
+// Give fresh HTML a new player URL. An already open legacy tab and direct .mp3
+// requests still need a separate transition plan before any production switch.
+const playerPath='assets/js/german-audio.js';
+const playerUrl='/'+playerPath+'?pack='+hash(player).slice(0,20);
+function versionPlayer(html) {
+  return html.replace(/(<script\b[^>]*?\ssrc=["'])\/assets\/js\/german-audio\.js(?:\?[^"']*)?(?=["'])/gi,
+    (_,prefix)=>prefix+playerUrl);
+}
+assert.equal(await read(base+'catalog.js'),catalog);
+const updatedPlayers={ja:0,en:0,other:0};
+for (const path of before.filter(name=>name.endsWith('.html'))) {
+  const html=await read(path);
+  const updated=versionPlayer(html);
+  if(updated===html) continue;
+  assert.equal(versionPlayer(updated),updated);
+  await writeFile(join(site,path),updated);
+  updatedPlayers[path.match(/^germany\/(ja|en)\//)?.[1]||'other']++;
+}
+assert(updatedPlayers.ja>0 && updatedPlayers.en>0);
+console.log('Versioned packed player pages; original catalogue retained',updatedPlayers);
 const after=await inventory(site);
 assert(after.length<=20000);
 assert(!after.some(p=>p.endsWith('.mp3')));
@@ -147,7 +167,9 @@ for (const path of after) {
   assert(bytes<=25*mib, path+' exceeds 25 MiB');
   if (path.endsWith('.mp4')) videos.push({path,bytes});
   if (/\.html$|^(robots\.txt|sitemap\.xml|deployment-manifest\.json|assets\/data\/advertising\.json)$/.test(path)) {
-    assert.equal(hash(await readFile(join(site,path))),hash(await readFile(join('_site',path))),path);
+    const source=await readFile(join('_site',path));
+    const expected=path.endsWith('.html')?versionPlayer(source.toString('utf8')):source;
+    assert.equal(hash(await readFile(join(site,path))),hash(expected),path);
   }
 }
 // Measure extracted files, not a zip/tar upload. This build uses existing clips only.
@@ -325,8 +347,9 @@ try {
   await page.route('**/*',async route=>{
     const url=new URL(route.request().url());
     if (url.origin!==origin || route.request().method()!=='GET') return route.abort();
-    if (url.pathname==='/test-clip') return route.fulfill({contentType:'text/html',body:'<!doctype html><script src="/assets/audio/de/catalog.js"></script><script src="/assets/js/german-audio.js"></script>'});
+    if (url.pathname==='/test-clip') return route.fulfill({contentType:'text/html',body:'<!doctype html><script src="/assets/audio/de/catalog.js"></script><script src="'+playerUrl+'"></script>'});
     const path=decodeURIComponent(url.pathname).slice(1)+(url.pathname.endsWith('/')?'index.html':'');
+    if(path===playerPath && url.pathname+url.search!==playerUrl) return route.abort();
     if (!files.has(path)) return route.fulfill({status:404,body:''});
     if (path.endsWith('.bin')) {
       const buf=await readFile(join(site,path));
@@ -576,6 +599,8 @@ async function rehearseHttp(stills=false) {
       await delay(1000);
     }
     assert(ready,'Wrangler did not serve this build: '+tail);
+    await identical(playerUrl,playerPath,/javascript/);
+    await identical('/'+base+'catalog.js',base+'catalog.js',/javascript/);
     await identical('/robots.txt','robots.txt',/text\/plain/);
     await identical('/sitemap.xml','sitemap.xml',/xml/);
     await identical('/assets/data/advertising.json','assets/data/advertising.json',/json/);

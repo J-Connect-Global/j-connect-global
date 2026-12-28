@@ -9,7 +9,7 @@ summary: "エレバンを拠点にアルメニアの修道院、湖、食文化�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-23"
+updated_at: "2026-12-28"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/armenia-travel-guide/"
@@ -51,12 +51,14 @@ official_sources:
 
 ![主な拠点の位置関係](/assets/images/living/armenia-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
 
+地点名は外部地図を開き、右欄のリンクは本文の関連する案内へ移動します。
+
 | 地図の番号・地点 | 旅程での使い方 |
 | --- | --- |
-| [① セヴァン湖](https://www.google.com/maps/search/?api=1&query=Sevanavank+Armenia) | エレバンからの別の日帰り候補 |
-| [② エレバン](https://www.google.com/maps/search/?api=1&query=Republic+Square+Yerevan) | 連泊の拠点 |
-| [③ ガルニ](https://www.google.com/maps/search/?api=1&query=Garni+Temple+Armenia) | ゲガルドと組み合わせる建築見学 |
-| [④ ゲガルド](https://www.google.com/maps/search/?api=1&query=Geghard+Monastery) | 岩を掘り込んだ建築を見学 |
+| [① セヴァン湖](https://www.google.com/maps/search/?api=1&query=Sevanavank+Armenia) | [エレバンからの別の日帰り候補](#セヴァン湖-湖一周-を前提にしない) |
+| [② エレバン](https://www.google.com/maps/search/?api=1&query=Republic+Square+Yerevan) | [連泊の拠点](#エレバン-街歩きと文化を一日に詰めすぎない) |
+| [③ ガルニ](https://www.google.com/maps/search/?api=1&query=Garni+Temple+Armenia) | [ゲガルドと組み合わせる建築見学](#ガルニで神殿以外に何を見る) |
+| [④ ゲガルド](https://www.google.com/maps/search/?api=1&query=Geghard+Monastery) | [岩を掘り込んだ建築を見学](#ガルニとゲガルド-異なる建築文化を見比べる) |
 
 ## まず結論｜エレバン連泊で近郊を選ぶ
 

@@ -1,0 +1,131 @@
+name: Verify N043 and E044 on production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-n043-e044-20261228.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-n043-e044-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify both articles in both languages and three widths
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { chromium } from '@playwright/test';
+          const origin = 'https://j-connect-global.com';
+          const merge = 'cb666dd6b7a0d03910cb03d4cbf2ca2c4683114a';
+          async function manifest() {
+            const response = await fetch(origin + '/deployment-manifest.json?qa=' + Date.now(), {cache:'no-store',signal:AbortSignal.timeout(15000)});
+            assert(response.ok);
+            return (await response.json()).commit_sha;
+          }
+          let deployed;
+          for(let n=0;n<45;n++){
+            try{if(await manifest()===merge){deployed=merge;break;}}catch{}
+            await new Promise(resolve=>setTimeout(resolve,4000));
+          }
+          assert.equal(deployed,merge,'Expected merge SHA is not deployed');
+          const cases = [
+            {id:'N043',slug:'events/news/siegstrecke-closure-2026-2027',bodyImages:2,sourceSuffixes:['/3320.pdf','/es-wird-gebaut-sieben-monate-sperren-wir-die-siegstrecke-und-fassen-etliche-baumassnahmen-an.html'],ja:['Deutschlandticketは引き続き利用でき','Breslauer Platz','RE 9Xの当日の指定乗り場','車いすやベビーカー'],en:['Deutschlandticket remains valid','Breslauer Platz','check the stop assigned to your actual departure','wheelchair or travel with a pushchair']},
+            {id:'E044',slug:'events/germany-winter-bird-count-2027',bodyImages:1,sourceSuffixes:['/faq','/sdw2026-zaehlhilfe.pdf','/voegel-kennenlernen'],ja:['飛んで通り過ぎる鳥も','別々の地点を選び','冬鳥15種類','年度共通の観察用紙'],en:['Birds flying past also count','choose different locations','15 common winter birds','reusable observation aid']}
+          ];
+          const browser = await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
+          let conditions=0,images=0,zoom=0;
+          try {
+            for(const article of cases) for(const lang of ['ja','en']) for(const width of [390,768,1440]){
+              const page=await browser.newPage({viewport:{width,height:900}});
+              const errors=[];const maps=[];
+              page.on('pageerror',error=>errors.push(error.message));
+              page.on('request',req=>{const url=new URL(req.url());if(['maps.googleapis.com','maps.google.com'].includes(url.hostname)||url.hostname==='www.google.com'&&url.pathname.startsWith('/maps'))maps.push(url.href);});
+              try {
+                const url='/germany/'+lang+'/'+article.slug+'/';
+                const local=await readFile('.'+url+'index.html','utf8');
+                const response=await page.goto(origin+url,{waitUntil:'domcontentloaded'});
+                assert.equal(response.status(),200);
+                assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                const body=page.locator('.article-body');
+                assert.equal(await body.count(),1);
+                const actual=await body.innerText();
+                for(const phrase of article[lang]) assert(actual.includes(phrase),article.id+' '+lang+' '+phrase);
+                for(const suffix of article.sourceSuffixes) assert(await page.locator('a[href$="'+suffix+'"]').count(),suffix);
+                const comparison=await page.evaluate(raw=>{
+                  const expected=new DOMParser().parseFromString(raw,'text/html');
+                  function data(doc){
+                    const body=doc.querySelector('.article-body');
+                    return {
+                      text:body.textContent.replace(/\s+/gu,''),
+                      headings:Array.from(body.querySelectorAll('h2,h3'),e=>e.textContent),
+                      links:Array.from(body.querySelectorAll('a[href]'),e=>e.getAttribute('href')),
+                      images:Array.from(doc.querySelectorAll('.article-body img,.article-hero-image'),e=>[e.getAttribute('src'),e.getAttribute('alt')]),
+                      title:doc.title,
+                      description:doc.querySelector('meta[name=description]')?.content,
+                      canonical:doc.querySelector('link[rel=canonical]')?.getAttribute('href'),
+                      languages:Array.from(doc.querySelectorAll('link[rel=alternate][hreflang]'),e=>[e.getAttribute('hreflang'),e.getAttribute('href')])
+                    };
+                  }
+                  return {expected:data(expected),actual:data(document)};
+                },local);
+                assert.deepEqual(comparison.actual,comparison.expected,article.id+' live canonical/body/SEO/image attributes');
+                assert.equal(comparison.actual.canonical,origin+url);
+                assert.equal(comparison.actual.languages.length,2);
+                const tocSummary=page.locator('.article-mobile-toc summary');
+                if(await tocSummary.isVisible())await tocSummary.click();
+                const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                assert(await toc.isVisible(),'TOC not visible');
+                const target=await toc.getAttribute('href');
+                await toc.click({timeout:8000});
+                assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(target));
+                const hero=page.locator('.article-hero-image');
+                assert.equal(await hero.count(),1);
+                await hero.scrollIntoViewIfNeeded();
+                await hero.evaluate(async img=>{await img.decode();if(!img.naturalWidth)throw Error('hero failed');});
+                images++;
+                const inline=body.locator('a.article-inline-image-zoom');
+                assert.equal(await inline.count(),article.bodyImages);
+                for(const launch of await inline.all()){
+                  await launch.scrollIntoViewIfNeeded();
+                  const href=await launch.getAttribute('href');
+                  await launch.locator('img').evaluate(async img=>{await img.decode();if(!img.naturalWidth)throw Error('body photo failed');});
+                  images++;
+                  await launch.click();
+                  const dialog=page.locator('#jc-article-image-dialog[open]');
+                  const shown=await dialog.locator('img').evaluate(async img=>{await img.decode();return new URL(img.src).pathname;});
+                  assert.equal(shown,href);
+                  await page.keyboard.press('Escape');
+                  await dialog.waitFor({state:'hidden',timeout:8000});
+                  zoom++;
+                }
+                assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');
+                assert.deepEqual(errors,[]);
+                assert.deepEqual(maps,[]);
+                conditions++;
+                console.log(JSON.stringify({id:article.id,lang,width,bodyImages:article.bodyImages,bodyAndMetadata:true,toc:true,zoom:true}));
+              }finally{await page.close();}
+            }
+          }finally{await browser.close();}
+          assert.equal(await manifest(),merge,'Production changed during QA');
+          assert.equal(conditions,12);
+          assert.equal(images,30);
+          assert.equal(zoom,18);
+          console.log(JSON.stringify({deployment:deployed,conditions,images,zoom,manifestStable:true}));
+          JS

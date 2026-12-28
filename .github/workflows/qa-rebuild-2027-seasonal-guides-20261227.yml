@@ -62,7 +62,7 @@ jobs:
                   assert len(re.findall(r'<table\b', page)) >= len(re.findall(r'<table\b', old)) + 1, path
               else:
                   urls = ["https://www.volksbund.de/erinnern-gedenken/volkstrauertag", "https://kirchenjahr-evangelisch.de/ewigkeitssonntag/2027/"]
-                  words = ('2027', '05:00', '13:00', '18:00') if '/en/' in path else ('2027年', '5時', '13時', '18時')
+                  words = ('2027', '5 am', '1 pm', '6 pm') if '/en/' in path else ('2027年', '5時', '13時', '18時')
                   assert re.findall(r'<table\b[^>]*>.*?</table>', old, re.S) == re.findall(r'<table\b[^>]*>.*?</table>', page, re.S), path
               assert all(x in page for x in urls), (path, urls)
               assert all(x in page for x in words), (path, words)

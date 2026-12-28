@@ -11357,6 +11357,14 @@
       {
         "title": "NRW鉄道運行情報：工事と代替交通",
         "url": "https://www.zuginfo.nrw/?msg=141105"
+      },
+      {
+        "title": "DB InfraGO：代行バスの乗車券とDeutschlandticket（2026年12月16日発表）",
+        "url": "https://bahnbau-nrw.deutschebahn.com/projekte/gebuendelte-baumassnahmen-2027-die-siegstrecke/aktuelles/es-wird-gebaut-sieben-monate-sperren-wir-die-siegstrecke-und-fassen-etliche-baumassnahmen-an.html"
+      },
+      {
+        "title": "DB：ケルン中央駅の一般代行バス乗り場案内図（PDF）",
+        "url": "https://db.info/downloads/replacement-service-maps/3320.pdf"
       }
     ],
     "related_articles": [
@@ -11380,7 +11388,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-12-16",
-    "updated_at": "2026-12-16",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-16",
     "canonical_url": "/germany/ja/events/news/siegstrecke-closure-2026-2027/",
     "official_url": "https://www1.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Troisdorf-Hennef-Siegen-DB-InfraGO-beginnt-im-Dezember-2026-mit-umfassender-Modernisierung-der-Siegstrecke-14101224",
@@ -11494,7 +11502,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-20",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-27",
     "last_verified": "2026-12-20",
     "next_review": "2027-01-05",
     "canonical_url": "/germany/ja/events/germany-winter-bird-count-2027/",
@@ -11520,6 +11528,18 @@
       {
         "title": "NAJU：子ども・学校向け観察資料（2026年12月20日確認）",
         "url": "https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/"
+      },
+      {
+        "title": "NABU：冬の野鳥調査のFAQ（飛行中の鳥、複数地点、観察時間）",
+        "url": "https://aktionen.nabu.de/faq"
+      },
+      {
+        "title": "NABU：絵入りカウント用紙（PDF・年度共通）",
+        "url": "https://medienbibliothek.nabu.de/cdn/iqhVVUCQklFB/sdw2026-zaehlhilfe.pdf"
+      },
+      {
+        "title": "NABU：似ている野鳥の識別資料",
+        "url": "https://www.nabu.de/natur-erleben/natur-kennenlernen/voegel-kennenlernen"
       }
     ],
     "source_type": "manual",

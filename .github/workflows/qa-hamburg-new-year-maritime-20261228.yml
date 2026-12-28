@@ -52,7 +52,7 @@ jobs:
                   const article = page.locator('.article-body');
                   const plain = await article.innerText();
                   const expected = lang === 'ja'
-                    ? ['2027年1月1日', '12月31日は休館', '国際海事博物館', '約450m', '2〜3時間']
+                    ? ['2027年1月1日', '12月31日は終日休館', '国際海事博物館', '約450m', '2〜3時間']
                     : ['1 January 2027', 'closed on 31 December', 'International Maritime Museum', '450 m', 'two to three hours'];
                   for (const text of [...expected, '€18', '€21', '€38']) assert(plain.includes(text), text);
                   for (const href of ['https://imm-hamburg.de/preise-infos/', 'https://imm-hamburg.de/faq/']) {

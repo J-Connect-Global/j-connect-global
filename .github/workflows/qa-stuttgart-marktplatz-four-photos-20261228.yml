@@ -1,4 +1,4 @@
-name: Verify all eight Stuttgart Marktplatz gallery images in JA and EN
+name: Verify all nine Stuttgart Marktplatz gallery images in JA and EN
 on:
   pull_request:
     types: [opened, synchronize]
@@ -65,16 +65,16 @@ jobs:
                   const group = text.locator('[data-gallery-asset="stuttgart-christmas-market-2026-guide-venue-galleries"]').first();
                   await group.scrollIntoViewIfNeeded({timeout:8000});
                   const links = group.locator('a.article-inline-image-zoom');
-                  await links.nth(7).waitFor({state:'attached',timeout:15000});
-                  assert.equal(await links.count(),8);
-                  assert.equal(await group.locator('[data-gallery-more]').getAttribute('data-gallery-more'),'4');
+                  await links.nth(8).waitFor({state:'attached',timeout:15000});
+                  assert.equal(await links.count(),9);
+                  assert.equal(await group.locator('[data-gallery-more]').getAttribute('data-gallery-more'),'5');
                   await links.first().click();
                   const dialog = page.locator('#jc-article-image-dialog[open]');
                   const next = dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true});
                   const photo = async () => new URL(await dialog.locator('img').evaluate(async img=>{await img.decode();return img.src;})).pathname;
-                  const photos = new Map([{"name":"stuttgart-marktplatz-rathaus-overlook-2024","source":"https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Stuttgart_vom_Rathaus_aus_gesehen.jpg","licence":"https://creativecommons.org/licenses/by-sa/4.0/","author":"Laserlicht"},{"name":"stuttgart-marktplatz-clocktower-stalls-2014","source":"https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_vor_dem_Rathaus.jpg","licence":"https://creativecommons.org/licenses/by-sa/3.0/","author":"Marek Śliwecki"},{"name":"stuttgart-marktplatz-advent-windows-2018","source":"https://commons.wikimedia.org/wiki/File:Stuttgarter_Rathaus_in_Weihnachtskleid.jpg","licence":"https://creativecommons.org/licenses/by-sa/4.0/","author":"BohunkaNika"},{"name":"stuttgart-marktplatz-decorated-roofs-2008","source":"https://commons.wikimedia.org/wiki/File:Stuttgarter_Weihnachtsmarkt_(mit_Spielwarten_Kurtz)_-_panoramio.jpg","licence":"https://creativecommons.org/licenses/by/3.0/","author":"qwesy qwesy"}].map(item=>[item.name,item]));
+                  const photos = new Map([{"name":"stuttgart-marktplatz-rathaus-overlook-2024","source":"https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Stuttgart_vom_Rathaus_aus_gesehen.jpg","licence":"https://creativecommons.org/licenses/by-sa/4.0/","author":"Laserlicht"},{"name":"stuttgart-marktplatz-clocktower-stalls-2014","source":"https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_vor_dem_Rathaus.jpg","licence":"https://creativecommons.org/licenses/by-sa/3.0/","author":"Marek Śliwecki"},{"name":"stuttgart-marktplatz-advent-windows-2018","source":"https://commons.wikimedia.org/wiki/File:Stuttgarter_Rathaus_in_Weihnachtskleid.jpg","licence":"https://creativecommons.org/licenses/by-sa/4.0/","author":"BohunkaNika"},{"name":"stuttgart-marktplatz-decorated-roofs-2008","source":"https://commons.wikimedia.org/wiki/File:Stuttgarter_Weihnachtsmarkt_(mit_Spielwarten_Kurtz)_-_panoramio.jpg","licence":"https://creativecommons.org/licenses/by/3.0/","author":"qwesy qwesy"},{"name":"stuttgart-marktplatz-wooden-gifts-2014","source":"https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_-_Stuttgart_-_panoramio_(11).jpg","licence":"https://creativecommons.org/licenses/by/3.0/","author":"Baden de"}].map(item=>[item.name,item]));
                   const photoCounts = [];
-                  for (let index=0; index<8; index++) {
+                  for (let index=0; index<9; index++) {
                     if (index>0) await next.click();
                     const shown = await photo();
                     const name = shown.split('/').pop().replace(/\.webp$/,'');
@@ -91,10 +91,10 @@ jobs:
                     }
                     photoCounts.push(name);
                   }
-                  assert.equal(new Set(photoCounts).size,8);
+                  assert.equal(new Set(photoCounts).size,9);
                   assert.equal(photos.size,0);
                   await page.keyboard.press('ArrowLeft');
-                  assert((await photo()).endsWith('/stuttgart-marktplatz-advent-windows-2018.webp'));
+                  assert((await photo()).endsWith('/stuttgart-marktplatz-decorated-roofs-2008.webp'));
                   await page.keyboard.press('Escape');
                   await dialog.waitFor({state:'hidden',timeout:8000});
                   assert(await page.evaluate(()=>document.documentElement.scrollWidth <= window.innerWidth),'Horizontal overflow');

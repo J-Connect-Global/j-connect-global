@@ -2505,6 +2505,7 @@
       "license": "公式プレス写真（編集用途限定）",
       "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
       "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "archived": true,
       "files": [
         "/assets/img/events/stuttgart-marktplatz-real-20261206.webp",
         "/assets/img/events/stuttgart-marktplatz-real-20261206-768w.webp",
@@ -20024,6 +20025,18 @@
       "files": [
         "/assets/images/events/stuttgart-marktplatz-decorated-roofs-2008.webp",
         "/assets/images/events/stuttgart-marktplatz-decorated-roofs-2008-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_-_Stuttgart_-_panoramio_(11).jpg",
+      "author": "Baden de",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/stuttgart-marktplatz-wooden-gifts-2014.webp",
+        "/assets/images/events/stuttgart-marktplatz-wooden-gifts-2014-480w.webp"
       ]
     }
   ]

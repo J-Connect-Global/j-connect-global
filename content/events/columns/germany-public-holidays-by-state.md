@@ -4,7 +4,7 @@ id: "C012"
 content_type: "column"
 category: "季節・文化"
 title: "ドイツの祝日は州ごとに違う？｜国が決めた祝日は1日だけの理由と、州ごとの珍しい祝日"
-summary: "ドイツで国の法律が決めている祝日は10月3日の「ドイツ統一の日」だけ。ほかの祝日はすべて州が決めています。11月1日の万聖節がNRWでは休みなのに隣の州では平日、という違いの理由と、州ごとの珍しい祝日を紹介します。NRWの2027年の日付は生活ガイドの一覧にまとめています。"
+summary: "全国共通の祝日と州独自の祝日を比較。万聖節など州による違い、NRWの2027年の日付、学校や買い物・旅行前の確認点を整理します。"
 official_sources:
   - title: "連邦内務省：国の祝日"
     url: "https://www.bmi.bund.de/DE/themen/verfassung/staatliche-symbole/nationale-feiertage/nationale-feiertage-node.html"
@@ -141,6 +141,8 @@ NRW州の日曜・祝日法が定める祝日は、元日、聖金曜日、復�
 ### 祝日ではないけれど、静かに過ごす日
 
 NRWでは、11月の国民哀悼の日（Volkstrauertag）や、プロテスタントの死者の日曜日（Totensonntag）は祝日ではなく、追悼の日とされています（[NRW州 日曜・祝日法](https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/)）。どちらも日曜日なのでお店はもともと閉まっていますが、静かに過ごす日として、大きな音の出る催しなどが制限されることがあります。
+
+催しや外出を計画する場合は、[11月の静かな祝日・追悼日ガイド](/germany/ja/events/columns/quiet-holidays-november-germany/)で、日ごとの制限や時間帯を確認してください。
 
 ## 暮らしのヒント
 

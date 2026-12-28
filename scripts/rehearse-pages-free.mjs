@@ -2,6 +2,7 @@
 import { readFile, readdir, stat, mkdtemp, writeFile, cp, unlink } from 'node:fs/promises';
 import { join, relative } from 'node:path';
 import { tmpdir } from 'node:os';
+import { gzipSync } from 'node:zlib';
 import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
@@ -568,14 +569,27 @@ async function checkPosters(local,get,identical) {
 // Linux WebKit is a compatibility check, not a result for branded Safari or iOS.
 // Read only the temporary local Pages site and never use a real speech service.
 // Serialized only into an isolated local Wrangler fixture. No remote bindings.
-async function videoRange(request,env) {
+async function localMedia(request,env) {
   const url=new URL(request.url);
-  if(!films.has(url.pathname)||!['GET','HEAD'].includes(request.method))return env.ASSETS.fetch(request);
+  const audio=/^\/assets\/audio\/de\/([0-9a-f]{32})\.mp3$/.exec(url.pathname);
+  if(!audio&&url.pathname.endsWith('.mp3'))return new Response(null,{status:404});
+  if(!audio&&!films.has(url.pathname))return env.ASSETS.fetch(request);
+  if(!['GET','HEAD'].includes(request.method))return new Response(null,{status:405});
+  const clip=audio&&legacyIndex[audio[1]];
+  if(audio&&!clip)return new Response(null,{status:404});
+  if(clip)url.pathname='/assets/audio/de/'+clip[0];
+  url.search='';
   const original=await env.ASSETS.fetch(new Request(url.href,{headers:{'Accept-Encoding':'identity'}}));
-  if(original.status!==200)return original;
-  const bytes=await original.arrayBuffer();
+  if(original.status!==200)return new Response(null,{status:502});
+  let bytes=await original.arrayBuffer();
+  if(clip) {
+    const [,offset,length,total]=clip;
+    if(bytes.byteLength!==total||offset+length>total||
+       !/^application\/octet-stream\b/i.test(original.headers.get('Content-Type')||''))return new Response(null,{status:502});
+    bytes=bytes.slice(offset,offset+length);
+  }
   const size=bytes.byteLength;
-  const headers=new Headers({'Content-Type':'video/mp4','Accept-Ranges':'bytes','Content-Length':String(size),'Cache-Control':'no-store'});
+  const headers=new Headers({'Content-Type':clip?'audio/mpeg':'video/mp4','Accept-Ranges':'bytes','Content-Length':String(size),'Cache-Control':'no-store'});
   if(request.method==='HEAD')return new Response(null,{headers});
   const m=/^bytes=(\d*)-(\d*)$/.exec(request.headers.get('Range')||'');
   if(!m||(!m[1]&&!m[2])||request.headers.has('If-Range'))return new Response(bytes,{headers});
@@ -649,10 +663,10 @@ async function checkWebKit(local) {
       await page.close();
     }
     // Exercise native media networking without Playwright request interception.
-    // The control server exposes only the same four local MP4s, with byte ranges.
+    // The control server serves media from temporary copies, including old audio URLs.
     const mp4s=new Map();
     for(const film of videos) mp4s.set('/'+film.path,await readFile(join(site,film.path)));
-    const lab=join(root,'local-video-only');
+    const lab=join(root,'local-media-only');
     await mkdir(lab);
     await writeFile(join(lab,'robots.txt'),'User-agent: *\nDisallow: /');
     for(const [path,data] of mp4s) {
@@ -662,8 +676,20 @@ async function checkWebKit(local) {
     }
     // Never put this experiment in _site, the migration candidate or the preview.
     const paths=[...mp4s.keys()];
-    await writeFile(join(lab,'_routes.json'),JSON.stringify({version:1,include:paths,exclude:[]}));
-    await writeFile(join(lab,'_worker.js'),'const films=new Set('+JSON.stringify(paths)+');\nexport default {fetch:'+videoRange.toString()+'};\n');
+    const legacyIndex={}, totals=new Map();
+    await mkdir(join(lab,base),{recursive:true});
+    for(const id of ids) {
+      const [name,offset,length]=index[id];
+      if(!totals.has(name)) {
+        await cp(join(site,base,name),join(lab,base,name));
+        totals.set(name,(await stat(join(lab,base,name))).size);
+      }
+      legacyIndex[id]=[name,offset,length,totals.get(name)];
+    }
+    const worker='const films=new Set('+JSON.stringify(paths)+');\nconst legacyIndex='+JSON.stringify(legacyIndex)+';\nexport default {fetch:'+localMedia.toString()+'};\n';
+    await writeFile(join(lab,'_routes.json'),JSON.stringify({version:1,include:[...paths,'/'+base+'*.mp3'],exclude:[]}));
+    await writeFile(join(lab,'_worker.js'),worker);
+    console.log('Legacy URL fixture only',ids.length,'clips',totals.size,'packs, script gzip bytes',gzipSync(worker).length);
     const control='http://127.0.0.1:8790';
     const proc=spawn('npx',['--yes','wrangler@4.53.0','pages','dev',lab,'--ip','127.0.0.1','--port','8790','--compatibility-date','2025-11-01'],{
       cwd:lab,detached:true,stdio:['ignore','pipe','pipe'],
@@ -680,6 +706,65 @@ async function checkWebKit(local) {
         await delay(500);
       }
       assert(ready,'Local video lab not ready: '+tail);
+      // Test a first, interior, final and standalone recording. Ranges are relative
+      // to the original recording and must never leak neighboring pack contents.
+      const examples=[
+        ids.find(id=>{const [,o,n,t]=legacyIndex[id];return !o&&n<t;}),
+        ids.find(id=>{const [,o,n,t]=legacyIndex[id];return o&&o+n<t;}),
+        ids.find(id=>{const [,o,n,t]=legacyIndex[id];return o&&o+n===t;}),
+        ids.reduce((a,b)=>index[a][2]>index[b][2]?a:b)
+      ];
+      assert(examples.every(Boolean));
+      for(const id of examples) {
+        const path=base+id+'.mp3';
+        const bytes=await readFile(join('_site',path));
+        const getOld=(options={})=>fetch(control+'/'+path+'?old=1',{...options,signal:AbortSignal.timeout(10000)});
+        const head=await getOld({method:'HEAD'});
+        assert.equal(head.status,200);
+        assert.equal(head.headers.get('content-length'),String(bytes.length));
+        assert.match(head.headers.get('content-type'),/^audio\/mpeg/);
+        const entire=await getOld();
+        assert.equal(entire.status,200);
+        assert(Buffer.from(await entire.arrayBuffer()).equals(bytes));
+        for(const [range,start,end] of [['0-1',0,1],['-32',bytes.length-32,bytes.length-1],['7-',7,bytes.length-1],['11-33',11,33]]){
+          const res=await getOld({headers:{Range:'bytes='+range}});
+          assert.equal(res.status,206);
+          assert.equal(res.headers.get('content-range'),'bytes '+start+'-'+end+'/'+bytes.length);
+          assert(Buffer.from(await res.arrayBuffer()).equals(bytes.subarray(start,end+1)));
+        }
+        const bad=await getOld({headers:{Range:'bytes='+bytes.length+'-'}});
+        assert.equal(bad.status,416);
+        assert.equal(bad.headers.get('content-range'),'bytes */'+bytes.length);
+        await bad.body?.cancel();
+      }
+      console.log('Legacy MP3 direct URLs passed: HEAD, full, ranges and 416',examples.length);
+      const missing=await fetch(control+'/'+base+'unknown.mp3');
+      assert.equal(missing.status,404);
+      await missing.body?.cancel();
+      const oldCode=await readFile(join('_site',playerPath),'utf8');
+      assert(oldCode.includes("'/assets/audio/de/' + file + '.mp3'"));
+      const sample=Object.keys(clips).filter(k=>k.startsWith('standard:')&&index[clips[k]][1]>0)
+        .sort((a,b)=>a.length-b.length)[0];
+      for(const width of [1440,768,360]){
+        const touch=width<1000;
+        const page=await browser.newPage({viewport:{width,height:900},hasTouch:touch,isMobile:touch,serviceWorkers:'block'});
+        await page.goto(control+'/robots.txt');
+        await page.setContent('<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><button>Play</button>');
+        await page.addScriptTag({content:catalog});
+        await page.addScriptTag({content:oldCode});
+        await page.evaluate(text=>{
+          Object.defineProperty(window,'speechSynthesis',{value:undefined});
+          document.querySelector('button').onclick=()=>window.JCGermanAudio.play(text,{
+            ended(){document.title='ended';},failed(){document.title='failed';}
+          });
+        },sample.slice('standard:'.length));
+        const button=page.locator('button');
+        if(touch)await button.tap();else await button.click();
+        await page.waitForFunction(()=>['ended','failed'].includes(document.title),null,{timeout:15000});
+        assert.equal(await page.title(),'ended','Original player could not finish legacy recording');
+        await page.close();
+        console.log('WebKit original player and original catalogue passed',width);
+      }
       assert(mp4s.size>0);
       for(const [path,data] of mp4s){
         for(const [range,start,end] of [['0-1',0,1],['-4096',data.length-4096,data.length-1],['8192-',8192,data.length-1],['500-999',500,999]]) {

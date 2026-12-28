@@ -4,7 +4,8 @@ title: "ドイツのBundIDとは？日本人が電子滞在許可証（eAT）で
 slug: "bundid-eat-registration-germany"
 category: "役所・滞在"
 tags: ["BundID", "電子滞在許可証", "eAT", "AusweisApp", "オンライン本人確認", "行政手続き", "デジタル行政"]
-summary: "ドイツの行政オンライン申請に使うBundIDを解説。日本人など非EU居住者が電子滞在許可証（eAT）で登録する条件、6桁PIN、NFC、本人確認レベル、Fiktionsbescheinigungやゲストログインの制限を整理します。"
+summary: "非EU居住者が電子滞在許可証（eAT）でBundIDを登録する方法。6桁PIN、NFC、本人確認レベル、PINを忘れた場合の確認先を解説します。"
+meta_title: "ドイツのBundID登録｜電子滞在許可証・6桁PIN・NFC"
 status: "published"
 published: true
 published_at: "2026-11-25"

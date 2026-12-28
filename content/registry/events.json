@@ -2082,13 +2082,13 @@
     "image_credit": "AI-generated editorial image / J-Connect",
     "category": "芸術・文化",
     "content_type": "event",
-    "summary": "2026年11月5〜8日のART COLOGNEを、購入予定のない人にも開かれた現代美術の観察場所として紹介。美術館との違い、ギャラリーの選択、価格と評価、作品との対話を解説します。",
+    "summary": "2026年展を振り返り、2027年10月28〜31日の次回展に向けた準備と、購入予定がない人でも楽しめる現代美術の鑑賞方法を紹介します。",
     "url": "/germany/ja/events/art-cologne-2026-guide/",
     "markdown_path": "/content/events/art-cologne-2026-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-10-19",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "tags": [
       "ART COLOGNE",
@@ -2118,8 +2118,24 @@
         "url": "https://www.artcologne.de/fuer-besucher/termine-oeffnungszeiten/"
       },
       {
-        "title": "ART COLOGNE：2026年チケット",
+        "title": "ART COLOGNE：次回会期・チケット販売（ドイツ語）",
         "url": "https://www.artcologne.de/fuer-besucher/tickets/tickets-kaufen/"
+      },
+      {
+        "title": "ART COLOGNE：次回会期・チケット販売（英語）",
+        "url": "https://www.artcologne.com/for-visitors/tickets/buy-tickets/"
+      },
+      {
+        "title": "ART COLOGNE：会場への交通案内",
+        "url": "https://www.artcologne.de/fuer-besucher/anreise-aufenthalt/anreise/"
+      },
+      {
+        "title": "Koelnmesse：バリアフリー会場案内",
+        "url": "https://www.koelnmesse.com/location-and-services/travel-and-accommodation/barrier-free-trade-fair-visit/"
+      },
+      {
+        "title": "ART COLOGNE：開催日・開場時間（英語）",
+        "url": "https://www.artcologne.com/for-visitors/dates-opening-hours/"
       }
     ],
     "disclaimer_type": "event",
@@ -2452,6 +2468,18 @@
       {
         "title": "エッセン市：第11回光の祭典の開催結果",
         "url": "https://essen.de/meldungen/pressemeldung_1606645.de.html"
+      },
+      {
+        "title": "Visit Essen：2027年光の祭典の日程（独語、2026年12月28日確認）",
+        "url": "https://visitessen.de/festivals-highlights/essen-light-festival/"
+      },
+      {
+        "title": "Visit Essen：2027年光の祭典の日程（英語、2026年12月28日確認）",
+        "url": "https://visitessen.de/en/festivals-highlights/essen-light-festival/"
+      },
+      {
+        "title": "Visit Essen：2026–27年エッセン・リヒトヴォッヘン開催案内（2026年12月28日確認）",
+        "url": "https://visitessen.de/festivals-highlights/essener-lichtwochen/"
       }
     ],
     "related_articles": [
@@ -2475,7 +2503,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-09-18",
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-10-19",
     "canonical_url": "/germany/ja/events/essen-light-festival-2026-guide/",
     "official_url": "https://essen.de/meldungen/pressemeldung_1605407.de.html",
@@ -2575,7 +2603,7 @@
     "content_type": "event",
     "category": "季節行事",
     "title": "コメルンの聖マルティン祭2026｜ランタンの灯りと「分け合う」物語",
-    "summary": "2026年11月8日、コメルン野外博物館で聖マルティンの行列。ランタン、マントを分ける物語、人形型のパンから、ラインラントで受け継がれる秋の文化を読み解きます。",
+    "summary": "コメルン野外博物館の聖マルティン行列2026を振り返り、市が発表した2027年11月7日17時の次回予定、通常の博物館入場料、予約制バス、歩きやすい道を案内します。",
     "official_sources": [
       {
         "title": "LVRのラインラント方言辞典：Weckmann",
@@ -2590,12 +2618,32 @@
         "url": "https://www.mechernich.de/detail/martinszuege-im-stadtgebiet-mechernich-1"
       },
       {
-        "title": "コメルン野外博物館：2026年11月8日の聖マルティン行列",
-        "url": "https://www.lvr.de/kultur/aktuelles/veranstaltungen/"
+        "title": "LVR：2026年の聖マルティン行列（年間プログラムPDF）",
+        "url": "https://www.lvr.de/freilichtmuseum-kommern/media/redaktionelle-medien/dateien/veranstaltungen/jahresprogramm.pdf#page=8"
       },
       {
         "title": "ドイツ・ユネスコ委員会：ラインラントの聖マルティンの伝統",
         "url": "https://www.unesco.de/staette/martinstradition-im-rheinland/"
+      },
+      {
+        "title": "LVR野外博物館：開催プログラム",
+        "url": "https://www.lvr.de/freilichtmuseum-kommern/veranstaltungen/veranstaltungsprogramm/"
+      },
+      {
+        "title": "LVR野外博物館：通常の開館時間・入場料",
+        "url": "https://www.lvr.de/freilichtmuseum-kommern/besuch-planen/oeffnungszeiten-und-eintrittspreise/"
+      },
+      {
+        "title": "LVR野外博物館：公共交通・アクセス",
+        "url": "https://www.lvr.de/freilichtmuseum-kommern/besuch-planen/anfahrt/"
+      },
+      {
+        "title": "LVR野外博物館：歩きやすい道・バリアフリー情報",
+        "url": "https://www.lvr.de/freilichtmuseum-kommern/besuch-planen/barrierefreiheit/"
+      },
+      {
+        "title": "メヒャーニヒ市：2027年11月7日の聖マルティン行列",
+        "url": "https://www.mechernich.de/tourismus-und-freizeit/veranstaltungskalender/veranstaltung/martinszug-wie-frueher-auf-dem-dorf"
       }
     ],
     "related_articles": [
@@ -2619,10 +2667,10 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-09-18",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/kommern-saint-martin-2026-guide/",
-    "official_url": "https://www.lvr.de/kultur/aktuelles/veranstaltungen/",
+    "official_url": "https://www.lvr.de/freilichtmuseum-kommern/veranstaltungen/veranstaltungsprogramm/",
     "image": "/assets/img/events/kommern-saint-martin-2026-guide-photo-20261202.webp",
     "image_alt": "歴史あるドイツの村を手作りのランタンを持って歩く家族のイメージ",
     "image_caption": "AI生成の編集イメージ。歴史あるドイツの村を手作りのランタンを持って歩く家族のイメージ。",
@@ -7502,7 +7550,7 @@
     "content_type": "event",
     "category": "芸術・文化",
     "title": "ケルン・ミュージアムナイト2026｜1枚の券で、夜の美術館と街をめぐる",
-    "summary": "2026年11月7日に終了したケルン・ミュージアムナイトの記録。美術館の組み合わせ方、公共交通、アート・ケルンとの相互引き換えを紹介します。",
+    "summary": "2026年11月7日のケルン・ミュージアムナイトの記録と、次回の案内を確認する方法。普段も利用できるMuseumsCard、ルートヴィヒ美術館の夜間開館、ローマ・ゲルマン博物館の現会場を紹介します。",
     "official_sources": [
       {
         "title": "ケルン・ミュージアムナイト公式サイト",
@@ -7514,11 +7562,23 @@
       },
       {
         "title": "ケルン市：ケルン・ミュージアムナイト2026",
-        "url": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41384/index.html"
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/koelner-museumsnacht-2026"
       },
       {
         "title": "ミュージアムナイト公式FAQ：アート・ケルンとの券の連携",
         "url": "https://koelner-museumsnacht.de/faqs/"
+      },
+      {
+        "title": "ケルン市立美術館・博物館：MuseumsCardと入場券",
+        "url": "https://www.museen.koeln/tickets"
+      },
+      {
+        "title": "ルートヴィヒ美術館：開館時間と第1木曜日の料金",
+        "url": "https://www.museum-ludwig.de/de/besuch/informationen/tickets-oeffnungszeiten"
+      },
+      {
+        "title": "ローマ・ゲルマン博物館：現会場・開館日",
+        "url": "https://www.roemisch-germanisches-museum.de/oeffnungszeiten-Eintrittspreise"
       }
     ],
     "related_articles": [
@@ -7543,7 +7603,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/cologne-museumsnacht-2026-guide/",
     "official_url": "https://koelner-museumsnacht.de/",

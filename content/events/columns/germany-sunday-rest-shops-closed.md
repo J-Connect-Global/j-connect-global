@@ -4,7 +4,8 @@ id: "C007"
 content_type: "column"
 category: "暮らし・買い物"
 title: "ドイツの日曜日はなぜこんなに静か？｜お店が閉まる理由と、日曜に開いている場所"
-summary: "ドイツでは日曜日にスーパーも洋服店も閉まります。その背景にある憲法の「日曜日の保護」、州ごとの閉店法、年に数回の日曜営業日、芝刈り機の音まで含めた「静かな日曜」の仕組みを、ノルトライン＝ヴェストファーレン州（NRW）を例に紹介します。"
+summary: "ドイツの日曜・祝日の買い物事情をNRWの例で解説。駅の売店、パン屋、当番薬局、日曜営業日の確認方法と、店が閉まる理由を整理します。"
+meta_title: "ドイツの日曜日｜開いている店・スーパーの閉店と例外"
 official_sources:
   - title: "基本法 第140条（ワイマール憲法 第139条を取り込む規定）"
     url: "https://www.gesetze-im-internet.de/gg/art_140.html"
@@ -22,6 +23,10 @@ official_sources:
     url: "https://www.gesetze-bayern.de/Content/Document/BayLadSchlG-2"
   - title: "バイエルン州：閉店法の施行日・第13条"
     url: "https://www.gesetze-bayern.de/Content/Document/BayLadSchlG/True"
+  - title: "dm：デュッセルドルフ中央駅店の営業時間（2026年12月27日確認）"
+    url: "https://www.dm.de/store/D10G/D%C3%BCsseldorf"
+  - title: "aponet：連邦薬剤師会の当番薬局データによる検索（2026年12月27日確認）"
+    url: "https://www.aponet.de/notdienstsuche"
 related_articles: ["germany-winter-time-2026", "german-bread-culture", "germany-autumn-forest-walk", "nrw-christmas-opening-hours-2026", "germany-cash-payment-habits", "germany-bread-guide"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -33,7 +38,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-26"
-updated_at: "2026-12-15"
+updated_at: "2026-12-27"
 last_verified: "2026-10-26"
 canonical_url: "/germany/ja/events/columns/germany-sunday-rest-shops-closed/"
 official_url: "https://www.gesetze-im-internet.de/gg/art_140.html"
@@ -104,6 +109,10 @@ image_credit: "J-Connect"
 | 焼きたてのパン | パン屋の店舗別日曜営業時間 |
 | 薬 | 当番薬局の案内。薬局の営業状況を確認 |
 | 外食・お出かけ | レストランや博物館の公式営業時間 |
+
+日曜に日用品が必要なときは、駅の店舗ごとの営業時間を確認してください。たとえばデュッセルドルフ中央駅のdmは、[公式店舗案内](https://www.dm.de/store/D10G/D%C3%BCsseldorf)で日曜や年末年始の営業時間を確認できます。駅の店舗すべてが営業するわけではなく、在庫は店舗へ確認してください。
+
+薬が必要な場合は、[aponetの当番薬局検索](https://www.aponet.de/notdienstsuche)で町名または郵便番号を入力できます。連邦薬剤師会の公式データに基づく検索ですが、当番が直前に変わることもあるため、出発前に店舗へ確認してください。
 
 別の州へ移動する場合、NRWの具体的な例外をそのまま当てはめないことが大切です。
 
@@ -200,6 +209,8 @@ NRW州では、市や町が条例で日曜営業日を決めます。ルール�
 2026年は12月24日が木曜日、25日が金曜日、26日が土曜日、27日が日曜日です。NRWでは12月24日の一般小売店は法律上14時まで営業できますが、店舗ごとに早く閉まる場合があります。25日と26日は法定祝日、27日は日曜日のため、通常のスーパーが営業すると考えない方が安全です。薬局の緊急当番や公共交通の確認方法は、[NRWのクリスマス2026・営業日チェック](/germany/ja/living/nrw-christmas-opening-hours-2026/)にまとめました。州によって規則は異なるため、他州へ移動する場合は現地の案内を確認してください。
 
 ## 参考情報（全体：2026年10月26日／NRWの年末営業時間：2026年10月28日参照）
+- [dm：デュッセルドルフ中央駅店の営業時間（2026年12月27日確認）](https://www.dm.de/store/D10G/D%C3%BCsseldorf)
+- [aponet：連邦薬剤師会の当番薬局データによる検索（2026年12月27日確認）](https://www.aponet.de/notdienstsuche)
 - [NRW州：日曜・祝日に関する法律](https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/)
 - [NRWのクリスマス2026・営業日チェック（J-Connect）](/germany/ja/living/nrw-christmas-opening-hours-2026/)
 

@@ -9,7 +9,7 @@ summary: "ボツワナのオカバンゴとチョベを比較。ドイツから�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-24"
+updated_at: "2026-12-28"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/botswana-travel-guide/"
@@ -52,6 +52,13 @@ official_sources:
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
 ![主な拠点の位置関係](/assets/images/living/botswana-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
+
+地図の番号を選ぶと、本文の関連する案内へ移動できます。番号は位置を比較する目印で、訪問順ではありません。
+
+- [① チョベ・カサネ](#チョベ-車と川-二つの視点を組み合わせる)
+- [② オカバンゴ](#オカバンゴ-デルタ-海へ注がない水の風景)
+- [③ マウン](#空港-マウンとカサネを取り違えない)
+- [④ ツォディロ](#ツォディロ-野生動物だけで終わらない文化の旅)
 
 ## まず結論｜初回は北部の二拠点まで
 

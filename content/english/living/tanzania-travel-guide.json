@@ -129,5 +129,11 @@
   "1〜2": "1–2",
   "3〜6": "3–6",
   "9〜10": "9–10",
-  "11〜12": "11–12"
+  "11〜12": "11–12",
+  "地図の番号を選ぶと、本文の関連する案内へ移動できます。番号は位置を比較する目印で、訪問順ではありません。": "Select a map number to jump to the relevant guidance below. The numbers identify locations for comparison; they do not indicate a visiting order.",
+  "① セレンゲティ": "① Serengeti",
+  "② ンゴロンゴロ": "② Ngorongoro",
+  "③ キリマンジャロ": "③ Kilimanjaro",
+  "④ ザンジバル": "④ Zanzibar",
+  "⑤ ダルエスサラーム": "⑤ Dar es Salaam"
 }

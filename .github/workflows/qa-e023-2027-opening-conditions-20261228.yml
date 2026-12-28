@@ -1,4 +1,4 @@
-name: Inspect E023 organizer press photographs
+name: Locate full-resolution Nuremberg press originals
 on:
   pull_request:
     types: [opened, synchronize]
@@ -7,7 +7,7 @@ on:
 permissions:
   contents: read
 jobs:
-  photo-review:
+  photo-originals:
     if: github.head_ref == 'qa/e023-2027-opening-conditions-20261228'
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -17,45 +17,44 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}
           persist-credentials: false
       - run: python3 -m pip install --quiet Pillow
-      - name: Identify exact venue images, dimensions, attribution and duplicates
+      - name: Trace public press links to originals without guessing bypass URLs
         run: |
           python3 - <<'PY'
+          import urllib.request, urllib.parse, json, re, hashlib, io, base64
+          from html.parser import HTMLParser
           from PIL import Image, ImageOps
-          from pathlib import Path
-          import base64, hashlib, io, json, re, urllib.request, subprocess, shutil
-          urls = json.loads("[\"https://www.nuernberger-feuerzangenbowle.de/assets/images/3/Feuerzangenbowle_Fleischbruecke_2023%20%2834%29-496b5877.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/assets/images/1/Feuerzangenbowle_Fleischbruecke_2023%20%2823%29-d72e7dcc.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/assets/images/b/Feuerzangenbowle_Fleischbruecke_2023%20%2829%29-b34bc812.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/assets/images/2/Feuerzangenbowle_Fleischbruecke_2023%20%2826%29-7d0c8d06.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/assets/images/d/Feuerzangenbowle_Fleischbruecke_2023%20%287%29-f9c437b3.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/assets/images/b/Feuerzangenbowle_Fleischbruecke_2023%20%2835%29-f8edbd7e.jpg\",\"https://www.nuernberger-feuerzangenbowle.de/assets/images/1/Feuerzangenbowle_Fleischbruecke_2023%20%2827%29-8b972108.jpg\"]")
-          existing = Image.open('assets/images/events/nuremberg-feuerzangenbowle-real-20261206.webp').convert('RGB')
-          def ahash(im):
-              im = ImageOps.grayscale(im).resize((16,16))
-              p = list(im.getdata())
-              return [v >= sum(p)/len(p) for v in p]
-          def dist(a,b): return sum(x!=y for x,y in zip(ahash(a),ahash(b)))
-          def emit(name, image):
-              out = io.BytesIO()
-              image.save(out, format='JPEG', quality=92)
-              data = base64.b64encode(out.getvalue()).decode()
-              print('E023PHOTO_BEGIN',name)
-              for i in range(0,len(data),3000): print('E023PHOTO_CHUNK',data[i:i+3000])
-              print('E023PHOTO_END',name)
-          seen=[]
-          for url in urls:
-              with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'J-Connect editorial photo verification/1.0'}),timeout=20) as res:
+          url='https://www.nuernberger-feuerzangenbowle.de/presse.html'
+          def fetch(u):
+              with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'J-Connect editorial photo verification/1.0'}),timeout=20) as res:
                   data=res.read(16*1024*1024+1)
-                  assert len(data)<=16*1024*1024 and res.headers.get_content_type() in ('image/jpeg','image/webp')
-              orig=Image.open(io.BytesIO(data))
-              im=ImageOps.exif_transpose(orig).convert('RGB')
-              num=re.search(r'%28(\d+)%29',url).group(1)
-              exif=orig.getexif()
-              info={k:str(exif.get(k,''))[:300] for k in (270,315,33432,306)}
-              print('E023PHOTO_META',json.dumps({'id':num,'url':url,'bytes':len(data),'size':list(im.size),'sha256':hashlib.sha256(data).hexdigest(),'exif':info,'existing_distance':dist(existing,im),'previous_distances':[(prev,dist(old,im)) for prev,old in seen]},ensure_ascii=False))
-              seen.append((num,im.copy()))
-              crop=im.crop((0,int(im.height*.80),im.width,im.height))
-              crop.thumbnail((1800,600))
-              emit('credit-'+num,crop)
-              thumb=im.copy(); thumb.thumbnail((500,380)); emit('scene-'+num,thumb)
-              if shutil.which('tesseract'):
-                  f=Path('/tmp/e023-credit.jpg'); crop.save(f)
-                  result=subprocess.run(['tesseract',str(f),'stdout','--psm','11'],capture_output=True,text=True)
-                  print('E023PHOTO_OCR',num,repr(result.stdout.strip()[:500]))
-          print('E023PHOTO_DONE',len(seen))
+                  assert len(data)<=16*1024*1024
+                  return data,res.headers.get_content_type()
+          class P(HTMLParser):
+              def __init__(self): super().__init__();self.links=[];self.images=[]
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=='a' and a.get('href'): self.links.append(a)
+                  if tag in ('img','source'): self.images.append(a)
+          p=P();p.feed(fetch(url)[0].decode('utf-8'))
+          candidates={}
+          for a in p.links+p.images:
+              v=str(a)
+              if 'Feuerzangenbowle_Fleischbruecke_2023' in v:
+                  print('E023_LINK_ATTR',json.dumps(a,ensure_ascii=False))
+                  for k in ('href','src','data-src','srcset','data-srcset'):
+                      for part in (a.get(k) or '').split(','):
+                          if not part.strip():continue
+                          u=urllib.parse.urljoin(url,part.strip().split()[0])
+                          if urllib.parse.urlsplit(u).netloc!=urllib.parse.urlsplit(url).netloc:continue
+                          if not re.search(r'\.(jpg|jpeg|webp|png)$',urllib.parse.urlsplit(u).path,re.I):continue
+                          if 'Feuerzangenbowle_Fleischbruecke_2023' not in u:continue
+                          candidates[u]=1
+          print('E023_ORIGINAL_LINKS',len(candidates))
+          for u in candidates:
+              try:
+                  data,mime=fetch(u)
+                  assert mime.startswith('image/'),mime
+                  im=Image.open(io.BytesIO(data)); exif=im.getexif()
+                  print('E023_ORIGINAL_META',json.dumps({'url':u,'size':im.size,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest(),'copyright':str(exif.get(33432,''))[:300]},ensure_ascii=False))
+              except Exception as e: print('E023_ORIGINAL_ERROR',u,repr(e))
           PY

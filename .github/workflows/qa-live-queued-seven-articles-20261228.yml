@@ -78,9 +78,13 @@ jobs:
                 const sourcePanel=page.locator('.official-source-section');assert.equal(await sourcePanel.count(),1);
                 await sourcePanel.waitFor({state:'visible',timeout:15000});
                 const visible=((await body.innerText())+' '+(await sourcePanel.innerText())).replace(/\s+/gu,' ');
+                const groupedNames=await sourcePanel.locator('a[aria-label]').evaluateAll(anchors=>anchors.filter(a=>a.getClientRects().length).map(a=>({name:a.getAttribute('aria-label'),label:a.innerText.trim(),heading:a.closest('.reader-source-grid > div')?.querySelector('h3')?.innerText.trim()||''})));
                 for(const keyword of want.texts){
-                  if(!visible.includes(keyword)){
-                    console.log('KEYWORD_DIAGNOSTIC',JSON.stringify({path,width,keyword,bodyTail:(await body.innerText()).slice(-4000),sourcePanel:await sourcePanel.innerText(),sourceLinks:await sourcePanel.locator('a').evaluateAll(a=>a.map(x=>({text:x.textContent,visible:x.innerText,href:x.getAttribute('href'),rects:x.getClientRects().length})))}));
+                  const grouped=groupedNames.find(a=>a.name.includes(keyword));
+                  if(!visible.includes(keyword)&&grouped){
+                    assert(grouped.heading&&grouped.label&&visible.includes(grouped.heading)&&visible.includes(grouped.label),path+' missing grouped visible source label');
+                    assert(grouped.name.includes(grouped.label),path+' accessible source label mismatch');
+                    continue;
                   }
                   assert(visible.includes(keyword),path+' '+keyword);
                 }

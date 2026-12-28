@@ -133,7 +133,7 @@ export function renderCarnival(record, {escape, imageAttributes, photoCredit}) {
     <div class="ks-links">${links}<a href="${maps(p)}" aria-label="Google Maps · ${escape(p[2])}">Google マップ</a></div></div></section>`;
   }).join('\n');
   const ids = {duesseldorf:['duesseldorf','kids'], bonn:['beuel','bonn']}[record.id] || [record.id];
-  return `<div class="ks-panel">
+  return `<div class="ks-panel ks-festival">
     ${ids.map(id=>renderSheet(id,record,escape)).join('\n')}
     <small>拡大した地図はドラッグか矢印キーで動かせます。番号を選ぶと各スポットの説明に移動します。</small>
     ${region?'':'<small>公表された経路と街路データを基に編集部が作図しました。広場や交差点の通り方は目安です。</small>'}

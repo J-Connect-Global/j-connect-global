@@ -1,3 +1,6 @@
+@import url("./christmas-guide-venues.css");
+@import url("./carnival-festival.css?v=20261228");
+
 .ks-panel, .ks-places, .ks-filter {
   --ks-ink:#122645;
   --ks-wine:#a6113c;
@@ -97,9 +100,9 @@ html[data-theme="dark"] :is(.ks-panel,.ks-places,.ks-filter) {
 }
 .ks-cities .ks-point[hidden] {display:none!important}
 .ks-filter {display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:1rem}
-:is(.ks-filter,.ks-modes) button {min-height:40px;padding:6px 12px;border:1px solid #aeb8c9;border-radius:22px;background:var(--ks-paper);color:var(--ks-ink)!important;font:inherit;font-weight:bold;font-size:.94rem;cursor:pointer}
-:is(.ks-filter,.ks-modes) button:is(:hover,:focus-visible) {outline:2px solid #d78342;outline-offset:1px}
-:is(.ks-filter,.ks-modes) button[aria-pressed="true"] {background:#a7113a!important;color:#fff!important;border-color:#a7113a}
+.ks-filter button {min-height:40px;padding:6px 12px;border:1px solid #aeb8c9;border-radius:22px;background:var(--ks-paper);color:var(--ks-ink)!important;font:inherit;font-weight:bold;font-size:.94rem;cursor:pointer}
+.ks-filter button:is(:hover,:focus-visible) {outline:2px solid #d78342;outline-offset:1px}
+.ks-filter button[aria-pressed="true"] {background:#a7113a!important;color:#fff!important;border-color:#a7113a}
 .ks-filter [role="status"] {font-size:.87rem;font-weight:bold;margin-inline-start:5px}
 
 .ks-filter [role="status"] {color:var(--ks-ink)!important}
@@ -126,6 +129,10 @@ html[data-theme="dark"] :is(.ks-panel,.ks-places,.ks-filter) {
 .ks-places .ks-point .ks-duo figcaption {padding:5px 10px}
 .ks-places .ks-point .ks-duo :is(summary,details) {overflow-wrap:anywhere;white-space:normal}
 .ks-stage {min-width:0;align-self:start}
-.ks-modes {display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-.ks-modes button {border-radius:9px}
-.ks-illustration-credit[hidden] {display:none!important}
+
+.article-body h3.venue-heading {overflow-wrap:anywhere}
+html[data-theme="dark"] .article-body h3.venue-heading {
+  background:#193553;
+  border-inline-start-color:#80c8ff;
+  color:#f3f8ff!important;
+}

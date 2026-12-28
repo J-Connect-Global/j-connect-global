@@ -20051,6 +20051,42 @@
         "/assets/images/events/stuttgart-marktplatz-wooden-gifts-2014.webp",
         "/assets/images/events/stuttgart-marktplatz-wooden-gifts-2014-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Landappbw_911512_1817_Schlossplatz_Stuttgart.jpg",
+      "author": "Till Spiegel",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/stuttgart-venue-3-schlossplatz-christmas-pyramid-and-wheel-2023.webp",
+        "/assets/images/events/stuttgart-venue-3-schlossplatz-christmas-pyramid-and-wheel-2023-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GLS_Jubil%C3%A4umss%C3%A4ule_silbrig_img30812.jpg",
+      "author": "Vux",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/stuttgart-venue-3-schlossplatz-jubilee-column-detail-2024.webp",
+        "/assets/images/events/stuttgart-venue-3-schlossplatz-jubilee-column-detail-2024-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Schlossplatz_Weihnachtsmarkt.jpg",
+      "author": "Ideophagous",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "空を一部トリミングし縮小・WebP変換。同じCC BY-SA 4.0で掲載",
+      "files": [
+        "/assets/images/events/stuttgart-venue-3-schlossplatz-jubilee-column-and-square-2024.webp",
+        "/assets/images/events/stuttgart-venue-3-schlossplatz-jubilee-column-and-square-2024-480w.webp"
+      ]
     }
   ]
 }

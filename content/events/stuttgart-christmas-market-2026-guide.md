@@ -170,6 +170,9 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 ![シュロス広場のクリスマス催事で光る馬の装飾とツリー（2024年撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-golden-horse-20261223.webp "シュロス広場のクリスマス催事で光る馬の装飾とツリー（2024年撮影）")
 ![シュロス広場の雪と青い照明。奥に観覧車とクリスマスピラミッドが見える（2022年撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-snow-lights-20261224.webp "シュロス広場の雪と青い照明。奥に観覧車とクリスマスピラミッドが見える（2022年撮影）")
 ![シュロス広場のクリスマスピラミッド。電飾の羽根が輝く木造屋台の前に来場者が集まる（2025年撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-pyramid-stall-2025.webp "シュロス広場のクリスマスピラミッド。電飾の羽根が輝く木造屋台の前に来場者が集まる（2025年撮影）")
+![昼のシュロス広場。クリスマスピラミッドの奥に大観覧車が見える（2023年12月5日撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-christmas-pyramid-and-wheel-2023.webp "昼のシュロス広場。クリスマスピラミッドの奥に大観覧車が見える（2023年12月5日撮影）")
+![シュロス広場の記念柱を彩る白い電飾。台座や像が間近に見える（2024年12月16日撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-jubilee-column-detail-2024.webp "シュロス広場の記念柱を彩る白い電飾。台座や像が間近に見える（2024年12月16日撮影）")
+![夕刻のシュロス広場。紫色に輝く記念柱の両側に催事の灯りが広がる（2024年12月11日撮影）](/assets/images/events/stuttgart-venue-3-schlossplatz-jubilee-column-and-square-2024.webp "夕刻のシュロス広場。紫色に輝く記念柱の両側に催事の灯りが広がる（2024年12月11日撮影）")
 :::
 
 **子ども連れ・広場の夜景・買い物と組み合わせる人｜滞在目安：45〜90分**

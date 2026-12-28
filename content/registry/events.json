@@ -3840,7 +3840,7 @@
       "バイエルン",
       "NRW"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "german-bread-culture",
       "cologne-city-guide",
@@ -3874,6 +3874,22 @@
       {
         "title": "連邦統計局：2025年のビール販売量",
         "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_037_73.html"
+      },
+      {
+        "title": "ビール令 第1条（名称の保護・輸入品）",
+        "url": "https://www.gesetze-im-internet.de/bierv/__1.html"
+      },
+      {
+        "title": "ドイツ醸造者連盟：特別なビールと例外",
+        "url": "https://brauer-bund.de/biervielfalt/besondere-biere/"
+      },
+      {
+        "title": "青少年保護法 第9条",
+        "url": "https://www.gesetze-im-internet.de/juschg/__9.html"
+      },
+      {
+        "title": "青少年保護法 第1条（年齢と保護者の定義）",
+        "url": "https://www.gesetze-im-internet.de/juschg/__1.html"
       }
     ],
     "image": "/assets/img/events/german-beer-purity-law.webp",
@@ -5069,7 +5085,7 @@
     },
     "title": "クリスマスマーケットのグリューワインとは？｜EUの法律で決まった「定義」と、ラベルに材料が書かれない理由",
     "category": "季節・文化",
-    "summary": "グリューワインのアルコール度数は7%以上。2026年改正後のロゼの表示、瓶の原材料をラベルやQRコードで確認する方法、旧在庫の例外、子ども向けの飲み物を紹介します。",
+    "summary": "ブドウ酒ベースのグリューワインは7%以上、条件を満たす果実酒ベースは5%以上。2026年改正後の表示、瓶の原材料・QRコード、子ども向けの飲み物を紹介します。",
     "published_at": "2026-10-29",
     "last_verified": "2026-12-03",
     "tags": [
@@ -5081,7 +5097,7 @@
       "食文化",
       "冬"
     ],
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "christmas-markets-duesseldorf",
       "german-wine-regions-guide",
@@ -5115,6 +5131,10 @@
       {
         "title": "消費者センター：食品に隠れたアルコール",
         "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/alkohol-in-lebensmitteln-wie-erkenne-ich-versteckte-zutaten-59477"
+      },
+      {
+        "title": "EU規則 第2026/471号（改正文・適用日）",
+        "url": "https://eur-lex.europa.eu/eli/reg/2026/471/oj/eng"
       }
     ],
     "image": "/assets/img/events/gluehwein-christmas-market-guide.webp",

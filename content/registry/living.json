@@ -3913,7 +3913,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-10-20",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-08-30",
     "tags": [
       "ワールドカップ",
@@ -3948,6 +3948,18 @@
       {
         "title": "ドイツテレコム：全104試合の配信概要",
         "url": "https://www.telekom.com/de/medien/medieninformationen/detail/telekom-und-sky-machen-die-fifa-wm-2026-in-ganz-deutschland-erlebbar-1104722"
+      },
+      {
+        "title": "FIFA：2026年大会の全試合結果",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+      },
+      {
+        "title": "FIFA：日本対ブラジルの大会記録",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/brazil-paraguay-round-32-review-highlights"
+      },
+      {
+        "title": "ZDF：大会放送の視聴実績（2026年7月20日発表）",
+        "url": "https://presseportal.zdf.de/pressemitteilung/erfolgreiche-wm-bilanz-fuer-das-zdf"
       }
     ],
     "disclaimer_type": "living",

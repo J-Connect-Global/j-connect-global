@@ -1,0 +1,125 @@
+name: Audit all published article source links
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-audit-all-article-source-links-1228.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.head_ref == 'qa/audit-all-article-source-links-1228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+          sparse-checkout: |
+            content/registry
+            germany
+            assets/data
+      - name: Audit registry source URLs and article-body internal anchors
+        run: |
+          python3 - <<'PY'
+          import json, posixpath, subprocess
+          from collections import Counter
+          from pathlib import Path
+          from html.parser import HTMLParser
+          from urllib.parse import urljoin, urlsplit, unquote
+          class Page(HTMLParser):
+              VOID={'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.ids=set(); self.hrefs=set(); self.bodylinks=set(); self.stack=[]; self.has_body=False
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  body=(self.stack[-1][1] if self.stack else False) or 'article-body' in (a.get('class') or '').split()
+                  if 'article-body' in (a.get('class') or '').split():
+                      self.has_body=True
+                  if a.get('id'): self.ids.add(a['id'])
+                  if tag=='a' and a.get('name'): self.ids.add(a['name'])
+                  if tag=='a' and a.get('href'):
+                      self.hrefs.add(a['href'])
+                      if body: self.bodylinks.add(a['href'])
+                  if tag not in self.VOID: self.stack.append((tag,body))
+              def handle_startendtag(self,tag,attrs):
+                  self.handle_starttag(tag,attrs)
+                  if tag not in self.VOID: self.handle_endtag(tag)
+              def handle_endtag(self,tag):
+                  for i in range(len(self.stack)-1,-1,-1):
+                      if self.stack[i][0]==tag:
+                          del self.stack[i:]
+                          break
+          def norm(s):
+              u=urlsplit(s)
+              if u.scheme not in ('http','https'): return s
+              return (u.scheme.lower(),u.netloc.lower(),u.path.rstrip('/') or '/',u.query,u.fragment)
+          def file_for(path):
+              p=unquote(path).lstrip('/')
+              if not p or path.endswith('/'): return p+'index.html'
+              if p in tracked: return p
+              if p+'/index.html' in tracked: return p+'/index.html'
+              return p
+          def parse(path):
+              if path not in cache:
+                  q=Page()
+                  if Path(path).exists(): html=Path(path).read_text()
+                  else: html=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  q.feed(html)
+                  cache[path]=q
+              return cache[path]
+          tracked=set(subprocess.check_output(['git','ls-tree','-r','--name-only','HEAD'],text=True).splitlines())
+          cache={}
+          totals=Counter()
+          indexes={}
+          for lang,s in [('ja','assets/data/search-index.json'),('en','assets/data/search-index-en.json')]:
+              rows=json.loads(Path(s).read_text())
+              indexes[lang]={r['url'] for r in rows}
+          missing_keys=set(); broken=[]; source_miss=[]
+          for category in ('living','events','learn-german'):
+              for item in json.loads(Path('content/registry/'+category+'.json').read_text()):
+                  if item.get('status')!='published': continue
+                  ident=item['id']; ja=item['url']; srcs=[s['url'] for s in item.get('official_sources',[]) if s.get('url')]
+                  totals['published_ids']+=1
+                  totals['registry_source_rows']+=len(srcs)
+                  for lang in ('ja','en'):
+                      url=ja.replace('/germany/ja/','/germany/'+lang+'/',1)
+                      path=file_for(urlsplit(url).path)
+                      assert url in indexes[lang], (ident,lang,url)
+                      assert path in tracked, (ident,lang,path)
+                      page=parse(path)
+                      assert page.has_body, (ident,lang,'missing article-body')
+                      totals['pages']+=1
+                      base='https://j-connect-global.com'+url
+                      href_abs={urljoin(base,h) for h in page.hrefs}
+                      body_abs={urljoin(base,h) for h in page.bodylinks}
+                      href_norm={norm(h) for h in href_abs}
+                      body_norm={norm(h) for h in body_abs}
+                      for s in srcs:
+                          totals['source_checks']+=1
+                          if s in href_abs: totals['source_exact']+=1
+                          elif norm(s) in href_norm: totals['source_trailing_slash_or_host_case']+=1
+                          else:
+                              totals['source_unlinked']+=1
+                              source_miss.append({'id':ident,'lang':lang,'url':s})
+                              missing_keys.add((ident,s))
+                          if s in body_abs or norm(s) in body_norm: totals['source_in_body']+=1
+                      for h in sorted(page.bodylinks):
+                          u=urlsplit(urljoin(base,h))
+                          if u.scheme not in ('http','https') or u.netloc.lower() not in ('j-connect-global.com','www.j-connect-global.com'): continue
+                          totals['internal_link_checks']+=1
+                          target=file_for(u.path)
+                          reason=None
+                          if target not in tracked: reason='missing_tracked_path'
+                          elif u.fragment and target.endswith('.html'):
+                              if unquote(u.fragment) not in parse(target).ids: reason='missing_static_anchor'
+                          if reason:
+                              totals['internal_link_issues']+=1
+                              broken.append({'id':ident,'lang':lang,'href':h,'target':target,'reason':reason})
+          for x in source_miss: print('SOURCE_MISSING',json.dumps(x,ensure_ascii=False))
+          for x in broken: print('INTERNAL_LINK_ISSUE',json.dumps(x,ensure_ascii=False))
+          totals['unique_unlinked_id_url']=len(missing_keys)
+          print('ARTICLE_LINK_AUDIT_TOTALS',json.dumps(dict(totals),ensure_ascii=False))
+          PY

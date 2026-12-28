@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { articleStamp } from './publish-reader-updates.mjs';
 import { inspectSource, reviewCatalog, prices } from './official-source-review.mjs';
-import { formatReport, runCheck } from './check-official-sources.mjs';
+import { formatReport, reviewLog, runCheck } from './check-official-sources.mjs';
 
 const compare = (a, b) => inspectSource(inspectSource(null, a, 'before').state, b, 'after').review;
 for (const [label, a, b, field] of [
@@ -96,10 +96,22 @@ test('full weekly cycle, offline review, failed fetch and recovery, editable Mar
   assert.equal((await run({ text: 'Open until 21:00' })).isBaseline, true);
   assert.equal(fs.existsSync(files.report), false);
   assert.equal((await run({ skipped: true })).skipped.length, 1);
-  assert.equal((await run({ error: 'HTTP 404' })).broken.length, 0);
-  assert.equal((await run({ error: 'HTTP 404' })).broken.length, 1);
+  const first = await run({ error: 'HTTP 404' });
+  assert.equal(first.broken.length, 0);
+  assert.equal(fs.existsSync(files.report), false);
+  assert.deepEqual(reviewLog(first), [
+    { checked: 1, changed: 0, unavailable: 1, repeated: 0, skipped: 0 },
+    { unavailable: source, repeated: false, reason: 'HTTP 404' }
+  ]);
+  const second = await run({ error: 'HTTP 404' });
+  assert.equal(second.broken.length, 1);
+  assert.deepEqual(reviewLog(second)[1], { unavailable: source, repeated: true, reason: 'HTTP 404' });
+  const masked = reviewLog({ ...first, unavailable: [{ url: 'https://user:pw@example.org/hours?token=private#section', error: 'private' }] });
+  assert.deepEqual(masked[1], { unavailable: source, repeated: false, reason: 'fetch error' });
   const report = await run({ text: 'Open until 20:00' });
   assert.equal(report.changed.length, 1);
+  assert.deepEqual(reviewLog(report)[1], { changed: source, fields: ['time'],
+    changes: [{ key: 'time', removed: ['21:00'], added: ['20:00'], limited: false }] });
   assert.equal(report.broken.length, 0);
   assert.equal(report.catalogs[url].englishUrl, '/germany/en/events/market/');
   const markdown = fs.readFileSync(files.report, 'utf8');

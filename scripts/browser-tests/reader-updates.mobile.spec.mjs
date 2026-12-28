@@ -34,6 +34,21 @@ test('My rebinds local follows on account changes without a reload', async ({pag
   await expect(item).toHaveCount(1);
 });
 
+for (const [path,heading] of [
+  ['living/georgia-travel-guide/', /local transportation/i],
+  ['events/neuss-christmas-markets-2026-guide/', /Getting around/i],
+]) {
+  test('English public transport suggestions keep the original heading on '+path, async ({page})=>{
+    await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));
+    await openRoute(page, '/germany/en/'+path);
+    const interests=page.locator('#trip-interests');
+    await interests.locator('summary').click();
+    await interests.getByRole('button',{name:'Public transport'}).click();
+    await interests.getByRole('link',{name:heading}).click();
+    await expect(page.locator('.article-body h2:target')).toHaveText(heading);
+  });
+}
+
 for (const lang of ['ja', 'en']) {
   const base = '/germany/' + lang + '/';
   const en = lang === 'en';

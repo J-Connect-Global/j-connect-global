@@ -4,7 +4,7 @@ id: "C028"
 content_type: "column"
 category: "暮らし・買い物"
 title: "ネットで買った物は14日以内なら返品できる？｜ドイツの「撤回の権利」と、ブラックフライデー前に知っておきたいこと"
-summary: "ドイツでは、ネットで買った物の多くは、受け取ってから14日以内なら理由を言わずに契約をやめられます。返品の送料は誰が払うのか、元の箱がなくても返せるのか、返金はいつか、対象にならない物は何か。2026年6月に始まった「撤回ボタン」と、11月27日のブラックフライデーで気をつけたい値引き表示もあわせて紹介します。"
+summary: "ネット購入の撤回権、14日間の期限、対象外の商品、返送料、返金、2026年6月からの撤回ボタンについて整理します。"
 official_sources:
   - title: "消費者センター：ネットでの撤回、ショップが応じないときは"
     url: "https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/widerruf-im-internet-was-tun-wenn-sich-der-onlineshop-quer-stellt-60076"

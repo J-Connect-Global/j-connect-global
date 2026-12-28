@@ -20001,6 +20001,30 @@
         "/assets/images/events/stuttgart-marktplatz-clocktower-stalls-2014.webp",
         "/assets/images/events/stuttgart-marktplatz-clocktower-stalls-2014-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgarter_Rathaus_in_Weihnachtskleid.jpg",
+      "author": "BohunkaNika",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/stuttgart-marktplatz-advent-windows-2018.webp",
+        "/assets/images/events/stuttgart-marktplatz-advent-windows-2018-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgarter_Weihnachtsmarkt_(mit_Spielwarten_Kurtz)_-_panoramio.jpg",
+      "author": "qwesy qwesy",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "下部をトリミングし、縮小・WebP変換。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/stuttgart-marktplatz-decorated-roofs-2008.webp",
+        "/assets/images/events/stuttgart-marktplatz-decorated-roofs-2008-480w.webp"
+      ]
     }
   ]
 }

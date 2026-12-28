@@ -52,7 +52,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-12-27"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/stuttgart-christmas-market-2026-guide/"
 official_url: "https://www.stuttgarter-weihnachtsmarkt.de/"
@@ -135,6 +135,8 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 ![マルクト広場の屋台越しに見上げた市庁舎の時計塔（2013年撮影）](/assets/images/events/stuttgart-venue-1-marktplatz-town-hall-tower-20261223.webp "マルクト広場の屋台越しに見上げた市庁舎の時計塔（2013年撮影）")
 ![市庁舎から見渡したマルクト広場。飾りを載せた屋台の屋根が広場を埋める（2024年撮影）](/assets/images/events/stuttgart-marktplatz-rathaus-overlook-2024.webp "市庁舎から見渡したマルクト広場。飾りを載せた屋台の屋根が広場を埋める（2024年撮影）")
 ![屋台が並ぶマルクト広場への通りから見た市庁舎の時計塔。正面の窓がアドベントカレンダーに（2014年撮影）](/assets/images/events/stuttgart-marktplatz-clocktower-stalls-2014.webp "屋台が並ぶマルクト広場への通りから見た市庁舎の時計塔。正面の窓がアドベントカレンダーに（2014年撮影）")
+![マルクト広場の屋台越しに見える市庁舎。夜は窓のアドベントカレンダーとツリーに灯りがともる（2018年撮影）](/assets/images/events/stuttgart-marktplatz-advent-windows-2018.webp "マルクト広場の屋台越しに見える市庁舎。夜は窓のアドベントカレンダーとツリーに灯りがともる（2018年撮影）")
+![マルクト広場に並ぶ常緑樹や白い馬で飾った屋台の屋根。奥にシュティフト教会の塔（2008年撮影）](/assets/images/events/stuttgart-marktplatz-decorated-roofs-2008.webp "マルクト広場に並ぶ常緑樹や白い馬で飾った屋台の屋根。奥にシュティフト教会の塔（2008年撮影）")
 :::
 
 **初めて・屋根飾り・食事・お土産｜滞在目安：60〜90分**

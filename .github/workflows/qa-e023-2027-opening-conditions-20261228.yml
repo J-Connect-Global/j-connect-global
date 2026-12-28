@@ -1,4 +1,4 @@
-name: Locate full-resolution Nuremberg press originals
+name: Prepare verified Nuremberg 2023 editorial photo variants
 on:
   pull_request:
     types: [opened, synchronize]
@@ -7,7 +7,7 @@ on:
 permissions:
   contents: read
 jobs:
-  photo-originals:
+  photo-variants:
     if: github.head_ref == 'qa/e023-2027-opening-conditions-20261228'
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -17,44 +17,54 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}
           persist-credentials: false
       - run: python3 -m pip install --quiet Pillow
-      - name: Trace public press links to originals without guessing bypass URLs
+      - name: Verify originals, compare representative, prepare loss-limited uncropped WebP
         run: |
           python3 - <<'PY'
-          import urllib.request, urllib.parse, json, re, hashlib, io, base64
-          from html.parser import HTMLParser
-          from PIL import Image, ImageOps
-          url='https://www.nuernberger-feuerzangenbowle.de/presse.html'
-          def fetch(u):
+          import urllib.request, json, re, hashlib, io, base64, math
+          from PIL import Image, ImageOps, ImageChops, ImageStat
+          items=json.loads("[{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2834%29.jpg\",\"size\":[1900,1267],\"bytes\":260481,\"sha256\":\"c30d0c7b657b5eb5c162547a829fb48b0089fc190b404759eaa25679d4f002dd\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"},{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2823%29.jpg\",\"size\":[1900,1267],\"bytes\":365311,\"sha256\":\"5ad527fe42b21b3a815f31170b2276df880fcbac9bee27b00ead5a94de9d852a\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"},{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2829%29.jpg\",\"size\":[1900,1267],\"bytes\":351041,\"sha256\":\"44155c7677b4e7f6972ec860fe1360ad3f5811a4a4fe34113693a603af2ffd76\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"},{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2826%29.jpg\",\"size\":[1267,1900],\"bytes\":300734,\"sha256\":\"4234f78e5c60c157337742e7bf4abdb56a404dc321bb70c5219aa7ebffcc2b19\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"},{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%287%29.jpg\",\"size\":[1900,1267],\"bytes\":387776,\"sha256\":\"3aa567b527d94ae62814c1b840dbb6c0da0b714a1b486d7296873d815423d30b\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"},{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2835%29.jpg\",\"size\":[1900,1267],\"bytes\":380232,\"sha256\":\"64fe32aa9d3d937786354cac5ea50c7e804c2882afb8e3b7b5f81fed053cb19b\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"},{\"url\":\"https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2827%29.jpg\",\"size\":[1267,1900],\"bytes\":360604,\"sha256\":\"46dd819816b6d2b794659d6f59be8af1931b4bada882844e816a01cf68f55f62\",\"copyright\":\"CTZ NÃ¼rnberg  / Kristof GÃ¶ttling\"}]")
+          existing=Image.open('assets/images/events/nuremberg-feuerzangenbowle-real-20261206.webp').convert('RGB')
+          def read(u):
               with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'J-Connect editorial photo verification/1.0'}),timeout=20) as res:
                   data=res.read(16*1024*1024+1)
-                  assert len(data)<=16*1024*1024
-                  return data,res.headers.get_content_type()
-          class P(HTMLParser):
-              def __init__(self): super().__init__();self.links=[];self.images=[]
-              def handle_starttag(self,tag,attrs):
-                  a=dict(attrs)
-                  if tag=='a' and a.get('href'): self.links.append(a)
-                  if tag in ('img','source'): self.images.append(a)
-          p=P();p.feed(fetch(url)[0].decode('utf-8'))
-          candidates={}
-          for a in p.links+p.images:
-              v=str(a)
-              if 'Feuerzangenbowle_Fleischbruecke_2023' in v:
-                  print('E023_LINK_ATTR',json.dumps(a,ensure_ascii=False))
-                  for k in ('href','src','data-src','srcset','data-srcset'):
-                      for part in (a.get(k) or '').split(','):
-                          if not part.strip():continue
-                          u=urllib.parse.urljoin(url,part.strip().split()[0])
-                          if urllib.parse.urlsplit(u).netloc!=urllib.parse.urlsplit(url).netloc:continue
-                          if not re.search(r'\.(jpg|jpeg|webp|png)$',urllib.parse.urlsplit(u).path,re.I):continue
-                          if 'Feuerzangenbowle_Fleischbruecke_2023' not in u:continue
-                          candidates[u]=1
-          print('E023_ORIGINAL_LINKS',len(candidates))
-          for u in candidates:
-              try:
-                  data,mime=fetch(u)
-                  assert mime.startswith('image/'),mime
-                  im=Image.open(io.BytesIO(data)); exif=im.getexif()
-                  print('E023_ORIGINAL_META',json.dumps({'url':u,'size':im.size,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest(),'copyright':str(exif.get(33432,''))[:300]},ensure_ascii=False))
-              except Exception as e: print('E023_ORIGINAL_ERROR',u,repr(e))
+                  assert len(data)<=16*1024*1024 and res.headers.get_content_type()=='image/jpeg'
+                  return data
+          def dist(a,b):
+              a=a.resize((64,64),Image.Resampling.LANCZOS)
+              b=b.resize((64,64),Image.Resampling.LANCZOS)
+              return sum(ImageStat.Stat(ImageChops.difference(a,b)).mean)/3
+          def emit(name,data):
+              encoded=base64.b64encode(data).decode()
+              print('E023VARIANT_BEGIN',name)
+              for i in range(0,len(encoded),3000): print('E023VARIANT_CHUNK',encoded[i:i+3000])
+              print('E023VARIANT_END',name)
+          def variant(im,w,q):
+              resized=im.resize((w,round(im.height*w/im.width)),Image.Resampling.LANCZOS)
+              buf=io.BytesIO(); resized.save(buf,'WEBP',quality=q,method=6)
+              data=buf.getvalue()
+              chk=Image.open(io.BytesIO(data)); assert chk.size==resized.size
+              return data,chk.size
+          preview=existing.copy();preview.thumbnail((500,500))
+          buf=io.BytesIO();preview.save(buf,'JPEG',quality=90);emit('existing-preview.jpg',buf.getvalue())
+          total=0
+          previous=[]
+          for item in items:
+              u=item['url'];data=read(u);assert hashlib.sha256(data).hexdigest()==item['sha256']
+              raw=Image.open(io.BytesIO(data)); assert list(raw.size)==item['size'] and str(raw.getexif().get(33432,'')).startswith('CTZ N')
+              im=ImageOps.exif_transpose(raw).convert('RGB')
+              num=re.search(r'%28(\d+)%29',u).group(1)
+              distance=dist(existing,im); aspect=abs(existing.width/existing.height-im.width/im.height)
+              print('E023VARIANT_SOURCE',num, 'distance', round(distance,3),'aspectDifference',round(aspect,4),'previous',[(a,round(dist(im,b),3)) for a,b in previous])
+              preview=im.copy();preview.thumbnail((500,500));buf=io.BytesIO();preview.save(buf,'JPEG',quality=90);emit('source-'+num+'.jpg',buf.getvalue())
+              previous.append((num,im))
+              if distance < 8 and aspect < .05:
+                  print('E023VARIANT_DUPLICATE',num);continue
+              for w,q,suffix in ((768,76,''),(480,73,'-480w')):
+                  data,size=variant(im,w,q)
+                  path='assets/images/events/nuremberg-feuerzangenbowle-2023-'+num+suffix+'.webp'
+                  total+=len(data)
+                  sha=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+                  print('E023VARIANT_META',json.dumps({'path':path,'id':num,'size':size,'bytes':len(data),'sha':sha}))
+                  emit(path,data)
+          print('E023VARIANT_TOTAL',total)
           PY

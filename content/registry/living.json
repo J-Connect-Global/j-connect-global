@@ -3665,7 +3665,7 @@
     "image_url": "/assets/img/living/anmeldung-guide-cover-v2.webp",
     "image_alt": "ドイツの住民登録窓口で書類を渡す日本人の住民と職員（AI生成イメージ）",
     "category": "役所・滞在",
-    "summary": "ドイツの住民登録は一般則として入居後2週間以内です。国外に通常居住しドイツ国内で未登録の人は、入居時点で3か月を超える滞在が決まっているか、滞在中に延長したかで期限が異なります。必要書類、入居証明、予約が取れないときの対応を整理します。",
+    "summary": "ドイツの住民登録（Anmeldung）の期限と短期滞在の例外、必要書類、入居証明、役所の予約が取れないときの対応を解説します。",
     "url": "/germany/ja/living/anmeldung-guide/",
     "markdown_path": "/content/living/anmeldung-guide.md",
     "published": true,
@@ -3740,7 +3740,8 @@
       "last_reviewed_at": "2026-11-16",
       "next_review_due": "2027-02-16"
     },
-    "image_caption": "画像：J-Connect編集部。住民登録の窓口手続きを描いたAI生成の編集イメージ。実在の人物・施設・書類を記録したものではありません。"
+    "image_caption": "画像：J-Connect編集部。住民登録の窓口手続きを描いたAI生成の編集イメージ。実在の人物・施設・書類を記録したものではありません。",
+    "meta_title": "ドイツの住民登録（Anmeldung）｜期限・必要書類・予約"
   },
   {
     "id": "L002",
@@ -4098,7 +4099,7 @@
     "title": "ドイツの滞在許可を申請・更新する方法｜期限、必要書類、審査中の証明（Fiktionsbescheinigung）",
     "slug": "residence-permit-renewal-germany",
     "category": "役所・滞在",
-    "summary": "ドイツの滞在許可を申請・更新するときに、現在の許可条件、管轄、申請日、必要書類、審査中の滞在・就労・旅行をどう確認するかを整理します。",
+    "summary": "ドイツの滞在許可を申請・更新する際の管轄、期限、必要書類、Fiktionsbescheinigung、審査中の滞在・就労・旅行の確認点を整理します。",
     "url": "/germany/ja/living/residence-permit-renewal-germany/",
     "markdown_path": "/content/living/residence-permit-renewal-germany.md",
     "published": true,
@@ -4168,7 +4169,8 @@
       "next_review_due": "2027-01-26"
     },
     "image_alt": "ドイツの滞在許可に関する書類を自宅で整理する日本人の住民",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。",
+    "meta_title": "ドイツの滞在許可申請・更新｜期限・書類・審査中の証明"
   },
   {
     "id": "L035",
@@ -4883,7 +4885,7 @@
       "2027年",
       "出産後の手続き"
     ],
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "birth-procedures-germany",
       "pregnancy-birth-germany",
@@ -4922,6 +4924,14 @@
       {
         "title": "連邦議会：2027年所得税改革法案の審議状況",
         "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-de-einkommensteuerreform-1217520"
+      },
+      {
+        "title": "所得税法第66条：児童手当の額（2026年12月27日確認）",
+        "url": "https://www.gesetze-im-internet.de/estg/__66.html"
+      },
+      {
+        "title": "連邦政府：所得税改革2027の法案審議状況（2026年12月18日更新、12月27日確認）",
+        "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/einkommensteuerreform-2027-2451192"
       }
     ],
     "image": "/assets/img/living/kindergeld-auszahlungstermine-2027-photo-20261202.webp"
@@ -7593,7 +7603,7 @@
     "canonical_url": "/germany/ja/living/kindergeld-application-germany/",
     "title": "ドイツの児童手当（Kindergeld）の申請｜月259ユーロ・必要書類・6か月の遡及・日本人の条件",
     "category": "家族・子育て",
-    "summary": "ドイツに住む家族は、子ども1人につき月259ユーロ（2026年）の児童手当を受け取れます。日本国籍の親は、就労できる滞在許可などを持っていることが条件です。留学や卒業後の求職の滞在許可は、働いていない場合などに対象外になり、最初のチャンスカードは対象外です。家族手当金庫への申請方法、税番号などの必要書類、申請が遅れたときの6か月の遡及、18歳以降の延長、日本に住む子どもの扱い、2027年からの申請なしの支給を整理します。",
+    "summary": "Kindergeldの申請方法、必要書類、外国籍の親の滞在許可条件、6か月の遡及、18歳以降や日本に住む子どもの取扱いを整理します。",
     "published_at": "2026-11-06",
     "last_verified": "2026-12-03",
     "tags": [
@@ -7605,7 +7615,7 @@
       "滞在許可",
       "税番号"
     ],
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-27",
     "related_articles": [
       "kindergeld-auszahlungstermine-2027",
       "birth-procedures-germany",
@@ -7657,12 +7667,17 @@
       {
         "title": "ドイツ連邦議会・連邦参議院：申請なしの児童手当の法律の成立・公布",
         "url": "https://dip.bundestag.de/vorgang/gesetz-zur-einf%C3%BChrung-eines-antragslosen-kindergeldes/333136"
+      },
+      {
+        "title": "連邦政府：所得税改革2027の法案審議状況（2026年12月18日更新、12月27日確認）",
+        "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/einkommensteuerreform-2027-2451192"
       }
     ],
     "image": "/assets/img/living/kindergeld-application-germany.webp",
     "image_alt": "子どもと自宅で児童手当の書類を確認する親",
     "image_caption": "AI生成の編集イメージ。子どもと自宅で児童手当の書類を確認する親。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツの児童手当（Kindergeld）｜申請・条件・必要書類"
   },
   {
     "id": "L087",

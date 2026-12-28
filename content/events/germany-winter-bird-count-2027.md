@@ -12,7 +12,7 @@ tags: ["野鳥","冬","自然観察","市民科学","NABU","子連れ","2027年"
 status: "published"
 published: true
 published_at: "2026-12-20"
-updated_at: "2026-12-20"
+updated_at: "2026-12-27"
 last_verified: "2026-12-20"
 next_review: "2027-01-05"
 canonical_url: "/germany/ja/events/germany-winter-bird-count-2027/"
@@ -27,6 +27,12 @@ official_sources:
     url: "https://www.lbv.de/mitmachen/stunde-der-wintervoegel/"
   - title: "NAJU：子ども・学校向け観察資料（2026年12月20日確認）"
     url: "https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/"
+  - title: "NABU：冬の野鳥調査のFAQ（飛行中の鳥、複数地点、観察時間）"
+    url: "https://aktionen.nabu.de/faq"
+  - title: "NABU：絵入りカウント用紙（PDF・年度共通）"
+    url: "https://medienbibliothek.nabu.de/cdn/iqhVVUCQklFB/sdw2026-zaehlhilfe.pdf"
+  - title: "NABU：似ている野鳥の識別資料"
+    url: "https://www.nabu.de/natur-erleben/natur-kennenlernen/voegel-kennenlernen"
 source_type: "manual"
 image: "/assets/img/events/germany-winter-bird-count-2027.webp"
 image_alt: "雪の枝にとまるシジュウカラ（2014年、ベルリン）"
@@ -89,6 +95,8 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 
 この例ではシジュウカラは4羽と報告します。2＋1＋4＋2＝9羽ではありません。同じ鳥が何度も姿を見せる可能性があるためです。クロウタドリなどほかの種類についても、別々に同時最大数を残します。これは調査の統一された数え方であり、その地域に本当に住んでいる鳥の総数を表すものではありません。
 
+飛んで通り過ぎる鳥も、住宅地で決めた観察地点から種類を見分けられれば数えられます。普段は見かける鳥でも、その1時間に見なかったものは含めません。3日間のうち複数回参加するなら、別々の地点を選び、1時間ごとに結果を分けて報告します。珍しい鳥を見かけたときは、無理に近づかず写真を撮っておくと、主催者が記録を確認する際の手掛かりになります。
+
 ## 初心者が覚えておきたいドイツ語の鳥の名前
 
 | ドイツ語 | 日本語 | 見分けのヒント |
@@ -100,6 +108,11 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 | Haussperling | イエスズメ | 住宅地で群れることが多い。雌雄で模様が違う |
 
 写真や鳴き声で確認したい場合は、主催者の識別資料と[野鳥ガイド](/germany/ja/living/germany-wild-birds-guide/)を活用してください。見た目だけで判別が難しければ無理に種類を決めないようにしましょう。
+
+絵入りのカウント用紙にはよく見かける冬鳥15種類が載っており、種類ごとに最多数を記録できます。年度共通の観察用紙なので、2027年の日程・報告方法は上記の当年の公式案内を確認してください。
+
+- [観察前に印刷：絵入りカウント用紙（PDF）](https://medienbibliothek.nabu.de/cdn/iqhVVUCQklFB/sdw2026-zaehlhilfe.pdf)
+- [似ている野鳥の見分け方](https://www.nabu.de/natur-erleben/natur-kennenlernen/voegel-kennenlernen)
 
 ![雪の中で翼を広げるヨーロッパコマドリ](/assets/images/events/germany-winter-bird-count-2027-robin.webp "2021年2月10日、ハイデルベルクとラーデンブルクの間で撮影。")
 
@@ -134,3 +147,6 @@ image_credit: "Evas-naturfotografie / Wikimedia Commons / CC BY-SA 4.0"
 - [NABU NRW：2027年の冬の野鳥調査・報告期限（2026年12月20日確認）](https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027)
 - [LBV：2027年の調査方法・報告（2026年12月20日確認）](https://www.lbv.de/mitmachen/stunde-der-wintervoegel/)
 - [NAJU：子ども・学校向け観察資料（2026年12月20日確認）](https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/)
+- [NABU：冬の野鳥調査のFAQ（飛行中の鳥、複数地点、観察時間）](https://aktionen.nabu.de/faq)
+- [NABU：絵入りカウント用紙（PDF・年度共通）](https://medienbibliothek.nabu.de/cdn/iqhVVUCQklFB/sdw2026-zaehlhilfe.pdf)
+- [NABU：似ている野鳥の識別資料](https://www.nabu.de/natur-erleben/natur-kennenlernen/voegel-kennenlernen)

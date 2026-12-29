@@ -10488,6 +10488,31 @@
         "title": "ケルン港の市場主催者｜年末年始の特別営業時間（2026年12月29日確認）",
         "url": "https://hafen-weihnachtsmarkt.de/de/besuch",
         "group": "reference"
+      },
+      {
+        "title": "ケルン市ポータル｜ロンカリ広場の2026年会期（2026年12月29日確認）",
+        "url": "https://www.koeln.de/weihnachten/weihnachtsmaerkte-koeln/weihnachtsmarkt-am-koelner-dom/",
+        "group": "reference"
+      },
+      {
+        "title": "Im Lichte des Doms｜大聖堂近くの別会場の会期・営業時間（2026年12月29日確認）",
+        "url": "https://imlichtedesdoms.de/",
+        "group": "reference"
+      },
+      {
+        "title": "ケルン観光局｜クーリエンハウスの個別日程（2026年12月29日確認）",
+        "url": "https://willkommen.koelntourismus.de/veranstaltungen/weihnachtmarkt-am-kurienhaus",
+        "group": "reference"
+      },
+      {
+        "title": "HafenCity主催者｜12月30日までの会期と営業時間（2026年12月29日確認）",
+        "url": "https://www.weihnachtsmarkt-hafencity.de/",
+        "group": "reference"
+      },
+      {
+        "title": "ハンブルク観光局｜Wandsbeker Winterzauberの短縮営業（2026年12月29日確認）",
+        "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/wandsbeker-winterzauber/",
+        "group": "reference"
       }
     ],
     "image": "/assets/img/events/germany-christmas-markets-heidelberg-press.webp",
@@ -12149,7 +12174,7 @@
         "url": "https://www.duesseldorf.riesenrad.info/informationen/"
       },
       {
-        "title": "ウィンター・ヴィレッジの12月26日の営業時間（2026年12月24日確認）",
+        "title": "ウィンター・ヴィレッジの12月26日・27〜30日の営業時間（2026年12月29日確認）",
         "url": "https://thewintervillage-dus.de/besucherinfo/"
       },
       {
@@ -12169,12 +12194,24 @@
         "url": "https://www.kvb.koeln/aktuelles/weihnachten.html"
       },
       {
-        "title": "チョコレート博物館：大晦日・元日の営業時間と最終入館（2026年12月28日確認）",
+        "title": "チョコレート博物館：年末年始・1月4日の開館と月曜休館期間（2026年12月29日確認）",
         "url": "https://www.schokoladenmuseum.de/besuch-planen/"
       },
       {
         "title": "Kö on Ice：滑走料金・貸し靴と子ども料金の年齢条件（2026年12月28日確認）",
         "url": "https://deg-winterwelt.de/eislaufen"
+      },
+      {
+        "title": "ケルン市ポータル：ロンカリ広場の2026年会期（2026年12月29日確認）",
+        "url": "https://www.koeln.de/weihnachten/weihnachtsmaerkte-koeln/weihnachtsmarkt-am-koelner-dom/"
+      },
+      {
+        "title": "Im Lichte des Doms主催者：別会場の2027年1月6日までの会期と通常営業時間（2026年12月29日確認）",
+        "url": "https://imlichtedesdoms.de/"
+      },
+      {
+        "title": "ケルン観光局：クーリエンハウスの個別日程（2026年12月29日確認）",
+        "url": "https://willkommen.koelntourismus.de/veranstaltungen/weihnachtmarkt-am-kurienhaus"
       }
     ],
     "source_type": "manual",

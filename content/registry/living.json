@@ -2314,7 +2314,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "パリ",
@@ -2361,6 +2361,30 @@
       {
         "title": "Musée d’Orsay - Visit",
         "url": "https://www.musee-orsay.fr/en/visit"
+      },
+      {
+        "title": "Louvre - Opening hours, admission and EEA eligibility (checked 2026-12-29)",
+        "url": "https://www.louvre.fr/en/visit/hours-admission"
+      },
+      {
+        "title": "Louvre - Reservations required 19 December 2026–4 January 2027 (checked 2026-12-29)",
+        "url": "https://www.louvre.fr/en/reservations-required-from-19-december-2026-to-4-january-2027"
+      },
+      {
+        "title": "Musée d’Orsay - Christmas programme and New Year’s Day opening (checked 2026-12-29)",
+        "url": "https://www.musee-orsay.fr/en/program/whats-on/tours-and-workshops/holidays-orsay-museum-christmas-2026"
+      },
+      {
+        "title": "Musée d’Orsay - Admission rates and reception renovations (checked 2026-12-29)",
+        "url": "https://www.musee-orsay.fr/en/Visit/rates"
+      },
+      {
+        "title": "Île-de-France Mobilités - 2026 transport fares (checked 2026-12-29)",
+        "url": "https://www.iledefrance-mobilites.fr/en/tarifs-titre-de-transport-en-commun-2026"
+      },
+      {
+        "title": "Île-de-France Mobilités - 2027 transport fares from 1 January (checked 2026-12-29)",
+        "url": "https://www.iledefrance-mobilites.fr/en/tarifs-titres-de-transport-en-commun"
       }
     ],
     "disclaimer_type": "tourism",
@@ -10312,7 +10336,7 @@
       "冬休み",
       "元日"
     ],
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "hamburg-weekend-trip",
       "cologne-family-trip",
@@ -10341,7 +10365,7 @@
         "url": "https://www.phantasialand.de/de/themenpark/oeffnungszeiten/"
       },
       {
-        "title": "www.phantasialand.de｜シャトル時刻表・臨時乗り場・駐車場",
+        "title": "www.phantasialand.de｜シャトル時刻表、無料条件、公共交通の代替経路・駐車場（2026年12月29日確認）",
         "url": "https://www.phantasialand.de/de/themenpark/informationen-und-anreise/anfahrt-und-shuttlebus/"
       },
       {
@@ -10357,7 +10381,7 @@
         "url": "https://www.stadtwerke-muenster.de/hilfe/mobilitaet/unser-fahrplan-zum-jahreswechsel"
       },
       {
-        "title": "www.miniatur-wunderland.de｜入場枠のカレンダー",
+        "title": "www.miniatur-wunderland.de｜通常券・セット券・宿泊券の販売枠（2026年12月29日確認）",
         "url": "https://www.miniatur-wunderland.de/tickets"
       },
       {
@@ -10403,6 +10427,10 @@
       {
         "title": "www.phantasialand.de｜通常の閉園ショー時刻",
         "url": "https://www.phantasialand.de/de/themenpark/faszinierende-shows/magic-symphony/"
+      },
+      {
+        "title": "アルヴェッター動物園｜車いす貸し出し・同伴者の無料入園・専用駐車場（2026年12月29日確認）",
+        "url": "https://www.allwetterzoo.de/de/besuch-planen/barrierefreiheit/"
       }
     ],
     "image": "/assets/img/living/germany-new-year-family-trips.webp",

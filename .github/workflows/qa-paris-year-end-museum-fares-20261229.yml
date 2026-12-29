@@ -1,0 +1,63 @@
+name: QA only - Paris museum admission and 2027 fares
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-paris-year-end-museum-fares-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/paris-year-end-museum-fares-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify the Paris planning refinements in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/living/paris-weekend-trip/index.html','germany/en/living/paris-weekend-trip/index.html'];
+          const allowed=new Set([...expected,'germany/ja/living/index.html','germany/en/living/index.html','germany/ja/living/travel/index.html','germany/en/living/travel/index.html','germany/ja/index.html','germany/en/index.html','sitemap.xml','assets/data/search-index.json','assets/data/search-index-en.json']);
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          assert.ok(changed.every(p=>allowed.has(p)),'no unrelated generated modifications: '+changed.join(', '));
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['最終入場16時','2027年1月1日は休館','元日はオルセー美術館','€22','€32','€2.60','€14.90','€10.40','2028年夏']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['last admission 16:00','closed on 1 January 2027','open on New Year','€22','€32','€2.60','€14.90','€10.40','summer 2028']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='T014');
+          assert.equal(registry.official_sources.length,13);
+          assert.equal(registry.last_verified,'2026-12-26');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-26');
+          assert.equal(registry.review.next_review_due,'2027-01-03');
+          assert.equal(registry.published_at,'2026-06-29');
+          assert.equal(registry.updated_at,'2026-12-29');
+          assert.equal(registry.sitemap_visible,false);
+          for(const path of expected){const html=readFileSync(path,'utf8');assert.ok(html.includes('article-body'));for(const x of registry.official_sources.slice(7))assert.ok(html.includes(x.url),'missing official link '+x.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('PARIS_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/paris.patch
+          wc -c /tmp/paris.patch
+          if [ "$(wc -c < /tmp/paris.patch)" -le 350000 ]; then
+            printf 'PARIS_PATCH_START\n'
+            cat /tmp/paris.patch
+            printf 'PARIS_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

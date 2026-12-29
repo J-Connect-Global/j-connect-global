@@ -7,7 +7,7 @@ content_type: "news"
 area: "ドイツ全土"
 event_date: "2026年7月公表"
 published_at: "2026-08-08"
-updated_at: "2026-08-30"
+updated_at: "2026-12-29"
 last_verified: "2026-08-08"
 next_review: "2027-01-31"
 summary: "ドイツ連邦銀行の企業調査で、企業が報告する手続き負担コストの売上高比が2024年に約7％と推計。税金との違い、小規模事業者への重さ、働く人や消費者への間接的な影響を解説します。"
@@ -23,6 +23,8 @@ image_credit: "AI-generated editorial image / J-Connect"
 official_sources:
   - title: "ドイツ連邦銀行月報2026年7月：企業部門の官僚的負担"
     url: "https://publikationen.bundesbank.de/publikationen-en/reports-studies/monthly-reports/monthly-report-july-2026-1003480?article=bureaucratic-burdens-in-germany-s-corporate-sector-causes-and-effects-1001558"
+  - title: "ドイツ連邦銀行：企業の手続き負担調査の概要（2026年7月29日）"
+    url: "https://www.bundesbank.de/de/aufgaben/themen/bundesbank-monatsbericht-buerokratiekosten-in-deutschland-messbar-gestiegen-1004094"
 ---
 
 # ドイツ企業の手続き負担は売上高の約7％との調査｜暮らしへの影響
@@ -31,7 +33,7 @@ official_sources:
 
 ## 調査が示したこと
 
-ドイツ連邦銀行が2026年7月の月報で紹介した企業調査の分析では、企業が報告した手続き負担に伴う費用は、売上高に対して2022年の約5％から2024年には約7％へ上昇しました。税務・財務報告、雇用、環境、データ保護などへの対応が主な分野です。
+ドイツ連邦銀行の2026年7月月報は、企業オンラインパネル（BOP-F）で約7,000社に尋ねた調査を基に、会社が報告する手続き負担の売上高比が2022年の約5％から2024年の約7％へ増えたと推計しました。税務・財務報告、雇用、環境、データ保護などが関連する分野です。
 
 ただし、これは全企業の帳簿から同じ方法で計算した確定統計ではなく、**調査回答を基にした推計**です。企業ごとに手続きの種類と費用の見積もり方が違うため、「どの会社も売上の7％を政府へ払う」という意味ではありません。
 

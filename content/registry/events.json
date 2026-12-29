@@ -6493,9 +6493,9 @@
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-04"
     },
-    "title": "ドイツで病気で仕事を休むときのルール｜電話での診断書は廃止の方針、子どもの看病休暇は年15日",
+    "title": "ドイツの病欠ルール｜診断書の期限・電話診療の改正方針・2027年の子どもの看病手当",
     "category": "仕事",
-    "summary": "ドイツでは、病気で仕事を休むとき、まず会社に連絡し、多くの場合は4日目から医師の診断書が必要です。診断書は今は電子で保険組合に送られます。政府の連立与党は、電話で出せる診断書をやめ、1日目から診断書を必要にする方針を決めましたが、2026年10月時点では今のルールが続いています。子どもの看病で休めるのは、親1人につき子ども1人あたり年15日です。",
+    "summary": "ドイツで病欠するときの会社への連絡、3暦日を超える場合の診断書の期限、電子証明と電話診療の改正方針を整理。子どもの看病手当は2026年の特例と、2027年からの現行法上の日数を比較します。",
     "published_at": "2026-10-29",
     "last_verified": "2026-12-26",
     "tags": [
@@ -6508,7 +6508,7 @@
       "働き方",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "flu-covid-vaccination-2026-27",
       "doctor-appointment-germany",
@@ -6516,7 +6516,7 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026年10月時点のルール（電話での診断書の廃止は未実施）",
+    "event_date": "2026年12月末時点（電話での診断書の改正は未実施・2027年の看病手当）",
     "official_url": "https://www.bundesregierung.de/breg-de/aktuelles/telefonische-krankschreibung-1800026",
     "official_sources": [
       {
@@ -6542,6 +6542,26 @@
       {
         "title": "保険医協会全国連合会（KBV）：電話での診断書の廃止方針への批判",
         "url": "https://www.kbv.de/praxis/tools-und-services/praxisnachrichten/2026/07-02/scharfe-kritik-an-geplanter-abschaffung-der-telefon-au"
+      },
+      {
+        "title": "賃金継続支払法 第3条（給与継続の条件）",
+        "url": "https://www.gesetze-im-internet.de/entgfg/__3.html"
+      },
+      {
+        "title": "社会法第5編第45条（子どもの看病手当）",
+        "url": "https://www.gesetze-im-internet.de/sgb_5/__45.html"
+      },
+      {
+        "title": "TK：2027年の子どもの看病手当の日数",
+        "url": "https://www.tk.de/techniker/versicherung/tk-leistungen/weitere-leistungen/krankengeld/kinderkrankengeld/dauer-kinderkrankengeld-2006530"
+      },
+      {
+        "title": "連邦政府：2026年12月21日政府記者会見",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/pressekonferenzen/regierungspressekonferenz-vom-21-dezember-2026-2467578"
+      },
+      {
+        "title": "連邦共同委員会：就労不能証明の条件",
+        "url": "https://www.g-ba.de/themen/veranlasste-leistungen/arbeitsunfaehigkeit/"
       }
     ],
     "image": "/assets/img/events/sick-note-rules-germany-2026.webp",

@@ -4954,7 +4954,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-20",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-10-20",
     "home_visible": false,
     "home_order": 7,
@@ -5716,7 +5716,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-10-29",
     "next_review": "2027-10-29",
     "home_visible": false,
@@ -5769,6 +5769,10 @@
       {
         "title": "消費者センター：契約プランかプリペイドか",
         "url": "https://www.verbraucherzentrale.de/digi-tools/mobilfunk-laufzeitvertrag-prepaid-video-81745"
+      },
+      {
+        "title": "連邦ネットワーク庁：プリペイドSIM本人確認の開始日・契約者データFAQ",
+        "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/Autom_Auskunftsverfahren/FAQ/artikel.html?nn=697978"
       }
     ],
     "image_alt": "携帯電話とSIMカードを確認する人の手元",

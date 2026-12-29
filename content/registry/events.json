@@ -502,7 +502,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-28",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "熱波",
@@ -530,6 +530,10 @@
       {
         "title": "連邦公衆衛生研究所の暑さ対策（2026年12月26日確認）",
         "url": "https://www.klima-mensch-gesundheit.de/hitzeschutz/empfehlungen-bei-hitze/"
+      },
+      {
+        "title": "連邦公衆衛生研究所：熱中症の症状と応急手当",
+        "url": "https://www.klima-mensch-gesundheit.de/hitzeschutz/gesundheitsrisiken-von-hitze/"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -989,7 +993,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "全日保育",
@@ -1029,6 +1033,18 @@
       {
         "title": "連邦家族ポータル：全日保育の権利",
         "url": "https://familienportal.de/familienportal/meta/aktuelles/aktuelle-meldungen/rechtsanspruch-auf-ganztagsbetreuung-ab-2026-beschlossen-185662"
+      },
+      {
+        "title": "社会法典第8編第24条：全日保育の法的権利",
+        "url": "https://www.gesetze-im-internet.de/sgb_8/__24.html"
+      },
+      {
+        "title": "社会法典第8編第7条：平日の定義",
+        "url": "https://www.gesetze-im-internet.de/sgb_8/__7.html"
+      },
+      {
+        "title": "NRW州法：2026年7月21日改正・第30条の閉所期間",
+        "url": "https://recht.nrw.de/gvnrw/2026-s525/"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1230,7 +1246,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "暖房",
@@ -1262,6 +1278,10 @@
       {
         "title": "Bundesnetzagentur：エネルギー価格とAbschlag",
         "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html"
+      },
+      {
+        "title": "ドイツガス・水道技術協会（DVGW）：ガス臭がするときの安全行動",
+        "url": "https://www.dvgw.de/themen/gas/verbraucherinformationen/was-tun-bei-gasgeruch/"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1295,7 +1315,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ雇用",
@@ -1323,6 +1343,18 @@
       {
         "title": "ドイツ連邦雇用庁：失業給付と求職・失業登録",
         "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：求職登録の期限と方法",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitsuchend-melden"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：失業登録の期限と本人確認",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：2026年8月の労働市場",
+        "url": "https://www.arbeitsagentur.de/presse/2026-31-arbeitsmarkt-im-august-2026"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1356,7 +1388,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ物価",
@@ -1374,8 +1406,8 @@
     "canonical_url": "/germany/ja/events/news/germany-inflation-july-2026/",
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026年7月（暫定値）",
-    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_270_611.html",
+    "event_date": "2026年7月（確報）",
+    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html",
     "official_sources": [
       {
         "title": "ドイツ連邦統計局：2026年7月の消費者物価（暫定値）",
@@ -1384,6 +1416,10 @@
       {
         "title": "ドイツ連邦統計局：消費者物価指数の概要",
         "url": "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Prices/Consumer-Price-Index/_node.html"
+      },
+      {
+        "title": "ドイツ連邦統計局：2026年7月の消費者物価（8月12日確報）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1417,7 +1453,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ライン川",
@@ -1443,7 +1479,7 @@
         "url": "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100"
       },
       {
-        "title": "WSV PEGELONLINE API：Kaubの測定値",
+        "title": "WSV PEGELONLINE API：Kaubの直近14日間の測定値",
         "url": "https://www.pegelonline.wsv.de/webservices/rest-api/v2/stations/25700100/W/measurements.json?start=P14D"
       },
       {
@@ -1457,6 +1493,14 @@
       {
         "title": "ドイツ連邦水文学研究所：2018年低水位の記録",
         "url": "https://undine.bafg.de/rhein/extremereignisse/rhein_nw2018.html"
+      },
+      {
+        "title": "WSV PEGELONLINE：過去の測定値のダウンロード方法（公式ヘルプ）",
+        "url": "https://m.pegelonline.wsv.de/gast/hilfe"
+      },
+      {
+        "title": "ZDF：2026年8月5日の17cmの観測に関する翌日の報道",
+        "url": "https://www.zdfheute.de/briefing/niedrigwasser-rhein-bilger-srowig-zdfheute-update-100.html"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1565,7 +1609,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-08-08",
     "tags": [
       "ドイツ企業",
@@ -1589,6 +1633,10 @@
       {
         "title": "ドイツ連邦銀行月報2026年7月：企業部門の官僚的負担",
         "url": "https://publikationen.bundesbank.de/publikationen-en/reports-studies/monthly-reports/monthly-report-july-2026-1003480?article=bureaucratic-burdens-in-germany-s-corporate-sector-causes-and-effects-1001558"
+      },
+      {
+        "title": "ドイツ連邦銀行：企業の手続き負担調査の概要（2026年7月29日）",
+        "url": "https://www.bundesbank.de/de/aufgaben/themen/bundesbank-monatsbericht-buerokratiekosten-in-deutschland-messbar-gestiegen-1004094"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1623,7 +1671,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツGDP",
@@ -1641,8 +1689,8 @@
     "canonical_url": "/germany/ja/events/news/germany-gdp-q2-2026/",
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026年第2四半期（暫定値）",
-    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_269_811.html",
+    "event_date": "2026年第2四半期（詳細発表）",
+    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_303_811.html",
     "official_sources": [
       {
         "title": "ドイツ連邦統計局：2026年第2四半期GDP速報",
@@ -1651,6 +1699,10 @@
       {
         "title": "ドイツ連邦統計局：国民経済計算",
         "url": "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/National-Accounts-Domestic-Product/_node.html"
+      },
+      {
+        "title": "ドイツ連邦統計局：2026年第2四半期GDP詳細発表（8月25日・9月30日訂正）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_303_811.html"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1685,7 +1737,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-08-08",
     "tags": [
       "ドイツ航空券",
@@ -1741,7 +1793,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ輸入物価",
@@ -2169,7 +2221,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "2026年9月",
@@ -2193,6 +2245,14 @@
       {
         "title": "ドイツ連邦政府：2026年9月の法令・制度変更",
         "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-september-2026-2450158"
+      },
+      {
+        "title": "税務相談法第4条：給与所得者向け税務相談団体の権限",
+        "url": "https://www.gesetze-im-internet.de/stberg/__4.html"
+      },
+      {
+        "title": "ドイツ鉄道：10月15日からの全駅飲酒禁止",
+        "url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/An-allen-Bahnhoefen-gilt-ab-morgen-das-Alkoholkonsumverbot-14066490"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -2227,7 +2287,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "NRW",
@@ -2251,6 +2311,10 @@
       {
         "title": "NRW州政府：BauCode NRW・州建築法第3次改正",
         "url": "https://www.land.nrw/pressemitteilung/baucode-nrw-drittes-update-zur-landesbauordnung-macht-bauen-einfacher-schneller"
+      },
+      {
+        "title": "NRW州建築法2018（2026年9月1日施行版）：第63条の許可免除",
+        "url": "https://recht.nrw.de/lrgv/gesetz/01092026-landesbauordnung-2018-bauo-nrw-2018/"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -2284,7 +2348,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ雇用",
@@ -2312,6 +2376,18 @@
       {
         "title": "ドイツ連邦雇用庁：求職・失業登録",
         "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：求職登録の期限と方法",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitsuchend-melden"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：失業登録の期限と本人確認",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：2026年7月の労働市場",
+        "url": "https://www.arbeitsagentur.de/presse/2026-30-arbeitsmarkt-im-juli-2026"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -2852,6 +2928,14 @@
       {
         "title": "連邦の警報ポータル",
         "url": "https://warnung.bund.de/"
+      },
+      {
+        "title": "連邦市民保護・災害救援庁：Cell Broadcastの受信条件",
+        "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html"
+      },
+      {
+        "title": "連邦市民保護・災害救援庁：Cell Broadcastによる警報解除",
+        "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/Entwarnung/entwarnung.html"
       }
     ],
     "related_articles": [
@@ -2876,7 +2960,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-09-18",
-    "updated_at": "2026-09-18",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/germany-warning-day-2026-results/",
     "official_url": "https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-10-bundesweiter-warntag.html",
@@ -5748,7 +5832,7 @@
       "燃料税",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "germany-january-2027-changes",
       "health-insurance-zusatzbeitrag-2027"
@@ -5759,7 +5843,7 @@
     "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html",
     "official_sources": [
       {
-        "title": "連邦統計局：2026年9月の消費者物価・確定値（10月13日）",
+        "title": "連邦統計局：2026年9月の消費者物価・確定値（10月13日公表、11月17日訂正）",
         "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html"
       },
       {
@@ -5777,6 +5861,10 @@
       {
         "title": "連邦議会：燃料税の一時引き下げを可決（2026年9月25日）",
         "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw39-de-versicherung-aufsicht-1216898"
+      },
+      {
+        "title": "連邦統計局：2026年11月の消費者物価・確報値（12月10日）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
       }
     ],
     "image": "/assets/img/events/germany-inflation-september-2026.webp",
@@ -6493,9 +6581,9 @@
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-04"
     },
-    "title": "ドイツで病気で仕事を休むときのルール｜電話での診断書は廃止の方針、子どもの看病休暇は年15日",
+    "title": "ドイツの病欠ルール｜診断書の期限・電話診療の改正方針・2027年の子どもの看病手当",
     "category": "仕事",
-    "summary": "ドイツでは、病気で仕事を休むとき、まず会社に連絡し、多くの場合は4日目から医師の診断書が必要です。診断書は今は電子で保険組合に送られます。政府の連立与党は、電話で出せる診断書をやめ、1日目から診断書を必要にする方針を決めましたが、2026年10月時点では今のルールが続いています。子どもの看病で休めるのは、親1人につき子ども1人あたり年15日です。",
+    "summary": "ドイツで病欠するときの会社への連絡、3暦日を超える場合の診断書の期限、電子証明と電話診療の改正方針を整理。子どもの看病手当は2026年の特例と、2027年からの現行法上の日数を比較します。",
     "published_at": "2026-10-29",
     "last_verified": "2026-12-26",
     "tags": [
@@ -6508,7 +6596,7 @@
       "働き方",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "flu-covid-vaccination-2026-27",
       "doctor-appointment-germany",
@@ -6516,7 +6604,7 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026年10月時点のルール（電話での診断書の廃止は未実施）",
+    "event_date": "2026年12月末時点（電話での診断書の改正は未実施・2027年の看病手当）",
     "official_url": "https://www.bundesregierung.de/breg-de/aktuelles/telefonische-krankschreibung-1800026",
     "official_sources": [
       {
@@ -6542,6 +6630,26 @@
       {
         "title": "保険医協会全国連合会（KBV）：電話での診断書の廃止方針への批判",
         "url": "https://www.kbv.de/praxis/tools-und-services/praxisnachrichten/2026/07-02/scharfe-kritik-an-geplanter-abschaffung-der-telefon-au"
+      },
+      {
+        "title": "賃金継続支払法 第3条（給与継続の条件）",
+        "url": "https://www.gesetze-im-internet.de/entgfg/__3.html"
+      },
+      {
+        "title": "社会法第5編第45条（子どもの看病手当）",
+        "url": "https://www.gesetze-im-internet.de/sgb_5/__45.html"
+      },
+      {
+        "title": "TK：2027年の子どもの看病手当の日数",
+        "url": "https://www.tk.de/techniker/versicherung/tk-leistungen/weitere-leistungen/krankengeld/kinderkrankengeld/dauer-kinderkrankengeld-2006530"
+      },
+      {
+        "title": "連邦政府：2026年12月21日政府記者会見",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/pressekonferenzen/regierungspressekonferenz-vom-21-dezember-2026-2467578"
+      },
+      {
+        "title": "連邦共同委員会：就労不能証明の条件",
+        "url": "https://www.g-ba.de/themen/veranlasste-leistungen/arbeitsunfaehigkeit/"
       }
     ],
     "image": "/assets/img/events/sick-note-rules-germany-2026.webp",
@@ -9293,7 +9401,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-07",
-    "updated_at": "2026-11-22",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "next_review": "2026-11-29",
     "tags": [
@@ -9373,7 +9481,7 @@
     "category": "お金・税金",
     "summary": "連邦統計局が2026年11月17日に訂正した10月の確報では、消費者物価は前年比2.8％上昇、前月比0.1％低下。9月の3.3％から鈍化し、エネルギーは前年比12.7％上昇、食品・エネルギーを除く指数は2.1％でした。家計で確認すべき点を整理します。",
     "published_at": "2026-11-07",
-    "updated_at": "2026-11-21",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "物価",
@@ -9407,6 +9515,18 @@
       {
         "title": "連邦統計局：2026年9月の消費者物価・確定値（10月13日）",
         "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html"
+      },
+      {
+        "title": "連邦統計局：2026年7月の消費者物価・確報値（8月12日）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html"
+      },
+      {
+        "title": "連邦統計局：2026年8月の消費者物価・確報値（9月10日）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_320_611.html"
+      },
+      {
+        "title": "連邦統計局：2026年11月の消費者物価・確報値（12月10日）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
       }
     ],
     "image": "/assets/img/events/germany-inflation-october-2026.webp",
@@ -9440,7 +9560,7 @@
     "category": "仕事",
     "summary": "連邦雇用庁の2026年10月統計では、登録失業者は295万5,000人、失業率は6.3％でした。前月比4万人減でも、季節調整後は4,000人増、前年同月比では4万4,000人増です。求人と広義の雇用不足指標を分け、求職者が地域・職種の状況を確認する方法を整理します。",
     "published_at": "2026-11-07",
-    "updated_at": "2026-11-05",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ雇用",
@@ -9490,6 +9610,10 @@
       {
         "title": "法令：社会法典第3編第141条（失業登録）",
         "url": "https://www.gesetze-im-internet.de/sgb_3/__141.html"
+      },
+      {
+        "title": "連邦雇用庁：2026年11月の労働市場（11月27日）",
+        "url": "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
       }
     ],
     "image": "/assets/img/events/germany-labour-market-october-2026.webp",

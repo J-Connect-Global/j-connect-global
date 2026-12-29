@@ -25,6 +25,7 @@ official_sources:
     url: "https://www.dreamlight-labs.com/de/festival/hikari-japan-festival-koln"
   - title: "NATSU HIKARI Japan Festival Köln 2027 主催者案内"
     url: "https://www.dreamlight-labs.com/de/festival/natsu-hikari-koeln-2027"
+related_articles: ["cologne-city-guide","cologne-east-asian-art-museum-2026","duesseldorf-eyes-on-japan-2027","japan-day-duesseldorf"]
 ---
 
 # NATSU HIKARI Japan Festival Köln 2026｜ケルンで交わる日本文化

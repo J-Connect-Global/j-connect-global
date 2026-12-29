@@ -205,7 +205,6 @@
   "はい。いつ伺えばよいですか。": "Of course. When should we come?",
   "息子の場合は": "For a son, say ",
   "、子どもの性別に関わらず": ". For a child of any gender, say ",
-  "が使えます。子どもが自分で症状を説明できない場合も、いつからどのような様子かを分かる範囲で伝えます。": ". If your child cannot describe their symptoms, say when they started and what you have noticed.",
   "最初の候補日が合わなければ、別の時間帯やキャンセル待ちを聞きます。いつからどのような症状があるかを伝え、受診の時期については受付や医療従事者に相談しましょう。": "If the first appointment does not work, ask about another time or a waiting list. Tell the staff when symptoms started and what they are, then ask when you should be seen.",
   "申し訳ありませんが、次の空き枠は来週です。": "I’m sorry, our next appointment isn’t until next week.",
   "昨日から症状があります。それまでどうすればよいか教えていただけますか。": "I’ve had these symptoms since yesterday. Could you tell me what to do in the meantime?",
@@ -368,5 +367,7 @@
   "別の日に変更する": "Reschedule to another day",
   "新しい時刻をもう一度確認していただけますか。": "Could you confirm the new time again?",
   "水曜日11時です。": "Wednesday at 11 am.",
-  "ご対応ありがとうございます。": "Thank you for your help."
+  "ご対応ありがとうございます。": "Thank you for your help.",
+  "が使えます。子どもが自分で症状を説明できない場合も、いつからどのような様子かを分かる範囲で伝えます。 赤ちゃんは年齢を月だけでなく週でも伝えられます。例えば「Mein Kind ist [Zahl] Wochen alt. Es hat Fieber und trinkt schlecht.」（生後［数］週です。熱があり、飲みが悪いです。）と伝えます。医師に相談する際は測った体温、いつ測ったか、飲んだ量や普段との違いも伝えましょう。生後3か月未満の赤ちゃんの発熱や咳は通常の予約を待たず医療者に相談するべき症状です。反応がない、重い呼吸困難など生命に関わる場合は112へ。": ". If your child cannot describe their symptoms, say when they started and what you have noticed. You can state a young baby's age in weeks rather than only months. For example: “Mein Kind ist [Zahl] Wochen alt. Es hat Fieber und trinkt schlecht.” (My child is [number] weeks old. They have a fever and are not feeding well.) Tell the medical professional the measured temperature, when you measured it, feeding amounts and changes from usual. A baby younger than three months who has a fever or cough needs medical advice without waiting for a routine appointment. For a life-threatening emergency, such as unresponsiveness or serious breathing difficulty, call 112.",
+  "BIÖG：子どもの症状で受診を急ぐ目安（2026年12月29日確認）": "Federal Institute of Public Health: when a child requires prompt medical assessment (checked 29 December 2026)"
 }

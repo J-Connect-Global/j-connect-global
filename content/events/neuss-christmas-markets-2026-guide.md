@@ -8,7 +8,7 @@ city: "ノイス"
 location: "ミュンスター広場、アム・コンヴェント、フライトホーフ、ノイス北部、競馬場公園"
 event_date: "2026-11-14〜2027-01-06"
 published_at: "2026-11-23"
-updated_at: "2026-12-28"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 next_review: "2026-12-30"
 summary: "2026年12月更新。ノイスのクリスマスマーケット5会場を番号地図・写真とAIイラストで詳しく紹介。①②の中心街、終了済み③④、週末限定⑤の営業時間、料理、家族向け体験、モデルコース、写真撮影年を整理。"
@@ -36,7 +36,7 @@ official_sources:
     url: "https://www.neuss-marketing.de/veranstaltungskalender/"
   - title: "ライン・ノイス郡：郡内のクリスマスマーケット"
     url: "https://www.rhein-kreis-neuss.de/de/freizeit-kultur/weihnachten-im-rhein-kreis-neuss/"
-  - title: "RegioBahn：S28運行情報（12月9日確認）"
+  - title: "RegioBahn：S28運行情報（2026年12月29日確認）"
     url: "https://regio-bahn.de/aktuelles/"
   - title: "RegioBahn：S28の12月工事予定（12月9日確認）"
     url: "https://www.regio-bahn.de/data/pressetexte/regionbahn_baumassnahmen_01_12_2026_14_48.pdf"
@@ -234,6 +234,8 @@ Neuss Hbfを起点に①②の中心街へ移動し、④Neusser Weyheと⑤Am R
 
 12月19・20日のS28の代行バスと12月18〜20日のS8の迂回案内は、いずれも対象期間を過ぎています。今の経路は訪問日を指定して検索してください。
 
+2027年1月3日以降のS28について、RegioBahnは1月3日〜2月4日の日曜と月〜木曜の20:00〜翌4:00に、ヴッパータール中央駅〜デュッセルドルフ＝ゲレスハイム間で一部運休・代行バスを案内しています。②アム・コンヴェントの会期中では1月3〜6日が該当します。ノイス中央駅〜デュッセルドルフ中央駅間全体の運休を示す案内ではありません。東側から訪れて夜まで滞在する方は、帰りの便を出発前に確認してください（2026年12月29日、RegioBahn公式確認）。
+
 RegioBahnによると、デュッセルドルフ＝ゲレスハイム駅でのバスと列車の乗り換えはバリアフリーではありません。ベビーカーや車いすを利用する方は、往復とも段差のない代替経路を出発前に確認してください。
 
 ⑤の最終日（12月20日）には、主催者が午前から昼に子ども向けのキャンドル作り、15時から歌の催しを案内していました。
@@ -321,7 +323,7 @@ RegioBahnによると、デュッセルドルフ＝ゲレスハイム駅での�
 
 - [ノイス市：クィリヌス教会の歴史](https://www.neuss.de/erleben/geschichte/neuss-historisch/quirinus-muenster)
 
-- [RegioBahn：S28運行情報（12月9日確認）](https://regio-bahn.de/aktuelles/)
+- [RegioBahn：S28運行情報（2026年12月29日確認）](https://regio-bahn.de/aktuelles/)
 
 - [RegioBahn：S28の12月工事予定（12月9日確認）](https://www.regio-bahn.de/data/pressetexte/regionbahn_baumassnahmen_01_12_2026_14_48.pdf)
 

@@ -98,7 +98,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "クリスマスマーケット",
@@ -155,7 +155,7 @@
         "url": "https://deg-winterwelt.de/eislaufen"
       },
       {
-        "title": "Kö on Ice：2026/27年の営業時間と例外日（2026年12月6日確認）",
+        "title": "Kö on Ice：滑走欄と飲食・Almの祝日営業時間（2026年12月29日確認）",
         "url": "https://deg-winterwelt.de/oeffnungszeiten"
       },
       {
@@ -169,6 +169,10 @@
       {
         "title": "デュッセルドルフ市：12月の交通規制・公共交通・P+R（2026年12月6日確認）",
         "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2"
+      },
+      {
+        "title": "Rheinbahn：大晦日・元日のダイヤ（2026年12月29日確認）",
+        "url": "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
       }
     ],
     "disclaimer_type": "event",
@@ -8892,7 +8896,7 @@
       "2026年12月",
       "2027年1月"
     ],
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "christmas-markets-duesseldorf",
       "cologne-christmas-markets-2026-guide",
@@ -8948,7 +8952,7 @@
         "url": "https://deg-winterwelt.de/eislaufen"
       },
       {
-        "title": "deg-winterwelt.de｜ケー・オン・アイスの特別営業時間",
+        "title": "Kö on Ice：滑走欄と飲食・Almの祝日営業時間（2026年12月29日確認）",
         "url": "https://deg-winterwelt.de/oeffnungszeiten"
       },
       {

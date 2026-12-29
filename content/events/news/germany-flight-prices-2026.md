@@ -23,6 +23,7 @@ image_credit: "AI-generated editorial image / J-Connect"
 official_sources:
   - title: "ドイツ連邦統計局：2026年上半期の航空運賃"
     url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_N047_61.html?nn=2110"
+related_articles: ["japanese-passport-consulate-germany","germany-train-travel-guide","germany-souvenirs-for-japan","germany-inflation-july-2026"]
 ---
 
 # ドイツ発の航空運賃が2026年上半期8.5％上昇｜一時帰国と家族旅行の考え方

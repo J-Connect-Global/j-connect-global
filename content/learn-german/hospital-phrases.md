@@ -13,10 +13,10 @@ canonical_url: "/germany/ja/learn-german/hospital-phrases/"
 image_caption: "画像：J-Connect編集部。診察での会話を描いたAI生成の編集イメージ。実在の人物や医療施設を撮影したものではありません。"
 image_url: "/assets/img/learn-german/hospital-phrases-cover-v2.webp"
 image_alt: "明るい診察室で医師に症状を伝える日本人の患者（AI生成イメージ）"
-updated_at: "2026-12-02"
+updated_at: "2026-12-29"
 next_review: "2027-06-02"
 related_articles: ["appointment-phrase", "telephone-phrases", "health-insurance-phrases"]
-official_sources: [{"title":"116117：医師当番サービス（2026年12月2日確認）","url":"https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"},{"title":"116117：患者案内（2026年12月2日確認）","url":"https://www.116117.de/de/patienten-navi.php"}]
+official_sources: [{"title":"116117：医師当番サービス（2026年12月2日確認）","url":"https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"},{"title":"116117：患者案内（2026年12月2日確認）","url":"https://www.116117.de/de/patienten-navi.php"},{"title":"BIÖG：子どもの症状で受診を急ぐ目安（2026年12月29日確認）","url":"https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/"}]
 ---
 
 # 病院・小児科で使うドイツ語完全ガイド｜予約・症状説明・診察の実践会話
@@ -148,7 +148,7 @@ official_sources: [{"title":"116117：医師当番サービス（2026年12月2�
 | 受付 | Bitte bringen Sie ihre Gesundheitskarte mit. | 娘さんの保険証を持参してください。 |
 | 保護者 | Ja, mache ich. Wann sollen wir kommen? | はい。いつ伺えばよいですか。 |
 
-息子の場合は `mein Sohn`、子どもの性別に関わらず `mein Kind` が使えます。子どもが自分で症状を説明できない場合も、いつからどのような様子かを分かる範囲で伝えます。
+息子の場合は `mein Sohn`、子どもの性別に関わらず `mein Kind` が使えます。子どもが自分で症状を説明できない場合も、いつからどのような様子かを分かる範囲で伝えます。 赤ちゃんは年齢を月だけでなく週でも伝えられます。例えば「Mein Kind ist [Zahl] Wochen alt. Es hat Fieber und trinkt schlecht.」（生後［数］週です。熱があり、飲みが悪いです。）と伝えます。医師に相談する際は測った体温、いつ測ったか、飲んだ量や普段との違いも伝えましょう。生後3か月未満の赤ちゃんの発熱や咳は通常の予約を待たず医療者に相談するべき症状です。反応がない、重い呼吸困難など生命に関わる場合は112へ。
 
 ## 会話例3：来週まで空きがないと言われたとき
 
@@ -295,6 +295,7 @@ official_sources: [{"title":"116117：医師当番サービス（2026年12月2�
 
 - [116117の医師当番サービス](https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php)（2026年12月2日確認）
 - [116117の患者案内](https://www.116117.de/de/patienten-navi.php)（2026年12月2日確認）
+- [BIÖG：子どもの症状で受診を急ぐ目安（2026年12月29日確認）](https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/)
 - [予約の取り方、日時変更・キャンセルのドイツ語](/germany/ja/learn-german/appointment-phrase/)
 - [電話でよく使うドイツ語](/germany/ja/learn-german/telephone-phrases/)
 - [健康保険で使うドイツ語](/germany/ja/learn-german/health-insurance-phrases/)

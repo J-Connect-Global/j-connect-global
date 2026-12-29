@@ -34,7 +34,9 @@ official_sources:
     url: "https://atomium.be/atomium-tour_and_rules"
   - title: "Winter Wonders公式：会期・営業時間（2026年12月29日確認）"
     url: "https://www.winterwonders.be/en/practical-info"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+image: "/assets/images/living/brussels-royal-galleries-roof-2026-commons.webp"
+image_alt: "ブリュッセルの王室回廊を覆うアーチ型のガラス屋根と正面の時計"
+image_caption: "王室回廊のガラス屋根。雨天でも広場近くで見学できる建築です（2026年7月撮影）。"
 ---
 
 # ブリュッセル1泊2日｜広場、職人街、欧州都市の多層性を歩く
@@ -87,8 +89,6 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ![ブリュッセルのグランプラスの歴史的建物](/assets/images/living/brussels-grand-place-editorial-photo.webp "ブリュッセルの中央広場グランプラス（2025年撮影）（撮影：J-Connect編集部）")
 
 中央広場から少し歩くと、屋根付きの王室回廊があります。ガラス屋根、石の柱、店の窓が連なる通りは、雨の日にも建築を観察しやすい場所です。広場のギルド建築と、屋内化された商業空間を見比べてみましょう。
-
-![王室回廊のガラス屋根と時計のあるアーチ](/assets/images/living/brussels-royal-galleries-roof-2026-commons.webp "王室回廊の建築上部（2026年7月撮影、建築の見所に合わせて切り出し）。")
 
 市立博物館は改修準備のため2027年1月4日〜3月1日は全館休館、3月2日から地上階と一つ上の階の展示を再開予定です（2026年12月29日確認）。王室回廊や美術館への変更も検討してください。同館は入口と上階への移動に階段が必要で、エレベーターはありません。
 

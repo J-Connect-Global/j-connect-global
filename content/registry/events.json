@@ -3146,7 +3146,7 @@
         "url": "https://www.bahn.de/bahnbusiness/faq/pk/angebot/regionale-angebote/deutschland-ticket/vertragsaenderungen-dt"
       },
       {
-        "title": "Deutsche Bahn：Deutschlandticket全般・Deutschland-SemesterticketのFAQ",
+        "title": "Deutsche Bahn：Deutschlandticket全般のFAQ（契約番号・アプリ・重複請求）",
         "url": "https://www.bahn.de/faq/pk/angebot/regionale-angebote/deutschland-ticket"
       },
       {
@@ -3156,6 +3156,18 @@
       {
         "title": "Deutsche Bahn：Jobticketの契約変更FAQ（2027年価格・会社全額負担の例外）",
         "url": "https://www.bahn.de/faq/gk/angebot/zeitkarten/deutschland-ticket/kuendigung"
+      },
+      {
+        "title": "Deutsche Bahn：Aboverwaltungに定期券が表示されない場合の確認手順",
+        "url": "https://www.bahn.de/faq/deutschland-ticket-im-abo-portal-finden"
+      },
+      {
+        "title": "Deutsche Bahn：他の利用者の契約変更・再有効化を行う方法",
+        "url": "https://www.bahn.de/faq/vertragsaenderung-anderer-reisender"
+      },
+      {
+        "title": "Deutsche Bahn：Deutschland-Semesterticketの価格改定FAQ",
+        "url": "https://www.bahn.de/faq/deutschlandsemesterticket"
       }
     ],
     "related_articles": [
@@ -3181,8 +3193,8 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-19",
-    "updated_at": "2026-12-21",
-    "last_verified": "2026-12-21",
+    "updated_at": "2026-12-29",
+    "last_verified": "2026-12-29",
     "canonical_url": "/germany/ja/events/news/deutschlandticket-2027-price-consent/",
     "official_url": "https://www.bahn.de/faq/kuendigung",
     "url": "/germany/ja/events/news/deutschlandticket-2027-price-consent/",
@@ -3195,8 +3207,8 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect editorial (DB official FAQs checked 2026-12-21; seller-specific deadlines not generalized)",
-      "last_reviewed_at": "2026-12-21",
+      "reviewed_by": "J-Connect editorial (AI checked DB and federal official sources 2026-12-29; clarified account lookup and purchaser-only reactivation; semester FAQ verified)",
+      "last_reviewed_at": "2026-12-29",
       "next_review_due": "2027-01-02"
     },
     "image": "/assets/images/living/german-regional-train-editorial-v1.webp",

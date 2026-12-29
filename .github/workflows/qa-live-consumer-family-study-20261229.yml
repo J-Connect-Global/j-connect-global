@@ -57,8 +57,8 @@ jobs:
               page.on('request',req=>{const u=new URL(req.url());if(['maps.googleapis.com','maps.google.com'].includes(u.hostname)||u.hostname==='www.google.com'&&u.pathname.startsWith('/maps'))maps.push(u.href);});
               try{
                 const local=await readFile(path,'utf8');
-                const response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:45000});
-                assert.equal(response.status(),200);
+                let response;for(let attempt=0;attempt<4;attempt++){response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:45000});if(![429,502,503,504].includes(response.status()))break;console.log('TRANSIENT_HTTP',path,width,response.status(),attempt+1);await new Promise(r=>setTimeout(r,5000*(attempt+1)));}
+                assert.equal(response.status(),200,path+' '+width+' failed after transient retry');
                 const html=await response.text();
                 assert.equal(await page.locator('html').getAttribute('lang'),lang);
                 const content=await page.evaluate(({local,html})=>{

@@ -159,7 +159,7 @@
   "植物園の開園日（2026-12-26確認）": "Botanical garden hours (checked 26 December 2026)",
   "1日€15〜35。会院無料、大学の週末ガイド€15（要予約）。": "Allow €15–35 a day. The beguinage is free. The university’s weekend guided tour costs €15 and requires booking.",
   "大ベギン会院、Groot Begijnhof, 3000 Leuven。": "Great Beguinage, Groot Begijnhof, 3000 Leuven.",
-  "城や国立公園は、町の駅から入口まで時間がかかります。初日に移動と町歩き、翌朝に予約が必要な見学を置くと、乗り遅れと入場時刻が重なるのを避けられます。": "Castles and national parks require considerable travel time from the town station to the entrance. It is advisable to spend the first day on travel and city walking, and to schedule visits requiring advance booking for the next morning, to avoid missing entry times or arriving late.",
+  "城や国立公園は駅から入口が遠いことも。初日は移動と町歩き、予約見学は翌朝にすると入場時刻に遅れにくいです。": "Castles and national parks can be far from the station. Travel and explore the town on day one; book time-slot visits for the next morning so delays are less likely to affect admission.",
   "ヴィアシェム": "Wierschem",
   "コッヘム": "Cochem",
   "デ・ホーヘ・フェルウェ国立公園": "De Hoge Veluwe National Park",
@@ -280,7 +280,7 @@
   "車 3〜4時間。鉄道・バス 5時間45分〜7時間（ストラスブール経由などでMetz Villeへ）。": "By car: 3 to 4 hours. By train and bus: 5 hours 45 minutes to 7 hours (via Strasbourg, to Metz Ville).",
   "通年。美術館は駅から徒歩約5分。乳幼児のおむつ交換台はフォーラムのトイレにあります。": "Year-round. The museum is about five minutes from the station on foot. The Forum toilets have a baby-changing table.",
   "1日€25〜50。冬は10〜18時、最終17:30、火曜休館。元日も予約可。入館€7・10・14、26歳未満は証明書提示で無料。坂茂展は2027年8月30日まで。": "Allow €25–50 a day. Winter hours are 10:00–18:00 with last entry at 17:30. Closed Tuesdays. New Year’s Day is bookable. Admission is €7, €10 or €14. Under-26s enter free with proof of age. The Shigeru Ban exhibition runs through 30 August 2027.",
-  "遠方でも同じ町に2泊すれば、丸一日を移動なしで使えます。真ん中の日に美術館や運河を組み、最終日は駅へ戻りやすい範囲に絞ります。": "Even if you're coming from a distant location, staying in the same town for two nights allows you to use one full day without travel. Plan the middle day around the art museum or the canal, and limit the final day to a return journey to the station.",
+  "遠方も同じ町に2泊すれば中日は移動なし。美術館や運河を中日に、最終日は駅に戻りやすい範囲に絞ります。": "Stay two nights in one town to spend a full day without transfers. Visit museums or canals on the middle day; stay within easy reach of the station on the last.",
   "ハールレム": "Haarlem",
   "ブルージュ": "Bruges",
   "ナンシー": "Nancy",
@@ -879,5 +879,5 @@
   "デルフトは陶器、メッスはポンピドゥー・センターへ。ストラスブールの遊覧船は券記載の桟橋へ。駅と観光地の位置は": "Visit Royal Delft or Centre Pompidou-Metz. In Strasbourg use the landing stage on your boat ticket. To locate the station and sights, see ",
   "冬は日付で選びます。12月の屋台は": "Choose winter trips by date. For December stalls, see ",
   "€20〜40/人。4月1日〜11月30日、火〜日10〜13時・14〜17時（2026年12月29日確認）。大人€5、18歳未満は証明書で無料。同時40人まで、10人以上は事前登録。祝日は公式案内を確認。": "€20–40 per adult per day. Museum: 1 April–30 November, Tue–Sun 10:00–13:00 and 14:00–17:00 (checked 29 December 2026). Adults €5, under-18s free with proof of age. Capacity 40; groups of ten or more register in advance. Check official holiday hours.",
-  "夕食までに帰るなら駅前に博物館があるフェンローへ。エルツ城は駐車場から森を歩くため1泊が安心。家族・夫婦向けに日数・交通・予算で比較します。": "For a trip home by dinner, choose Venlo’s museum opposite the station. Allow an overnight stay for the woodland walk from Eltz Castle’s car park. Families and couples can compare trips by duration, transport and budget."
+  "夕食までに帰るなら駅前博物館のあるフェンローへ。エルツ城は駐車場から森を歩くため1泊が安心です。デュッセルドルフの家族・夫婦向けに5か国33か所を日数・交通・現地予算で比較します。": "For a trip home by dinner, choose Venlo’s museum opposite the station. Allow an overnight stay for the woodland walk from Eltz Castle’s car park. Families and couples in Düsseldorf can compare 33 destinations in five countries by duration, transport and local budget."
 }

@@ -34,14 +34,14 @@ related_articles: ["christmas-market-phrases", "gluehwein-christmas-market-guide
 city: "フランクフルト"
 location: "レーマーベルク広場、パウルス広場、ハウプトヴァッヘ、ロスマルクト広場、シュトルツェ広場、マイン川沿い"
 event_date: "2026-11-23〜2026-12-22"
-next_review: "2026-12-23"
+next_review: "2027-09-01"
 tags: ["クリスマスマーケット", "フランクフルト", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
 updated_at: "2026-12-06"
-last_verified: "2026-12-06"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/frankfurt-christmas-market-2026-guide/"
 official_url: "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
 image: "/assets/images/events/frankfurt-christmas-hero-20261206.webp"
@@ -52,18 +52,31 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 
 # フランクフルトのクリスマスマーケット完全ガイド
 
+フランクフルトの市は12月22日に終了し、レーマーのホールとパウロ教会の屋内展示も21日に終了しました。年末の旧市街散策では、広場からマイン川へ下る区間を歩き、写真にある季節の屋台や展示は次回の候補としてご覧ください。
+
 フランクフルトの冬の楽しみは、高層ビルのある繁華街から木組みの旧市街、マイン川へと続くクリスマスマーケットです。初めてならレーマーベルク広場のツリー、名物ベートマンヒェン、塔から響く金管演奏を軸に、ピンクの灯りのRosa Weihnachtや川沿いの子ども向け企画を組み合わせてみましょう。6エリアの写真と地図から、短い立ち寄りにも半日の散策にも合う訪ね方を選べます。
 
 **2026年12月6日、観光局・主催者・交通機関の公式案内を確認。** 会場の散策、時間指定のプログラム、屋内展覧会は営業時間が異なります。
 
 ## 2026年の開催日程・営業時間早見表
 
+:::market-schedule
+| 番号 | 通常営業時間 | 入場・料金 |
+| --- | --- | --- |
+| 1 | 月〜土10:00–21:00、日11:00–21:00 | 無料 |
+| 2 | 月〜土10:00–21:00、日11:00–21:00 | 無料 |
+| 3 | 月〜土10:00–21:00、日11:00–21:00 | 無料 |
+| 4 | 月〜土10:00–21:00、日11:00–21:00 | 無料 |
+| 5 | 月〜土10:00–21:00、日11:00–21:00 | 無料 |
+| 6 | 月〜土10:00–21:00、日11:00–21:00 | 無料 |
+:::
+
+:::article-info
 | 対象 | 2026年の会期 | 通常営業時間 | 入場・注意点 |
 | --- | --- | --- | --- |
-| ①〜④・⑥の屋台エリア | 11月23日（月）〜12月22日（火） | 月〜土10:00〜21:00、日11:00〜21:00 | 散策無料。飲食・買い物・乗り物は別料金 |
-| ⑤ シュトルツェ広場のRosa Weihnacht | 11月23日（月）〜12月22日（火） | 月〜土10:00〜21:00、日11:00〜21:00 | 主催者側でも同じ時間を確認。グループ座席は別途予約可能 |
 | ⑥ 子どもの工作・船上プログラム | 市場会期中 | 午後の指定時間。下の体験表を参照 | 無料の催しと有料の工作を区別 |
 | ①・②の屋内アート展 | Römerhallen：12月4〜21日／Paulskirche：11月24日〜12月21日 | 12:00〜20:00、12月21日は18:00まで | 入場無料。屋台とは別の開催条件 |
+:::
 
 [観光局の2026年開催案内](https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt) ／ [Rosa Weihnacht主催者](https://www.regenbogenevents.de/rosa-weihnacht) ／ [アート展主催者BBK](https://bbk-frankfurt.de/index.php/home)
 
@@ -81,24 +94,41 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 
 ①〜⑥は、中心市街地に広がるフランクフルト・クリスマスマーケットの会場エリアです。六つすべてが別主催の独立イベントではありません。すべてマイン川の北側にあり、③・④の繁華街から⑤を通り、②・①の旧市街、⑥の川辺へ歩けます。
 
-![雪景色のフランクフルトを描いた立体イラストマップ。①〜⑥のクリスマスマーケット6エリア](/assets/images/events/frankfurt-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は下表の地図リンクをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
+:::market-map
+![雪景色のフランクフルトを描いた立体イラストマップ。①〜⑥のクリスマスマーケット6エリア](/assets/images/events/frankfurt-christmas-market-3d-winter-ja-20261206.webp "AI生成の鳥瞰イラストマップ。会場の位置は概略で、縮尺・道路・建物は実際と異なります。雪や装飾はイメージです。正確な経路は各会場の見出しの地図アイコンをご利用ください。地理照合：© OpenStreetMap contributors（ODbL）。")
+:::
 
-| 番号・主名称 | 現地名 | 最寄り駅の候補 | 地図 |
-| --- | --- | --- | --- |
-| ① レーマーベルク広場 | Römerberg | Dom/Römer | [レーマーベルク広場の地図](https://www.google.com/maps/search/?api=1&query=50.11028,8.6822) |
-| ② パウルス広場 | Paulsplatz | Römer/Paulskirche・Dom/Römer | [パウルス広場の地図](https://www.google.com/maps/search/?api=1&query=50.111111,8.681389) |
-| ③ ハウプトヴァッヘ | Hauptwache | Hauptwache | [ハウプトヴァッヘの地図](https://www.google.com/maps/search/?api=1&query=50.11349,8.67873) |
-| ④ ロスマルクト広場 | Roßmarkt | Hauptwache | [ロスマルクト広場の地図](https://www.google.com/maps/search/?api=1&query=50.11228,8.67669) |
-| ⑤ シュトルツェ広場 | Rosa Weihnacht · Friedrich-Stoltze-Platz | Hauptwache | [シュトルツェ広場の地図](https://www.google.com/maps/search/?api=1&query=50.11274,8.67975) |
-| ⑥ マイン川沿い | Mainkai / Fahrtor | Dom/Römer | [マイン川沿いの地図](https://www.google.com/maps/search/?api=1&query=50.10934,8.68191) |
 
-ピンは代表地点です。⑥はFahrtor側から川辺に続くエリアを一つの番号で示しており、子ども向け会場と船は**アイゼルナー・シュテーク（Eiserner Steg）の東側の北岸**へ進みます。橋を渡る必要はありません。屋台・トイレの位置は[2026年の公式会場図](https://www.visitfrankfurt.travel/fileadmin/Mediendatenbank/Feste/Weihnachtsmarkt/Frankfurter_Weihnachtsmarkt_2026_Orientierungsplan.jpg)、正確な経路は上表の地図を利用してください。[地理データの利用条件](https://www.openstreetmap.org/copyright)
+ピンは代表地点です。⑥はFahrtor側から川辺に続くエリアを一つの番号で示しており、子ども向け会場と船は**アイゼルナー・シュテーク（Eiserner Steg）の東側の北岸**へ進みます。橋を渡る必要はありません。屋台・トイレの位置は[2026年の公式会場図](https://www.visitfrankfurt.travel/fileadmin/Mediendatenbank/Feste/Weihnachtsmarkt/Frankfurter_Weihnachtsmarkt_2026_Orientierungsplan.jpg)、正確な経路は各会場の見出しの地図アイコンをご利用ください。[地理データの利用条件](https://www.openstreetmap.org/copyright)
 
 各会場の滞在時間と徒歩時間は、混雑や買い物で変わる編集部の計画目安です。
 
+### 会場の比較
+
+| 会場 | 見どころ | 写真 | 子連れ | 食・土産 | 地図 |
+| --- | --- | --- | --- | --- | --- |
+| ① レーマーベルク広場 | 木組みの建物と大きなツリーが並ぶ旧市街 | 3/3 | 3/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=50.11028,8.6822) |
+| ② パウルス広場 | 教会脇で屋台とアート展を組み合わせる | 3/3 | 2/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=50.111111,8.681389) |
+| ③ ハウプトヴァッヘ | 駅と買い物街からすぐ。短い立ち寄り向き | 2/3 | 2/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=50.11349,8.67873) |
+| ④ ロスマルクト広場 | クリスマスピラミッド越しに高層ビルを眺める | 3/3 | 2/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=50.11228,8.67669) |
+| ⑤ シュトルツェ広場 | ピンクの灯りに囲まれて飲食を楽しむ広場 | 3/3 | 1/3 | 3/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=50.11274,8.67975) |
+| ⑥ マイン川沿い | マイン川沿いの屋台と予約制の船上企画 | 3/3 | 3/3 | 2/3 | [Google マップ](https://www.google.com/maps/search/?api=1&query=50.10934,8.68191) |
+
+:::market-video
+
 ### ① レーマーベルク広場（Römerberg）：ツリーと木組みの旧市街 [Google マップ](https://www.google.com/maps/search/?api=1&query=50.11028,8.6822)
 
+:::market-venue-gallery
 ![レーマーベルク広場の旧市庁舎、ツリーとクリスマスマーケットの屋台](/assets/img/events/frankfurt-christmas-market-2026-guide.webp "① レーマーベルク広場。歴史ある建物の前に屋台と灯りが重なる、市場の中心風景です（2024年撮影）。")
+![レーマーベルクの木組みの建物とツリーの下に並ぶ屋台（2026年撮影）](/assets/images/events/frankfurt-market-gallery-05.webp "レーマーベルクの木組みの建物とツリーの下に並ぶ屋台（2026年撮影）")
+![レーマーベルクの電飾に彩られた回転木馬と来場者（2026年撮影）](/assets/images/events/frankfurt-market-gallery-06.webp "レーマーベルクの電飾に彩られた回転木馬と来場者（2026年撮影）")
+![夕暮れのレーマーベルク広場。赤い照明の屋台とツリー、木組みの建物（2026年撮影）](/assets/images/events/frankfurt-venue-1-roemerberg-tree-and-stalls-20261223.webp "夕暮れのレーマーベルク広場。赤い照明の屋台とツリー、木組みの建物（2026年撮影）")
+![レーマーベルク広場の回転木馬と、屋台の屋根に立つ雪だるまの飾り（2025年撮影）](/assets/images/events/frankfurt-venue-1-roemerberg-carousel-and-snowman-20261223.webp "レーマーベルク広場の回転木馬と、屋台の屋根に立つ雪だるまの飾り（2025年撮影）")
+![レーマーベルク広場に連なる屋台と旧ニコライ教会の赤く照らされた塔（2025年撮影）](/assets/images/events/frankfurt-venue-1-roemerberg-nikolai-church-20261223.webp "レーマーベルク広場に連なる屋台と旧ニコライ教会の赤く照らされた塔（2025年撮影）")
+![レーマーベルク広場の旧市庁舎前で屋台を見て回る来場者（2025年撮影）](/assets/images/events/frankfurt-venue-1-roemerberg-market-crowd-20261223.webp "レーマーベルク広場の旧市庁舎前で屋台を見て回る来場者（2025年撮影）")
+![レーマーベルク広場の南側。屋台の飾りと、奥に見える旧ニコライ教会（2025年撮影）](/assets/images/events/frankfurt-venue-1-roemerberg-stall-decorations-20261223.webp "レーマーベルク広場の南側。屋台の飾りと、奥に見える旧ニコライ教会（2025年撮影）")
+![昼のレーマーベルク広場。旧市庁舎前に立つクリスマスツリーと屋台の屋根（2021年撮影）](/assets/images/events/frankfurt-venue-1-roemerberg-daytime-tree-20261223.webp "昼のレーマーベルク広場。旧市庁舎前に立つクリスマスツリーと屋台の屋根（2021年撮影）")
+:::
 
 **初めて・夜景・名物｜滞在目安：40〜60分**
 
@@ -108,7 +138,10 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 
 ### ② パウルス広場（Paulsplatz）：教会を囲む屋台とアート [Google マップ](https://www.google.com/maps/search/?api=1&query=50.111111,8.681389)
 
+:::market-venue-gallery
 ![パウルス教会を背景に夕暮れのパウルス広場で光る屋台](/assets/images/events/frankfurt-paulsplatz-20261206.webp "② パウルス広場。教会の輪郭と屋台の灯りを一緒に眺められる広場です（2025年撮影）。")
+![パウルス教会の赤い塔と、日中にパウルス広場を歩く来場者（2023年撮影）](/assets/images/events/frankfurt-venue-2-paulsplatz-daytime-20261223.webp "パウルス教会の赤い塔と、日中にパウルス広場を歩く来場者（2023年撮影）")
+:::
 
 **街歩き・工芸品・屋内展示｜滞在目安：20〜35分、展示は別途**
 
@@ -118,7 +151,13 @@ image_credit: "#visitfrankfurt, Holger Ullmann"
 
 ### ③ ハウプトヴァッヘ（Hauptwache）：駅と買い物街から始める冬散歩 [Google マップ](https://www.google.com/maps/search/?api=1&query=50.11349,8.67873)
 
+:::market-venue-gallery
 ![ハウプトヴァッヘのクリスマスマーケットと背後に立つ高層ビルの夜景](/assets/images/events/frankfurt-hauptwache-20261206.webp "③ ハウプトヴァッヘ。繁華街の高層ビルと屋台が同じ景色に収まります（2025年撮影）。")
+![ハウプトヴァッヘの屋根飾りが並ぶ屋台と高層ビル（2019年撮影）](/assets/images/events/frankfurt-venue-3-hauptwache-stalls-and-skyline-20261223.webp "ハウプトヴァッヘの屋根飾りが並ぶ屋台と高層ビル（2019年撮影）")
+![ハウプトヴァッヘの市場に出た子ども用の回転遊具（2025年撮影）](/assets/images/events/frankfurt-venue-3-hauptwache-childrens-ride-20261223.webp "ハウプトヴァッヘの市場に出た子ども用の回転遊具（2025年撮影）")
+![ハウプトヴァッヘに並ぶ木造屋台と屋根のサンタ飾り（2025年撮影）](/assets/images/events/frankfurt-venue-3-hauptwache-rooftop-santa-20261223.webp "ハウプトヴァッヘに並ぶ木造屋台と屋根のサンタ飾り（2025年撮影）")
+![夜のハウプトヴァッヘ。木の屋台に灯るランプと冬の飾り（2025年撮影）](/assets/images/events/frankfurt-venue-3-hauptwache-lit-stalls-20261223.webp "夜のハウプトヴァッヘ。木の屋台に灯るランプと冬の飾り（2025年撮影）")
+:::
 
 **中央駅・空港からの入口・買い物｜滞在目安：15〜30分**
 
@@ -128,7 +167,10 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 
 ### ④ ロスマルクト広場（Roßmarkt）：高層ビルとクリスマスピラミッド [Google マップ](https://www.google.com/maps/search/?api=1&query=50.11228,8.67669)
 
+:::market-venue-gallery
 ![ロスマルクト広場の大きなクリスマスピラミッドと高層ビル](/assets/images/events/frankfurt-rossmarkt-20261206.webp "④ ロスマルクト広場。クリスマスピラミッドと高層ビルの組み合わせが、フランクフルトらしい景色をつくります（2026年撮影）。")
+![ロスマルクトのクリスマスピラミッドを足元から見上げた景色（2026年撮影）](/assets/images/events/frankfurt-market-gallery-08.webp "ロスマルクトのクリスマスピラミッドを足元から見上げた景色（2026年撮影）")
+:::
 
 **都会の夜景・飲み物・短時間｜滞在目安：20〜35分**
 
@@ -148,7 +190,10 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 
 ### ⑥ マイン川沿い（Mainkai / Fahrtor）：川風と家族の体験を楽しむ [Google マップ](https://www.google.com/maps/search/?api=1&query=50.10934,8.68191)
 
-![マイン川の対岸から見たMainkaiの船着場と、右側に延びるアイゼルナー・シュテークの夕景](/assets/images/events/frankfurt-mainkai-20261206.webp "⑥ 対岸から見るマインカイとアイゼルナー・シュテーク（2020年2月、マーケット会期外）。")
+:::market-venue-gallery
+![マイン川沿いの子どもクリスマスマーケットで紫色に光るミニ観覧車（2026年撮影）](/assets/images/events/frankfurt-venue-6-mainkai-mini-ferris-wheel-20261223.webp "⑥ マイン川沿い。子どもクリスマスマーケットの小さな観覧車（2026年撮影）。")
+![マイン川の対岸から望む子どもクリスマスマーケットの観覧車とフランクフルトの街並み（2026年撮影）](/assets/images/events/frankfurt-venue-6-mainkai-across-the-river-20261223.webp "マイン川の対岸から望む子どもクリスマスマーケットの観覧車とフランクフルトの街並み（2026年撮影）")
+:::
 
 **子ども連れ・川辺の景色｜滞在目安：30〜60分、船の催しは別途約1時間**
 
@@ -167,10 +212,23 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 | 2〜3時間・夜景と金管演奏 | ⑤の灯り → ② → ①で水・土18時の演奏 → ⑥の川辺。投影を見るなら毎時05分に合わせる |
 | 2〜3時間・子ども連れ | ⑥の工作か船の催しを一つ選ぶ → ①のツリー。土日は早い船上回を選ぶと、終了後の散策に余裕を取りやすい |
 | 半日・文化と買い物 | ②のPaulskircheアート展 → ①のRömerhallenと屋台 → ⑤ → ③。展示終了時刻を先に確認 |
+| 12月23日以降 | 市場は終了済み。Dom/Römer駅 → ①の広場・木組みの建物 → ⑥の川辺。屋台を目当てにする場合は別催しを確認。 |
 
 **徒歩だけの目安**は、④→③が3〜5分、③→⑤が3〜5分、⑤→②が7〜10分、②→①が3〜5分、①→⑥の子ども向けエリアが5〜10分。全体でおよそ25〜40分を見込み、そこへ会場での滞在・信号待ち・混雑を加えます。上表の所要時間は列車や飛行機との乗り継ぎを保証するものではありません。
 
 ## 食べ物・飲み物・お土産と予算
+
+### 地元で楽しむ食べ物とお土産
+
+フランクフルトの名物はベートマンヒェンと温かいリンゴ酒。マジパン菓子は半割りアーモンドが三つ付く形が目印です。
+
+**お土産のプラム人形は、飾って楽しむもの。** 干しプラムの胴体とクルミの頭を持つ「クヴェッチェメンヒェン（Quetschemännchen）」は、19世紀には求愛の贈り物にも使われたそうです。食事の一品として選ぶのではなく、小さな工芸品として見比べてみましょう。[市の文化資料](https://statistikportal.frankfurt.de/statistik_aktuell/2025/FSA_2025_17.html) ／ [関連記事：クリスマスツリーの由来](/germany/ja/events/columns/christmas-tree-origin-germany/)
+
+| イメージ | 品名 | 紹介 | 公式案内 |
+| --- | --- | --- | --- |
+| ![ベートマンヒェン](/assets/images/events/christmas-food/marzipan.webp) | ベートマンヒェン | 半割りアーモンドが三つ付く、フランクフルトのマジパン菓子。写真は一般的なマジパンのイメージ。 | [フランクフルト観光局の案内](https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt) |
+
+### クリスマスマーケットの定番
 
 一つ選ぶなら、フランクフルト名物の**ベートマンヒェン（Bethmännchen）**。少し尖った丸いマジパン菓子に、縦半分に切ったアーモンドが三つ付く形が目印です。温かいリンゴ酒もこの街らしい一杯。ソーセージやじゃがいもの揚げ焼きは、各地の市場でも親しまれる定番料理です。
 
@@ -187,19 +245,29 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 
 **名物の背景を知るなら：** ベートマンヒェンは銀行家ベートマン家に由来する名前。1838年頃に生まれ、家族の息子を表すアーモンドが四片から三片になったという伝承が紹介されています。[ヘッセン州観光局の菓子の解説](https://www.hessen-tourismus.de/essen-trinken/hessische-spezialitaeten/frankfurter-bethmaennchen)
 
-**お土産のプラム人形は、飾って楽しむもの。** 干しプラムの胴体とクルミの頭を持つ「クヴェッチェメンヒェン（Quetschemännchen）」は、19世紀には求愛の贈り物にも使われたそうです。食事の一品として選ぶのではなく、小さな工芸品として見比べてみましょう。[市の文化資料](https://statistikportal.frankfurt.de/statistik_aktuell/2025/FSA_2025_17.html) ／ [関連記事：クリスマスツリーの由来](/germany/ja/events/columns/christmas-tree-origin-germany/)
+予算は計画用の編集部目安で、確認済みの屋台価格表ではありません。返却するカップの保証金も、一時的に支払える現金を別に用意すると安心です。
+
+[屋台の料理・菓子・温かい飲み物の選び方](/germany/ja/events/columns/christmas-market-food-guide/)
+
+### 屋台での注文・支払い
 
 **Pfand（プファント）はカップの保証金。** 飲み物の代金とは別に預け、指定の返却先へカップを戻すと返金されます。持ち帰るときは返金されません。金額と返却できる屋台は注文時に確認してください。
+
+屋台では **「Eine Tüte Bethmännchen, bitte.（ベートマンヒェンを1袋ください）」**、カップを返すときは **「Wo kann ich die Tasse zurückgeben?（カップはどこで返せますか）」** が便利です。注文、ノンアルコールの確認、保証金、支払いの会話は、[関連記事：クリスマスマーケットで使うドイツ語](/germany/ja/learn-german/christmas-market-phrases/)で練習できます。[関連記事：グリューワインの楽しみ方](/germany/ja/events/columns/gluehwein-christmas-market-guide/)
+
+| 屋台で使うドイツ語 | 日本語 |
+| --- | --- |
+| Einen Kinderpunsch, bitte. | キンダープンシュを1杯ください。 |
+| Kann ich mit Karte zahlen? | カードで払えますか？ |
+| Wo kann ich die Tasse zurückgeben? | カップはどこで返せますか？ |
+
+### 1人分の予算
 
 | 過ごし方 | 1人分の予算目安・交通費別 |
 | --- | --- |
 | 軽食と温かい飲み物 | 15〜25 €程度 |
 | 半日の食事・飲み物・甘いもの | 25〜45 €程度 |
 | 工芸品・乗り物も楽しむ | 上記に買う品や利用する体験の代金を追加 |
-
-予算は計画用の編集部目安で、確認済みの屋台価格表ではありません。返却するカップの保証金も、一時的に支払える現金を別に用意すると安心です。
-
-屋台では **「Eine Tüte Bethmännchen, bitte.（ベートマンヒェンを1袋ください）」**、カップを返すときは **「Wo kann ich die Tasse zurückgeben?（カップはどこで返せますか）」** が便利です。注文、ノンアルコールの確認、保証金、支払いの会話は、[関連記事：クリスマスマーケットで使うドイツ語](/germany/ja/learn-german/christmas-market-phrases/)で練習できます。[関連記事：グリューワインの楽しみ方](/germany/ja/events/columns/gluehwein-christmas-market-guide/)
 
 ## 金管演奏・子どもの工作・船上プログラム
 
@@ -280,6 +348,7 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 
 ## よくある質問（FAQ）
 
+:::market-faq
 ### フランクフルトの市場は一つですか、六つですか？
 
 このガイドでは中心市街地のフランクフルト・クリスマスマーケットを六つのエリアで紹介しています。Rosa Weihnachtには独自の運営案内がありますが、六つすべてを別の独立イベントとして数えるものではありません。市内の別地区の市場まで含めた数ではありません。
@@ -304,8 +373,32 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 
 このガイドの屋台市場は12月22日で終了します。12月24日の投影や教会の鐘は別の催しです。
 
-## 次に行きたい街・関連記事
+### どの時間帯に行けばよい？
 
+中心部の6会場は月〜土10:00〜21:00、日曜11:00〜21:00。作品展や船上企画には別の時間があります。
+
+### 12月24日以降も市場は開いている？
+
+中心街の6会場は12月22日で終了します。翌日以降は別の催しを探し、営業日を主催者の案内で確認してください。
+
+### 入場料はかかる？
+
+市場の散策は無料。乗り物、飲食、工作などは個別の条件があります。
+
+### 子ども連れなら、どの会場がよい？
+
+①のツリーと⑥の工作・船上企画を、空きと実施時刻に合わせて組み合わせられます。
+
+### カードだけで回れますか？
+
+カードの可否は屋台ごとに異なります。少額の現金とカードを用意し、会計前に確認すると安心です。
+:::
+
+:::market-appendix
+
+:::market-related
+
+### 次に行きたい街・関連記事
 - [関連記事：シュトゥットガルトのクリスマスマーケット](/germany/ja/events/stuttgart-christmas-market-2026-guide/)
 - [関連記事：ドレスデンのシュトリーツェルマルクト](/germany/ja/events/dresden-striezelmarkt-2026-guide/)
 - [関連記事：ニュルンベルクのクリスマスマーケット](/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/)

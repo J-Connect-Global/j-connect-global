@@ -10,7 +10,6 @@
   "ドイツの2025年共益費精算｜2026年末の期限・追加請求・異議申立て": "Germany’s 2025 service charge statement: the deadline, extra charges and objections",
   "住まい": "Housing",
   "公開: 2026-10-20": "Published: 2026-10-20",
-  "最終更新: 2026-12-02": "Last Updated: 2026-12-02",
   "AI生成の編集イメージ。実在の人物・書類・場所を記録したものではありません。 / Credit: AI-generated editorial image / J-Connect": "AI-generated editorial illustration. No actual person, document or property is shown. Credit: J-Connect",
   "目次（9項目）": "Table of contents (9 items)",
   "最初に確認：毎月払う金額は「定額」か「前払い」か": "Is your monthly charge a flat rate or an advance?",
@@ -148,5 +147,16 @@
   "関連記事": "Related guides",
   "ドイツの賃貸・家探し｜必要書類・内見・契約・敷金": "Rental Housing and Home Search in Germany | Required documents, viewings, contract, and deposit",
   "ドイツで電気・インターネットを契約する方法｜入居から解約まで": "How to Sign Up for Electricity and Internet in Germany | From moving in to cancellation",
-  "ドイツの引っ越しチェックリスト｜退去・入居・住所変更の順番": "Moving within Germany: a checklist for tenants"
+  "ドイツの引っ越しチェックリスト｜退去・入居・住所変更の順番": "Moving within Germany: a checklist for tenants",
+  "具体的には、共用部の清掃などの継続的な運営費と、故障した設備を直す費用とを区別します。共益費令（BetrKV）第1条2項は、建物の管理費と維持修繕費を共益費の範囲から除外しています。Hausmeister（建物管理人）の費用に両方の仕事が混在している場合は、どの作業に対する費用かを確認してください。": "Distinguish recurring operating costs, such as cleaning shared areas, from the cost of repairing broken equipment. Section 1(2) of the Operating Costs Ordinance (BetrKV) excludes building administration and maintenance or repair costs from operating costs. If a caretaker’s (Hausmeister) charges cover both types of work, ask which tasks the charges relate to.",
+  "CO2費用分担法（CO2KostAufG）第7条3項の適用対象では、暖房費精算書に借主負担のCO2費用、建物等の区分、計算根拠が示されます。該当する情報が見当たらない場合は、精算対象期間に適用される規定と例外を確認し、内訳を求めましょう。": "Where section 7(3) of the Carbon Dioxide Cost Allocation Act (CO2KostAufG) applies, the heating statement must identify the tenant’s carbon cost share, the building or dwelling classification and the basis of the calculation. If that information is missing, check the provisions and exceptions applicable to the billing period and request the breakdown.",
+  "ドイツ共益費令第1条：管理費・維持修繕費の除外": "German Operating Costs Ordinance, section 1: management and repair costs excluded",
+  "CO2費用分担法第7条：暖房費精算書の記載事項": "Carbon Dioxide Cost Allocation Act, section 7: heating statement disclosures",
+  "ベルリン借家人協会：連邦通常裁判所判決 VIII ZR 107/08（通知期限）": "Berlin Tenants’ Association: Federal Court of Justice ruling VIII ZR 107/08 (receipt deadline)",
+  "通知の到達、共益費令第1条2項、CO2費用分担法第7条3項は2026年12月27日に追加確認しました。": "The receipt deadline, section 1(2) of the Operating Costs Ordinance and section 7(3) of the Carbon Dioxide Cost Allocation Act were additionally checked on 27 December 2026.",
+  "最終更新: 2026-12-27": "Last Updated: 2026-12-27",
+  "例えば、精算書の日付が2026年12月31日でも、実際に通知が期限内に届いたとは限りません。連邦通常裁判所の判決（VIII ZR 107/08）も、期限内の発送だけでは足りないとしています。逆に、年末に不在で1月に開封したというだけでは、法的な到達日が1月になるとは限りません。封筒や消印、メールの受信記録、いつ郵便受けを確認したかのメモを保存し、争いがあれば大家に到達の根拠を尋ねましょう。共益費精算の争いを理由に、通常の家賃や前払い金まで自己判断で止めないでください。": "For example, a statement dated 31 December 2026 does not by itself establish that it was received in time. The Federal Court of Justice (VIII ZR 107/08) also held that sending the statement before the deadline is not sufficient. Conversely, opening it in January after being away over the holidays does not necessarily mean that legal receipt took place in January. Keep the envelope, postmark, email receipt records and a note of when you checked the letterbox. If receipt is disputed, ask the landlord for evidence. Do not independently stop paying regular rent or advance charges because of a disputed statement.",
+  "民法第556条第3項には、借主に責任がない理由で異議の通知が遅れた場合の例外もあります。期限を過ぎたことだけで一律に異議の余地がないとは判断せず、遅れの理由と証拠を整理して早めに専門窓口へ相談します。異議は「高すぎる」だけでなく、対象年度、疑問のある費用項目と金額、求める証憑を特定して伝えると確認しやすくなります。": "Section 556(3) BGB also provides an exception where the tenant was not responsible for the late notification of an objection. Do not assume that every objection made after the deadline is automatically excluded: document the reasons and evidence for the delay and seek specialist advice promptly. Instead of simply saying the bill is too high, identify the accounting year, the cost item and amount you question, and the supporting documents you want to inspect.",
+  "最終更新: 2026-12-29": "Last updated: 2026-12-29",
+  "更新: 2026-12-29": "Last updated: 2026-12-29"
 }

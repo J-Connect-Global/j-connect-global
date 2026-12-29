@@ -18,6 +18,12 @@ official_sources:
     url: "https://www.duesseldorf.de/stadtgruen/freizeit/kleingaerten"
   - title: "ケルン市：市民農園のデータ"
     url: "https://www.stadt-koeln.de/artikel/67103/index.html"
+  - title: "連邦市民農園法：第3条（区画と小屋）"
+    url: "https://www.gesetze-im-internet.de/bkleingg/__3.html"
+  - title: "連邦市民農園法：第5条（賃料）"
+    url: "https://www.gesetze-im-internet.de/bkleingg/__5.html"
+  - title: "デュッセルドルフ市：市民農園の借り方（2026年12月15日確認）"
+    url: "https://www.duesseldorf.de/stadtgruen/freizeit/kleingaerten/pachten/"
 related_articles: ["germany-autumn-forest-walk", "germany-sunday-rest-shops-closed", "nrw-nature-relax-guide"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -29,7 +35,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-02"
+updated_at: "2026-12-15"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/columns/germany-kleingarten-schrebergarten/"
 official_url: "https://kleingarten-bund.de/de/bundesverband/zahlen-und-fakten"
@@ -95,11 +101,13 @@ image_credit: "J-Connect"
 
 ### 「3分の1は畑に」という目安
 
-クラインガルテンは、ただ芝生を眺めるだけの庭ではありません。法律は、野菜や果物などを自分の家のために育てることを、市民農園の大切な役割としています。
+クラインガルテンは、ただ芝生を眺めるだけの庭ではありません。法律は家庭用の作物の栽培と余暇を目的とする庭を想定し、第3条では区画の面積は原則400㎡を超えないものとしています。
 
 裁判所の判断などから、庭の面積の少なくとも3分の1は、野菜や果物を育てるのに使うことが目安とされています。よく言われる使い方の目安は、**3分の1が畑、3分の1が休む場所、3分の1が小屋や通路**です（[ドイツ市民農園連盟の資料](https://kleingarten-bund.de/wp-content/uploads/2023/04/169_komplett.pdf)）。
 
 このほか、それぞれの協会が、生け垣の高さ、植えてよい木の種類、静かにする時間などを「庭の規則（Gartenordnung）」で決めています。
+
+![ヴッパータールの市民農園にある庭と小屋](/assets/images/events/kleingarten-nuetzenberg-wuppertal-2008-commons.webp "ヴッパータール・エルバーフェルトのニュッツェンベルク農園（2008年撮影）")
 
 :::article-info
 **クラインガルテンの決まりと目安**
@@ -129,6 +137,20 @@ NRWの大きな街にも、たくさんのクラインガルテンがありま�
 ## 庭を借りてみたいときは
 
 クラインガルテンを借りるには、住んでいる地域の市民農園協会に問い合わせるのが基本です。
+
+**契約前にかかる費用を分けて確認**
+
+連邦法第5条は土地の賃料の上限について定めていますが、会費や引継ぎ費用を合わせた総額の一律上限ではありません。区画を見学してから、次の内訳を協会に書面で確認すると比較しやすくなります。
+
+| 費用・条件 | 確認するポイント |
+| --- | --- |
+| 年間のPacht（賃料） | 賃料に共用施設分が含まれるか |
+| 会費・水道・電気 | 定額か使用量によるか |
+| 引継ぎ費用 | 小屋・植栽の評価額と対象 |
+| 共同作業・返却時 | 年間の作業条件、退会・原状回復の条件 |
+
+デュッセルドルフ市の「Pachten」の案内では、市の契約相手は市民農園連合会（Stadtverband）です。市のページから協会を探し、空き状況と規約を確認してください。
+
 
 1. **協会を探す**：市のウェブサイトや、地域の市民農園連合会のウェブサイトに、協会の一覧が載っています。
 2. **空きを問い合わせる**：都市部では人気が高く、空きを待つ人の名簿に登録して順番を待つことが多いです。

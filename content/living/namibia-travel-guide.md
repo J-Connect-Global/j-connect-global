@@ -9,7 +9,7 @@ summary: "ドイツからナミビアへ。砂丘・エトーシャ・大西洋�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-02"
+updated_at: "2026-12-28"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/namibia-travel-guide/"
@@ -34,6 +34,10 @@ official_sources:
     url: "https://www.nwr.com.na/resorts/okaukuejo-resort/"
   - title: "ドイツ外務省：ナミビアとの関係（2026年12月2日確認）"
     url: "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/bilateral-208320"
+  - title: "在ナミビア日本国大使館：査証と入国書類の準備（2026年12月27日確認）"
+    url: "https://www.na.emb-japan.go.jp/itpr_ja/11_000001_00805.html"
+  - title: "ナミビア内務・移民・安全保障省：査証制度の概要・入国地点（2025年5月28日版、2026年12月27日確認）"
+    url: "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf"
 ---
 
 # ドイツから行くナミビア旅行ガイド｜砂丘・エトーシャ・大西洋を巡る計画
@@ -48,6 +52,13 @@ official_sources:
 この図は記事で扱う地域の大まかな位置を整理したものです。道路や移動時間は、各節のGoogle Mapsと現地の公式案内で確認してください。
 
 ![主な拠点の位置関係](/assets/images/living/namibia-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
+
+地図の番号を選ぶと、本文の関連する案内へ移動できます。番号は位置を比較する目印で、訪問順ではありません。
+
+- [① エトーシャ国立公園](#エトーシャ-何頭見られるか-より滞在時間を確保)
+- [② スワコプムント](#海岸と街-スワコップムントを休息の拠点に)
+- [③ ヴィントフック](#ドイツからのアクセス-ウィントフック到着を起点に)
+- [④ セスリム](#セスリムとソススフレイ-砂丘の色と枯木の造形)
 
 ## まず結論｜砂漠とサファリを1週間に詰め込まない
 
@@ -152,7 +163,11 @@ official_sources:
 
 日本外務省の案内では、**2025年4月から日本の旅券でも観光査証が必要**です。オンライン、到着時、在外公館という申請方法が案内されていますが、利用する国境・空港と旅券の条件に合う方法を選びます。旧記事の「日本人はビザ不要」を使わないでください。料金は改定されるため申請画面で確認します。
 
-1. 日本旅券の残存期間、空白ページ、査証を公式案内と照合する。
+ナミビア内務・移民・安全保障省の2025年5月28日版の案内では、ホセア・クタコ国際空港（WDH）では事前取得のE-Visaと到着時申請の両方に対応しますが、エロス空港やマタ・マタ国境などでは事前取得のE-Visaのみ受け付けます。国境を越える旅程なら、予約前に自分が使う入国地点を最新の公式一覧で確認してください。事前申請先は在ナミビア日本国大使館の案内からたどれます。取得したE-Visaは印刷して持参し、サイトが利用できない場合は大使館へ問い合わせましょう。
+
+日本大使館の入国書類案内では、旅券の残存期間6か月以上、空白査証ページ3ページ以上に加え、往復便、旅行保険加入、宿泊先、滞在資金の証明を準備するよう案内しています。18歳未満は英文の出生証明書が必要とされ、片親のみ・第三者との同行や単独渡航では同行しない親の英文の旅行同意書（宣誓供述書）も求められます。これらの未成年者用書類は原則公証が必要とされるため、家族旅行では出発国の公証手続きと自分の条件を事前に大使館へ確認してください。
+
+1. 旅券・査証、入国地点、必要書類、申請時点の料金を公式案内と照合する。
 2. ドイツへ戻れる有効な滞在許可証等を用意する。延長申請中は書類の効力と搭乗条件を事前確認する。
 3. 南アフリカ経由や子ども連れの場合は、経由国・同行者の追加書類も確認する。
 4. 帰国便、宿、レンタカー、保険の書類をオフライン保存する。
@@ -160,7 +175,7 @@ official_sources:
 
 ## 公式情報・確認日
 
-以下は2026年12月2日に内容を確認した資料です。掲載写真は過去の記録で、道路・施設・治安の現況を示すものではありません。
+査証・入国書類と入国地点の公式資料は2026年12月27日に追加確認しました。その他の資料は2026年12月2日確認です。掲載写真は過去の記録で、道路・施設・治安の現況を示すものではありません。
 
 - [日本外務省：入国条件](https://www.anzen.mofa.go.jp/m/mbimmigration_143.html)
 - [日本外務省：危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_143.html)
@@ -170,6 +185,8 @@ official_sources:
 - [NWR：セスリム](https://www.nwr.com.na/resorts/sesriem-campsite/)
 - [NWR：オカウクエジョ](https://www.nwr.com.na/resorts/okaukuejo-resort/)
 - [ドイツ外務省：ナミビアとの関係](https://www.auswaertiges-amt.de/de/service/laender/namibia-node/bilateral-208320)
+- [在ナミビア日本国大使館：査証と入国書類の準備](https://www.na.emb-japan.go.jp/itpr_ja/11_000001_00805.html)
+- [ナミビア内務・移民・安全保障省：査証制度の概要・入国地点（PDF）](https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf)
 
 ## まとめ
 

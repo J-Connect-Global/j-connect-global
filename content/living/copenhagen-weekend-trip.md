@@ -8,9 +8,9 @@ summary: "コペンハーゲンを、海運、王室、市民生活、デザイ�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-11-30"
-last_verified: "2026-07-19"
-next_review: "2026-10-15"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/copenhagen-weekend-trip/"
 related_articles: ["hamburg-weekend-trip","amsterdam-weekend-trip","bremen-weekend-trip"]
 official_sources:
@@ -38,6 +38,35 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 中央駅の東側に市庁舎広場と歩行者中心の旧市街が広がり、さらに東へ進むとニューハウンと王宮、港に出ます。対岸や南東には運河のあるクリスチャンハウンがあります。初日は王都と港、二日目はデザインと市民生活という視点に分けると、街の小ささを生かせます。
 
 ![コペンハーゲン中央駅の赤レンガ建築](/assets/images/living/central-station-brick-editorial-photo.webp "コペンハーゲン中央駅の赤レンガ建築（2022年撮影）（撮影：J-Connect編集部）")
+
+### 1泊2日の行程早見表
+
+:::article-info
+| 時間帯 | 場所・順番 | 見るポイント |
+| --- | --- | --- |
+| 1日目 午前 | Kongens Nytorv → Nyhavn | 広場と港の関係、船と倉庫の位置。 |
+| 1日目 午後 | Amalienborg → Frederikskirken | 王宮の四つの館と広場、教会を結ぶ軸線。 |
+| 1日目 夕方 | 旧市街またはチボリ | 季節ごとの営業日を確認して選ぶ。 |
+| 2日目 午前 | Designmuseum Danmark | 素材、家具、公共空間に使われるデザイン。 |
+| 2日目 午後 | Christianshavn | 計画的な運河街。帰路には公共交通も利用。 |
+:::
+
+中心部では自転車道を横切るときに左右を確認し、道幅の狭い場所で立ち止まらないようにしましょう。海沿いは風が強い日もあるため、天候や子連れの旅行では館内施設と公共交通を中心に短縮できる行程がおすすめです。
+
+
+### 12月24日から1月2日までの行程を組み替える
+
+12月28日は月曜ですが、デザイン博物館は特別に10〜18時に開館します。12月27〜30日のどの日に組み込んでも同じ時間帯です。12月31日と元日は休館のため、年越しの滞在なら1月2日の10〜18時に回せます。
+
+休館日が中心なら、Kongens Nytorvからニューハウンへ入り、運河沿いの倉庫と家並みを見比べてから、歩けそうなら王宮広場を加えます。チボリのクリスマスは1月3日までですが、日ごとの入場枠と営業時刻を公式の購入画面で確認してから夕方の予定に入れましょう。
+
+[デザイン博物館の年末年始案内](https://designmuseum.dk/en/a-festive-christmas-at-the-design-museum/) · [チボリのクリスマス公式案内](https://www.tivoli.dk/en/opening-hours-and-seasons/christmas-in-tivoli)（2026年12月24日確認）
+
+2026年12月31日に雨が降ったら、中央駅側のグリプトテク美術館を午前に。10:00〜15:00に開くので、中庭や彫刻を見てから、天気が回復すれば旧市街へ歩けます。2027年1月1日は同館もデザイン博物館も休館です。
+
+元日に子どもと屋内を選ぶなら、国立水族館デン・ブロー・プラネットは10:00〜21:00。地下鉄M2でカストルプ駅へ行き、駅から東へ歩きます。大晦日は14:00閉館なので、午後に回す行程は組まず、年始の予約枠を公式ページで先に確認しましょう。
+
+[グリプトテクの年末年始営業時間（2026年12月27日確認）](https://glyptoteket.com/visit/opening-hours) · [国立水族館の年末年始案内（2026年12月27日確認）](https://denblaaplanet.dk/en/around-the-world-at-den-blaa-planet-this-christmas/)
 
 ## 海に守られ、海へ開いた首都
 
@@ -74,6 +103,13 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 デザイン博物館では、工芸から近代家具、服飾までを通して、誰の生活を良くするデザインなのかを考えられます。美しい物を撮るだけでなく、座り方、手触り、修理しやすさ、長く使う発想に注目すると、街のベンチや駅の案内にも同じ思想を見つけられます。
 
 ![波線模様と街路灯のあるスーペルキレン公園](/assets/images/living/copenhagen-superkilen-black-square-editorial-photo.webp "ノアブロの公共空間スーペルキレン（2022年撮影）（撮影：J-Connect編集部）")
+
+![デンマーク・デザイン博物館の中庭から見た正面建物](/assets/images/living/copenhagen-designmuseum-facade-2012-commons.webp "デザイン博物館の歴史的な建物（2012年撮影）。現在の入口・展示は公式案内で確認してください。")
+
+デザイン博物館の2026年12月15日確認時点の公式案内は、火〜日曜10〜18時、木曜20時まで、大人140デンマーククローネ、18歳未満無料です。2026年12月24〜26日・31日、2027年1月1日の休館も案内されています。特別開館日や最終入場時刻を含め、旅行日の最新条件を確かめましょう。
+
+- [デザイン博物館：開館・休館日と入館料](https://designmuseum.dk/en/besog-os/opening-hours-admission-2/)
+
 
 ## クリスチャンハウンに残る計画都市と対抗文化
 

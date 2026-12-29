@@ -12,19 +12,23 @@ official_sources:
     url: "https://press.brusselsairlines.com/deutsche-bahns-first-high-speed-train-at-brussels-airport-in-collaboration-with-brussels-airlines"
   - title: "ドイツ鉄道：全国交通券の利用範囲"
     url: "https://www.bahn.de/angebot/regio/deutschland-ticket"
+  - title: "ベルギー国鉄国際列車：アントワープ―ケルンの経路と乗り換え"
+    url: "https://www.b-europe.com/EN/Routes/Antwerp-Cologne"
+  - title: "ベルギー国鉄：ブリュッセル空港駅の追加料金と改札"
+    url: "https://www.belgiantrain.be/en/tickets-and-railcards/airports/brussels-airport/"
 related_articles: ["germany-autumn-forest-walk", "db-2027-timetable-family-ticket", "deutsche-bahn-delays-why"]
 city: "ケルン・ベルギー"
 area: "ドイツ西部・ベルギー"
 location: ""
 event_date: "2026-09-07 開業"
-next_review: "2026-10-18"
+next_review: "2027-01-09"
 tags: ["ICE", "ケルン", "アントワープ", "ベルギー", "ブリュッセル空港", "鉄道旅行"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-09-18"
-updated_at: "2026-09-18"
-last_verified: "2026-09-17"
+updated_at: "2026-12-27"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/news/cologne-antwerp-direct-ice-2026/"
 official_url: "https://www.b-europe.com/EN/Trains/ICE"
 image: "/assets/img/events/cologne-antwerp-direct-ice-2026.webp"
@@ -34,6 +38,10 @@ image_credit: "Rolf Heinrich, Köln / CC BY 3.0 / Wikimedia Commons"
 ---
 
 # ケルンからアントワープへ直通ICEが開業｜ベルギー旅行の選択肢が広がる
+
+空港に行く人とアントワープ市内に行く人では、予約画面で選ぶ降車駅が異なります。空港利用ならBrussels Airport-Zaventem、市内観光ならAntwerpen-Centraalを検索し、往路と復路それぞれで乗り換え回数を確認してください。Bruxelles-Midiは空港駅とは別の駅です。
+
+[ベルギー国鉄のICE路線案内](https://www.b-europe.com/EN/Trains/ICE)
 
 2026年9月7日、ケルンとベルギーのアントワープを結ぶ直通の高速列車ICEが走り始めました。途中でアーヘン、リエージュ、ルーヴェン、ブリュッセル空港に停まり、ベルギーへの街歩きや空港アクセスに新しい選択肢が加わっています。ドイツ西部に住む人や来訪者に向け、何が便利になり、旅行を選ぶ時にどこを見ればよいかを解説します。
 
@@ -46,6 +54,10 @@ image_credit: "Rolf Heinrich, Köln / CC BY 3.0 / Wikimedia Commons"
 各方向2便という本数にも意味があります。乗り換えがないことは荷物の多い旅行や同行者との移動で便利ですが、出発したい時間に便があるかは別の問題です。既存の乗り換え経路も合わせて見ると、自分の日程に合う選択ができます。
 
 ![アントワープ中央駅の大きなホールと装飾](/assets/images/events/october2026-antwerp-4.webp "2023年のアントワープ中央駅。駅の空間そのものも、鉄道で訪れる旅の見どころです。")
+
+直通便の時刻が合わない場合、アントワープからの帰路はブリュッセル北駅（Bruxelles-Nord / Brussel-Noord）でICEに、またはブリュッセル南駅（Bruxelles-Midi / Brussel-Zuid）でケルン方面のEurostarに乗り換える経路も候補です。出発日ごとに乗り換え駅と接続時間を確認し、直通便だけでなく経由便も比較してください。
+
+[ベルギー国鉄の経路別案内](https://www.b-europe.com/EN/Routes/Antwerp-Cologne)
 
 ## アントワープは、駅に着くところから旅が始まる
 
@@ -62,6 +74,12 @@ image_credit: "Rolf Heinrich, Köln / CC BY 3.0 / Wikimedia Commons"
 ここでいう空港は、ザベンテムにあるブリュッセル空港です。別の空港であるシャルルロワ空港とは異なります。航空券を比較している人は、都市名だけでなく空港名までそろえて見る必要があります。
 
 同社は、ドイツ鉄道との連携で列車と飛行機を一つの予約にまとめる商品も案内しています。ただし、全ての航空券に自動で付くサービスではありません。別々に購入する場合との違いや、接続に関する条件は、実際に選ぶ予約内容で確かめてください。
+
+空港駅で乗り降りする際は、ブリュッセル空港追加料金（Brussels Airport Supplement、旧Diabolo）の扱いも確認してください。空港発着の乗車券の多くには含まれますが、券種によって別途必要です。国際乗車券も含め、購入時に料金内訳を確かめましょう。
+
+駅は空港ターミナルの下にあります。改札では紙または電子乗車券のバーコードなどを読み取るため、スマートフォンに券を保存して取り出せるようにしておくと安心です。乗降支援用の改札や現地係員への案内もあり、車椅子や荷物が多い場合は係員に相談できます。
+
+[ベルギー国鉄の空港駅・改札案内（2026年12月27日確認）](https://www.belgiantrain.be/en/tickets-and-railcards/airports/brussels-airport/)
 
 ![ブリュッセル空港駅のコンコース](/assets/images/events/october2026-airport3-5.webp "2021年撮影、ザベンテムのブリュッセル空港駅。新路線の停車する空港です。")
 
@@ -87,6 +105,8 @@ image_credit: "Rolf Heinrich, Köln / CC BY 3.0 / Wikimedia Commons"
 今回の開業は、ドイツ西部とベルギーの関係を地図の上だけでなく、普段の移動の選択肢として近づけます。次の休みにどの街へ行くか、来客とどこを歩くか。直通列車が増えたことをきっかけに、アントワープや途中の街を候補へ加えられます。
 
 運行時刻と販売状況は[ベルギー国鉄の公式案内](https://www.b-europe.com/EN/Trains/ICE)や[ドイツ鉄道の検索](https://www.bahn.de/)で確認してください。写真に写る列車や駅は資料写真で、特定便の使用車両や現在の設備を保証するものではありません。
+
+往路と復路で別の街を経由するなら、[ブリュッセルの週末プラン](/germany/ja/living/brussels-weekend-trip/)から駅に戻るまでの時間を見積もり、最終日の観光を一つ減らした案も作っておきましょう。
 
 ## 写真の出典
 

@@ -8,20 +8,22 @@ summary: "ブリュッセルを、ギルドの広場、職人街、多言語社�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-11-30"
-last_verified: "2026-07-19"
-next_review: "2026-10-15"
+updated_at: "2026-12-27"
+last_verified: "2026-12-26"
+next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/brussels-weekend-trip/"
 related_articles: ["paris-weekend-trip","london-weekend-trip","cologne-city-guide"]
 official_sources:
   - title: "visit.brussels - Sablon and Marolles"
     url: "https://www.visit.brussels/en/visitors/plan-your-trip/the-sablon-and-marolles-districts-antiques-and-tradition"
-  - title: "STIB-MIVB - Bank card as ticket"
+  - title: "STIB-MIVB：銀行カード乗車と空港バスの運賃（2026年12月27日確認）"
     url: "https://www.stib-mivb.be/buy/your-bank-card-is-your-ticket"
   - title: "Brussels City Museum - Accessibility"
     url: "https://www.brusselscitymuseum.brussels/en/your-visit/you-are/prm"
   - title: "Royal Museums of Fine Arts - Visitors requiring assistance"
     url: "https://fine-arts-museum.be/en/visit/planning-my-visit/visitors-requiring-assistance"
+  - title: "ブリュッセル観光局：ジュ・ド・バル広場の古物市（2026年12月27日確認）"
+    url: "https://www.visit.brussels/en/visitors/venue-details.Flea-market-on-the-Jeu-de-Balle-Square.270993"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
@@ -31,9 +33,30 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 位置関係と基本ルート
 
+ブリュッセルの冬の催しは、2026年12月31日と最終日の2027年1月3日は18時に閉まります。夕方に着いたら、まず公式地図で目当ての屋台を一つ選びましょう。会場ごとに時間の違う催しは、当日のプログラムで確認できます。
+
+[会場地図と営業時間](https://www.winterwonders.be/en/practical-info) · [日別プログラム](https://www.winterwonders.be/en)
+
 ![Bruxelles-CentralからMont des Arts、Grand-Place、Galeries Royalesを巡る観光案内図](/assets/images/living/brussels-weekend-trip-guide-map-v2.webp "ブリュッセル中心部の徒歩ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
 中央駅は、王宮や美術館がある高台と、中央広場や古い商業地区がある低地の間に位置します。南へ進むと骨董街として知られるサブロン、その先の坂を下るとマロル地区です。初日は広場と商業都市、二日目は高台の美術と庶民街という二つの視点に分けます。
+
+### 1泊2日の行程早見表
+
+:::article-info
+| 時間帯 | 場所・順番 | 見るポイント |
+| --- | --- | --- |
+| 1日目 午前 | Gare Centrale → Grand-Place | 中央駅から広場へ。石造りの市庁舎とギルド建築。 |
+| 1日目 午後 | Galeries Royales Saint-Hubert | ガラス屋根の回廊と職人の店。 |
+| 1日目 夕方 | 中央広場周辺 | 日中と夜の景色を比べる。 |
+| 2日目 午前 | Mont des Arts → Sablon | 美術館一館か街路を選ぶ。 |
+| 2日目 午後 | Marolles → Place du Jeu de Balle | 商店や街路を散策。古物市は午前に回す。 |
+:::
+
+古物市を目当てにするなら、二日目は先にマロル地区のジュ・ド・バル広場へ。観光局の掲載時間は平日9:00〜14:00、土日9:00〜15:00ですが、品物をゆっくり見るなら午前中が目安です。広場の市では食品の販売がないため、昼食は周辺のカフェや食堂を候補にし、午後にサブロンか美術館へ向かいます。
+
+[ブリュッセル観光局：ジュ・ド・バル広場の古物市](https://www.visit.brussels/en/visitors/venue-details.Flea-market-on-the-Jeu-de-Balle-Square.270993)
+
 
 ## 中央広場は商人たちの舞台
 
@@ -44,6 +67,15 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 市立博物館へ入ると、都市の成長、広場の再建、有名な小便小僧像の衣装文化をまとめて見られます。小さな像がなぜ世界的な記号になったのかを、土産物だけでなく都市のユーモアと贈答の歴史から考えられます。
 
 ![ブリュッセルのグランプラスの歴史的建物](/assets/images/living/brussels-grand-place-editorial-photo.webp "ブリュッセルの中央広場グランプラス（2025年撮影）（撮影：J-Connect編集部）")
+
+中央広場から少し歩くと、屋根付きの王室回廊があります。ガラス屋根、石の柱、店の窓が連なる通りは、雨の日にも建築を観察しやすい場所です。広場のギルド建築と、屋内化された商業空間を見比べてみましょう。
+
+![王室回廊のガラス屋根と時計のあるアーチ](/assets/images/living/brussels-royal-galleries-roof-2026-commons.webp "王室回廊の建築上部（2026年7月撮影、建築の見所に合わせて切り出し）。")
+
+市立博物館を訪れる予定の方は注意：公式案内では改修準備のため2027年1月4日〜3月1日は全館休館、3月2日から一部の展示を再開予定です（2026年12月15日確認）。美術館や王室回廊への変更も検討してください。同館は階段での移動が必要で、エレベーターはありません。
+
+- [ブリュッセル市立博物館：改修・開館・アクセス案内](https://www.brusselscitymuseum.brussels/en/)
+
 
 ## 高台と低地に表れる権力の距離
 
@@ -81,6 +113,17 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![サブロン地区のゴシック様式の教会と整えられた花壇](/assets/images/living/brussels-sablon-church-garden-editorial-photo.webp "ブリュッセルのサブロン地区にある教会と庭園（2025年撮影）（撮影：J-Connect編集部）")
 
+![ジュ・ド・バル広場の古物市と教会の外観](/assets/images/living/brussels-jeu-de-balle-market-2013-commons.webp "マロル地区のジュ・ド・バル広場に立つ古物市（2013年撮影）。歴史写真であり現在の出店状況を表すものではありません。")
+
+市の観光案内も、この地区の古物店や市場、サブロンと異なる街の性格を紹介しています。骨董品だけでなく古い日用品や建物の店構えに注目すると、中心部の豪華な広場との対比がより分かりやすくなります。
+
+![ジュ・ド・バル広場に面する赤れんがのノートルダム・イマキュレ教会](/assets/images/living/brussels-marolles-2020.webp "広場の端に立つ教会。サブロンから坂を下って古物市へ向かうときの目印になります。2020年撮影。")
+
+サブロンから来たら、赤れんがの教会を目印にジュ・ド・バル広場へ。大みそかに冬の催しも回るなら、古物市の散策は先に済ませ、18時に閉まる屋台には夕方の早い時間に向かいます。
+
+- [Visit Brussels：サブロンとマロルの街歩き](https://www.visit.brussels/en/visitors/what-to-do/shopping-in-brussels/shopping-districts)
+
+
 ## 一泊二日なら、商業と生活を対比する
 
 初日は中央広場、市立博物館、王室回廊を歩き、商人がつくった都市の華やかさを見ます。夕方に広場へ戻ると、照明で彫刻の陰影が変わり、昼とは異なる劇場性を感じられます。
@@ -93,7 +136,11 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 **確認手順**：出発前に美術館または市立博物館を一館選び、公式サイトで開館日、時間指定、利用できる入口を確認します。複数館共通券でも、一泊二日ですべて見る必要はありません。
 
-**確認手順**：当日は交通事業者の公式案内で運休と銀行カード乗車の条件を確認し、同じカードや端末で入退場します。入口や乗り場を尋ねる表現は[旅行で使うドイツ語](/germany/ja/learn-german/travel-german-phrases/#予約-集合場所-入場口を確認する)から必要なものだけ使えます。
+**確認手順**：当日の運休を確認し、STIB-MIVBの地下鉄・トラム・バスでは、改札または乗車時と乗換のたびに同じカードや端末を読み取り機にかざします。入口や乗り場を尋ねる表現は[旅行で使うドイツ語](/germany/ja/learn-german/travel-german-phrases/#予約-集合場所-入場口を確認する)から必要なものだけ使えます。
+
+市内の通常運賃は1回2.40ユーロで、初回から60分以内の乗換は追加料金がかかりません。同じカードや端末での通常乗車は1日8.50ユーロが上限です。同行者はそれぞれ別のカード・端末か有効な乗車券を用意します。ブリュッセル空港から市内へ向かうSTIBバスは別運賃（Airport2City、7.90ユーロ）です。
+
+[STIB-MIVB：銀行カード乗車と空港バスの運賃](https://www.stib-mivb.be/buy/your-bank-card-is-your-ticket)
 
 水辺の商業都市を別の角度から知りたい人は、[アムステルダム週末旅行](/germany/ja/living/amsterdam-weekend-trip/)も参考になります。
 

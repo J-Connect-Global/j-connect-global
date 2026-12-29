@@ -8,7 +8,7 @@ summary: "SCHUFAの書類は目的で選びます。家主に出す有料の信�
 status: "published"
 published: true
 published_at: "2026-03-10"
-updated_at: "2026-10-17"
+updated_at: "2026-12-28"
 last_verified: "2026-10-17"
 next_review: "2027-01-17"
 canonical_url: "/germany/ja/living/schufa-guide/"
@@ -23,6 +23,10 @@ official_sources:
     url: "https://www.schufa.de/scoring-daten/schufa-score-kostenlos/"
   - title: "データ保護監督当局：賃貸応募者の情報取得（2026年版）"
     url: "https://datenschutz.hessen.de/sites/datenschutz.hessen.de/files/2026-06/oh_einholung_von_selbstauskuenften_mietinteressenten_01_2026.pdf"
+  - title: "SCHUFA：登録内容の訂正申請と処理状況（公式FAQ）"
+    url: "https://www.schufa.de/faq/privatpersonen/account/ich-habe-unstimmige-daten-in-meinem-schufa-account-entdeckt-wie-kann-ich-sie-aendern-lassen.html"
+  - title: "EU一般データ保護規則：第12条・第16条（訂正と回答期限）"
+    url: "https://eur-lex.europa.eu/eli/reg/2016/679"
 image_caption: "AI生成の編集イメージ。ドイツの賃貸住宅を見学し申込書類を持つ入居希望者。"
 image: "/assets/img/living/schufa-guide.webp"
 image_credit: "J-Connect"
@@ -113,6 +117,19 @@ SCHUFAは、ドイツの信用情報機関です。銀行、通信会社、小�
 無料の権利を代行する有料サイトもあるため、広告の「無料信用証明」という表現だけで申し込まず、公式案内から進み、ドメインと料金を確認します。
 
 誤った情報を見つけたら、何が違うのかを示す書類をそろえ、情報を登録した企業と信用情報機関へ訂正を求めます。連絡履歴と送った資料を保存してください。
+
+### 誤情報を訂正する｜申請してから確認するまで
+
+例えば解約済みの契約が続いている表示なら、契約番号、解約確認書、現在の正しい情報を整理します。SCHUFAアカウントでは該当記録や個人データの詳細から公式の問い合わせ窓口に進み、必要な証拠だけを提出できます。アプリにも問い合わせ窓口があります。
+
+訂正を依頼したら、申請番号と送信日、回答を記録します。処理状況はSCHUFA公式の訂正状況確認から追えます。賃貸の締切が近い場合は、訂正完了を確約せず、提出先に事情と代替の証明を相談しましょう。
+
+GDPR第16条は不正確な個人データの訂正を求める権利を定めています。第12条では対応について原則1か月以内に知らせる必要があり、複雑さなどに応じて最大2か月延長できるものの、当初の1か月以内に理由の通知が必要です。これは必ず1か月でスコアが変わるという意味ではありません。
+
+訂正と、正しく記録された情報の削除とは別の手続きです。回答がない、または理由に納得できないときは、データ保護監督当局への苦情申立ても検討できます。
+
+- [SCHUFA：登録内容の訂正申請と処理状況（公式FAQ）](https://www.schufa.de/faq/privatpersonen/account/ich-habe-unstimmige-daten-in-meinem-schufa-account-entdeckt-wie-kann-ich-sie-aendern-lassen.html)
+- [EU一般データ保護規則：第12条・第16条（訂正と回答期限）](https://eur-lex.europa.eu/eli/reg/2016/679)
 
 ## ドイツへ来たばかりで履歴がない場合
 

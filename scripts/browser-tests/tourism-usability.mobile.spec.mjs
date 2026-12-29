@@ -53,8 +53,8 @@ for (const slug of representativeRoutes) {
     await expect.poll(() => routeImage.evaluate((image) => image.naturalWidth)).toBe(media.width);
     await expect.poll(() => routeImage.evaluate((image) => image.naturalHeight)).toBe(media.height);
 
-    for (const selector of [".official-source-section", ".article-main > .related-section"]) {
-      const list = page.locator(`${selector} ul`).first();
+    {
+      const list = page.locator(".official-source-section ul").first();
       await list.scrollIntoViewIfNeeded();
       const paddingInlineStart = await list.evaluate((element) => (
         Number.parseFloat(getComputedStyle(element).paddingInlineStart)
@@ -62,6 +62,9 @@ for (const slug of representativeRoutes) {
       expect(paddingInlineStart).toBeGreaterThanOrEqual(20);
     }
 
+    const related = page.locator(".reader-related-footer .reader-footer-card:visible");
+    await related.first().scrollIntoViewIfNeeded();
+    await expect(related.first()).toHaveAttribute("href", /^\/germany\/ja\//);
     await assertNoHorizontalOverflow(page);
   });
 }

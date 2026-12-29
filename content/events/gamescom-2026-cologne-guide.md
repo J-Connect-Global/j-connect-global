@@ -7,9 +7,9 @@ city: "Köln"
 location: "Koelnmesse"
 event_date: "2026-08-26〜2026-08-30"
 published_at: "2026-08-01"
-updated_at: "2026-08-30"
-last_verified: "2026-08-01"
-next_review: "2026-08-24"
+updated_at: "2026-12-27"
+last_verified: "2026-12-26"
+next_review: "2027-03-01"
 summary: "2026年8月26〜30日のgamescomを、新作試遊だけでなく、開発者、配信者、コスプレ、インディー作品、国際的なファン文化が集まる場として紹介。初参加で見たい文化的な層を解説します。"
 tags: ["gamescom", "ケルン", "ゲーム文化", "ゲーム開発", "インディーゲーム", "ファン文化"]
 status: "published"
@@ -31,11 +31,27 @@ official_sources:
     url: "https://www.gamescom.global/en/info/visitors/youth-protection"
   - title: "gamescom 鉄道アクセス"
     url: "https://www.gamescom.global/en/info/arrival/arrival-by-train"
+  - title: "gamescom 2027 開催日・開場時間"
+    url: "https://www.gamescom.global/en/info/opening-times"
+  - title: "gamescom 公式開催実績"
+    url: "https://www.gamescom.global/de/info/exhibitors/exhibit/facts-figures"
 ---
 
 # gamescom 2026ケルン｜ゲーム文化・開発者・ファンが交わる5日間
 
-この記事は、2026年8月26〜30日にケルンで開かれるgamescomを、人気作を試遊するだけの巨大展示会ではなく、ゲームを作る人、遊ぶ人、語る人が世界から集まる文化イベントとして紹介します。ゲームが好きな人はもちろん、デジタル文化や創作産業に関心がある人向けです。会場のどの層を見ると、発売前の宣伝を越えた面白さに出会えるかが分かります。
+2026年8月の会期は終了しました。次回の券を探すときは、ケルンで開かれる別の催し「gamescom lan」と区別してください。試遊が目的なら、券面のイベント名と入場区分を確認してから、出展社が別に受け付ける試遊予約を調べると迷いません。
+
+[ケルンメッセのイベント別日程](https://www.koelnmesse.com/current-dates/all-trade-fairs/)
+
+2027年に一般入場できるのは8月26日（木）〜29日（日）です。26・27日は10:00〜20:00、28・29日は9:00〜20:00。25日は業界・メディア向けで、一般向けはWildcard保有者のみ13:00から入れます。試遊が目当てなら入場券を買う前に、行ける日と試したい作品の予約方法を別々に確認してください。
+
+主催者によると、2026年の来場者は36万8,000人でした。混雑する人気作品を一つに絞り、空いた時間をインディー展示に回すと、待ち時間で一日の予定が崩れにくくなります。
+
+[gamescom 2027 開催日・開場時間](https://www.gamescom.global/en/info/opening-times)
+
+[gamescom 公式開催実績](https://www.gamescom.global/de/info/exhibitors/exhibit/facts-figures)
+
+この記事は、2026年8月26〜30日にケルンで開かれたgamescomを、人気作を試遊するだけの巨大展示会ではなく、ゲームを作る人、遊ぶ人、語る人が世界から集まる文化イベントとして紹介します。ゲームが好きな人はもちろん、デジタル文化や創作産業に関心がある人向けです。会場のどの層を見ると、発売前の宣伝を越えた面白さに出会えるかが分かります。
 
 ## 開催概要
 
@@ -91,6 +107,8 @@ official_sources:
 ## 行く前に決めるのはテーマ一つ
 
 大手新作、インディー、コスプレ、仕事、レトロなど主役を一つ選び、残りは偶然の出会いに残します。持ち物や分刻みの行動表より、何を見たら満足かを言葉にするほうが有効です。
+
+親子で行くなら、[gamescomの来場者案内](https://www.gamescom.global/en/info/visitors)で入場口を確認し、混雑で早めに切り上げたときの候補を[子連れのケルン観光](/germany/ja/living/cologne-family-trip/)から一つ選んでおくと安心です。
 
 ## まとめ
 

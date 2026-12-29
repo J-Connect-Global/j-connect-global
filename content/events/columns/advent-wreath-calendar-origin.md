@@ -4,7 +4,7 @@ id: "C013"
 content_type: "column"
 category: "季節・文化"
 title: "アドベントクランツとアドベントカレンダーはドイツ生まれ？｜ろうそく4本と24の扉の物語"
-summary: "クリスマス前の4週間、ドイツの家庭や街を彩るアドベントクランツとアドベントカレンダー。どちらもドイツで生まれた習慣です。1839年にハンブルクで生まれたろうそくの輪、20世紀初頭に登場した印刷のカレンダー、2026年のアドベントの日程を紹介します。"
+summary: "クリスマスを待つアドベントクランツとカレンダーのドイツでの起源。2027年の4回の日曜日、準備の目安、家庭での楽しみ方を紹介します。"
 official_sources:
   - title: "カトリック教会ポータル（katholisch.de）：アドベントクランツを考えた人"
     url: "https://katholisch.de/artikel/15632-der-erfinder-des-adventskranzes"
@@ -16,20 +16,20 @@ official_sources:
     url: "https://katholisch.de/artikel/42099-die-geschichte-des-adventskalenders"
   - title: "ドイツ福音主義教会（EKD）：アドベントカレンダー"
     url: "https://www.ekd.de/news_081128_adventskalender.htm"
-  - title: "ケルン大司教区：2026年と2027年の移動祝日"
+  - title: "ケルン大司教区：2027年・2028年の移動祝日（2026年12月28日確認）"
     url: "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/"
 related_articles: ["christmas-markets-duesseldorf", "rhineland-carnival-11-11", "germany-public-holidays-by-state", "germany-silvester-fireworks-rules", "three-kings-day-sternsinger", "saint-nicholas-day-germany"]
 city: "ドイツ全土"
 area: "ドイツ全土"
 location: ""
-event_date: "2026-11-29 第1アドベント"
+event_date: "2027-11-28 第1アドベント"
 next_review: "2027-11-01"
 tags: ["アドベント", "クリスマス", "アドベントクランツ", "アドベントカレンダー", "ドイツ雑学", "季節文化", "ハンブルク"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-27"
-updated_at: "2026-11-25"
+updated_at: "2026-12-28"
 last_verified: "2026-10-27"
 canonical_url: "/germany/ja/events/columns/advent-wreath-calendar-origin/"
 official_url: "https://katholisch.de/artikel/15632-der-erfinder-des-adventskranzes"
@@ -43,17 +43,19 @@ image_credit: "J-Connect"
 
 11月の終わりになると、ドイツのスーパーにはモミの枝の輪と太いろうそく、そして小さな扉がたくさん付いたカレンダーが並び始めます。クリスマスを待つ4週間「アドベント（待降節）」の始まりです。
 
-ろうそくの輪もカレンダーも、ドイツで生まれた習慣です。始まりには、クリスマスを待ちきれない子どもたちを喜ばせたいという、身近な思いがありました。2つの習慣がどう生まれたかをたどり、2026年のアドベントの日程もまとめました。
+ろうそくの輪もカレンダーも、ドイツで生まれた習慣です。始まりには、クリスマスを待ちきれない子どもたちを喜ばせたいという、身近な思いがありました。2つの習慣がどう生まれたかをたどり、次の2027年のアドベントの日程もまとめました。
 
 ## アドベントとは、クリスマスを「待つ」季節
 
 アドベント（Advent）は、ラテン語で「到来」を意味する言葉に由来し、キリストの誕生を祝うクリスマスを待ち、準備する期間です。クリスマス前の4回の日曜日を数えるので、毎年11月27日から12月3日のあいだの日曜日に始まります。キリスト教の教会の暦では、この第1アドベントの日曜日から、新しい1年が始まります。
 
-2026年の第1アドベントは11月29日です。続いて12月6日が第2アドベント、12月13日が第3アドベント、12月20日が第4アドベントになります（[ケルン大司教区](https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/)）。
+ケルン大司教区が2026年12月23日に発表した暦では、2027年の第1アドベントは11月28日、第2は12月5日、第3は12月12日、第4は12月19日です（[ケルン大司教区](https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/)）。
 
-アドベントの長さは、クリスマスイブの曜日によって変わり、最も短い年で22日、最も長い年で28日です。2026年は11月29日から12月24日までの26日間です。
+アドベントの長さは、クリスマスイブの曜日によって変わります。2026年は11月29日から12月24日までの26日間でした。2027年は11月28日から12月24日までの27日間です。
 
 ![2011年撮影のアドベントリースの実写真](/assets/img/events/advent-wreath-calendar-origin.webp "2011年撮影のアドベントリースの写真。起源の説明に添える参考写真で、歴史資料そのものではありません。")
+
+2027年は、11月28日の日曜日までにクランツを用意し、12月1日の水曜日からカレンダーの扉を開け始めると、二つの習慣の開始日を取り違えずに済みます。クリスマスマーケットや教会の行事日程は、アドベントの日曜日とは別に主催者の最新案内で確認しましょう。
 
 ## アドベントクランツ：1839年、ハンブルクの子どもたちのために
 
@@ -102,7 +104,7 @@ image_credit: "J-Connect"
 アドベントの4週間には、クランツとカレンダー以外にも楽しみがあります。
 
 - **クリスマスマーケット**：多くの街で、11月の後半からクリスマスマーケットが始まります。デュッセルドルフのマーケットは「[デュッセルドルフのクリスマスマーケット2026](/germany/ja/events/christmas-markets-duesseldorf/)」で紹介しています。
-- **12月6日の聖ニコラウスの日**：前の晩に子どもたちが靴を玄関に置いておくと、朝にはお菓子やみかんが入っている、という習慣があります。2026年は第2アドベントと同じ日曜日です。
+- **12月6日の聖ニコラウスの日**：前の晩に子どもたちが靴を玄関に置いておくと、朝にはお菓子やみかんが入っている、という習慣があります。2027年は第2アドベントの翌日の月曜日です。
 - **クリスマスのお菓子**：シュトレンやレープクーヘン、家庭で焼くクッキーなど、アドベントの間に少しずつ楽しむお菓子がたくさんあります。
 
 ## 初めてのアドベントを楽しむには
@@ -123,6 +125,6 @@ image_credit: "J-Connect"
 - [EKD：最初のアドベントクランツが170年](https://www.ekd.de/news_2009_11_27_2_wichern_adventskranz.htm)
 - [EKD：ヴィヒェルン式のクランツを連邦議会へ](https://www.ekd.de/wichern-adventskranz-an-bundestag-ueberreicht-76492.htm)
 - [EKD：アドベントカレンダー](https://www.ekd.de/news_081128_adventskalender.htm)
-- [ケルン大司教区：2026年と2027年の移動祝日](https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/)
+- [ケルン大司教区：2027年・2028年の移動祝日（2026年12月28日確認）](https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/)
 
 本記事は公開情報をもとにした文化紹介です。習慣の始まりには諸説あり、資料によって説明が異なる場合があります。

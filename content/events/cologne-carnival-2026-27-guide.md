@@ -4,8 +4,10 @@ id: "E027"
 content_type: "event"
 category: "季節行事"
 title: "ケルンのカーニバル2026/27｜11月11日の開幕から、バラの月曜日の行列まで"
-summary: "ケルンのカーニバル2026/27年シーズンを、11月11日（水）の開幕から2027年2月4日〜10日の街頭カーニバルまで案内。今季のモットーと三人組、女性のカーニバルの日の「ヤンとグリート」の劇、日曜の学校・地区の行列、バラの月曜日の大行列、ガラス瓶の持ち込み禁止区域と混雑する場所を公式情報から整理します。"
+summary: "2027年2月4日は南の城門で「ヤンとグリート」の劇、7日は学校と地区の行列、8日は風刺の山車が進むバラの月曜日。幽霊の行列はひと足早い1月30日です。日を選ぶ手がかりと、行列の時刻・交通規制の確かめ方をまとめました。"
 official_sources:
+  - title: "ケルン観光局｜街頭カーニバルの主な行事"
+    url: "https://www.koelntourismus.de/erlebnisse-lifestyle/karneval"
   - title: "ケルン市：カーニバルシーズンの日程"
     url: "https://www.stadt-koeln.de/artikel/08212/index.html"
   - title: "ケルン市：11月11日の旧市街周辺の交通規制（2026年）"
@@ -17,7 +19,7 @@ official_sources:
   - title: "ケルン市：ガラス容器の持ち込み禁止に関する一般処分（2026年2月5日告示）"
     url: "https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2026/2026.02.05_0018-01_av_karneval-2026_glasverbot.pdf"
   - title: "ケルン・カーニバル祭典委員会：11月11日のケルン"
-    url: "https://koelnerkarneval.de/elfterimelften"
+    url: "https://koelnerkarneval.de/session/veranstaltungen"
   - title: "ケルン・カーニバル祭典委員会：2027年のモットー"
     url: "https://koelnerkarneval.de/session/motto-2027"
   - title: "ケルン・カーニバル祭典委員会：2027年の三人組（就任予定）"
@@ -34,180 +36,263 @@ official_sources:
     url: "https://koelnerkarneval.de/zuege/rosenmontagszug/zugweg"
   - title: "ケルン市：ケルンのカーニバルの歴史"
     url: "https://www.stadt-koeln.de/artikel/05206/index.html"
-related_articles: ["rhineland-carnival-11-11", "duesseldorf-carnival-2026-27-guide", "cologne-city-guide", "nrw-public-holidays-2027", "nrw-school-holidays-2026-2027", "cologne-christmas-markets-2026-guide"]
+  - title: "www.janvonwerth.de｜ヤン・フォン・ヴェルト騎馬隊の催事案内"
+    url: "https://www.janvonwerth.de/veranstaltungen"
+  - title: "www.koeln.de｜地区の行列の開催例（2026年）"
+    url: "https://www.koeln.de/karneval/umzuege/ll/karnevalszuege-veedelszuege/"
+  - title: "koelnerkarneval.de｜ケルンのカーニバル用語集"
+    url: "https://koelnerkarneval.de/glossar"
+  - title: "www.geisterzug.de｜2027年のガイスターツークと経路の発表"
+    url: "https://www.geisterzug.de/"
+  - title: "www.geisterzug.de｜ガイスターツークへの参加ルール"
+    url: "https://www.geisterzug.de/geisterzug/zugregeln/"
+  - title: "www.koeln.de｜2027年の行事カレンダー"
+    url: "https://www.koeln.de/karneval/veranstaltungen-termine-karneval/"
+  - title: "www.koeln.de｜ヤンとグリートの劇と行列の時刻"
+    url: "https://www.koeln.de/karneval/jan-und-griet/"
+  - title: "koelnisches-brauchtum.de｜日曜の行列の主催者発表"
+    url: "https://koelnisches-brauchtum.de/schull-un-veedelszoech.html"
+  - title: "koelnerkarneval.de｜2027年2月7日の観覧席の案内"
+    url: "https://koelnerkarneval.de/session/veranstaltungen/veranstaltung/tribuenen-schull-un-veedelszoech-2026"
+  - title: "koelnerkarneval.de｜2027年2月8日のバラの月曜日の出発時刻"
+    url: "https://koelnerkarneval.de/session/veranstaltungen/veranstaltung/koelner-rosenmontagszug-2026"
+  - title: "www.koeln.de｜ヌッベルの風習と2026年の例"
+    url: "https://www.koeln.de/karneval/nubbelverbrennung-in-koeln/"
+  - title: "www.stadt-koeln.de｜ガラス容器の規制区域図と適用日"
+    url: "https://www.stadt-koeln.de/artikel/07227/index.html"
+  - title: "www.stadt-koeln.de｜ケルン市の道路規制"
+    url: "https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/"
+  - title: "www.kvb.koeln｜市内交通の運行情報"
+    url: "https://www.kvb.koeln/fahrtinfo/betriebslage/"
+  - title: "recht.nrw.de｜NRW州の祝日法第2条"
+    url: "https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/"
+  - title: "bass.schule.nrw｜学校が日を決める休暇"
+    url: "https://bass.schule.nrw/191.htm"
+related_articles: ["nrw-carnival-2027", "rhineland-carnival-11-11", "duesseldorf-carnival-2026-27-guide", "cologne-city-guide", "nrw-public-holidays-2027", "nrw-school-holidays-2026-2027"]
 city: "ケルン"
-location: "旧市街（ホイマルクト、アルター・マルクト）、ツュルピッヒャー通り周辺、市中心部の行列ルートなど"
-event_date: "2026-11-11 シーズン開始／2027-02-04〜2027-02-10 街頭カーニバル"
-next_review: "2026-11-25"
+location: "クロートヴィヒ広場、市中心部、各地区（行事ごとに異なる）"
+event_date: "2026-11-11 開幕／2027-01-30 幽霊の行列／2027-02-04〜2027-02-10 街頭カーニバルから灰の水曜日まで"
+next_review: "2027-01-08"
 tags: ["カーニバル", "ケルン", "11月11日", "2026年11月", "2027年2月", "バラの月曜日", "NRW", "季節行事"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-31"
-updated_at: "2026-11-22"
-last_verified: "2026-11-09"
+updated_at: "2026-12-26"
+last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/cologne-carnival-2026-27-guide/"
 official_url: "https://koelnerkarneval.de/"
 image: "/assets/img/events/cologne-carnival-2026-27-guide.webp"
-image_alt: "ケルン大聖堂の近くで華やかな衣装を着てカーニバルを祝う人々のAI生成イメージ"
-image_caption: "AI生成の編集イメージ。実際の2026/27年のパレードや参加者の記録写真ではありません。"
-image_credit: "AI-generated editorial image / J-Connect Global"
+image_alt: "色鮮やかな仮装の列と沿道を埋める見物客。ケルンのバラの月曜日"
+image_caption: "白とオレンジの隊列を迎えるケルンの街。バラの月曜日の行列（2023年）"
+image_credit: "Geolina163 / Wikimedia Commons / CC BY-SA 4.0"
 ---
 
 # ケルンのカーニバル2026/27｜11月11日の開幕から、バラの月曜日の行列まで
 
-ケルンでは2026年11月11日（水）にカーニバルの新しいシーズンが始まり、2027年2月4日から10日にかけて、街頭のカーニバルが最高潮を迎えます。ケルン近郊に住む人や、初めてケルンのカーニバルを見に行きたい人向けに、どの日に何が起こり、街がどんな表情を見せるのかを紹介します。今季のモットー、行列ごとの個性、混雑する場所やガラス瓶の持ち込み禁止区域など、出かける日と場所を選ぶための情報も公式発表から整理しました。
+日曜のパレードで気に入った衣装に、翌日もう一度出会えるかもしれません。ケルンでは、日曜の審査で選ばれた地元の仮装グループが、月曜の大パレードにも参加できます。手作りの衣装や看板をじっくり見られるのが日曜。月曜には、大きな風刺の山車や騎馬隊も登場します。
 
-なぜ11月11日の11時11分に始まるのか、「アラーフ」という掛け声の由来などは、コラム「[なぜカーニバルは11月11日11時11分に始まる？](/germany/ja/events/columns/rhineland-carnival-11-11/)」で詳しく説明しています。この記事では、2026/27年のケルンでの楽しみ方に絞ります。
+[NRWの7都市を日程と地図で比べる](/germany/ja/events/nrw-carnival-2027/)
 
-## ケルンのカーニバルは、街じゅうが舞台になるお祭り
+## 2027年のケルン、どの日に何を見る？
 
-ケルンのカーニバルは、パレードを見に行く「イベント」というより、数か月にわたって街全体が参加するお祭りです。地区（ケルンの言葉でVeedel）ごとの行列、学校や趣味の仲間がつくる仮装グループ、酒場や会館での催し、そして市中心部を練り歩く大行列。主役は、地元で「ジェック」（Jeck、カーニバルを楽しむ人）と呼ばれるふつうの市民です。
+| 日付 | 行事と見どころ | 時刻と観覧のポイント |
+| --- | --- | --- |
+| 1月30日（土） | 幽霊のパレード「ガイスターツーク」。仮面姿の人々と楽隊が夜の街を行進 | 19時にゾルシュトックのゴッテスヴェークを出発し、南市街へ |
+| 2月4日（木） | 女性のカーニバル。ゼヴェリン門で「ヤンとグリート」を上演 | 前座は正午から、劇は13時30分ごろ、行進は14時30分ごろの予定 |
+| 2月7日（日） | 学校と地域のパレード。手作りの衣装と看板が見どころ | 11時11分に出発予定。沿道は例年混雑 |
+| 2月8日（月） | バラの月曜日。風刺の山車と、王子・農夫・乙女の三人組 | 10時に先頭が出発。観覧場所によって到着時刻が異なる |
+| 2月9日（火） | すみれの火曜日。各地区で街頭カーニバルの最終日を祝う | 夜の催しは酒場や主催団体ごとに開催時刻が異なる |
+| 2月10日（水） | 灰の水曜日。復活祭に向けた四旬節が始まる | 街頭カーニバルは2月9日で終了 |
 
-シーズンごとに、ケルン・カーニバル祭典委員会（Festkomitee Kölner Karneval）がモットーを決めます。2027年のモットーは、ケルンの言葉で「Morje es, wat do drus mähs!」。「明日（未来）は、あなたがそこから何をつくるか次第」という意味です。委員会は、大きな危機や物価高に嘆くだけでなく、自分で手を動かそうという呼びかけだと説明しています。モットーは、行列の山車や各グループの衣装のテーマにも反映されます（[祭典委員会：2027年のモットー](https://koelnerkarneval.de/session/motto-2027)）。
+ケルンの街頭カーニバルは2月4日（木）に開幕します。幽霊のパレードはその前の土曜、1月30日です。2月6日（土）と間違えやすいのでご注意ください。時刻はすべてケルンの現地時間です。
 
-シーズンの顔は、王子・農夫・乙女の「三人組」（Dreigestirn）です。2027年の三人組には、王子マリウス1世、農夫アレックス、乙女ヨハンナが就任予定と発表されています。乙女の役は、伝統どおり男性が務めます（[祭典委員会：2027年の三人組](https://koelnerkarneval.de/koelner-dreigestirne/koelner-dreigestirn)）。
+[市の主要日程](https://www.stadt-koeln.de/artikel/08212/index.html) · [今季の行事一覧](https://www.koeln.de/karneval/veranstaltungen-termine-karneval/) · [幽霊の行列の最新案内](https://www.geisterzug.de/)
 
-![ラインラントのカーニバルの華やかな衣装と紙吹雪のイメージ](/assets/images/events/cologne-carnival-2026-27-guide-scene-20261202.webp "AI生成の編集イメージ。ラインラントのカーニバルの華やかな衣装と紙吹雪のイメージ。")
+## 街の見どころと会場マップ
 
-## 11月11日（水）：旧市街の広場で迎える11時11分
+木曜の開幕式は旧市街のアルター・マルクト広場、城門前の芝居は南のクロートヴィヒ広場で開かれます。地図の番号は、会場や周辺の目印を示しています。パレードの通過順とは異なります。
 
-シーズン開幕の日、ケルンでは朝から街のあちこちで催しが開かれます。祭典委員会の案内によると、旧市街のホイマルクト広場では、ヴィリー・オスターマン協会による伝統の開幕イベントが9時から、ライン川沿いのタンツブルンネンでは、1823年創立の老舗団体による「カウントダウン」が8時45分から予定されています。ほかにも、醸造所併設の酒場（ブラウハウス）や会館で、昼から夜まで多くの催しがあります。チケットが必要なものもあるので、気になる催しは[祭典委員会の11月11日のページ](https://koelnerkarneval.de/elfterimelften)で確認してください。
+:::carnival-map
 
-旧市街の広場に集まった人たちは、仮装姿で11時11分を待ち、その瞬間に歓声を上げます。地元の楽団の歌を一緒に歌い、知らない人とも肩を組む。平日でも、この日だけは街の空気ががらりと変わります。
+## 城門の芝居、手作りの衣装、風刺の山車
 
-### 混み合う場所と、市が案内している規制
+### 1. クロートヴィヒ広場のゼヴェリン門で、ヤンとグリートに会う [Google マップ](https://www.google.com/maps/search/?api=1&query=50.921939%2C6.959261)
 
-ケルン市は、2026年11月11日にクルト・ハッケンベルク広場、アルター・マルクト、ホイマルクト、ドイツ橋の周辺に大勢の人が集まると見込み、朝6時ごろから22時ごろまで旧市街の道路や広場を順次通行止めにすると案内しています。混雑の状況によっては、市電がホイマルクト停留所やラートハウス停留所に止まらなくなるため、旧市街に向かう人には、ドーム／中央駅、ノイマルクト、ドイツ駅／メッセの各停留所を使うよう呼びかけています（[ケルン市：旧市街周辺の交通規制](https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/stoerungen/10899/index.html)）。
-
-もう一つの中心が、大学に近いツュルピッヒャー通り周辺の学生街（地元の呼び名はKwartier Latäng）です。若い人が非常に多く集まる場所で、市は11月11日の朝6時ごろから深夜まで、周辺の道路を広く通行止めにします（[ケルン市：ツュルピッヒャー通り周辺の交通規制](https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/stoerungen/10900/index.html)）。2026年も入場口を絞って人数を制限し、中心の入口はツュルピッヒャー通りとツュルピッヒャー・ヴァルの角、ほかにローン通りとベートーヴェン通りの角、キフホイザー通りとバルバロッサ広場の付近に設けられます。混み過ぎた場合に備え、大学前の芝生広場が退避用の場所として用意されます（[ケルン市：11月11日の安全対策（2026年）](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/sicher-feiern-am-1111-1)）。
-
-旧市街と学生街に加えて、最近は南部のクロートヴィヒ広場からセヴェリン門、ウビエリングにかけても人が集まるようになっており、市は2026年、この一帯の警備や仮設トイレを増やすとしています。子ども連れや、落ち着いて雰囲気を味わいたい人には、旧市街の催しや地域の小さな集まりのほうが向いています。
-
-:::article-info
-**11月11日のケルン：人が集まる2つの中心**
-
-位置関係を簡略化した概略図です。正確な範囲は市の地図で確認してください
-
-- **旧市街（大聖堂の南、ライン川沿い）** — ホイマルクト／アルター・マルクト ／ クルト・ハッケンベルク広場、ドイツ橋の周辺 ／ ・朝の伝統イベントと11時11分の歓声 ／ ・6時ごろ〜22時ごろ 道路と広場を順次通行止め ／ ・混雑時は市電がホイマルクトなどに止まらない
-- **ツュルピッヒャー通り周辺（学生街）** — ・若い人が非常に多く集まる ／ ・6時ごろ〜深夜 周辺の道路を広く通行止め ／ ・入口を3か所に絞って人数を制限 ／ ・子ども連れには不向き
-- **市が勧める停留所** — ドーム／中央駅・ノイマルクト・ドイツ駅／メッセ
-- **大学そばの緑地（大学前の芝生広場、広島・長崎公園）** — 8時〜22時 ガラス容器の持ち込み・使用禁止（告示済み）
-- 旧市街と学生街は8時〜翌朝8時までガラス禁止。南部は8時〜22時にガラスを控えるよう呼びかけ（2026年の市の発表）。
-
-出典：ケルン市の交通規制の案内、2026年2月5日の告示、11月2日の発表（2026年11月9日参照）
-
-整理：J-Connect。ケルン市の交通規制の案内、2026年2月5日の告示、11月2日の発表に基づく概略図（2026年11月9日参照）。
+:::market-venue-gallery
+![クロートヴィヒ広場の奥に立つゼヴェリン門（2017年）](/assets/images/events/cologne-carnival-gate-01.webp "クロートヴィヒ広場の奥に立つゼヴェリン門（2017年）")
+![放射状に道が延びる広場を真上から。8枚の空撮写真を接合したもの（2020年）](/assets/images/events/cologne-carnival-gate-02.webp "放射状に道が延びる広場を真上から。8枚の空撮写真を接合したもの（2020年）")
+![門に取り付けられたヤン・フォン・ヴェルト騎馬隊の記念板（2021年）](/assets/images/events/cologne-carnival-gate-03.webp "門に取り付けられたヤン・フォン・ヴェルト騎馬隊の記念板（2021年）")
+![ボンナー通りの木々の向こうに見える塔（2023年）](/assets/images/events/cologne-carnival-gate-04.webp "ボンナー通りの木々の向こうに見える塔（2023年）")
 :::
 
-### ガラス瓶の持ち込み禁止
+クロートヴィヒ広場（Chlodwigplatz）にそびえるゼヴェリン門（Severinstorburg）。2月4日（木）、この城門を舞台に、騎馬隊「ヤン・フォン・ヴェルト」がケルンに伝わる恋物語を演じます。将軍になって故郷へ戻ったヤンが、かつて求婚を断られたグリートと再会する場面が見せ場です。
 
-ケルン市は2026年2月5日付の告示で、2026年11月11日の8時から22時まで、大学そばの緑地（大学前の芝生広場や、アーヘン池のある広島・長崎公園など、内側の緑地帯の一部）でガラス容器の持ち込みと使用を禁止しています。告示は、この禁止がツュルピッヒャー通り周辺や旧市街ですでに行われているガラス禁止とは別のものだと説明しています（[ケルン市の告示](https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2026/2026.02.05_0018-01_av_karneval-2026_glasverbot.pdf)）。
+物語の始まりは、二人が働いていた農場です。グリートに振られたヤンは農場を去り、戦場へ。伝説によると、1637年、将軍となったヤンが馬に乗って門をくぐると、そこではグリートがリンゴと栗を売っていました。
 
-旧市街とツュルピッヒャー通り周辺でも、2026年11月11日の朝8時から翌朝8時まで、瓶やグラスなどのガラス容器を持ち込めません。学生街の入口では、瓶の中身をプラスチックの容器に移し替えることができます。南部のクロートヴィヒ広場周辺は禁止ではありませんが、市は8時から22時までガラスを控えるよう呼びかけています。学生街には、スピーカーや手押し車、折りたたみ椅子などの大きな荷物も持ち込めません（[ケルン市：11月11日の安全対策（2026年）](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/sicher-feiern-am-1111-1)）。飲み物はペットボトルや缶にしておくと安心です。
+グリートは目の前の将軍が誰だか分かりません。ヤンが馬を止めて「あのとき、うんと言ってくれていたら」と声をかけると、グリートもひと言。「こうなると知っていたらね」。
 
-## 2月4日〜10日：街頭のカーニバル
+koeln.deの2027年版では、正午に前座が始まり、劇の開演は13時30分ごろです。祭典委員会の通年案内には、劇は正午ごろとあります。どちらの案内でも、劇の後のパレードは14時30分ごろに出発します。直前の告知では「Spill」や「Historienspiel」が劇、「Umzug」がパレードを指します。
 
-年が明けると、会館での「シッツング」（Sitzung、歌や漫談、ダンスの舞台を楽しむ集い）などの屋内の催しが続き、2月の第1木曜日から、いよいよ街頭のカーニバルが始まります。2027年の日程は、ケルン市が次のように案内しています（[ケルン市：カーニバルシーズンの日程](https://www.stadt-koeln.de/artikel/08212/index.html)）。
+[祭典委員会の劇の紹介](https://koelnerkarneval.de/zuege/wieverfastelovendszoch) · [2月4日の時刻案内](https://www.koeln.de/karneval/jan-und-griet/) · [騎馬隊の催事案内](https://www.janvonwerth.de/veranstaltungen)
 
-| 日にち | 出来事 |
+### 日曜のパレードで衣装と看板が語ること
+
+:::market-venue-gallery
+![大聖堂を背に、赤と白の仮装で進む日曜の行列（2012年）](/assets/images/events/cologne-carnival-sunday-01.webp "大聖堂を背に、赤と白の仮装で進む日曜の行列（2012年）")
+![自転車を押して進む緑と黄色のグループ（2012年）](/assets/images/events/cologne-carnival-sunday-02.webp "自転車を押して進む緑と黄色のグループ（2012年）")
+![通りの奥まで続く行列。教会の大きさと見比べてみたい（2012年）](/assets/images/events/cologne-carnival-sunday-03.webp "通りの奥まで続く行列。教会の大きさと見比べてみたい（2012年）")
+![「48組」の文字を掲げて地区の行列がやって来る（2014年）](/assets/images/events/cologne-carnival-sunday-04.webp "「48組」の文字を掲げて地区の行列がやって来る（2014年）")
+![大当たりの絵柄を立体的な衣装にした一団（2014年）](/assets/images/events/cologne-carnival-sunday-05.webp "大当たりの絵柄を立体的な衣装にした一団（2014年）")
+:::
+
+2月7日（日）11時11分に出発するのは、学校と地域のパレード「シュル・ウン・フェーデルスツェーヒ」（Schull- un Veedelszöch）です。ケルンの方言でSchullは「学校」、Veedelは「地元の町内」のこと。子どもたちに交じって、スポーツクラブの仲間や酒場の常連、家族総出のグループも市街地を練り歩きます。
+
+つばの広い帽子をかぶった人が横に並ぶと、胸元の数字がそろって「777」。一人ひとりの衣装を組み合わせて、スロットマシンの大当たりを表現しています。グループの先頭に掲げた看板に、仮装の意味を読み解くヒントが隠れていることも。地元の悩みや社会問題も題材になります。
+
+主催者によると、例年8,000人以上がパレードに参加し、沿道には数十万人が集まります。子ども連れでも最前列を確保できるとは限りません。後ろの方からでも見える大きな帽子や飾りを親子で探す楽しみ方もあります。
+
+主催者のサイトで「Zugweg 2026」と書かれた地図は前回のコースです。2027年の観覧席情報はすでに出ていますが、日曜と月曜では例年、一部の通りが異なります。両日とも同じ場所で見られるかは、それぞれの日付の経路図で確認できます。
+
+[学校と地区の行列の主催団体](https://koelnisches-brauchtum.de/schull-un-veedelszoech.html) · [2月7日の観覧席案内](https://koelnerkarneval.de/session/veranstaltungen/veranstaltung/tribuenen-schull-un-veedelszoech-2026) · [祭典委員会が紹介する見どころ](https://koelnerkarneval.de/zuege/schull-un-veedelszoech)
+
+### バラの月曜日、10時に出発した山車はいつ来る？
+
+:::market-venue-gallery
+![青い制服の隊が乗る山車と、両側から迎える観衆（2019年）](/assets/images/events/cologne-carnival-monday-01.webp "青い制服の隊が乗る山車と、両側から迎える観衆（2019年）")
+![騎馬隊と、それを見下ろす窓辺の人々（2023年）](/assets/images/events/cologne-carnival-monday-02.webp "騎馬隊と、それを見下ろす窓辺の人々（2023年）")
+![大きな飾りをつけた徒歩の一団と、すぐ隣に並ぶ見物客（2023年）](/assets/images/events/cologne-carnival-monday-03.webp "大きな飾りをつけた徒歩の一団と、すぐ隣に並ぶ見物客（2023年）")
+![ゼヴェリン通りに並ぶ山車。2023年当時の経路](/assets/images/events/cologne-carnival-monday-04.webp "ゼヴェリン通りに並ぶ山車。2023年当時の経路")
+![色とりどりの大きな南京錠に扮して歩く人々（2019年）](/assets/images/events/cologne-carnival-monday-05.webp "色とりどりの大きな南京錠に扮して歩く人々（2019年）")
+![建物の上階に届きそうな緑と赤の山車（2019年）](/assets/images/events/cologne-carnival-monday-06.webp "建物の上階に届きそうな緑と赤の山車（2019年）")
+:::
+
+2月8日（月）は「バラの月曜日」（Rosenmontag）。楽隊や騎馬隊、時事問題を風刺する大きな山車が市街地を進みます。午前10時は先頭が出発する時刻です。大聖堂のそばに10時に着いても、すぐに山車を見られるとは限りません。
+
+祭典委員会が掲載しているコースでは、南のゼヴェリン通り（Severinstraße）を出て、ノイマルクトやルドルフ広場を通ります。ホイマルクトや大聖堂、中央駅前を通るのは後半です。2027年の最終ルートと各地点の通過時刻は、現時点では確認できていません。
+
+短時間だけ見るなら、経路図の「Start」に近く、帰りに使う停留所と同じ側の歩道を選ぶと移動が楽です。最後の三人組まで見たい場合は、時間に余裕を。祭典委員会によると、先頭が目の前に来てから最後尾が通り過ぎるまでに約3時間半かかります。
+
+「Persiflagewagen」と呼ばれる風刺の山車は、政治や経済、スポーツからケルンの身近な話題まで取り上げます。大きな顔で見下ろすのは誰か、その手のひらに乗っているのは誰か。ドイツ語の標語が読めなくても、人形の大きさや配置から皮肉が伝わってきます。
+
+沿道で「Kamelle!（カメレ！）」と声が上がると、山車から飴やチョコレートが飛んでくることも。受け取ったお菓子を入れる袋があると便利です。「D’r Prinz kütt!（王子が来るぞ！）」の声が聞こえたら、いよいよフィナーレ。王子・農夫・乙女の三人組が姿を見せます。
+
+[2月8日の出発時刻](https://koelnerkarneval.de/session/veranstaltungen/veranstaltung/koelner-rosenmontagszug-2026) · [行列の経路案内](https://koelnerkarneval.de/zuege/rosenmontagszug/zugweg) · [山車と沿道の楽しみ](https://koelnerkarneval.de/zuege/rosenmontagszug)
+
+### 家族向けの観覧席と車いす席
+
+2月8日（月）は、ホーエンツォレルンリングに子ども用スペースを備えた有料の家族向け観覧席が設けられます。ホイマルクトでは、7日（日）も8日（月）も屋根付きの席で観覧できます。チケットは日付ごとに別売りです。
+
+車いす席については、ラインラント広域連合（LVR）が「Karneval für alle」の窓口で案内しています。月曜のホーエンツォレルンリングでは、家族向けの席とバリアフリー席で申込先が異なります。開催日ごとの空き状況や付き添いの方の席は、LVRにお問い合わせください。
+
+[祭典委員会：観覧席の種類と場所](https://koelnerkarneval.de/aktuelles/ticketverkauf-fuer-sitzungen-und-tribuenen-2027-gestartet) · [LVR：車いす対応の観覧席（開催日別）](https://www.lvr.de/lvr/engagement/karneval-fuer-alle/karten-fuer-menschen-im-rollstuhl/)
+
+### すみれの火曜日から灰の水曜日へ
+
+2月9日は「すみれの火曜日」（Veilchendienstag）。各地区で祭りの最終日を祝い、夜更けには酒場の前で「ヌッベル」と呼ばれるわら人形を燃やす風習があります。祭りの間にみんなが羽目を外したのは、この人形のせいというわけです。翌10日は「灰の水曜日」（Aschermittwoch）。復活祭までの四旬節が始まります。
+
+地区のパレードを探すときは「Veedelszoch」、ヌッベルを燃やす行事なら「Nubbelverbrennung」に、地区名と「2027」を添えて検索すると見つけやすくなります。前年の会場一覧も検索結果に出てくるので、出かける前に開催年をご確認ください。
+
+[ヌッベルの風習と2026年の例](https://www.koeln.de/karneval/nubbelverbrennung-in-koeln/) · [地区の行列の例（2026年）](https://www.koeln.de/karneval/umzuege/ll/karnevalszuege-veedelszuege/)
+
+## 1月30日の夜、自分も幽霊になって歩く
+
+:::market-venue-gallery
+![ケルン方言で「幽霊の行列」と書いた幕の前を行く白いお化け（2026年）](/assets/images/events/cologne-carnival-ghost-01.webp "ケルン方言で「幽霊の行列」と書いた幕の前を行く白いお化け（2026年）")
+![門の下を行く隊列。アイゲルシュタインを通った年（2025年）](/assets/images/events/cologne-carnival-ghost-02.webp "門の下を行く隊列。アイゲルシュタインを通った年（2025年）")
+![暗がりで輪郭が光る道化の仮面（2026年）](/assets/images/events/cologne-carnival-ghost-03.webp "暗がりで輪郭が光る道化の仮面（2026年）")
+![ニッペスの人波に浮かぶ「住まい探し中」のプラカード（2026年）](/assets/images/events/cologne-carnival-ghost-04.webp "ニッペスの人波に浮かぶ「住まい探し中」のプラカード（2026年）")
+![切り抜いた厚紙を使った手作りの仮面（2026年）](/assets/images/events/cologne-carnival-ghost-05.webp "切り抜いた厚紙を使った手作りの仮面（2026年）")
+![白塗りの顔と赤い髪でアコーディオンを奏でる一人（2026年）](/assets/images/events/cologne-carnival-ghost-06.webp "白塗りの顔と赤い髪でアコーディオンを奏でる一人（2026年）")
+:::
+
+仮装して一緒に歩けるのが、ガイスターツーク（Geisterzug）です。音楽は生演奏で、車を使わずに進みます。沿道にお菓子や花束を投げることは禁止されています。
+
+個人で歩くなら事前の申し込みは要りません。白い布をまとった幽霊、目元をくり抜いた厚紙の仮面、暗闇に光る道化の顔。サンバの太鼓に交じって、鍋のふたを打ち鳴らす人もいます。ニッペスで撮影した写真には「Suche Wohnung（住まい探し中）」のプラカードも写っています。
+
+ケルン市の記録によると、最初の「幽霊のパレード」は1860年に開かれました。今の形になったきっかけは、湾岸戦争の影響でバラの月曜日の大パレードが中止になった1991年。反戦デモの参加者と仮装した人たちが一緒に街を歩いたのです。今も社会に向けて声を上げる場であり、毎年のテーマにゆかりのある街角や建物を通るよう、コースも年ごとに変わります。
+
+2027年1月30日（土）は19時にゾルシュトック地区のゴッテスヴェーク（Gottesweg）とフェルディナント・シュミッツ通り（Ferdinand-Schmitz-Straße）の交差点を出発します。南市街（Südstadt）へ向かい、アイアープレッツヒェン（Eierplätzchen）を少し過ぎたマインツァー通り（Mainzer Straße）で終わる予定です。主催者サイトのページ名には「2026」が残っていますが、冒頭の開催案内は2027年1月30日分です。
+
+[幽霊の行列の出発地点を地図で開く](https://www.google.com/maps/search/?api=1&query=Gottesweg+Ferdinand-Schmitz-Stra%C3%9Fe%2C+K%C3%B6ln) · [主催者の次回案内](https://www.geisterzug.de/) · [参加の決まり](https://www.geisterzug.de/geisterzug/zugregeln/) · [現代の行列の始まり](https://koelnerkarneval.de/zuege/geisterzug)
+
+## 出発前に決めること｜休み、帰り道、持ち物
+
+### バラの月曜日は仕事や学校が休み？
+
+2月8日のバラの月曜日は、ノルトライン＝ヴェストファーレン州（NRW）の法定祝日には含まれません。仕事が休みかどうかは勤務先の営業日やシフトで、学校の休みは各校の年間予定表で確認できます。
+
+NRW州では、クリスマス休暇とは別に州共通の冬休みが設けられていません。ただし、2026/27年度には各校が独自に休みにできる日が3日あります。予定表では「bewegliche Ferientage」が目印です。学校が休みでも、学童保育（OGS）の開所日は別に確認が必要です。
+
+[州の祝日法第2条](https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/) · [州教育省の休暇規定](https://bass.schule.nrw/191.htm) · [NRW州の祝日一覧](/germany/ja/living/nrw-public-holidays-2027/) · [学校休暇のカレンダー](/germany/ja/living/nrw-school-holidays-2026-2027/)
+
+### パレード中の待ち合わせと帰りの交通
+
+向かい側の停留所がすぐそこに見えても、パレードの最中は通りを横断できないことがあります。待ち合わせには、通りのどちら側かが分かる建物を目印に。ベビーカーで出かける場合は、坂や段差のほか、途中で人混みを離れられる横道も確かめておくと安心です。
+
+| こんなとき | 事前に決めておくこと |
 | --- | --- |
-| 2027年2月4日（木） | 女性のカーニバルの日（Weiberfastnacht）。街頭のカーニバルが始まる |
-| 2027年2月6日（土） | 夜にガイスターツーク（幽霊の行列） |
-| 2027年2月7日（日） | 学校と地区の行列（Schull- un Veedelszöch） |
-| 2027年2月8日（月） | バラの月曜日（Rosenmontag）。市中心部で大行列 |
-| 2027年2月9日（火） | すみれの火曜日（Veilchendienstag） |
-| 2027年2月10日（水） | 灰の水曜日（Aschermittwoch）。カーニバルが終わる |
+| 小さな子と短時間だけ見たい | 地区の小さなパレードも選択肢に。音が大きすぎたら、次の楽隊が来る前に離れられる場所を選ぶ |
+| 別々に来る人と合流したい | 混雑する沿道に着く前に集合する。連絡が取れなくなった場合に備え、再集合の場所と時刻も決めておく |
+| 帰りの列車が決まっている | 最寄りの停留所まで渡れない場合や、市電が停車しない場合に備え、徒歩で行ける別の停留所も探しておく |
 
-土曜と日曜の日付は、ケルン市が案内している木曜・月曜の日程から数えたものです。
+ケルンの市内交通を運行するKVBの案内で「Haltestelle entfällt」は、その停留所には停まらないという意味です。「Umleitung」は迂回のこと。乗り場が変わっていたら、行き先を見せながら「Wo fährt die Linie jetzt ab?（今、この路線はどこから出ますか）」と聞くと、乗る方向も伝わります。
 
-:::article-info
-**ケルンの街頭カーニバル2027：6日間の流れ**
+[市の道路規制カレンダー](https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/) · [KVBの運行情報](https://www.kvb.koeln/fahrtinfo/betriebslage/)
 
-日ごとに主役が変わる。行列の時間は例年の目安で、直前に公式発表を確認
+### ガラス瓶の持ち込みはいつ、どこで禁止？
 
-- **2/4 木** — 女性のカーニバルの日 ／ 12時ごろ ／ セヴェリン門前で ／ ヤンとグリートの劇 ／ → 市中心部へ行列
-- **2/6 土** — 幽霊の行列 ／ 夜 ／ 幽霊に仮装して ／ 誰でも参加できる ／ ルートは毎年変わる
-- **2/7 日** — 学校と地区の行列 ／ 11時11分ごろから ／ 手づくりの衣装 ／ 沿道に25万人以上
-- **2/8 月** — バラの月曜日 ／ 10時に先頭が出発 ／ 約3時間半 ／ お菓子と花束 ／ 最後に三人組
-- **2/9 火** — すみれの火曜日 ／ 街頭カーニバルの ／ 最終日
-- **2/10 水** — 灰の水曜日 ／ カーニバルが終わり ／ 復活祭前の ／ 断食期間へ
+ケルン市の地図で「Glasverbot」はガラス容器の持ち込みが禁止される区域、「freiwilliger Glasverzicht」は持ち込みを自主的に控えるよう呼びかけている区域です。2026年12月26日時点で掲載されているのは、11月11日の規制図です。2027年2月の対象区域と時間は、出発前に市の最新案内でご確認ください。
 
-出典：ケルン市、ケルン・カーニバル祭典委員会（2026年10月31日参照）。土・日の日付は市が示す木・月の日程から数えたもの
+[市の規制区域図と適用日](https://www.stadt-koeln.de/artikel/07227/index.html)
 
-整理：J-Connect。ケルン市とケルン・カーニバル祭典委員会の案内に基づく（2026年10月31日参照）。
+## 「Kölle Alaaf!」と、王子・農夫・乙女の三人組
+
+:::market-venue-gallery
+![夜の大聖堂を背景に浮かび上がる金色の翼（2013年）](/assets/images/events/cologne-carnival-trio-01.webp "夜の大聖堂を背景に浮かび上がる金色の翼（2013年）")
+![二体の金色の獣を載せて進む山車（2013年）](/assets/images/events/cologne-carnival-trio-02.webp "二体の金色の獣を載せて進む山車（2013年）")
+![大きな赤い球をかたどった山車と沿道の人々（2013年）](/assets/images/events/cologne-carnival-trio-03.webp "大きな赤い球をかたどった山車と沿道の人々（2013年）")
 :::
 
-### 女性のカーニバルの日：南の門で演じられる、ヤンとグリートの物語
+ケルンでカーニバルを楽しむ人を「ジェック」（Jeck）と呼びます。沿道では帽子をかぶったり、赤い鼻をつけたりするだけでも仮装を楽しめます。「Kölle Alaaf!（ケレ・アラーフ！）」はケルンをたたえる掛け声。三人組や音楽家が舞台に登場するときや退場するときに、会場が声を合わせて3回繰り返します。
 
-2月4日（木）は、街頭のカーニバルが始まる日です。南部のクロートヴィヒ広場にあるセヴェリン門の前では、昼12時ごろから、騎馬隊の団体が「ヤンとグリート」の歴史劇を演じます（[祭典委員会：女性のカーニバルの日の行列](https://koelnerkarneval.de/zuege/wieverfastelovendszoch)）。
+今季の三人組「ドライゲシュティルン」（Dreigestirn）に選ばれたのは、王子マリウス1世、農夫アレックス、乙女ヨハンナです。ケルンでは伝統的に男性が乙女役を務めます。今回の乙女役、マクシミリアン・ロートが選んだ「ヨハンナ」は、大切な祖母の名前です。
 
-物語はこうです。農家の下働きのヤンは、同じく下働きの娘グリートに求婚しますが、断られてしまいます。失意のヤンは戦争に出て、1637年、勲章をたくさんつけた将軍として馬に乗り、この門からケルンに戻ってきます。門の前でリンゴと栗を売っていたグリートは、彼が誰だか分かりません。ヤンが「グリート、あのとき結婚してくれていたら」と言うと、グリートは「知っていたらね」と答える――という、少し切ない話です。祭典委員会は、この伝説を「大聖堂やケルシュ、ライン川と同じくらいケルンらしいもの」と紹介しています。
+王子役のマリウス・ヴァレンボルンは、2004年に義父が王子を務めたとき、その山車に乗せてもらいました。いつか自分も王子としてあの場所に立ちたい。20年以上抱いてきた夢が今季、かないます。
 
-劇のあとは、行列がセヴェリン通りから市中心部へ向かいます。
+今季のモットーは、ケルンの方言で「Morje es, wat do drus mähs!（明日は自分たちの手でつくるもの）」。祭典委員会は、仲間と衣装を翌年も使えるように工夫したり、学校で方言の歌を次の世代に伝えたりすることを例に挙げています。
 
-### 土曜の夜：幽霊の行列
+| 沿道で聞く言葉 | 意味と使われ方 |
+| --- | --- |
+| Kamelle（カメレ） | パレードの参加者が沿道に投げる飴やチョコレートなどのお菓子 |
+| Strüßje（シュトリュースイェ） | パレードの参加者が沿道の人に手渡す小さな花束 |
+| Bützje（ビュッツイェ） | 頬に軽くキスすること。応じたくないときは手を振るだけでも大丈夫 |
+| Kölsch（ケルシュ） | カーニバルの歌にも登場するケルンの方言。地元のビールも同じ名前 |
 
-2月6日（土）の夜には、「ガイスターツーク」（Geisterzug、幽霊の行列）があります。ケルン市によると、最初の幽霊の行列は1860年に生まれました（[ケルン市：カーニバルの歴史](https://www.stadt-koeln.de/artikel/05206/index.html)）。今の形になったのは1991年で、湾岸戦争でバラの月曜日の行列が中止された年に、戦争に反対するデモとカーニバルの人たちが一緒に街を歩いたのが始まりです。
+[2027年のモットー](https://koelnerkarneval.de/session/motto-2027) · [三人組の紹介](https://koelnerkarneval.de/koelner-dreigestirne/koelner-dreigestirn) · [祭典委員会の用語集](https://koelnerkarneval.de/glossar)
 
-誰でも申し込みなしで、幽霊や暗い姿に仮装して参加できます。毎年、時事問題にちなんだテーマがあり、ルートもテーマにゆかりのある場所を通るよう毎年変わります。車は参加できず、電子音楽も好まれません（[祭典委員会：ガイスターツーク](https://koelnerkarneval.de/zuege/geisterzug)）。にぎやかな昼の行列とは違う、手づくりの夜のカーニバルです。
+## 2026年11月11日の開幕を振り返る
 
-### 日曜：学校と地区の行列
+ケルンで初めてバラの月曜日のパレードが開かれたのは、1823年2月10日です。今季は2026年11月11日（水）11時11分に開幕しました。2月の街頭カーニバルを迎えるまで、各地のホールでは歌や漫談、ダンスを楽しむ「シッツング」（Sitzung）が開かれます。
 
-2月7日（日）の「学校と地区の行列」は、ケルンのカーニバルの中でも、地元の人に特に愛されている行列です。祭典委員会によると、例年11時11分ごろに出発し、8,000人以上が参加、沿道には25万人以上が集まります。ルートは、翌日のバラの月曜日の行列とほぼ同じです（[祭典委員会：学校と地区の行列](https://koelnerkarneval.de/zuege/schull-un-veedelszoech)）。
+### 2. 旧市街のホイマルクト広場で迎えた11時11分 [Google マップ](https://www.google.com/maps/search/?api=1&query=50.936215%2C6.960713)
 
-見どころは、手づくりの衣装です。学校や地区の団体だけでなく、行きつけの店の仲間、スポーツクラブ、大家族などがグループをつくり、ときに社会を風刺するテーマで仮装して歩きます。審査で選ばれたグループは、翌日のバラの月曜日の行列にも参加できます。豪華な山車より人の工夫を見たい人には、この日がおすすめです。
+11時11分の開幕を前に、ライン川の両岸で催しがありました。祭典委員会の案内では、旧市街のホイマルクト広場でヴィリー・オスターマン協会の催しが始まるのは午前9時。対岸のタンツブルンネンでは、さらに早い午前8時45分からの予定でした。
 
-### バラの月曜日：ケルン最大の行列
+ケルン市はアルター・マルクトやドイツ橋（Deutzer Brücke）を含む旧市街の一部で、6時ごろから22時ごろまで交通規制を予定していました。混雑時は市電がホイマルクトなどに停まらない可能性があるため、市は大聖堂・中央駅、ノイマルクト、ドイツ駅・メッセの各停留所の利用を勧めていました。
 
-2月8日（月）のバラの月曜日の行列は、カーニバルの最大の山場です。祭典委員会の案内では、行列の先頭は10時に南部のセヴェリン通りを出発し、旧市街やノイマルクト、リングと呼ばれる環状通りなど、市中心部をぐるりと回ります（[祭典委員会：行列のルート](https://koelnerkarneval.de/zuege/rosenmontagszug/zugweg)）。2027年のルートと時間は、直前に公式ページで確認してください。
+[開幕日の催し](https://koelnerkarneval.de/session/veranstaltungen) · [旧市街の交通案内（11月）](https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/stoerungen/10899/index.html)
 
-行列には、カーニバルの団体、制服姿の伝統的な隊、騎馬隊、国内外の楽団が加わり、約3時間半かけて沿道の前を通り過ぎます。政治や社会、スポーツ、街の話題を風刺した山車も、この行列の名物です（[祭典委員会：バラの月曜日の行列](https://koelnerkarneval.de/zuege/rosenmontagszug)）。
+### 3. 学生街のラーテナウ広場まで広がった規制計画 [Google マップ](https://www.google.com/maps/search/?api=1&query=50.931111%2C6.936111)
 
-沿道で待つ楽しみは、山車や行列の参加者から投げられたり、手渡されたりするものです。
+ツュルピッヒャー通りを中心とする学生街「クヴァルティエ・ラテング」（Kwartier Latäng）では、ラーテナウ広場の周辺も交通規制の対象になりました。一部の道路は朝6時ごろから翌日の午前2〜4時ごろまで通行止めになる予定でした。市は入場口を3か所に絞り、スピーカーや手押し車、折りたたみ椅子などの持ち込みを制限すると発表しました。
 
-- **カメレ（Kamelle）**：飴やお菓子のこと。小さなチョコレートも投げられます。
-- **シュトリュースイェ（Strüßje）**：小さな花束。行列の参加者が沿道の人に手渡します。
-- **ビュッツイェ（Bützje）**：頬への軽いキス。カーニバルならではの親しみのあいさつですが、苦手なら笑顔で手を振るだけで十分です。
+11月11日、旧市街と学生街の指定区域では、朝8時から翌朝8時までガラス容器の持ち込みが禁止されました。大学前の芝生広場や広島・長崎公園の指定区域では、当日の8時から22時までです。同じ時間帯、南のクロートヴィヒ広場周辺では自主的に持ち込みを控えるよう呼びかけがありました。
 
-行列の最後に「王子が来たぞ！」という声が上がると、三人組を乗せた山車が登場し、行列は締めくくりを迎えます。三人組が街の人々の前に姿を見せる、シーズン最後の舞台です。
+[学生街の交通案内（11月）](https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/stoerungen/10900/index.html) · [11月2日の市発表](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/sicher-feiern-am-1111-1) · [緑地に関する2026年の告示（PDF）](https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2026/2026.02.05_0018-01_av_karneval-2026_glasverbot.pdf)
 
-## 衣装と掛け声、そして「ケルシュ」
+ケルンの「アラーフ！」に対し、隣町デュッセルドルフの掛け声は「ヘラウ！」。街によって掛け声が違う理由や、開幕の日時に「11」が並ぶいわれは、別の記事で紹介しています。
 
-ケルンのカーニバルで、仮装は見る側の楽しみでもあります。本格的な衣装でなくても、帽子やかつら、顔に描く小さな模様だけで街の空気に溶け込めます。
+[ケルン市がたどる祭りの歴史](https://www.stadt-koeln.de/artikel/05206/index.html) · [11月11日と掛け声の由来](/germany/ja/events/columns/rhineland-carnival-11-11/) · [デュッセルドルフのカーニバル](/germany/ja/events/duesseldorf-carnival-2026-27-guide/) · [ケルン街歩きガイド](/germany/ja/living/cologne-city-guide/)
 
-掛け声は「アラーフ！」。祭典委員会は、ケルンの街をたたえる言葉だと説明しています。催しでは、三人組や出演者を迎えるときに3回唱えるのが習わしです。由来については[コラム](/germany/ja/events/columns/rhineland-carnival-11-11/)で紹介しています。
-
-カーニバルの歌は、多くがケルンの方言「ケルシュ」（Kölsch）で歌われます。同じ名前のケルンのビールもあり、ブラウハウスでの開幕イベントは、この街らしい祝い方の一つです。2027年のモットーについて祭典委員会は、方言や歌を次の世代へ伝える取り組みも、未来をつくる活動の例として挙げています。
-
-## 行く前に知っておきたいこと
-
-- **祝日ではありません**：バラの月曜日は、NRW州の法定祝日ではありません。勤務先によって休みになるかどうかは異なります。祝日の一覧は「[NRWの祝日2027年](/germany/ja/living/nrw-public-holidays-2027/)」で確認できます。
-- **学校休暇でもありません**：NRW州は2027年に独立した冬休みを設けていません（[NRWの学校休暇2026/2027](/germany/ja/living/nrw-school-holidays-2026-2027/)）。学校が独自に休みにする場合があるため、学校の年間予定を確認してください。
-- **ガラス瓶に注意**：11月11日だけでなく、2月の街頭カーニバルでも、ケルン市は例年ガラス容器の持ち込み禁止区域を設けています。2027年2月の内容は、市の告示を確認してください。
-- **混雑を避けたい場合**：子ども連れなら、日曜の学校と地区の行列や、各地区の小さな行列から始めるのがおすすめです。11月11日のツュルピッヒャー通り周辺と、2月4日の旧市街は、特に混み合います。
-
-## 誰に向いている？
-
-- **ケルンの文化を肌で感じたい人**：11月11日の旧市街か、日曜の学校と地区の行列がおすすめです。
-- **カーニバルを一度きちんと見てみたい人**：バラの月曜日の行列は、山車と楽団、投げられるお菓子と、カーニバルの要素が一度に味わえます。
-- **少し違う角度から見たい人**：土曜夜の幽霊の行列や、女性のカーニバルの日のヤンとグリートの劇は、ケルンの歴史と遊び心がよく分かる行事です。
-
-隣町デュッセルドルフのカーニバルは、掛け声も主役も違います。比べてみたい人は「[デュッセルドルフのカーニバル2026/27](/germany/ja/events/duesseldorf-carnival-2026-27-guide/)」も参考にしてください。
-
-## 参考情報（2026年11月9日参照）
-
-- [ケルン市：カーニバルシーズンの日程](https://www.stadt-koeln.de/artikel/08212/index.html)
-- [ケルン市：11月11日の旧市街周辺の交通規制（2026年）](https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/stoerungen/10899/index.html)
-- [ケルン市：11月11日のツュルピッヒャー通り周辺の交通規制（2026年）](https://www.stadt-koeln.de/leben-in-koeln/verkehr/verkehrskalender/stoerungen/10900/index.html)
-- [ケルン市：11月11日の安全対策・ガラス禁止・入場制限（2026年11月2日発表）](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/sicher-feiern-am-1111-1)
-- [ケルン市：ガラス容器の持ち込み禁止に関する一般処分（2026年2月5日告示）](https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2026/2026.02.05_0018-01_av_karneval-2026_glasverbot.pdf)
-- [ケルン市：ケルンのカーニバルの歴史](https://www.stadt-koeln.de/artikel/05206/index.html)
-- [ケルン・カーニバル祭典委員会：11月11日のケルン](https://koelnerkarneval.de/elfterimelften)
-- [ケルン・カーニバル祭典委員会：2027年のモットー](https://koelnerkarneval.de/session/motto-2027)
-- [ケルン・カーニバル祭典委員会：2027年の三人組（就任予定）](https://koelnerkarneval.de/koelner-dreigestirne/koelner-dreigestirn)
-- [ケルン・カーニバル祭典委員会：女性のカーニバルの日の行列](https://koelnerkarneval.de/zuege/wieverfastelovendszoch)
-- [ケルン・カーニバル祭典委員会：ガイスターツーク](https://koelnerkarneval.de/zuege/geisterzug)
-- [ケルン・カーニバル祭典委員会：学校と地区の行列](https://koelnerkarneval.de/zuege/schull-un-veedelszoech)
-- [ケルン・カーニバル祭典委員会：バラの月曜日の行列](https://koelnerkarneval.de/zuege/rosenmontagszug)
-- [ケルン・カーニバル祭典委員会：バラの月曜日の行列のルート](https://koelnerkarneval.de/zuege/rosenmontagszug/zugweg)
+開催情報は2026年12月26日に確認しました。写真は過去の行事や街並みの記録です。

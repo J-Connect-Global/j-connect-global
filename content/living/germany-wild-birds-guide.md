@@ -8,7 +8,7 @@ summary: "ドイツ西部の街、公園、川辺でよく出会う野鳥を、�
 status: "published"
 published: true
 published_at: "2026-08-05"
-updated_at: "2026-11-30"
+updated_at: "2026-12-26"
 last_verified: "2026-08-30"
 next_review: "2027-02-28"
 canonical_url: "/germany/ja/living/germany-wild-birds-guide/"
@@ -150,7 +150,7 @@ note: 動きが速いため、色より体形と群れ方が分かりやすい�
 
 灰色の大きな体、長い脚とくちばしを持ち、水辺でほとんど動かず魚を待ちます。飛ぶときは首を縮めるため、首を伸ばして飛ぶコウノトリ類と見分けられます。大都市の小さな池にも現れ、都市の水辺が魚や両生類を支えていることを教えてくれます。
 
-![水辺に立つ長い首のアオサギ](/assets/images/living/grey-heron-waterside-editorial-photo.webp "水辺で静かに立っているアオサギ（2022年撮影）（撮影：J-Connect編集部）")
+![水辺に立つ長い首のアオサギ](/assets/images/living/grey-heron-waterside-editorial-photo.webp "水辺に立つアオサギ（2022年撮影）（撮影：J-Connect編集部）")
 
 ### カワセミ
 
@@ -248,7 +248,7 @@ note: 飼育個体に由来する都市の個体群です。
 
 ![NRWの湖畔で自然を観察する人々](/assets/images/living/nrw-lakeside-short-loop-editorial-v1.webp "AI生成の編集イメージ。実在の公園、観察者、鳥ではありません。")
 
-![ナイルガンの親鳥の下に集まるひな](/assets/images/living/egyptian-goose-goslings-editorial-photo.webp "ひなが親鳥の体の下に集まる様子（2022年撮影）（撮影：J-Connect編集部）")
+![ナイルガンの親鳥の下に集まるひな](/assets/images/living/egyptian-goose-goslings-editorial-photo.webp "親鳥の下に集まるひな（2022年撮影）（撮影：J-Connect編集部）")
 
 ![独特の目の周りの模様を持つナイルガンのつがい](/assets/images/living/egyptian-goose-pair-editorial-photo.webp "独特の目の周りの模様を持つナイルガンのつがい（2022年撮影）（撮影：J-Connect編集部）")
 
@@ -261,6 +261,14 @@ note: 飼育個体に由来する都市の個体群です。
 水鳥へパンを与えるのは避けてください。鳥の栄養に適さず、食べ残しが水質悪化やネズミの増加につながります。観察だけでも、羽づくろい、縄張り争い、子育てなど十分に多くの行動を見られます。
 
 野鳥の名前をすべて暗記する必要はありません。「地面」「木の幹」「水面」「上空」のどこで何をしていたかを覚えると、次に同じ鳥へ会ったとき、街の風景が少し詳しく見えるようになります。
+
+葉が落ちた後、前は見えなかった枝のどこに鳥が止まるか、同じ場所から見上げてみましょう。
+
+[同じ道で季節を比べる森歩き](/germany/ja/events/columns/germany-autumn-forest-walk/)
+
+同じ鳥が餌場に戻ってきたときに迷ったら、調査の数え方を確認してから記録しましょう。
+
+[冬の野鳥調査の数え方](/germany/ja/events/germany-winter-bird-count-2027/)
 
 ## 公式・専門情報
 

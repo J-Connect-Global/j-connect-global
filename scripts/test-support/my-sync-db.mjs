@@ -8,8 +8,11 @@ export async function database() {
   await db.exec(`
     create role anon; create role authenticated;
     create schema auth;
-    create table auth.users(id uuid primary key);
-    create table auth.sessions(id uuid primary key, user_id uuid references auth.users on delete cascade);
+    create table auth.users(
+      id uuid primary key, email text, created_at timestamptz not null default now(), last_sign_in_at timestamptz,
+      is_anonymous boolean not null default false, deleted_at timestamptz
+    );
+    create table auth.sessions(id uuid primary key, user_id uuid references auth.users on delete cascade, not_after timestamptz);
     create function auth.jwt() returns jsonb language sql as $$select current_setting('request.jwt.claims',true)::jsonb$$;
     create function auth.uid() returns uuid language sql as $$select (auth.jwt()->>'sub')::uuid$$;
   `);
@@ -20,7 +23,7 @@ export async function database() {
       const session_id = randomUUID();
       await db.query('insert into auth.users values ($1) on conflict do nothing',[uid]);
       await db.query('insert into auth.sessions values ($1,$2)',[session_id,uid]);
-      return {sub:uid, session_id};
+      return {sub:uid, session_id, exp:Math.floor(Date.now() / 1000) + 3600};
     },
     async as(claims, sql, args = []) {
       return db.transaction(async tx => {

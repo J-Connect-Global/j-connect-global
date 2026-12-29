@@ -20,7 +20,7 @@
     { key: "scene", input: "session-scene", fieldset: "#flashcardsStudyScenes", kinds: ["cefr-all", "cefr-level"] }
   ];
 
-  function create({ root, storage, emptyProgress, selectedValue, cardFacets }) {
+  function create({ root, storage, emptyProgress, selectedValue, translatedDirection, cardFacets }) {
     const inputs = Array.from(root.querySelectorAll('input[name="session-target"]'));
     const facetInputs = new Map(facets.map(facet => [facet.key, Array.from(root.querySelectorAll(`input[name="${facet.input}"]`))]));
     const summary = root.querySelector("#flashcardsStartSummary");
@@ -88,7 +88,7 @@
       const sizeValue = selectedValue("session-size") || "10";
       const size = sizeValue === "all" ? available : Math.min(Number(sizeValue), available);
       const order = selectedValue("session-order") === "shuffle" ? "Shuffle" : "Deck order";
-      const direction = selectedValue("session-direction") === "ja-de" ? "JA → DE" : "DE → JA";
+      const direction = translatedDirection?.(selectedValue("session-direction")) || (selectedValue("session-direction") === "ja-de" ? "JA → DE" : "DE → JA");
       const facetLabels = facets
         .filter(facet => selection[facet.key] !== "all")
         .map(facet => facetInputs.get(facet.key).find(input => input.checked)?.dataset.label || selection[facet.key]);

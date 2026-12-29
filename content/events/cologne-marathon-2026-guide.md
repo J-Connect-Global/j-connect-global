@@ -7,9 +7,9 @@ city: "Köln"
 location: "ケルン市内コース"
 event_date: "2026-10-04"
 published_at: "2026-08-29"
-updated_at: "2026-11-29"
-last_verified: "2026-08-29"
-next_review: "2026-10-03"
+updated_at: "2026-12-27"
+last_verified: "2026-12-26"
+next_review: "2027-03-01"
 summary: "2026年10月4日のケルンマラソンを、市民ランナーの挑戦、沿道の応援、街路が一日だけ共有空間になる都市文化として紹介。走らない人にも見える大会の魅力を解説します。"
 tags: ["ケルンマラソン", "ケルン", "市民スポーツ", "沿道応援", "都市文化", "ランニング"]
 status: "published"
@@ -28,9 +28,23 @@ official_sources:
     url: "https://generali-koeln-marathon.de/en/events/marathon/"
   - title: "Generali Köln Marathon：申込案内"
     url: "https://generali-koeln-marathon.de/en/registration/"
+  - title: "ケルンマラソン2027 ハーフの完売発表"
+    url: "https://generali-koeln-marathon.de/halbmarathon-ausgebucht-in-nur-vier-tagen/"
+  - title: "ケルンマラソン2027 公式枠交換"
+    url: "https://generali-koeln-marathon.de/startplatzboerse/"
 ---
 
 # ケルンマラソン2026｜街がコースになる日を走る・応援する
+
+2026年大会は終了しました。次回は2027年10月3日です。応援する人は、ランナーの出発時刻を聞いてから観戦地点までの距離を確認しましょう。スタートから10キロの地点なら、1キロ6分で走る人が通過する目安は本人の出発から約1時間後です。
+
+[ケルンマラソンの次回大会案内](https://generali-koeln-marathon.de/en/)
+
+出場する方へ。2027年のハーフは通常枠が完売しました。譲渡枠を探すときは、主催者の公式枠交換ページ「Startplatzbörse」で「Generali Köln Halbmarathon」を確認してください。空きがないと、その種目は表示されません。フルマラソン枠はハーフには変更できません。公式の枠交換は2027年8月31日までです。
+
+[ケルンマラソン2027 ハーフの完売発表](https://generali-koeln-marathon.de/halbmarathon-ausgebucht-in-nur-vier-tagen/)
+
+[ケルンマラソン2027 公式枠交換](https://generali-koeln-marathon.de/startplatzboerse/)
 
 この記事は、2026年10月4日のケルンマラソンを、ランナーだけの競技ではなく、沿道の観客、ボランティア、住民が街を共有する一日として紹介します。走る人、知人を応援する人、偶然大会に出会う住民に向け、ケルンらしい見どころと市民マラソンの文化を説明します。記録や交通対策だけでなく、なぜ多くの人がこの長い道のりを一緒に祝うのかが分かります。
 
@@ -89,6 +103,8 @@ official_sources:
 人混みや大きな音が苦手な人は、コースから離れた時間を選ぶほうが快適です。
 
 2027年の参加費、ゼッケン配送、応援場所を比較するなら、[ヨーロッパの絶景マラソン完全ガイドのケルン大会欄](/germany/ja/events/europe-scenic-marathons/#ケルンマラソン)をご覧ください。
+
+応援する人は[ケルンマラソンの大会サイト](https://generali-koeln-marathon.de/en/)で参加者の種目を確かめ、コースを横断せずに合流できる場所を決めておきましょう。
 
 ## まとめ
 

@@ -55,6 +55,8 @@
   "教材データの形式が正しくありません。": "The deck data format is invalid.",
   "教材データを読み込めませんでした。時間を置いて再度お試しください。": "Couldn’t load the decks. Please try again later.",
   "読み込みに失敗しました。": "Couldn’t load the data.",
+  "単語": "Word",
+  "熟語": "Phrase",
   "名詞": "Noun",
   "動詞": "Verb",
   "形容詞": "Adjective",

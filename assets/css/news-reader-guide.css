@@ -1,0 +1,16 @@
+.reader-guide{margin:1.2rem 0 2rem;display:grid;gap:.8rem;overflow-wrap:anywhere}
+.reader-choices{grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr))}
+.reader-guide>div,.reader-guide details{border:1px solid color-mix(in srgb,currentColor 18%,transparent);border-radius:14px;background:color-mix(in srgb,#449bac 6%,transparent);min-width:0}
+.reader-choices>div{padding:1rem;border-top:4px solid #168379}
+.reader-choices>div:nth-child(3n+2){border-top-color:#4073b2}
+.reader-choices>div:nth-child(3n){border-top-color:#c08329}
+.reader-choices span,.reader-choices strong{display:block;line-height:1.5}
+.reader-choices span{font-size:.9rem;font-weight:650;letter-spacing:.025em}
+.reader-choices strong{margin-top:.45rem;font-size:1.17rem}
+.reader-guide.reader-guide p{margin:.5rem 0 0;font-size:1rem;line-height:1.75}
+.reader-answers summary{padding:1rem;cursor:pointer;font-weight:700;line-height:1.6}
+.reader-answers summary::marker{color:#168379}
+.reader-answers details[open]{padding-bottom:1rem}
+.reader-answers details[open] summary{border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}
+.reader-answers.reader-answers p{padding:0 1rem}
+@media print{.reader-answers details>*{display:block}}

@@ -539,37 +539,41 @@ for (const [relative, asset] of [
   assert.match(html, /AI生成の編集イメージ/, `${relative} does not label its generated editorial photography`);
 }
 const tourismEditorialImages = [
-  ['bremen-weekend-trip', 'bremen-schnoor-walk-editorial-v1'],
+  ['bremen-weekend-trip', 'bremen-schnoor-cobbled-lane-2024', 1280, 1920, 0],
   ['brussels-weekend-trip', 'brussels-sablon-walk-editorial-v1'],
   ['copenhagen-weekend-trip', 'copenhagen-christianshavn-bike-editorial-v1'],
-  ['hamburg-weekend-trip', 'hamburg-harbour-ferry-editorial-v1'],
-  ['krakow-weekend-trip', 'krakow-kazimierz-courtyard-editorial-v1'],
+  ['hamburg-weekend-trip', 'hamburg-route62-altona-fog-2024', 1280, 966, 0, 'Minderbinder'],
+  ['krakow-weekend-trip', 'krakow-szeroka-street-2020', 960, 522, 0, 'Zygmunt Put'],
   ['london-weekend-trip', 'london-contactless-gates-editorial-v1'],
-  ['munich-weekend-trip', 'munich-isar-rest-editorial-v1'],
+  ['munich-weekend-trip', 'munich-isar-reichenbach-2024', 1280, 853, 0, 'Strubbl'],
   ['paris-weekend-trip', 'paris-seine-walking-break-editorial-v1'],
-  ['prague-weekend-trip', 'prague-mala-strana-tram-editorial-v1'],
-  ['warsaw-weekend-trip', 'warsaw-vistula-promenade-editorial-v1'],
+  ['prague-weekend-trip', 'prague-mala-strana-tram-2012', 960, 639, 0, 'Mstyslav Chernov'],
+  ['prague-weekend-trip', 'prague-astronomical-clock-2016', 1000, 764, 0, 'Alvesgaspar'],
+  ['prague-weekend-trip', 'prague-charles-bridge-2018', 1000, 750, 0, 'Andrzej19'],
+  ['warsaw-weekend-trip', 'warsaw-vistula-boulevards-2017', 960, 597, 0, 'Tadeusz Rudzki'],
   ['aachen-day-trip', 'aachen-printen-break-editorial-v1'],
-  ['amsterdam-weekend-trip', 'amsterdam-bike-lane-crossing-editorial-v1'],
-  ['berlin-weekend-trip', 'berlin-transit-transfer-editorial-v1'],
+  ['amsterdam-weekend-trip', 'amsterdam-canal-bicycles-night-2024', 1280, 1707, 0, 'Tetiana Stepanets'],
+  ['berlin-weekend-trip', 'berlin-hbf-europaplatz-december-2023', 1280, 960, 0, 'JoachimKohler-HB'],
   ['cologne-city-guide', 'cologne-rhine-handsfree-walk-editorial-v1'],
+  ['cologne-city-guide', 'cologne-fischmarkt-aerial-2021', 1280, 853, 1, '© Raimond Spekking'],
   ['cologne-family-trip', 'cologne-rheinpark-family-rest-editorial-v1'],
   ['duesseldorf-family-trip', 'duesseldorf-family-park-rest-editorial-v1'],
-  ['nrw-nature-relax-guide', 'nrw-lakeside-short-loop-editorial-v1'],
-  ['rhine-river-relax-guide', 'rhine-regional-train-walk-editorial-v1'],
-  ['strasbourg-weekend-trip', 'strasbourg-tram-arrival-editorial-v1']
+  ['nrw-nature-relax-guide', 'nrw-fuehlinger-regatta-water-2019', 1280, 853, 0, 'dronepicr'],
+  ['rhine-river-relax-guide', 'rhine-bacharach-right-bank-freight-2015', 1280, 720, 0, 'Markus Trienke'],
+  ['strasbourg-weekend-trip', 'strasbourg-homme-de-fer-tram-stop-2022', 1280, 853, 0, 'Amaury Belle']
 ];
 const buildContentSource = read('scripts/build-content.mjs');
 assert.match(buildContentSource, /function resolveLocalInlineWebpVariant\(src\)/, 'generic local inline WebP variant detection is missing');
-for (const [slug, asset] of tourismEditorialImages) {
+for (const [slug, asset, width = 1440, height = 810, editorialDisclosureCount = 1, author] of tourismEditorialImages) {
   assert.equal(buildContentSource.includes(asset), false, `${asset} must not be hard-coded in the responsive renderer`);
   const relative = `germany/ja/living/${slug}/index.html`;
   const html = read(relative);
   const assetBase = `/assets/images/living/${asset}`;
   assert.match(html, new RegExp(`<source media="\\(max-width: 600px\\)" srcset="${assetBase}-480w\\.webp">`), `${relative} is missing its 480px mobile source`);
   assert.match(html, new RegExp(`<source media="\\(max-width: 960px\\)" srcset="${assetBase}-768w\\.webp">`), `${relative} is missing its 768px tablet source`);
-  assert.match(html, new RegExp(`<img src="${assetBase}\\.webp"[^>]*width="1440" height="810"[^>]*srcset="[^"]*${assetBase}-480w\\.webp 480w[^"]*${assetBase}-768w\\.webp 768w[^"]*${assetBase}\\.webp 1440w"[^>]*sizes="[^"]+"[^>]*loading="lazy" decoding="async">`), `${relative} is missing generic responsive inline image markup`);
-  assert.equal((html.match(/AI生成の編集イメージ。実際の現地写真ではありません。/g) || []).length, 1, `${relative} must disclose its editorial image exactly once`);
+  assert.match(html, new RegExp(`<img src="${assetBase}\\.webp"[^>]*width="${width}" height="${height}"[^>]*srcset="[^"]*${assetBase}-480w\\.webp 480w[^"]*${assetBase}-768w\\.webp 768w[^"]*${assetBase}\\.webp ${width}w"[^>]*sizes="[^"]+"[^>]*loading="lazy" decoding="async">`), `${relative} is missing generic responsive inline image markup`);
+  assert.equal((html.match(/AI生成の編集イメージ。実際の現地写真ではありません。/g) || []).length, editorialDisclosureCount, `${relative} has an unexpected number of editorial image disclosures`);
+  if (author) assert.ok(html.includes(`作者：${author}`), `${relative} is missing the field photo credit`);
 }
 for (const relative of ["germany/ja/index.html", "germany/ja/community/index.html", "germany/ja/jobs/index.html"]) {
   const source = read(relative);
@@ -695,7 +699,11 @@ for (const [type, backText] of [
     const mobileTocCount = (html.match(/<details class="article-mobile-toc">/g) || []).length;
     const sidebarTocCount = (html.match(/<section class="article-sidebar-card article-sidebar-toc">/g) || []).length;
     const sharedTocCount = (html.match(/<nav class="reader-contents article-sidebar-toc"/g) || []).length;
-    assert.equal(sharedTocCount, item.editorial_layout === 'illustrated-guide' ? 1 : 0, `${type}/${item.slug} has an invalid shared table of contents`);
+    assert.equal(sharedTocCount, 0, `${type}/${item.slug} has a legacy floating table of contents`);
+    if (item.editorial_layout === 'illustrated-guide') {
+      assert.equal(sidebarTocCount, 1, `${type}/${item.slug} must use a dedicated desktop TOC`);
+      assert.equal(mobileTocCount, 1, `${type}/${item.slug} must use a collapsible mobile TOC`);
+    }
     assert.ok(mobileTocCount <= 1, `${type}/${item.slug} has duplicate mobile tables of contents`);
     assert.equal((html.match(/<details class="article-mobile-toc" open>/g) || []).length, 0, `${type}/${item.slug} opens the mobile TOC by default`);
     assert.equal(sidebarTocCount, mobileTocCount, `${type}/${item.slug} must render matching desktop and mobile TOCs`);
@@ -742,5 +750,4 @@ assert.equal(normalizedReplies.length,1);
 assert.deepEqual(Object.keys(normalizedReplies[0]).sort(),['id','post_id','nickname','body','reply_to','published_at','is_post_author','number','deleted','reply_to_number'].sort());
 assertNoPrivateFields(normalizedReplies);
 assert.equal(normalizePublicReplies([replyDto],'question-safe','譲ります').length,1);
-const tombstone = normalizePublicReplies([{...replyDto,number:3,deleted:true,body:'',nickname:'削除済み'}],'question-safe','友達募集')[0];
-assert.equal(tombstone.number,3);assert.equal(tombstone.body,'');assert.equal(tombstone.deleted,true);
+assert.deepEqual(normalizePublicReplies([{...replyDto,number:3,deleted:true,body:'',nickname:'削除済み'}],'question-safe','友達募集'),[]);

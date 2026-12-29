@@ -7,10 +7,10 @@ content_type: "news"
 area: "ドイツ / EU"
 event_date: "2026-07-31適用"
 published_at: "2026-08-01"
-updated_at: "2026-08-30"
-last_verified: "2026-08-08"
-next_review: "2026-11-01"
-summary: "EUの修理促進ルールが2026年7月31日から適用。無料修理の制度ではない点、販売店への法定請求とメーカーへの有料修理の違い、見積り・データ保護・買替え判断を消費者向けに解説します。"
+updated_at: "2026-12-27"
+last_verified: "2026-12-26"
+next_review: "2027-01-09"
+summary: "EUの修理促進指令を受けたドイツのルールを解説。販売店への請求とメーカー修理の違い、購入日の経過規定、時効期間の一度限りの延長を確認できます。"
 tags: ["修理", "家電", "スマートフォン", "消費者保護", "EU", "ドイツ"]
 status: "published"
 published: true
@@ -29,20 +29,32 @@ official_sources:
     url: "https://www.consilium.europa.eu/en/policies/right-to-repair-products/"
   - title: "EUR-Lex：修理促進指令の概要"
     url: "https://eur-lex.europa.eu/EN/legal-content/summary/common-rules-promoting-the-repair-of-goods-and-amending-related-eu-legislation.html"
-  - title: "ドイツ連邦政府：2026年8月の新制度"
-    url: "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2448548"
+  - title: "ドイツ連邦政府｜修理促進法の概要"
+    url: "https://www.bundesregierung.de/breg-de/aktuelles/reparieren-statt-wegwerfen-2415530"
+  - title: "ドイツ民法施行法229条72節｜購入契約への経過規定"
+    url: "https://www.gesetze-im-internet.de/bgbeg/art_229__72.html"
+  - title: "ドイツ民法475e条5項｜修理による時効期間の延長"
+    url: "https://www.gesetze-im-internet.de/bgb/__475e.html"
+  - title: "ドイツ民法479a条｜メーカー修理の対象"
+    url: "https://www.gesetze-im-internet.de/bgb/__479a.html"
+  - title: "ドイツ民法479b条｜メーカーの修理義務"
+    url: "https://www.gesetze-im-internet.de/bgb/__479b.html"
 related_articles: ["eu-ai-act-transparency-august-2026", "mobile-phone-sim-germany"]
 ---
 
 # EUの修理促進ルールが2026年7月から適用｜家電・スマホで何が変わる？
 
-この記事は、2026年7月31日から適用されたEUの修理促進ルールを、家電やスマートフォンが壊れた消費者向けに説明します。すべての製品を無料・無期限で直してもらえる制度ではありません。購入時からの不具合を販売店へ申し出る場合と、保証期間後にメーカーへ有料修理を頼む場合を区別し、修理か買替えかを考える材料が分かります。
+ドイツでは、販売店への請求を考えるときは売買契約を結んだ日を確認してください。例えば同じ8月に故障しても、2026年7月30日と31日に購入契約を結んだ場合では、経過規定により適用される売買法の扱いが異なります。メーカーに修理を依頼できるかは、製品の種類も含めて別に確認します。
+
+[ドイツ民法施行法第229条第72節の経過規定](https://www.gesetze-im-internet.de/bgbeg/art_229__72.html)
+
+ドイツで家電やスマートフォンが壊れたら、まず購入日と故障の原因を確認します。販売店に商品の不具合を申し出る場合と、法定の不具合に関する請求権がないときにメーカーへ修理を頼む場合では、使う制度が異なります。EUの修理促進指令を受けたドイツの条文を基に、連絡先と見積りの確認項目を整理します。
 
 ## 制度が目指すこと
 
 壊れた製品をすぐ捨てるのではなく、修理の条件と価格を知り、現実的な選択肢にしやすくすることが目的です。対象製品では、メーカーによる修理サービスや代表的な価格の情報提供、一定期間の部品確保などが関係します。
 
-また、法定保証の対象となる不具合で、交換ではなく修理を選んだ場合、一定条件で保証期間が一年延びる仕組みがあります。ただし、製品、購入日、故障原因、修理可能性で扱いが変わります。
+ドイツでは、販売店が民法439条に基づく追完として修理を行う場合、民法475e条5項により不具合に関する請求権の当初の時効期間が一度だけ12か月延びます。延長されるのは当初の時効期間です。修理日を起点に保証が何度でも延びるわけではありません。2026年7月31日より前の契約に関する販売店への請求は、民法施行法229条72節の経過規定に従います。
 
 ## 最初に分ける二つの道
 
@@ -59,7 +71,7 @@ related_articles: ["eu-ai-act-transparency-august-2026", "mobile-phone-sim-germa
 
 身の回りのすべての物ではなく、EUの製品別ルールで修理可能性の要件がある製品群が中心です。スマートフォン、タブレット、洗濯機、食器洗い機、冷蔵庫、ディスプレイ、掃除機などが例として関係します。
 
-同じ種類でも、部品を提供する期間や修理対象は製品ごとに異なります。「家電だから十年間必ず直せる」と一律に判断せず、型番でメーカーの修理案内を確認します。
+メーカーの修理義務は、ドイツ民法479a・479b条の条件を満たす製品で、EUの製品別ルールが修理可能性の確保を求める範囲・期間に限られます。実際に修理できない場合や法令上できない場合は義務の対象外です。対象の場合も合理的な料金がかかることがあります。型番を伝え、対象部品・見積額・納期を確認してください。
 
 ## 見積りで見る五つのこと
 
@@ -95,6 +107,8 @@ related_articles: ["eu-ai-act-transparency-august-2026", "mobile-phone-sim-germa
 理由を確認し、型番、故障、部品、修理可能期間のどこが条件に合わないかを書面でもらいます。法定保証の問題なら販売店、保証外修理ならメーカーという連絡先を取り違えていないかも見直します。
 
 店舗への連絡に不安がある場合は、[買い物・返品で使う表現](/germany/ja/learn-german/shopping-phrases/)を参照し、製品名、購入日、故障内容、希望する解決を短く伝えてください。
+
+修理を依頼するなら、[欧州委員会の修理指令の解説](https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en)で製品の種類を調べる前に、型番ラベルの写真と購入時の明細を用意しましょう。修理窓口にも同じ情報を伝えられます。
 
 ## まとめ
 

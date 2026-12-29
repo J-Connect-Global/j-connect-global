@@ -1,4 +1,6 @@
 {
+  "大分類": "Category",
+  "種類": "Type",
   "すべて": "All",
   "日付未設定": "Date not specified",
   "地域未設定": "Location not specified",
@@ -51,5 +53,22 @@
   "保存済みの公開データを表示中": "Showing the saved public data",
   "現在、投稿を表示できません": "Posts are currently unavailable",
   "掲示板データを取得できませんでした。": "We could not load the community posts.",
-  "時間をおいて再読み込みしてください。投稿フォームと通報フォームは利用できます。": "Please reload later. The post and report forms are still available."
+  "時間をおいて再読み込みしてください。投稿フォームと通報フォームは利用できます。": "Please reload later. The post and report forms are still available.",
+  "この投稿は募集終了しました。": "This post is closed.",
+  "この投稿への新規問い合わせは現在できません。": "This post is no longer accepting new messages.",
+  "募集中": "Open",
+  "急募": "Urgent",
+  "投稿日": "Posted",
+  "元カテゴリ": "Original category",
+  "未設定": "Not specified",
+  "更新日": "Updated",
+  "詳細本文は未設定です。": "No description was provided.",
+  "新しいタブで詳細": "Open full post in a new tab",
+  "投稿者管理": "Manage post",
+  "保存済み": "Saved",
+  "保存": "Save",
+  "通報": "Report",
+  "関連投稿": "Related posts",
+  "最近の投稿": "Recent posts",
+  "近い条件の投稿はまだありません。": "There are no similar posts yet."
 }

@@ -63,14 +63,15 @@ test('public send publishes immediately and never sends the raw deletion passwor
   expect(JSON.stringify(submitted)).not.toContain('correct-test-password');
   expect(submitted.deletion_key).toBe(crypto.pbkdf2Sync('correct-test-password',Buffer.from(submitted.deletion_salt,'hex'),600000,32,'sha256').toString('hex'));
 });
-test('deletion is inline and retains the reply number and child relationship',async({page})=>{
+test('deleted replies disappear and the child keeps its original reference',async({page})=>{
   const replies=[example(q),{...example(q,4),reply_to:'reply-browser-3',reply_to_number:3}];const salt='d'.repeat(64);
   await mock(page,values=>{if(values.get('action')==='communityReplyDeleteChallenge')return {ok:true,salt};
     if(values.get('action')==='communityDeleteReply') {const key=crypto.pbkdf2Sync('correct-test-password',Buffer.from(salt,'hex'),600000,32,'sha256').toString('hex');if(values.get('deletion_key')!==key)return {ok:false,code:'INVALID_ACCESS',error:'Invalid access'};replies[0]={...replies[0],deleted:true,nickname:'削除済み',body:''};return {ok:true};}return {ok:true};},replies);
   await page.goto(q.detail_url);const card=page.locator('#reply-reply-browser-3');await card.getByRole('button',{name:'削除',exact:true}).click();
   await card.getByLabel('削除用パスワード',{exact:true}).fill('wrong-password');await card.getByRole('button',{name:'削除を実行'}).click();await expect(card).toContainText('一致しません');
-  await card.getByLabel('削除用パスワード',{exact:true}).fill('correct-test-password');await card.getByRole('button',{name:'削除を実行'}).click();await expect(card).toContainText('この返信は削除されました。');await expect(card).toContainText('#3');
+  await card.getByLabel('削除用パスワード',{exact:true}).fill('correct-test-password');await card.getByRole('button',{name:'削除を実行'}).click();await expect(card).toHaveCount(0);
   await expect(page.locator('#reply-reply-browser-4')).toContainText('#3への返信');
+  await expect(page.locator('#reply-reply-browser-4 a[href="#reply-reply-browser-3"]')).toHaveCount(0);
 });
 test('private send immediately opens the scoped conversation and routes to the chosen commenter',async({page})=>{
   let submitted;const replies=[example(q)],session='a'.repeat(64);

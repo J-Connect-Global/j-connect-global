@@ -58,7 +58,6 @@
   "待機期間や、最初の数年の補償上限にかかることがある": "This may be subject to a waiting period or coverage limits in the first few years",
   "約款の待機期間と上限": "Waiting period and annual coverage limits in the policy terms",
   "「契約前の治療」と言われた": "You were told it was 'treatment before the contract'",
-  "保険会社が「治療が始まった日」をいつと見ているかで決まる": "Whether the insurance company considers the 'start date of treatment' depends on which date they use — diagnosis date, treatment planning date, start of treatment, or contract date",
   "診断日、治療計画の日、治療開始日、契約日": "Diagnosis date, treatment planning date, start of treatment date, contract date",
   "加入時の質問に答えた内容が問われた": "Your answers to questions at the time of joining may be challenged",
   "契約前の告知義務（保険契約法第19条）の問題になることがある": "This may raise issues under the contractual obligation to disclose information (Section 19 of the Insurance Contract Act)",
@@ -67,8 +66,6 @@
   "約款を読む：契約前に始まった治療の除外、待機期間、補償の上限、「治療の開始」の定義を探す。": "Review the policy: Look for exclusions for treatments started before the contract, waiting periods, limits on coverage, and the definition of 'start of treatment'.",
   "日付をそろえる：契約日、歯医者で症状を初めて相談した日、診断日、治療計画（Heil- und Kostenplan）の日付、治療日を時系列に並べる。歯医者に、診療記録の該当日を確認してもらう。": "Align the dates: Arrange the dates in chronological order—contract date, first day of consultation with the dentist, diagnosis date, date of treatment plan (Heil- und Kostenplan), and treatment date. Ask the dental clinic for confirmation of the exact date of the relevant medical record entry.",
   "異議を書面で出す：保険会社の判断のどこが約款のどの条文と合わないかを、日付を添えて書く。返答の期限（例：4週間）を書き、送った日と方法を記録する。": "Submit a written objection: Clearly explain which part of the insurance company's decision contradicts which clause in the policy, citing specific dates. Note the response deadline (e.g., four weeks), and record the date and method of submission.",
-  "回答を待つ：再審査の結果が書面で届く。": "Wait for a response: Expect a written review of the decision to be sent to you.",
-  "納得できないとき：民間医療・介護保険のオンブズマンに相談する。費用はかからない。": "If still unsatisfied: Consult an independent ombudsman for private healthcare or long-term care insurance—this is free of charge.",
   "歯医者：公的保険で受けられること（大人）": "Dentist: Coverage under public insurance (for adults)",
   "クリーニング（PZR）は原則自費": "Professional cleaning (PZR): Generally out-of-pocket",
   "歯の健診": "Dental health check-up",
@@ -118,5 +115,13 @@
   "地域（例：デュッセルドルフ近郊）と時期、何を聞き、何と回答され、何日かかったかだけで十分です。いただいた体験は、個人が分からない形で記事に追加することがあります。お名前とメールアドレスは連絡にだけ使い、掲載しません。": "Tell us where and when this happened, what you asked, what response you received and how long it took. We may include an anonymised account in the article. Your name and email address are for correspondence only and will not be published.",
   "体験を送る": "Share your experience",
   "本記事は一般情報です。行政・税務・医療・保険などの条件は自治体、滞在資格、雇用状況、家族構成、申請時期により異なる場合があります。必ず公式窓口や専門家の最新情報を確認してください。": "This article provides general information. Requirements may vary by authority, residence status, employment, family circumstances and application date. Check current rules with the relevant office or a qualified adviser.",
-  "保険契約法第197条：民間医療保険の待機期間の上限": "Insurance Contract Act Section 197: Maximum waiting period for private medical insurance"
+  "保険契約法第197条：民間医療保険の待機期間の上限": "Insurance Contract Act Section 197: Maximum waiting period for private medical insurance",
+  "治療開始・推奨などの約款の定義、事実関係、契約前の告知内容を確認して判断する": "The outcome depends on the policy's definitions of treatment commencement or recommendation, the documented facts and the pre-contract disclosure",
+  "回答を待つ：再審査の結果が書面で届くよう依頼します。ただし、民間の補助保険への再審査依頼は行政上の異議申立てとは異なります。自分が示した返信期限と、請求権の時効は別です。ドイツ民法第195・199条では一般の時効は原則3年で、請求権が生じたことなどの要件を満たした年の末が基準です。保険契約法第15条では保険会社への請求後、決定が文字による形式で届くまで時効の進行が停止します。拒否通知後の単なる連絡で必ず時効が停止すると思わず、期限が近い場合は弁護士などに相談してください。": "Ask for the result of the review in writing. A request to a private supplementary insurer is not the same as a formal administrative objection. The reply deadline you set is separate from the limitation period for the claim. Under sections 195 and 199 of the German Civil Code the ordinary limitation period is three years, generally beginning at the end of the year when the claim arose and the statutory knowledge conditions are met. Section 15 of the Insurance Contract Act suspends limitation between submission of the claim and receipt of the insurer's decision in text form. Do not assume ordinary correspondence after a rejection automatically suspends the limitation period; obtain legal advice if a deadline is approaching.",
+  "納得できないとき：民間医療・介護保険のオンブズマンに相談する。費用はかからない。 正式な調停申請の時効への影響は民法第204条とオンブズマン規程第7条が定めています。相談メールを送るだけで法定条件を満たすとは限らないため、時効が問題になるときは正式な受付・手続きの状態を確認してください。": "If you are dissatisfied, contact the Ombudsman for Private Health and Long-Term Care Insurance. The procedure is free. The effect of a formal conciliation application on limitation is governed by section 204 of the Civil Code and section 7 of the ombudsman's statute. A general enquiry email may not meet the statutory conditions; check the status of the formal application and procedure if limitation is at issue.",
+  "民法第195条：通常の時効期間（2026年12月29日確認）": "Civil Code section 195: ordinary limitation period (checked 29 December 2026)",
+  "民法第199条：時効の起算（2026年12月29日確認）": "Civil Code section 199: start of limitation (checked 29 December 2026)",
+  "保険契約法第15条：保険金請求時の時効停止（2026年12月29日確認）": "Insurance Contract Act section 15: suspension of limitation for claims (checked 29 December 2026)",
+  "民法第204条：権利行使による時効停止（2026年12月29日確認）": "Civil Code section 204: suspension of limitation through pursuit of rights (checked 29 December 2026)",
+  "民間医療・介護保険オンブズマン：調停規程第7条（2026年12月29日確認）": "Ombudsman for private health and care insurance: Statute section 7 (checked 29 December 2026)"
 }

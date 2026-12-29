@@ -77,5 +77,21 @@
   "ドイツ連邦政府：2026年8月の新制度": "Federal Government of Germany: New system from August 2026",
   "関連記事": "Related articles",
   "EUのAI透明性ルールが2026年8月から適用｜利用者が知っておきたい表示": "EU rules on AI transparency from August 2026: notices users should know about",
-  "ドイツの携帯電話・SIMの選び方｜プリペイドと契約プラン、本人確認、解約のルール": "How to choose a mobile phone and SIM card in Germany｜Prepaid vs. contract plans, identity verification, and cancellation rules"
+  "ドイツの携帯電話・SIMの選び方｜プリペイドと契約プラン、本人確認、解約のルール": "How to choose a mobile phone and SIM card in Germany｜Prepaid vs. contract plans, identity verification, and cancellation rules",
+  "修理を依頼するなら、": "Photograph the model label and find your receipt before checking the product category in the ",
+  "欧州委員会の修理指令の解説": "European Commission’s repair directive guide",
+  "で製品の種類を調べる前に、型番ラベルの写真と購入時の明細を用意しましょう。修理窓口にも同じ情報を伝えられます。": ". You can give the same details to a repair shop.",
+  "ドイツでは、販売店への請求を考えるときは売買契約を結んだ日を確認してください。例えば同じ8月に故障しても、2026年7月30日と31日に購入契約を結んだ場合では、経過規定により適用される売買法の扱いが異なります。メーカーに修理を依頼できるかは、製品の種類も含めて別に確認します。": "For a claim against a German seller, check when you made the purchase contract. Two items that both failed in August can fall under different sales rules if one contract was concluded on 30 July 2026 and the other on 31 July. For a repair request to the manufacturer, check the product category separately.",
+  "ドイツ民法施行法第229条第72節の経過規定": "German transitional provision in Article 229 § 72 EGBGB",
+  "ドイツで家電やスマートフォンが壊れたら、まず購入日と故障の原因を確認します。販売店に商品の不具合を申し出る場合と、法定の不具合に関する請求権がないときにメーカーへ修理を頼む場合では、使う制度が異なります。EUの修理促進指令を受けたドイツの条文を基に、連絡先と見積りの確認項目を整理します。": "If an appliance or phone breaks in Germany, start with the purchase date and the cause of the fault. The rules for making a defect claim against the seller differ from the rules for requesting a repair from the manufacturer when you have no statutory remedies for the defect. This guide uses the German provisions implementing the EU repair directive to explain whom to contact and what to check on a quote.",
+  "ドイツでは、販売店が民法439条に基づく追完として修理を行う場合、民法475e条5項により不具合に関する請求権の当初の時効期間が一度だけ12か月延びます。延長されるのは当初の時効期間です。修理日を起点に保証が何度でも延びるわけではありません。2026年7月31日より前の契約に関する販売店への請求は、民法施行法229条72節の経過規定に従います。": "If a German seller remedies a defect by repairing the goods under section 439 of the Civil Code, section 475e(5) extends the original limitation period for defect claims by twelve months, once only. The extension adds time to the original period. It does not restart a warranty on every repair date. Seller claims arising from contracts concluded before 31 July 2026 follow the transitional provision in article 229, section 72 of the Introductory Act to the Civil Code.",
+  "メーカーの修理義務は、ドイツ民法479a・479b条の条件を満たす製品で、EUの製品別ルールが修理可能性の確保を求める範囲・期間に限られます。実際に修理できない場合や法令上できない場合は義務の対象外です。対象の場合も合理的な料金がかかることがあります。型番を伝え、対象部品・見積額・納期を確認してください。": "The manufacturer’s duty under sections 479a and 479b of the German Civil Code applies to qualifying goods within the scope and period covered by product-specific EU repairability requirements. It does not apply if repair is impossible in practice or prohibited by law. A reasonable charge can apply even to eligible goods. Give the manufacturer the model number and ask about parts, the quote and expected turnaround.",
+  "EUの修理促進指令を受けたドイツのルールを解説。販売店への請求とメーカー修理の違い、購入日の経過規定、時効期間の一度限りの延長を確認できます。": "How Germany applies the EU repair directive: when to contact the seller or the manufacturer, what the purchase date changes, and how the one-time extension of the limitation period works.",
+  "最終更新: 2026-12-26": "Last updated: 26 December 2026",
+  "ドイツ連邦政府｜修理促進法の概要": "German federal government: overview of the repair law",
+  "ドイツ民法施行法229条72節｜購入契約への経過規定": "Introductory Act to the Civil Code, article 229 section 72: transitional rules for sales contracts",
+  "ドイツ民法475e条5項｜修理による時効期間の延長": "German Civil Code section 475e(5): extension of the limitation period after repair",
+  "ドイツ民法479a条｜メーカー修理の対象": "German Civil Code section 479a: scope of manufacturer repairs",
+  "ドイツ民法479b条｜メーカーの修理義務": "German Civil Code section 479b: manufacturer’s repair obligation",
+  "最終更新: 2026-12-27": "Updated: 27 December 2026"
 }

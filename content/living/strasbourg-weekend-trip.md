@@ -8,9 +8,9 @@ summary: "ストラスブールを、大聖堂、川の産業、フランスと�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-11-30"
-last_verified: "2026-07-19"
-next_review: "2026-09-15"
+updated_at: "2026-12-27"
+last_verified: "2026-12-26"
+next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/strasbourg-weekend-trip/"
 related_articles: ["aachen-day-trip", "amsterdam-weekend-trip", "cologne-city-guide"]
 official_sources:
@@ -30,7 +30,12 @@ official_sources:
     url: "https://www.visitstrasbourg.fr/en/discover/must-see-attractions/"
   - title: "Batorama：乗船・券売案内"
     url: "https://www.batorama.com/en/informations/access-and-contact"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+  - title: "Visit Strasbourg：天文時計の見学案内（2026年12月15日確認）"
+    url: "https://www.visitstrasbourg.fr/en/things-to-see-and-do/visiting/places-to-visit/other-places-to-visit/f223007613_the-astronomical-clock-strasbourg/"
+image_caption: "ヴォーバン堰から見たイル川とポン・クヴェール。三つの塔を目印にプティット・フランスへ歩けます。2015年7月撮影。"
+image: "/assets/img/living/strasbourg-vauban.webp"
+image_alt: "ヴォーバン堰から見たストラスブールの屋根付き橋とイル川"
+image_credit: "Elizaveta Butryn / Wikimedia Commons / CC BY-SA 4.0"
 ---
 
 # ストラスブール1泊2日｜旧市街とフランス・ドイツ文化をたどる
@@ -39,9 +44,23 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 位置関係と基本ルート
 
+ストラスブールの屋台は2026年12月24日で終了しました。クレベール広場の大ツリーの点灯は1月3日まで、通りやショーウィンドーのイルミネーションは1月6日までです。1月4日以降に訪れるなら、大聖堂から旧市街の明かりをたどる夕方の散歩に切り替えましょう。
+
+[市の点灯日程](https://noel.strasbourg.eu/) · [トラムとバスの運行情報](https://www.cts-strasbourg.eu/fr/)
+
 ![Gare de StrasbourgからBarrage Vauban、Petite France、Grande Île、Cathédrale、Ill川沿いを巡る観光案内図](/assets/images/living/strasbourg-weekend-trip-guide-map-v2.webp "ストラスブール旧市街・川沿いルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
 中央駅の東側にイル川で囲まれた旧市街があり、西端にプティット・フランス、中央に大聖堂があります。さらに北東へ進むと、ドイツ統治期に整備された新市街と欧州機関の地区です。初日は中世から近世の川と職人、二日目は国境と欧州の歴史に分けます。
+
+| 日程 | 基本ルート | 先に確認すること |
+| --- | --- | --- |
+| 1日目・午前 | 中央駅 → ヴォーバン堰 → プティット・フランス | 石畳や橋を歩くので歩きやすい靴 |
+| 1日目・午後 | 旧市街 → 大聖堂 → 川沿い | 内部見学か遊覧船を主目的に選ぶ |
+| 2日目 | レピュブリック広場 → 新市街 → 希望に応じ欧州地区 | 公開日、トラムの運行、帰りの列車 |
+
+**天文時計を見たい場合**
+
+観光局の公式案内では、正午前の有料見学に入口と入場時間の指定があります。日曜・祝日やクリスマスマーケット期間は映像上映がないため、必ず訪問日の案内を確認してください。川沿いの観光だけでも初日の旅程は成立します。
 
 ## 川が職人の街をつくった
 
@@ -51,9 +70,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ヴォーバン堰と橋の塔は、水運だけでなく都市防衛を伝えます。川の流れを利用し、場合によっては周辺を冠水させて敵を防ぐ仕組みがありました。穏やかな遊覧船の風景の背後に、国境都市の緊張が残ります。
 
+:::photo-gallery
 ![ストラスブールの川沿いに建つ木組みの建物](/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp "プティット・フランス地区の川と伝統的な木組み家屋（2026年撮影）（撮影：J-Connect編集部）")
-
 ![プティット・フランス地区の花で飾られた木組み家屋](/assets/images/living/petite-france-flowers-editorial-photo.webp "プティット・フランス地区の花で飾られた木組み家屋（2026年撮影）（撮影：J-Connect編集部）")
+:::
 
 ## 大聖堂は市民が見上げた宇宙
 
@@ -63,9 +83,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 周辺の広場には商人の家や旧薬局などが並び、教会と日常の商業が近接します。大聖堂を孤立した名所としてではなく、職人、巡礼者、市場、政治を集めた都市の中心として眺めると、巨大さの意味が分かります。
 
+:::photo-gallery
 ![ストラスブール大聖堂の彫刻が並ぶ正面とバラ窓](/assets/images/living/strasbourg-cathedral-rose-window-editorial-photo.webp "ストラスブール大聖堂の正面に見える精緻な彫刻とバラ窓（2026年撮影）（撮影：J-Connect編集部）")
-
 ![木組みの建物の向こうに見えるストラスブール大聖堂](/assets/images/living/cathedral-square-street-editorial-photo.webp "木組みの建物の向こうに見えるストラスブール大聖堂（2026年撮影）（撮影：J-Connect編集部）")
+:::
 
 ## 所属が変わるたび、街は建て足された
 
@@ -74,6 +95,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 十九世紀末のドイツ統治期には、旧市街の北東に広い大通り、大学、公共建築、住宅からなる新市街が整備されました。フランス的に見える旧市街と比べると、帝国が建築で新しい支配を示そうとしたことが分かります。現在は旧市街とこの新市街が一体として世界遺産です。
 
 街路名や建物の用途が時代ごとに変わり、家族の中でも複数の言語が使われました。国境を地図上の線ではなく、人の人生に入ってくる制度として考えられる街です。
+
+![ストラスブール新市街のレピュブリック広場](/assets/images/living/strasbourg-republique-neustadt-2023-commons.webp "レピュブリック広場の庭園と新市街の建築（2023年撮影）")
 
 ## アルザス文化は二つの国の足し算ではない
 
@@ -87,13 +110,14 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 欧州地区の現代建築は、中世の旧市街とは大きく異なります。しかし、川、橋、国境を越える路面電車まで含めると、街が閉じた要塞から越境協力の拠点へ変化したことが見えます。制度に詳しくなくても、「なぜこの街なのか」という問いから欧州の歴史へ入れます。
 
+:::photo-gallery
 ![ストラスブールの欧州議会議事堂と加盟国旗](/assets/images/living/strasbourg-european-parliament-flags-editorial-photo.webp "ストラスブールの欧州議会の外観（2026年撮影）（撮影：J-Connect編集部）")
-
 ![欧州議会議事堂の円形の中庭](/assets/images/living/parliament-circular-courtyard-editorial-photo.webp "欧州議会議事堂の円形の中庭（2026年撮影）（撮影：J-Connect編集部）")
+:::
 
 ## 路面電車で歴史地区をつなぐ
 
-![ストラスブールの低床路面電車から降り、旧市街と新市街を歩く週末旅行者](/assets/images/living/strasbourg-tram-arrival-editorial-v1.webp "路面電車は中世の島、十九世紀の新市街、現代の国境地域を日常的につなぐ。AI生成の編集イメージ。実際の現地写真ではありません。")
+![夜のオム・ド・フェール電停で、交差する線路と円形の屋根](/assets/images/living/strasbourg-homme-de-fer-tram-stop-2022.webp "旧市街のトラム乗換地点、オム・ド・フェール。円い屋根の周りに乗り場があるので、案内板には行き先も表示されているか確かめましょう。2022年4月撮影。")
 
 ストラスブールの路面電車は、中心部の自動車交通を減らし、公共空間を歩行者へ戻す都市政策と結び付いています。路線の一部はライン川を越えてドイツ側へ続き、かつて争われた国境を日常の通勤・買物で越えられます。
 

@@ -4,10 +4,12 @@ id: "C026"
 content_type: "column"
 category: "家族・子育て"
 title: "ドイツの学校は「成績1」が一番いい？｜1〜6の成績の意味と、高校の「15点満点」"
-summary: "ドイツの学校の成績は、1が「とてもよい」、6が「不十分」。日本の5段階評価とは数字の向きが逆です。NRW州の学校法が定める6段階の意味、小学校1・2年生では成績を付けないこと、高校（ギムナジウム上級段階）の0〜15点の仕組み、成績表の読み方を紹介します。"
+summary: "ドイツの学校の成績は、1が最高、6が最低。日本の5段階評価とは数字の向きが逆です。NRW州の6段階の意味、学校入学期の文章評価、ギムナジウム上級段階の0〜15点、進級が一つの評定だけでは決まらない理由を整理します。"
 official_sources:
   - title: "NRW州 学校法 第48条（成績評価の原則）"
-    url: "https://recht.nrw.de/lmi/owa/br_bes_detail?sg=0&menu=1&bes_id=7345&anw_nr=2&aufgehoben=N&det_id=703715"
+    url: "https://recht.nrw.de/lrgv/gesetz/15122026-schulgesetz-nrw-schulg/"
+  - title: "NRW州 小学校教育課程規則 第5〜7条（評価・成績表・進級）"
+    url: "https://recht.nrw.de/lrgv/rechtsverordnung/01082025-ausbildungsordnung-grundschule-ao-gs/"
   - title: "NRW州学校省：成績表の成績はどう決まる？"
     url: "https://www.schulministerium.nrw/wie-kommt-eine-zeugnisnote-zustande"
   - title: "NRW州学校省：小学校のAからZ"
@@ -25,8 +27,8 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-02"
-last_verified: "2026-10-29"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
 canonical_url: "/germany/ja/events/columns/german-school-grades-1-to-6/"
 official_url: "https://www.schulministerium.nrw/wie-kommt-eine-zeugnisnote-zustande"
 image: "/assets/img/events/german-school-grades-1-to-6.webp"
@@ -39,13 +41,13 @@ image_credit: "J-Connect"
 
 ドイツの学校に通う子どもが、テストを持って帰ってきて「1だった！」と喜んでいる。日本の感覚だと心配になりますが、ドイツでは「1」が一番よい成績です。
 
-1から6までの成績がそれぞれ何を意味するのか、小学校の低学年ではなぜ成績を付けないのか、高校の上の学年で使う「15点満点」とはどんな仕組みなのか。デュッセルドルフやケルンがあるノルトライン＝ヴェストファーレン州（NRW）の決まりを例に説明します。
+1から6までの成績がそれぞれ何を意味するのか、小学校の学校入学期ではなぜ文章による評価が中心なのか、高校の上の学年で使う「15点満点」とはどんな仕組みなのか。デュッセルドルフやケルンがあるノルトライン＝ヴェストファーレン州（NRW）の現行規則を例に説明します。
 
 ## 1が一番よく、6が一番悪い
 
 ドイツの学校の成績は、**1から6までの6段階**です。数字が小さいほど成績がよく、日本の5段階評価（5が一番よい）とは数字の向きが逆になっています。
 
-NRW州の学校法は、6つの成績の意味を次のように定めています（[NRW州 学校法 第48条](https://recht.nrw.de/lmi/owa/br_bes_detail?sg=0&menu=1&bes_id=7345&anw_nr=2&aufgehoben=N&det_id=703715)）。
+NRW州の学校法は、6つの成績の意味を次のように定めています（[NRW州 学校法 第48条](https://recht.nrw.de/lrgv/gesetz/15122026-schulgesetz-nrw-schulg/)）。
 
 | 成績 | ドイツ語 | 意味 |
 | --- | --- | --- |
@@ -56,9 +58,9 @@ NRW州の学校法は、6つの成績の意味を次のように定めていま�
 | 5 | mangelhaft（不十分な点が多い） | 求められることにこたえていないが、基本的な知識はあり、近いうちに不足を補える |
 | 6 | ungenügend（不十分） | 求められることにこたえておらず、基本的な知識も足りず、近いうちに不足を補えない |
 
-覚えておきたいのは、**4までが「合格ライン」**だということです。5や6は「求められることにこたえていない」成績で、成績表に5や6が多いと、次の学年に進めない（留年する）理由になることがあります。
+「4（ausreichend）」は、欠点はあっても全体として要求水準を満たす評定です。ただし、**4を一律の合格ラインと考えない**でください。進級、卒業資格、アビトゥーアでは、学校種・学年・科目の組合せや点数集計に別の規則があります。一つの5や6だけを見て、進級できないと決めつけることはできません。
 
-また、学校法は、生徒が理由なく課題を出さなかったり、テストを受けなかったりした場合は、成績6として扱うと定めています（[NRW州 学校法 第48条](https://recht.nrw.de/lmi/owa/br_bes_detail?sg=0&menu=1&bes_id=7345&anw_nr=2&aufgehoben=N&det_id=703715)）。
+学校法第48条は、本人が評価対象の課題を**拒否した場合**は「6相当」とします。一方、病気など本人に責任のない理由で評価できない場合は、規則に従って追試や別の方法で学力を確認できます。「受けなかった」という結果だけで同じ扱いになるわけではありません（[NRW州 学校法 第48条](https://recht.nrw.de/lrgv/gesetz/15122026-schulgesetz-nrw-schulg/)）。
 
 ### 「1-」や「2+」とは？
 
@@ -75,12 +77,12 @@ NRW州学校法 第48条の6段階
 - **4** — 足りている
 - **5** — 不十分な点が多い
 - **6** — 不十分
-- **ここまでが合格ライン（4まで）** — 求められることにこたえていない
-- 日本の5段階評価とは数字の向きが逆。小学校1・2年生では数字の成績を付けない（NRW）
+- **4の意味** — 欠点はあるが、全体として要求水準をまだ満たす
+- 日本の5段階評価とは数字の向きが逆。進級・資格は一つの数字だけで決まらない
 
-出典：NRW州学校法 第48条、NRW州学校省（2026年10月29日参照）
+出典：NRW州学校法 第48条、NRW州学校省（2026年12月15日参照）
 
-整理：J-Connect。NRW州学校法第48条に基づく（2026年10月29日参照）。
+整理：J-Connect。NRW州学校法第48条に基づく（2026年12月15日参照）。
 :::
 
 ![ドイツの教室で学習帳や色鉛筆を広げる生徒の手元](/assets/images/events/german-school-grades-1-to-6-scene-20261202.webp "AI生成の編集イメージ。ドイツの教室で学習帳や色鉛筆を広げる生徒の手元。")
@@ -91,11 +93,11 @@ NRW州学校省によると、成績表の成績は、筆記のテスト（Klass
 
 授業中に手を挙げて発言することが、成績に大きく影響することがあるのは、日本の学校との違いの一つです。子どもが「授業で発言するのが苦手」という場合は、先生との面談で、どのように評価されているかを聞いてみるとよいでしょう。
 
-## 小学校1・2年生では、成績を付けない
+## 小学校の学校入学期は、数字ではなく文章評価
 
-NRW州の小学校（Grundschule）では、低学年のうちは数字の成績を付けません。
+NRW州の小学校（Grundschule）では、通常1・2年生にあたる学校入学期（Schuleingangsphase）の学習状況を、数字ではなく文章で評価します。
 
-NRW州学校省によると、小学校の最初の2年間（入学期）は、成績を数字で付けずに評価します。成績表では、子どもの学びの様子や、それぞれの教科でどこまでできるようになったかを、文章などで伝えます。各学校の学校会議（Schulkonferenz）は、3年生まで数字の成績を付けないと決めることもできますが、遅くとも4年生の前期の成績表からは、教科ごとに数字の成績が付きます（[NRW州学校省：小学校のAからZ](https://www.schulministerium.nrw/die-grundschule-von-bis-z)）。
+現行の小学校教育課程規則では、学校入学期の成績表は学習の発達と各教科の到達状況を文章で示します。3年生への進級時と3年生では原則として教科別の数字も付きますが、学校会議が3年生で数字を付けないと決めることもできます。4年生の成績表には教科別の数字が入ります（[NRW州 小学校教育課程規則 第5〜6条](https://recht.nrw.de/lrgv/rechtsverordnung/01082025-ausbildungsordnung-grundschule-ao-gs/)）。
 
 4年生の成績は、5年生からどの種類の中等学校（ギムナジウムなど）に進むかを考えるときの材料にもなります。
 
@@ -132,9 +134,9 @@ NRW州学校省によると、小学校の最初の2年間（入学期）は、�
 | 5 | 3点 | 2点 | 1点 |
 | 6 | — | 0点 | — |
 
-出典：常設各州文部大臣会議（KMK）ギムナジウム上級段階とアビトゥーアに関する協定（2026年10月29日参照）
+出典：常設各州文部大臣会議（KMK）ギムナジウム上級段階とアビトゥーアに関する協定（2026年12月15日参照）
 
-整理：J-Connect。KMKの協定に基づく（2026年10月29日参照）。
+整理：J-Connect。KMKの協定に基づく（2026年12月15日参照）。
 :::
 
 ## 保護者が知っておきたいこと
@@ -146,9 +148,10 @@ NRW州学校省によると、小学校の最初の2年間（入学期）は、�
 
 小さな子どもの保育については「[ドイツのKita・U3申込み](/germany/ja/living/kita-u3-tagesmutter-guide/)」で紹介しています。「1が一番」と分かれば、子どもが持ち帰ったテストの数字を、一緒に喜べるようになるはずです。
 
-## 参考情報（2026年10月29日参照）
+## 参考情報（2026年12月15日参照）
 
-- [NRW州 学校法 第48条（成績評価の原則）](https://recht.nrw.de/lmi/owa/br_bes_detail?sg=0&menu=1&bes_id=7345&anw_nr=2&aufgehoben=N&det_id=703715)
+- [NRW州 学校法 第48条（成績評価の原則）](https://recht.nrw.de/lrgv/gesetz/15122026-schulgesetz-nrw-schulg/)
+- [NRW州 小学校教育課程規則 第5〜7条](https://recht.nrw.de/lrgv/rechtsverordnung/01082025-ausbildungsordnung-grundschule-ao-gs/)
 - [NRW州学校省：成績表の成績はどう決まる？](https://www.schulministerium.nrw/wie-kommt-eine-zeugnisnote-zustande)
 - [NRW州学校省：小学校のAからZ](https://www.schulministerium.nrw/die-grundschule-von-bis-z)
 - [KMK：ギムナジウム上級段階とアビトゥーアに関する協定（2023年）](https://www.kmk.org/fileadmin/Dateien/pdf/PresseUndAktuelles/2023/2023_03_16-Vereinb-GymnOberstufe-Abitur.pdf)

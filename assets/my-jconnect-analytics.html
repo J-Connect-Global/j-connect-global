@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Cache-Control" content="no-store">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://jbexprjfnwubwcfrtefn.supabase.co; base-uri 'none'; form-action 'none'">
+  <title>保存記事の集計設定 | My J-Connect</title>
+  <link rel="stylesheet" href="/assets/css/my-jconnect-private.css">
+  <script type="module" src="/assets/js/my-jconnect-analytics.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a id="back" href="/germany/ja/my/">My J-Connect</a>
+      <h1>保存記事の集計設定</h1>
+    </header>
+    <section>
+      <p lang="ja">同意すると、同意時点と今後の同期済み保存記事のうち、観光・文化など対象記事の保存が編集部の改善用ランキングに集計されます。医療・妊娠などの機微な記事、タスク、端末内だけの保存は対象外です。結果は運営者のみが閲覧し、5アカウント未満の記事は表示しません。同意しなくても保存や同期は使えます。いつでもこの画面で撤回できます。</p>
+      <p lang="en" hidden>If you agree, your current and future synced saves for eligible articles such as travel and culture guides will contribute to a ranking used to improve coverage. Health, pregnancy and other sensitive topics, checklist items and device-only saves are excluded. Only the site owner can view the results. Articles saved by fewer than five participating accounts are hidden. Saving and sync work without your consent. You can withdraw here at any time.</p>
+      <p><a id="privacy" href="/germany/ja/privacy/#save-analytics">プライバシー案内</a></p>
+      <p id="consent-status" role="status">同意状況を確認しています…</p>
+      <form id="consent-form" hidden>
+        <label><input id="consent-check" type="checkbox"> <span id="consent-label">保存記事の集計に同意します</span></label>
+        <div class="controls"><button id="agree" type="submit" disabled>同意を保存</button></div>
+      </form>
+      <button id="withdraw" type="button" hidden>同意を撤回</button>
+    </section>
+  </main>
+</body>
+</html>

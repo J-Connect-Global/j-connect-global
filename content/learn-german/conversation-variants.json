@@ -6161,5 +6161,118 @@
         ]
       }
     ]
+  },
+  "shopping-phrases--量り売りで少し多くてもいいか聞かれたら": {
+    "thumbnail": "/assets/images/learn-german/shopping-phrases-scene-20261202.webp",
+    "insertAt": 5,
+    "extension": [
+      [
+        "店員",
+        "Darf es sonst noch etwas sein?",
+        "ほかにご注文はありますか。"
+      ],
+      [
+        "自分",
+        "Nein, das ist alles. Danke!",
+        "いいえ、以上です。ありがとうございます。"
+      ],
+      [
+        "店員",
+        "Hier ist Ihr Käse. Einen schönen Tag noch!",
+        "チーズをどうぞ。よい一日を！"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "厚さと枚数を伝える",
+        "turns": [
+          [
+            "自分",
+            "Ich hätte gern vier Scheiben von diesem Käse.",
+            "このチーズを4枚お願いします。"
+          ],
+          [
+            "店員",
+            "Wie dick hätten Sie die Scheiben gern?",
+            "どのくらいの厚さがいいですか。"
+          ],
+          [
+            "自分",
+            "Ganz dünn, bitte.",
+            "ごく薄くお願いします。"
+          ],
+          [
+            "店員",
+            "Ist das so in Ordnung?",
+            "このくらいでいいですか。"
+          ],
+          [
+            "自分",
+            "Ein bisschen dicker, bitte.",
+            "もう少し厚くお願いします。"
+          ],
+          [
+            "店員",
+            "So wie diese hier?",
+            "こちらのような厚さですか。"
+          ],
+          [
+            "自分",
+            "Ja, genau so. Danke!",
+            "はい、ちょうどそれくらいです。ありがとう！"
+          ],
+          [
+            "店員",
+            "Dann packe ich Ihnen die vier Scheiben ein.",
+            "では4枚お包みします。"
+          ]
+        ]
+      },
+      {
+        "title": "合計量を二つに分けてもらう",
+        "turns": [
+          [
+            "自分",
+            "Dreihundert Gramm Gouda, bitte.",
+            "ゴーダチーズを300グラムお願いします。"
+          ],
+          [
+            "店員",
+            "Am Stück oder in Scheiben?",
+            "塊のままですか、スライスですか。"
+          ],
+          [
+            "自分",
+            "In Scheiben. Könnten Sie das auf zwei Päckchen aufteilen?",
+            "スライスで。二つに分けて包んでいただけますか。"
+          ],
+          [
+            "店員",
+            "Je dreihundert Gramm?",
+            "それぞれ300グラムですか。"
+          ],
+          [
+            "自分",
+            "Nein, insgesamt dreihundert Gramm.",
+            "いいえ、全部で300グラムです。"
+          ],
+          [
+            "店員",
+            "Also zweimal hundertfünfzig Gramm?",
+            "では150グラムずつ二つですね。"
+          ],
+          [
+            "自分",
+            "Genau, vielen Dank.",
+            "そのとおりです。ありがとうございます。"
+          ],
+          [
+            "店員",
+            "Hier sind die beiden Päckchen.",
+            "こちらが二つの包みです。"
+          ]
+        ]
+      }
+    ]
   }
 }

@@ -54,7 +54,7 @@
   "状況の説明を伝える": "Explain the situation",
   "自分のいる地域に関係する情報": "Information relevant to your location",
   "サイレンは遠くまで注意を引けますが、音だけで危険の種類や細かな行動をすべて伝えることはできません。アプリやラジオなどは、その後の説明を担えます。最初の合図と、内容を理解するための情報がつながっていると考えると分かりやすくなります。": "A siren can draw attention over a wide area. The sound alone cannot describe every hazard or tell everyone exactly what to do. Apps and radio can provide the details after the first signal.",
-  "スマートフォンへの携帯網を使った一斉配信は「Cell Broadcast」という名称です。専用の警報アプリの通知とは別の経路なので、アプリから届いたかどうかと分けて振り返る必要があります。端末ごとの対応や設定は、当局と端末メーカーの案内で確認できます。": "Cell Broadcast sends messages over the mobile network. It uses a different channel from a warning app, so check which one actually alerted you. The authorities and your phone manufacturer provide guidance on compatible devices and settings.",
+  "スマートフォンへの携帯網を使った一斉配信は「Cell Broadcast」という名称です。専用アプリとは別の経路です。BBKは、対応するOSを更新し、端末の電源を入れ、機内モードを解除しておくよう案内しています。BBKの警報解除専用案内によると、2025年11月25日からCell Broadcastでも警報解除（Entwarnung）が配信されます。解除は最も低い警報レベルで通知され、警報時とは音が異なる場合があります。音が止まったことだけで安全になったと判断せず、警報本文や公的な更新・解除情報を確認してください。": "Cell Broadcast sends messages over the mobile network, separately from warning apps. The Federal Office of Civil Protection and Disaster Assistance (BBK) advises keeping a compatible operating system updated, the phone switched on and airplane mode off. According to BBK's dedicated all-clear guidance, from 25 November 2025 Cell Broadcast has also transmitted all-clear messages (Entwarnung); they use the lowest warning level, and the sound may differ from the original warning. Do not assume a danger has passed simply because the sound stops. Read the message and check official updates and all-clear notices.",
   "携帯型のデジタルラジオ受信機": "Portable digital radio receiver",
   "2024年撮影のラジオ。音による注意喚起の後、詳しい状況を伝える経路の一つです。": "Radio photographed in 2024. A radio can provide more information after an audible warning.",
   "／ 作者：Plaretyagain ／ 利用条件：": " / Author: Plaretyagain / Licence:",
@@ -63,7 +63,6 @@
   "連邦の警報ポータル": "Germany's federal warning portal",
   "でも確認できます。SNSで共有された画像を見る場合も、元の公的情報に戻り、地域と発表時刻を確かめることが大切です。別の町の古い警報が、今の自分に届いた警報と同じとは限りません。": ". If you see a screenshot on social media, check its area and issue time against the original. It could be an older alert or one for another town.",
   "通知が見えなくなった時に、どの公式ページを見るかを一つ知っておくだけでも、突然の音に驚いた後の見通しが変わります。音で気づき、内容を読み、その後の更新を追う。その流れを知ることが、訓練の体験を暮らしへつなげます。": "Bookmark an official source so you can find the instructions again if a notification disappears. The drill lets you practise the sequence: notice the signal, read the message and follow updates.",
-  "今回の住民向け調査について、当局は9月17日までの回答募集を案内しました。回答募集の期限は過ぎています。今後は当局が公表する調査結果や次回の案内を確認できます。今回の速報的な評価と、後日の調査結果を区別して読む必要があります。": "The authorities accepted survey responses until 17 September. The response period has ended. Consult the authorities for survey results and details of future drills, distinguishing the initial operational assessment from later findings about people's experiences.",
   "自分の経験を振り返るなら、どこにいて、どの手段で気づいたかを思い出すだけでも役立ちます。「スマホが鳴らなかった」という一つの出来事から、全国の仕組み全体が失敗したとも、自分の端末が必ず故障しているとも断定できません。端末の対応状況、設定、その時の利用状態など、確かめる対象を分けられます。": "Think back to where you were and which channel first caught your attention. A silent phone alone cannot establish that the national system failed or that your handset is defective. Device compatibility, settings and whether the phone was in use are separate things you can check.",
   "全国警報訓練は、技術が作動するかを確かめると同時に、住民が警報と接点を持つ日です。聞いたことのない音を一度経験し、その後の情報をどこで読むか知る。その経験が、普段は意識しない公共の仕組みを、自分の暮らしに近いものにします。": "Warning day tests equipment and gives residents a chance to experience an unfamiliar signal. Knowing where to find the message afterwards makes the system easier to use in daily life.",
   "掲載写真は過去の警報表示や機器の資料写真です。実際の災害発生を伝えるものでも、2026年の訓練当日の写真でもありません。今後の評価は、発表時期と対象を確かめながら": "The photographs show equipment and warning messages from earlier years. They do not depict an actual disaster or the 2026 exercise. Check publication dates and the scope of any subsequent assessment in",
@@ -81,5 +80,14 @@
   "関連記事": "Related articles",
   "ドイツ生活の情報疲れを減らす｜公式情報・経験談・AIの役割": "Finding reliable information in Germany: official guidance, personal experience and AI",
   "2026年9月からドイツで変わること｜表示・税相談・駅の飲酒ルール": "What changes in Germany in September 2026? Labelling, tax advice and alcohol rules at stations",
-  "ドイツの8月物価は2.9％上昇｜食費とエネルギーで違う家計の実感": "German inflation reached 2.9% in August. Why food and energy tell different stories"
+  "ドイツの8月物価は2.9％上昇｜食費とエネルギーで違う家計の実感": "German inflation reached 2.9% in August. Why food and energy tell different stories",
+  "訓練の通知を教材にするなら、": "To practise with a past drill message, use the ",
+  "ドイツ語ニュースの読み方": "German news reading guide",
+  "を使って、地名、対象時刻、行動を促す動詞の順に印を付けてみてください。": " to mark the place, the time and the verb telling you what to do.",
+  "2026年の調査の回答期限は9月17日でした。次回は開催日とアンケートの締め切りを分けて確認してください。": "The response deadline for the 2026 survey was 17 September. Check the survey deadline separately from the next exercise date.",
+  "次回の全国警報訓練は2027年9月9日です。前回、家族の端末で受信状況が違った場合は、同じ場所にいたか、どの端末でどの通知を受け取ったかを記録しておくと、次回に比較できます。実際の警報が届いたら、まず本文で対象地域と行動指示を確認してください。": "The next nationwide warning day is 9 September 2027. If household members received different alerts last time, note where each person was and which device received which message. For an actual warning, first read the area covered and the instructions in the message.",
+  "連邦市民保護・災害救援庁の次回日程": "BBK warning day schedule",
+  "最終更新: 2026-12-29": "Last updated: 29 December 2026",
+  "連邦市民保護・災害救援庁：Cell Broadcastの受信条件": "BBK: Receiving Cell Broadcast alerts",
+  "連邦市民保護・災害救援庁：Cell Broadcastによる警報解除": "BBK: All-clear messages via Cell Broadcast"
 }

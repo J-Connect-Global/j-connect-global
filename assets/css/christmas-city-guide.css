@@ -1,0 +1,102 @@
+.article-body .cologne-visit-video {
+  width: min(100%, 25rem);
+  margin: 1.25rem auto;
+}
+
+.cologne-video-player {
+  aspect-ratio: 9 / 16;
+  border-radius: .45rem;
+  background: #21262c;
+}
+
+.cologne-video-player iframe {
+  height: 100%;
+}
+
+.cologne-visit-video figcaption {
+  margin-block-start: .45rem;
+  color: var(--article-muted, #52606d);
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+.market-status { font-size: .82em; }
+.market-status b { font-size: 1.05em; }
+.market-status--closed { color: var(--cologne-closed-ink, #a42b49); }
+:is(.market-status--short, .market-status--changed, .market-status--pending) { color: var(--cologne-opening-ink, #83470b); }
+.market-status--late { color: var(--jc-teal, #087574); }
+.market-timeline-limited {
+  background-image: repeating-linear-gradient(45deg, transparent 0 4px, #fff5 4px 6px);
+}
+
+.article-body .market-schedule-exceptions {
+  margin: .25rem 0 0;
+  padding-inline-start: .25rem;
+  list-style: none;
+  line-height: 1.45;
+}
+.market-schedule-exceptions time { white-space: nowrap; }
+
+.market-schedule-admission { display: block; margin-block-start: .2rem; }
+.cologne-timeline-months span { overflow: hidden; }
+.cologne-timeline :is(th, td):nth-child(2) {
+  min-width: max(30rem, var(--timeline-track-min, 0px));
+}
+
+.cologne-food-figure { margin: 0; min-width: 0; }
+.article-body .cologne-food-figure figcaption { margin: .25rem .55rem 0; }
+.cologne-food-grid .article-inline-image-zoom { display: block; height: 100%; }
+
+.cologne-timeline-holiday-label {
+  position: absolute;
+  bottom: .17rem;
+  transform: translateX(-50%);
+  padding: .2rem .32rem;
+  border: 1px solid #a95066;
+  border-radius: .25rem;
+  color: var(--article-ink);
+  background: var(--color-card-bg, #fff);
+  font-size: .67rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cologne-timeline-exceptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .85rem;
+  margin-bottom: .6rem;
+  padding: .5rem .65rem;
+  border: 1px solid var(--jc-line);
+  border-radius: .45rem;
+  background: var(--color-card-bg, #fff);
+  font-size: .82rem;
+}
+
+.cologne-timeline-status b { margin-inline-end: .3rem; }
+
+:where(.cologne-timeline-status--closed, .cologne-timeline-marker--closed) {
+  color: var(--cologne-closed-ink, #a42b49);
+}
+
+:where(.cologne-timeline-status--opening, .cologne-timeline-marker--opening) {
+  color: var(--cologne-opening-ink, #83470b);
+}
+
+.cologne-timeline-marker--opening {
+  align-self: end;
+  margin-block-end: 2px;
+  padding: .07rem .15rem;
+  border-radius: .15rem;
+  background: var(--cologne-opening-bg, #ffedc8);
+  font-size: .6rem;
+}
+
+.article-body .cologne-local-food-grid {
+  margin-block-start: .55rem;
+}
+
+.cologne-local-food-grid p:last-child {
+  font-size: .84rem;
+}
+

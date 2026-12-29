@@ -1,13 +1,19 @@
-export function getHomeEventDateInfo(item, referenceDate = '') {
-  const source = String(item?.event_date || '');
+export function readEventSchedule(value) {
+  const source = String(value || '');
   const dates = [...new Set(source.match(/\b20\d{2}-\d{2}-\d{2}\b/g) || [])].sort();
-  if (!dates.length) return { date: '', ongoing: false, past: false };
-
-  const reference = /^20\d{2}-\d{2}-\d{2}$/.test(String(referenceDate)) ? String(referenceDate) : '';
   const ranges = [...source.matchAll(/(20\d{2}-\d{2}-\d{2})\s*[〜～~–—-]\s*(20\d{2}-\d{2}-\d{2})/g)]
     .map(match => ({ start: match[1], end: match[2] }))
     .filter(range => range.start <= range.end);
   const rangeDates = new Set(ranges.flatMap(range => [range.start, range.end]));
+  const singleDates = dates.filter(date => !rangeDates.has(date));
+  return { dates, ranges, singleDates };
+}
+
+export function getHomeEventDateInfo(item, referenceDate = '') {
+  const { dates, ranges, singleDates } = readEventSchedule(item?.event_date);
+  if (!dates.length) return { date: '', ongoing: false, past: false };
+
+  const reference = /^20\d{2}-\d{2}-\d{2}$/.test(String(referenceDate)) ? String(referenceDate) : '';
   const candidates = [];
 
   for (const range of ranges) {
@@ -18,8 +24,7 @@ export function getHomeEventDateInfo(item, referenceDate = '') {
     }
   }
 
-  for (const date of dates) {
-    if (rangeDates.has(date)) continue;
+  for (const date of singleDates) {
     if (!reference || date >= reference) candidates.push({ date, ongoing: false });
   }
 

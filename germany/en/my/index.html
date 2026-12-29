@@ -18,13 +18,13 @@
   </script>
 <script src="/assets/js/site-identity.js"></script>
   <title>My J-Connect | J-Connect Germany</title>
-  <meta name="description" content="Manage your paperwork, checklists and saved J-Connect articles.">
+  <meta name="description" content="Find your saved J-Connect articles, community posts and jobs in one place.">
   <meta name="robots" content="noindex,follow">
   <link rel="canonical" href="https://j-connect-global.com/germany/en/my/">
   <link rel="alternate" hreflang="ja" href="https://j-connect-global.com/germany/ja/my/">
   <link rel="alternate" hreflang="x-default" href="https://j-connect-global.com/germany/ja/my/">
   <meta property="og:title" content="My J-Connect | J-Connect Germany">
-  <meta property="og:description" content="Manage your paperwork, checklists and saved J-Connect articles.">
+  <meta property="og:description" content="Find your saved J-Connect articles, community posts and jobs in one place.">
   <meta property="og:url" content="https://j-connect-global.com/germany/en/my/">
   <meta property="og:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -35,16 +35,16 @@
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="My J-Connect | J-Connect Germany">
-  <meta name="twitter:description" content="Manage your paperwork, checklists and saved J-Connect articles.">
+  <meta name="twitter:description" content="Find your saved J-Connect articles, community posts and jobs in one place.">
   <meta name="twitter:image" content="https://j-connect-global.com/assets/img/placeholders/jconnect-default-card-og.jpg">
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
   <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
   <link rel="stylesheet" href="/assets/css/jc-reader-tools.css?v=20261202b">
-  <script src="/assets/js/en/jc-reader-tools.js?v=20261202c" defer="" data-jcr-script=""></script>
+  <script src="/assets/js/en/jc-reader-tools.js?v=20261214-bookmarks" defer="" data-jcr-script=""></script>
   <script src="/assets/js/cookie-consent.js" defer=""></script>
   <link rel="stylesheet" href="/assets/css/edition-link.css">
   <script defer="" src="/assets/js/edition-link.js"></script>
@@ -114,32 +114,37 @@
   </div>
   <div class="header-navigation">
     <nav class="header-nav" aria-label="Main navigation">
-      <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
-      <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
-      <a href="/germany/en/living/travel/">Travel</a>
-      <a href="/germany/en/events/">News &amp; events</a>
-      <a href="/germany/en/learn-german/">Learn German</a>
-      <a href="/germany/en/community/">Community</a>
-      <a href="/germany/en/jobs/">Jobs</a>
+      <a href="/germany/en/"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label="">Home</span></a>
+      <a href="/germany/en/events/"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label="">News</span></a>
+      <a href="/germany/en/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label="">Living</span></a>
+      <a href="/germany/en/community/"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label="">Community</span></a>
+      <a href="/germany/en/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label="">German</span></a>
+      <a href="/germany/en/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label="">Jobs</span></a>
+    </nav>
+  </div>
+  <div class="header-secondary">
+    <nav class="header-subnav" aria-label="Section navigation">
+      <a href="/germany/en/?home=featured">Features</a>
+      <a href="/germany/en/?home=weekly">This week</a>
+      <a href="/germany/en/?home=guide">Site guide</a>
     </nav>
   </div>
 </header>
 <!-- LAYOUT:ja-header:end -->
 <main id="main-content" tabindex="-1" class="container jcr-my-page" data-jc-my="" aria-busy="true">
-  <header class="jcr-my-header"><div><h1>My J-Connect</h1><p>Organise the paperwork you need for life in Germany and save articles for later.</p></div></header>
+  <header class="jcr-my-header"><div><h1>My J-Connect</h1></div></header>
   <div class="jcr-my-grid">
     <section class="jcr-my-card jcr-my-saved" aria-labelledby="jcr-saved-title">
-      <header><h2 id="jcr-saved-title">Saved articles</h2><p data-jcr-saved-count="">0 items</p></header>
-      <div class="jcr-saved-controls"><label class="jcr-sr" for="jcr-saved-search">Search saved articles</label><input id="jcr-saved-search" type="search" placeholder="Search by title or keyword" data-jcr-saved-search="" disabled="" data-jcr-init-disabled=""><label class="jcr-sr" for="jcr-saved-category">Filter by category</label><select id="jcr-saved-category" data-jcr-saved-category="" disabled="" data-jcr-init-disabled=""><option value="">All categories</option></select><label class="jcr-sr" for="jcr-saved-sort">Sort by</label><select id="jcr-saved-sort" data-jcr-saved-sort="" disabled="" data-jcr-init-disabled=""><option value="recent">Most recently saved</option><option value="oldest">Oldest saved first</option><option value="title">Title</option></select></div>
-      <div data-jcr-saved=""></div><a class="jcr-secondary" href="/germany/en/living/">Find articles</a>
+      <header class="jcr-bookmark-heading"><h2 id="jcr-saved-title">Bookmarks</h2><p data-jcr-saved-count="" role="status">0 items</p></header>
+      <div class="jcr-saved-controls">
+        <label class="jcr-sr" for="jcr-saved-search">Search bookmarks</label>
+        <input id="jcr-saved-search" type="search" placeholder="Search by title or keyword" data-jcr-saved-search="" disabled="" data-jcr-init-disabled="">
+        <label class="jcr-sr" for="jcr-saved-sort">Sort by</label>
+        <select id="jcr-saved-sort" data-jcr-saved-sort="" disabled="" data-jcr-init-disabled=""><option value="recent">Most recently saved</option><option value="oldest">Oldest saved first</option><option value="title">Title</option></select>
+      </div>
+      <div class="jcr-bookmark-sections" data-jcr-saved-sections="" role="group" aria-label="Bookmark sections"></div>
+      <div data-jcr-saved=""></div>
     </section>
-    <section class="jcr-my-card" aria-labelledby="jcr-tasks-title"><header><h2 id="jcr-tasks-title">Paperwork and checklists</h2><p data-jcr-progress-text="">0 complete</p><progress max="1" value="0" data-jcr-progress="" aria-label="Checklist progress"></progress></header>
-      <div class="jcr-templates"><span>Add a checklist</span><button type="button" class="jcr-secondary" disabled="" data-jcr-init-disabled="" data-template="arrival">Preparing to move to Germany</button><button type="button" class="jcr-secondary" disabled="" data-jcr-init-disabled="" data-template="birth">Pregnancy and paperwork after birth</button></div>
-      <form class="jcr-task-form" data-jcr-task-form=""><label for="jcr-task-title">Task name</label><input id="jcr-task-title" name="title" maxlength="150" required="" placeholder="e.g. Book an appointment to register my address"><label for="jcr-task-due">Due date (optional)</label><input id="jcr-task-due" name="due" type="date"><button class="jcr-primary" type="submit" disabled="" data-jcr-init-disabled="">Add</button></form>
-      <div class="jcr-filter" role="group" aria-label="Show tasks"><button type="button" disabled="" data-jcr-init-disabled="" data-filter="all" aria-pressed="true">All</button><button type="button" disabled="" data-jcr-init-disabled="" data-filter="open" aria-pressed="false">Incomplete</button><button type="button" disabled="" data-jcr-init-disabled="" data-filter="done" aria-pressed="false">Complete</button></div>
-      <div data-jcr-tasks=""></div>
-    </section>
-
   </div>
   <p class="jcr-status" role="status" data-jcr-my-status=""></p>
   <noscript><p>Enable JavaScript to use My J-Connect.</p></noscript>
@@ -161,21 +166,20 @@
         <div class="footer-heading">Explore</div>
         <a href="/germany/en/">Home</a>
         <a href="/germany/en/about/">About J-Connect</a>
-        <a href="/germany/en/living/">Guides</a>
       </div>
       <div class="footer-group">
         <div class="footer-heading">Categories</div>
-        <a href="/germany/en/community/">Community</a>
         <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
-        <a href="/germany/en/jobs/">Work &amp; jobs</a>
+        <a href="/germany/en/living/travel/">Travel</a>
         <a href="/germany/en/events/">News &amp; events</a>
-        <a href="/germany/en/learn-german/">Learning German</a>
+        <a href="/germany/en/learn-german/">Learn German</a>
+        <a href="/germany/en/community/">Community</a>
+        <a href="/germany/en/jobs/">Jobs</a>
       </div>
       <div class="footer-group">
         <div class="footer-heading">Help &amp; information</div>
         <a href="/germany/en/jobs/posting/">List a job</a>
         <a href="/germany/en/contact/">contact us</a>
-        <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
         <a href="/germany/en/terms/">Terms of use</a>
         <a href="/germany/en/privacy/">Privacy</a>
         <a href="/germany/en/impressum/">Legal notice</a>

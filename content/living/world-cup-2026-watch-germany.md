@@ -14,7 +14,7 @@ hero_image: "/assets/images/living/football-viewing-culture-editorial-v1.webp"
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-10-20"
+updated_at: "2026-12-28"
 last_verified: "2026-08-30"
 next_review: "2027-02-28"
 update_frequency: "大会終了後の記録記事"
@@ -27,6 +27,12 @@ official_sources:
     url: "https://presseportal.zdf.de/pressemitteilung/ard-und-zdf-uebertragen-60-spiele-der-fifa-fussball-wm-2026"
   - title: "ドイツテレコム：全104試合の配信概要"
     url: "https://www.telekom.com/de/medien/medieninformationen/detail/telekom-und-sky-machen-die-fifa-wm-2026-in-ganz-deutschland-erlebbar-1104722"
+  - title: "FIFA：2026年大会の全試合結果"
+    url: "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+  - title: "FIFA：日本対ブラジルの大会記録"
+    url: "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/brazil-paraguay-round-32-review-highlights"
+  - title: "ZDF：大会放送の視聴実績（2026年7月20日発表）"
+    url: "https://presseportal.zdf.de/pressemitteilung/erfolgreiche-wm-bilanz-fuer-das-zdf"
 related_articles: ["rundfunkbeitrag-guide", "germany-belonging-three-layers"]
 summary: "2026年ワールドカップを、ドイツの公共放送、スポーツバー、街のパブリックビューイング、日本代表をめぐる交流から振り返ります。"
 canonical_url: "/germany/ja/living/world-cup-2026-watch-germany/"
@@ -54,7 +60,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 日本代表が作った会話
 
-日本はグループFでオランダと2対2で引き分け、チュニジアに4対0で勝ち、スウェーデンと1対1で引き分けて決勝トーナメントへ進みました。ラウンド32ではブラジルに1対2で敗れましたが、グループを突破して世界の強豪と対戦したことは、ドイツに住む日本人にとって自国のサッカーを周囲へ紹介する機会になりました。
+日本はグループFでオランダと2対2、チュニジアに4対0、スウェーデンと1対1で、同組2位として決勝トーナメントへ進みました。6月29日のラウンド32ではブラジルに1対2で敗れました。4試合を通じて、ドイツに住む日本人は自国のサッカーを周囲と共有する機会を持てました。
 
 日本戦をドイツ人の同僚や近所の人と見ると、会話は勝敗だけにとどまりません。選手がどの欧州クラブでプレーしているか、日本とドイツの育成年代の違い、過去の大会の記憶へと広がります。「日本人だから日本を応援する」「ドイツに住むからドイツも気になる」という複数の応援先を持てること自体が、海外生活らしい経験です。
 
@@ -80,7 +86,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 決勝が残した大会の記憶
 
-決勝はスペインが延長戦の末、アルゼンチンを1対0で破りました。スペインが王者となった事実だけでなく、ZDFの中継を通じてドイツ国内で多くの人が同じ結末を見届けたことが、大会を共同の記憶にしました。
+決勝はスペインが延長戦の末、アルゼンチンを1対0で破りました。ZDFが2026年7月20日に発表した放送実績では、この決勝中継の視聴者は約1,736万人、視聴シェアは65.1%でした。これは当時のZDFの発表値で、全配信や街頭観戦の合計ではありません。
 
 サッカー大会は、数週間後には日常へ戻ります。しかし、近所の店で初めて話した人、同僚が別の代表を応援していた理由、子どもが覚えた国の名前は残ります。海外でスポーツを見る価値は、競技を消費することだけでなく、街にすでにある多様な背景へ気づくことにあります。
 
@@ -95,5 +101,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - [FIFA：2026年大会公式ページ](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026)
 - [FIFA：日本代表の試合結果](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/teams/japan/fixtures)
 - [ZDF：ARDとZDFの放送概要](https://presseportal.zdf.de/pressemitteilung/ard-und-zdf-uebertragen-60-spiele-der-fifa-fussball-wm-2026)
+- [FIFA：2026年大会の全試合結果](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums)
+- [FIFA：日本対ブラジルの大会記録](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/brazil-paraguay-round-32-review-highlights)
+- [ZDF：大会放送の視聴実績（2026年7月20日発表）](https://presseportal.zdf.de/pressemitteilung/erfolgreiche-wm-bilanz-fuer-das-zdf)
 
-この記事は2026年8月30日時点の大会記録をもとにしています。
+この記事は2026年大会の記録をもとにしています。試合結果とZDFの2026年7月20日発表の視聴実績は、上記公式情報で確認できます。

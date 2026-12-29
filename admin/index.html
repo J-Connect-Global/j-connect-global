@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Cache-Control" content="no-store">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://jbexprjfnwubwcfrtefn.supabase.co; base-uri 'none'; form-action 'none'">
+  <title>管理ダッシュボード | J-Connect Germany</title>
+  <link rel="stylesheet" href="/assets/css/my-jconnect-private.css">
+  <script type="module" src="/assets/js/my-jconnect-admin.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="/germany/ja/my/">My J-Connect</a>
+      <h1>管理ダッシュボード</h1>
+    </header>
+    <p id="access-status" role="status">アクセス権を確認しています…</p>
+    <noscript>管理ダッシュボードを表示するにはJavaScriptが必要です。</noscript>
+    <div id="dashboard" hidden>
+      <section aria-labelledby="trends">
+        <h2 id="trends">登録者推移</h2>
+        <p>登録者数 <strong id="account-total"></strong></p>
+        <p class="note">現在の登録アカウントを登録月別に表示します。時刻はベルリン時間です。</p>
+        <ol id="trend" class="trend"></ol>
+      </section>
+      <section aria-labelledby="accounts">
+        <h2 id="accounts">登録者一覧</h2>
+        <form id="account-search">
+          <label for="email-filter">メールアドレスで絞り込む</label>
+          <div class="controls">
+            <input id="email-filter" type="search" maxlength="254" autocomplete="off" spellcheck="false">
+            <button type="submit">検索</button>
+          </div>
+        </form>
+        <p class="note">最終ログインは認証時刻です。</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="登録者一覧の表">
+          <table>
+            <thead><tr><th scope="col">メールアドレス</th><th scope="col">登録日時</th><th scope="col">最終ログイン</th></tr></thead>
+            <tbody id="account-rows"></tbody>
+          </table>
+        </div>
+        <div id="pagination" class="controls">
+          <button type="button" id="previous" disabled>前へ</button>
+          <span id="page-status" role="status"></span>
+          <button type="button" id="next" disabled>次へ</button>
+        </div>
+      </section>
+      <section aria-labelledby="saves">
+        <h2 id="saves">記事別保存ランキング</h2>
+        <p id="ranking-status" class="note"></p>
+        <ol id="ranking"></ol>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

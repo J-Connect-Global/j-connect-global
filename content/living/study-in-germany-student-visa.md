@@ -7,7 +7,7 @@ summary: "ドイツの州立大学の多くは授業料が無料ですが、学�
 status: "published"
 published: true
 published_at: "2026-11-06"
-updated_at: "2026-11-07"
+updated_at: "2026-12-29"
 last_verified: "2026-11-06"
 next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/study-in-germany-student-visa/"
@@ -32,6 +32,14 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/sgb_5/__245.html"
   - title: "滞在令第45条：滞在許可の手数料"
     url: "https://www.gesetze-im-internet.de/aufenthv/__45.html"
+  - title: "DAAD：学部の入学資格データベース"
+    url: "https://www.daad.de/en/studying-in-germany/requirements/admission-database/"
+  - title: "uni-assist：日本の学歴書類"
+    url: "https://www.uni-assist.de/en/tools/info-country-by-country/details-country/?cHash=3a05640324744da276b644f972652fb73e631c0e60520a213c67b9ae208457ea&tx_uniassistcountries_countrylisting%5Baction%5D=show&tx_uniassistcountries_countrylisting%5Bcountry%5D=34"
+  - title: "TK：任意の公的健康保険の加入条件"
+    url: "https://www.tk.de/techniker/versicherung/gut-versichert-in-jeder-lebenslage/freiwillige-krankenversicherung-tk/personenkreis-freiwillige-versicherung-2006626"
+  - title: "Make it in Germany：2026年の生活費証明の金額一覧"
+    url: "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Lebensunterhaltssicherung_Uebersicht_EN.pdf#page=2"
 ---
 
 # ドイツの大学に留学する｜学費、入学資格、生活費の証明（月992ユーロ）、学生の滞在許可、働ける日数、卒業後の就職
@@ -43,7 +51,7 @@ official_sources:
 - **授業料**：州立大学の多くは無料。ただし学期ごとの**学生納付金**（多くは数百ユーロ、地域の交通券を含む）が必要で、一部の州や大学では留学生向けの授業料があります
 - **生活費の証明**：2026年の目安は**月992ユーロ、1年で1万1,904ユーロ**。閉鎖口座で示すのが一般的です
 - **滞在許可**：日本国籍の人はビザなしで入国して、ドイツ国内で学生の滞在許可を申請できます
-- **働ける範囲**：**年140日分**まで。4時間以内の日は半日として数えます。大学内の学生アルバイトは数えません
+- **働ける範囲**：**年140日分**まで。4時間以内の日は半日と数え、法令上の学生補助業務は枠外です
 - **卒業後**：仕事を探すために**最長18か月**の滞在許可を受けられます
 
 :::article-info
@@ -80,7 +88,7 @@ official_sources:
 
 ドイツの大学に入るには、ドイツの大学入学資格（アビトゥア）と同等の学歴が必要です。日本の高校卒業だけでは、学部に直接入学できない場合があり、日本の大学で一定期間学んだ実績や、ドイツの大学進学準備コース（Studienkolleg）の修了を求められることがあります。修士課程は、日本の大学の学士号が出願の基本です。
 
-自分の学歴で入学できるかは、ドイツ学術交流会（DAAD）の入学資格のデータベースや、出願先の大学の留学生窓口で確認できます。多くの大学では、留学生の出願書類の審査を代行する機関（uni-assist）を通して出願します。
+まずDAADの入学資格データベースで学部への出願資格の目安を調べ、最終判断は志望大学に確認します。uni-assistを利用する大学では、日本の高校の卒業証明書と科目・成績一覧、大学入学共通テストの成績（ある場合）、大学の学位や履修記録（ある場合）が必要です。大学在学中なら、学期別または学年別の成績一覧を準備します。大学ごとに出願経路、翻訳・認証、締切が異なるので、仲介機関への提出期限と大学への提出期限を別々に確認してください。
 
 ### 語学の証明
 
@@ -91,7 +99,7 @@ official_sources:
 
 ## 生活費の証明と閉鎖口座
 
-学生の滞在許可を受けるには、生活費を自分で払えることを示す必要があります。2026年の目安は**月992ユーロ、1年で1万1,904ユーロ**です。この金額は、国の奨学金（BAföG）の最高額に合わせて決められていて、見直されることがあります。
+学生の滞在許可を受けるには、生活費を自分で払えることを示す必要があります。2026年の目安は**月992ユーロ、1年で1万1,904ユーロ**です。金額は制度改定で変わります。月992ユーロは2026年の案内で、2027年の申請額として固定しないでください。
 
 証明の方法は、一般的に次のどれかです。
 
@@ -119,7 +127,7 @@ official_sources:
 
 ドイツの大学に在籍する学生は、原則として**30歳になるまで公的健康保険の加入義務**があります（社会法典第5編第5条第1項第9号）。保険料率は一般の7割で（同第245条）、介護保険と合わせて月百数十ユーロ程度です。
 
-30歳以上の人や、語学コースや進学準備コースの間は、民間の保険に入るのが一般的です。入学の手続きでは、健康保険の加入証明（または加入義務の免除の証明）を大学に提出します。保険の選び方は[ドイツの健康保険](/germany/ja/living/health-insurance-guide/)で説明しています。
+30歳を超えていても、課程の性質や家庭・個人の事情で年齢制限を超える理由が認められれば、学生の公的健康保険が継続する例外があります。対象外なら、それまでの加入歴などによって任意の公的保険、条件を満たす家族保険、民間保険などを検討します。語学コースや進学準備コースも加入条件を個別に確認し、大学入学前に公的保険の窓口へ保険資格の証明または免除の通知を依頼します。保険の選び方は[ドイツの健康保険](/germany/ja/living/health-insurance-guide/)で説明しています。
 
 ## 在学中のアルバイト：年140日分の数え方
 
@@ -128,15 +136,15 @@ official_sources:
 1. **日ごとに数える**：その日の労働時間が4時間以内なら半日、それより長ければ1日として数えます。
 2. **週ごとに数える**：講義期間中に週20時間まで働く週と、講義のない期間に働く週は、労働時間に関係なく**2.5日**として数えます。
 
-どちらで数えるかは、週ごとに有利なほうが選ばれます。また、大学や研究機関の中での**学生アルバイト（研究補助など）は数えません**。
+どちらで数えるかは、週ごとに有利なほうが選ばれます。また、大学や研究機関の中での**法令上の学生補助業務（研究補助など）は数えません**。
 
-働き方によっては、税金や社会保険の扱いも変わります。講義期間中に週20時間までの「学生の働き方」なら健康保険などの扱いが優遇される一方、ミニジョブの上限を超えると所得税がかかることもあります。[ミニジョブの上限額](/germany/ja/living/minijob-grenze-2027/)も参考にしてください。
+例えば講義期間に4時間ずつ3日働く週は、日ごとの計算で1.5日、週ごとの計算で2.5日になるため、少ない1.5日を記録します。5時間ずつ4日なら、日ごとの4日ではなく週ごとの2.5日です。滞在許可の日数と、学生の社会保険で使う20時間の判定は別です。複数の仕事の合計時間や健康保険の加入条件、所得税は別々に確認してください。[ミニジョブの上限額](/germany/ja/living/minijob-grenze-2027/)も参考にしてください。
 
 :::article-info
 **学生のアルバイト　年140日分の数え方**
 
 - **1. 上限は年140日分** — 学生の滞在許可で働ける日数の合計
-- **数えない仕事** — 大学内の ／ 学生アルバイト ／ 研究補助など、大学や研究 ／ 機関の中の学生の仕事は ／ 140日に含めません ／ 税金・社会保険の扱いは ／ 働き方で別に決まります
+- **数えない仕事** — 法令上の学生補助業務 ／ 研究補助など該当する業務は140日分に含めない ／ 大学内の仕事でも業務内容次第 ／ 税金・社会保険は別判定
 - **2. 4時間以内の日は「半日」** — 日ごとに数える方法
 - **3. 講義期間に週20時間までの週は2.5日** — 週ごとに数える方法。労働時間の配分は問わない
 - **4. 講義のない期間の週も2.5日** — 週ごとに、有利なほうの数え方が選ばれる
@@ -194,5 +202,11 @@ official_sources:
 - [社会法典第5編第5条：学生の健康保険の加入義務](https://www.gesetze-im-internet.de/sgb_5/__5.html)
 - [社会法典第5編第245条：学生の保険料率](https://www.gesetze-im-internet.de/sgb_5/__245.html)
 - [滞在令第45条：滞在許可の手数料](https://www.gesetze-im-internet.de/aufenthv/__45.html)
+- [DAAD：学部の入学資格データベース](https://www.daad.de/en/studying-in-germany/requirements/admission-database/)
+- [uni-assist：日本の学歴書類](https://www.uni-assist.de/en/tools/info-country-by-country/details-country/?cHash=3a05640324744da276b644f972652fb73e631c0e60520a213c67b9ae208457ea&tx_uniassistcountries_countrylisting%5Baction%5D=show&tx_uniassistcountries_countrylisting%5Bcountry%5D=34)
+- [TK：任意の公的健康保険の加入条件](https://www.tk.de/techniker/versicherung/gut-versichert-in-jeder-lebenslage/freiwillige-krankenversicherung-tk/personenkreis-freiwillige-versicherung-2006626)
+- [Make it in Germany：2026年の生活費証明の金額一覧](https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Lebensunterhaltssicherung_Uebersicht_EN.pdf#page=2)
 
 **参照日：2026年11月6日。** 生活費の証明の金額や大学の授業料は、毎年見直されることがあります。この記事は一般的な情報で、個別の助言ではありません。出願前に必ず志望する大学、外国人局、ドイツ大使館の最新の案内を確認してください。
+
+追加確認（2026年12月29日）：DAADとuni-assistの入学資格・日本の学歴書類、学生保険の年齢要件と例外、2026年の資力証明の案内を確認しました。

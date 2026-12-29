@@ -8,7 +8,7 @@ summary: "ドイツの引っ越し手続きを時系列で確認。旧居の解�
 status: "published"
 published: true
 published_at: "2026-06-12"
-updated_at: "2026-10-17"
+updated_at: "2026-12-28"
 last_verified: "2026-10-17"
 next_review: "2027-01-17"
 canonical_url: "/germany/ja/living/moving-checklist-germany/"
@@ -30,6 +30,12 @@ official_sources:
     url: "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/208/show"
   - title: "デュッセルドルフ市：市外からの住所登録"
     url: "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show"
+  - title: "連邦ネットワーク庁：電力契約・転居時の切替え（2026年12月28日確認）"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/_FAQ_Lieferantenwechsel/table1.html"
+  - title: "連邦ネットワーク庁：MaLo-IDと供給地点の特定（2026年12月28日確認）"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/_FAQ_Lieferantenwechsel/table2.html"
+  - title: "連邦ネットワーク庁：転居時のエネルギー契約の解約（2026年12月28日確認）"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Kuendigung/start.html"
 image_caption: "AI生成の編集イメージ。引っ越し先のドイツの住まいへ段ボール箱を運ぶ人。"
 image: "/assets/img/living/moving-checklist-germany.webp"
 image_alt: "引っ越し先のドイツの住まいへ段ボール箱を運ぶ人"
@@ -217,6 +223,12 @@ image_credit: "J-Connect"
 
 旧居の退去時と新居の入居時に、メーター番号、数値、日付を記録します。新居で契約が決まっていなくても電気が使える場合、地域の基本供給に自動的に入っていることがあるため、請求元を確認してください。
 
+転居時の供給地点を間違えないために、連邦ネットワーク庁の案内（2026年12月28日確認）では、電気契約の識別に Marktlokations-ID（MaLo-ID）を伝える方法が推奨されています。MaLo-ID はメーター番号とは別の情報で、電気・ガスの請求書に記載されています。新居の番号が分からない場合は、供給会社に住所とメーター番号等の情報を伝え、特定に必要な項目を確認してください。
+
+電気・ガス契約は退去だけで自動的に終了しません。引っ越しを理由に特別解約する場合は、原則として6週間の通知期限があり、供給会社が2週間以内に新居でも同じ条件で供給できると提示した場合は、その特別解約が成立しないことがあります。基本供給など契約形態が異なる場合は期限も違うため、自分の契約と連邦ネットワーク庁の案内を確認してください。解約・移転の受付回答は新旧住所ごとに保存します。
+
+たとえば旧居を2月28日に返し、新居の鍵を2月20日に受け取るケースでは、二つのメーターを別々に記録し、使い始める日と旧居の供給終了日をそれぞれ確認します。鍵を受け取る日だけで契約が終了したと判断しないようにしましょう。
+
 詳しい契約の見方は[電気・インターネット契約ガイド](/germany/ja/living/electricity-internet-contracts-germany/)にまとめています。
 
 ## インターネットと携帯電話
@@ -266,6 +278,9 @@ image_credit: "J-Connect"
 - [ドイツ民法：住宅賃貸の解約形式](https://www.gesetze-im-internet.de/bgb/__568.html)
 - [ドイツ民法：書面形式](https://www.gesetze-im-internet.de/bgb/__126.html)
 - [連邦ネットワーク庁：電力会社の切り替えと転居](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html)
+- [連邦ネットワーク庁：電力契約・転居時の切替え（2026年12月28日確認）](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/_FAQ_Lieferantenwechsel/table1.html)
+- [連邦ネットワーク庁：MaLo-IDと供給地点の特定（2026年12月28日確認）](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/_FAQ_Lieferantenwechsel/table2.html)
+- [連邦ネットワーク庁：転居時のエネルギー契約の解約（2026年12月28日確認）](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Kuendigung/start.html)
 - [連邦ネットワーク庁：通信契約の引っ越し](https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/artikel.html)
 - [デュッセルドルフ市：市内転居の住所変更](https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/208/show)
 - [デュッセルドルフ市：市外からの住所登録](https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show)

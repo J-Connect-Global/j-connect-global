@@ -42,7 +42,7 @@
 <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
 <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
@@ -116,6 +116,7 @@
 
 #postFormMode{
   display:grid;
+  grid-template-columns:minmax(0,1fr);
   gap:12px;
 }
 
@@ -466,10 +467,7 @@
   to{background-position:-220% 0}
 }
 
-.detail-page{
-  display:grid;
-  gap:18px;
-}
+
 
 .detail-loading,
 .detail-not-found{
@@ -503,128 +501,57 @@
   margin-top:20px;
 }
 
-.detail-shell{
+.detail-page{
   display:grid;
-  grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr);
-  gap:18px;
-  align-items:start;
+  width:min(100%,1040px);
+  margin-inline:auto;
+  grid-template-columns:minmax(0,1fr);
+  overflow-wrap:anywhere;
+  gap:14px;
 }
-
-.detail-shell.no-image{
-  display:block;
-  max-width:860px;
-}
-
-.detail-gallery,
+.detail-shell.no-image{max-width:820px;width:100%;margin-inline:auto}
 .detail-panel,
 .related-panel{
   background:#fff;
   border:1px solid var(--line);
-  border-radius:9px;
+  border-radius:12px;
   box-shadow:var(--shadow);
 }
-
-.detail-gallery{
-  padding:14px;
-  display:grid;
-  gap:10px;
-}
-
-.detail-main-image{
-  position:relative;
-  aspect-ratio:4/3;
-  border-radius:18px;
-  overflow:hidden;
-  background:linear-gradient(135deg,#f7fbff,#eef5f0);
-  display:grid;
-  place-items:center;
-}
-
-.detail-main-image img{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-
-.detail-placeholder{
-  width:min(156px,42%);
-  aspect-ratio:1;
-  border-radius:10px;
-  background:#fff;
-  border:1px solid #d9e2ec;
-  box-shadow:0 16px 32px rgba(25,39,52,.08);
-  display:grid;
-  place-items:center;
-  font-size:44px;
-  font-weight:800;
-  color:#3d4a56;
-}
-
-.detail-compact-marker{
-  width:64px;
-  height:64px;
-  border-radius:20px;
-  background:#f7fafc;
-  border:1px solid var(--line);
-  box-shadow:0 12px 24px rgba(25,39,52,.07);
-  display:grid;
-  place-items:center;
-  font-size:28px;
-  font-weight:800;
-  color:#3d4a56;
-  margin-bottom:14px;
-}
-
-.detail-thumbs{
+.detail-panel{padding:clamp(16px,3vw,34px)}
+.detail-summary{
   display:flex;
-  gap:8px;
-  overflow-x:auto;
-  scrollbar-width:thin;
-  padding:2px;
+  align-items:center;
+  gap:8px 16px;
+  flex-wrap:wrap;
 }
-
-.detail-thumb-button{
-  flex:0 0 78px;
-  border:2px solid transparent;
-  border-radius:13px;
-  padding:0;
-  background:transparent;
-  overflow:hidden;
+.detail-summary .social-share{margin:0 0 0 auto;width:auto}
+.detail-panel .detail-title{
+  margin:10px 0;
+  font-size:clamp(1.25rem,2.4vw,1.8rem);
+  line-height:1.45;
+  letter-spacing:0;
+  font-weight:750;
+  text-wrap:balance;
 }
-
-.detail-thumb-button.active{border-color:#17202a}
-
-.detail-thumb-button img{
-  display:block;
-  width:100%;
-  aspect-ratio:1;
-  object-fit:cover;
-  border-radius:10px;
-  background:#e9eff5;
+.detail-panel .badge-row{margin:0;gap:6px;align-items:center}
+.detail-panel .badge{padding:3px 9px;border-radius:6px;font-weight:700}
+.detail-panel .fact-row{
+  color:var(--color-text-muted,#50647b);
+  font-size:.875rem;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:4px 18px;
 }
-
-.detail-thumbs[hidden]{display:none}
-
-.detail-panel{
-  padding:24px;
-}
-
-.detail-kicker{
-  font-size:12px;
-  font-weight:800;
-  letter-spacing:.08em;
-  color:var(--brand);
-  text-transform:uppercase;
-}
-
-.detail-title{
-  margin-top:8px;
-  font-size:clamp(28px,3.6vw,42px);
-  line-height:1.16;
-  letter-spacing:-.02em;
-  font-weight:800;
+.detail-panel .detail-price{margin:0;font-size:1.15rem}
+.detail-panel .detail-body{margin:0;line-height:1.9;font-size:1.0625rem}
+@media (max-width:640px){
+  .detail-panel .detail-body{font-size:1rem}
+  .detail-panel .fact-row{gap:4px 12px;font-size:.8125rem}
+  .detail-page .hero-actions{justify-content:space-between;gap:6px}
+  .detail-summary{gap:6px}
+  .detail-summary .badge-row{display:contents}
+  .detail-page .pill-link{font-size:.8125rem;padding-inline:10px}
 }
 
 .detail-price{
@@ -638,7 +565,6 @@
 .detail-price.free{color:#0f6a3d}
 
 .badge-row,
-.fact-row,
 .detail-actions{
   display:flex;
   flex-wrap:wrap;
@@ -646,8 +572,7 @@
   margin-top:14px;
 }
 
-.badge,
-.fact{
+.badge{
   display:inline-flex;
   align-items:center;
   gap:6px;
@@ -1221,15 +1146,15 @@
 
 .section-title{font-size:21px}
 
-.form-grid{grid-template-columns:1fr}
+.form-grid{grid-template-columns:minmax(0,1fr)}
 
-.detail-shell{grid-template-columns:1fr}
+.form-field{grid-column:1/-1;min-width:0}
+
 
 .detail-loading{grid-template-columns:1fr}
 
 .detail-loading-media{min-height:220px}
 
-.detail-panel{padding:20px}
 
 .safety-list{grid-template-columns:1fr}
 
@@ -1247,6 +1172,7 @@
 }
 
 </style>
+<link rel="stylesheet" href="/assets/css/public-detail-pages.css">
 <link rel="stylesheet" href="/assets/css/community-messaging.css?v=20261115">
   <link rel="stylesheet" href="/assets/css/edition-link.css">
   <script defer src="/assets/js/edition-link.js"></script>
@@ -1317,13 +1243,22 @@
   </div>
   <div class="header-navigation">
     <nav class="header-nav" aria-label="主要ナビゲーション">
-      <a href="/germany/ja/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"/></svg>ホーム</a>
-      <a href="/germany/ja/living/">生活・手続き</a>
-      <a href="/germany/ja/living/travel/">観光・旅行</a>
-      <a href="/germany/ja/events/">ニュース・イベント</a>
-      <a href="/germany/ja/learn-german/">ドイツ語</a>
-      <a href="/germany/ja/community/" class="active" aria-current="page">交流・掲示板</a>
-      <a href="/germany/ja/jobs/">求人</a>
+      <a href="/germany/ja/"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label>ホーム</span></a>
+      <a href="/germany/ja/events/"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label>ニュース</span></a>
+      <a href="/germany/ja/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label>暮らし</span></a>
+      <a href="/germany/ja/community/" class="active" aria-current="location"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label>掲示板</span></a>
+      <a href="/germany/ja/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label>ドイツ語</span></a>
+      <a href="/germany/ja/jobs/"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label>求人</span></a>
+    </nav>
+  </div>
+  <div class="header-secondary">
+    <nav class="header-subnav" aria-label="カテゴリ内ナビゲーション">
+      <a href="/germany/ja/community/?post_type=%E5%A3%B2%E3%82%8A%E3%81%BE%E3%81%99">売ります</a>
+      <a href="/germany/ja/community/?post_type=%E8%AD%B2%E3%82%8A%E3%81%BE%E3%81%99">譲ります</a>
+      <a href="/germany/ja/community/?post_type=%E8%B2%B7%E3%81%84%E3%81%BE%E3%81%99">買います</a>
+      <a href="/germany/ja/community/?post_type=%E6%8E%A2%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99">探す</a>
+      <a href="/germany/ja/community/?post_type=%E8%B3%AA%E5%95%8F">質問</a>
+      <a href="/germany/ja/community/?post_type=%E5%8F%8B%E9%81%94%E5%8B%9F%E9%9B%86%2C%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88">交流</a>
     </nav>
   </div>
 </header>
@@ -1372,17 +1307,22 @@
           <input type="hidden" id="region" name="region" value="">
 
           <div class="form-field" id="category1Field">
-            <label for="category1">投稿カテゴリ<span class="required-mark">*</span></label>
+            <label for="category1">大分類<span class="required-mark">*</span></label>
             <select name="category1" id="category1" required>
-              <option value="">投稿の種類を選択してください</option>
+              <option value="">大分類を選択してください</option>
             </select>
           </div>
 
           <div class="form-field" id="category2Field">
-            <label for="category2">投稿の種類<span class="required-mark">*</span></label>
-            <select name="category2" id="category2" required>
-              <option value="">先に投稿の種類を選択してください</option>
+            <label for="category2">種類<span class="required-mark">*</span></label>
+            <select name="category2" id="category2" required disabled>
+              <option value="">先に大分類を選択してください</option>
             </select>
+          </div>
+
+          <div class="form-field hidden" id="categoryDetailField">
+            <label for="categoryDetail">詳しい内容</label>
+            <select id="categoryDetail" disabled></select>
           </div>
 
           <div class="form-field full" id="titleField">
@@ -1503,21 +1443,20 @@
         <div class="footer-heading">サイト</div>
         <a href="/germany/ja/">ホーム</a>
         <a href="/germany/ja/about/">このサイトについて</a>
-        <a href="/germany/ja/living/">ガイド</a>
       </div>
       <div class="footer-group">
         <div class="footer-heading">主要カテゴリ</div>
-        <a href="/germany/ja/community/">交流・掲示板</a>
         <a href="/germany/ja/living/">生活・手続き</a>
-        <a href="/germany/ja/jobs/">仕事・求人</a>
+        <a href="/germany/ja/living/travel/">観光・旅行</a>
         <a href="/germany/ja/events/">ニュース・イベント</a>
-        <a href="/germany/ja/learn-german/">ドイツ語・学び</a>
+        <a href="/germany/ja/learn-german/">ドイツ語</a>
+        <a href="/germany/ja/community/">交流・掲示板</a>
+        <a href="/germany/ja/jobs/">求人</a>
       </div>
       <div class="footer-group">
         <div class="footer-heading">サポート・運営情報</div>
         <a href="/germany/ja/jobs/posting/">求人掲載について</a>
         <a href="/germany/ja/contact/">お問い合わせ</a>
-        <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
         <a href="/germany/ja/terms/">利用規約</a>
         <a href="/germany/ja/privacy/">プライバシー</a>
         <a href="/germany/ja/impressum/">運営者情報</a>
@@ -1530,32 +1469,24 @@
 <script src="/assets/js/common.js"></script>
 <script src="/assets/js/data-sources.js"></script>
 <script src="/assets/js/community-messaging.js"></script>
+<script src="/assets/js/public-detail-pages.js"></script>
 <script src="/assets/js/community-shared.js"></script>
 <script src="/assets/js/community-edition-links.js" data-community-listing></script>
 <script data-english-community-form>
 const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
 const postEdition = window.JConnectCommunityEditionLinks;
+const englishEdition = document.documentElement.lang === 'en';
 const GAS_URL = DATA_SOURCES.communityDataEndpoint;
 const COMMUNITY_STATIC_POSTS_URL = DATA_SOURCES.staticData?.communityPosts || '/assets/data/community/posts.json';
 const STATIC_DATA_TIMEOUT_MS = 5000;
 const DEFAULT_IMAGE = window.JCONNECT_IMAGE_FALLBACK?.DEFAULT_IMAGE || "/assets/img/placeholders/jconnect-default-card.webp";
 const MAX_FILE_SIZE = 5 * 1024 * 1024;
 const detailPostId = new URLSearchParams(location.search).get('id');
-const DETAIL_STORAGE_KEY = 'ngg-community-saved-posts';
 const LAST_SUBMISSION_KEY = 'jconnectCommunityLastSubmission';
 const COMPLETE_URL = '/germany/ja/community/complete/';
 const COMMUNITY_LOCATION_CONFIG = window.JCONNECT_COMMUNITY_SHARED?.communityLocationConfig || { countries: ['ドイツ'], regionsByCountry: {} };
-const SUBCATEGORY_OPTIONS = {
-  '売ります': ['帰国売り', '家具・家電', '生活用品', '子ども用品', '本・教材', '車・自転車', 'その他'],
-  '買います': ['家具・家電', '生活用品', '子ども用品', '本・教材', '車・自転車', 'その他'],
-  '譲ります': ['家具・家電', '生活用品', '子ども用品', '食品・日用品', '本・教材', 'その他'],
-  '探しています': ['部屋・住まい', '引っ越し・運搬', '家具・家電', '人・サービス', '情報', 'その他'],
-  '友達募集': ['友達', 'ママ友・パパ友', '言語交換', '趣味仲間', '地域交流', 'その他'],
-  'イベント': ['交流会', '食事会', '子ども向け', '勉強会', 'オンライン', 'その他'],
-  'レッスン': ['ドイツ語', '日本語', '英語', '音楽', 'スポーツ', '家庭教師', 'その他'],
-  '質問': ['ビザ・滞在許可', '住民登録・役所', '保険', '税金', '病院・医療', '妊娠・出産', 'Kita・学校', '生活一般', 'その他'],
-  'アルバイト': ['飲食', '販売', 'ベビーシッター', '家庭教師', '通訳・翻訳', '単発', 'リモート', 'その他']
-};
+const communityTaxonomy = window.JCONNECT_COMMUNITY_SHARED;
+const SUBCATEGORY_OPTIONS = communityTaxonomy.communityTypeOptions;
 const CATEGORY_FORM_CONFIG = {
   '売ります': {
     locationRequired: true,
@@ -1623,8 +1554,8 @@ const CATEGORY_FORM_CONFIG = {
 };
 
 const BASE_FORM_FIELD_CONFIG = {
-  category1: { visible: true, label: '投稿カテゴリ', required: true, inputId: 'category1', fieldId: 'category1Field' },
-  category2: { visible: true, label: '投稿の種類', required: true, inputId: 'category2', fieldId: 'category2Field' },
+  category1: { visible: true, label: '大分類', required: true, inputId: 'category1', fieldId: 'category1Field' },
+  category2: { visible: true, label: '種類', required: true, inputId: 'category2', fieldId: 'category2Field' },
   title: { visible: true, label: 'タイトル', required: true, inputId: 'title', fieldId: 'titleField' },
   body: { visible: true, label: '本文', required: true, inputId: 'body', fieldId: 'bodyField' },
   country: { visible: true, label: '国', required: true, inputId: 'country', labelId: 'countryLabel', fieldId: 'countryField' },
@@ -1725,7 +1656,6 @@ const CATEGORY_ICONS = {
   'その他': '街'
 };
 
-let categoryMap = SUBCATEGORY_OPTIONS;
 let selectedImageFiles = [];
 const selectedImageObjectUrls = new Map();
 const previewModalImageObjectUrls = new Map();
@@ -1757,13 +1687,13 @@ function normalizeBackendMissingFields(response) {
     .concat(response && Array.isArray(response.missingFields) ? response.missingFields : [])
     .concat(response && response.data && Array.isArray(response.data.missing_fields) ? response.data.missing_fields : [])
     .concat(response && response.data && Array.isArray(response.data.missingFields) ? response.data.missingFields : []);
-  const fields = getActiveValidationFields ? getActiveValidationFields() : getCategoryFormConfig(getValue('category1')).fields;
+  const fields = getActiveValidationFields ? getActiveValidationFields() : getCategoryFormConfig(submissionCategory()).fields;
   return raw.map(function(item) {
     const key = normalizeFieldName(String(item || '').trim());
     const field = fields[key] || BASE_FORM_FIELD_CONFIG[key];
     return {
       fieldName: key,
-      label: field && field.label ? field.label : String(item || '').trim(),
+      label: field?.label || (englishEdition ? '' : String(item || '').trim()),
       control: field ? getFieldControl(field) : null,
       message: REQUIRED_FIELD_MESSAGE
     };
@@ -1772,8 +1702,7 @@ function normalizeBackendMissingFields(response) {
   });
 }
 
-function showBackendRequiredError(response) {
-  const items = normalizeBackendMissingFields(response);
+function showBackendRequiredError(items) {
   if (items.length) {
     items.forEach(function(item) {
       const field = getActiveValidationFields()[item.fieldName] || BASE_FORM_FIELD_CONFIG[item.fieldName];
@@ -1818,35 +1747,47 @@ async function fetchCommunityPostsData() {
   return await DATA_SOURCES.fetchJsonWithTimeout(COMMUNITY_STATIC_POSTS_URL, STATIC_DATA_TIMEOUT_MS);
 }
 
-function buildCategoryMap(rows) {
-  categoryMap = SUBCATEGORY_OPTIONS;
+function communityLabel(value) {
+  return postEdition.displayLabel(communityTaxonomy.communityGroupLabels[value] || value);
 }
 
 function renderCategory1() {
-  const cat1 = document.getElementById('category1');
-  const values = Object.keys(SUBCATEGORY_OPTIONS);
-
-  cat1.innerHTML =
-    '<option value="">投稿の種類を選択してください</option>' +
-    values.map(function(value) {
-      return '<option value="' + escapeHtml(value) + '">' + escapeHtml(postEdition.displayLabel(value)) + '</option>';
-    }).join('');
+  const field = document.getElementById('category1');
+  const groups = Object.keys(communityTaxonomy.communityGroupTypes);
+  field.replaceChildren(new Option('大分類を選択してください', ''), ...groups.map(value => new Option(communityLabel(value), value)));
 }
 
-function renderCategory2(selectedCategory1) {
-  const cat2 = document.getElementById('category2');
-  const values = SUBCATEGORY_OPTIONS[selectedCategory1] || [];
-  const placeholder = selectedCategory1 ? '詳しい内容を選択してください' : '先に投稿の種類を選択してください';
-
-  cat2.innerHTML =
-    '<option value="">' + escapeHtml(placeholder) + '</option>' +
-    values.map(function(value) {
-      return '<option value="' + escapeHtml(value) + '">' + escapeHtml(postEdition.displayLabel(value)) + '</option>';
-    }).join('');
+function selectedKind() {
+  const group = getValue('category1');
+  return communityTaxonomy.communityKinds(group).find(kind => kind.value === getValue('category2'));
 }
 
-async function loadCategories() {
-  buildCategoryMap();
+function submissionCategory() {
+  return selectedKind()?.category || getValue('category1');
+}
+
+function submissionDetail() {
+  return getValue('categoryDetail') || selectedKind()?.detail || '';
+}
+
+function renderCategoryDetail() {
+  const field = document.getElementById('categoryDetail');
+  const values = selectedKind()?.details || [];
+  field.parentElement.classList.toggle('hidden', !values.length);
+  field.disabled = !values.length;
+  field.replaceChildren(new Option('選択してください', ''), ...values.map(value => new Option(communityLabel(value), value)));
+}
+
+function renderCategory2(group) {
+  const field = document.getElementById('category2');
+  const kinds = communityTaxonomy.communityKinds(group);
+  field.disabled = !group;
+  field.replaceChildren(new Option(group ? '種類を選択してください' : '先に大分類を選択してください', ''),
+    ...kinds.map(({ value }) => new Option(communityLabel(value), value)));
+  renderCategoryDetail();
+}
+
+function loadCategories() {
   renderCategory1();
   renderCategory2('');
   updateCategoryForm('');
@@ -2009,8 +1950,9 @@ function applyFieldConfig(fieldName, fieldConfig) {
   }
 
   if (control) {
-    control.disabled = !visible;
-    control.required = required;
+    const awaitingCategory = fieldName === 'category2' && !getValue('category1');
+    control.disabled = !visible || awaitingCategory;
+    control.required = required && !awaitingCategory;
     if (field.placeholder !== undefined && 'placeholder' in control) {
       control.placeholder = field.placeholder;
     }
@@ -2082,7 +2024,7 @@ function isWrapperHidden(fieldConfig) {
 }
 
 function clearHiddenConfiguredFields() {
-  const config = getCategoryFormConfig(getValue('category1'));
+  const config = getCategoryFormConfig(submissionCategory());
   FORM_FIELD_ORDER.forEach(function(fieldName) {
     const field = config.fields[fieldName];
     const control = getFieldControl(field);
@@ -2102,7 +2044,7 @@ function dateLabelForCategory(category1, category2) {
 }
 
 function updateDateFieldLabel() {
-  const config = getCategoryFormConfig(getValue('category1'));
+  const config = getCategoryFormConfig(submissionCategory());
   applyFieldConfig('availability_date', config.fields.availability_date);
 }
 
@@ -2127,7 +2069,7 @@ function renderCityOptions() {
 
   const options = COMMUNITY_LOCATION_CONFIG.regionsByCountry[country] || [];
   const usesCitySelect = options.length > 0;
-  const formConfig = getCategoryFormConfig(getValue('category1'));
+  const formConfig = getCategoryFormConfig(submissionCategory());
   cityField.classList.toggle('hidden', !usesCitySelect);
   city.disabled = !usesCitySelect;
   city.required = usesCitySelect && formConfig.locationRequired;
@@ -2157,7 +2099,7 @@ function updateCustomLocationVisibility() {
   if (!city || !customField || !customInput) return;
 
   const needsCustom = country === 'その他' || city.value === 'その他';
-  const formConfig = getCategoryFormConfig(getValue('category1'));
+  const formConfig = getCategoryFormConfig(submissionCategory());
   customField.classList.toggle('hidden', !needsCustom);
   customField.setAttribute('aria-hidden', needsCustom ? 'false' : 'true');
   customInput.required = needsCustom && formConfig.locationRequired;
@@ -2226,11 +2168,11 @@ function isFieldEmpty(control) {
 }
 
 function getActiveValidationFields() {
-  return getCategoryFormConfig(getValue('category1')).fields;
+  return getCategoryFormConfig(submissionCategory()).fields;
 }
 
 function validatePostForm() {
-  const config = getCategoryFormConfig(getValue('category1'));
+  const config = getCategoryFormConfig(submissionCategory());
   const invalidItems = [];
   clearAllFieldErrors();
   clearHiddenConfiguredFields();
@@ -2269,7 +2211,7 @@ function validatePostForm() {
 }
 
 function getSubmissionFieldValue(fieldName) {
-  const config = getCategoryFormConfig(getValue('category1'));
+  const config = getCategoryFormConfig(submissionCategory());
   const field = config.fields[fieldName];
   if (!isFieldVisibleForValidation(field)) {
     clearControlValue(getFieldControl(field));
@@ -2412,11 +2354,11 @@ function buildSubmissionSnapshot(response, imageNames) {
   clearHiddenConfiguredFields();
   updateRegionFromCity();
   const responsePostId = getResponsePostId(response);
-  const dateLabel = dateLabelForCategory(getValue('category1'), getValue('category2'));
+  const dateLabel = dateLabelForCategory(submissionCategory());
   return {
     submittedAt: new Date().toISOString(),
-    category1: getValue('category1'),
-    category2: getValue('category2'),
+    category1: submissionCategory(),
+    category2: submissionDetail(),
     title: getValue('title'),
     body: getValue('body'),
     country: getValue('country'),
@@ -2636,14 +2578,6 @@ function getImages(post) {
       ? shared.isAllowedCommunityImageUrl(src)
       : /^\/assets\//.test(src);
   })));
-}
-
-function getCommunityThumbnail(post) {
-  const shared = window.JCONNECT_COMMUNITY_SHARED;
-  if (shared && typeof shared.getCommunityThumbnail === 'function') {
-    return shared.getCommunityThumbnail(post);
-  }
-  return getImages(post)[0] || DEFAULT_IMAGE;
 }
 
 function getPostId(post, index) {
@@ -2877,20 +2811,6 @@ function detailUrl(post) {
   return url.href;
 }
 
-function isSaved(postId) {
-  const saved = new Set(JSON.parse(localStorage.getItem(DETAIL_STORAGE_KEY) || '[]'));
-  return saved.has(String(postId));
-}
-
-function toggleDetailSaved(postId) {
-  const saved = new Set(JSON.parse(localStorage.getItem(DETAIL_STORAGE_KEY) || '[]'));
-  const id = String(postId);
-  if (saved.has(id)) saved.delete(id);
-  else saved.add(id);
-  localStorage.setItem(DETAIL_STORAGE_KEY, JSON.stringify(Array.from(saved)));
-  return saved.has(id);
-}
-
 function relationBucket(post, current) {
   const sameType = post._postType === current._postType;
   const sameSubcategory = post._subcategory === current._subcategory;
@@ -2983,11 +2903,8 @@ function renderNotFound() {
 function renderStandaloneDetail(post, posts) {
   const detailMode = document.getElementById('detailMode');
   const images = post._images || [];
-  const mainImage = images[0] || getCommunityThumbnail(post);
   const hasImages = images.length > 0;
-  const priceText = post._free ? '無料' : post._price;
-  const saved = isSaved(post._id);
-  const contactHref = '../contact/?post_id=' + encodeURIComponent(post._id);
+  const priceText = post._price;
   const reportHref = '../report/?post_id=' + encodeURIComponent(post._id);
   const shareHref = detailUrl(post);
   const manageHref = '../manage/?post=' + encodeURIComponent(post._id);
@@ -2998,20 +2915,20 @@ function renderStandaloneDetail(post, posts) {
     : '';
   const relatedGroup = comparablePosts(posts, post, 4);
   const related = relatedGroup.items;
-  const marker = escapeHtml(CATEGORY_ICONS[post._subcategory] || CATEGORY_ICONS[post._postType] || CATEGORY_ICONS['その他']);
-  const galleryHtml = `
-      <div class="detail-gallery">
-        <div class="detail-main-image" id="detailMainImage">
-          <img id="detailMainPhoto" src="${escapeHtml(mainImage)}" alt="${escapeHtml(post._title)} のイメージ" loading="eager" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
-          </div>
-        <div class="detail-thumbs" id="detailThumbs" ${images.length <= 1 ? 'hidden' : ''}>
-          ${images.map(function(src, index) {
-            return `<button class="detail-thumb-button ${index === 0 ? 'active' : ''}" type="button" data-image-src="${escapeHtml(src)}" aria-label="写真${index + 1}を表示">
-              <img src="${escapeHtml(src)}" alt="${escapeHtml(post._title)} のイメージ" loading="lazy" decoding="async" data-fallback-src="/assets/img/placeholders/jconnect-default-card.webp" onerror="if(this.dataset.fallbackSrc&&this.getAttribute('src')!==this.dataset.fallbackSrc){this.onerror=null;this.src=this.dataset.fallbackSrc;}">
-            </button>`;
-          }).join('')}
-        </div>
-      </div>`;
+  const galleryHtml = hasImages ? `
+    <div class="public-detail-gallery">
+      ${images.map((src, index) => `
+        <button class="public-detail-gallery-item" type="button" data-lightbox-open aria-label="投稿画像を拡大 ${index + 1} / ${images.length}">
+          <img src="${escapeHtml(src)}" alt="${escapeHtml(post._title)} ${index + 1}" decoding="async">
+          ${index ? '' : `<span aria-hidden="true">投稿画像を拡大</span>`}
+        </button>`).join('')}
+    </div>
+    <dialog class="public-detail-lightbox" data-public-lightbox aria-label="投稿画像の拡大表示">
+      <button class="public-detail-lightbox-close" type="button" data-lightbox-close aria-label="拡大表示を閉じる">×</button>
+      <button class="public-detail-lightbox-nav public-detail-lightbox-prev" type="button" data-lightbox-prev aria-label="前の画像">‹</button>
+      <figure><img data-lightbox-image alt=""><figcaption data-lightbox-caption aria-live="polite"></figcaption></figure>
+      <button class="public-detail-lightbox-nav public-detail-lightbox-next" type="button" data-lightbox-next aria-label="次の画像">›</button>
+    </dialog>` : '';
 
   document.title = post._title + ' | J-Connect Germany';
   detailMode.innerHTML = `
@@ -3019,42 +2936,40 @@ function renderStandaloneDetail(post, posts) {
       <a class="pill-link" href="../">← 掲示板一覧へ戻る</a>
       <a class="pill-link" href="./">投稿する</a>
     </div>
-    <section class="detail-shell" aria-labelledby="detailTitle">
-      ${galleryHtml}
-
+    <section class="detail-shell${hasImages ? '' : ' no-image'}" aria-labelledby="detailTitle">
       <article class="detail-panel">
         ${closedNotice}
-        <p class="detail-kicker">COMMUNITY POST</p>
+        <div class="detail-summary">
+          <div class="badge-row">
+            <span class="badge category">${escapeHtml(postEdition.displayLabel(post._postType))}</span>
+            ${post._subcategory && post._subcategory !== 'その他' && post._subcategory !== post._postType ? `<span class="badge subcategory">${escapeHtml(postEdition.displayLabel(post._subcategory))}</span>` : ''}
+            <span class="badge ${post._isClosed ? 'is-closed' : 'is-active'}">${escapeHtml(statusLabel)}</span>
+            ${post._urgent ? '<span class="badge urgent">急募</span>' : ''}
+            ${post._japaneseOk ? '<span class="badge japanese">日本語OK</span>' : ''}
+          </div>
+          <div class="social-share social-share--detail" data-social-share="manual">
+            <button class="social-share__trigger" type="button" data-share-trigger="true" data-share-url="${escapeHtml(shareHref)}" data-share-title="${escapeHtml(post._title)}" data-share-text="${escapeHtml(post._body || post._title)}" data-share-type="community" aria-haspopup="dialog" aria-expanded="false" aria-label="シェアする">
+              <svg class="social-share__trigger-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 16.1c-.76 0-1.44.3-1.96.77L8.9 12.7a3.3 3.3 0 0 0 0-1.39l7.05-4.12A2.98 2.98 0 1 0 15 5c0 .24.03.47.08.69L8.03 9.81a3 3 0 1 0 0 4.38l7.12 4.18c-.05.2-.07.42-.07.63a2.92 2.92 0 1 0 2.92-2.9Z" fill="currentColor"/></svg>
+              <span class="social-share__trigger-label">シェアする</span>
+              <span class="social-share__trigger-label social-share__trigger-label--short">シェア</span>
+            </button>
+          </div>
+        </div>
         <h1 id="detailTitle" class="detail-title">${escapeHtml(post._title)}</h1>
-        <div class="social-share social-share--detail" data-social-share="manual">
-          <button class="social-share__trigger" type="button" data-share-trigger="true" data-share-url="${escapeHtml(shareHref)}" data-share-title="${escapeHtml(post._title)}" data-share-text="${escapeHtml(post._body || post._title)}" data-share-type="community" aria-haspopup="dialog" aria-expanded="false" aria-label="シェアする">
-            <svg class="social-share__trigger-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 16.1c-.76 0-1.44.3-1.96.77L8.9 12.7a3.3 3.3 0 0 0 0-1.39l7.05-4.12A2.98 2.98 0 1 0 15 5c0 .24.03.47.08.69L8.03 9.81a3 3 0 1 0 0 4.38l7.12 4.18c-.05.2-.07.42-.07.63a2.92 2.92 0 1 0 2.92-2.9Z" fill="currentColor"/></svg>
-            <span class="social-share__trigger-label">シェアする</span>
-            <span class="social-share__trigger-label social-share__trigger-label--short">シェア</span>
-          </button>
-        </div>
-        ${priceText ? `<div class="detail-price ${post._free ? 'free' : ''}">${escapeHtml(priceText)}</div>` : ''}
-        <div class="badge-row">
-          <span class="badge category">${escapeHtml(postEdition.displayLabel(post._postType))}</span>
-          <span class="badge subcategory">${escapeHtml(postEdition.displayLabel(post._subcategory))}</span>
-          <span class="badge ${post._isClosed ? 'is-closed' : 'is-active'}">${escapeHtml(statusLabel)}</span>
-          ${post._urgent ? '<span class="badge urgent">急募</span>' : ''}
-          ${post._japaneseOk ? '<span class="badge japanese">日本語OK</span>' : ''}
-          ${images.length ? '<span class="badge">写真あり</span>' : ''}
-        </div>
         <div class="fact-row">
-          <span class="fact">地域: ${escapeHtml(post._location.split(' / ').map(postEdition.displayLabel).join(' / '))}</span>
-          <span class="fact">投稿日: ${escapeHtml(formatDate(post._date))}</span>
-          <span class="fact">投稿の種類: ${escapeHtml(postEdition.displayLabel(post._postType))}</span>
-          <span class="fact">詳しい内容: ${escapeHtml(postEdition.displayLabel(post._subcategory))}</span>
-          <span class="fact">元カテゴリ: ${escapeHtml((post._categoryRaw || '未設定').split(' / ').map(postEdition.displayLabel).join(' / '))}</span>
-          ${updatedText ? `<span class="fact">更新日: ${escapeHtml(updatedText)}</span>` : ''}
+          ${priceText ? `<span class="detail-price ${post._free ? 'free' : ''}">${escapeHtml(priceText)}</span>` : ''}
+          <span>地域: ${escapeHtml(post._location.split(' / ').map(postEdition.displayLabel).join(' / '))}</span>
+          <span>投稿日: ${escapeHtml(formatDate(post._date))}</span>
+          ${updatedText ? `<span>更新日: ${escapeHtml(updatedText)}</span>` : ''}
         </div>
-        <p class="detail-body">${escapeHtml(post._body || '詳細本文は未設定です。')}</p>
+        <div class="board-story">
+          ${galleryHtml}
+          <p class="detail-body">${escapeHtml(post._body || '詳細本文は未設定です。')}</p>
+        </div>
         <div data-cm-dynamic></div>
         <div class="detail-actions community-detail-actions">
           <a class="btn btn-secondary" href="${escapeHtml(manageHref)}">投稿者管理</a>
-          <button class="save-button inline ${saved ? 'saved' : ''}" type="button" id="saveDetailPost" aria-pressed="${saved ? 'true' : 'false'}" aria-label="${saved ? '保存を解除' : '保存する'}">${saved ? '★ 保存済み' : '☆ 保存'}</button>
+          <button class="save-button inline" type="button" id="saveDetailPost" data-jcr-bookmark="${escapeHtml(detailUrl(post))}" aria-pressed="false" aria-label="保存する">☆ 保存</button>
           <a class="btn btn-soft" href="${escapeHtml(reportHref)}">通報</a>
         </div>
       </article>
@@ -3072,28 +2987,7 @@ function renderStandaloneDetail(post, posts) {
   `;
 
   window.JConnectMessaging?.mount(detailMode.querySelector("[data-cm-dynamic]"), post);
-  detailMode.querySelectorAll('.detail-thumb-button').forEach(function(button) {
-    button.addEventListener('click', function() {
-      const img = document.getElementById('detailMainPhoto');
-      const placeholder = document.getElementById('detailMainPlaceholder');
-      if (img) {
-        img.src = button.dataset.imageSrc || '';
-        img.hidden = false;
-      }
-      if (placeholder) placeholder.hidden = true;
-      detailMode.querySelectorAll('.detail-thumb-button').forEach(function(item) {
-        item.classList.toggle('active', item === button);
-      });
-    });
-  });
-
-  document.getElementById('saveDetailPost').addEventListener('click', function() {
-    const nowSaved = toggleDetailSaved(post._id);
-    this.textContent = nowSaved ? '★ 保存済み' : '☆ 保存';
-    this.classList.toggle('saved', nowSaved);
-    this.setAttribute('aria-pressed', String(nowSaved));
-    this.setAttribute('aria-label', nowSaved ? '保存を解除' : '保存する');
-  });
+  if (hasImages) window.JConnectPublicDetail?.initLightbox(detailMode);
 }
 
 async function loadStandaloneDetail(id) {
@@ -3194,7 +3088,7 @@ async function submitForm(event) {
   submitButton.textContent = '送信中...';
 
   try {
-    const formConfig = getCategoryFormConfig(getValue('category1'));
+    const formConfig = getCategoryFormConfig(submissionCategory());
     const country = getValue('country');
     const cityValue = getSubmissionCity();
     if (formConfig.locationRequired && country !== 'オンライン' && !cityValue) {
@@ -3210,8 +3104,8 @@ async function submitForm(event) {
     body.append('action', 'submitPost');
     updateRegionFromCity();
 
-    body.append('category1', getValue('category1'));
-    body.append('category2', getValue('category2'));
+    body.append('category1', submissionCategory());
+    body.append('category2', submissionDetail());
     body.append('title', getValue('title'));
     body.append('body', getValue('body'));
     body.append('country', country);
@@ -3242,8 +3136,16 @@ async function submitForm(event) {
       if (/password/i.test(backendMessage)) {
         throw new Error('送信先の管理設定が更新中のため、投稿を受け付けられませんでした。管理用リンク方式で再試行できるよう管理者が確認します。');
       }
-      if (/Required post fields are missing/i.test(backendMessage)) {
-        showBackendRequiredError(response);
+      const missingFields = englishEdition ? normalizeBackendMissingFields(response) : [];
+      const requiredFieldError = englishEdition && (missingFields.length > 0 || response.code === 'MISSING_REQUIRED_FIELD');
+      if (requiredFieldError || /Required post fields are missing/i.test(backendMessage)) {
+        showBackendRequiredError(englishEdition ? missingFields : normalizeBackendMissingFields(response));
+        return;
+      }
+      if (englishEdition) {
+        showMessage('error', response.code === 'RATE_LIMITED'
+          ? '短時間に複数回投稿されています。しばらくしてから再度お試しください。'
+          : '送信に失敗しました。時間を置いて再度お試しください。');
         return;
       }
       throw new Error(response.error || '送信に失敗しました。');
@@ -3266,11 +3168,12 @@ if (detailPostId) {
 } else {
   document.getElementById('category1').addEventListener('change', function() {
     renderCategory2(this.value);
-    updateCategoryForm(this.value);
+    updateCategoryForm(submissionCategory());
     clearAllFieldErrors();
   });
   document.getElementById('category2').addEventListener('change', function() {
-    updateCategoryForm(getValue('category1'));
+    renderCategoryDetail();
+    updateCategoryForm(submissionCategory());
   });
   document.getElementById('country').addEventListener('change', renderCityOptions);
   document.getElementById('city').addEventListener('change', function() {

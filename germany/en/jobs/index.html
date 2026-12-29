@@ -42,29 +42,14 @@
   <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
+  <link rel="stylesheet" href="/assets/css/primary-landing.css">
 <link rel="stylesheet" href="/assets/css/listing-pages.css">
 <style>
-  .jobs-listings-shell{
-    width:min(var(--listing-max), calc(100% - 32px));
-    margin:0 auto 12px;
-  }
-
   .jobs-anchor{
     scroll-margin-top:110px;
-  }
-
-  .jobs-hero-box{
-    display:grid;
-    grid-template-columns:minmax(0,1fr) 240px;
-    gap:16px;
-    align-items:center;
-  }
-
-  .jobs-hero-main{
-    min-width:0;
   }
 
   .jobs-hero-actions{
@@ -396,17 +381,7 @@
     margin:4px 0;
   }
 
-  @media (max-width:1100px){
-    .jobs-hero-box{
-      grid-template-columns:1fr;
-    }
-  }
-
   @media (max-width:759px){
-    .jobs-listings-shell{
-      width:min(100% - 24px, var(--listing-max));
-    }
-
     .jobs-hero-actions{
       grid-template-columns:1fr;
     }
@@ -547,13 +522,16 @@
 })();
 </script>
 
+<link rel="stylesheet" href="/assets/css/category-hub-layout.css">
+<link rel="stylesheet" href="/assets/css/section-heading.css">
+
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"CollectionPage","name":"Jobs in Germany","description":"Explore jobs, career changes and part-time work in Germany for Japanese speakers. Compare working arrangements, language requirements and visa support.","inLanguage":"en","url":"https://j-connect-global.com/germany/en/jobs/","isPartOf":{"@type":"WebSite","@id":"https://j-connect-global.com/#website","name":"J-Connect Global","url":"https://j-connect-global.com/"},"publisher":{"@type":"Organization","@id":"https://j-connect-global.com/#organization","name":"J-Connect Global","url":"https://j-connect-global.com/"}}</script>
   <script type="application/ld+json" data-jconnect-managed="page-structured-data">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://j-connect-global.com/germany/en/"},{"@type":"ListItem","position":2,"name":"Jobs in Germany","item":"https://j-connect-global.com/germany/en/jobs/"}]}</script>
   <link rel="stylesheet" href="/assets/css/edition-link.css">
   <script defer="" src="/assets/js/edition-link.js"></script>
 </head>
 
-<body>
+<body class="jc-primary-landing">
   <!-- LAYOUT:ja-header:start -->
   <a class="jc-skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
@@ -618,73 +596,54 @@
     </div>
     <div class="header-navigation">
       <nav class="header-nav" aria-label="Main navigation">
-        <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
-        <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
-        <a href="/germany/en/living/travel/">Travel</a>
-        <a href="/germany/en/events/">News &amp; events</a>
-        <a href="/germany/en/learn-german/">Learn German</a>
-        <a href="/germany/en/community/">Community</a>
-        <a href="/germany/en/jobs/" class="active" aria-current="page">Jobs</a>
+        <a href="/germany/en/"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label="">Home</span></a>
+        <a href="/germany/en/events/"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label="">News</span></a>
+        <a href="/germany/en/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label="">Living</span></a>
+        <a href="/germany/en/community/"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label="">Community</span></a>
+        <a href="/germany/en/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label="">German</span></a>
+        <a href="/germany/en/jobs/" class="active" aria-current="page"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label="">Jobs</span></a>
+      </nav>
+    </div>
+    <div class="header-secondary">
+      <nav class="header-subnav" aria-label="Section navigation">
+        <a href="/germany/en/jobs/#job-listings" class="active" aria-current="location">Listings</a>
+        <a href="/germany/en/jobs/guide/">Application guide</a>
+        <a href="/germany/en/jobs/posting/">Post a job</a>
       </nav>
     </div>
   </header>
   <!-- LAYOUT:ja-header:end -->
 
-  <section class="hero jc-directory-hero">
-    <figure class="jc-entry-hero"><img src="/assets/img/entry-heroes/entry-jobs-hero.webp" alt="People working in an office overlooking the city" width="1200" height="614" srcset="/assets/img/entry-heroes/entry-jobs-hero-480w.webp 480w, /assets/img/entry-heroes/entry-jobs-hero-768w.webp 768w, /assets/img/entry-heroes/entry-jobs-hero.webp 1200w" sizes="(max-width: 760px) calc(100vw - 32px), 1200px" loading="eager" decoding="async" fetchpriority="high"><figcaption>AI-generated illustration</figcaption></figure>
-      <div class="hero-box jc-directory-hero-box jobs-hero-box">
-      <div class="jobs-hero-main">
-        <div class="eyebrow">
-          <span class="eyebrow-dot"></span>
-          JOBS
-        </div>
-        <div class="jc-directory-breadcrumb"><a href="/germany/en/jobs/">Work &amp; jobs</a><span>Job listings</span></div>
-        <h1>Jobs in Germany</h1>
-        <p>Find vacancies in Germany by location, employment type and language requirements.</p>
-      </div>
-      <div class="jobs-hero-actions" aria-label="Job search resources">
-        <a class="jobs-hero-link" href="/germany/en/jobs/guide/">Guide for jobseekers</a>
-        <a class="jobs-hero-link" href="/germany/en/jobs/posting/">Post a vacancy for free</a>
-        <div class="jobs-pilot-note">
-          <strong>Free job listings during the pilot</strong>
-          <span>Companies and recruiters can currently list vacancies free of charge.</span>
-          <a href="/germany/en/jobs/posting/#pilotNotice">Listing terms</a>
-          <a href="/germany/en/jobs/for-employers/">Hiring Japanese nationals: residence permits and procedures</a>
+  <header class="jc-opening jc-directory-hero directory-list-heading jc-section-frame">
+    <nav class="jc-opening-crumb" aria-label="Breadcrumbs"><a href="/germany/en/jobs/">Work &amp; jobs</a><span aria-hidden="true">›</span><span>Job listings</span></nav>
+    <div class="jc-opening-title-row">
+      <h1 class="jc-pillar-title">Jobs in Germany</h1>
+      <a class="btn btn-primary directory-list-action" href="/germany/en/jobs/posting/">Post a job</a>
+    </div>
+  </header>
+
+  <section class="jobs-anchor jobs-listings-shell jc-section-frame" id="job-listings" aria-labelledby="jobListingsTitle">
+  <span class="jc-skip-target" id="main-content" tabindex="-1"></span>
+  <div class="listing-toolbar jobs-list-toolbar directory-search-toolbar">
+      <div class="listing-query" role="search">
+        <div class="search-control directory-search-control">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="keywordInput" type="search" autocomplete="off" placeholder="Company, role, description or region" aria-label="Search jobs">
+          <button class="search-clear" id="clearJobSearch" type="button" aria-label="Clear search">×</button>
         </div>
       </div>
-    </div>
-  </section>
-
-  <aside class="jc-trust-notice" aria-labelledby="jobsTrustTitle">
-    <h2 id="jobsTrustTitle">Before you apply</h2>
-    <p>Verify the employer, contract type, salary, hours, visa support and application details using official sources. Avoid vacancies that ask for upfront fees or suspicious transfers. To flag a problem,  <a href="/germany/en/contact/">contact the editorial team</a>. J-Connect Germany cannot guarantee recruitment, an employment contract or a visa.</p>
-  </aside>
-
-  <div class="view-toggle-wrap jc-filter-row" id="jobsViewToggle">
-    <div class="view-toggle" role="group" aria-label="Change view">
-      <button id="listViewBtn" class="view-btn active" type="button" aria-pressed="true">Detailed list</button>
-      <button id="gridViewBtn" class="view-btn" type="button" aria-pressed="false">Grid</button>
-      <button id="compactViewBtn" class="view-btn" type="button" aria-pressed="false">Compact list</button>
-    </div>
   </div>
 
-  <section class="jobs-anchor jobs-listings-shell" id="job-listings" aria-labelledby="jobListingsTitle">
-  <span class="jc-skip-target" id="main-content" tabindex="-1"></span>
-  <main class="layout jc-directory-layout list-mode" id="mainLayout">
+  <main class="layout jc-directory-layout list-mode directory-listing-layout" id="mainLayout">
     <aside class="panel filters jc-control-panel jc-directory-sidebar" id="jobsFilters">
-      <div class="panel-title-row">
-        <h2 class="panel-title">Search filters</h2>
+      <div class="panel-title-row directory-filter-heading">
+        <h2 class="panel-title">Filters</h2>
         <button class="reset-btn" id="resetBtn" type="button">Reset</button>
       </div>
 
-      <div class="field">
-        <label class="label" for="keywordInput">Keyword</label>
-        <input id="keywordInput" class="input" type="text" placeholder="Company, role, description or region">
-      </div>
-
-      <div class="field">
-        <div class="label">Region</div>
-        <div class="filter-chip-group jc-chip-group" id="regionChipGroup" role="group" aria-label="Filter by region"></div>
+      <div class="field directory-location-field">
+        <label class="label" for="jobsRegion">Location</label>
+        <select class="jobs-filter-select" id="jobsRegion"><option value="">All</option></select>
       </div>
 
       <div class="field" id="salaryFilterField" hidden="">
@@ -735,119 +694,133 @@
         <div class="label">Subcategory</div>
         <div class="filter-chip-group jc-chip-group" id="detailCategoryChipGroup" role="group" aria-label="Filter by subcategory"></div>
       </div>
+      <p class="jobs-data-updated" id="jobsDataUpdated"><!-- PUBLIC-SNAPSHOT:jobs-updated:start -->
+Data last updated: 16 November 2026
+<!-- PUBLIC-SNAPSHOT:jobs-updated:end --></p>
     </aside>
 
     <section class="content jc-directory-results">
-      <div class="toolbar jc-results-toolbar">
-        <div>
+      <div class="toolbar jc-results-toolbar directory-results-toolbar">
+        <div class="directory-results-heading">
           <h2 class="results-title" id="jobListingsTitle">Job listings</h2>
-          <p class="results-sub">Search by location, employment type and language requirements.</p>
-          <p class="results-sub">Newest first uses the last modified date, then the update, publication or creation date, in that order.</p>
           <div class="results-sub" id="resultsSummary" aria-live="polite"><!-- PUBLIC-SNAPSHOT:jobs-summary:start -->
 Showing 4 current listings.
 <!-- PUBLIC-SNAPSHOT:jobs-summary:end --></div>
-          <p class="jobs-data-updated" id="jobsDataUpdated"><!-- PUBLIC-SNAPSHOT:jobs-updated:start -->
-Data last updated: 16 November 2026
-<!-- PUBLIC-SNAPSHOT:jobs-updated:end --></p>
           <noscript><p class="jobs-data-updated">All published vacancies are shown. Enable JavaScript to search, filter and save jobs.</p></noscript>
         </div>
-        <div class="jobs-results-controls" id="jobsResultsControls" aria-label="Job listing display options">
-          <button class="jobs-result-control" id="savedOnlyBtn" type="button" aria-pressed="false">Saved</button>
-          <button class="jobs-result-control active" id="sortNewestBtn" type="button" aria-pressed="true">Newest first</button>
-          <button class="jobs-result-control" id="sortOldestBtn" type="button" aria-pressed="false">Oldest first</button>
+        <div class="directory-results-controls">
+          <div class="directory-quick-filters" id="jobsResultsControls">
+            <div class="jobs-results-controls directory-quick-chips" role="group" aria-label="Job listing display options">
+              <button class="jobs-result-control active" id="sortNewestBtn" type="button" aria-pressed="true">Newest first</button>
+              <button class="jobs-result-control" id="sortOldestBtn" type="button" aria-pressed="false">Oldest first</button>
+            </div>
+          </div>
+          <div class="view-toggle view-segment directory-view" id="jobsViewToggle" role="group" aria-label="Change view">
+            <button id="listViewBtn" class="view-btn active" type="button" aria-pressed="true">Detailed list</button>
+            <button id="gridViewBtn" class="view-btn" type="button" aria-pressed="false">Grid</button>
+            <button id="compactViewBtn" class="view-btn" type="button" aria-pressed="false">Compact list</button>
+          </div>
         </div>
       </div>
 
       <div id="cards" class="cards jc-result-grid" aria-live="polite">
         <!-- PUBLIC-SNAPSHOT:jobs-list:start -->
-        <article class="card job-card jobs-card jc-result-card active" data-id="a" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="a" aria-label="Save">☆</button>
+        <article class="card job-card jobs-card jc-result-card" data-id="a" data-public-snapshot-item="jobs">
+          <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/jobs/a/" aria-pressed="false" aria-label="Save job">☆</button>
           <div class="job-card-body">
             <div class="job-main">
-              <h3 class="job-title jobs-card-title jc-result-title">Accounting assistant (Japanese Desk)</h3>
-              <div class="jobs-card-company">Company A (sample vacancy)</div>
-              <p class="job-summary jobs-card-summary">Support Japanese corporate clients with accounting, month-end processing and document translation.</p>
+              <h3 class="job-title jobs-card-title jc-result-title">会計アシスタント（Japanese Desk）</h3>
+              <div class="jobs-card-company">A社 (求人サンプル)</div>
+              <div class="jobs-card-primary jobs-card-meta jc-result-meta">
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">ハンブルク</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">インターン</span></div>
+              </div>
+              <p class="job-summary jobs-card-summary">日系クライアント向けの会計補助、月次処理サポート、文書翻訳を担当。</p>
             </div>
             <div class="job-side">
               <div class="jobs-card-meta jc-result-meta">
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">Hamburg</span></div>
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">Internship</span></div>
 
 
 
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">€41,000–48,000 (check the pay period in the listing)</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">41,000–48,000 EUR (check the listing for the pay period)</span></div>
               </div>
-              <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">Internship</span></div>
-              <div class="jobs-card-date">Updated 12 July 2026</div>
+              <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">インターン</span></div>
+              <div class="jobs-card-date">Updated 12.07.2026</div>
             </div>
             <div class="job-card-actions jc-result-actions"><a class="card-action primary" href="/germany/en/jobs/a/" data-detail-page-link="a">View details</a></div>
           </div>
         </article>
         <article class="card job-card jobs-card jc-result-card" data-id="b" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="b" aria-label="Save">☆</button>
+          <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/jobs/b/" aria-pressed="false" aria-label="Save job">☆</button>
           <div class="job-card-body">
             <div class="job-main">
-              <h3 class="job-title jobs-card-title jc-result-title">Logistics operations coordinator</h3>
-              <div class="jobs-card-company">Company B (sample vacancy)</div>
-              <p class="job-summary jobs-card-summary">Manage warehousing and transport and support Japanese corporate customers.</p>
+              <h3 class="job-title jobs-card-title jc-result-title">物流オペレーション担当</h3>
+              <div class="jobs-card-company">B社 (求人サンプル)</div>
+              <div class="jobs-card-primary jobs-card-meta jc-result-meta">
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">デュッセルドルフ</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">正社員</span></div>
+              </div>
+              <p class="job-summary jobs-card-summary">倉庫・輸送管理、日系顧客対応。</p>
             </div>
             <div class="job-side">
               <div class="jobs-card-meta jc-result-meta">
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">Düsseldorf</span></div>
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">Permanent employment</span></div>
 
 
 
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">€48,000–60,000 (check the pay period in the listing)</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">48,000–60,000 EUR (check the listing for the pay period)</span></div>
               </div>
-              <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">Permanent employment</span></div>
-              <div class="jobs-card-date">Updated 12 July 2026</div>
+              <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">正社員</span></div>
+              <div class="jobs-card-date">Updated 12.07.2026</div>
             </div>
             <div class="job-card-actions jc-result-actions"><a class="card-action primary" href="/germany/en/jobs/b/" data-detail-page-link="b">View details</a></div>
           </div>
         </article>
         <article class="card job-card jobs-card jc-result-card" data-id="c" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="c" aria-label="Save">☆</button>
+          <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/jobs/c/" aria-pressed="false" aria-label="Save job">☆</button>
           <div class="job-card-body">
             <div class="job-main">
-              <h3 class="job-title jobs-card-title jc-result-title">Support engineer</h3>
-              <div class="jobs-card-company">Company C (sample vacancy)</div>
-              <p class="job-summary jobs-card-summary">Provide IT support.</p>
+              <h3 class="job-title jobs-card-title jc-result-title">サポートエンジニア</h3>
+              <div class="jobs-card-company">C社 (求人サンプル)</div>
+              <div class="jobs-card-primary jobs-card-meta jc-result-meta">
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">デュッセルドルフ</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">正社員</span></div>
+              </div>
+              <p class="job-summary jobs-card-summary">ITサポート業務。</p>
             </div>
             <div class="job-side">
               <div class="jobs-card-meta jc-result-meta">
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">Düsseldorf</span></div>
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">Permanent employment</span></div>
 
 
 
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">€48,000–60,000 (check the pay period in the listing)</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">48,000–60,000 EUR (check the listing for the pay period)</span></div>
               </div>
-              <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">Permanent employment</span></div>
-              <div class="jobs-card-date">Updated 12 July 2026</div>
+              <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">正社員</span></div>
+              <div class="jobs-card-date">Updated 12.07.2026</div>
             </div>
             <div class="job-card-actions jc-result-actions"><a class="card-action primary" href="/germany/en/jobs/c/" data-detail-page-link="c">View details</a></div>
           </div>
         </article>
         <article class="card job-card jobs-card jc-result-card" data-id="d" data-public-snapshot-item="jobs">
-          <button class="save-button" type="button" data-save-id="d" aria-label="Save">☆</button>
+          <button class="save-button" type="button" data-jcr-bookmark="/germany/ja/jobs/d/" aria-pressed="false" aria-label="Save job">☆</button>
           <div class="job-card-body">
             <div class="job-main">
-              <h3 class="job-title jobs-card-title jc-result-title">Sales representative (food industry)</h3>
-              <div class="jobs-card-company">Company D (sample vacancy)</div>
-              <p class="job-summary jobs-card-summary">Sales in the food industry.</p>
+              <h3 class="job-title jobs-card-title jc-result-title">営業担当（食品）</h3>
+              <div class="jobs-card-company">D社 (求人サンプル)</div>
+              <div class="jobs-card-primary jobs-card-meta jc-result-meta">
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">フランクフルト</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">正社員</span></div>
+              </div>
+              <p class="job-summary jobs-card-summary">食品営業。</p>
             </div>
             <div class="job-side">
               <div class="jobs-card-meta jc-result-meta">
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Location</span><span class="jobs-card-meta-value">Frankfurt</span></div>
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Employment type</span><span class="jobs-card-meta-value">Permanent employment</span></div>
 
 
 
-                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">€50,000–65,000 (check the pay period in the listing)</span></div>
+                <div class="jobs-card-meta-item"><span class="jobs-card-meta-label">Pay</span><span class="jobs-card-meta-value">50,000–65,000 EUR (check the listing for the pay period)</span></div>
               </div>
-              <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">Permanent employment</span></div>
-              <div class="jobs-card-date">Updated 12 July 2026</div>
+              <div class="job-chip-row jobs-card-pill-row"><span class="job-chip primary">正社員</span></div>
+              <div class="jobs-card-date">Updated 12.07.2026</div>
             </div>
             <div class="job-card-actions jc-result-actions"><a class="card-action primary" href="/germany/en/jobs/d/" data-detail-page-link="d">View details</a></div>
           </div>
@@ -868,51 +841,65 @@ Data last updated: 16 November 2026
     </article>
   </div>
 
-  <!-- LAYOUT:ja-footer:start -->
-  <footer class="page-footer">
-    <div class="footer-inner">
-      <div class="footer-left">
-        <img class="footer-logo" src="/assets/images/brand/logo_footer.png" alt="J-Connect Germany（J-Connect Global）" width="900" height="217" loading="lazy" decoding="async">
-        <div class="footer-copy">
-          <div class="footer-title">J-CONNECT GERMANY</div>
-          <div class="footer-sub">A J-Connect Global guide to life in Germany</div>
-          <div class="footer-relationship">J-Connect Germany is the German edition of J-Connect Global.</div>
-          <div class="footer-meta">© 2026 J-Connect Global</div>
-        </div>
+    <aside class="jc-trust-notice" aria-labelledby="jobsTrustTitle">
+    <h2 id="jobsTrustTitle">Before you apply</h2>
+    <p>Verify the employer, contract type, salary, hours, visa support and application details using official sources. Avoid vacancies that ask for upfront fees or suspicious transfers. To flag a problem,  <a href="/germany/en/contact/">contact the editorial team</a>. J-Connect Germany cannot guarantee recruitment, an employment contract or a visa.</p>
+  </aside>
+
+      <div class="jobs-hero-actions" aria-label="Job search resources">
+        <a class="jobs-hero-link" href="/germany/en/jobs/guide/">Guide for jobseekers</a>
+        <a class="jobs-hero-link" href="/germany/en/jobs/posting/">Post a vacancy for free</a>
       </div>
-      <div class="footer-links" aria-label="Footer navigation">
-        <div class="footer-group">
-          <div class="footer-heading">Explore</div>
-          <a href="/germany/en/">Home</a>
-          <a href="/germany/en/about/">About J-Connect</a>
-          <a href="/germany/en/living/">Guides</a>
+        <div class="jobs-pilot-note">
+          <strong>Free job listings during the pilot</strong>
+          <span>Companies and recruiters can currently list vacancies free of charge.</span>
+          <a href="/germany/en/jobs/posting/#pilotNotice">Listing terms</a>
+          <a href="/germany/en/jobs/for-employers/">Hiring Japanese nationals: residence permits and procedures</a>
         </div>
-        <div class="footer-group">
-          <div class="footer-heading">Categories</div>
-          <a href="/germany/en/community/">Community</a>
-          <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
-          <a href="/germany/en/jobs/">Work &amp; jobs</a>
-          <a href="/germany/en/events/">News &amp; events</a>
-          <a href="/germany/en/learn-german/">Learning German</a>
-        </div>
-        <div class="footer-group">
-          <div class="footer-heading">Help &amp; information</div>
-          <a href="/germany/en/jobs/posting/">List a job</a>
-          <a href="/germany/en/contact/">contact us</a>
-          <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
-          <a href="/germany/en/terms/">Terms of use</a>
-          <a href="/germany/en/privacy/">Privacy</a>
-          <a href="/germany/en/impressum/">Legal notice</a>
-        </div>
+<!-- LAYOUT:ja-footer:start -->
+<footer class="page-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <img class="footer-logo" src="/assets/images/brand/logo_footer.png" alt="J-Connect Germany（J-Connect Global）" width="900" height="217" loading="lazy" decoding="async">
+      <div class="footer-copy">
+        <div class="footer-title">J-CONNECT GERMANY</div>
+        <div class="footer-sub">A J-Connect Global guide to life in Germany</div>
+        <div class="footer-relationship">J-Connect Germany is the German edition of J-Connect Global.</div>
+        <div class="footer-meta">© 2026 J-Connect Global</div>
       </div>
     </div>
-  </footer>
-  <!-- LAYOUT:ja-footer:end -->
+    <div class="footer-links" aria-label="Footer navigation">
+      <div class="footer-group">
+        <div class="footer-heading">Explore</div>
+        <a href="/germany/en/">Home</a>
+        <a href="/germany/en/about/">About J-Connect</a>
+      </div>
+      <div class="footer-group">
+        <div class="footer-heading">Categories</div>
+        <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
+        <a href="/germany/en/living/travel/">Travel</a>
+        <a href="/germany/en/events/">News &amp; events</a>
+        <a href="/germany/en/learn-german/">Learn German</a>
+        <a href="/germany/en/community/">Community</a>
+        <a href="/germany/en/jobs/">Jobs</a>
+      </div>
+      <div class="footer-group">
+        <div class="footer-heading">Help &amp; information</div>
+        <a href="/germany/en/jobs/posting/">List a job</a>
+        <a href="/germany/en/contact/">contact us</a>
+        <a href="/germany/en/terms/">Terms of use</a>
+        <a href="/germany/en/privacy/">Privacy</a>
+        <a href="/germany/en/impressum/">Legal notice</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- LAYOUT:ja-footer:end -->
 
   <script src="/assets/js/common.js"></script>
 <script src="/assets/js/data-sources.js"></script>
   <script src="/assets/js/jobs-shared.js"></script>
-  <script data-english-job-list="">const reviewedVacancies = {"a":{"会計アシスタント（Japanese Desk） | A社 (求人サンプル) | J-Connect Germany":"Accounting assistant, Japanese Desk | Company A (sample vacancy) | J-Connect Germany","日系クライアント向けの会計補助、月次処理サポート、文書翻訳を担当。":"Support Japanese corporate clients with accounting, month-end processing and document translation.","パンくず":"Breadcrumb","/ 求人詳細":"/ Job details","A社 (求人サンプル)":"Company A (sample vacancy)","会計アシスタント（Japanese Desk）":"Accounting assistant (Japanese Desk)","更新日 2026-07-11":"Updated 11 July 2026","勤務地:":"Location:","ハンブルク":"Hamburg","雇用形態:":"Employment type:","インターン":"Internship","給与:":"Pay:","給与額 41,000–48,000 EUR（支給期間は各求人で確認）":"€41,000–48,000 (check the pay period in the listing)","仕事内容":"Responsibilities","日系クライアント向けの会計サポート業務を担当。日々の仕訳入力、請求書処理、支払管理を行い、月次・年次決算業務の補助を実施。会計データのチェックやレポート作成を通じて正確な財務情報の提供を支援する。日本語と英語を用いた文書翻訳やクライアント対応も行い、円滑なコミュニケーションを確保。業務効率化のためのプロセス改善やツール導入にも関与する。":"Support the accounting team serving Japanese corporate clients. Enter journal entries, process invoices, manage payments and assist with month-end and year-end closing. Check accounting data and prepare reports to help the team provide accurate financial information. Translate documents and communicate with clients in Japanese and English. Help improve processes and introduce tools that make the team’s work more efficient.","応募条件":"Requirements","会計知識、日本語必須、Excelスキル":"Accounting knowledge and Excel skills. Japanese is required.","応募方法":"How to apply","メール":"Email","応募前の安全確認":"Before applying","雇用主の実在性、契約形態、給与、勤務時間、ビザ支援、応募先を公式情報で確認してください。前払い手数料、送金、暗証情報、公的IDの不要な提出を求める求人には応じないでください。":"Check the employer’s identity, contract type, pay, working hours, visa support and application address using official sources. Avoid vacancies that ask for upfront fees, money transfers, PINs or unnecessary copies of official identification.","J-Connect Germany は採用、雇用契約、給与、ビザ取得を保証しません。不審な求人や修正依頼は":"J-Connect Germany cannot guarantee recruitment, a contract, pay or a visa. To report a suspicious vacancy or request a correction, please ","からお知らせください。":".","と":" and ","も確認できます。":" are also available.","求人一覧へ戻る":"Back to job listings","求人を通報":"Report this vacancy"},"b":{"物流オペレーション担当 | B社 (求人サンプル) | J-Connect Germany":"Logistics operations coordinator | Company B (sample vacancy) | J-Connect Germany","倉庫・輸送管理、日系顧客対応。":"Warehouse and transport operations, with responsibility for Japanese corporate clients.","パンくず":"Breadcrumb","/ 求人詳細":"/ Job details","B社 (求人サンプル)":"Company B (sample vacancy)","物流オペレーション担当":"Logistics operations coordinator","更新日 2026-07-11":"Updated 11 July 2026","勤務地:":"Location:","デュッセルドルフ":"Düsseldorf","雇用形態:":"Employment type:","正社員":"Permanent position","給与:":"Pay:","給与額 48,000–60,000 EUR（支給期間は各求人で確認）":"€48,000–60,000 (check the pay period in the listing)","仕事内容":"Responsibilities","倉庫および輸送に関する物流オペレーションを担当。出荷管理、在庫管理、配送スケジュール調整を行い、効率的なサプライチェーン運営を実現。日系顧客とのコミュニケーションを通じてニーズを把握し、サービス品質向上に貢献。業務プロセスの見直しや改善提案も積極的に行う。":"Manage warehouse and transport operations, including dispatch, inventory and delivery schedules. Work with Japanese corporate clients to understand their needs and improve service. Review existing processes and recommend changes.","応募条件":"Requirements","物流経験、英語必須、SAP経験歓迎":"Logistics experience and English are required. SAP experience is welcome.","応募方法":"How to apply","メール":"Email","応募前の安全確認":"Before applying","雇用主の実在性、契約形態、給与、勤務時間、ビザ支援、応募先を公式情報で確認してください。前払い手数料、送金、暗証情報、公的IDの不要な提出を求める求人には応じないでください。":"Check the employer’s identity, contract type, pay, working hours, visa support and application address using official sources. Avoid vacancies that ask for upfront fees, money transfers, PINs or unnecessary copies of official identification.","J-Connect Germany は採用、雇用契約、給与、ビザ取得を保証しません。不審な求人や修正依頼は":"J-Connect Germany cannot guarantee recruitment, a contract, pay or a visa. To report a suspicious vacancy or request a correction, please ","からお知らせください。":".","と":" and ","も確認できます。":" are also available.","求人一覧へ戻る":"Back to job listings","求人を通報":"Report this vacancy"},"c":{"サポートエンジニア | C社 (求人サンプル) | J-Connect Germany":"Support engineer | Company C (sample vacancy) | J-Connect Germany","ITサポート業務。":"IT support.","パンくず":"Breadcrumb","/ 求人詳細":"/ Job details","C社 (求人サンプル)":"Company C (sample vacancy)","サポートエンジニア":"Support engineer","更新日 2026-07-11":"Updated 11 July 2026","勤務地:":"Location:","デュッセルドルフ":"Düsseldorf","雇用形態:":"Employment type:","正社員":"Permanent position","給与:":"Pay:","給与額 48,000–60,000 EUR（支給期間は各求人で確認）":"€48,000–60,000 (check the pay period in the listing)","仕事内容":"Responsibilities","ITサポートとしてヘルプデスクおよびトラブル対応を担当。":"Provide helpdesk support and troubleshoot IT problems.","応募条件":"Requirements","IT知識、英語必須":"IT knowledge and English are required.","応募方法":"How to apply","メール":"Email","応募前の安全確認":"Before applying","雇用主の実在性、契約形態、給与、勤務時間、ビザ支援、応募先を公式情報で確認してください。前払い手数料、送金、暗証情報、公的IDの不要な提出を求める求人には応じないでください。":"Check the employer’s identity, contract type, pay, working hours, visa support and application address using official sources. Avoid vacancies that ask for upfront fees, money transfers, PINs or unnecessary copies of official identification.","J-Connect Germany は採用、雇用契約、給与、ビザ取得を保証しません。不審な求人や修正依頼は":"J-Connect Germany cannot guarantee recruitment, a contract, pay or a visa. To report a suspicious vacancy or request a correction, please ","からお知らせください。":".","と":" and ","も確認できます。":" are also available.","求人一覧へ戻る":"Back to job listings","求人を通報":"Report this vacancy"},"d":{"営業担当（食品） | D社 (求人サンプル) | J-Connect Germany":"Sales representative, food industry | Company D (sample vacancy) | J-Connect Germany","食品営業。":"Food sales.","パンくず":"Breadcrumb","/ 求人詳細":"/ Job details","D社 (求人サンプル)":"Company D (sample vacancy)","営業担当（食品）":"Sales representative, food industry","更新日 2026-07-11":"Updated 11 July 2026","勤務地:":"Location:","フランクフルト":"Frankfurt","雇用形態:":"Employment type:","正社員":"Permanent position","給与:":"Pay:","給与額 50,000–65,000 EUR（支給期間は各求人で確認）":"€50,000–65,000 (check the pay period in the listing)","仕事内容":"Responsibilities","食品営業として顧客対応および提案営業を担当。":"Look after customers and propose products that meet their needs.","応募条件":"Requirements","営業経験":"Sales experience","応募方法":"How to apply","メール":"Email","応募前の安全確認":"Before applying","雇用主の実在性、契約形態、給与、勤務時間、ビザ支援、応募先を公式情報で確認してください。前払い手数料、送金、暗証情報、公的IDの不要な提出を求める求人には応じないでください。":"Check the employer’s identity, contract type, pay, working hours, visa support and application address using official sources. Avoid vacancies that ask for upfront fees, money transfers, PINs or unnecessary copies of official identification.","J-Connect Germany は採用、雇用契約、給与、ビザ取得を保証しません。不審な求人や修正依頼は":"J-Connect Germany cannot guarantee recruitment, a contract, pay or a visa. To report a suspicious vacancy or request a correction, please ","からお知らせください。":".","と":" and ","も確認できます。":" are also available.","求人一覧へ戻る":"Back to job listings","求人を通報":"Report this vacancy"}};
+  <script data-english-job-list="">const reviewedVacancies = {"a":true,"b":true,"c":true,"d":true};
 
     const DATA_SOURCES = window.JCONNECT_DATA_SOURCES;
     const jobsShared = window.JCONNECT_JOBS_SHARED;
@@ -923,10 +910,9 @@ Data last updated: 16 November 2026
     let jobs = [];
     let filtered = [];
     let selectedId = null;
-    let currentView = 'list';
+    let currentView = window.JConnectListViews.getPreference();
     let modalReturnFocus = null;
     let modalReturnJobId = '';
-    let showSavedOnly = false;
     let sortDirection = 'newest';
     let dataUpdatedLabel = '';
     const filterState = {
@@ -942,7 +928,7 @@ Data last updated: 16 November 2026
 
     const els = {
       keywordInput: document.getElementById('keywordInput'),
-      regionChipGroup: document.getElementById('regionChipGroup'),
+      regionSelect: document.getElementById('jobsRegion'),
       positionSelect: document.getElementById('positionSelect'),
       categoryChipGroup: document.getElementById('categoryChipGroup'),
       detailCategoryChipGroup: document.getElementById('detailCategoryChipGroup'),
@@ -965,7 +951,6 @@ Data last updated: 16 November 2026
       listingModal: document.getElementById('listingModal'),
       listingModalContent: document.getElementById('listingModalContent'),
       listingModalClose: document.getElementById('listingModalClose'),
-      savedOnlyBtn: document.getElementById('savedOnlyBtn'),
       sortNewestBtn: document.getElementById('sortNewestBtn'),
       sortOldestBtn: document.getElementById('sortOldestBtn'),
       resultsSummary: document.getElementById('resultsSummary'),
@@ -974,7 +959,6 @@ Data last updated: 16 November 2026
       emptyBox: document.getElementById('emptyBox')
     };
 
-    const SAVED_JOBS_KEY = 'jconnect:germany:jobs:saved';
     const SECTOR_OPTIONS = [
       { key: 'finance', label: "Finance (banking, securities and insurance)", terms: ['金融', '銀行', '証券', '保険', 'finance', 'bank', 'banking', 'securities', 'insurance'] },
       { key: 'accounting', label: "Accounting, finance and audit", terms: ['経理', '会計', '財務', '監査', 'accounting', 'treasury', 'audit', 'bookkeeping'] },
@@ -1126,27 +1110,6 @@ Data last updated: 16 November 2026
       return slug || 'job';
     }
 
-    function getSavedJobs(){
-      try {
-        const saved = JSON.parse(localStorage.getItem(SAVED_JOBS_KEY) || '[]');
-        return new Set(Array.isArray(saved) ? saved.map(String) : []);
-      } catch (error) {
-        return new Set();
-      }
-    }
-
-    function setSavedJobs(saved){
-      try {
-        localStorage.setItem(SAVED_JOBS_KEY, JSON.stringify([...saved]));
-      } catch (error) {
-        console.warn('Failed to save job bookmark state.', error);
-      }
-    }
-
-    function isJobSaved(id){
-      return getSavedJobs().has(String(id));
-    }
-
     function getJobDetailPath(job){
       const target = window.JCONNECT_JOBS_SHARED?.getJobDetailPath(job)
         || `/germany/ja/jobs/detail/?id=${encodeURIComponent(job.id)}`;
@@ -1209,30 +1172,10 @@ Data last updated: 16 November 2026
       return true;
     }
 
-    function toggleJobSaved(id, options = {}){
-      const saved = getSavedJobs();
-      const key = String(id);
-      if (saved.has(key)) saved.delete(key);
-      else saved.add(key);
-      setSavedJobs(saved);
-      if (showSavedOnly && !saved.has(key)) {
-        const modalWasOpen = Boolean(els.listingModal && !els.listingModal.hidden);
-        filterJobs();
-        if (modalWasOpen) {
-          modalReturnFocus = els.savedOnlyBtn;
-          closeListingModal();
-        } else {
-          els.savedOnlyBtn?.focus({ preventScroll:true });
-        }
-        return false;
-      }
-      if (options.render !== false) renderCards();
-      syncOpenModalContent();
-      return saved.has(key);
-    }
-
     function renderFilterChipGroup(container, values, stateKey, hideWhenEmpty = true, labels = {}){
       if (!container) return;
+      const focusedChip = document.activeElement;
+      const focusedValue = focusedChip?.parentElement === container ? focusedChip.dataset.value : undefined;
       const cleanValues = uniqueSorted(values);
       const options = ['', ...cleanValues];
       container.innerHTML = options
@@ -1245,6 +1188,7 @@ Data last updated: 16 November 2026
 
       container.closest('.field')?.classList.toggle('is-empty', hideWhenEmpty && cleanValues.length === 0);
       container.querySelectorAll('.filter-chip').forEach(button => {
+        if (button.dataset.value === focusedValue) button.focus({ preventScroll: true });
         button.addEventListener('click', () => {
           filterState[stateKey] = button.dataset.value || '';
           filterJobs();
@@ -1278,7 +1222,7 @@ Data last updated: 16 November 2026
     }
 
     function renderFilterChips(){
-      renderFilterChipGroup(els.regionChipGroup, jobs.map(j => j.region || j.city), 'region', false);
+      renderFilterSelect(els.regionSelect, jobs.map(j => j.region || j.city), 'region');
       renderSectorSelect();
       renderFilterChipGroup(els.categoryChipGroup, jobs.map(j => j.category), 'category');
       renderFilterChipGroup(els.detailCategoryChipGroup, jobs.map(j => j.detail_category), 'detailCategory');
@@ -1293,7 +1237,7 @@ Data last updated: 16 November 2026
     }
 
     function getSalaryLabel(job){
-      return job.reviewedSalary || jobsShared.getSalaryLabel(job);
+      return jobsShared.getSalaryLabel(job, document.documentElement.lang);
     }
 
     function isVisaYes(job){
@@ -1432,24 +1376,13 @@ Data last updated: 16 November 2026
         dataUpdatedLabel = formatDataUpdated(payload?.generated_at);
         els.jobsDataUpdated.textContent = `Last updated: ${dataUpdatedLabel}`;
 
-        jobs = window.JCONNECT_JOBS_SHARED.activeJobs(rows).map(job => {
-          if (typeof reviewedVacancies === 'undefined' || !Object.hasOwn(reviewedVacancies, job.id)) return job;
-          const catalogue = reviewedVacancies[job.id];
-          const translated = {...job};
-          for (const key of ['company_name','position_title','summary','short_description','description','job_details','requirements','apply_method','city','region','location','employment_type','work_style','language']) {
-            if (Object.hasOwn(catalogue, job[key])) translated[key] = catalogue[job[key]];
-          }
-          const salary = jobsShared.getSalaryLabel(job);
-          if (Object.hasOwn(catalogue, salary)) translated.reviewedSalary = catalogue[salary];
-          return translated;
-        });
+        jobs = window.JCONNECT_JOBS_SHARED.activeJobs(rows);
         if (!jobs.length) {
           showEmptyJobs();
           scrollToCurrentHash();
           return;
         }
 
-        selectedId = jobs[0]?.id || null;
 
         setSalaryFilterAvailability();
         initFilters();
@@ -1483,7 +1416,6 @@ Data last updated: 16 November 2026
       const keyword = normalize(els.keywordInput.value);
       const salaryMin = Number(els.salaryRange.value) + 10000;
       const salaryFilterAvailable = !els.salaryFilterField.hidden;
-      const savedJobs = getSavedJobs();
 
       filtered = jobs.filter(job => {
         const text = normalize([
@@ -1520,14 +1452,13 @@ Data last updated: 16 November 2026
           (filterState.visa === 'no' && !isVisaYes(job));
 
         const matchSalary = !salaryFilterAvailable || Number(els.salaryRange.value) === 0 || job.salary_min_eur >= salaryMin;
-        const matchSaved = !showSavedOnly || savedJobs.has(String(job.id));
 
-        return matchKeyword && matchCity && matchPosition && matchCategory && matchDetailCategory && matchType && matchWorkStyle && matchLanguage && matchVisa && matchSalary && matchSaved;
+        return matchKeyword && matchCity && matchPosition && matchCategory && matchDetailCategory && matchType && matchWorkStyle && matchLanguage && matchVisa && matchSalary;
       });
       sortFilteredJobs();
 
       if (!filtered.some(j => String(j.id) === String(selectedId))) {
-        selectedId = filtered[0]?.id || null;
+        selectedId = null;
       }
 
       renderSummary();
@@ -1544,8 +1475,6 @@ Data last updated: 16 November 2026
     }
 
     function renderResultControls(){
-      els.savedOnlyBtn?.classList.toggle('active', showSavedOnly);
-      els.savedOnlyBtn?.setAttribute('aria-pressed', String(showSavedOnly));
       els.sortNewestBtn?.classList.toggle('active', sortDirection === 'newest');
       els.sortNewestBtn?.setAttribute('aria-pressed', String(sortDirection === 'newest'));
       els.sortOldestBtn?.classList.toggle('active', sortDirection === 'oldest');
@@ -1561,11 +1490,9 @@ Data last updated: 16 November 2026
         const noPublicJobs = jobs.length === 0;
         const emptyTitle = noPublicJobs
           ? "No vacancies are currently listed."
-          : showSavedOnly ? "No saved vacancies to display." : "No vacancies match your filters.";
+          : "No vacancies match your filters.";
         const emptyBody = noPublicJobs
           ? "New vacancies appear here when available. Employers can use the free listing form to submit a vacancy."
-          : showSavedOnly
-          ? "If you have saved jobs, reset your filters or turn off the saved-only filter."
           : "Try broadening your search or clearing the filters.";
         UI.renderDataState(els.emptyBox, noPublicJobs ? 'not-available' : 'empty', {
           title: emptyTitle,
@@ -1574,8 +1501,6 @@ Data last updated: 16 November 2026
             { label: "Post a vacancy for free", href: "/germany/en/jobs/posting/", primary: true },
             { label: "Finding work in Germany", href: "/germany/en/jobs/guide/" },
             { label: "Guide to settling in Germany", href: "/germany/en/living/germany-first-30-days/" }
-          ] : showSavedOnly ? [
-            { label: "View all vacancies", action: 'clear-saved', primary: true }
           ] : [
             { label: "Reset filters", action: 'reset' }
           ]
@@ -1584,10 +1509,6 @@ Data last updated: 16 November 2026
           els.emptyBox.querySelector('.jc-data-state')?.insertAdjacentHTML('beforeend', `<p class="jobs-data-updated">Last updated: ${escapeHtml(dataUpdatedLabel || "Unknown")}</p>`);
         }
         els.emptyBox.querySelector('[data-state-action="reset"]')?.addEventListener('click', resetFilters);
-        els.emptyBox.querySelector('[data-state-action="clear-saved"]')?.addEventListener('click', () => {
-          showSavedOnly = false;
-          filterJobs();
-        });
         return;
       }
 
@@ -1600,26 +1521,27 @@ Data last updated: 16 November 2026
         const salary = getSalaryLabel(job);
         const region = job.location || job.city || job.region;
         const summary = job.short_description || job.summary || job.description || job.job_details;
-        const saved = isJobSaved(job.id);
         const dateLabel = formatJobDate(job);
         const detailPath = getJobDetailPath(job);
         const chipValues = [job.employment_type, job.work_style, job.language, job.visa_support]
           .filter(hasDisplayValue);
         const tags = splitList(job.tags || job.skills).slice(0, 3);
         return `
-          <article class="card job-card jobs-card jc-result-card ${String(job.id) === String(selectedId) ? 'active' : ''}" data-id="${escapeHtml(job.id)}">
-            <button class="save-button ${saved ? 'saved' : ''}" type="button" data-save-id="${escapeHtml(job.id)}" aria-label="${saved ? "Remove from saved jobs" : "Save"}">${saved ? '★' : '☆'}</button>
+          <article class="card job-card jobs-card jc-result-card" data-id="${escapeHtml(job.id)}">
+            <button class="save-button" type="button" data-jcr-bookmark="${escapeHtml(detailPath)}" aria-pressed="false" aria-label="Save to My J-Connect">☆</button>
             <div class="job-card-body">
               <div class="job-main">
                 <h3 class="job-title jobs-card-title jc-result-title">${escapeHtml(position)}</h3>
                 ${hasDisplayValue(company) ? `<div class="jobs-card-company">${escapeHtml(company)}</div>` : ''}
+                <div class="jobs-card-primary jobs-card-meta jc-result-meta">
+                  ${metaItem("Location", region)}
+                  ${metaItem("Employment type", job.employment_type)}
+                </div>
                 ${hasDisplayValue(summary) ? `<p class="job-summary jobs-card-summary">${escapeHtml(summary)}</p>` : ''}
               </div>
 
               <div class="job-side">
                 <div class="jobs-card-meta jc-result-meta">
-                  ${metaItem("Location", region)}
-                  ${metaItem("Employment type", job.employment_type)}
                   ${metaItem("Working arrangement", job.work_style)}
                   ${metaItem("Language", job.language)}
                   ${metaItem("Visa", job.visa_support)}
@@ -1648,16 +1570,6 @@ Data last updated: 16 November 2026
         });
       });
 
-      els.cards.querySelectorAll('[data-save-id]').forEach(button => {
-        button.addEventListener('click', event => {
-          event.stopPropagation();
-          const isSaved = toggleJobSaved(button.dataset.saveId, { render: showSavedOnly });
-          button.classList.toggle('saved', isSaved);
-          button.textContent = isSaved ? '★' : '☆';
-          button.setAttribute('aria-label', isSaved ? "Remove from saved jobs" : "Save");
-          renderResultControls();
-        });
-      });
     }
 
     function splitRequirements(value){
@@ -1747,7 +1659,6 @@ Data last updated: 16 November 2026
       const requirementsRaw = job.requirements || '';
       const requirements = splitRequirements(requirementsRaw);
       const logoUrl = window.JCONNECT_IMAGE_FALLBACK?.resolveContentImage(job) || '/assets/img/placeholders/jconnect-default-card.webp';
-      const saved = isJobSaved(job.id);
       const detailPath = getJobDetailPath(job);
       const tags = splitList(job.tags || job.skills);
       const chips = [
@@ -1776,7 +1687,7 @@ Data last updated: 16 November 2026
           <div class="detail-actions">
             <button class="card-action" type="button" data-detail-copy-id="${escapeHtml(job.id)}">Copy link</button>
             <a class="card-action primary" href="${escapeHtml(detailPath)}">View details</a>
-            <button class="save-button inline ${saved ? 'saved' : ''}" type="button" data-detail-save-id="${escapeHtml(job.id)}">${saved ? "★ Saved" : "☆ Save"}</button>
+            <button class="save-button inline" type="button" data-jcr-bookmark="${escapeHtml(detailPath)}" aria-pressed="false" aria-label="Save to My J-Connect">☆ Save</button>
           </div>
         </div>
         <div class="detail-logo">
@@ -1840,28 +1751,7 @@ Data last updated: 16 November 2026
       els.listingModalClose.focus({ preventScroll:true });
     }
 
-    function syncOpenModalContent(){
-      if (!els.listingModal || els.listingModal.hidden || !els.listingModalContent) return;
-      const job = filtered.find(j => String(j.id) === String(selectedId));
-      const focusedSaveId = els.listingModalContent.contains(document.activeElement)
-        ? String(document.activeElement?.getAttribute?.('data-detail-save-id') || '')
-        : '';
-      els.listingModalContent.innerHTML = buildJobDetailHtml(job);
-      bindDetailActions(els.listingModalContent);
-      if (focusedSaveId) {
-        const replacement = [...els.listingModalContent.querySelectorAll('[data-detail-save-id]')]
-          .find(button => String(button.dataset.detailSaveId || '') === focusedSaveId);
-        replacement?.focus({ preventScroll:true });
-      }
-    }
-
     function bindDetailActions(scope){
-      scope.querySelectorAll('[data-detail-save-id]').forEach(button => {
-        button.addEventListener('click', () => {
-          toggleJobSaved(button.dataset.detailSaveId);
-        });
-      });
-
       scope.querySelectorAll('[data-detail-copy-id]').forEach(button => {
         button.addEventListener('click', async () => {
           const job = filtered.find(j => String(j.id) === String(button.dataset.detailCopyId));
@@ -1931,23 +1821,28 @@ Data last updated: 16 November 2026
       Object.keys(filterState).forEach(key => { filterState[key] = ''; });
       els.salaryRange.value = '0';
       if (els.positionSelect) els.positionSelect.value = '';
-      showSavedOnly = false;
       renderSalaryRangeLabel();
       filterJobs();
     }
 
     function attachEvents(){
       els.keywordInput.addEventListener('input', filterJobs);
+      document.getElementById('clearJobSearch').addEventListener('click', () => {
+        els.keywordInput.value = '';
+        els.keywordInput.focus();
+        filterJobs();
+      });
       els.salaryRange.addEventListener('input', () => {
         renderSalaryRangeLabel();
         filterJobs();
       });
-      els.positionSelect?.addEventListener('change', () => {
+      els.regionSelect.addEventListener('change', () => {
+      filterState.region = els.regionSelect.value;
+      filterJobs();
+    });
+
+    els.positionSelect?.addEventListener('change', () => {
         filterState.position = els.positionSelect.value || '';
-        filterJobs();
-      });
-      els.savedOnlyBtn?.addEventListener('click', () => {
-        showSavedOnly = !showSavedOnly;
         filterJobs();
       });
       els.sortNewestBtn?.addEventListener('click', () => {
@@ -1961,9 +1856,9 @@ Data last updated: 16 November 2026
 
       els.resetBtn.addEventListener('click', resetFilters);
 
-      els.listViewBtn.addEventListener('click', () => setViewMode('list'));
-      els.gridViewBtn.addEventListener('click', () => setViewMode('grid'));
-      document.getElementById('compactViewBtn').addEventListener('click', () => setViewMode('compact'));
+      els.listViewBtn.addEventListener('click', () => window.JConnectListViews.setPreference('list'));
+      els.gridViewBtn.addEventListener('click', () => window.JConnectListViews.setPreference('grid'));
+      document.getElementById('compactViewBtn').addEventListener('click', () => window.JConnectListViews.setPreference('compact'));
       els.listingModalClose.addEventListener('click', closeListingModal);
       els.listingModal.addEventListener('click', event => {
         if (event.target.matches('[data-modal-close]')) closeListingModal();
@@ -1972,7 +1867,7 @@ Data last updated: 16 November 2026
     }
 
     attachEvents();
-    setViewMode(currentView);
+    window.JConnectListViews.watchPreference(setViewMode);
     renderSalaryRangeLabel();
     loadJobs();
   </script>

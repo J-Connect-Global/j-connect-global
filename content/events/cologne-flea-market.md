@@ -13,15 +13,63 @@ tags: ["マーケット", "中古文化", "週末", "ケルン", "地域交流"]
 status: "published"
 published: true
 canonical_url: "/germany/ja/events/cologne-flea-market/"
-official_url: ""
+official_url: "https://coelln-konzept.de/termine.php"
+official_sources:
+  - title: "Cölln Konzept：ニッペスの蚤の市"
+    url: "https://www.coelln-konzept.de/markt/markt.php?mid=nippes"
+  - title: "Cölln Konzept：開催一覧"
+    url: "https://coelln-konzept.de/termine.php"
+  - title: "koeln.de：ケルンの主な蚤の市"
+    url: "https://www.koeln.de/flohmaerkte/ll/die-beliebtesten-flohmaerkte-in-koeln/"
+  - title: "Cölln Konzept：リーエルの蚤の市・2027年日程"
+    url: "https://www.coelln-konzept.de/markt/riehl.html"
+  - title: "Cölln Konzept：旧市街の蚤の市・2027年予定日"
+    url: "https://www.coelln-konzept.de/markt/altstadt.html"
+  - title: "Stadthalle Köln：2027年5月2日のレコード・CD市"
+    url: "https://stadthalle.koeln/koelner-schallplatten-cd-boerse-2-5-27/"
+  - title: "Stadthalle Köln：アクセス・所在地"
+    url: "https://stadthalle.koeln/kontakt/"
 related_articles: ["family-weekend-events-nrw"]
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
-updated_at: "2026-06-12"
+updated_at: "2026-12-27"
 ---
 
 # ケルンの蚤の市・フリーマーケットの楽しみ方
 
-この記事は、ケルンの蚤の市を、安い生活用品を探す場所だけでなく、物を使い継ぐ文化と地域の日常に触れる場所として紹介します。週末の散歩を楽しみたい人、中古品の背景を知って選びたい人に向け、会場ごとの違いと面白い見方を説明します。初めてでも、値段交渉だけを目的にせず、自分に合う市場を選べるようになります。
+日曜のケルンで古い食器やレコードを見て回るなら、まずはどんな市場に行きたいかを決めると選びやすくなります。住宅街の空気を味わうならニッペス、古本をじっくり探すならリーエル、川沿いの散歩も楽しみたいなら旧市街。市場の違い、訪問前に確認すること、手に取った品の見方をまとめました。
+
+## 行き先を決める｜ケルンの蚤の市3会場
+
+| 会場 | 向いている人 | 場所・開催案内 |
+| --- | --- | --- |
+| ① ニッペスの蚤の市 | 住宅街の広場で、食器や雑貨をゆっくり見比べたい人 | Wilhelmplatz。KVB 12・15番線のFlorastraße駅から。[主催者の日程](https://www.coelln-konzept.de/markt/markt.php?mid=nippes) |
+| ② リーエルの古本・コレクター市 | 古本や古い印刷物を一冊ずつ見て回りたい人 | Riehler Gürtel、ケルン動物園付近。KVB 18番線のZoo/Flora駅など。[会場案内](https://www.coelln-konzept.de/markt/riehl.html) |
+| ③ ケルン旧市街の蚤の市 | 中古品探しとライン川沿いの散歩を組み合わせたい人 | Konrad-Adenauer-Ufer、ホーエンツォレルン橋からBasteiの間。[会場案内](https://www.coelln-konzept.de/markt/altstadt.html) |
+
+開催日や交通は変わります。出発前に各会場の最新案内をご確認ください。
+
+:::photo-gallery
+![ホーエンツォレルン橋を望むケルン旧市街の蚤の市（2012年）](/assets/images/events/cologne-old-town-flea-market-2012.webp "ホーエンツォレルン橋を望むケルン旧市街の蚤の市（2012年）")
+![ライン川沿いのコンラート・アデナウアー河岸に並ぶ蚤の市の屋台（2014年）](/assets/images/events/cologne-old-town-flea-market-2014.webp "ライン川沿いのコンラート・アデナウアー河岸に並ぶ蚤の市の屋台（2014年）")
+:::
+
+旧市街の写真は過去の開催時のものです。会場の雰囲気は写真で、当日の開催場所は主催者の案内で確認できます。
+
+## 2027年の開催日｜冬のニッペスから春の古本市・レコード市へ
+
+2026年12月27日に主催者の案内で確認した2027年の日程です。①ニッペスのWilhelmplatzは1月17日・2月21日・3月21日。冬から春先に食器や雑貨を探すなら、まずこちらを候補にできます。②リーエルの古本市は4月11日が開催日として掲載され、5月9日は開催予定です。③旧市街の川沿いは3月27〜29日が開催予定で、確定日程とは区別してください。 [主催者の開催一覧](https://coelln-konzept.de/termine.php)
+
+レコードやCDを屋内で探すなら、Stadthalle Köln-Mülheimの2027年5月2日（日）の開催案内では11時開始、入場€5、家族券€10、12歳以下無料です。終了時刻は案内に記載されていないため、訪問前に確認してください。会場はJan-Wellem-Straße 2、最寄りはWiener Platz。探す盤のレーベル名や品番を控え、買う前に盤面と帯・付属品を確認しましょう。 [5月のレコード市](https://stadthalle.koeln/koelner-schallplatten-cd-boerse-2-5-27/) / [会場へのアクセス](https://stadthalle.koeln/kontakt/)
+
+## 行く前の準備から帰り道まで
+
+:::article-info
+- **前日**　主催者の案内で、開催日・場所・荒天時の変更を確認します。同じ広場でも、曜日によって別の市場が開かれます。
+- **会場に着いたら**　まず一周して、値段と品物の状態を見比べます。探している物が決まっていれば、寸法や型番をスマホに控えておくと便利です。
+- **買う直前**　傷や付属品を出店者と確認します。家具などは自宅まで持ち帰れることを確かめてから決めましょう。
+:::
+
+蚤の市の前後に旧市街まで足を延ばすなら、[ケルンの半日観光ルート](/germany/ja/living/cologne-city-guide/)で、大聖堂からライン川までの歩き方を確認できます。支払い方法を出店者に尋ねるときは、[買い物で使うドイツ語](/germany/ja/learn-german/shopping-phrases/)の会計表現が使えます。
 
 ## 蚤の市が映す暮らし
 

@@ -10,7 +10,7 @@ const labels = new Map(Object.entries({
   '住所の目印': 'Address', '説明': 'Description', '詳細を見る': 'View details', '公式サイト': 'Official website',
   '地図を見る': 'View map', '詳細コメント': 'Additional details', '価格帯': 'Price range',
   '検索': 'Search', '言語対応': 'Languages', '所在地': 'Address', '地図': 'Map', '公式': 'Website',
-  'の公開データ': ' listings', '・': ' · '
+  'の公開データ': ' —', '・': ' · '
 }));
 const pattern = new RegExp([...labels.keys()].sort((a, b) => b.length - a.length).join('|'), 'gu');
 

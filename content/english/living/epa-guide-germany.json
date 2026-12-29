@@ -56,7 +56,6 @@
   "文書単位と施設単位では、アクセス制限の範囲が異なります。": "The scope of a restriction depends on whether you hide a document or block a provider.",
   "診察室でタブレットを使って医療記録について説明する医師": "A doctor explaining a medical record on a tablet during a consultation",
   "AI生成の編集イメージ。診察室でタブレットを使って医療記録について説明する医師。": "A doctor explaining a medical record on a tablet. AI-generated editorial illustration.",
-  "スマートフォンがない、本人確認の設定が難しい、アプリを使いたくない場合は、加入している健康保険者の相談窓口へ連絡してください。保険者のオンブズ窓口を通じて、医療機関のアクセスを制限する方法を相談できる場合があります。": "If you have no smartphone, find identity verification difficult or prefer not to use the app, contact your health insurer. Its ombuds office (Ombudsstelle) can help with restricting access for particular providers.",
   "連邦健康情報ポータルの説明では、健康保険者やオンブズ窓口自身はePA内の診療記録を閲覧できません。管理方法を案内することと、診療記録の内容を見ることは別です。": "Germany’s federal health information portal explains that neither the insurer nor its ombuds office can read the medical records in your ePA. Helping with access settings does not give them access to the contents.",
   "加入している健康保険者の公式サイトから、ePAアプリと初回ログイン方法を確認します。": "Find the ePA app and first-login instructions on your health insurer’s official website.",
   "指定された本人確認手段や電子健康保険証を準備します。": "Have the specified identity documents or verification method and your electronic health card ready.",
@@ -65,7 +64,6 @@
   "アプリを使わない場合は、健康保険者やオンブズ窓口に相談できるか確認します。": "If you do not use the app, ask your insurer or its ombuds office what help is available.",
   "ePAの設定は医療機関で必要な情報を確認できるかどうかに影響する場合があります。分からない点があれば、設定を変える前に加入先や診療先に相談してください。": "Your settings affect the information your treatment team can see. If you are unsure about a change, ask the provider treating you or your insurer first.",
   "ePAのアプリは必ず使わなければなりませんか？": "Do I have to use the ePA app?",
-  "保険者がePAを用意する仕組みと、本人がアプリで管理することは別です。利用を拒否する手続きや、アプリなしでアクセスを管理する方法は、加入先の公式案内で確認してください。": "Having a record created by your insurer is separate from managing it with an app. Your insurer’s guidance explains how to opt out and how to manage access without the app.",
   "健康保険者は私の診療記録を読めますか？": "Can my health insurer read my medical records?",
   "連邦健康情報ポータルの説明では、健康保険者やオンブズ窓口はePA内の診療記録を閲覧できません。": "According to the federal health information portal, neither the insurer nor its ombuds office can read the medical records stored in the ePA.",
   "一つの文書だけを、特定の医師に隠せますか？": "Can I hide just one document from a particular doctor?",
@@ -78,5 +76,8 @@
   "連邦健康情報ポータル：電子患者記録の概要": "Federal health information portal: electronic patient records explained",
   "生活・手続き一覧へ戻る": "Back to living in Germany",
   "本記事は一般情報です。行政・税務・医療・保険などの条件は自治体、滞在資格、雇用状況、家族構成、申請時期により異なる場合があります。必ず公式窓口や専門家の最新情報を確認してください。": "This article provides general information. Rules on administration, tax, health care and insurance can vary by municipality, residence status, employment, family circumstances and application date. Check current guidance with the responsible office or a qualified professional.",
-  "公式情報・参考ソース": "Official sources and further reading"
+  "公式情報・参考ソース": "Official sources and further reading",
+  "保険者がePAを用意する仕組みと、本人がアプリで管理することは別です。利用を拒否する手続きや、アプリなしでアクセスを管理する方法は、加入先の公式案内で確認してください。 ePA自体を作らない・使わないための異議（Widerspruch）と、特定の施設の閲覧を止めることは違います。すでにあるePA全体への異議を出すと、文書を含むePA自体が削除され、異議を撤回して新しいePAを作っても以前の文書は自動復元されません。必要な記録は削除前に保存できるか確認しましょう。": "Having a record created by your insurer is separate from managing it with an app. Your insurer’s guidance explains how to opt out and how to manage access without the app. Objecting to the entire ePA (Widerspruch) is different from blocking access for one provider. If you object to an existing ePA as a whole, the ePA and its documents are deleted. Withdrawing the objection allows a new ePA to be created, but the old documents are not automatically restored. Check how to export the documents you need before deletion.",
+  "スマートフォンがない、本人確認の設定が難しい、アプリを使いたくない場合は、加入している健康保険者の相談窓口へ連絡してください。保険者のオンブズ窓口を通じて、医療機関のアクセスを制限する方法を相談できる場合があります。 電子処方箋データの自動保存への異議も別の操作です。これにより新たなデータの保存が止まり、すでに保存された電子処方箋由来のデータも削除されて薬の一覧がなくなると連邦健康情報ポータルは説明しています。単に特定施設に薬の一覧を非表示にする設定とは結果が違います。": "If you have no smartphone, find identity verification difficult or prefer not to use the app, contact your health insurer. Its ombuds office (Ombudsstelle) can help with restricting access for particular providers. Objecting to the automatic storage of e-prescription data is another separate action. The federal health portal explains that this stops new data being added, deletes previously stored e-prescription data and removes the medication list. It is not the same as hiding the medication list from a particular provider.",
+  "gematik：ePAの設定・異議とアクセス管理（2026年12月29日確認）": "gematik: ePA settings, objections and access management (checked 29 December 2026)"
 }

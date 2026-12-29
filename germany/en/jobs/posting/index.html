@@ -41,7 +41,7 @@
 <link rel="icon" type="image/png" href="/assets/images/brand/favicon.png">
 
 <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=c3-20261202">
+  <link rel="stylesheet" href="/assets/css/ja-header-footer.css?v=20261213-two-row-navigation">
 <link rel="stylesheet" href="/assets/css/jconnect-ui.css">
   <link rel="stylesheet" href="/assets/css/social-share.css">
 <link rel="stylesheet" href="/assets/css/jobs-posting.css">
@@ -142,13 +142,19 @@
   </div>
   <div class="header-navigation">
     <nav class="header-nav" aria-label="Main navigation">
-      <a href="/germany/en/"><svg class="header-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M6 10v10h12V10M10 20v-6h4v6"></path></svg>Home</a>
-      <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
-      <a href="/germany/en/living/travel/">Travel</a>
-      <a href="/germany/en/events/">News &amp; events</a>
-      <a href="/germany/en/learn-german/">Learn German</a>
-      <a href="/germany/en/community/">Community</a>
-      <a href="/germany/en/jobs/" class="active" aria-current="page">Jobs</a>
+      <a href="/germany/en/"><span class="header-nav-icon" aria-hidden="true">🏠</span><span data-nav-label="">Home</span></a>
+      <a href="/germany/en/events/"><span class="header-nav-icon" aria-hidden="true">📰</span><span data-nav-label="">News</span></a>
+      <a href="/germany/en/living/"><span class="header-nav-icon" aria-hidden="true">🧭</span><span data-nav-label="">Living</span></a>
+      <a href="/germany/en/community/"><span class="header-nav-icon" aria-hidden="true">📌</span><span data-nav-label="">Community</span></a>
+      <a href="/germany/en/learn-german/"><span class="header-nav-icon" aria-hidden="true">💬</span><span data-nav-label="">German</span></a>
+      <a href="/germany/en/jobs/" class="active" aria-current="location"><span class="header-nav-icon" aria-hidden="true">💼</span><span data-nav-label="">Jobs</span></a>
+    </nav>
+  </div>
+  <div class="header-secondary">
+    <nav class="header-subnav" aria-label="Section navigation">
+      <a href="/germany/en/jobs/#job-listings">Listings</a>
+      <a href="/germany/en/jobs/guide/">Application guide</a>
+      <a href="/germany/en/jobs/posting/" class="active" aria-current="location">Post a job</a>
     </nav>
   </div>
 </header>
@@ -578,21 +584,20 @@
         <div class="footer-heading">Explore</div>
         <a href="/germany/en/">Home</a>
         <a href="/germany/en/about/">About J-Connect</a>
-        <a href="/germany/en/living/">Guides</a>
       </div>
       <div class="footer-group">
         <div class="footer-heading">Categories</div>
-        <a href="/germany/en/community/">Community</a>
         <a href="/germany/en/living/">Everyday life &amp; paperwork</a>
-        <a href="/germany/en/jobs/">Work &amp; jobs</a>
+        <a href="/germany/en/living/travel/">Travel</a>
         <a href="/germany/en/events/">News &amp; events</a>
-        <a href="/germany/en/learn-german/">Learning German</a>
+        <a href="/germany/en/learn-german/">Learn German</a>
+        <a href="/germany/en/community/">Community</a>
+        <a href="/germany/en/jobs/">Jobs</a>
       </div>
       <div class="footer-group">
         <div class="footer-heading">Help &amp; information</div>
         <a href="/germany/en/jobs/posting/">List a job</a>
         <a href="/germany/en/contact/">contact us</a>
-        <a href="mailto:contact@j-connect-global.com">contact@j-connect-global.com</a>
         <a href="/germany/en/terms/">Terms of use</a>
         <a href="/germany/en/privacy/">Privacy</a>
         <a href="/germany/en/impressum/">Legal notice</a>
@@ -827,6 +832,23 @@ updatePreview();
 const APPLY_METHOD_EMAIL_PATTERN = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i;
 const APPLY_METHOD_EMAIL_MESSAGE = "Provide an application URL or instructions. Application email addresses cannot be published.";
 
+function postingFailureMessage(data) {
+  const fallback = "We could not submit your listing. Please try again later.";
+  if (document.documentElement.lang !== 'en') return data.error || fallback;
+
+  const messages = {
+    MISSING_REQUIRED_FIELD: "Fill in all required fields.",
+    INVALID_EMAIL: "Check the format of your email address.",
+    INVALID_URL: "Enter a valid website address.",
+    FIELD_TOO_LONG: "Some entries are too long. Shorten them and try again.",
+    FORM_TIMING: "We could not submit your listing. Please wait a moment and try again.",
+    RATE_LIMITED: "You’ve submitted several requests in a short time. Please wait a while and try again.",
+    APPLY_METHOD_EMAIL: APPLY_METHOD_EMAIL_MESSAGE,
+    JOB_STORAGE_FAILED: "We could not save your job posting request. Please try again later."
+  };
+  return Object.hasOwn(messages, data.code) ? messages[data.code] : fallback;
+}
+
 fields.applyMethod.addEventListener('input', function() {
   fields.applyMethod.setCustomValidity('');
 });
@@ -904,7 +926,7 @@ form.addEventListener('submit', async function(event) {
       statusBox.textContent = "We received your free pilot listing. We will review it and contact you if necessary. Submission does not guarantee publication.";
     } else {
       statusBox.className = 'status-box show status-error';
-      statusBox.textContent = data.error || "We could not submit your listing. Please try again later.";
+      statusBox.textContent = postingFailureMessage(data);
     }
   } catch (error) {
     statusBox.className = 'status-box show status-error';

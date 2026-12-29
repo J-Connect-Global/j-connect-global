@@ -1,3 +1,4 @@
+import { parse } from "parse5";
 import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
@@ -6,10 +7,13 @@ import { buildEnglishDetails } from "./build-english.mjs";
 import { publishEnglishEdition } from "./english-edition-release.mjs";
 import { generatePublicDetails } from "./generate-public-details.mjs";
 
+import { publishUpdates } from "./publish-reader-updates.mjs";
+import { publishPwa } from "./pwa.mjs";
+import { publishAdvertising } from "./advertising-release.mjs";
 import { checkEditorialLanguage } from "./validate-editorial-language.mjs";
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const sourceDirectories = ["assets", "germany", "de", "en", "ja"];
+const sourceDirectories = ["assets", "germany", "de", "en", "ja", "admin"];
 const sourceFiles = [
   "index.html", "404.html", "robots.txt", "llms.txt", "sitemap.xml", "CNAME", "favicon.ico",
   "site.webmanifest", "manifest.json", "browserconfig.xml", "indexnow-key.txt"
@@ -38,10 +42,71 @@ async function removeHiddenEntries(directory) {
   }
 }
 
+// Edit only literal indentation in whitespace-only text nodes. Retain the line
+// break (including between inline links), and never reserialize the document.
+const containers = new Set("body header nav main article section aside footer div ul ol li dl form fieldset details figure table thead tbody tfoot tr".split(" "));
+const sensitive = new Set("pre code textarea script style template noscript xmp listing plaintext iframe title".split(" "));
+export function trimArticleIndentation(html) {
+  const ranges = [];
+  function visit(node) {
+    if (node.tagName && (node.namespaceURI !== "http://www.w3.org/1999/xhtml" ||
+        sensitive.has(node.tagName) || node.attrs.some(a => a.name === "contenteditable" ||
+          (a.name === "style" && /white-space/i.test(a.value))))) return;
+    for (const child of node.childNodes || []) {
+      if (child.nodeName !== "#text") {
+        visit(child);
+        continue;
+      }
+      const loc = child.sourceCodeLocation;
+      if (!loc || !containers.has(node.tagName)) continue;
+      const {startOffset: start, endOffset: end} = loc;
+      if (html[start - 1] !== ">" || html[end] !== "<") continue;
+      const raw = html.slice(start, end);
+      if (/^[ \t\r\n]+$/.test(raw) && /\n[ \t]+/.test(raw)) {
+        ranges.push({start, end, value: raw.replace(/\n[ \t]+/g, "\n")});
+      }
+    }
+  }
+  visit(parse(html, {sourceCodeLocationInfo: true}));
+  const parts = [];
+  let offset = 0;
+  for (const {start, end, value} of ranges.sort((a, b) => a.start - b.start)) {
+    if (start < offset) return html;
+    parts.push(html.slice(offset, start), value);
+    offset = end;
+  }
+  return parts.join("") + html.slice(offset);
+}
+
+export async function compactStagedArticles(siteDir) {
+  let saved = 0, count = 0;
+  for (const lang of ["ja", "en"]) {
+    // News and columns have one extra path level. Keep the scope explicit
+    // so unrelated pages and other nested directories are never traversed.
+    for (const section of ["living", "events", "events/news", "events/columns", "learn-german"]) {
+      const dir = path.join(siteDir, "germany", lang, section);
+      if (!await existsType(dir, "directory")) continue;
+      for (const item of await readdir(dir, {withFileTypes: true})) {
+        if (!item.isDirectory() || !await existsType(path.join(dir, item.name, "index.html"), "file")) continue;
+        const file = path.join(dir, item.name, "index.html");
+        const html = await readFile(file, "utf8");
+        if (!html.includes("<article") || html.includes("\uFFFD")) continue;
+        const compact = trimArticleIndentation(html);
+        if (compact.length === html.length) continue;
+        await writeFile(file, compact, "utf8");
+        saved += html.length - compact.length; // Only ASCII spaces and tabs removed.
+        count++;
+      }
+    }
+  }
+  console.log("Staged article indentation: " + count + " pages, " + saved + " bytes saved.");
+}
+
 export async function buildPagesArtifact({
   siteDir = path.join(rootDir, "_site"),
   now = new Date(),
-  commitSha
+  commitSha,
+  preview = false
 } = {}) {
   const resolvedSite = path.resolve(siteDir);
   if (resolvedSite === rootDir || !resolvedSite.startsWith(`${rootDir}${path.sep}`)) {
@@ -80,6 +145,10 @@ export async function buildPagesArtifact({
   buildEnglishDetails(resolvedSite, generated.outputPaths);
   const englishRelease = JSON.parse(await readFile(path.join(rootDir, 'content/english-edition-release.json'), 'utf8'));
   publishEnglishEdition({ siteDir: resolvedSite, catalogDir: path.join(rootDir, 'content/english'), enabled: englishRelease.enabled });
+  await publishUpdates(resolvedSite, englishRelease.enabled);
+  if (englishRelease.enabled) await publishPwa(resolvedSite);
+  await publishAdvertising(resolvedSite, englishRelease.enabled, { preview });
+  await compactStagedArticles(resolvedSite);
   await checkEditorialLanguage(path.join(rootDir, "content"));
   await checkEditorialLanguage(resolvedSite);
   return { siteDir: resolvedSite, commitSha: resolvedCommitSha, ...generated };

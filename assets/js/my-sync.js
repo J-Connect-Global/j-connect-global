@@ -20,7 +20,7 @@ export async function start(guestData, setProfileSession = () => {}) {
     heading.textContent = session ? 'アカウント・端末間同期' : 'このブラウザに保存';
     box.querySelector('[data-account-info]').textContent = session
       ? (session.user.email || 'ログイン中')
-      : 'ログインすると、保存記事・手続き・期限・進捗を同期できます。このブラウザの既存データは、最初に同期するアカウントに取り込みます。';
+      : 'ログインすると、ブックマークを複数の端末で使えます。このブラウザの既存データは、最初に同期するアカウントに取り込みます。';
   }
   function schedule(delay = 200) {
     clearTimeout(timer);
@@ -172,7 +172,7 @@ export async function start(guestData, setProfileSession = () => {}) {
     form.addEventListener('submit',async event => {
       event.preventDefault();
       if (!address) { await requestCode(); return; }
-      if (busy || !consent.checked || !/^[0-9]{6}$/.test(code.value)) return;
+      if (busy || !consent.checked || !code.checkValidity()) return;
       busy = true; update();
       try {
         const {data,error} = await ephemeral.auth.verifyOtp({email:address,token:code.value,type:'email'});

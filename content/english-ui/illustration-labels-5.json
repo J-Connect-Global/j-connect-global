@@ -131,5 +131,19 @@
     "なるかは医師・保険": "Ask your doctor or insurer",
     "者に確認": "about coverage.",
     "図解：J-Connect編集部。接種するかどうかは医師と相談して決めてください。": "Illustration: J-Connect. Discuss individual vaccination decisions with your doctor."
+  },
+  "assets/images/events/german-wine-label-terms-2026.svg": {
+    "ラベルの4語を読み分ける": "Reading four label terms",
+    "モーゼルは産地、リースリングは品種、シュペートレーゼは収穫に関する区分、トロッケンは辛口。": "Mosel is the region, Riesling the grape, Spätlese the harvest classification and trocken the dry style.",
+    "2008年のモーゼル産ラベルから": "From a 2008 Mosel label",
+    "甘さ": "Sweetness",
+    "辛口": "Dry",
+    "ブドウの品種": "Grape variety",
+    "リースリング": "Riesling",
+    "プレディカート": "Prädikat",
+    "完熟後に遅摘み": "Late-picked ripe grapes",
+    "産地": "Region",
+    "地図の⑥ モーゼル": "No. 6 on the map: Mosel",
+    "同じ Spätlese でも、halbtrocken ならやや辛口。": "A Spätlese labelled halbtrocken is off-dry."
   }
 }

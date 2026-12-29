@@ -8,13 +8,13 @@ summary: "ドイツの健康保険を会社員・学生・家族など立場別�
 status: "published"
 published: true
 published_at: "2026-06-07"
-updated_at: "2026-12-03"
+updated_at: "2026-12-29"
 last_verified: "2026-12-03"
 next_review: "2027-01-15"
 canonical_url: "/germany/ja/living/health-insurance-guide/"
 image_url: "/assets/img/living/health-insurance-guide-cover-v2.webp"
 image_alt: "明るい診療所の受付で保険証を提示する日本人の住民（AI生成イメージ）"
-related_articles: ["germany-first-30-days","anmeldung-guide","doctor-appointment-germany","residence-permit-renewal-germany","pregnancy-birth-germany","epa-guide-germany"]
+related_articles: ["health-insurance-zusatzbeitrag-2027","japanese-speaking-doctors-germany","germany-first-30-days","anmeldung-guide","doctor-appointment-germany","residence-permit-renewal-germany","pregnancy-birth-germany","epa-guide-germany"]
 official_sources:
   - title: "連邦保健省：公的医療保険の加入者・2026年の基準"
     url: "https://www.bundesgesundheitsministerium.de/gesetzlich-versicherte/seite"
@@ -28,6 +28,12 @@ official_sources:
     url: "https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle"
   - title: "連邦健康情報ポータル：ePAの管理とアクセス"
     url: "https://gesund.bund.de/wie-verwalte-ich-meine-epa"
+  - title: "社会法第5編第6条：一般基準と経過措置"
+    url: "https://www.gesetze-im-internet.de/sgb_5/__6.html"
+  - title: "社会法第5編第223条：健康保険料の算定上限"
+    url: "https://www.gesetze-im-internet.de/sgb_5/__223.html"
+  - title: "社会法第5編第10条：家族加入の条件"
+    url: "https://www.gesetze-im-internet.de/sgb_5/__10.html"
 image_caption: "画像：J-Connect編集部。健康保険証を使う場面のAI生成の編集イメージ。実在の人物・施設・保険証を記録したものではありません。"
 ---
 
@@ -85,6 +91,8 @@ image_caption: "画像：J-Connect編集部。健康保険証を使う場面のA
 
 2027年は、加入義務の年収基準が**8万4,150ユーロ**に上がります。2026年12月31日時点ですでに民間保険に入っていて加入義務がないなど、経過措置の条件を満たす会社員には別に8万550ユーロの基準が適用されます。少額雇用（ミニジョブ）の上限も、最低賃金の引き上げに合わせて月633ユーロになります。2027年の社会保険の基準額については、2026年11月20日に連邦参議院が同意しました（[ドイツ連邦政府：2027年の社会保険の基準額](https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/beitragsbemessungsgrenzen-2027-2454638)、[テクニカー保険組合の雇用主向け案内](https://www.tk.de/firmenkunden/versicherung/jahreswechsel/jw-beitraee-und-rechengroessen/sv-rechengroessen-2027-2227000)、[2027年1月からの変更点](/germany/ja/events/news/germany-january-2027-changes/)）。
 
+2027年の法定基準は三つを区別してください。一般の加入義務判定は年84,150ユーロ、2026年末の一定の民間保険加入者の経過措置は年80,550ユーロ、2002年末からの別の経過措置対象者は年72,900ユーロです。一方、健康保険料を計算する収入の上限は年76,500ユーロ（月6,375ユーロ）です。前者は保険を選択できるかの基準、後者は健康保険料の算定基準です。これらを混同せず、継続雇用の年収判定は勤務先と保険者に確認しましょう。
+
 ## 公的保険の保険料はどう決まるか
 
 公的保険の保険料率は、全国一律の一般保険料率14.6%に、加入している保険組合ごとの追加保険料率を足したものです。会社員の場合、どちらも雇用主と本人が半分ずつ負担します。追加保険料率の計算上の平均は、2026年も2027年も2.9%ですが、実際の率は保険組合ごとに違います（[連邦保健省](https://www.bundesgesundheitsministerium.de/beitraege)）。
@@ -110,6 +118,8 @@ image_caption: "画像：J-Connect編集部。健康保険証を使う場面のA
 公的保険では、国内に住み、収入などの条件を満たす配偶者、登録パートナー、子どもが、追加保険料なしの家族加入の対象になる場合があります。2026年の一般的な月収上限は565ユーロで、少額雇用には別の基準があります。この上限は社会保険の基準額の7分の1で、2027年は月590ユーロになります。
 
 家族加入は自動ではありません。配偶者の収入、婚姻関係、子どもの出生、他方の親の保険状況を届け出ます。片方の親が民間保険で高収入の場合など、子どもを無料で公的保険に含められないケースもあります。
+
+子どもの家族加入には例外があります。公的保険の加入者の配偶者または登録パートナーで子どもと親族関係がある人が公的保険に加入しておらず、その人の通常の月間総収入が一般の年収基準の12分の1を超え、かつ公的保険加入者の総収入より高い場合は、子どもの無料の家族加入は認められません。家族の保険形態が異なる場合は出生前から保険者に確認してください。
 
 ### 自営業・フリーランス
 
@@ -226,3 +236,6 @@ image_caption: "画像：J-Connect編集部。健康保険証を使う場面のA
 - [ドイツ連邦保健省：公的保険と民間保険の変更](https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wechsel-zwischen-gkv-und-pkv)
 - [ドイツ連邦保健省：公的医療保険の財源](https://www.bundesgesundheitsministerium.de/finanzierung-gkv)
 - [連邦健康情報ポータル：医師選びと予約](https://gesund.bund.de/en/arztwahl-und-terminsuche)
+- [社会法第5編第6条：一般基準と経過措置](https://www.gesetze-im-internet.de/sgb_5/__6.html)（2026年12月29日確認）
+- [社会法第5編第223条：健康保険料の算定上限](https://www.gesetze-im-internet.de/sgb_5/__223.html)（2026年12月29日確認）
+- [社会法第5編第10条：家族加入の条件](https://www.gesetze-im-internet.de/sgb_5/__10.html)（2026年12月29日確認）

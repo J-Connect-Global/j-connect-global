@@ -7,9 +7,9 @@ content_type: "news"
 area: "ドイツ全土"
 event_date: "2026年7月"
 published_at: "2026-08-08"
-updated_at: "2026-08-30"
-last_verified: "2026-08-08"
-next_review: "2026-08-31"
+updated_at: "2026-12-29"
+last_verified: "2026-12-26"
+next_review: "2027-03-01"
 summary: "ドイツの2026年7月登録失業者は300万7,000人、失業率6.4％。季節要因、登録失業と求職登録の違い、仕事の終了が見えた人が早めに確認したい給付・保険・在留手続きを解説します。"
 tags: ["ドイツ雇用", "失業率", "求職", "失業給付", "健康保険", "在留資格"]
 status: "published"
@@ -25,9 +25,19 @@ official_sources:
     url: "https://www.arbeitsagentur.de/presse/2026-30-arbeitsmarkt-im-juli-2026"
   - title: "ドイツ連邦雇用庁：失業給付と求職・失業登録"
     url: "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld"
+  - title: "ドイツ連邦雇用庁：求職登録の期限と方法"
+    url: "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitsuchend-melden"
+  - title: "ドイツ連邦雇用庁：失業登録の期限と本人確認"
+    url: "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden"
+  - title: "ドイツ連邦雇用庁：2026年8月の労働市場"
+    url: "https://www.arbeitsagentur.de/presse/2026-31-arbeitsmarkt-im-august-2026"
 ---
 
 # ドイツの失業者が300万人台に｜2026年7月統計の正しい読み方
+
+7月の登録失業者は300万7,000人、8月は306万1,000人でした。差は5万4,000人ですが、8月の季節調整後の増加は4,000人です。求人を探すときは、全国の人数と、希望する地域・職種の新着求人件数を分けて記録すると、応募先を広げるべきか判断しやすくなります。
+
+[連邦雇用庁の8月の発表](https://www.arbeitsagentur.de/presse/2026-31-arbeitsmarkt-im-august-2026)
 
 この記事は、ドイツの登録失業者が2026年7月に300万人を超えたというニュースを、働く人と求職中の人向けに読み解きます。見出しの「300万人」だけで急激な悪化と決めないために、季節要因と統計の対象を説明します。雇用契約の終了が見えた人が、数字より先に確認すべき給付、保険、在留手続きも整理します。
 
@@ -44,6 +54,8 @@ official_sources:
 
 「七万人増」だけを見ると変化を大きく感じ、「季節要因」とだけ見ると基調の弱さを見落とします。両方を並べるのが適切です。
 
+7月の公表では、登録失業より広い指標の過少雇用（Unterbeschäftigung）は364万5,000人で、季節調整後は前月から横ばいでした。一方、BAに届けられた求人は65万3,000件で、求人指数BA-Xは103ポイントでした。登録失業、過少雇用、求人はそれぞれ対象が違うため、同じ人数として足し引きしません。
+
 ## 300万人に含まれる人・含まれない人
 
 登録失業者は、仕事をしていない人全員を数えた数字ではありません。失業登録の有無、労働時間、職業訓練や支援への参加など、統計上の条件があります。求人件数も、企業が連邦雇用庁へ届けた求人が中心で、民間サイトや紹介だけの募集をすべて含むわけではありません。
@@ -56,7 +68,9 @@ official_sources:
 
 雇用契約が終わると分かった段階で行う求職の登録と、実際に仕事がなくなった時点の失業登録は、目的と時期が異なります。期限を逃すと給付へ影響する可能性があるため、解雇通知を受けた人や有期契約の終了が近い人は、連邦雇用庁の最新案内で早めに確認してください。
 
-この記事では個別の期限を一律に断定しません。通知を受けた日、契約終了日、オンライン手続きの受付記録を残し、不明点は連邦雇用庁へ確認します。
+求職登録（arbeitsuchend）は原則として契約終了の3か月前までに行い、終了を知った時点で残り3か月未満なら、その日から3日以内に行います。失業登録（arbeitslos）は別の手続きで、失業の3か月前から可能、遅くとも原則として失業初日までです。オンラインで本人確認できない場合は窓口へ行き、初日に窓口が閉まっている場合の扱いも事前に確認してください。
+
+通知を受けた日、契約終了日、登録の受付記録を残し、求職登録義務の例外がある訓練契約などは連邦雇用庁に確認します。
 
 ## 仕事の終了が見えたら確認する順番
 
@@ -86,6 +100,8 @@ official_sources:
 - 全国値が改善すれば自分の給付や在留問題も解決する
 
 雇用統計は背景を知る資料で、個人の権利や採用結果を決めるものではありません。
+
+自分の雇用契約が終わるときは、[連邦雇用庁の手続き案内](https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld)で「arbeitsuchend」と「arbeitslos」を探し、[失業給付の申請手順](/germany/ja/living/unemployment-benefit-germany/)と照らして、それぞれの登録日を控えてください。
 
 ## まとめ
 

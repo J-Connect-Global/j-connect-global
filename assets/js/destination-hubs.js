@@ -1,43 +1,8 @@
 (() => {
-  const tabs = [...document.querySelectorAll('[data-news-scope]')];
-  if (tabs.length) {
-    const groups = {
-      news: ['#hub-latest-news', '#news'],
-      events: ['#hub-featured-events', '#events', '.edition-feature'],
-      columns: ['#columns']
-    };
-    const modeFromUrl = () => {
-      const mode = new URLSearchParams(location.search).get('section');
-      return ['news', 'events'].includes(mode) ? mode : 'all';
-    };
-    function showScope(mode) {
-      tabs.forEach(tab => tab.setAttribute('aria-pressed', String(tab.dataset.newsScope === mode)));
-      for (const [group, selectors] of Object.entries(groups)) {
-        const hidden = mode !== 'all' && group !== mode;
-        for (const selector of selectors) document.querySelector(selector).hidden = hidden;
-      }
-      document.querySelector('.edition-news-sections').classList.toggle('is-focused', mode !== 'all');
-    }
-    function selectScope(mode) {
-      const url = new URL(location.href);
-      if (mode === 'all') url.searchParams.delete('section');
-      else url.searchParams.set('section', mode);
-      url.hash = '';
-      history.replaceState(history.state, '', url);
-      showScope(mode);
-    }
-    function restore() {
-      const mode = modeFromUrl();
-      const id = location.hash.slice(1);
-      const group = id === 'life-updates' ? 'news' : id;
-      // A section link can be followed from any tab, including from the archive navigation.
-      showScope(mode !== 'all' && Object.hasOwn(groups, group) && mode !== group ? 'all' : mode);
-      if (id === 'edition-credits') document.getElementById(id).open = true;
-    }
-    tabs.forEach(tab => tab.addEventListener('click', () => selectScope(tab.dataset.newsScope)));
-    window.addEventListener('hashchange', restore);
-    window.addEventListener('pageshow', restore);
-    restore();
+  // Keep old scope links usable alongside the archive anchors.
+  if (document.querySelector('[data-news-hub]') && !location.hash) {
+    const section = new URLSearchParams(location.search).get('section');
+    if (section === 'events') document.getElementById('events').scrollIntoView();
   }
 
   const form = document.querySelector('[data-destination-filter]');
@@ -46,7 +11,7 @@
   const fields = ['region', 'theme', 'duration'];
   const container = document.getElementById('destination-results');
   const buttons = [...document.querySelectorAll('[data-jc-view-target="destination-results"] [data-view-mode]')];
-  let mode = 'list';
+
 
   function restore() {
     const params = new URLSearchParams(location.search);
@@ -67,8 +32,6 @@
     document.querySelector('[data-destination-count]').textContent = document.documentElement.lang === 'en'
       ? `${matches.length} ${matches.length === 1 ? 'result' : 'results'}`
       : matches.length + '件';
-    mode = window.JConnectListViews.normalize(params.get('view'), 'list');
-    window.JConnectListViews.apply(container, mode, buttons);
     if (location.hash === '#edition-credits') document.getElementById('edition-credits')?.setAttribute('open', '');
   }
 
@@ -80,8 +43,7 @@
       else url.searchParams.delete(field);
     }
     url.searchParams.delete('show');
-    if (mode === 'list') url.searchParams.delete('view');
-    else url.searchParams.set('view', mode);
+    url.searchParams.delete('view');
     history.replaceState(history.state, '', url);
     restore();
   }
@@ -89,8 +51,7 @@
   form.addEventListener('submit', event => { event.preventDefault(); apply(); });
   form.addEventListener('change', apply);
   buttons.forEach(button => button.addEventListener('click', () => {
-    mode = button.dataset.viewMode;
-    apply();
+    window.JConnectListViews.setPreference(button.dataset.viewMode);
   }));
   document.querySelector('[data-destination-reset]').addEventListener('click', () => {
     form.reset();
@@ -100,5 +61,6 @@
   window.addEventListener('pageshow', restore);
   window.addEventListener('hashchange', restore);
   window.addEventListener('popstate', restore);
+  window.JConnectListViews.watchPreference(mode => window.JConnectListViews.apply(container, mode, buttons));
   restore();
 })();

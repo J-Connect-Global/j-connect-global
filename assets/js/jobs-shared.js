@@ -132,32 +132,48 @@
     return `/germany/ja/jobs/detail/?id=${encodeURIComponent(identifier)}`;
   }
 
-  function getSalaryLabel(job) {
-    const periods = { HOUR: "時給", DAY: "日給", WEEK: "週給", MONTH: "月給", YEAR: "年収" };
-    const period = periods[clean(job?.salary_unit).toUpperCase()];
+  const periods = {
+    HOUR: ["時給", "per hour"], DAY: ["日給", "per day"], WEEK: ["週給", "per week"],
+    MONTH: ["月給", "per month"], YEAR: ["年収", "per year"]
+  };
+  const unknownPayPeriod = {
+    ja: "（支給期間は各求人で確認）",
+    en: " (check the listing for the pay period)"
+  };
+
+  function getSuppliedPayPeriodNote(job, language = "ja") {
+    const label = clean(job?.salary_label);
+    const hasPeriod = Object.hasOwn(periods, clean(job?.salary_unit).toUpperCase())
+      || /(時給|日給|週給|月給|年収|hour|day|week|month|year|stunde|tag|woche|monat|jahr)/i.test(label);
+    if (!/\d/.test(label) || hasPeriod || /支給期間/.test(label)) return "";
+    return unknownPayPeriod[language === "en" ? "en" : "ja"];
+  }
+
+  function getSalaryLabel(job, language = "ja") {
+    const english = language === "en";
+    const period = periods[clean(job?.salary_unit).toUpperCase()]?.[english ? 1 : 0];
     const suppliedLabel = clean(job?.salary_label);
-    if (suppliedLabel) {
-      const hasPeriod = Boolean(period) || /(時給|日給|週給|月給|年収|hour|day|week|month|year|stunde|tag|woche|monat|jahr)/i.test(suppliedLabel);
-      if (/\d/.test(suppliedLabel) && !hasPeriod && !/支給期間/.test(suppliedLabel)) {
-        return `${suppliedLabel}（支給期間は各求人で確認）`;
-      }
-      return suppliedLabel;
-    }
+    if (suppliedLabel) return suppliedLabel + getSuppliedPayPeriodNote(job, language);
 
     const minimum = Number(job?.salary_min_eur);
     const maximum = Number(job?.salary_max_eur);
     if (!(minimum > 0) && !(maximum > 0)) return "";
 
     const currency = /^[A-Z]{3}$/.test(clean(job?.salary_currency).toUpperCase()) ? clean(job.salary_currency).toUpperCase() : "EUR";
+    const locale = english ? "en-GB" : undefined;
     const amount = minimum > 0 && maximum > 0
-      ? `${minimum.toLocaleString()}–${maximum.toLocaleString()} ${currency}`
+      ? `${minimum.toLocaleString(locale)}–${maximum.toLocaleString(locale)} ${currency}`
       : minimum > 0
-        ? `${minimum.toLocaleString()} ${currency} 以上`
-        : `${maximum.toLocaleString()} ${currency} 以下`;
+        ? `${minimum.toLocaleString(locale)} ${currency} ${english ? "or more" : "以上"}`
+        : `${maximum.toLocaleString(locale)} ${currency} ${english ? "or less" : "以下"}`;
+
+    if (english) {
+      return period ? `${amount} ${period}` : amount + unknownPayPeriod.en;
+    }
 
     return period
       ? `${period} ${amount}`
-      : `給与額 ${amount}（支給期間は各求人で確認）`;
+      : `給与額 ${amount}${unknownPayPeriod.ja}`;
   }
 
   function supportsAnnualSalaryFilter(jobs) {
@@ -180,6 +196,7 @@
     sortNewestFirst,
     getJobDetailPath,
     getSalaryLabel,
+    getSuppliedPayPeriodNote,
     supportsAnnualSalaryFilter
   });
-})(window);
+})(typeof window === "undefined" ? module.exports : window);

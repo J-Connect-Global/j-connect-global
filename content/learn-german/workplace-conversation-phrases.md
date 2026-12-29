@@ -7,8 +7,9 @@ summary: "雑談、会議、質問、聞き返し、予定確認で使えるA2-B
 status: "published"
 published: true
 published_at: "2026-06-20"
-updated_at: "2026-12-02"
-last_verified: "2026-06-20"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
+next_review: "2027-03-15"
 tags: ["職場","会議","A2"]
 canonical_url: "/germany/ja/learn-german/workplace-conversation-phrases/"
 image_alt: "ドイツのオフィスで仕事について話し合う同僚たち"
@@ -17,6 +18,8 @@ image_credit: "J-Connect"
 official_sources:
   - title: "Goethe-Institut：職場の呼びかけ du / Sie の練習（2026年11月27日確認）"
     url: "https://www.goethe.de/de/spr/ueb/daa/all/ds0/ds1.html"
+  - title: "Goethe-Institut：Deutsch am Arbeitsplatz（2026年12月15日確認）"
+    url: "https://www.goethe.de/de/spr/ueb/daa.html"
 related_articles: ["work-email-phrases", "telephone-phrases", "appointment-phrase"]
 image: "/assets/img/learn-german/workplace-conversation-phrases.webp"
 ---
@@ -89,7 +92,7 @@ J-Connect編集部の学習用整理。実際の会議記録ではありませ�
 | 私 | Habe ich das richtig verstanden? Der Termin soll nächste Woche stattfinden? | 正しく理解できているでしょうか。予定は来週になるのですね。 |
 | 同僚 | Ja, genau. | はい、そのとおりです。 |
 | 私 | Passt es Ihnen nächste Woche Dienstag um 10 Uhr? | 来週火曜日の10時はご都合がよいですか。 |
-| 同僚 | Dienstag passt gut. | 火曜日で大丈夫です。 |
+| 同僚 | Dienstag um 10 Uhr passt gut. | 火曜日の10時で大丈夫です。 |
 | 私 | Super. Ich schicke Ihnen die Bestätigung per E-Mail. | よかったです。確認のメールをお送りします。 |
 
 ## 雑談で使いやすい一言

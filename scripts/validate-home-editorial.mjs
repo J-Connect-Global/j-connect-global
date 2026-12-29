@@ -1,6 +1,9 @@
 // These checks run against both the committed page and the deployed HTML.
 export function homeEditorialProblems(html, label) {
   const issues = [];
+  if (/class="home-credits"|CONTENT:home-credits:/.test(html)) {
+    issues.push(label + ' must not contain the obsolete Home image credit list.');
+  }
   const panels = [
     ['home-seasonal', 'home-banner', 1], ['home-news', 'home-news-item', 3],
     ['home-featured', 'home-card', 3], ['home-living', 'home-card', 3],

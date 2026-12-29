@@ -85,9 +85,13 @@ for (const article of articles) {
     assert(editorialPhotos.size === 0 || editorialPhotos.size >= 10, `${slug}: expected at least ten distinct editorial photographs, found ${editorialPhotos.size}`);
     assert(article.body.indexOf(countryMap) / article.body.length <= 0.25, `${slug}: country overview must be near the start`);
   }
+  const atlas = slug === 'duesseldorf-weekend-trips';
   const route = routesBySlug.get(slug);
   const routeSrc = externalRouteAsset || `/assets/images/living/routes/${slug}-route-overview.svg`;
-  if (!isCountry) {
+  if (atlas) {
+    assert(count(article.body, ':::travel-atlas-map') === 1, `${slug}: expected one numbered atlas`);
+    assert(article.body.indexOf(':::travel-atlas-map') / article.body.length <= 0.25, `${slug}: numbered overview must be near the start`);
+  } else if (!isCountry) {
     const routeMatches = article.body.match(new RegExp(escapeRegExp(routeSrc), 'g')) || [];
     assert(routeMatches.length === 1, `${slug}: expected one route overview in Markdown`);
     assert(article.body.indexOf(routeSrc) / article.body.length <= 0.25, `${slug}: route overview must be within the first 25% of the body`);
@@ -122,7 +126,12 @@ for (const article of articles) {
 
   const htmlRel = `germany/ja/living/${slug}/index.html`;
   const html = read(htmlRel);
-  if (isCountry) {
+  if (atlas) {
+    assert(html.includes('class="christmas-atlas-map-panel travel-atlas'), `${slug}: rendered numbered map missing`);
+    assert(count(html, 'data-travel-map-mode="illustrated-only"') === 3, `${slug}: expected one numbered map per trip duration`);
+    assert(html.includes('data-guide-media=""'), `${slug}: Google map switch must be disabled`);
+    assert(count(html, 'data-gallery-asset="duesseldorf-weekend-trips-venue-galleries"') === 33, `${slug}: expected 33 destination galleries`);
+  } else if (isCountry) {
     assert(html.includes(`src="/assets/images/living/${slug.replace(/-travel-guide$/, '')}-route-overview.svg"`), `${slug}: rendered country overview is absent`);
   } else if (externalRouteAsset) {
     assert(new RegExp(`<img src="${escapeRegExp(routeSrc)}"[^>]*width="${route.asset_dimensions.width}"[^>]*height="${route.asset_dimensions.height}"[^>]*loading="lazy"[^>]*decoding="async"`).test(html), `${slug}: generated HTML lacks WebP intrinsic dimensions or loading attributes`);
@@ -136,7 +145,17 @@ for (const article of articles) {
   assert(count(html, 'class="article-mobile-toc"') === 1, `${slug}: mobile collapsible TOC count is not one`);
   const articleBody = html.match(/<div class="article-body">([\s\S]*?)<\/article>/)?.[1] || '';
   assert(!/article-(?:sidebar|mobile)-toc/.test(articleBody), `${slug}: duplicate TOC found in central article column`);
-  assert(html.includes('href="#位置関係と基本ルート"'), `${slug}: route heading missing from TOC`);
+  // Iran is a non-travel cultural guide: keep its exact map heading and verify
+  // both the source and rendered article distinguish orientation from a route.
+  if (slug === 'iran-culture-guide') {
+    assert(headings.includes('地図で都市・遺跡の位置関係を知る'), `${slug}: cultural map heading missing`);
+    assert(html.includes('href="#地図で都市-遺跡の位置関係を知る"'), `${slug}: cultural map heading missing from TOC`);
+    assert(articleBody.includes('<h2 id="地図で都市-遺跡の位置関係を知る">地図で都市・遺跡の位置関係を知る</h2>'), `${slug}: cultural map heading target missing`);
+    assert(article.body.includes('番号は旅行の順路ではなく、渡航・現地移動を勧めるものでもありません。'), `${slug}: map must disavow an itinerary or travel recommendation`);
+    assert(articleBody.includes('番号は旅行の順路ではなく、渡航・現地移動を勧めるものでもありません。'), `${slug}: rendered map must disavow an itinerary or travel recommendation`);
+  } else {
+    assert(html.includes('href="#位置関係と基本ルート"'), `${slug}: route heading missing from TOC`);
+  }
   assert(html.includes('href="#まとめ"'), `${slug}: summary heading missing from TOC`);
   const summaryIndex = html.indexOf('id="まとめ"');
   const officialIndex = html.indexOf('class="related-section official-source-section"');

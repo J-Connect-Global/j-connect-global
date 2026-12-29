@@ -7,9 +7,9 @@ content_type: "news"
 area: "ドイツ全体"
 event_date: "2026-07-29施行"
 published_at: "2026-08-01"
-updated_at: "2026-08-30"
-last_verified: "2026-08-08"
-next_review: "2026-12-05"
+updated_at: "2026-12-29"
+last_verified: "2026-12-26"
+next_review: "2027-01-09"
 summary: "2026年7月29日の建物近代化法で暖房方式の一律要件が変わりました。正常な設備を急いで交換する必要があるのか、持ち家、分譲住宅、賃貸で何を判断すべきかを一般向けに解説します。"
 tags: ["暖房", "建物近代化法", "住宅", "ガス", "ヒートポンプ", "家計"]
 status: "published"
@@ -27,10 +27,16 @@ official_sources:
     url: "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2448548"
   - title: "Bundesnetzagentur：エネルギー価格とAbschlag"
     url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html"
+  - title: "ドイツガス・水道技術協会（DVGW）：ガス臭がするときの安全行動"
+    url: "https://www.dvgw.de/themen/gas/verbraucherinformationen/was-tun-bei-gasgeruch/"
 related_articles: ["baucode-nrw-september-2026", "germany-winter-mold-ventilation"]
 ---
 
 # ドイツの暖房ルールが2026年7月改正｜家主・持ち家・借主への影響
+
+賃貸住宅で暖房工事の案内が届いたら、工事中に給湯が止まる時間、立ち会いが必要な日、工事後の料金の内訳を分けて確認しましょう。例えば、給湯停止が平日だけでも、鍵の受け渡しが前日に必要なら予定を一日早く調整できます。
+
+[連邦政府の暖房制度改正の案内](https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/neues-gebaeudemodernisierungsgesetz-2430284)
 
 この記事は、2026年7月29日に施行された建物近代化法により、暖房の選択がどう変わったかを持ち家の人、分譲住宅の所有者、借主向けに説明します。動いている暖房を今すぐ交換する必要があるのか、ガス・石油暖房を選べば将来も安心なのかを整理します。設備の専門家でなくても、急いで契約する前に見るべき大きな判断軸が分かります。
 
@@ -44,7 +50,7 @@ related_articles: ["baucode-nrw-september-2026", "germany-winter-mold-ventilatio
 
 今回の改正だけを理由に、正常に動く暖房を全家庭が直ちに交換する必要はありません。安定して動くなら点検を続け、故障時の代替、自治体の地域熱計画、建物の断熱状況を調べる時間にできます。
 
-頻繁に故障する、部品が手に入りにくい、ガス臭や排気の問題がある場合は別です。安全上の問題は制度比較より先に資格ある業者へ連絡します。真冬の故障で選択肢が狭まる前に、交換候補を考えておく価値があります。
+頻繁な故障や部品不足は、暖房の交換候補を早めに調べる理由になります。ただし、ガス臭がする場合は通常の修理待ちではなく、ガス漏れを疑って直ちに安全を確保してください。火気を避け、照明や電気機器のスイッチ、換気扇、室内の電話を使わないでください。安全にできる範囲で窓を開け、住人にノックで知らせ（呼び鈴は押さない）、速やかに建物の外へ出ます。外からガス網事業者の緊急窓口に連絡し、連絡先が分からなければ消防に通報します。排気設備の異常も放置せず、安全な場所から専門家に相談してください。
 
 ![暖房方式を決める前に、建物と地域の条件を確認する住民](/assets/images/events/heating-decision-preparation.webp "AI生成の編集イメージ。図面、請求書、地図は架空で、特定方式を推奨するものではありません。")
 
@@ -94,6 +100,8 @@ related_articles: ["baucode-nrw-september-2026", "germany-winter-mold-ventilatio
 ## 契約前の注意
 
 「法改正で今月中に交換が必要」「この方式だけが将来合法」「補助は必ず受けられる」と急がせる営業には注意します。提案の前提、工事範囲、保証、騒音、補助が不採択の場合の扱いを書面で確認します。
+
+暖房の改修を告げられたら、[連邦政府の改正案内](https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/neues-gebaeudemodernisierungsgesetz-2430284)と大家からの工事通知を分けて読みましょう。工事前の状態は[暖房・換気の記録方法](/germany/ja/living/germany-heating-ventilation-mold-guide/)を参考に、部屋別に残しておくと説明しやすくなります。
 
 ## まとめ
 

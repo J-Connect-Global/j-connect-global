@@ -13,7 +13,11 @@ const plan = process.env.JCONNECT_CI_ARTICLE_PLAN
 if (!Array.isArray(plan.routes) || !plan.routes.length || !Array.isArray(plan.assets)) throw new Error("empty or invalid article scope");
 
 test.beforeEach(async ({ page }) => {
-  await page.addInitScript(() => localStorage.setItem("jconnect_cookie_consent", "denied"));
+  await page.addInitScript(() => {
+    if (window.top === window && /^https?:$/.test(location.protocol)) {
+      localStorage.setItem("jconnect_cookie_consent", "denied");
+    }
+  });
   installRuntimeDiagnostics(page);
 });
 test.afterEach(async ({ page }) => { await assertNoRuntimeDiagnostics(page); });

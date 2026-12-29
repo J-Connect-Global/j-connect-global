@@ -9,7 +9,7 @@ summary: "全土レベル4の退避勧告を踏まえ、イランの都市・建
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-02"
+updated_at: "2026-12-28"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/iran-culture-guide/"
@@ -18,7 +18,7 @@ image_alt: "柱や石造の基礎が広がるペルセポリス遺跡"
 image_caption: "ペルセポリスの遺跡群。撮影時の景観｜J-Connect編集部撮影"
 related_articles: ["armenia-travel-guide", "turkey-travel-guide", "duesseldorf-weekend-trips"]
 official_sources:
-  - title: "日本外務省（全土レベル4）（2026年12月2日確認）"
+  - title: "日本外務省（全土レベル4）（2026年12月24日確認）"
     url: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_046.html"
   - title: "ドイツ外務省（2026年12月2日確認）"
     url: "https://www.auswaertiges-amt.de/de/reiseundsicherheit/iransicherheit-202396"
@@ -32,20 +32,29 @@ official_sources:
     url: "https://ich.unesco.org/en/RL/flatbread-making-and-sharing-culture-lavash-katyrma-jupka-yufka-01181"
   - title: "ワイマール古典財団（2026年12月2日確認）"
     url: "https://100schaetze.klassik-stiftung.de/objekt/object-id/0024/"
+  - title: "Encyclopaedia Iranica：ハーフェズの墓（2026年12月27日確認）"
+    url: "https://www.iranicaonline.org/articles/hafez-xiii/"
 ---
 
 # イランの歴史文化ガイド｜ペルセポリス、イスファハン、ヤズドを写真と地図で知る
 
-イランには古代帝国の遺跡、青いタイルの建築、乾燥地の知恵を伝える都市が残されています。この記事は、その歴史文化を過去の写真と地図で理解するための特集です。**2026年12月2日の確認では、日本外務省はイラン全土にレベル4（退避勧告）を出しており、現在の観光旅行は勧めません。**
+イランには古代帝国の遺跡、青いタイルの建築、乾燥地の知恵を伝える都市が残されています。この記事は、その歴史文化を過去の写真と地図で理解するための特集です。**2026年12月24日の確認では、日本外務省はイラン全土にレベル4（退避勧告）を出しており、滞在中の方に退避を、渡航を予定している方には目的を問わず渡航の中止を求めています。**
 
 掲載写真は編集部が過去に撮影した記録です。施設・道路・景観の現況とは異なる場合があります。
 
 
-## 位置関係と基本ルート
+## 地図で都市・遺跡の位置関係を知る
 
-この図は記事で扱う地域の大まかな位置を整理したものです。各節の地図から、都市や遺跡がイランのどの地域にあるかを確認できます。
+地図の①イスファハン、②ヤズド、③ペルセポリス、④シーラーズは、都市や遺跡の位置関係を知るための目印です。④シーラーズには、後の節で紹介する詩人ハーフェズの墓があります。番号は旅行の順路ではなく、渡航・現地移動を勧めるものでもありません。
 
-![主な拠点の位置関係](/assets/images/living/iran-culture-guide-route-overview.svg "主要観光地の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
+![イランの都市と遺跡の位置関係](/assets/images/living/iran-culture-guide-route-overview.svg "都市・文化遺産の位置関係（概略図）。地図データ：Natural Earth。制作：J-Connect編集部。")
+
+地図の番号を選ぶと、本文の関連する文化・歴史の解説へ移動できます。訪問順や渡航の提案ではありません。
+
+- [① イスファハン](#イスファハン-広場と青い装飾がつくる都市)
+- [② ヤズド](#ヤズド-風と水を利用する乾燥地の建築)
+- [③ ペルセポリス](#ペルセポリス-古代帝国の規模を読む)
+- [④ シーラーズ](#ドイツとの文化的な接点-ゲーテとハーフェズ)
 
 ## 最初に｜文化を知ることと、今旅行することを分ける
 
@@ -99,12 +108,12 @@ official_sources:
 
 ## 写真と地図でたどる鑑賞コース
 
-| 読む順番 | 主題 | 写真で注目するところ |
+| 読む順番 | 主題 | 写っているものと、資料で確かめること |
 | --- | --- | --- |
-| 1 | 古代ペルシア | ペルセポリスの石造建築と浮彫 |
-| 2 | 近世の都市 | イスファハンの広場・モスク・交易の関係 |
-| 3 | 乾燥地の生活 | ヤズドの土壁、中庭、風と水の仕組み |
-| 4 | 現在へ続く文化 | パン、工芸、詩、日常の営み |
+| 1 | 古代ペルシア | 二つの頭をもつ石彫を探し、石柱や階段の写真と見比べる。UNESCOの記録では、宮殿群は自然の地形と人工の造成を組み合わせた基壇の上にある。 |
+| 2 | 近世の都市 | 広場の縁を目でたどり、同じ形のアーチが続く部分と大きな入口を見分ける。UNESCOの記録を開き、広場に面するモスク、宮殿、バザールへの入口を探す。 |
+| 3 | 乾燥地の生活 | 土壁の路地の写真では、影が落ちる側と空の細さを見る。カナートの水路は地上の写真だけでは追えないため、UNESCOの記録で地下から水を運ぶ仕組みを確かめる。 |
+| 4 | 現在へ続く文化 | 菓子の写真は店頭の一例として見る。薄焼きパンを作り分け合う行為については、UNESCOの共同登録資料で、食卓や行事での役割を読む。 |
 
 これは現地旅行の日程ではなく、特集を読むための順番です。
 
@@ -138,6 +147,8 @@ official_sources:
 
 2026年12月2日確認。文化財の現在の現地状況・公開状況は未確認。
 
+日本外務省の全土レベル4は2026年12月24日に再確認しました。
+
 - [日本外務省（全土レベル4）](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_046.html)
 - [ドイツ外務省](https://www.auswaertiges-amt.de/de/reiseundsicherheit/iransicherheit-202396)
 - [UNESCO（ペルセポリス）](https://whc.unesco.org/en/list/114/)
@@ -145,6 +156,7 @@ official_sources:
 - [UNESCO（ヤズド）](https://whc.unesco.org/en/list/1544/)
 - [UNESCO（薄焼きパン文化）](https://ich.unesco.org/en/RL/flatbread-making-and-sharing-culture-lavash-katyrma-jupka-yufka-01181)
 - [ワイマール古典財団](https://100schaetze.klassik-stiftung.de/objekt/object-id/0024/)
+- [Encyclopaedia Iranica：ハーフェズの墓](https://www.iranicaonline.org/articles/hafez-xiii/)
 
 ## まとめ
 

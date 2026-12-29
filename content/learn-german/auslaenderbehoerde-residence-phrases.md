@@ -9,7 +9,7 @@ tags: ["外国人局", "滞在許可", "Fiktionsbescheinigung", "eAT", "A2", "B1
 status: "published"
 published: true
 published_at: "2026-08-01"
-updated_at: "2026-12-02"
+updated_at: "2026-12-29"
 last_verified: "2026-08-01"
 canonical_url: "/germany/ja/learn-german/auslaenderbehoerde-residence-phrases/"
 image_alt: "外国人局の窓口でパスポートと滞在許可申請書を確認しながら話す様子"
@@ -18,6 +18,8 @@ official_sources:
     url: "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/eAufenthaltstitel/eaufenthaltstitel-node.html"
   - title: "連邦法務省：滞在法第81条"
     url: "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+  - title: "ベルリン州公式：Fiktionsbescheinigungの種類と再入国"
+    url: "https://service.berlin.de/dienstleistung/326233/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
@@ -150,6 +152,8 @@ Aktenzeichenがない場合は、`Ich habe noch kein Aktenzeichen erhalten.`（�
 | 有効期限 | Bis wann ist die Bescheinigung gültig? | この証明はいつまで有効ですか。 |
 | 延長 | Was soll ich tun, wenn bis dahin noch keine Entscheidung vorliegt? | その時点でも決定がない場合、何をすべきですか。 |
 
+証明書の条文を尋ねるときは、「Gilt die Fiktionsbescheinigung nach § 81 Absatz 3 oder Absatz 4 des Aufenthaltsgesetzes?（この証明書は滞在法第81条第3項・第4項のどちらに基づきますか）」と聞くと具体的です。第3項の適法滞在の扱いと、第4項の従前の滞在許可を継続する扱いは異なります。就労についても第5a項のように別の条件があり、証明書の名称だけでは判断できません。担当窓口に条文、就労条件、再入国の可否を書面で確認します。
+
 国外旅行については、必ず別に確認します。
 
 > Darf ich mit dieser Fiktionsbescheinigung aus Deutschland ausreisen und wieder einreisen?
@@ -217,6 +221,8 @@ Aktenzeichenがない場合は、`Ich habe noch kein Aktenzeichen erhalten.`（�
 | Bitte sehen Sie von weiteren Nachfragen ab. | 追加の照会は控えてください。 | 緊急期限がある場合のみ根拠を添えて連絡 |
 | Dafür benötigen Sie einen Termin. | それには予約が必要です。 | 予約方法と持ち物を確認 |
 | Das kann ich nicht verbindlich bestätigen. | 確定的には確認できません。 | 誰が書面回答できるか尋ねる |
+
+書面で「§ 81」とだけ案内されたら、[滞在法第81条の原文](https://www.gesetze-im-internet.de/aufenthg_2004/__81.html)で括弧付きの番号を探し、「Welchen Absatz meinen Sie genau?（具体的には第何項ですか）」と聞き返す練習をしましょう。
 
 ## 関連記事
 

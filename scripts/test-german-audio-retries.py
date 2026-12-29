@@ -26,6 +26,15 @@ class AudioRetries(unittest.TestCase):
                 sleep.assert_called_once_with(15)
         self.assertEqual(calls, [["one", "two"], ["two"]])
 
+    def test_device_speech_is_excluded_from_the_remote_recording_inventory(self):
+        parser = audio.ArticlePhrases()
+        parser.feed(
+            '<p data-learn-de data-learn-device-speech '
+            'data-learn-spoken="von 10 Uhr bis 14 Uhr">Zeitangabe</p>'
+            '<p data-learn-de>Guten Morgen.</p>'
+        )
+        self.assertEqual(parser.phrases, [("standard", "Guten Morgen.")])
+
     def test_monthly_limit_is_final(self):
         with patch.object(audio, "generate_batch", side_effect=audio.MonthlyLimitReached()) as generate:
             with self.assertRaises(audio.MonthlyLimitReached):

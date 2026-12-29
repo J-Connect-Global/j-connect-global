@@ -1,5 +1,5 @@
-// Only reviewed, currently published detail routes may be selected for an
-// English edition. A new or unreviewed post retains its existing public URL.
+// Published public records use their original text in either edition.
+// A changed record falls back to the current source lookup.
 (function () {
   const metadata = document.getElementById('community-edition-links');
   const edition = metadata ? JSON.parse(metadata.textContent) : null;
@@ -33,14 +33,12 @@
 
   function displayPostField(post, field, fallback) {
     const raw = post[field] === '' || post[field] == null ? fallback ?? '' : post[field];
-    const id = String(post.post_id || post.id || post._id || '');
-    const pair = edition?.reviewed?.[id]?.[field];
-    return pair && pair.source === raw ? pair.english : raw;
+    return raw;
   }
 
   function listingPostUrl(post) {
     const id = String(post.post_id || post.id || post._id || '');
-    const pair = edition?.reviewed?.[id];
+    const pair = edition?.originals?.[id];
     if (pair && pair.title?.source === post.title && pair.body?.source === post.body
         && Object.entries(pair.snapshot || {}).every(([field, source]) => String(post[field] ?? '') === source)) return publicPostUrl(id);
     return (edition?.lookup || jaLookup) + '?id=' + encodeURIComponent(id);

@@ -30,6 +30,12 @@ const publicDetailCss = read('assets/css/public-detail-pages.css');
 expect(!listing.includes('投稿内容は送信前に確認してください。'), 'Community hero still contains the removed pre-submit text.');
 expect(!listing.includes('問題のある投稿を通報する'), 'Community hero still contains the generic report link.');
 expect(!listing.includes('copyShareUrl'), 'Community modal still contains copyShareUrl.');
+for (const locale of ['ja', 'en']) {
+  const page = read(`germany/${locale}/community/index.html`);
+  const modal = page.slice(page.indexOf('function openDetail(post)'), page.indexOf('function closeDetail('));
+  expect(modal.includes('const galleryHtml = hasImages ? `') && modal.includes('const mainImage = images[0];') && modal.includes('class="detail-layout${hasImages ? "" : " no-image"}"') && !modal.includes('getCommunityThumbnail(post)'), `Community ${locale} modal must omit the gallery and use a single column without actual photos.`);
+}
+expect(css.includes('#detailModal .detail-layout.no-image{max-width:none}') && css.includes('#detailModal .detail-content .cm-thread > h2'), 'Community modal is missing text-first layout or compact reply heading.');
 expect(!detail.includes('copyDetailUrl'), 'Standalone detail still contains copyDetailUrl.');
 expect(!detail.includes('URLをコピー'), 'Standalone detail still contains a URL-copy action.');
 expect(!detail.includes('安心の目安'), 'Standalone detail renderer still contains the safety section.');

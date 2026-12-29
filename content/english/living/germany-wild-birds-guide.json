@@ -96,7 +96,7 @@
   "アオサギ": "Grey heron",
   "灰色の大きな体、長い脚とくちばしを持ち、水辺でほとんど動かず魚を待ちます。飛ぶときは首を縮めるため、首を伸ばして飛ぶコウノトリ類と見分けられます。大都市の小さな池にも現れ、都市の水辺が魚や両生類を支えていることを教えてくれます。": "The large grey heron waits almost motionless for fish on long legs, its pointed bill held ready. In flight it draws its neck back, unlike a stork. Even a small city pond may support the fish and amphibians that attract one.",
   "水辺に立つ長い首のアオサギ": "A long-necked grey heron standing at the water’s edge",
-  "水辺で静かに立っているアオサギ（2022年撮影）": "A grey heron standing quietly at the water’s edge (photographed in 2022)",
+  "水辺に立つアオサギ（2022年撮影）": "A grey heron standing quietly at the water’s edge (photographed in 2022)",
   "カワセミ": "Common kingfisher",
   "青く光る背と橙色の腹を持つ、小さな水辺の鳥です。必ず見られるわけではありませんが、水のきれいな支流、池、運河で、低い枝から水面へ飛び込む姿を探せます。一直線に速く飛ぶ青い光のように見えることもあります。": "A small bird with a blue-tinged back and an orange belly. It is not always visible, but can be spotted in clean streams, ponds, and canals, diving from low branches into the water. It may appear to fly straight and swiftly, like a flash of blue light.",
   "水辺では、泳ぎ方、潜る時間、岸に立つ姿を見比べると識別しやすくなります。次のカードでは、ライン川や都市の池で出会いやすい代表種を並べます。": "By comparing their swimming style, diving duration, and posture on the shore, identification becomes easier. The following cards list representative species commonly seen along the Rhine River and urban ponds.",
@@ -150,7 +150,7 @@
   "NRWの湖畔で自然を観察する人々": "People observing nature at lakes in the NRW region",
   "AI生成の編集イメージ。実在の公園、観察者、鳥ではありません。": "AI-generated editorial illustration. Not a real park, observer, or bird.",
   "ナイルガンの親鳥の下に集まるひな": "Egyptian goose goslings sheltering under a parent",
-  "ひなが親鳥の体の下に集まる様子（2022年撮影）": "Goslings sheltering beneath a parent (photographed in 2022)",
+  "親鳥の下に集まるひな（2022年撮影）": "Goslings sheltering beneath a parent (photographed in 2022)",
   "独特の目の周りの模様を持つナイルガンのつがい": "A pair of Egyptian geese with distinctive dark eye patches",
   "独特の目の周りの模様を持つナイルガンのつがい（2022年撮影）": "A pair of Egyptian geese with distinctive dark eye patches (photographed in 2022)",
   "黒い首と白い頬のカナダガンとひな": "A Canada goose with a black neck and white cheek patch, accompanied by goslings",
@@ -169,5 +169,9 @@
   "関連記事": "Related articles",
   "ノルトライン＝ヴェストファーレン州の自然5選｜公園・湖・森・岩場": "Five places to explore nature in North Rhine-Westphalia: parks, lakes, forests and rock formations",
   "ライン川の休日｜ケルンからバハラッハまで川辺の文化をたどる": "Along the Rhine: riverside culture from Cologne to Bacharach",
-  "子連れケルン｜ライン公園と屋内施設で街を楽しむ": "Cologne with children: the Rheinpark, zoo and city museum"
+  "子連れケルン｜ライン公園と屋内施設で街を楽しむ": "Cologne with children: the Rheinpark, zoo and city museum",
+  "同じ道で季節を比べる森歩き": "A woodland walk through the seasons",
+  "葉が落ちた後、前は見えなかった枝のどこに鳥が止まるか、同じ場所から見上げてみましょう。": "Stand in the same spot after the leaves fall. Which newly visible branches do the birds use as perches?",
+  "冬の野鳥調査の数え方": "How the winter bird count works",
+  "同じ鳥が餌場に戻ってきたときに迷ったら、調査の数え方を確認してから記録しましょう。": "If the same bird keeps returning to a feeder, check how the survey counts repeat visits before recording a total."
 }

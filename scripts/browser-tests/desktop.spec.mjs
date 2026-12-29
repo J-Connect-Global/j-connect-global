@@ -125,32 +125,32 @@ test("Article TOC uses observer state and tables expose scroll instructions", as
 test("Learn German phrases use readable type and unclipped compact controls", async ({ page }) => {
   await openRoute(page, "/germany/ja/learn-german/");
 
-  const phraseFilterColumns = await page.locator("#learnFilterPanel .learn-filter-options").first().evaluate((element) => (
-    getComputedStyle(element).gridTemplateColumns.split(" ").filter(Boolean).length
-  ));
-  expect(phraseFilterColumns).toBe(2);
+  const toolbar = page.locator('[data-phrase-search]');
+  await expect(toolbar.locator('select')).toHaveCount(1);
+  await expect(toolbar.locator('#phrasePeriodFilter')).toBeVisible();
+  await expect(page.locator('[data-phrase-options]')).not.toHaveAttribute('open', '');
+  await expect(toolbar.locator('[data-view-mode="list"]')).toHaveAttribute('aria-pressed', 'true');
+  const firstCard = page.locator('#learningArticleGrid [data-learn-article-card]:visible').first();
+  await expect(firstCard.locator('.life-card-copy h3')).toBeVisible();
+  expect(await firstCard.evaluate(card => {
+    const title = card.querySelector('h3').getBoundingClientRect();
+    const photo = card.querySelector('.life-media').getBoundingClientRect();
+    return photo.right <= title.left;
+  })).toBe(true);
 
-  const firstTwoFilters = page.locator("#learnFilterPanel .learn-filter-option").first().locator("xpath=..//button[position() <= 2]");
-  const filterBoxes = await firstTwoFilters.evaluateAll((elements) => elements.map((element) => element.getBoundingClientRect().toJSON()));
-  expect(filterBoxes).toHaveLength(2);
-  expect(Math.abs(filterBoxes[0].top - filterBoxes[1].top)).toBeLessThanOrEqual(1);
-  expect(filterBoxes[1].left).toBeGreaterThan(filterBoxes[0].left);
-
-  const phraseListViewButton = page.locator('[data-view-target="learningArticleGrid"] [data-view-mode="list"]');
-  await phraseListViewButton.scrollIntoViewIfNeeded();
-  await phraseListViewButton.click();
-  await expect(phraseListViewButton).toHaveAttribute("aria-pressed", "true");
-  await expect(page.locator("#learningArticleGrid")).toHaveClass(/is-list-view/);
-  const metaMetrics = await page.locator("#learningArticleGrid .jc-card-meta").evaluateAll((elements) => elements.slice(0, 5).map((element) => ({
-    clientHeight: element.clientHeight,
-    scrollHeight: element.scrollHeight,
-    overflow: getComputedStyle(element).overflow
-  })));
-  expect(metaMetrics.length).toBeGreaterThan(0);
-  for (const metrics of metaMetrics) {
-    expect(metrics.overflow).toBe("visible");
-    expect(metrics.scrollHeight).toBeLessThanOrEqual(metrics.clientHeight + 1);
-  }
+  const articles = page.locator('#learningArticleGrid [data-learn-article-card]');
+  const total = await articles.count();
+  const firstDate = await firstCard.locator('time').getAttribute('datetime');
+  await page.clock.setFixedTime(new Date(firstDate + 'T12:00:00Z'));
+  await toolbar.locator('#phrasePeriodFilter').selectOption('7');
+  const recent = await page.locator('#learningArticleGrid [data-learn-article-card]:visible').count();
+  expect(recent).toBeGreaterThan(0);
+  expect(recent).toBeLessThan(total);
+  await expect(page.locator('#articleFilterStatus')).toHaveText(`${total}件中${recent}件を表示しています`);
+  await toolbar.locator('[data-view-mode="compact"]').click();
+  await expect(firstCard.locator('time')).toBeVisible();
+  await expect(firstCard.locator('.life-list-category')).toBeVisible();
+  await expect(firstCard.locator('.life-media')).toBeHidden();
 
   await openRoute(page, "/germany/ja/learn-german/pharmacy-prescription-phrases/");
   const typeMetrics = await page.locator(".article-body code").first().evaluate((element) => {
@@ -186,6 +186,46 @@ test("home renders no more than four active Jobs and can activate dark mode", as
   await assertWcagTextContrast(page, "#living .home-primary", "dark-mode primary action");
   await assertSharedLayout(page);
   await assertRouteReady(page);
+});
+
+test("home aligns community and job lists side by side and stacks them on mobile", async ({ page }) => {
+  await stubDriveImages(page);
+  for (const language of ["ja", "en"]) {
+    await openDataRoute(page, `/germany/${language}/`, [
+      "/assets/data/community/posts.json",
+      "/assets/data/jobs/jobs.json"
+    ]);
+    for (const width of [1440, 768, 701]) {
+      await page.setViewportSize({ width, height: 900 });
+      const { communityFirst, communityLast, jobsFirst, jobsLast, note } = await page.locator(".home-services").evaluate((services) => {
+        const bounds = (selector) => services.querySelector(selector).getBoundingClientRect().toJSON();
+        return {
+          communityFirst: bounds("#homeCommunityCards > a:first-of-type"),
+          communityLast: bounds("#homeCommunityCards > a:last-of-type"),
+          jobsFirst: bounds("#homeJobsCards > a:first-of-type"),
+          jobsLast: bounds("#homeJobsCards > a:last-of-type"),
+          note: bounds("#jobs .home-trust"),
+        };
+      });
+      expect(communityFirst.right).toBeLessThan(jobsFirst.left);
+      expect(Math.abs(communityFirst.top - jobsFirst.top)).toBeLessThan(1);
+      expect(Math.abs(communityLast.bottom - jobsLast.bottom)).toBeLessThan(1);
+      expect(note.top).toBeGreaterThan(jobsLast.bottom);
+    }
+
+    await page.setViewportSize({ width: 390, height: 900 });
+    const community = page.locator("#homeCommunityMini");
+    const jobs = page.locator("#homeJobsMini");
+    await expect(community).toBeVisible();
+    await expect(jobs).toBeVisible();
+    await expect(page.locator("#homeCommunityCards")).toBeHidden();
+    await expect(page.locator("#homeJobsCards")).toBeHidden();
+    const communityList = await community.boundingBox();
+    const jobsList = await jobs.boundingBox();
+    expect(jobsList.y).toBeGreaterThan(communityList.y + communityList.height);
+    expect(jobsList.x).toBe(communityList.x);
+    await assertNoHorizontalOverflow(page);
+  }
 });
 
 test("crawler-first snapshots remain readable and canonical without JavaScript", async ({ browser }, testInfo) => {
@@ -388,7 +428,7 @@ test("Home keeps contrast, intrinsic images, and the footer readable in both the
   ]);
 
   const ribbon = page.locator(".header-navigation .header-nav");
-  await expect(ribbon.locator("a")).toHaveCount(7);
+  await expect(ribbon.locator("a")).toHaveCount(6);
   await expect(ribbon.locator('a[aria-current="page"]')).toHaveAccessibleName("ホーム");
   await expect(page.locator(".home-crumb, .header-quick-nav")).toHaveCount(0);
   await expect(page.locator(".home-brand-film")).toHaveAttribute("href", "/germany/ja/about/#brand-film");
@@ -405,7 +445,7 @@ test("Home keeps contrast, intrinsic images, and the footer readable in both the
   await expect(page.locator('#jobs .home-service-links a[href="/germany/ja/jobs/"]')).toHaveAccessibleName(/求人を探す/);
 
   const contrastTargets = [
-    [".home-intro p", "intro text"],
+    [".home-brand-film small", "brand film duration"],
     [".home-card-copy small", "content card metadata"],
     [".home-news-item time", "news date"],
     ["#living .home-primary", "living article action"],
@@ -435,7 +475,52 @@ test("Home keeps contrast, intrinsic images, and the footer readable in both the
   await assertRouteReady(page);
 });
 
-test("Community renders active fixtures and links to the generated detail page", async ({ page }) => {
+test("Community detail modal uses a text-first layout without photos", async ({ page }) => {
+  await page.route("https://drive.google.com/**", (route) => route.fulfill({
+    body: '<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"><rect width="2" height="2" fill="#829ab1"/></svg>',
+    contentType: "image/svg+xml",
+    status: 200
+  }));
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openDataRoute(page, "/germany/ja/community/", "/assets/data/community/posts.json");
+  expect(fixturePhotoCommunityPost).toBeTruthy();
+  expect(fixtureNoImageCommunityPost).toBeTruthy();
+  const noImageId = String(fixtureNoImageCommunityPost.post_id || fixtureNoImageCommunityPost.id);
+  const photoId = String(fixturePhotoCommunityPost.post_id || fixturePhotoCommunityPost.id);
+  const modal = page.locator("#detailModal");
+  const openPost = async (id) => {
+    await page.evaluate((postId) => { location.hash = "#post-" + encodeURIComponent(postId); }, id);
+    await expect(modal).toBeVisible();
+  };
+  await openPost(noImageId);
+  await expect(modal.locator(".detail-layout")).toHaveClass(/no-image/);
+  await expect(modal.locator(".detail-gallery")).toHaveCount(0);
+  await expect(modal.locator(".detail-content")).toBeVisible();
+  await expect(modal.locator(".detail-layout")).toHaveCSS("display", "block");
+  const desktopWidths = await modal.locator(".detail-layout").evaluate((layout) => ({
+    layout: layout.clientWidth,
+    content: layout.querySelector(".detail-content").getBoundingClientRect().width
+  }));
+  expect(desktopWidths.content).toBeGreaterThanOrEqual(desktopWidths.layout - 2);
+  await expect(modal.locator("[data-cm-dynamic]")).toBeAttached();
+  await page.keyboard.press("Escape");
+  await expect(modal).toBeHidden();
+  await openPost(photoId);
+  await expect(modal.locator(".detail-gallery")).toBeVisible();
+  await expect(modal.locator(".detail-main-image img")).toBeVisible();
+  await expect(modal.locator(".detail-layout")).not.toHaveClass(/no-image/);
+  await page.keyboard.press("Escape");
+  await expect(modal).toBeHidden();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await openPost(noImageId);
+  await expect(modal.locator(".detail-gallery")).toHaveCount(0);
+  await expect(modal.locator(".modal-close")).toBeVisible();
+  expect(await modal.locator(".modal-card").evaluate((card) => card.scrollWidth <= card.clientWidth + 2)).toBe(true);
+  await page.keyboard.press("Escape");
+  await expect(modal).toBeHidden();
+});
+
+test("Community cards open a preview and the details link opens the generated page", async ({ page }) => {
   await page.route("https://drive.google.com/**", (route) => route.fulfill({
     body: '<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"><rect width="2" height="2" fill="#829ab1"/></svg>',
     contentType: "image/svg+xml",
@@ -464,10 +549,19 @@ test("Community renders active fixtures and links to the generated detail page",
   await expect(opener).toHaveAttribute("href", new RegExp(`${fixturePhotoCommunityPost.detail_url.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`));
   await opener.focus();
   await expect(opener).toBeFocused();
-  await Promise.all([
-    page.waitForURL(new RegExp(`${fixturePhotoCommunityPost.detail_url.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`)),
-    page.keyboard.press("Enter")
-  ]);
+  await page.keyboard.press("Enter");
+  const modal = page.locator("#detailModal");
+  await expect(modal).toBeVisible();
+  await expect(modal.locator("#detailTitle")).toHaveText(fixturePhotoCommunityPost.title);
+  await expect(page).toHaveURL(/\/community\/#post-/);
+  await page.keyboard.press("Escape");
+  await expect(modal).toBeHidden();
+  await expect(opener).toBeFocused();
+  await expect(page).toHaveURL(/\/community\/$/);
+  const detailLink = photoCard.locator(".detail-open-link");
+  await expect(detailLink).toHaveAttribute("target", "_blank");
+  const detailHref = await detailLink.getAttribute("href");
+  await page.goto(detailHref);
   await expect(page.locator(".public-detail-page h1")).toHaveText(fixturePhotoCommunityPost.title);
   await expect(page.locator(".public-detail-gallery img").first()).toHaveAttribute("src", photoSrc);
   await expect(page.getByRole("button", {name:"非公開で連絡する", exact:true})).toHaveCount(0);
@@ -524,6 +618,51 @@ test("home Jobs fallback actions keep their intrinsic flex layout in light and d
   await activateDarkMode(page);
   await expect(actions).toBeVisible();
   await assertRouteReady(page);
+});
+
+test("Community posts awaiting a static page keep the full flyer and readable text", async ({ page }) => {
+  const post = {
+    id: "post_flyer", post_id: "post_flyer", status: "active", category1: "イベント", category2: "その他",
+    city: "München", price: "無料", published_at: "2026-12-20T08:00:00Z",
+    title: "【海外の大学生・大学院生向け】オンライン就職説明会と個別相談のお知らせ",
+    body: "イベントの詳細です。\n\nhttps://example.com/" + "a".repeat(180),
+    image_urls: ["/assets/images/flyer-test.svg"]
+  };
+  await page.route("**/assets/images/flyer-test.svg", route => route.fulfill({
+    contentType: "image/svg+xml",
+    body: '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1000"><rect width="600" height="1000" fill="#dbeafe"/><rect y="960" width="600" height="40" fill="#07315f"/></svg>'
+  }));
+  await page.route("**/assets/data/community/posts.json*", route => route.fulfill({
+    json: { ...communityFixture, count: 1, items: [post] }
+  }));
+  await openRoute(page, "/germany/ja/community/post/?id=post_flyer");
+  const detail = page.locator("#detailMode");
+  await expect(detail.locator("h1")).toHaveText(post.title);
+  await expect(detail.locator(".detail-body")).toHaveText(post.body);
+  await expect(detail).not.toContainText("元カテゴリ");
+  await expect(detail.locator("[data-share-trigger]")).toHaveCount(1);
+  const photo = detail.locator("[data-lightbox-open]");
+  await expect(photo.locator("img")).toHaveCSS("object-fit", "contain");
+  await expect(detail.locator("[data-cm-form]")).toBeVisible();
+  for (const width of [1280, 768, 390, 320]) {
+    await page.setViewportSize({ width, height: 844 });
+    await assertNoHorizontalOverflow(page);
+    const heading = await detail.locator("h1").boundingBox();
+    const image = await photo.boundingBox();
+    expect(heading.y + heading.height).toBeLessThan(image.y);
+    expect(image.height).toBeLessThan(width <= 760 ? 340 : 560);
+  }
+  await photo.click();
+  const dialog = detail.locator("dialog");
+  await expect(dialog).toBeVisible();
+  await expect(dialog.locator("[data-lightbox-next]")).toBeHidden();
+  await page.keyboard.press("Escape");
+  await expect(photo).toBeFocused();
+  post.image_urls = [];
+  await page.reload();
+  await expect(detail.locator("h1")).toHaveText(post.title);
+  await expect(detail.locator(".public-detail-gallery")).toHaveCount(0);
+  await assertNoHorizontalOverflow(page);
 });
 
 test("legacy Community detail safely redirects and the no-ID route remains the post form", async ({ page }) => {
@@ -671,29 +810,35 @@ test("generated Job detail stays readable and private in dark mode", async ({ pa
   await assertRouteReady(page);
 });
 
-test("article hero frames preserve the desktop crop and article alignment", async ({ page }) => {
-  for (const route of [
-    "/germany/ja/living/hamburg-weekend-trip/",
-    "/germany/ja/events/natsu-hikari-japan-festival-cologne/",
-    "/germany/ja/learn-german/hospital-phrases/"
+test("article hero frames preserve category-specific ratios and article alignment on desktop", async ({ page }) => {
+  for (const [route, ratio] of [
+    ["/germany/ja/living/hamburg-weekend-trip/", 3 / 2],
+    ["/germany/ja/events/natsu-hikari-japan-festival-cologne/", 3 / 2],
+    ["/germany/ja/learn-german/hospital-phrases/", 16 / 9]
   ]) {
     await openRoute(page, route);
-    await assertArticleHeroFrame(page, { minRatio: 1.95, maxRatio: 2.05 });
+    await assertArticleHeroFrame(page, { minRatio: ratio - 0.04, maxRatio: ratio + 0.04 });
     await assertRouteReady(page);
   }
 });
 
 test("articles expose public dates without internal review metadata", async ({ page }) => {
   await openRoute(page, "/germany/ja/living/hamburg-weekend-trip/");
-  const freshness = page.locator(".article-freshness");
-  await expect(freshness).toBeVisible();
-  await expect(freshness.locator('time.article-date--published[datetime="2026-06-29"]')).toHaveText("公開: 2026-06-29");
-  await expect(freshness.locator('time.article-date--updated[datetime="2026-08-31"]')).toHaveText("最終更新: 2026-08-31");
-  await expect(freshness.locator("time")).toHaveCount(2);
+  const edition = page.locator(".article-header--standard .article-edition");
+  await expect(edition).toBeVisible();
+  await expect(edition).toHaveText("最終更新 2026-12");
+  await expect(edition.locator('time')).toHaveCount(1);
+  await expect(edition.locator('time')).toHaveAttribute('datetime', '2026-12-24');
+  await expect(page.locator('.article-freshness')).toHaveCount(0);
+  await expect(page.locator('meta[property="article:published_time"]')).toHaveAttribute('content', '2026-06-29');
+  await expect(page.locator('meta[property="article:modified_time"]')).toHaveAttribute('content', '2026-12-24');
+  const schemas = await page.locator('script[type="application/ld+json"]').allTextContents();
+  expect(schemas.join('')).toMatch(/"datePublished"\s*:\s*"2026-06-29"/);
+  expect(schemas.join('')).toMatch(/"dateModified"\s*:\s*"2026-12-24"/);
   await expect(page.locator("body")).not.toContainText("最終確認");
   await expect(page.locator("body")).not.toContainText("次回確認");
   await activateDarkMode(page);
-  await assertWcagTextContrast(page, ".article-freshness", "article freshness in dark mode");
+  await assertWcagTextContrast(page, ".article-header--standard .article-edition", "article edition in dark mode");
   await assertRouteReady(page);
 });
 
@@ -1250,3 +1395,140 @@ test('German conversation automatically follows the current spoken turn without 
   await expect(follow).toHaveAttribute('aria-pressed', 'false');
   await dialogue.getByRole('button', { name: '読み上げを停止' }).first().click();
 });
+
+test('ordinary guides hide page-wide German speed controls in both languages', async ({ page }) => {
+  for (const locale of ['ja', 'en']) {
+    await openRoute(page, `/germany/${locale}/living/rent-apartment-germany/`);
+    const article = page.locator('.article-body');
+    await expect(article.locator('[data-learn-de]')).toHaveCount(5);
+    await expect(article.locator('[data-learn-dialogue]')).toHaveCount(0);
+    // Wait for the learning script to mount before asserting absence.
+    await expect(article.locator('.learn-inline-actions button').first()).toBeVisible();
+    await expect(article.locator('.learn-playback-settings')).toHaveCount(0);
+    await expect(article.locator('.learn-playback-speed')).toHaveCount(0);
+    await expect(article.getByRole('button', { name: locale === 'ja' ? 'ドイツ語をコピー' : "Copy German text", exact: true }).first()).toBeVisible();
+    await expect(article.getByRole('button', { name: locale === 'ja' ? 'ドイツ語を聞く' : "Listen in German", exact: true }).first()).toBeVisible();
+  }
+});
+
+test('illustrated guide keeps TOC outside the body on desktop and tablet in both languages', async ({ page }) => {
+  for (const locale of ['ja', 'en']) {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await openRoute(page, `/germany/${locale}/living/germany-bread-guide/`);
+    const main = page.locator('.illustrated-guide');
+    const body = main.locator('.article-body');
+    const desktopToc = main.locator('.article-sidebar .article-sidebar-toc');
+    const mobileToc = main.locator('.article-mobile-toc');
+    await expect(main.locator('.reader-contents')).toHaveCount(0);
+    await expect(desktopToc.locator('.reader-toc-chapters > li > a')).toHaveCount(8);
+    await expect(mobileToc.locator('a')).toHaveCount(8);
+    await expect(desktopToc).toBeVisible();
+    await expect(mobileToc).toBeHidden();
+    const [bodyRect, tocRect] = await Promise.all([body.boundingBox(), desktopToc.boundingBox()]);
+    expect(tocRect.x).toBeGreaterThan(bodyRect.x + bodyRect.width - 1);
+    const heading = await body.locator('h2').first().boundingBox();
+    const figure = await body.locator('.article-inline-figure').first().boundingBox();
+    expect(figure.y - (heading.y + heading.height)).toBeLessThan(80);
+    await assertNoHorizontalOverflow(page);
+    await page.setViewportSize({ width: 900, height: 900 });
+    await expect(desktopToc).toBeHidden();
+    await expect(mobileToc).toBeVisible();
+    await expect(mobileToc).not.toHaveAttribute('open', '');
+    await mobileToc.locator('summary').click();
+    await expect(mobileToc.locator('a').first()).toBeVisible();
+    await expect(mobileToc.locator('a').last()).toBeVisible();
+    await expect(main.locator('.reader-related')).toBeHidden();
+    await expect(main.locator('.reader-related-footer')).toBeVisible();
+    await assertNoHorizontalOverflow(page);
+  }
+});
+
+test('language article opening stays compact in both editions on desktop', async ({ page }) => {
+  for (const locale of ['ja', 'en']) {
+    await openRoute(page, `/germany/${locale}/learn-german/christmas-market-phrases/`);
+    const opening = page.locator('.article-opening-context');
+    const summary = opening.locator('.article-summary');
+    await expect(summary).toBeVisible();
+    await expect(summary).toHaveCSS('max-width', 'none');
+    await expect(page.locator('.article-ai-notice, .article-freshness')).toHaveCount(0);
+    await expect(page.locator('.article-header--standard .article-ai-link')).toBeVisible();
+    const [openingBox, summaryBox] = await Promise.all([opening.boundingBox(), summary.boundingBox()]);
+    expect(Math.abs(openingBox.width - summaryBox.width)).toBeLessThan(2);
+    await expect(page.locator('[data-learn-tools="start"]')).toBeVisible();
+    await assertNoHorizontalOverflow(page);
+  }
+  await openRoute(page, '/germany/ja/living/rent-apartment-germany/');
+  await expect(page.locator('.article-ai-notice, .article-freshness')).toHaveCount(0);
+  await expect(page.locator('.article-header--standard .article-ai-link')).toBeVisible();
+  for (const locale of ['ja', 'en']) {
+    await openRoute(page, `/germany/${locale}/events/news/afd-first-state-premier-saxony-anhalt-2026/`);
+    const article = page.locator('.article-content-shell');
+    await expect(article.locator('.article-opening-context, .article-summary, .article-ai-notice, .article-freshness')).toHaveCount(0);
+    const firstParagraph = article.locator('.article-body > p').first();
+    await expect(firstParagraph).toBeVisible();
+    const lead = (await firstParagraph.innerText()).trim();
+    expect(lead.length).toBeGreaterThan(50);
+    await expect(article.getByText(lead, { exact: true })).toHaveCount(1);
+    await expect(article.locator('.article-header--standard .article-ai-link')).toBeVisible();
+    await expect(article.locator('.article-hero-media figcaption')).toBeVisible();
+    await expect(page.locator('.official-source-section')).toBeVisible();
+    await assertNoHorizontalOverflow(page);
+  }
+});
+
+test('featured home cards keep their photo credit below the image', async ({ page }) => {
+  for (const locale of ['ja', 'en']) {
+    await openRoute(page, `/germany/${locale}/`);
+    const section = page.locator('.home-featured');
+    await section.scrollIntoViewIfNeeded();
+    const cards = section.locator('.home-card');
+    await expect(cards).toHaveCount(3);
+    const images = section.locator('.home-card-media img');
+    await expect(images).toHaveCount(3);
+    await expect.poll(() => images.evaluateAll(nodes => nodes.every(img => img.complete && img.naturalWidth > 0))).toBe(true);
+    const credit = section.locator('.home-photo-credit');
+    const trigger = credit.locator('summary');
+    await expect(trigger).toBeVisible();
+    expect(await trigger.evaluate(node => parseFloat(getComputedStyle(node).fontSize))).toBeGreaterThan(0);
+    await expect(credit).toHaveCSS('position', 'static');
+    const imageBox = await images.last().boundingBox();
+    const triggerBox = await trigger.boundingBox();
+    expect(triggerBox.y).toBeGreaterThanOrEqual(imageBox.y + imageBox.height);
+    const bounds = await cards.evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect().bottom));
+    expect(Math.max(...bounds) - Math.min(...bounds)).toBeLessThan(2);
+    await trigger.click();
+    await expect(credit.locator('a').first()).toBeVisible();
+    const expandedBox = await credit.locator('.article-photo-credit').boundingBox();
+    expect(expandedBox.y).toBeGreaterThanOrEqual(imageBox.y + imageBox.height);
+    await trigger.click();
+    await expect(credit.locator('a').first()).toBeHidden();
+    await assertNoHorizontalOverflow(page);
+  }
+});
+
+for (const language of ["ja", "en"]) {
+  test("Community keeps keyboard focus when live cards replace the snapshot after Escape (" + language + ")", async ({page}) => {
+    await stubDriveImages(page);
+    let release;
+    const pending = new Promise(resolve => { release = resolve; });
+    await page.route(url => url.hostname === "script.google.com" && url.searchParams.get("action") === "getPosts", async route => {
+      await pending;
+      await route.fulfill({ json: { ok: true, items: communityFixture.items }, headers: { "Access-Control-Allow-Origin": "*" } });
+    });
+    try {
+      await openDataRoute(page, "/germany/" + language + "/community/", "/assets/data/community/posts.json");
+      const opener = page.locator('#cards [data-post-id="' + fixtureCommunityPostId + '"] .card-link');
+      await expect(opener).toHaveAttribute("aria-haspopup", "dialog");
+      await opener.press("Enter");
+      await expect(page.locator("#detailModal")).toBeVisible();
+      await page.keyboard.press("Escape");
+      await expect(opener).toBeFocused();
+      await opener.evaluate(link => link.setAttribute("data-before-refresh", "true"));
+      release();
+      await expect(page.locator("#cards [data-before-refresh]")).toHaveCount(0);
+      await expect(opener).toBeFocused();
+    } finally {
+      release();
+    }
+  });
+}

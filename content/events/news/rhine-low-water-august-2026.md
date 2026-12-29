@@ -7,9 +7,9 @@ content_type: "news"
 area: "ライン川流域 / ドイツ"
 event_date: "2026年8月"
 published_at: "2026-08-08"
-updated_at: "2026-08-30"
-last_verified: "2026-08-08"
-next_review: "2026-08-15"
+updated_at: "2026-12-29"
+last_verified: "2026-12-26"
+next_review: "2027-01-09"
 summary: "ライン川カウプ観測所で2026年8月に非常に低い水位を観測。川の数字の正しい読み方と、観光船・フェリー・旅行、燃料や配送など暮らしへの影響を一般の利用者向けに整理します。"
 tags: ["ライン川", "低水位", "カウプ", "観光船", "フェリー", "ドイツ旅行"]
 status: "published"
@@ -23,7 +23,7 @@ image_credit: "AI-generated editorial image / J-Connect"
 official_sources:
   - title: "WSV PEGELONLINE：Kaub観測所"
     url: "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100"
-  - title: "WSV PEGELONLINE API：Kaubの測定値"
+  - title: "WSV PEGELONLINE API：Kaubの直近14日間の測定値"
     url: "https://www.pegelonline.wsv.de/webservices/rest-api/v2/stations/25700100/W/measurements.json?start=P14D"
   - title: "ELWIS：Kaub水位予測"
     url: "https://www.elwis.de/DE/dynamisch/Wasserstaende/Pegelvorhersage%3AKAUB"
@@ -31,10 +31,18 @@ official_sources:
     url: "https://undine.bafg.de/rhein/zustand-aktuell/rhein_nw_mon.html"
   - title: "ドイツ連邦水文学研究所：2018年低水位の記録"
     url: "https://undine.bafg.de/rhein/extremereignisse/rhein_nw2018.html"
+  - title: "WSV PEGELONLINE：過去の測定値のダウンロード方法（公式ヘルプ）"
+    url: "https://m.pegelonline.wsv.de/gast/hilfe"
+  - title: "ZDF：2026年8月5日の17cmの観測に関する翌日の報道"
+    url: "https://www.zdfheute.de/briefing/niedrigwasser-rhein-bilger-srowig-zdfheute-update-100.html"
 related_articles: ["duesseldorf-city-guide", "cologne-city-guide", "rhine-river-relax-guide"]
 ---
 
 # ライン川の低水位は暮らしや旅行にどう影響する？｜2026年8月の見方
+
+ライン川で同じ日に二つの数値を見つけたら、観測所名、観測日時、単位を先に見てください。水位（Wasserstand）はcm、流量（Abfluss）は毎秒の立方メートルで表示されます。遊覧船に乗れるかは、観測値と別に乗船区間の運航案内で確認します。
+
+[カウプ観測所の水位・流量表示](https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100)
 
 この記事は、ライン川の「水位17cm」というニュースが、川の深さや全面通航止めを意味するのか、一般の旅行者や住民向けに読み解くものです。観光船やフェリーを利用する人、ライン川沿いへ出かける人が、自分の予定への影響をどこで確かめればよいかを説明します。読み終えると、数字を過大にも過小にも受け取らず、当日の公式情報から判断できます。
 
@@ -51,7 +59,9 @@ related_articles: ["duesseldorf-city-guide", "cologne-city-guide", "rhine-river-
 | 8月5日 | 17cm | 確認期間で最も低い値 |
 | 8月8日 | 24cm | 同日午後の瞬間値は27cm |
 
-数値は取得時点の公的データで、後から補正される場合があります。一日の値だけでなく、数日間の傾向と予測を一緒に見る必要があります。
+表は2026年8月8日の記事作成時に取得した未検証の測定値で、今回、過去の全測定値を改めてダウンロードして照合したものではありません。8月6日付のZDFの報道でも、5日夕方に17cmが観測されたことが確認できます。
+
+出典のAPIリンクは直近14日間を返すため、2026年8月の値を現在そのまま再現するリンクではありません。過去の値を確認する場合は、Kaub観測所の詳細ページで測定項目「Wasserstand（W）」のDownloadを選び、2026年7月25日から8月8日までの期間を指定してください。PEGELONLINEの公式ヘルプでは、ダウンロード値は未検証の生データであると説明しています。時刻は現地時間（夏はMESZ、UTC+2）を揃え、日最低値・日平均値・瞬間値を区別してください。
 
 ![ライン川沿いの町へ鉄道と徒歩で出かける旅行者](/assets/images/living/rhine-regional-train-walk-editorial-v1.webp "AI生成の編集イメージ。実際の水位、運航状況、旅行者を示すものではありません。")
 
@@ -65,7 +75,7 @@ related_articles: ["duesseldorf-city-guide", "cologne-city-guide", "rhine-river-
 
 観光船、リバークルーズ、渡し船では、区間短縮、発着場所の変更、別の船への乗り換え、バスによる代替が起こる可能性があります。川辺の遊歩道や町そのものは通常どおり楽しめる場合も多く、低水位だからライン川旅行を一律に中止する必要はありません。
 
-予約がある人は、出発前日に次の三点だけ確認すれば十分です。
+予約がある人は、出発前日と当日の朝に次の三点を確認しましょう。水位も運航判断も短時間で変わるため、前日の確認だけで出航が保証されるわけではありません。
 
 - 予約した便が運航するか
 - 発着場所と時刻が変わっていないか
@@ -73,7 +83,7 @@ related_articles: ["duesseldorf-city-guide", "cologne-city-guide", "rhine-river-
 
 長距離クルーズでは、船とホテル、鉄道を別々に予約していると接続への影響が大きくなります。運航会社から変更連絡を受けたら、まず新しい発着地と到着予定を確認し、それから後続の予約を調整します。
 
-![ライン川の地図を見ながら、駅と船着場の位置関係を確認する旅行計画](/assets/images/living/rhine-river-relax-guide-guide-map-v2.webp "J-Connect作成の案内図。実際の水位や当日の運航を示すものではありません。")
+![デュッセルドルフとケルンのライン川沿いの観光地点を描いた模式図](/assets/images/living/rhine-river-relax-guide-guide-map-v3.webp "AI生成の模式図。縮尺不同。実際の水位、駅・船着場の位置、当日の運航を示すものではありません。")
 
 ## 暮らしへの影響はすぐ値札に出るのか
 
@@ -90,8 +100,10 @@ related_articles: ["duesseldorf-city-guide", "cologne-city-guide", "rhine-river-
 
 SNSの写真は川の様子を知る手掛かりにはなりますが、撮影日や場所、船の種類が違えば、自分の予定の根拠にはなりません。実測値は状況を知る資料、運航会社の案内は自分の予約を判断する資料、と役割を分けてください。
 
+乗船前に[カウプ観測所の基準情報](https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100)で地点名を確認し、[ライン川の日帰りプラン](/germany/ja/living/rhine-river-relax-guide/)から乗船予定の区間を地図で探しましょう。運航会社に問い合わせるときは乗り場と出発時刻を伝えてください。
+
 ## まとめ
 
 2026年8月5日の17cmは、カウプで非常に低い水位が観測されたことを示しますが、川の深さや全船舶の停止を直接示す数字ではありません。旅行者は、予約した船の運航、発着地、代替案を確かめれば十分です。ライン川沿いの外出は、鉄道を帰路の基本にし、船を当日運航していれば楽しむ選択肢として組み合わせると柔軟に計画できます。
 
-> 本記事は2026年8月8日時点の公的水位データに基づく一般情報です。実際の航行と安全は、当日の当局・運航会社の案内を優先してください。
+> 本記事は2026年8月8日時点の公的水位データを基にした過去の事例の解説です。現在の運航状況を示すものではありません。実際の航行と安全は、当日の当局・運航会社の案内を優先してください。

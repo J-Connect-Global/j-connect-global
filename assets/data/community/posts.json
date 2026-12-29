@@ -133,44 +133,7 @@
       "published_at": "2026-07-04T15:53:13.853Z",
       "updated_at": "2026-07-12T18:08:18.115Z",
       "expires_at": "",
-      "public_replies": [
-        {
-          "id": "reply-cfb2e4e7-b20d-40e3-a0e1-9906190649ca",
-          "post_id": "post_79f6dfd5-86c4-4c68-bf50-f8a7a1993bfe",
-          "nickname": "削除済み",
-          "number": 1,
-          "deleted": true,
-          "body": "",
-          "reply_to_number": 0,
-          "reply_to": "",
-          "published_at": "2026-10-18T12:38:19.041Z",
-          "is_post_author": false
-        },
-        {
-          "id": "reply-3938bd9b-a60f-4fd8-be19-9d3a561a7b9f",
-          "post_id": "post_79f6dfd5-86c4-4c68-bf50-f8a7a1993bfe",
-          "nickname": "削除済み",
-          "number": 2,
-          "deleted": true,
-          "body": "",
-          "reply_to_number": 0,
-          "reply_to": "",
-          "published_at": "2026-10-18T12:38:41.507Z",
-          "is_post_author": false
-        },
-        {
-          "id": "reply-6b06fc0f-a1d5-4cc4-938c-1d4978fbf602",
-          "post_id": "post_79f6dfd5-86c4-4c68-bf50-f8a7a1993bfe",
-          "nickname": "テスト",
-          "number": 3,
-          "deleted": false,
-          "body": "Test 3 to 1",
-          "reply_to_number": 1,
-          "reply_to": "reply-cfb2e4e7-b20d-40e3-a0e1-9906190649ca",
-          "published_at": "2026-10-18T12:39:20.481Z",
-          "is_post_author": false
-        }
-      ],
+      "public_replies": [],
       "status": "active"
     },
     {

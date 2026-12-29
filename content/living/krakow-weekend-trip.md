@@ -8,9 +8,9 @@ summary: "クラクフを、王都、中世の市場、大学文化、ユダヤ�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-11-30"
-last_verified: "2026-07-19"
-next_review: "2026-10-15"
+updated_at: "2026-12-27"
+last_verified: "2026-12-26"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/krakow-weekend-trip/"
 related_articles: ["prague-weekend-trip","warsaw-weekend-trip","munich-weekend-trip"]
 official_sources:
@@ -24,7 +24,11 @@ official_sources:
     url: "https://wawel.krakow.pl/en/accessibility"
   - title: "Museum of Krakow - Rynek Underground visiting rules"
     url: "https://muzeumkrakowa.pl/en/branches/visiting-rules-for-the-permanent-exhibition-traces-of-krakows-european-identity-at-the-rynek-underground-branch"
-image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
+  - title: "Museum of Kraków：旧シナゴーグの見学案内（2026年12月15日確認）"
+    url: "https://www.muzeumkrakowa.pl/en/branches/old-synagogue"
+image: "/assets/images/living/krakow-cloth-hall-market-editorial-photo.webp"
+image_alt: "クラクフの中央市場広場に建つ織物会館"
+image_caption: "中央市場広場にある織物会館｜J-Connect編集部撮影"
 ---
 
 # クラクフ1泊2日｜中央市場・ヴァヴェル城・旧ユダヤ人街を歩く
@@ -35,9 +39,27 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![Kraków GłównyからRynek Główny、Wawel、Wisła川沿い、Kazimierzを巡る観光案内図](/assets/images/living/krakow-weekend-trip-guide-map-v2.webp "クラクフ旧市街・川沿いルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
-中央駅の南西に旧市街と中央市場があり、さらに南へ歩くとヴァヴェルの丘とヴィスワ川に出ます。川の東側へ続くカジミエシュ地区は、旧市街とは異なる宗教と生活の歴史を持ちます。初日は王都と市場、二日目はユダヤ人社会と戦争後の記憶に分けます。
+中央駅の南西に旧市街と中央市場があり、さらに南へ歩くとヴァヴェルの丘とヴィスワ川に出ます。ヴァヴェルの丘の南東、ヴィスワ川の北岸に広がるカジミエシュ地区は、旧市街とは異なる宗教と生活の歴史を持ちます。初日は王都と市場、二日目はユダヤ人社会と戦争後の記憶に分けます。
 
 ![旧市街のグロツカ通りに並ぶ歴史的教会](/assets/images/living/grodzka-church-street-editorial-photo.webp "旧市街のグロツカ通りに並ぶ歴史的教会（撮影：J-Connect編集部）")
+
+| 日程 | 基本ルート | 見学の選び方 |
+| --- | --- | --- |
+| 1日目・午前 | 中央市場広場 → 大学周辺 | 地下博物館を見学する場合は時間指定を確認 |
+| 1日目・午後 | ヴァヴェルの丘 → ヴィスワ川沿い | 城の展示は一つに絞る。坂道や石畳に注意 |
+| 2日目 | カジミエシュ → ヴィスワ川沿い | シナゴーグまたは歴史展示を一つ。旧ゲットー地区は別枠 |
+
+**旧シナゴーグの見学**
+
+旧シナゴーグはカジミエシュのSzeroka通りにあります。クラクフ博物館の公式案内では個人の最終入場は閉館30分前です。休館日・年末年始の営業時間は訪問日で確認し、宗教施設や追悼の場所では現地の掲示に従いましょう。
+
+### クリスマスと大晦日は見学先を一つに絞る
+
+12月31日は中央市場広場の地下博物館とシンドラーの工場がともに10〜15時。広場から動かずに過ごすなら地下博物館、ポドグジェ地区を歩くなら工場を選び、もう一館を元日に回す計画は避けましょう。2027年1月1日はクラクフ博物館の全館が休館です。
+
+12月31日は地下博物館が10〜15時。先に見学枠を確かめ、午後は中央市場広場からグロツカ通りを南へ進む短い散歩にすると組みやすい日です。地下博物館の枠が合わなければ、広場と大学周辺を歩く行程に切り替えます。ヴァヴェル城の展示は別運営なので、訪問日と見たい展示の券を城の案内で個別に確認してください。
+
+[クラクフ博物館の年末年始の各館案内](https://www.muzeumkrakowa.pl/en/news/modified-opening-hours-for-the-museum-of-krakow-during-the-christmas-season-new-years-eve-new-years-day-and-epiphany) · [ヴァヴェル城の見学カレンダー](https://wawel.krakow.pl/en/zwiedzanie)（2026年12月24日確認）
 
 ## 中央市場は中世都市の経済装置
 
@@ -46,8 +68,6 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 聖マリア教会の塔からは、毎時トランペットの旋律が途中で途切れる伝統が続きます。外敵を知らせた吹奏者の伝説と結び付けられていますが、伝説と史実を同じものにせず、都市が音で時間と記憶を共有している点に注目すると興味深くなります。
 
 地下博物館では、市場の下に残る道路、墓地、商業の痕跡から、現在の広場より古い都市の層を見られます。地上の建物を見た後に入ると、街が地面の上へ何度も積み重なったことを実感できます。
-
-![クラクフの中央市場広場に建つ織物会館](/assets/images/living/krakow-cloth-hall-market-editorial-photo.webp "中央市場広場にある織物会館（撮影：J-Connect編集部）")
 
 ![夜の中央市場広場から望む織物会館](/assets/images/living/cloth-hall-night-editorial-photo.webp "夜の中央市場広場から望む織物会館（2023年撮影）（撮影：J-Connect編集部）")
 
@@ -69,11 +89,13 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## カジミエシュを「雰囲気」で消費しない
 
-![クラクフのカジミエシュ地区で、シナゴーグ、住宅、中庭が残す生活の記憶を静かに歩く人々](/assets/images/living/krakow-kazimierz-courtyard-editorial-v1.webp "人気の飲食地区となった現在と、失われたユダヤ人社会の歴史を切り離さずに見る。AI生成の編集イメージ。実際の現地写真ではありません。")
+![カジミエシュ地区の石畳のシェロカ通りと両側の歴史的建物](/assets/images/living/krakow-szeroka-street-2020.webp "カジミエシュ地区のシェロカ通りを南から望む（2020年4月撮影）。撮影時の風景であり、現在の混雑状況を示すものではありません。")
 
 カジミエシュは、長くキリスト教徒とユダヤ人の地域が隣り合った街でした。シナゴーグ、墓地、学校、商店がユダヤ人社会の宗教と日常を支えました。第二次世界大戦中、ナチ・ドイツの占領とホロコーストによって、その社会は破壊されました。
 
 現在は飲食店、音楽、映画の舞台として人気がありますが、「古いユダヤ風」の装飾だけを楽しむと、実際に暮らした人々の不在を見落とします。博物館やシナゴーグの説明を読み、戦前の生活、強制移住、戦後の記憶の回復をつなげて見ることが大切です。
+
+![カジミエシュ地区の旧シナゴーグ](/assets/images/living/krakow-old-synagogue-exterior-2010-commons.webp "カジミエシュの旧シナゴーグのレンガ造りの外観（2010年撮影）")
 
 川の向こうの旧ゲットー地区や工場跡の博物館まで広げる場合は、時間を別に取ります。悲劇の場所を数多く巡るのではなく、一つの展示で個人の証言に向き合う方が、歴史を自分事として考えられます。
 

@@ -106,7 +106,6 @@
   "両親が同じ月に基本給付を受けられるのは1か月だけ": "Usually only one overlapping month of basic allowance",
   "2024年4月1日以降に生まれた子どもでは、両親が": "For children born from 1 April 2024, parents can generally",
   "同じ生後月に基本給付を受け取れるのは、生後12か月までのうち1か月だけ": "both receive basic allowance in only one of the first 12 months of the child's life",
-  "です（同法第4条第6項）。双子以上、早産、障害のある子どもなどは例外です。一方がElterngeldPlusを選ぶ場合は、同時に受け取れます。": "(section 4(6) BEEG). Exceptions include multiple births, certain premature births and specified disability-related cases. Different overlap rules apply when one parent receives ElterngeldPlus.",
   "産後に出産手当（Mutterschaftsgeld）や勤務先の補助を受けている期間は、母親が基本給付を受け取っている月として数えられ、その金額は育児給付から差し引かれます（同法第3条・第4条第4項）。通常、産後8週間は出産手当の期間なので、母親の最初の2か月は出産手当でほぼ相殺されます。": "Months with statutory maternity benefit or an employer supplement after birth count as basic allowance months for the mother, and those payments generally offset her parental allowance (sections 3 and 4(4) BEEG). The usual eight weeks of protection after birth therefore largely offset the first two months.",
   "よくある分け方の例": "Example arrangements",
   "母親12か月＋父親2か月": "Twelve basic months for the mother and two for the father",
@@ -177,7 +176,6 @@
   "：金額と生後月ごとの内訳を確認します": ": Review the amount and the breakdown for each month of the child's life.",
   "申請は書面（オンラインを含む）で行い、": "Submit the application in the accepted written or electronic form. Payment can generally be backdated for",
   "さかのぼって受け取れるのは申請した月の前の3生後月分まで": "up to three months of the child's life before the month of application",
-  "です（同法第7条第1項）。出生後はやることが多いので、出生前にオンラインで下書きを作っておき、生まれたらすぐに出せるようにしておきましょう。申請書には、両親ともに署名します。受給する月の計画は、受給期間が終わるまで変更を申し出ることができます。": "(section 7(1) BEEG). Prepare a draft before birth if possible and submit it promptly afterwards. Follow the form's signature or electronic confirmation requirements for both parents. Changes to a plan may be requested during the entitlement period, subject to limits for months already paid.",
   "2026年11月、連邦政府は育児給付の改正法案を閣議決定しました。閣議決定は立法手続きの途中の段階です。申請は現行法に従い、お子さんの生年月日に適用される改正の有無を連邦家族ポータルで確認してください。": "The federal cabinet approved a draft reform in November 2026. A cabinet decision is one step in the legislative process. Use the current rules for your application and check the federal family portal for any law that comes into force for your child's birth date.",
   "育児休業を取らないと育児給付は受け取れませんか？": "Must I take parental leave to receive Elterngeld?",
   "育児休業と育児給付は別の制度です。育児休業は仕事を休む権利、育児給付は収入の減少を補うお金です。週32時間以下に勤務時間を減らせば、育児休業を取らずに育児給付を受け取ることもできます。": "The two schemes serve different purposes. Elternzeit gives employees time away from work, while Elterngeld provides financial support. You can qualify without formally taking leave if, among the other conditions, your working time stays within the 32-hour limit.",
@@ -213,5 +211,8 @@
   "所得税法第46条：給付を受けた年の確定申告": "Section 46 of the Income Tax Act: Tax returns in a benefit year",
   "連邦家族ポータル：育児給付の概要": "Federal family portal: Overview of parental allowance",
   "連邦家族ポータル：育児給付の申請方法": "Federal family portal: Applying for parental allowance",
-  "NRW家族ポータル：育児給付の窓口とオンライン申請": "NRW family portal: Local offices and online application"
+  "NRW家族ポータル：育児給付の窓口とオンライン申請": "NRW family portal: Local offices and online application",
+  "です（同法第4条第6項）。例外は、予定日より少なくとも6週間早く生まれた子ども、多胎出生、障害のある新生児など法令に該当する場合です。障害のあるきょうだいについてきょうだい加算を受けている場合も含まれます。一方がElterngeldPlusを受ける期間は、もう一方が基本給付またはElterngeldPlusを同時に受けられる場合があります。生後13か月目以降は、両方が基本給付を同時に受けることは原則できません。": "(section 4(6) BEEG). Exceptions include babies born at least six weeks before their due date, multiple births and qualifying disability-related cases involving newborns or a sibling with a disability who qualifies for the sibling supplement. If one parent receives ElterngeldPlus, the other may receive basic allowance or ElterngeldPlus at the same time. From the 13th life month, simultaneous basic allowance is generally unavailable.",
+  "です（同法第7条第1項）。出生前に下書きを準備し、出生後は必要書類をそろえて早めに提出しましょう。申請者本人と、原則としてもう一方の受給資格者の確認署名が必要です。単独親権者など法令上の例外もあるため、窓口の申請方式を確認してください。": "(section 7(1) BEEG). Prepare a draft before birth and submit the necessary documents promptly after birth. The applicant signs and, in general, the other eligible parent confirms awareness by signing. Statutory exceptions apply, including sole custody, so check the local authority’s application procedure.",
+  "受け取る月や給付の種類は受給期間の終了まで変更申請できます。ただし、原則としてさかのぼれるのは変更申請が届いた生後月の前の3生後月までで、既に支払いが行われた月は特別な困難がある場合を除いて変更できません。受給済みのElterngeldPlusを基本給付に変更する場合には法令上の例外があります。両親で計画を変える前に、残っている受給枠と職場の育児休業の日程を確認してください。": "You may apply to change the months or types of allowance until the end of the entitlement period. In general, retroactive changes are limited to the three life months before the month in which the change request is received, and months already paid cannot be changed except in special hardship cases. Changing ElterngeldPlus already received to basic allowance is a statutory exception. Before changing the plan, check the parents’ remaining entitlement and the employer’s parental leave dates."
 }

@@ -4,155 +4,130 @@ id: "C010"
 content_type: "column"
 category: "季節・文化"
 title: "なぜカーニバルは11月11日11時11分に始まる？｜ケルンとデュッセルドルフの「第5の季節」"
-summary: "ラインラントのカーニバルは、毎年11月11日の11時11分に始まります。「11」が道化の数とされる理由、待降節前の断食とのつながり、1823年のケルンの改革、デュッセルドルフのホッペディッツ、「アラーフ」と「ヘラウ」の違い、2026/27年シーズンの日程を紹介します。"
+summary: "11月11日午前11時11分に始まるのは「第5の季節」。大行列は2027年2月8日です。道化と11の関係、クリスマス前の断食、ケルンとデュッセルドルフの開幕の違いをたどります。"
 official_sources:
-  - title: "LVR 地域研究所：「11」と、カーニバルの始まり"
-    url: "https://rheinform.lvr.de/de/nav_main/beitraege/inhaltsseite_2.html"
-  - title: "LVR ラインラントの暮らしの文化：ランタン行列と道化の帽子"
-    url: "https://alltagskulturen.lvr.de/de/themen/Von-Laternenzug-und-Narrenkappe/LVR/lido/5654752c6362c7.69245602"
-  - title: "LVR 地域研究所：アラーフとヘラウ"
-    url: "https://rheinische-landeskunde.lvr.de/de/institut/institut_kamellebueggel/alaaf_und_helau/alaaf_helau_beitrag.html"
-  - title: "ケルン市：ケルンのカーニバルの歴史"
+  - title: "フランクフルトのカーニバル団体連合｜道化と11、委員会の人数、開幕時刻の歴史（2026年12月15日確認）"
+    url: "https://www.grosser-rat.de/mediathek/archiv-presseberichte/die-zahl-elf/"
+  - title: "katholisch.de｜聖マルティンの祝日とクリスマス前の断食（2026年12月15日確認）"
+    url: "https://katholisch.de/artikel/15422-achtung-die-fastenzeit-beginnt"
+  - title: "ケルン大司教区｜四旬節とカーニバル、待降節から公現祭までの休み（2026年12月15日確認）"
+    url: "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Karneval-Ursprung-Bedeutung-und-Brauchtum-des-Karnevals/"
+  - title: "ケルン大司教区｜聖マルティンと子どもたちのランタン行列（2026年12月15日確認）"
+    url: "https://www.erzbistum-koeln.de/kultur_und_bildung/erwachsenen_und_familienbildung/planungshilfen/sankt-martin/"
+  - title: "ケルン祭典委員会｜2026年11月の開幕行事と各会場の開始時刻（2026年12月15日確認）"
+    url: "https://koelnerkarneval.de/elfterimelften"
+  - title: "ケルン市｜中世の祝祭と1823年の行列（2026年12月15日確認）"
     url: "https://www.stadt-koeln.de/artikel/05206/index.html"
-  - title: "ケルン市：カーニバルシーズンの日程"
-    url: "https://www.stadt-koeln.de/artikel/08212/index.html"
-  - title: "デュッセルドルフ市：ホッペディッツが目覚めた"
-    url: "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/der-hoppeditz-ist-erwacht-auftakt-des-karnevals/"
-related_articles: ["kommern-saint-martin-2026-guide", "christmas-markets-duesseldorf", "cologne-city-guide", "quiet-holidays-november-germany"]
+  - title: "ケルン祭典委員会｜200周年年表の1823年、1883年、1949年の項（PDF）（2026年12月15日確認）"
+    url: "https://koelnerkarneval.de/fileadmin/user_upload/Pressemitteilungen/Jubilaeumspressemappe/FK_Jubilaeumspressemappe_Historie_Chronik.pdf"
+  - title: "デュッセルドルフ祭典委員会｜ホッペディッツの役割と歴史（2026年12月15日確認）"
+    url: "https://www.helau.cc/de/pages/hoppeditz"
+  - title: "デュッセルドルフ市｜市庁舎での演説と役の引き継ぎ（2025年11月11日）（2026年12月15日確認）"
+    url: "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/karneval-in-duesseldorf-der-hoppeditz-ist-erwacht-2"
+  - title: "ラインラント地域連合｜ゲオルク・コルネリッセン「ラインラントのカーニバルの方言」第1・11節（PDF）（2026年12月15日確認）"
+    url: "https://rheinform.lvr.de/media/medienrheinform/archiv/rheinform_magazin_v01_17_barrierefrei_Final.pdf"
+  - title: "デュッセルドルフ祭典委員会｜2026/27年の催しと行列の日程（2026年12月15日確認）"
+    url: "https://www.helau.cc/de/pages/veranstaltungen-3"
+  - title: "ケルン大司教区｜2026年・2027年の移動祝日（2026年12月15日確認）"
+    url: "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/"
+related_articles: ["cologne-carnival-2026-27-guide", "duesseldorf-carnival-2026-27-guide", "kommern-saint-martin-2026-guide", "quiet-holidays-november-germany", "cologne-city-guide"]
 city: "ケルン・デュッセルドルフ"
 area: "ラインラント"
 location: "ケルン旧市街、デュッセルドルフ市庁舎前広場など"
-event_date: "2026-11-11 11:11 シーズン開始"
-next_review: "2027-03-01"
+event_date: "2026-11-11 11:11 シーズン開始／2027-02-08 バラの月曜日"
+next_review: "2027-01-08"
 tags: ["カーニバル", "11月11日", "ケルン", "デュッセルドルフ", "ドイツ雑学", "季節文化", "NRW", "ラインラント"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-26"
-updated_at: "2026-10-26"
-last_verified: "2026-10-26"
+updated_at: "2026-12-15"
+last_verified: "2026-12-15"
 canonical_url: "/germany/ja/events/columns/rhineland-carnival-11-11/"
 official_url: "https://www.stadt-koeln.de/artikel/08212/index.html"
 image: "/assets/img/events/rhineland-carnival-11-11.webp"
-image_alt: "ラインラントの旧市街で赤や金の仮装をしてカーニバルを楽しむ人々"
-image_caption: "AI生成の編集イメージ。実際の人物・場所・催しを撮影したものではありません。"
-image_credit: "J-Connect編集部（AI生成画像）"
+image_alt: "ケルンのタンズブルンネンで紙吹雪に手を伸ばす観客"
+image_caption: "ケルンのタンズブルンネンで開幕を祝う人たち。2024年に公開された写真。"
+image_credit: "Joachim E. Zöller / Wikimedia Commons / CC BY-SA 4.0"
 ---
 
 # なぜカーニバルは11月11日11時11分に始まる？｜ケルンとデュッセルドルフの「第5の季節」
 
-11月11日の午前、ケルンやデュッセルドルフの街を歩くと、仮装した人たちが広場に集まり、11時11分になると大きな歓声が上がります。ラインラント地方では、この瞬間からカーニバルのシーズンが始まるのです。
+11月11日午前11時11分。ケルンでは仮装した人たちが歓声を上げ、デュッセルドルフでは道化がマスタードの壺から顔を出します。始まるのは「第5の季節」と呼ばれるカーニバル。大きな山車が連なる「バラの月曜日」は年が明けた2027年2月8日です。
 
-なぜこの日時なのでしょうか。「11」という数の意味、キリスト教の暦とのつながり、ケルンとデュッセルドルフでの始まり方、掛け声「アラーフ」と「ヘラウ」の違いを紹介します。2026/27年シーズンの主な日程もまとめました。
+## なぜ「11」が並ぶ？　道化の数と11人委員会
 
-## 「11」は道化の数
+日付も時刻も「11」ぞろい。ドイツ語で11は elf といい、カーニバルの集いを取り仕切る人たちにも Elferrat（11人委員会）という名前がついています。ところが、昔のケルンの名簿を開くと、11人を超えることがありました。
 
-カーニバルでは、「11」という数がいたるところに登場します。始まりは11月11日の11時11分、カーニバルの団体を率いる役員会は「11人委員会」（Elferrat）と呼ばれます。
+フランクフルトのカーニバル団体連合の解説によると、1820年代のケルンでは委員が12人のことも、13人や15人のこともありました。11人と決めたのは1830年。11月11日の11時11分に開幕を合わせる習慣は、さらに後の19世紀後半に広まったといいます。
 
-ラインラント地域連合（LVR）の地域研究所によると、キリスト教の数の象徴では、「12」が使徒の数のように完全さや秩序を表すのに対し、それに一つ足りない「11」は、道化（あるいは悪魔）の数とされてきました（[LVR 地域研究所](https://rheinform.lvr.de/de/nav_main/beitraege/inhaltsseite_2.html)）。秩序からはみ出した数が、ふだんの決まりごとをひっくり返すお祭りにふさわしい、というわけです。
+一方、11を道化に結び付けた例は、すでに1530年のニュルンベルクの印刷物に見られます。十戒の10を一つ越え、黄道十二宮の12には一つ足りない。秩序から少し外れた数が道化に似合う、という読み方です。
 
-もう一つよく語られるのが、ドイツ語の「ELF（11）」を、フランス革命の標語「平等・自由・友愛」（Égalité, Liberté, Fraternité）の頭文字に見立てる説です。ラインラントはかつてフランスの支配を受けた地域で、カーニバルには権力者をからかう伝統もあります。ただしLVRは、これはあくまで一つの解釈で、はっきりした証拠があるわけではないとしています（[LVR 地域研究所](https://rheinform.lvr.de/de/nav_main/beitraege/inhaltsseite_2.html)）。
+11を二つの「1」が対等に並ぶ姿と見て、祭りに集まった人はみな平等だと解釈する説もあります。どちらの説も、なぜ道化が11を好むかを想像する手がかりにはなります。ただ、開幕の時刻を11時11分にしようと最初に言い出した人までは分かりません。
 
-![ラインラントのカーニバルを思わせる赤と白の帽子や色鮮やかな飾り](/assets/images/events/rhineland-carnival-11-11-scene-20261202.webp "AI生成の編集イメージ。ラインラントのカーニバルを思わせる赤と白の帽子や色鮮やかな飾り。")
+## なぜ11月？　クリスマス前にもあった断食
 
-## 11月11日と、クリスマス前の断食
+カーニバルの終わりから暦をたどってみましょう。灰の水曜日に始まるのが、復活祭を迎える準備をする四旬節です。肉などを控えて過ごす時期に入る前に、ごちそうを食べて騒いでおこう。ここに、冬の終わりに祭りが盛り上がる理由があります。
 
-では、なぜ「11月」なのでしょうか。ここには、キリスト教の暦が関係しています。
+かつてはクリスマスの前にも、食事を慎む時期がありました。聖マルティンの祝日を過ぎると断食に入る土地では、11月11日は肉や卵、乳製品を使い切る日。春に向かう時期と冬の入り口に、よく似た食卓が二度やってきたわけです。11月の開幕をこの古い習慣に結び付ける説があります。
 
-カーニバル（ケルンの言葉ではFastelovend）は、もともと復活祭の前の40日間の断食期間（四旬節）に入る直前のお祭りです。たくさん食べて、飲んで、騒いでから、静かな季節に入るのです（[LVR 地域研究所](https://rheinische-landeskunde.lvr.de/de/institut/institut_kamellebueggel/fastelovend/fastelovend_beitrag.html)）。
+開幕のあと、待降節からクリスマスを経て1月6日の公現祭までは、伝統的に祭りもひと休み。ケルン大司教区の説明では、区切りは待降節の最初の日曜日です。実際、デュッセルドルフの2026年の予定表には、開幕から3日後の11月14日にも子ども版の「道化の目覚め」が載っています。
 
-一方、11月11日の始まりは、昔のクリスマス前の断食の名残だと考えられています。LVRによると、11月11日のシーズン開始は、かつての待降節（クリスマス前の期間）の断食に由来するもので、ラインラントのカーニバルでは、19世紀半ばから11月11日がシーズンの始まりになりました。そして11月12日から1月6日の公現祭（三賢王の日）までは、カーニバルはお休みになります。死者を悼む11月、待降節、クリスマスの季節には、カーニバルの催しをしないのです（[LVR 地域研究所](https://rheinform.lvr.de/de/nav_main/beitraege/inhaltsseite_2.html)）。
+### ランタンの行列は聖マルティン祭
 
-つまり、11月11日に「始まる」といっても、本格的な盛り上がりは年が明けてから。11月11日は、いわば「今シーズンもやりますよ」という開会宣言の日です。
+同じころ、道で子どもたちがランタンを手に歌いながら歩いていたら、そちらは聖マルティン祭の行列です。寒さに震える人にマントを分けたという聖人の逸話を伝えます。案内にある Martinszug はこの行列のこと。学校や地区によっては、11日とは別の日に歩きます。
 
-### 聖マルティン祭と同じ日
+## 同じ11時11分、二つの街の幕開け
 
-11月11日は、子どもたちがランタンを持って歩く聖マルティン祭の日でもあります。LVRの「ラインラントの暮らしの文化」は、この二つは日にちが同じだけで、まったく別の習慣だと説明しています（[LVR ラインラントの暮らしの文化](https://alltagskulturen.lvr.de/de/themen/Von-Laternenzug-und-Narrenkappe/LVR/lido/5654752c6362c7.69245602)）。朝は道化の帽子、夕方はランタンの灯り。ラインラントの11月11日は、一日で二つの顔を見せます。聖マルティン祭については「[コメルンの聖マルティン祭2026](/germany/ja/events/kommern-saint-martin-2026-guide/)」で紹介しています。
+### ケルンで響く「アラーフ！」と、1823年の改革
 
-:::article-info
-**2026/27年 カーニバルシーズンの流れ**
+![馬に引かれる雲と太陽の山車、建物の窓や屋上から見物する人々を描いた1846年の版画](/assets/images/events/carnival-cologne-masked-parade-1846.webp "1846年のケルンの仮装行列。下の余白に Rosenmontage とあり、バラの月曜日の光景だと分かります。")
 
-11月11日に開会、本番は2月
+ケルンの旧市街、ホイマルクト広場で仲間に加わるなら、覚えておきたいのは「ケレ・アラーフ！」（Kölle Alaaf!）。ケルンを地元の言葉で呼ぶと Kölle です。詰めかけた人が声を合わせる11月の開幕と、版画に残るような仮装行列。どちらが先に始まったのでしょう。
 
-- **11/11（水）** — 11時11分 ／ シーズン開始
-- **11/12〜1/6** — お休み ／ 待降節・クリスマス
-- **1月〜** — 催し再開 ／ 各団体の集まり
-- **2/4（木）** — 女性の日 ／ 街頭のお祭り開始
-- **2/8（月）** — バラの月曜日 ／ 大きな行列
-- **2/10（水）** — 灰の水曜日 ／ 終わり・断食へ
-- 2027年の復活祭は3月28日。カーニバルの日程は毎年、復活祭に合わせて変わります
+ケルンの人たちは中世から仮装を楽しんでいました。1736年にはノイマルクトの貴族の館で仮面舞踏会も開かれています。やがて街頭のにぎわいが衰えると、市民たちが祭りを立て直そうと集まり、1823年2月10日、初めての「バラの月曜日の行列」が実現しました。
 
-出典：LVR地域研究所、ケルン市（2026年10月26日参照）
+行列の主役は「カーニバルの英雄」。初代を演じたのは、ケルンの名産、オーデコロンの製造業者です。英雄の役は今の王子に受け継がれました。祭典委員会の年表には、王子、農夫、乙女が一組で登場するのは1883年、三人を Dreigestirn と呼ぶのは1937年からとあります。
 
-整理：J-Connect。LVR地域研究所とケルン市の資料に基づく（2026年10月26日参照）。
-:::
+今日の開幕行事の出発点として同じ年表が挙げるのは1949年11月11日。ケルンの歌を残したヴィリ・オスターマンをしのんで人々が集まった日です。2026年のホイマルクトの催しにも、主催者としてその名を冠した団体が載っています。11という数も、日付の習わしも、広場で祝う形も、それぞれ違う時代に育ってきました。
 
-## ケルン：1823年に生まれた「整えられたカーニバル」
+### デュッセルドルフの「ヘラウ！」とマスタードの壺
 
-今のようなラインラントのカーニバルは、19世紀初めのケルンで形づくられました。LVR地域研究所は、ラインラントのカーニバルは19世紀初めにケルンで生まれ、驚くほどの速さで地域全体に広がったとしています（[LVR 地域研究所](https://rheinform.lvr.de/de/nav_main/beitraege/inhaltsseite_2.html)）。
+![騎馬像の前で、大きな壺から赤と白の衣装の道化が顔を出す](/assets/images/events/carnival-hoppeditz-awakening-2011.webp "2011年11月11日、デュッセルドルフの市庁舎前で目覚めたホッペディッツ。")
 
-きっかけは1823年です。ケルンの市民たちが、カーニバルを秩序あるお祭りとしてよみがえらせようと、祭りを運営する委員会を作りました。これが今のケルン・カーニバル祭典委員会（Festkomitee Kölner Karneval）の始まりで、1823年には最初の「バラの月曜日の行列」がケルンの街を練り歩きました（[ケルン市：カーニバルの歴史](https://www.stadt-koeln.de/artikel/05206/index.html)・[ケルン・カーニバル祭典委員会 年表](https://koelnerkarneval.de/fileadmin/user_upload/Pressemitteilungen/Jubilaeumspressemappe/FK_Jubilaeumspressemappe_Historie_Chronik.pdf)）。
+デュッセルドルフの掛け声は「ヘラウ！」（Helau!）。市庁舎前のマルクト広場で、赤と白のとんがり帽子をかぶった道化、ホッペディッツ（Hoppeditz）がマスタードの壺から目を覚まします。姿を現すと、今度は市長がやり玉にあがる番です。
 
-ケルンのカーニバルの主役は、「三人組」（Dreigestirn）と呼ばれる王子・農夫・乙女の3人です。乙女の役も、伝統的に男性が演じます。今のような三人組の形が定着したのは、1870年代のことです（[ケルン・カーニバル祭典委員会](https://koelnerkarneval.de/koelner-dreigestirne/koelner-dreigestirne)）。
+一年の出来事を取り上げて、道化が街の有力者を風刺する。市長がバルコニーから言い返す。ドイツ語の早口の冗談を聞き逃しても、壺とバルコニーの間を行き来する観客の視線を追えば、今どちらが笑いを取ったかが見えてきます。
 
-11月11日には、ケルン旧市街の広場などで、シーズンの始まりを祝う催しが開かれ、多くの人が仮装して集まります。
+2025年11月11日は、壺の中に道化が二人。市の記録によると、最後の舞台を迎えたトム・バウアーが、後任のヤン・フィリップ・ヒルガーと一緒に姿を見せたのです。毎年同じ日に同じ役が目を覚まし、その衣装の中では世代交代が進んでいます。
 
-## デュッセルドルフ：マスタードの壺から目覚める道化
-
-デュッセルドルフのシーズン開始は、少し変わっています。主役は「ホッペディッツ」（Hoppeditz）という道化の人形です。
-
-11月11日の11時11分、市庁舎前の広場で、ホッペディッツがマスタードの壺から目を覚まし、街の出来事や市長を皮肉る演説をします。市長も市庁舎のバルコニーから言い返すのが恒例です（[デュッセルドルフ市](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/der-hoppeditz-ist-erwacht-auftakt-des-karnevals/)）。マスタードの壺から出てくるのは、デュッセルドルフがマスタードの街として知られていることにちなんだものだといわれます。
-
-観光局の案内によると、2026年のホッペディッツの目覚めは、11月11日（水）11時11分、市庁舎前の広場で行われます（[デュッセルドルフ観光局](https://www.visitduesseldorf.de/event/hoppeditz-erwachen-f5ee3197a3)）。当日のプログラムは、主催者や市の案内で確認してください。
-
-権力者を笑いの種にし、言われた側も笑って返す。カーニバルの「ふだんの上下関係をひっくり返す」精神が、よく表れた行事です。
-
-## 「アラーフ」と「ヘラウ」、どこで何と言う？
-
-カーニバルの掛け声は、地域によって違います。ケルンでは「アラーフ！」、デュッセルドルフでは「ヘラウ！」。間違えると笑われる……というのは半分冗談ですが、地元の人にとっては大切な違いです。
-
-LVR地域研究所によると、「アラーフ」はもともとカーニバルとは関係のない、一般的な「万歳」のような言葉でした。最も古い例は1550年ごろのケルン周辺の陶器のジョッキに刻まれた言葉で、「何よりも」といった意味だと考えられています。それがいつ、どのようにカーニバルの掛け声になったのかは、分かっていません（[LVR：アラーフとヘラウ](https://rheinische-landeskunde.lvr.de/de/institut/institut_kamellebueggel/alaaf_und_helau/alaaf_helau_beitrag.html)）。
-
-「ヘラウ」の由来は、さらに謎が多いようです。最初の記録は1603年のチロル地方とされますが、教会の「ハレルヤ」から来たという説、「やあ（ハロー）」から来たという説などがあり、どれが正しいかはまだ分かっていません（[LVR：アラーフとヘラウ](https://rheinische-landeskunde.lvr.de/de/institut/institut_kamellebueggel/alaaf_und_helau/alaaf_helau_beitrag.html)）。
-
-地図にすると、ケルンとその周りの「アラーフ」の地域を、デュッセルドルフ、下ライン地方、ルール地方などの「ヘラウ」の地域が取り囲むような形になっています。なぜ境界がそこにあるのかも、はっきりしていません（[LVR：アラーフとヘラウ](https://rheinische-landeskunde.lvr.de/de/institut/institut_kamellebueggel/alaaf_und_helau/alaaf_helau_beitrag.html)）。
+### 二つの掛け声の境目はどこ？
 
 ![ケルン周辺の「アラーフ」の地域を、デュッセルドルフ、下ライン地方、ルール地方の「ヘラウ」の地域が囲んでいる様子を示した概略図](/assets/images/events/alaaf-helau-region-map.svg "図解：J-Connect。LVR地域研究所の解説に基づく概略図で、正確な境界を示すものではありません。")
 
-## 2026/27年シーズンの主な日程
+ケルンの陶器工房の跡から出土した16世紀半ばの酒器には、すでに Allaf という言葉が刻まれています。もとは何かをたたえる言葉で、昔の言い方は Alaaf Kölle。「ケルンに勝るものなし」といった意味です。今と語順が逆なのも面白いところです。
 
-カーニバルの日程は、復活祭の日にちによって毎年変わります。2027年の復活祭は3月28日なので、今シーズンのカーニバルは比較的早い2月に最高潮を迎えます（[ケルン市：カーニバルシーズンの日程](https://www.stadt-koeln.de/artikel/08212/index.html)）。
+一方、Helau がどこでどう生まれたかは、まだ分かっていません。ラインラント地域連合が紹介する1974〜75年の調査では、下ライン地方やルール地方でも Helau が聞かれ、ゾーリンゲンやメンヒェングラートバッハの周辺では両方の声が聞かれました。初めての街なら、まず周りの人の第一声を待ってみましょう。
 
-| 日にち | 出来事 |
-| --- | --- |
-| 2026年11月11日（水）11時11分 | シーズン開始 |
-| 2026年11月12日〜2027年1月6日 | カーニバルのお休み期間 |
-| 2027年1月 | 各地の団体の催しが本格的に始まる |
-| 2027年2月4日（木） | 女性のカーニバルの日（Weiberfastnacht）。ここから街頭のカーニバルが始まる |
-| 2027年2月8日（月） | バラの月曜日（Rosenmontag）。ケルンやデュッセルドルフで大きな行列 |
-| 2027年2月10日（水） | 灰の水曜日（Aschermittwoch）。カーニバルが終わり、断食期間に入る |
+## 2026/27年の暦｜11月の開幕から2月の大行列まで
 
-女性のカーニバルの日には、女性たちが市庁舎に「押し寄せる」伝統行事が各地で行われます。バラの月曜日の行列では、山車から観客にお菓子や花が投げられ、街全体がお祭りの空気に包まれます。
+毎年同じなのは11月11日の開幕です。大行列の日は、復活祭の日曜日から逆に数えると見つかります。2027年は3月28日が復活祭。その46日前、2月10日が灰の水曜日で、さらに2日戻った月曜日がバラの月曜日です。
 
-## 初めて行く人へ
+:::article-info
+| 現地の日付 | 節目 | 街の様子 |
+| --- | --- | --- |
+| 2026年11月11日（水） | 開幕（Sessionseröffnung） | 午前11時11分。ケルンで歓声、デュッセルドルフで道化の演説 |
+| 2026年11月29日〜2027年1月6日 | 待降節第1日曜から公現祭まで | 伝統的に祭りが落ち着く時期。個々の催しは団体ごとの日程で確認 |
+| 2027年1月7日（木） | 年明けの集い（Sitzung） | デュッセルドルフでは歌や踊り、風刺の演説を楽しむテレビ向けの公演 |
+| 2月4日（木） | 女性のカーニバルの日 | 街頭の祭りが本格化。ケルンでは Weiberfastnacht、デュッセルドルフでは Altweiber |
+| 2月8日（月） | バラの月曜日（Rosenmontag） | 両市で山車の大行列。沿道で見物したい人はこの日 |
+| 2月10日（水） | 灰の水曜日（Aschermittwoch） | 祭りが終わり、四旬節が始まる |
+:::
 
-カーニバルは、見るだけでも十分楽しめるお祭りです。ただ、特に女性のカーニバルの日とバラの月曜日は、街の中心部が非常に混み合います。小さな子ども連れの場合は、中心から少し離れた沿道や、地域の小さな行列から楽しむのもおすすめです。電車や道路の運行も大きく変わるので、当日の交通案内を確認しておきましょう。
+## 初めて見に行くなら、時刻の隣の言葉に注目
 
-仮装は、特別な衣装でなくても大丈夫です。帽子やかつら、顔に小さな絵を描くだけでも、街の空気に溶け込めます。
+ケルンの2026年11月11日の公式日程には、タンズブルンネンは午前8時45分、ホイマルクトは午前9時とありました。11時11分はみんなで迎える瞬間です。会場ごとに案内される Einlass（入場開始）や Beginn（開演）は、それよりずっと早いことがあります。
 
-11月11日の11時11分は、そんな長いお祭りの、最初の合図です。今年は平日の水曜日ですが、ケルンやデュッセルドルフで働いている方は、昼休みに少しだけ広場の様子をのぞいてみてはいかがでしょうか。
+2月の案内で山車を探すときの目印は Zug（行列）。たとえばデュッセルドルフの公式日程にあるバラの月曜日の12時30分は、市庁舎前の観覧席の案内に出てくる時刻です。長い行列は、立つ通りによっても見える時間が違います。
 
-## 参考情報（2026年10月26日参照）
-
-- [LVR 地域研究所：カーニバルと「11」](https://rheinform.lvr.de/de/nav_main/beitraege/inhaltsseite_2.html)
-- [LVR 地域研究所：ファステローベント（カーニバル）](https://rheinische-landeskunde.lvr.de/de/institut/institut_kamellebueggel/fastelovend/fastelovend_beitrag.html)
-- [LVR 地域研究所：アラーフとヘラウ](https://rheinische-landeskunde.lvr.de/de/institut/institut_kamellebueggel/alaaf_und_helau/alaaf_helau_beitrag.html)
-- [LVR ラインラントの暮らしの文化：ランタン行列と道化の帽子](https://alltagskulturen.lvr.de/de/themen/Von-Laternenzug-und-Narrenkappe/LVR/lido/5654752c6362c7.69245602)
-- [ケルン市：ケルンのカーニバルの歴史](https://www.stadt-koeln.de/artikel/05206/index.html)
-- [ケルン市：カーニバルシーズンの日程](https://www.stadt-koeln.de/artikel/08212/index.html)
-- [ケルン・カーニバル祭典委員会：組織されたカーニバルの200年（年表）](https://koelnerkarneval.de/fileadmin/user_upload/Pressemitteilungen/Jubilaeumspressemappe/FK_Jubilaeumspressemappe_Historie_Chronik.pdf)
-- [ケルン・カーニバル祭典委員会：三人組の歴史](https://koelnerkarneval.de/koelner-dreigestirne/koelner-dreigestirne)
-- [デュッセルドルフ市：ホッペディッツが目覚めた](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/der-hoppeditz-ist-erwacht-auftakt-des-karnevals/)
-- [デュッセルドルフ観光局：ホッペディッツの目覚め](https://www.visitduesseldorf.de/event/hoppeditz-erwachen-f5ee3197a3)
-
-本記事は公開情報をもとにした文化紹介です。催しの時間や会場、交通規制は年によって変わります。最新の情報は、各市や主催団体の案内でご確認ください。
+どの行列を見に行くかは、[ケルンのカーニバル](/germany/ja/events/cologne-carnival-2026-27-guide/)と[デュッセルドルフのカーニバル](/germany/ja/events/duesseldorf-carnival-2026-27-guide/)で比べられます。出かける前に、その年の主催者と市の案内で経路と交通規制を確認してください。

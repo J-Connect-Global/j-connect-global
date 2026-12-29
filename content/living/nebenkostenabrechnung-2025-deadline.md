@@ -7,7 +7,7 @@ summary: "ドイツの2025年分の共益費・暖房費精算はいつ届く？
 status: "published"
 published: true
 published_at: "2026-10-20"
-updated_at: "2026-12-02"
+updated_at: "2026-12-29"
 last_verified: "2026-10-20"
 next_review: "2027-01-10"
 canonical_url: "/germany/ja/living/nebenkostenabrechnung-2025-deadline/"
@@ -24,6 +24,12 @@ official_sources:
     url: "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/nachzahlungsschock-hilfe-bei-hoher-betriebs-und-heizkostenabrechnung-83065"
   - title: "ドイツ消費者センター：暖房費精算の確認方法"
     url: "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkostenabrechnungen-pruefen-so-erkennen-sie-teure-fehler-29217"
+  - title: "ドイツ共益費令第1条：管理費・維持修繕費の除外"
+    url: "https://www.gesetze-im-internet.de/betrkv/__1.html"
+  - title: "CO2費用分担法第7条：暖房費精算書の記載事項"
+    url: "https://www.gesetze-im-internet.de/co2kostaufg/__7.html"
+  - title: "ベルリン借家人協会：連邦通常裁判所判決 VIII ZR 107/08（通知期限）"
+    url: "https://www.berliner-mieterverein.de/recht/bgh/bgh0902/"
 image_caption: "AI生成の編集イメージ。実在の人物・書類・場所を記録したものではありません。"
 image_credit: "AI-generated editorial image / J-Connect"
 ---
@@ -58,6 +64,8 @@ image_credit: "AI-generated editorial image / J-Connect"
 多くの賃貸では暦年を使いますが、すべての建物がそうとは限りません。**精算書に記載された対象期間の最終日**を確認してください。2026年12月31日という日付は、2025年の暦年精算に当てはまる例です。法律が2026年に新しく変更されたという意味ではありません。
 
 期限後に届いた精算書では、大家による**追加請求は原則として認められません**。ただし、遅延について大家に責任がない場合の例外が法律にあります。また、期限を過ぎたからといって、借主に返金されるべき残額まで消えるわけではありません。返金と追加請求を分けて確認してください。
+
+例えば、精算書の日付が2026年12月31日でも、実際に通知が期限内に届いたとは限りません。連邦通常裁判所の判決（VIII ZR 107/08）も、期限内の発送だけでは足りないとしています。逆に、年末に不在で1月に開封したというだけでは、法的な到達日が1月になるとは限りません。封筒や消印、メールの受信記録、いつ郵便受けを確認したかのメモを保存し、争いがあれば大家に到達の根拠を尋ねましょう。共益費精算の争いを理由に、通常の家賃や前払い金まで自己判断で止めないでください。
 
 :::article-info
 **2025年分の精算期限**
@@ -103,7 +111,11 @@ image_credit: "AI-generated editorial image / J-Connect"
 
 **修繕費や管理費：** 建物の維持修繕や家主の管理業務に関する費用は、通常の共益費として借主へ当然に転嫁できるものではありません。似た名称でも中身が違うため、費用の説明と証憑を確認します。
 
+具体的には、共用部の清掃などの継続的な運営費と、故障した設備を直す費用とを区別します。共益費令（BetrKV）第1条2項は、建物の管理費と維持修繕費を共益費の範囲から除外しています。Hausmeister（建物管理人）の費用に両方の仕事が混在している場合は、どの作業に対する費用かを確認してください。
+
 **暖房費：** 使用量、燃料費、建物の配分基準、暖房・温水の内訳を確認します。化石燃料を使う建物では二酸化炭素排出に関する費用の分担も確認対象です。遠隔検針機器や情報提供義務については経過措置・例外があるため、金額を自己判断で一律に減額せず、[消費者センターの暖房費精算案内](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkostenabrechnungen-pruefen-so-erkennen-sie-teure-fehler-29217)と照合します。
+
+CO2費用分担法（CO2KostAufG）第7条3項の適用対象では、暖房費精算書に借主負担のCO2費用、建物等の区分、計算根拠が示されます。該当する情報が見当たらない場合は、精算対象期間に適用される規定と例外を確認し、内訳を求めましょう。
 
 **途中入退去：** 住んでいた期間と計算の対象期間が一致するかを確認します。暖房費は単純に月数で割るとは限りません。入居・退去時のメーター記録があれば照合します。
 
@@ -112,6 +124,8 @@ image_credit: "AI-generated editorial image / J-Connect"
 ドイツ民法第556条4項は、借主の請求に応じて、大家が精算の根拠となる**請求書・証憑の閲覧を認める義務**を定めています。大家は電子的に資料を提供することもできます。合計額に疑問があれば、該当項目と対象期間を示して根拠資料を求めます。
 
 異議申立て（Einwendungen）は、原則として**精算書が届いてから12か月以内**に大家へ伝えます。これは「12か月間は支払わなくてよい」という意味ではありません。追加請求の支払期限が先に来ることがあり、争いのある場合は早めに理由を伝え、必要なら消費者センターや借家人協会に相談してください。
+
+民法第556条第3項には、借主に責任がない理由で異議の通知が遅れた場合の例外もあります。期限を過ぎたことだけで一律に異議の余地がないとは判断せず、遅れの理由と証拠を整理して早めに専門窓口へ相談します。異議は「高すぎる」だけでなく、対象年度、疑問のある費用項目と金額、求める証憑を特定して伝えると確認しやすくなります。
 
 書面でやり取りするときは、送付日、相手、対象年度、疑問のある費用項目、求める資料を記録します。請求書や契約書に個人情報が含まれるため、公開掲示板に画像をそのまま投稿しないでください。
 
@@ -137,5 +151,10 @@ image_credit: "AI-generated editorial image / J-Connect"
 - [ドイツ民法第556a条（配分方法）](https://www.gesetze-im-internet.de/bgb/__556a.html)
 - [消費者センター：高額な共益費・暖房費精算への対応](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/nachzahlungsschock-hilfe-bei-hoher-betriebs-und-heizkostenabrechnung-83065)
 - [消費者センター：暖房費精算の確認方法](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkostenabrechnungen-pruefen-so-erkennen-sie-teure-fehler-29217)
+- [ドイツ共益費令第1条：管理費・維持修繕費の除外](https://www.gesetze-im-internet.de/betrkv/__1.html)
+- [CO2費用分担法第7条：暖房費精算書の記載事項](https://www.gesetze-im-internet.de/co2kostaufg/__7.html)
+- [ベルリン借家人協会：連邦通常裁判所判決 VIII ZR 107/08（通知期限）](https://www.berliner-mieterverein.de/recht/bgh/bgh0902/)
+
+通知の到達、共益費令第1条2項、CO2費用分担法第7条3項は2026年12月27日に追加確認しました。
 
 **参照日：2026年10月20日。** 本記事は一般的な居住用賃貸契約を対象とする説明であり、個別の契約や法的紛争の結論を保証するものではありません。

@@ -7,9 +7,9 @@ city: "Düsseldorf"
 location: "EKŌ-Haus der Japanischen Kultur"
 event_date: "2026-08-20〜2026-10-17"
 published_at: "2026-08-01"
-updated_at: "2026-08-30"
-last_verified: "2026-08-29"
-next_review: "2026-09-08"
+updated_at: "2026-12-27"
+last_verified: "2026-12-26"
+next_review: "2027-01-07"
 summary: "デュッセルドルフのEKŌ-Hausで2026年秋に行われる展覧会、茶、着物、書、仏教行事を紹介。文化施設と寺院が同居する場所で、所作・信仰・学びをどう見るかを解説します。"
 tags: ["EKŌ-Haus", "デュッセルドルフ", "日本文化", "仏教", "茶", "書", "NRW"]
 status: "published"
@@ -29,11 +29,29 @@ official_sources:
     url: "https://eko-haus.de/en/events/culture/tea-ceremonies/"
   - title: "EKŌ-Haus 見学・開館情報"
     url: "https://eko-haus.de/en/visit/"
+  - title: "EKŌ-Haus 2026年末・2027年始の開館案内"
+    url: "https://eko-haus.de/en/"
+  - title: "EKŌ-Haus 2027年1月23日の椅子席茶会"
+    url: "https://eko-haus.de/en/eventmanager/2027-01-23_tea-ceremony-on-chairs/"
+  - title: "EKŌ-Haus 2027年2月20日の椅子席茶会"
+    url: "https://eko-haus.de/en/eventmanager/2027-02-20_tea-ceremony-on-chairs/"
 ---
 
 # EKŌ-Haus 2026秋｜寺院・庭・芸術がつなぐ日本文化
 
-この記事は、デュッセルドルフのEKŌ-Hausで2026年秋に行われる展覧会、茶、着物、書、仏教行事を、予定表ではなく「日本文化をドイツで実践し、伝える場所」という視点から紹介します。日本文化に関心がある人、在住日本人として自文化を別の角度から見たい人向けです。文化講座と宗教行事の違い、所作や空間を見る面白さが分かります。
+秋の講座は終了しました。次に写真を見に行くなら、ギュンター・フィガルの写真展「Japanbilder」は2027年1月7日から3月20日までの会期が案内されています。庭園の見学時間と展示室の開室時間は別々に確認してください。
+
+[EKŌ-Hausの写真展案内](https://eko-haus.de/eventmanager/ausstellung_guenter-figal/)
+
+冬に訪れる方へ。2026年12月13日から2027年1月6日までは屋内施設が休館し、寺院前の庭も見学できる範囲が限られます。茶会は1月23日分が満席です。2月20日の椅子席茶会は1月14日から書面で申し込めます。氏名と連絡先を添え、早めの申込みも1月14日までは待ちましょう。同日0:00〜9:00の申込みが定員を超えた場合は抽選です。
+
+[EKŌ-Haus 2026年末・2027年始の開館案内](https://eko-haus.de/en/)
+
+[EKŌ-Haus 2027年1月23日の椅子席茶会](https://eko-haus.de/en/eventmanager/2027-01-23_tea-ceremony-on-chairs/)
+
+[EKŌ-Haus 2027年2月20日の椅子席茶会](https://eko-haus.de/en/eventmanager/2027-02-20_tea-ceremony-on-chairs/)
+
+この記事は、デュッセルドルフのEKŌ-Hausで2026年秋に行われた展覧会、茶、着物、書、仏教行事を、予定表ではなく「日本文化をドイツで実践し、伝える場所」という視点から紹介します。日本文化に関心がある人、在住日本人として自文化を別の角度から見たい人向けです。文化講座と宗教行事の違い、所作や空間を見る面白さが分かります。
 
 ## EKŌ-Hausはどんな場所？
 
@@ -98,6 +116,8 @@ EKŌ-Hausは、文化施設、仏教寺院、日本庭園、伝統建築の要�
 事前登録が必要な催しは、送信だけでなく受付確認を受け取って参加確定となる場合があります。日付、開始時刻、対面・オンライン、言語、料金、対象年齢を個別ページで確認します。
 
 特別な服装の知識より、清潔で動きやすく、畳や道具を傷つけないことが基本です。宗教行事や茶会では撮影できる範囲を尋ねます。
+
+境内だけを見たい日も、[恵光ハウスの見学案内](https://eko-haus.de/en/visit/)で公開時間を確認してください。街全体で日本文化に触れたい人には[デュッセルドルフの日本デー](/germany/ja/events/japan-day-duesseldorf/)もあります。
 
 ## まとめ
 

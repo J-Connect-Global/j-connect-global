@@ -27,6 +27,7 @@ jobs:
           import base64, difflib, json, subprocess, re
           from pathlib import Path
           from html import unescape
+          from urllib.parse import unquote
           from html.parser import HTMLParser
 
           def git(*args):
@@ -79,7 +80,7 @@ jobs:
               links = Links()
               links.feed(page)
               lang = path.split('/')[1]
-              assert f'/germany/{lang}/living/germany-train-travel-guide/#長距離列車と地域交通の違い' in links.hrefs, (path, 'train class link')
+              assert f'/germany/{lang}/living/germany-train-travel-guide/#長距離列車と地域交通の違い' in {unquote(h) for h in links.hrefs}, (path, 'train class link', sorted(h for h in links.hrefs if 'germany-train-travel-guide' in h))
               assert f'/germany/{lang}/events/news/db-2027-timetable-family-ticket/' in links.hrefs, (path, 'family train link')
               assert ('通勤区間の列車が対象か分からないときは' if lang == 'ja' else 'If you are unsure whether a train on your commute is covered') in text, (path, 'new guidance')
               missing = set(want['sources']) - links.hrefs

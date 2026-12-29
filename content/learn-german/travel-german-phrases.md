@@ -9,13 +9,15 @@ tags: ["旅行", "駅", "ホテル", "観光案内所", "ドイツ語フレー�
 status: "published"
 published: true
 published_at: "2026-07-19"
-updated_at: "2026-12-28"
+updated_at: "2026-12-29"
 last_verified: "2026-07-19"
 official_sources:
   - title: "DB公式の運休・遅延案内"
     url: "https://www.bahn.de/faq/zugausfall-verspaetung"
   - title: "DB公式：移動に不安がある人の旅行準備・乗降支援（2026年12月28日確認）"
     url: "https://www.bahn.de/service/individuelle-reise/barrierefrei/eingeschraenkte-mobilitaet"
+  - title: "DB公式：旅客の権利と列車指定の解除"
+    url: "https://www.bahn.de/faq/pk/service/buchung/fahrgastrechte"
 canonical_url: "/germany/ja/learn-german/travel-german-phrases/"
 image: "/assets/img/learn-german/travel-german-phrases.webp"
 image_alt: "ホテルの受付で地図を指して道を尋ねる旅行者"
@@ -64,6 +66,8 @@ DB Navigatorの経路を開いて `Meinen Sie diese Verbindung?`（この経路�
 返答が早いときは、*Können Sie mir das bitte in der App zeigen?*（アプリ上で示してもらえますか）と頼み、表示された列車番号と時刻を保存します。
 
 代替の列車を案内されたら、番線だけでなく手元の切符で乗れるかも確認します。切符の条件は種類によって異なるため、経路が表示されたことだけで利用できるとは限りません。
+
+列車指定のある切符（Sparpreisなど）なら、駅員には「Ist die Zugbindung aufgehoben?（列車指定の制限は解除されていますか）」と尋ねます。DBの案内では、列車の運休や、国内旅行で目的地に20分以上遅れて着く見込みなどの場合に列車指定が解除されます。ただしDeutschlandticketなどの大幅割引の地域交通券で、自由にICEへ乗れるという意味ではありません。手元の切符で利用できる列車と、先に別の切符を買う必要があるかを確認しましょう。
 
 | 場面 | ドイツ語 | 日本語 | 返答で聞く語 |
 | --- | --- | --- | --- |

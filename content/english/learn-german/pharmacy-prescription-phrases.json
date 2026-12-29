@@ -258,5 +258,9 @@
   "Ich habe mehrere E-Rezepte. Ich möchte zunächst nur das hier einlösen.（電子処方箋が複数あります。まずはこちらだけを受け取りたいです。）": "Ich habe mehrere E-Rezepte. Ich möchte zunächst nur das hier einlösen. (I have several e-prescriptions. For now, I’d like to redeem just this one.)",
   "連邦保健省：E-Rezeptの受取方法と電子健康保険証（FAQ）": "Federal Ministry of Health: e-prescription redemption and the electronic health card (FAQ)",
   "116117：医師の当番サービスと救急番号の使い分け": "116117: medical on-call service and emergency numbers",
-  "更新: 2026-12-28": "Updated: 2026-12-28"
+  "更新: 2026-12-28": "Updated: 2026-12-28",
+  "連邦健康ポータル：E-Rezeptの印刷物・受取方法と紛失時": "Federal health portal: e-prescription printout, collection methods and loss",
+  "eGKには処方内容そのものは保存されません。医師が処方を電子署名し、専用システムに登録したあと、薬局がカードを使って呼び出します。薬局のカードリーダーではPINは不要ですが、アプリの設定とは別です。紙の印刷物には処方された薬の情報と薬局が読み取るための処方コードが載っています。薬を代理で受け取ってもらう場合は信頼できる相手へ渡し、コードをSNSなどに公開しないでください。紙をなくしても、eGKや対応アプリで受け取るか、診療所に再印刷を頼めます。呼び出せない場合は、薬剤師にカードの読み取りを確認し、診療所に電子署名・登録が済んだかを聞きましょう。": "The eGK does not store the prescription itself. Once the doctor has digitally signed it and it is registered in the dedicated service, the pharmacy can retrieve it using the card. The pharmacy's card reader does not require a PIN, but setting up an app is a separate matter. The paper printout contains information about the prescribed medicine and a prescription code for the pharmacy to scan. If someone collects the medicine for you, give it only to someone you trust and do not post the code on social media. If you lose the printout, you can still use the eGK or a supported app, or ask the practice for a new printout. If retrieval fails, ask the pharmacist to check the card reading and the practice to confirm whether the prescription has been digitally signed and registered.",
+  "最終更新: 2026-12-29": "Last updated: 2026-12-29",
+  "更新: 2026-12-29": "Last updated: 2026-12-29"
 }

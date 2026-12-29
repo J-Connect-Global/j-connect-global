@@ -1,0 +1,54 @@
+name: QA only - E039 Neuss January S28 update
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-e039-january-s28-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/e039-january-s28-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify January transport notice in both languages
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/events/neuss-christmas-markets-2026-guide/index.html','germany/en/events/neuss-christmas-markets-2026-guide/index.html'];
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          assert.ok(changed.every(p=>!p.startsWith('content/')&&!p.startsWith('scripts/')&&!p.startsWith('.github/')),'no unrelated source modifications');
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['2027年1月3日以降のS28','1月3日〜2月4日','20:00〜翌4:00','ノイス中央駅〜デュッセルドルフ中央駅間全体の運休を示す案内ではありません','RegioBahn：S28運行情報（2026年12月29日確認）']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['From 3 January 2027, RegioBahn has announced partial S28 cancellations','Wuppertal Hbf and Düsseldorf-Gerresheim','20:00 to 04:00','entire Neuss Hbf–Düsseldorf Hbf section is closed','RegioBahn: S28 service information (checked 29 December 2026)']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          for(const path of expected){const h=readFileSync(path,'utf8');assert.ok(h.includes('https://regio-bahn.de/aktuelles/'),'official source link');assert.ok(h.includes('article-body'),'article body')}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('NEUSS_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/neuss.patch
+          wc -c /tmp/neuss.patch
+          if [ "$(wc -c < /tmp/neuss.patch)" -le 350000 ]; then
+            printf 'NEUSS_PATCH_START\n'
+            cat /tmp/neuss.patch
+            printf 'NEUSS_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

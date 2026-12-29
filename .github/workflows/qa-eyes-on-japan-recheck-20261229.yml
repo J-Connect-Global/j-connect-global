@@ -1,0 +1,151 @@
+name: Verify bilingual Eyes on Japan programme and venue access recheck
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-eyes-on-japan-recheck-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/eyes-on-japan-recheck-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Record regenerated public files and verify bilingual Eyes on Japan programme and venue access recheck
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = {'assets/data/search-index.json','assets/data/search-index-en.json','sitemap.xml'}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(p in allowed or re.fullmatch(r'germany/(ja|en)/[a-zA-Z0-9_/-]+/index\.html',p) for p in changed), changed
+          expected = json.loads("{\"germany/ja/events/duesseldorf-eyes-on-japan-2027/index.html\":{\"title\":\"デュッセルドルフ日本映画祭2027｜Eyes on Japanの無料上映・チケット・字幕と年齢制限 | J-Connect Germany\",\"h1\":\"デュッセルドルフ日本映画祭2027｜Eyes on Japanの無料上映・チケット・字幕と年齢制限\",\"description\":\"2027年1月8〜24日に開催される第20回日本映画祭。4会場の無料入場方法、12月28日から予約が必要な上映、子どもと見られる作品、字幕別の選び方を整理します。\",\"texts\":[\"2026年12月29日に総領事館の公式プログラム全22回と3会場の個別案内を再確認しました。時刻は現地時間の開演時刻で、字幕と年齢区分は今回の主催者の案内に基づきます。\",\"1月14日の市立博物館（18:00〜21:00予定）では、ドキュメンタリーの前に約30分の自由参加のカラオケがあります。1月22日のHaus der Universität（18:00〜21:30予定）では、上映後にハインリヒ・ハイネ大学の現代日本研究所のアンネッテ・シャート＝ザイフェルト教授（Annette Schad-Seifert）との専門家トークが予定されています。終了時刻は当日の進行で変わる可能性があります。\",\"Black Boxは旧市街の映画博物館内、市立博物館の上映室はBerger AlleeにあるIbach-Saalです。Haus der UniversitätはSchadowplatz、EKŌ-Hausはライン川の西側にあり、1月19日の上映室はEKŌ-Saalです。同じ映画祭でも場所は一つではないので、地図検索には会場名と住所をセットで使いましょう。出発前に公共交通の当日経路と、必要なら段差のないルート・会場内の車いす対応を確認してください。\",\"以下は2026年12月29日に再確認した各会場の一般的な設備・アクセス案内です。映画祭当日の座席や支援の確保を保証するものではありません。\",\"1月19日のEKŌ-Haus（EKŌ-Saal）では『仁太坊』の前に三味線演奏が予定されています。会場の案内では18:00〜20:10、入場無料。12月29日に公式案内を再確認したところ、メール申込は12月28日から受け付けると案内されています。確認返信を受け取るまでは参加確定ではありません。確認した公式案内には残席数の記載がないため、会場に確認してください。連絡先・申込条件は\",\"通常の見学は2027年1月6日まで冬季休館ですが、1月19日の映画祭企画は別に案内されています。休館中に窓口へ直接行くのではなく、公式の映画申込用メールアドレスを利用し、確認返信を待ちましょう。\"],\"sources\":[\"https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html\",\"https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/\",\"https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/20-japanische-filmtage-eyes-on-japan\",\"https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf\",\"https://www.duesseldorf.de/filmmuseum/black-box/das-kino\",\"https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete/zugaenge\",\"https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete\",\"https://www.hdu.hhu.de/kontakt\",\"https://eko-haus.de/ueber-uns/besucherinfo/\"]},\"germany/en/events/duesseldorf-eyes-on-japan-2027/index.html\":{\"title\":\"Düsseldorf’s Japanese Film Festival 2027: Eyes on Japan screenings, free tickets, subtitles and age ratings | J-Connect Germany\",\"h1\":\"Düsseldorf’s Japanese Film Festival 2027: Eyes on Japan screenings, free tickets, subtitles and age ratings\",\"description\":\"The 20th Japanese Film Festival takes place on 8–24 January 2027. Find out how to get free tickets at four venues, which screening requires booking from 28 December, and how to choose films by subtitle language and age rating.\",\"texts\":[\"On 29 December 2026 we rechecked all 22 sessions in the Consulate-General’s official programme and the individual listings for three venues. Times are local start times; subtitle languages and age ratings follow the organisers’ programme for this edition.\",\"At the Stadtmuseum on 14 January (scheduled for 18:00–21:00), guests can join an optional karaoke session of around 30 minutes before the documentary. At Haus der Universität on 22 January (scheduled for 18:00–21:30), the screening is followed by a discussion with Professor Annette Schad-Seifert of Heinrich Heine University’s Institute for Modern Japan. Actual finishing times may vary.\",\"Black Box is inside the Film Museum in the old town; the Stadtmuseum screening takes place in Ibach-Saal on Berger Allee. Haus der Universität is on Schadowplatz, and EKŌ-Haus is on the west side of the Rhine, where the 19 January screening is in EKŌ-Saal. Use the venue name and street address together in your map search. Check public transport for the day and, if needed, step-free access and wheelchair facilities before leaving.\",\"The following general venue facilities and access information was rechecked on 29 December 2026. It does not guarantee a particular seat or assistance during the festival.\",\"The 19 January event at EKŌ-Haus (EKŌ-Saal) includes a shamisen performance before Nitaboh. The venue lists 18:00–20:10 and free admission. On 29 December we rechecked the listing, which says registration by email opens on 28 December. Sending an email does not secure admission until you receive confirmation. The event listing does not give a remaining-seat count; check with the venue. For contact details and registration conditions, check the\",\"Regular visitor tours and visits are closed for the winter break through 6 January 2027, but the 19 January festival event has a separate listing. Use the published film-registration email address and wait for confirmation rather than visiting the venue in person during the closure.\"],\"sources\":[\"https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html\",\"https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/\",\"https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/20-japanische-filmtage-eyes-on-japan\",\"https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf\",\"https://www.duesseldorf.de/filmmuseum/black-box/das-kino\",\"https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete/zugaenge\",\"https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete\",\"https://www.hdu.hhu.de/kontakt\",\"https://eko-haus.de/ueber-uns/besucherinfo/\"]}}")
+          assert set(expected) <= set(changed), changed
+          registry=json.loads(Path('content/registry/events.json').read_text())
+          entry=next(x for x in registry if x['id']=='E045')
+          assert entry['last_verified']=='2026-12-29' and entry['review']['last_reviewed_at']=='2026-12-29' and entry['next_review']=='2027-01-07' and entry['review']['next_review_due']=='2027-01-07'
+          assert entry['published_at']=='2026-12-20' and entry['status']=='published'
+          assert len(entry['official_sources'])==9
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == want['title'], path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want.get('description', field(old, r'<meta name="description" content="([^"]*)"')), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == want['h1'], path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              if want.get('extraImage'):
+                  from collections import Counter
+                  old_images, new_images = Counter(imgs(old)), Counter(imgs(page))
+                  assert not (old_images - new_images), (path, 'existing images lost')
+                  assert new_images - old_images == Counter([want['extraImage']]), (path, 'unexpected extra images')
+              else:
+                  assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, [x for x in want['texts'] if x not in text])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              if want.get('credit'):
+                  assert {want['credit']['source'],want['credit']['license']} <= links.hrefs and want['credit']['author'] in page, (path, 'photo credit missing')
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          class Body(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=False)
+                  self.depth = 0
+                  self.parts = []
+              def handle_starttag(self, tag, attrs):
+                  if self.depth:
+                      self.parts.append((tag, attrs))
+                      self.depth += int(tag == 'div')
+                  elif tag == 'div' and 'article-body' in dict(attrs).get('class', '').split():
+                      self.depth = 1
+              def handle_endtag(self, tag):
+                  if self.depth:
+                      self.parts.append(('/'+tag,))
+                      self.depth -= int(tag == 'div')
+              def handle_data(self, data):
+                  if self.depth:
+                      self.parts.append((data,))
+              def handle_entityref(self, name):
+                  if self.depth:
+                      self.parts.append(('entity', name))
+              def handle_charref(self, name):
+                  if self.depth:
+                      self.parts.append(('char', name))
+          for path in changed:
+              if path.endswith('/index.html') and path not in expected and '/events/index.html' not in path:
+                  a,b=Body(),Body()
+                  a.feed(git('show','HEAD:'+path).decode())
+                  b.feed(Path(path).read_text())
+                  assert a.parts == b.parts, (path, 'unrelated article body changed')
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

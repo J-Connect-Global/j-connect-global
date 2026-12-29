@@ -9,7 +9,7 @@ city: "ドイツ全土"
 location: ""
 event_date: "2026年10月統計・10月30日公表"
 published_at: "2026-11-07"
-updated_at: "2026-11-05"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 next_review: "2027-01-29"
 summary: "連邦雇用庁の2026年10月統計では、登録失業者は295万5,000人、失業率は6.3％でした。前月比4万人減でも、季節調整後は4,000人増、前年同月比では4万4,000人増です。求人と広義の雇用不足指標を分け、求職者が地域・職種の状況を確認する方法を整理します。"
@@ -37,6 +37,8 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/sgb_3/__38.html"
   - title: "法令：社会法典第3編第141条（失業登録）"
     url: "https://www.gesetze-im-internet.de/sgb_3/__141.html"
+  - title: "連邦雇用庁：2026年11月の労働市場（11月27日）"
+    url: "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
 image: "/assets/img/events/germany-labour-market-october-2026.webp"
 image_alt: "ドイツのオフィスへ採用面接に向かう求職者"
 image_caption: "AI生成の編集イメージ。ドイツのオフィスへ採用面接に向かう求職者。"
@@ -139,6 +141,6 @@ image_credit: "J-Connect"
 - [法令：社会法典第3編第38条（求職登録）](https://www.gesetze-im-internet.de/sgb_3/__38.html)
 - [法令：社会法典第3編第141条（失業登録）](https://www.gesetze-im-internet.de/sgb_3/__141.html)
 
-追記（2026年12月26日）。11月の登録失業者は293万6,000人、失業率は6.2％でした。10月より1万9,000人減りましたが、季節調整後は9,000人増えました。求人を比べるときも、同じ地域と職種を選び、季節調整の有無をそろえてください。
+追記（2026年12月29日）。11月27日の連邦雇用庁発表では、11月の登録失業者は293万6,000人、失業率は6.2％でした。10月より1万9,000人減りましたが、季節調整後は9,000人増え、前年同月より5万1,000人多い状態です。登録求人は64万6,000件（前年同月より2万3,000件増）、求人指数BA-Xは10月と同じ102ポイントでした。失業者数と登録求人の違いを踏まえ、自分の地域・職種の求人を同じ条件で比較してください。
 
 [連邦雇用庁の11月の労働市場統計](https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026)

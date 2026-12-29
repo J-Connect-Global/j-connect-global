@@ -75,5 +75,13 @@
   "11月の電力価格の例": "November electricity example",
   "を並べ、輸入時点の価格と家庭の請求額を別の欄に書くと、どの段階の値動きかが見えてきます。": ". Put import prices and household bills in separate columns to see where each change occurred.",
   "前年6月を100とすると、今年6月は106.1です。一方、今年5月を100と置き直すと、6月は99.3になります。違う基準で同じ月を見ているので、前年より高く、前月より安いという結果は両立します。": "With June last year set to 100, this June comes to 106.1. Reset the base to 100 in May this year and June comes to 99.3. The two comparisons use different starting points, so imports can cost more than a year ago but less than a month ago.",
-  "連邦統計局の6月の輸入物価": "Destatis June import prices"
+  "連邦統計局の6月の輸入物価": "Destatis June import prices",
+  "輸入農産物": "Imported agricultural products",
+  "輸入食品": "Imported food",
+  "農産物の輸入段階の指数": "Price index at the agricultural import stage",
+  "店頭の食品すべてが安くなるという意味ではない": "This does not mean all retail food prices fell",
+  "-6.5％": "-6.5%",
+  "-6.4％": "-6.4%",
+  "6月の輸入農産物は前年同月比6.5％低下し、輸入食品は6.4％低下しました。別々に集計された輸入段階の指数です。加工、冷蔵、包装、人件費、店舗費用が上がれば、レシートの合計は下がらないことがあります。季節や産地も異なるため、よく買う品目を数か月で比べるほうが役立ちます。": "In June, agricultural import prices fell 6.5% from a year earlier and food import prices fell 6.4%. They are separate indices measured at the import stage. Processing, refrigeration, packaging, labour and premises costs can still keep retail bills high. Season and origin also matter, so compare items you buy regularly over several months.",
+  "最終更新: 2026-12-29": "Updated: 2026-12-29"
 }

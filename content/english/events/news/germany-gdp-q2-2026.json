@@ -85,5 +85,19 @@
   "と同じく、比較期間をそろえるのが第一歩です。": ".",
   "発表日が違う数字を比べるときは、比較対象の四半期と調整方法が同じかを確かめましょう。家計への影響をみるには、GDPに加えて失業、求人、消費者物価、実質賃金の動きも役立ちます。": "When comparing releases, check the reference quarter and the adjustments used. To assess household conditions, read GDP alongside unemployment, vacancies, consumer prices and real wages.",
   "7月30日の速報では前期比0.2％増でしたが、8月25日の詳細発表では0.3％増に改定されました。差は0.1ポイントです。以下の表は速報時点の数字で、9月30日の訂正は国民所得の計算に関するものです。": "The 30 July flash estimate put quarterly growth at 0.2%. The detailed release on 25 August revised it to 0.3%, a difference of 0.1 percentage points. The table below records the flash figures. The correction dated 30 September concerned the calculation of national income.",
-  "連邦統計局の第2四半期詳細発表と訂正箇所": "Destatis detailed second-quarter release and correction"
+  "連邦統計局の第2四半期詳細発表と訂正箇所": "Destatis detailed second-quarter release and correction",
+  "7月30日の速報では前期比0.2％増でしたが、8月25日の詳細発表で0.3％増に改定されました。前年同期比（価格・暦調整済み）も0.9％増から1.0％増へ改定されました。下の表は詳細発表の数字です。9月30日の訂正は国民所得の計算に関するものです。": "The 30 July flash estimate put quarterly growth at 0.2%; the detailed release on 25 August revised it to 0.3%. Year-on-year growth, adjusted for prices and calendar effects, was also revised from 0.9% to 1.0%. The table uses the detailed release. The 30 September correction concerned the calculation of national income.",
+  "この記事は、ドイツの国内総生産（GDP）が2026年4〜6月期に0.3％増えたという改定後の数字を、働く人や家庭の暮らしに引き寄せて読むための解説です。「景気が良くなったのか」「求人や給料もすぐ増えるのか」が気になる人に向け、数字が示すことと示さないことを分けます。": "Germany's real GDP grew 0.3% in the second quarter of 2026 after the revision. Does this mean job openings or salaries will rise? Here is how to read the figure and which indicators come closer to the decisions workers and households face.",
+  "ドイツ連邦統計局の8月25日の詳細発表によると、2026年第2四半期の実質GDPは前期比で0.3％増（価格・季節・暦調整済み）、前年同期比で1.0％増（価格・暦調整済み）でした。": "According to the detailed Destatis release of 25 August, real GDP in Q2 2026 rose 0.3% quarter on quarter (price-, seasonally and calendar-adjusted) and 1.0% year on year (price- and calendar-adjusted).",
+  "8月25日の詳細発表": "Detailed release, 25 August",
+  "+0.3％": "+0.3%",
+  "+1.0％": "+1.0%",
+  "詳細発表では、輸出の動きが成長の主な要因と説明されています。速報後に小売・卸売の売上高や6月の商品輸出の情報が加わり、見通しが上方修正されました。GDPの伸びは、国内の家計消費や全産業が同じように伸びたことを意味しません。": "Destatis attributed growth mainly to exports in the detailed release. Additional retail and wholesale turnover data and information about June goods exports led to an upward revision. Aggregate GDP growth does not mean household consumption or every industry grew at the same pace.",
+  "GDPは、国内で一定期間に生み出された物やサービスの付加価値をまとめた数字です。国全体の活動が前の四半期より少し拡大したことは分かりますが、すべての会社、地域、家庭が0.3％豊かになったという意味ではありません。": "GDP measures the value added by goods and services produced in a country over a given period. Economic output grew slightly from the previous quarter. This does not imply that every company, region or household became 0.3% better off.",
+  "現在の仕事に不安がある人も、0.3％という一つの数字から退職や大きな買い物を急がないでください。会社からの説明、労働時間、受注、組織変更など自分に近い情報と合わせて判断します。": "If your job feels uncertain, do not base resignation or a major purchase on a single 0.3% figure. Consider company announcements, working hours, orders and organisational changes.",
+  "2026年4〜6月期の詳細発表で示された0.3％増は、ドイツ経済が前期よりわずかに拡大したことを示します。好景気の宣言でも、各家庭の収入予測でもありません。国全体の方向を知る材料として受け止め、仕事は業界と求人、家計は賃金と物価という、より身近な数字で判断してください。": "The detailed 0.3% figure for April to June shows a small expansion from the previous quarter. It is not a declaration of prosperity or a forecast of household income. Use it for national context; look at sector-specific hiring for job decisions and wages and prices for household budgets.",
+  "本記事は8月25日の詳細発表に基づきます。国民経済計算は後続の発表で改定される可能性があり、個別の雇用・投資・家計判断を保証するものではありません。": "This article uses the detailed release of 25 August. National accounts may be revised in later releases; aggregate data cannot predict an individual's employment, investment or household finances.",
+  "ドイツ連邦統計局：2026年第2四半期GDP詳細発表（8月25日・9月30日訂正）": "Destatis: Detailed Q2 2026 GDP release (25 August, corrected 30 September)",
+  "最終更新: 2026-12-29": "Updated: 2026-12-29",
+  "2026年第2四半期（詳細発表）": "Q2 2026 (detailed release)"
 }

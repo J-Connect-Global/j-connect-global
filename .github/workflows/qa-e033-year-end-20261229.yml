@@ -16,6 +16,7 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           persist-credentials: false
+          fetch-depth: 3
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
@@ -41,7 +42,7 @@ jobs:
           sources = ['https://hafen-weihnachtsmarkt.de/de/besuch','https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf','https://www.kerststadvalkenburg.nl/te-doen/kerstmarkt-gemeentegrot/','https://www.kerststadvalkenburg.nl/te-doen/kerstmarkt-fluweelengrot/','https://www.visitmaastricht.com/en/agenda/1586559747/christmas-market-2']
           reg = json.loads(Path('content/registry/events.json').read_text())
           entry = next(x for x in reg if x['id']=='E033')
-          baseline = json.loads(git('show','HEAD^:content/registry/events.json'))
+          baseline = json.loads(git('show','0526c66319606d2f3699330ad4d2add8b1bac355:content/registry/events.json'))
           old_entry=next(x for x in baseline if x['id']=='E033')
           assert [x['id'] for x in reg]==[x['id'] for x in baseline]
           assert all(a==b for a,b in zip(reg,baseline) if a['id']!='E033')

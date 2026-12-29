@@ -652,7 +652,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "アーヘン",
@@ -773,6 +773,10 @@
       {
         "title": "センター・シャルルマーニュ｜開館時間と入館料（2026年12月28日確認）",
         "url": "https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/"
+      },
+      {
+        "title": "アーヘン大聖堂｜2027年の子ども向けツアー、対象年齢と料金（2026年12月29日確認）",
+        "url": "https://www.aachenerdom.de/2026/11/26/domfuehrungen-fuer-kinder-tickets-fuer-2027-ab-sofort-freigeschaltet/"
       }
     ],
     "disclaimer_type": "tourism",
@@ -1648,7 +1652,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-15",
     "tags": [
       "ハンブルク",
@@ -1775,6 +1779,18 @@
       {
         "title": "ハンブルク市｜パーク・フィクションの住民参加と公園の設計（2026年12月15日確認）",
         "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/hamburgs-gruen/parkanlagen/park-fiction-278948"
+      },
+      {
+        "title": "国際海事博物館｜12月31日・1月1日の開館、料金、アクセス（2026年12月29日確認）",
+        "url": "https://imm-hamburg.de/preise-infos/"
+      },
+      {
+        "title": "国際海事博物館｜家族向け案内、見学時間とバリアフリー（2026年12月29日確認）",
+        "url": "https://imm-hamburg.de/faq/"
+      },
+      {
+        "title": "hvv｜2026年大晦日・元日の地下鉄・港湾フェリー特別ダイヤ（2026年12月29日確認）",
+        "url": "https://www.hvv.de/resource/blob/188114/3154e7bf93723c7bb884876afc5b51ab/PM261217_Sonderfahrplan.pdf#page=2"
       }
     ],
     "disclaimer_type": "tourism",
@@ -2198,7 +2214,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ブリュッセル",
@@ -2237,6 +2253,26 @@
       {
         "title": "ブリュッセル観光局：ジュ・ド・バル広場の古物市（2026年12月27日確認）",
         "url": "https://www.visit.brussels/en/visitors/venue-details.Flea-market-on-the-Jeu-de-Balle-Square.270993"
+      },
+      {
+        "title": "ブリュッセル市立博物館：大晦日・元日と改修休館（2026年12月29日確認）",
+        "url": "https://www.brusselscitymuseum.brussels/en/"
+      },
+      {
+        "title": "アトミウム公式：祝日の開館・最終入場（2026年12月29日確認）",
+        "url": "https://atomium.be/atomium-opening_hours"
+      },
+      {
+        "title": "アトミウム公式：地下鉄でのアクセス（2026年12月29日確認）",
+        "url": "https://atomium.be/atomium-access"
+      },
+      {
+        "title": "アトミウム公式：見学ルート・ベビーカー・入場待ち（2026年12月29日確認）",
+        "url": "https://atomium.be/atomium-tour_and_rules"
+      },
+      {
+        "title": "Winter Wonders公式：会期・営業時間（2026年12月29日確認）",
+        "url": "https://www.winterwonders.be/en/practical-info"
       }
     ],
     "disclaimer_type": "tourism",
@@ -2350,7 +2386,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-15",
     "tags": [
       "ミュンヘン",
@@ -2601,7 +2637,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "コペンハーゲン",
@@ -2640,6 +2676,30 @@
       {
         "title": "Designmuseum Danmark - Accessibility",
         "url": "https://designmuseum.dk/en/accessibility/"
+      },
+      {
+        "title": "地下鉄M2：空港から中心部への行き方（2026年12月29日確認）",
+        "url": "https://m.dk/en/travel-with-the-metro/city-express-the-easiest-ways-to-travel/"
+      },
+      {
+        "title": "コペンハーゲン空港：鉄道の乗り場（2026年12月29日確認）",
+        "url": "https://public.cph.dk/en/parking-transport/bus-train-metro-taxi/train"
+      },
+      {
+        "title": "DOT：City Pass Smallの対象ゾーン（2026年12月29日確認）",
+        "url": "https://dinoffentligetransport.dk/en/find-tickets/day-tickets/city-pass"
+      },
+      {
+        "title": "メトロ：空港加算と切符（デンマーク語）（2026年12月29日確認）",
+        "url": "https://m.dk/da/rejs-med-metroen/billetter/"
+      },
+      {
+        "title": "メトロ運営会社：空港加算の適用・City Passの扱い（2026年12月29日確認）",
+        "url": "https://metroselskabet.dk/en/contact-and-press/press/press-releases/surcharge-introduced-on-bus-metro-and-train-journeys-to-copenhagen-airport-from-17-january/"
+      },
+      {
+        "title": "DOT：2027年料金表、3ゾーン券とCity Pass Small（2026年12月29日確認）",
+        "url": "https://dinoffentligetransport.dk/media/cs0dcfu2/dot-takstblad-2027.pdf#page=9"
       }
     ],
     "disclaimer_type": "tourism",
@@ -3073,7 +3133,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-15",
     "tags": [
       "デュッセルドルフ",
@@ -3123,6 +3183,14 @@
       {
         "title": "テイラーズ博物館｜2026年末と2027年料金（2026年12月23日確認）",
         "url": "https://teylersmuseum.nl/en/plan-your-visit"
+      },
+      {
+        "title": "モンシャウ・赤い家｜開館・料金・階段（2026年12月29日確認）",
+        "url": "https://rotes-haus-monschau.de/besucherinfos/"
+      },
+      {
+        "title": "モンシャウ観光局｜散策路15「Der Rote Faden」（2026年12月29日確認）",
+        "url": "https://www.monschau.de/pdf/tourismus/wanderweg-nr.-15-druckdatei.pdf?cid=15v#page=2"
       }
     ],
     "disclaimer_type": "tourism",
@@ -10083,7 +10151,7 @@
       "子連れ",
       "NRW発"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "strasbourg-weekend-trip",
       "brussels-weekend-trip",
@@ -10110,6 +10178,14 @@
       {
         "title": "www.visitbruges.be｜市観光局のマーケット案内",
         "url": "https://www.visitbruges.be/en/winter-glow/christmas-markets"
+      },
+      {
+        "title": "Visit Bruges｜大みそかの夜間交通と1月2・3日の割引券（2026年12月29日確認）",
+        "url": "https://www.visitbruges.be/en/winter-glow/mobility"
+      },
+      {
+        "title": "Visit Bruges｜1月30・31日のウミの行列（2026年12月29日確認）",
+        "url": "https://www.visitbruges.be/en/winter-glow/winter-giant"
       }
     ],
     "image": "/assets/img/living/europe-christmas-cities-from-nrw.webp",
@@ -10146,7 +10222,7 @@
       "NRW",
       "冬景色"
     ],
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "nrw-nature-relax-guide",
       "rhine-river-relax-guide",
@@ -10181,6 +10257,10 @@
       {
         "title": "ヴィンターベルク観光局｜カーラー・アステンのライブカメラ",
         "url": "https://www.winterberg.de/service-kontakt/wetter-webcams/"
+      },
+      {
+        "title": "デュイスブルク北景観公園｜路面・車いす対応駐車区画・設備（2026年12月29日確認）",
+        "url": "https://www.landschaftspark.de/besucherinformationen/barrierfreiheit/"
       }
     ],
     "image": "/assets/img/living/nrw-winter-scenic-day-trips.webp",

@@ -14,7 +14,7 @@ official_sources:
     url: "https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Update-Fahrplan-2027-14109180"
   - title: "Deutsche Bahn：ハノーファー―ベルリンの迂回・所要時間（2026年12月10日確認）"
     url: "https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065470"
-  - title: "Deutsche Bahn：家族券の商品案内・近郊鉄道を含めた場合の料金（2026年12月12日確認）"
+  - title: "Deutsche Bahn：家族券の料金、販売枠、購入期限と取消条件（2026年12月29日確認）"
     url: "https://www.bahn.de/angebot/kinder/familienticket"
 related_articles: ["germany-train-travel-guide","deutschlandticket-2027-price-consent","cologne-antwerp-direct-ice-2026","deutsche-bahn-delays-why"]
 city: "ドイツ全土"
@@ -27,7 +27,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-19"
-updated_at: "2026-12-12"
+updated_at: "2026-12-29"
 last_verified: "2026-12-12"
 canonical_url: "/germany/ja/events/news/db-2027-timetable-family-ticket/"
 official_url: "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065322"
@@ -66,6 +66,10 @@ Deutsche Bahn（DB）は2027年ダイヤの予約を10月14日に始めました
 
 また、対象列車、変更・取消条件、希望列車の座席がまとまって取れるかは、実際の購入画面で確認します。往路と復路を同じ旅行として使えるかも、支払い前に見ておきたい点です。
 
+家族券は販売枠が限られ、混雑する列車では購入できない場合があります。DBの案内では旅行開始日の2日前まで購入でき、公式サイト、DB Navigator、有人窓口で取り扱っています。取消は最初の有効日の前日まで、10ユーロの手数料を差し引いたバウチャーでの払い戻しです。年末年始は候補の列車で早めに空席と合計金額を確認し、条件に合わない場合は通常の乗車券や別の発時刻も比較しましょう。
+
+[DB公式｜家族券の販売枠・購入期限・取消条件（2026年12月29日確認）](https://www.bahn.de/angebot/kinder/familienticket)
+
 ## 通勤・通学向けの長距離定期も値下げ
 
 DBは、定期契約ではない長距離の月間券と学生向け月間券を10月21日から25％値下げするとしています。ICEやICを特定区間で繰り返し使う人には、単発券やDeutschlandticketとは別の比較候補になります。
@@ -81,6 +85,8 @@ Deutschlandticketは主に地域交通向けで、通常のICE・ICは対象外�
 ハンブルク―NRW間では、工事に伴い新ダイヤ期間を通じてICE Sprinterが3往復から2往復に減り、一部の発車時刻も変わります。
 
 [DBの12月6日追加発表](https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Update-Fahrplan-2027-14109180)（2026年12月10日確認）。列車ごとの時刻・経路は[DB Navigator・公式検索](https://www.bahn.de/)で確認してください。
+
+帰りの接続も、予定日と目的駅を入れて[ドイツ鉄道のアプリ・乗換案内](/germany/ja/living/germany-train-travel-guide/#公式アプリを-切符売り場-だけにしない)で確認できます。地域列車の区間に既存の定期券を使うなら、購入前に利用区間と[Deutschlandticketの2027年切替条件](/germany/ja/events/news/deutschlandticket-2027-price-consent/)をそれぞれ確認してください。
 
 ## 国際列車は一日320本超へ
 

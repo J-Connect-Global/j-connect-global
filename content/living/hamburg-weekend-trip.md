@@ -8,7 +8,7 @@ summary: "1日目は内アルスター湖から市庁舎、倉庫街、エルプ
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-24"
+updated_at: "2026-12-29"
 last_verified: "2026-12-15"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/hamburg-weekend-trip/"
@@ -68,6 +68,12 @@ official_sources:
     url: "https://hhla.de/the-power-of-networks/automatisierung/ctb-hamburg-container-terminal-burchardkai"
   - title: "ハンブルク市｜パーク・フィクションの住民参加と公園の設計（2026年12月15日確認）"
     url: "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/hamburgs-gruen/parkanlagen/park-fiction-278948"
+  - title: "国際海事博物館｜12月31日・1月1日の開館、料金、アクセス（2026年12月29日確認）"
+    url: "https://imm-hamburg.de/preise-infos/"
+  - title: "国際海事博物館｜家族向け案内、見学時間とバリアフリー（2026年12月29日確認）"
+    url: "https://imm-hamburg.de/faq/"
+  - title: "hvv｜2026年大晦日・元日の地下鉄・港湾フェリー特別ダイヤ（2026年12月29日確認）"
+    url: "https://www.hvv.de/resource/blob/188114/3154e7bf93723c7bb884876afc5b51ab/PM261217_Sonderfahrplan.pdf#page=2"
 
 image: "/assets/img/living/hamburg-weekend-trip.webp"
 image_alt: "ハンブルクの赤れんがの倉庫の間を流れる運河に夕日が映る"
@@ -160,6 +166,14 @@ image_credit: "Tony Webster / Wikimedia Commons / CC BY 2.0"
 
 通常券は大人€22、16歳未満€13。保護者同伴で身長1m未満の子どもは無料です。[入館料（2026年12月27日確認）](https://www.miniatur-wunderland.com/visiting/plan-your-visit/admission-fees)
 
+### 元日の朝から屋内で過ごすなら
+
+2027年1月1日に倉庫街へ行くなら、国際海事博物館（Internationales Maritimes Museum）は10:00〜18:00に開館予定です。倉庫街博物館が開く正午まで待たずに入館したいときや、船の模型と航海の歴史をじっくり見たいときの候補です。12月31日は終日休館なので、大晦日は上記のミニチュア館の入場枠を確認してください。
+
+大人€18。家族券は大人1人と6〜17歳の子ども最大4人で€21、大人2人と同条件の子どもで€38、6歳未満は無料です。16歳未満は大人の同伴が必要。展示は9フロアあり、博物館は2〜3時間の見学を勧めています。エレベーター2基と車いす対応トイレ、各階の休憩席もあります。U4のÜberseequartier駅から約450m、⑤エルプフィルハーモニーへは徒歩約15分なので、見学後にプラザへ向かう順番も選べます。
+
+[国際海事博物館｜12月31日・1月1日の開館、料金、アクセス（2026年12月29日確認）](https://imm-hamburg.de/preise-infos/) · [国際海事博物館｜家族向け案内、見学時間とバリアフリー（2026年12月29日確認）](https://imm-hamburg.de/faq/)
+
 ## ⑤ エルプフィルハーモニー｜倉庫とガラスの間に上がる [Google マップ](https://www.google.com/maps/search/?api=1&query=53.5412491%2C9.9841054)
 
 :::photo-gallery
@@ -193,6 +207,14 @@ image_credit: "Tony Webster / Wikimedia Commons / CC BY 2.0"
 2日目の朝は、緑の丸屋根の塔を目印に船着き場へ。港めぐりの観光船を意味する Hafenrundfahrt と、公共交通のフェリー Fähre が同じ一帯から出ます。公共フェリー62番は行き先表示 Finkenwerder を確認。通常はBrücke 3ですが、日付によって桟橋が変わります。
 
 **冬の乗り場と年末ダイヤ**　hvvの[62番の時刻表（PDF）（2026年12月26日確認）](https://www.hvv.de/resource/blob/146504/caf0847d0f44b3af4e62bdd93e399242/hvv_linienfahrplan_F62.pdf)では2027年2月14日〜3月21日、⑥の発着はBrücke 1（1番桟橋）です。大晦日は[HADAGの特別ダイヤ案内（2026年12月26日確認）](https://hadag.de/de/linien/)に従い、hvvの乗換検索で実際に乗る日時と帰りの便を確認します。
+
+### 大晦日は62番と72番を区別して帰りの便を決める
+
+12月31日の62番は、hvvの案内では5:45〜6:45が30分間隔、6:45〜19:15が15分間隔、19:45〜23:45が30分間隔、23:45〜翌1:45が60分間隔です。実際の時刻は乗り場ごとに異なります。エーフェルゲンネから戻るときは、出発停留所をNeumühlen/Övelgönneに設定し、日付をまたぐ場合は1月1日を指定してください。
+
+大晦日はエルプフィルハーモニーへ渡る72番が運休です。倉庫街からプラザへは徒歩で向かい、17:30の最終入場より前の枠を選びましょう。船を降りた後の帰りはランドゥングスブリュッケン駅のU3も候補です。元日は日曜・祝日ダイヤが適用されます。
+
+[hvvの年末年始特別ダイヤ（PDF）](https://www.hvv.de/resource/blob/188114/3154e7bf93723c7bb884876afc5b51ab/PM261217_Sonderfahrplan.pdf#page=2)
 
 船が岸を離れたら、川の両側を見比べましょう。北岸では魚市場の競り場の建物やドックランドのオフィスビルが近づき、対岸にはブローム・ウント・フォスの造船所のドックが見えます。大きな船が来ていない時間も、岸に沿ってどこまでドックが延びているのかを追うと、その規模が分かります。
 

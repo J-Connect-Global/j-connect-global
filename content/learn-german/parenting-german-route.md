@@ -11,7 +11,7 @@ last_verified: "2026-12-26"
 tags: ["子育て","Kita","A2"]
 canonical_url: "/germany/ja/learn-german/parenting-german-route/"
 image_caption: "AI生成の編集イメージ。ドイツの家庭で朝の通園や学校の準備をする親子。"
-updated_at: "2026-12-26"
+updated_at: "2026-12-29"
 next_review: "2027-06-26"
 official_sources: [{"title":"連邦家庭ポータルの保育先検索案内","url":"https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung/wie-finde-ich-einen-kita-platz--155596"}]
 image: "/assets/img/learn-german/parenting-german-route.webp"
@@ -108,6 +108,14 @@ Am Freitag, den 20. November, machen wir einen Ausflug. Bitte bringen Sie eine T
 :::
 
 電話では子どもの受診について、受付に必要な情報を確認してください。このページは語学練習であり、診断や医療上の判断をするための記事ではありません。
+
+## 変更のお知らせを読んで返事を書く
+
+架空のお知らせです。「Der Ausflug fällt am Donnerstag aus. Die Kinder werden wie gewohnt betreut. Bitte geben Sie uns bis Mittwoch Bescheid, falls Ihr Kind an diesem Tag nicht kommt.」
+
+答え合わせ：中止されたのは木曜の遠足で、通常の保育はあります。水曜までに返事が必要なのは、木曜に子どもが来ない場合です。ausfallen（中止になる）と wie gewohnt（いつもどおり）を読み分けましょう。
+
+欠席する設定なら「Vielen Dank für die Information. Mein Kind kommt am Donnerstag nicht.（お知らせありがとうございます。子どもは木曜お休みします）」と書きます。日付や曜日が元のお知らせと合っているか、自分で確認してから送信する練習です。
 
 ## 次に進むステップ
 

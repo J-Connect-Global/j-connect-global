@@ -17,7 +17,7 @@ image: "/assets/img/learn-german/landlord-housing-email-phrases.webp"
 image_alt: "ドイツの住まいで大家さんと話し合う入居者のイメージ"
 image_credit: "J-Connect"
 official_sources: [{"title":"消費者センターの内見教材（2026年12月26日確認）","url":"https://www.verbraucherzentrale.de/media/21087/download?file=Baustein_5_komplett.pdf#page=8"}]
-updated_at: "2026-12-26"
+updated_at: "2026-12-28"
 ---
 
 # 大家・管理会社へのドイツ語｜内見・修理・書類・退去のメールと実践会話
@@ -115,7 +115,7 @@ Warmmiete の金額だけでは、電気代や暖房などのどの費用が含�
 
 > Sehr geehrte Damen und Herren,
 >
-> seit [Datum] funktioniert [kurze Beschreibung] in meiner Wohnung in [Adresse] nicht richtig. Das Problem betrifft [Raum oder Gerät].
+> seit [Datum] gibt es in meiner Wohnung in [Adresse] ein Problem mit der Heizung. Der Heizkörper im Schlafzimmer bleibt kalt.
 >
 > Könnten Sie bitte eine Reparatur veranlassen und mir einen möglichen Termin nennen? Ich bin am [Datum] von [Uhrzeit] bis [Uhrzeit] zu Hause.
 >
@@ -124,9 +124,15 @@ Warmmiete の金額だけでは、電気代や暖房などのどの費用が含�
 > Mit freundlichen Grüßen
 > [Name]
 
-日本語：[日付]から[住所]の住居で[問題]が正常に機能していません。[場所・設備]に関する問題です。修理を手配し、候補日時を教えてください。[日付][時間帯]は在宅しています。
+日本語：[日付]から[住所]の住居で暖房の不具合があります。寝室の暖房が温まりません。修理を手配し、候補日時を教えてください。[日付]の[開始時刻]から[終了時刻]まで在宅しています。
 
 写真を実際に添付した場合だけ「Ich habe Fotos beigefügt.（写真を添付しました）」を加えてください。発生日・場所・症状が分かるように書き、添付ファイルに不要な個人情報が写り込んでいないか確認しましょう。
+
+### 修理メールを書く練習
+
+1. 洗面台の水漏れを伝えるとします。件名は「Wasser tritt unter dem Waschbecken aus – Wohnung [Adresse]」に変えます。
+2. 本文の最初の2文を、水漏れの場所と発生日を伝える文に置き換えます。例えば「Seit gestern tritt unter dem Waschbecken Wasser aus.（昨日から洗面台の下から水が漏れています）」です。
+3. 最後に、在宅できる日と時間帯を埋めます。日付・状況・希望する対応の3点を、メールだけで担当者が把握できるか確認します。
 
 ## 会話例2：暖房の不具合について連絡する
 

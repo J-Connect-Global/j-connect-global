@@ -8,7 +8,7 @@ summary: "ブリュッセルを、ギルドの広場、職人街、多言語社�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-27"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/brussels-weekend-trip/"
@@ -24,6 +24,16 @@ official_sources:
     url: "https://fine-arts-museum.be/en/visit/planning-my-visit/visitors-requiring-assistance"
   - title: "ブリュッセル観光局：ジュ・ド・バル広場の古物市（2026年12月27日確認）"
     url: "https://www.visit.brussels/en/visitors/venue-details.Flea-market-on-the-Jeu-de-Balle-Square.270993"
+  - title: "ブリュッセル市立博物館：大晦日・元日と改修休館（2026年12月29日確認）"
+    url: "https://www.brusselscitymuseum.brussels/en/"
+  - title: "アトミウム公式：祝日の開館・最終入場（2026年12月29日確認）"
+    url: "https://atomium.be/atomium-opening_hours"
+  - title: "アトミウム公式：地下鉄でのアクセス（2026年12月29日確認）"
+    url: "https://atomium.be/atomium-access"
+  - title: "アトミウム公式：見学ルート・ベビーカー・入場待ち（2026年12月29日確認）"
+    url: "https://atomium.be/atomium-tour_and_rules"
+  - title: "Winter Wonders公式：会期・営業時間（2026年12月29日確認）"
+    url: "https://www.winterwonders.be/en/practical-info"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
@@ -36,6 +46,14 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ブリュッセルの冬の催しは、2026年12月31日と最終日の2027年1月3日は18時に閉まります。夕方に着いたら、まず公式地図で目当ての屋台を一つ選びましょう。会場ごとに時間の違う催しは、当日のプログラムで確認できます。
 
 [会場地図と営業時間](https://www.winterwonders.be/en/practical-info) · [日別プログラム](https://www.winterwonders.be/en)
+
+**年末年始の屋内見学（2026年12月29日確認）**
+
+- **12月31日**はグラン・プラスの市立博物館が16時閉館。館内も見たいなら先に博物館へ行き、18時に閉まる冬の催しへ向かいましょう。途中で雨が降ったら近くの王室回廊に入れます。
+- **1月1日**は市立博物館が休館。中心部だけならグラン・プラスの建築と屋根付きの王室回廊へ。午後にアトミウムを訪ねるなら、De Brouckère駅から地下鉄1号線でBeekkantへ、6号線に乗り換えてHeysel／Heizel駅へ。施設は12:00〜18:00、最終入場17:30です。
+- **子連れ・移動に制約がある場合**は、アトミウムの展望球への往復はエレベーターですが、展示ルートには階段とエスカレーターがあります。ベビーカーはチケット棟の所定の場所に預けます。オンライン券で券売所の列を省けても入場待ちは別です。年始は早めに到着し、階段が難しい方は見学範囲を施設に確認してください。
+
+[市立博物館：年末年始の開館案内](https://www.brusselscitymuseum.brussels/en/) · [アトミウム：祝日の開館・最終入場](https://atomium.be/atomium-opening_hours) · [アトミウム：地下鉄アクセス](https://atomium.be/atomium-access) · [アトミウム：見学と入場ルール](https://atomium.be/atomium-tour_and_rules)
 
 ![Bruxelles-CentralからMont des Arts、Grand-Place、Galeries Royalesを巡る観光案内図](/assets/images/living/brussels-weekend-trip-guide-map-v2.webp "ブリュッセル中心部の徒歩ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
@@ -72,7 +90,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![王室回廊のガラス屋根と時計のあるアーチ](/assets/images/living/brussels-royal-galleries-roof-2026-commons.webp "王室回廊の建築上部（2026年7月撮影、建築の見所に合わせて切り出し）。")
 
-市立博物館を訪れる予定の方は注意：公式案内では改修準備のため2027年1月4日〜3月1日は全館休館、3月2日から一部の展示を再開予定です（2026年12月15日確認）。美術館や王室回廊への変更も検討してください。同館は階段での移動が必要で、エレベーターはありません。
+市立博物館は改修準備のため2027年1月4日〜3月1日は全館休館、3月2日から地上階と一つ上の階の展示を再開予定です（2026年12月29日確認）。王室回廊や美術館への変更も検討してください。同館は入口と上階への移動に階段が必要で、エレベーターはありません。
 
 - [ブリュッセル市立博物館：改修・開館・アクセス案内](https://www.brusselscitymuseum.brussels/en/)
 

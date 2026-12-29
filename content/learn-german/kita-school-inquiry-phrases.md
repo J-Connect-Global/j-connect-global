@@ -13,7 +13,7 @@ tags: ["Kita","学校","メール"]
 canonical_url: "/germany/ja/learn-german/kita-school-inquiry-phrases/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 official_sources: [{"title":"デュッセルドルフ市のKita-Navigator利用案内（2026年12月26日確認）","url":"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/5237/show"}]
-updated_at: "2026-12-26"
+updated_at: "2026-12-29"
 ---
 
 # Kita・学校への問い合わせで使うドイツ語｜空き確認・見学・待機リスト・メール
@@ -216,6 +216,14 @@ Kita・Tagespflege（保育ママ）への相談と学校への入学・転入�
 - 施設の指示に沿って必要情報だけを送る。
 
 例えば、[デュッセルドルフ市のKita-Navigator案内](https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/5237/show)には Vormerkung という語が出てきます。「Ist unsere Vormerkung bei Ihnen eingegangen?（希望登録は届いていますか）」と受け付けを確認し、入園の可否は「Wann erfahren wir, ob wir einen Platz bekommen?（入園できるかはいつ分かりますか）」と別に尋ねましょう。
+
+### 返事を受け取ったら、次の一手を選ぶ
+
+練習用の返答です。「Wir haben Ihre Anfrage erhalten. Eine Zusage können wir Ihnen noch nicht geben.」は、問い合わせは受け付けたが、まだ入園を確約できないという意味です。
+
+返事の練習では「Vielen Dank für Ihre Rückmeldung. Können Sie mir sagen, wann ich wieder nachfragen darf?（ご返信ありがとうございます。いつ頃改めて問い合わせてもよいか教えてください）」と聞きます。返答を読んだら、次に連絡する目安をメモします。
+
+逆に「Wir können Ihnen einen Platz anbieten. Bitte bestätigen Sie bis Freitag.」と返ってきたら、今度は受入れの提案と返信期限が読み取れます。金曜が具体的にいつか、受ける場合にどの方法で返答するかを確認してから自分の返事を書きましょう。
 
 ## 関連記事
 

@@ -11,7 +11,7 @@ last_verified: "2026-12-26"
 tags: ["到着直後","Anmeldung","A1"]
 canonical_url: "/germany/ja/learn-german/arrival-german-learning-route/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-12-26"
+updated_at: "2026-12-29"
 next_review: "2027-06-26"
 official_sources: [{"title":"ベルリン市の住民登録案内","url":"https://service.berlin.de/dienstleistung/120686/"}]
 ---
@@ -96,6 +96,12 @@ official_sources: [{"title":"ベルリン市の住民登録案内","url":"https:
 *Könnten Sie mir den Namen bitte buchstabieren?*
 
 「その名前を一文字ずつ言っていただけますか？」。聞いた名前をメモし、案内の表記と照らし合わせます。
+
+## 聞き取った予約を変更するときの練習
+
+架空の予約で「Der Termin ist am Mittwoch, dem 15., um halb zehn.」と聞いたとします。halb zehn は9時30分です。15日・水曜・9時30分を別々にメモし、予定表と照らし合わせてください。
+
+その時間に行けない場合は「Leider kann ich um 9:30 Uhr nicht kommen. Wäre ein Termin am Nachmittag möglich?（残念ながら9時30分には行けません。午後の予約は可能ですか）」と答えます。変更を希望するだけで予約が変更されたと考えず、新しい日時と場所を相手の返答から確認しましょう。
 
 ## 関連する生活ガイド
 

@@ -75,7 +75,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 医療と書類の担当を分け、各記事は必要な段階で開いてください。[家族・子育ての案内ページ](/germany/ja/living/routes/family/)からも時期別に選べます。
 
-![ドイツの診療所で妊娠中の受診について受付と確認する様子](/assets/images/living/german-clinic-reception-editorial-v1.webp "妊娠が分かったら、まず婦人科と健康保険へつながる")
+![ドイツの診療所で妊娠中の受診について受付と確認する様子](/assets/images/living/german-clinic-reception-editorial-v1.webp "妊娠が分かったら、まず婦人科と健康保険へつながる。AI生成の編集イメージ（実在の診療所・患者・職員の記録ではありません）。")
 
 ## 日本と違うのは、役割が分かれていること
 

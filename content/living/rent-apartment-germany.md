@@ -66,7 +66,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 すでに新居が決まっている人は[引っ越しチェックリスト](/germany/ja/living/moving-checklist-germany/)へ進めます。信用証明だけ必要な人は[SCHUFAの取得方法と書類の選び方](/germany/ja/living/schufa-guide/)、全体から探したい人は[住まい・引っ越しの案内](/germany/ja/living/routes/housing/)を使ってください。
 
-![ドイツの住居で設備、メーター、契約内容を確認する様子](/assets/images/living/apartment-utility-setup-editorial-v1.webp "家探しでは、部屋の広さだけでなく毎月の費用と設備を見る")
+![ドイツの住居で設備、メーター、契約内容を確認する様子](/assets/images/living/apartment-utility-setup-editorial-v1.webp "家探しでは、部屋の広さだけでなく毎月の費用と設備を見る。AI生成の編集イメージ（実在の物件・契約の記録ではありません）。")
 
 ## ドイツの賃貸は「部屋を借りる」以上の選択
 
@@ -217,7 +217,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 住宅詐欺を見分ける
 
-![物件、契約書、本人確認書類を照合しながら応募する日本人居住者](/assets/images/living/japanese-resident-paperwork-editorial-v1.webp "急がされても、物件・相手・契約を確認する前に送金しない")
+![物件、契約書、本人確認書類を照合しながら応募する日本人居住者](/assets/images/living/japanese-resident-paperwork-editorial-v1.webp "急がされても、物件・相手・契約を確認する前に送金しない。AI生成の編集イメージ（実在の人物・書類の記録ではありません）。")
 
 市場より極端に安い物件、所有者が海外にいて会えないという説明、鍵を送るための前払い、予約枠のための支払いは警戒すべき兆候です。消費者センターは、見ていない住宅に前払いをしないよう注意を呼びかけています。
 

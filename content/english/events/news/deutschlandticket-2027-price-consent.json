@@ -94,5 +94,10 @@
   "契約が管理画面に表示されないときは、契約番号（Abonummer）を確認します。ABで始まる番号はDB Kundenkontoの「Abos」、数字で始まる番号はAboportalを確認します。どちらにも表示されないのに有効化メールが届いている場合は、DBの問い合わせフォームからアプリのバージョンと状況が分かる画面を添えて連絡してください。アプリで券が見つからないだけで解約済みと判断せず、契約が有効かを確認してから新規契約を申し込み、二重契約を避けましょう。": "If the subscription is missing from the management screen, check its subscription number (Abonummer). For a number beginning with AB, look under ‘Abos’ in your DB customer account; for a number beginning with a digit, check the Aboportal. If you have received an activation email but cannot find the subscription in either place, contact DB through its support form with your app version and screenshots that show the problem. A missing ticket in the app does not by itself mean the subscription has ended. Check whether your existing contract is active before placing another order, to avoid duplicate subscriptions.",
   "DBのSemesterticket専用FAQ": "DB’s dedicated semester ticket FAQ",
   "整理：J-Connect。2026年12月29日確認のDB公式FAQに基づく。公式画面の再現ではありません。": "Summary: J-Connect. Based on DB's official FAQ checked on 29 December 2026. This is not a reproduction of the official interface.",
-  "最終更新: 2026-12-29": "Last updated: 2026-12-29"
+  "最終更新: 2026-12-29": "Last updated: 2026-12-29",
+  "通勤区間の列車が対象か分からないときは、": "If you are unsure whether a train on your commute is covered, use our guide to ",
+  "長距離列車と地域交通の違い": "long-distance and regional trains",
+  "で、検索結果の列車種別を確認できます。年末年始に家族でICEに乗る予定なら、定期券の再有効化とは別に、": " to identify the service in your search results. If you are taking an ICE with your family over the holidays, check ",
+  "長距離の家族券と年末年始のダイヤ": "the long-distance family ticket and holiday timetable",
+  "で必要な乗車券と空席を確かめましょう。": " for fares and availability separately from reactivating your pass."
 }

@@ -14,6 +14,8 @@ official_sources:
     url: "https://www.domradio.de/artikel/wie-man-barbarazweige-weihnachten-zum-bluehen-bringt"
   - title: "バイエルン農業者協会：バルバラの枝（2020年12月4日掲載、2026年12月1日確認）"
     url: "https://www.bayerischerbauernverband.de/themen/ernaehrung-verbraucher/barbarazweige-16391"
+  - title: "連邦自然保護法第39条：野生植物と枝の採取"
+    url: "https://www.gesetze-im-internet.de/bnatschg_2009/__39.html"
 related_articles: ["advent-wreath-calendar-origin","saint-nicholas-day-germany","christmas-tree-origin-germany"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -25,7 +27,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-12-01"
-updated_at: "2026-12-01"
+updated_at: "2026-12-29"
 last_verified: "2026-12-01"
 canonical_url: "/germany/ja/events/columns/barbara-branches-germany/"
 official_url: "https://bistum-osnabrueck.de/barbarazweige/"
@@ -64,6 +66,8 @@ image_credit: "Wikimedia Commons / KarlGruber / CC BY-SA 4.0"
 | ボケ | 春らしい花色を楽しみたいときの候補 |
 
 庭木の種類がわからないときは、無理に切らず花屋や園芸店で花を咲かせるための枝を相談しましょう。自宅の庭か、持ち主から許可を得た枝を使用してください。子どもやペットのいる家庭では、植物の種類を確かめ、花瓶や枝を手の届きにくい安定した場所に置きます。
+
+公園や街路樹の枝を自由に切ってよいわけではありません。自然保護法第39条第3項は、立入禁止でない場所で野生植物の枝を個人用に少量、植物を傷めないよう採る場合の例外です。保護種や地域の規則、庭木・管理された樹木には別の制限があり得ます。迷ったときは許可を取るか、花屋で枝を購入しましょう。
 
 ## 花芽と葉芽を見分ける
 
@@ -110,3 +114,4 @@ image_credit: "Wikimedia Commons / KarlGruber / CC BY-SA 4.0"
 - [バイエルン農業者協会：バルバラの枝（2020年12月4日掲載、2026年12月1日確認）](https://www.bayerischerbauernverband.de/themen/ernaehrung-verbraucher/barbarazweige-16391)
 
 文化的背景は教会の案内、植物の種類と手入れは園芸アカデミーおよび修道院の実践紹介を参照しました。特定の家庭での体験談や、開花日の保証を示すものではありません。
+- [連邦自然保護法第39条：野生植物と枝の採取](https://www.gesetze-im-internet.de/bnatschg_2009/__39.html)（2026年12月29日確認）

@@ -264,7 +264,7 @@
       "ライ麦",
       "全粒粉"
     ],
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "german-bread-culture",
       "germany-flour-types-405-550",
@@ -302,6 +302,10 @@
       {
         "title": "セリアック病財団：グルテンを含む穀物（スペルト小麦を含む）",
         "url": "https://celiac.org/what-is-gluten/"
+      },
+      {
+        "title": "連邦栄養センター：パンの購入・表示・保存",
+        "url": "https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/brot/brot-vom-einkauf-in-die-kueche"
       }
     ],
     "image": "/assets/img/living/germany-bread-guide-cover-v2.webp",
@@ -3243,7 +3247,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-03",
     "tags": [
       "賃貸",
@@ -3287,6 +3291,10 @@
       {
         "title": "デュッセルドルフ市：市内転居の住所変更",
         "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/208/show"
+      },
+      {
+        "title": "ドイツ民法568条：住宅賃貸の解約の形式",
+        "url": "https://www.gesetze-im-internet.de/bgb/__568.html"
       }
     ],
     "disclaimer_type": "housing",
@@ -3601,7 +3609,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-11-15",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-11-15",
     "tags": [
       "保育施設",
@@ -3851,7 +3859,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-07",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-10",
     "tags": [
       "初渡独",
@@ -3883,6 +3891,10 @@
       {
         "title": "ドイツ滞在令第41条：日本国籍者等の入国後申請",
         "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+      },
+      {
+        "title": "ドイツ滞在法第81条：適法な滞在中の申請と審査中の扱い",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
       }
     ],
     "disclaimer_type": "administrative",
@@ -3908,7 +3920,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-07",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-03",
     "tags": [
       "健康保険",
@@ -3957,6 +3969,18 @@
       {
         "title": "連邦健康情報ポータル：ePAの管理とアクセス",
         "url": "https://gesund.bund.de/wie-verwalte-ich-meine-epa"
+      },
+      {
+        "title": "社会法第5編第6条：一般基準と経過措置",
+        "url": "https://www.gesetze-im-internet.de/sgb_5/__6.html"
+      },
+      {
+        "title": "社会法第5編第223条：健康保険料の算定上限",
+        "url": "https://www.gesetze-im-internet.de/sgb_5/__223.html"
+      },
+      {
+        "title": "社会法第5編第10条：家族加入の条件",
+        "url": "https://www.gesetze-im-internet.de/sgb_5/__10.html"
       }
     ],
     "disclaimer_type": "medical_insurance",

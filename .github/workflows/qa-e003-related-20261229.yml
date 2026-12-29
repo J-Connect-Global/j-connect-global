@@ -1,0 +1,57 @@
+name: QA only - E003 Bonn Japanese film guide related reading
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-e003-related-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/e003-related-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify exact related links in both languages
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          import {createHash} from 'node:crypto';
+          const specs=[{"id":"E003","route":"events/bonn-japanese-film-festival","refs":["events/duesseldorf-eyes-on-japan-2027","living/germany-train-travel-guide","events/cologne-east-asian-art-museum-2026"]}];
+          const allowed=new Set(specs.flatMap(s=>['ja','en'].map(lang=>'germany/'+lang+'/'+s.route+'/index.html')));
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          assert.deepEqual([...changed].sort(),[...allowed].sort(),'Only two generated article pages change');
+          for(const s of specs)for(const lang of ['ja','en']){
+            const path='germany/'+lang+'/'+s.route+'/index.html',html=readFileSync(path,'utf8'),old=execFileSync('git',['show','HEAD:'+path],{encoding:'utf8'});
+            const links=h=>[...h.matchAll(/<a class="reader-related-card" href="([^"]+)"/g)].map(m=>m[1]);
+            const wanted=s.refs.map(v=>'/germany/'+lang+'/'+v+'/');
+            assert.deepEqual(links(html).slice(0,wanted.length),wanted,s.id+': curated links first');
+            const start=h=>h.indexOf('<div class="article-body">');
+            function body(h){const rest=h.slice(start(h));let d=0;for(const m of rest.matchAll(/<\/?div\b[^>]*>/gi)){d+=m[0].startsWith('</')?-1:1;if(!d)return rest.slice(0,m.index+m[0].length)}throw Error('article body missing')}
+            assert.equal(body(html),body(old),'article body unchanged');
+            const hash=v=>createHash('sha1').update('blob '+Buffer.byteLength(v)+'\0').update(v).digest('hex');
+            console.log('RELATED_OK',JSON.stringify({path,old:hash(old),new:hash(html),links:links(html).slice(0,wanted.length)}));
+          }
+          JS
+          git diff --check
+          git diff --binary > /tmp/e003-related.patch
+          wc -c /tmp/e003-related.patch
+          if [ "$(wc -c < /tmp/e003-related.patch)" -le 200000 ]; then
+            printf 'E003_RELATED_PATCH_START\n'
+            cat /tmp/e003-related.patch
+            printf 'E003_RELATED_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

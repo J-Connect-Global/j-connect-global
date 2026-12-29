@@ -1,0 +1,93 @@
+name: QA lossless social JPEG budget
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-lossless-social-jpeg-budget-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  measure:
+    if: github.head_ref == 'qa/lossless-social-jpeg-budget-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Use free system JPEG tools
+        run: |
+          if ! command -v jpegtran >/dev/null || ! command -v djpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends libjpeg-turbo-progs
+          fi
+      - name: Measure pixel-identical and metadata-identical social JPEG candidates
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, subprocess, tempfile
+
+          # Preserve every APPn and COM marker verbatim and in order, even
+          # if one occurs after a progressive scan; reject unreadable input.
+          def jpeg_info(data):
+              if data[:2] != b'\xff\xd8': raise ValueError('no SOI')
+              i=2; markers=[]; frame=None
+              while i<len(data):
+                  if data[i]!=255: raise ValueError('expected marker')
+                  while i<len(data) and data[i]==255: i+=1
+                  if i==len(data): raise ValueError('truncated marker')
+                  marker=data[i]; i+=1
+                  if marker==0xd9: return frame,markers
+                  if marker in (0x00,0xd8) or 0xd0<=marker<=0xd7: raise ValueError('unexpected marker')
+                  if marker==0x01: continue
+                  if i+2>len(data): raise ValueError('truncated length')
+                  count=int.from_bytes(data[i:i+2],'big')
+                  if count<2 or i+count>len(data): raise ValueError('invalid length')
+                  payload=data[i+2:i+count]; i+=count
+                  if 0xe0<=marker<=0xef or marker==0xfe: markers.append((marker,payload))
+                  if marker in (0xc0,0xc1,0xc2): frame=marker
+                  if marker==0xda:
+                      while i<len(data):
+                          if data[i]!=255: i+=1; continue
+                          pos=i; i+=1
+                          while i<len(data) and data[i]==255: i+=1
+                          if i==len(data): raise ValueError('truncated scan')
+                          if data[i]==0 or 0xd0<=data[i]<=0xd7: i+=1; continue
+                          i=pos; break
+              raise ValueError('no EOI')
+
+          def sha(data): return hashlib.sha256(data).hexdigest()
+          def decode(file):
+              return subprocess.check_output(['djpeg','-rgb','-pnm',str(file)],stderr=subprocess.PIPE,timeout=20)
+
+          paths=sorted(p for p in pathlib.Path('assets').rglob('*-og.jpg') if p.stat().st_size>100000)
+          print('JPEG_QA_CANDIDATES',len(paths))
+          outcomes=[]; rejected=[]; unchanged=0
+          with tempfile.TemporaryDirectory() as tmp:
+              out=pathlib.Path(tmp)/'optimized.jpg'
+              for p in paths:
+                  try:
+                      old=p.read_bytes(); frame,markers=jpeg_info(old)
+                      if frame not in (0xc0,0xc2): raise ValueError('unsupported frame')
+                      cmd=['jpegtran','-copy','all','-optimize']
+                      if frame==0xc2: cmd.append('-progressive')
+                      cmd+=['-outfile',str(out),str(p)]
+                      subprocess.run(cmd,check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=20)
+                      new=out.read_bytes()
+                      if len(new)>=len(old): unchanged+=1; continue
+                      fr,new_markers=jpeg_info(new)
+                      if fr!=frame or markers!=new_markers: raise ValueError('frame or metadata changed')
+                      pix=sha(decode(p))
+                      if pix!=sha(decode(out)): raise ValueError('decoded RGB differs')
+                      if p.read_bytes()!=old: raise ValueError('tracked source changed')
+                      outcomes.append({'path':str(p),'before':len(old),'after':len(new),'saved':len(old)-len(new),'old_sha256':sha(old),'new_sha256':sha(new),'rgb_sha256':pix})
+                  except (ValueError,subprocess.SubprocessError,OSError) as e:
+                      rejected.append({'path':str(p),'reason':str(e)[:160]})
+          outcomes.sort(key=lambda x:-x['saved'])
+          for entry in outcomes: print('JPEG_QA_OK',json.dumps(entry,ensure_ascii=False,separators=(',',':')))
+          for entry in rejected: print('JPEG_QA_REJECT',json.dumps(entry,ensure_ascii=False,separators=(',',':')))
+          print('JPEG_QA_TOTAL',json.dumps({'candidates':len(paths),'verified':len(outcomes),'unchanged_or_larger':unchanged,'rejected':len(rejected),'saved_bytes':sum(x['saved'] for x in outcomes)},separators=(',',':')))
+          assert len(paths)==len(outcomes)+unchanged+len(rejected)
+          PY
+          git diff --exit-code

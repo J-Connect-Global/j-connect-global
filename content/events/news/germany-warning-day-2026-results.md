@@ -12,6 +12,10 @@ official_sources:
     url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/so-werden-sie-gewarnt_node.html"
   - title: "連邦の警報ポータル"
     url: "https://warnung.bund.de/"
+  - title: "連邦市民保護・災害救援庁：Cell Broadcastの受信条件"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html"
+  - title: "連邦市民保護・災害救援庁：Cell Broadcastによる警報解除"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/Entwarnung/entwarnung.html"
 related_articles: ["germany-information-triage-guide", "germany-september-2026-changes", "germany-inflation-august-2026"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -23,7 +27,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-09-18"
-updated_at: "2026-09-18"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/news/germany-warning-day-2026-results/"
 official_url: "https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-10-bundesweiter-warntag.html"
@@ -70,7 +74,7 @@ image_credit: "Ampelseite / CC BY-SA 4.0 / Wikimedia Commons"
 
 サイレンは遠くまで注意を引けますが、音だけで危険の種類や細かな行動をすべて伝えることはできません。アプリやラジオなどは、その後の説明を担えます。最初の合図と、内容を理解するための情報がつながっていると考えると分かりやすくなります。
 
-スマートフォンへの携帯網を使った一斉配信は「Cell Broadcast」という名称です。専用の警報アプリの通知とは別の経路なので、アプリから届いたかどうかと分けて振り返る必要があります。端末ごとの対応や設定は、当局と端末メーカーの案内で確認できます。
+スマートフォンへの携帯網を使った一斉配信は「Cell Broadcast」という名称です。専用アプリとは別の経路です。BBKは、対応するOSを更新し、端末の電源を入れ、機内モードを解除しておくよう案内しています。BBKの警報解除専用案内によると、2025年11月25日からCell Broadcastでも警報解除（Entwarnung）が配信されます。解除は最も低い警報レベルで通知され、警報時とは音が異なる場合があります。音が止まったことだけで安全になったと判断せず、警報本文や公的な更新・解除情報を確認してください。
 
 ![携帯型のデジタルラジオ受信機](/assets/images/events/october2026-radio-2.webp "2024年撮影のラジオ。音による注意喚起の後、詳しい状況を伝える経路の一つです。")
 

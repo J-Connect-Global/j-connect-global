@@ -1,0 +1,116 @@
+name: Verify four bilingual birth registration and vaccination articles
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-birth-registration-vaccination-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/birth-registration-vaccination-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Record regenerated public files and verify four bilingual birth registration and vaccination articles
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = set(json.loads("[\"germany/ja/living/birth-day-germany/index.html\",\"germany/en/living/birth-day-germany/index.html\",\"germany/ja/living/birth-procedures-germany/index.html\",\"germany/en/living/birth-procedures-germany/index.html\",\"germany/ja/living/birth-registration-foreign-spouse-germany/index.html\",\"germany/en/living/birth-registration-foreign-spouse-germany/index.html\",\"germany/ja/living/family-vaccination-before-birth-germany/index.html\",\"germany/en/living/family-vaccination-before-birth-germany/index.html\",\"assets/data/search-index-en.json\",\"assets/data/search-index.json\",\"germany/ja/living/index.html\",\"germany/en/living/index.html\",\"germany/ja/index.html\",\"germany/en/index.html\",\"sitemap.xml\"]"))
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert set(changed) <= allowed, changed
+          expected = json.loads("{\"germany/ja/living/birth-day-germany/index.html\":{\"texts\":[\"血の混じった少量の粘液だけでは分娩開始は確定しません。出血かどうか判断できない場合も分娩室へ連絡してください。月経と同程度以上の出血や、出血とともに強い下腹部痛・めまい・破水がある場合は直ちに産科のある病院で評価を受けます。大量出血や意識障害は112へ。\",\"電話では「妊娠何週か」「初産か」「いつから何が起きているか」を先に伝えます。陣痛の間隔、破水の有無、出血、胎動、病院までの所要時間も伝えられるようにします。完璧なドイツ語を準備することより、症状を伝えて確認を受けることが優先です。 言葉が出てこないときは、例えば「Ich bin in der [Woche] Schwangerschaftswoche. Ich glaube, meine Fruchtblase ist geplatzt.」と、妊娠週数と破水の疑いを伝えます。胎動の減少は「Mein Baby bewegt sich deutlich weniger als sonst.」と伝えられます。\"],\"sources\":[\"https://gesund.bund.de/geburt\",\"https://www.familienplanung.de/geburt/rund-um-die-geburt/wie-verlaeuft-eine-geburt/\",\"https://gesund.bund.de/notfallnummern\",\"https://www.familienportal.nrw/de/schwangerschaft/gesundheit/fruehgeburt\",\"https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/\",\"https://www.familienplanung.de/schwangerschaft/beschwerden-und-krankheiten/akute-erkrankungen-und-infektionen/blutungen/\"]},\"germany/en/living/birth-day-germany/index.html\":{\"texts\":[\"A small amount of blood-streaked mucus does not establish that active labour has started. Contact the maternity unit if you are unsure whether you are bleeding. If bleeding is as heavy as a period or heavier, or accompanied by severe lower abdominal pain, dizziness or loss of amniotic fluid, seek immediate assessment at an obstetric hospital. For heavy bleeding or impaired consciousness, call 112.\",\"On the phone, begin with your pregnancy week, whether this is your first birth and which symptoms started when. Be ready to describe contractions, fluid loss, bleeding, your baby’s movements and travel time. Call even if you are unsure how to explain everything in German. If words are difficult to find, you can say: “Ich bin in der [Woche] Schwangerschaftswoche. Ich glaube, meine Fruchtblase ist geplatzt.” This gives your pregnancy week and explains that you think your waters have broken. For reduced movement, say: “Mein Baby bewegt sich deutlich weniger als sonst.”\"],\"sources\":[\"https://gesund.bund.de/geburt\",\"https://www.familienplanung.de/geburt/rund-um-die-geburt/wie-verlaeuft-eine-geburt/\",\"https://gesund.bund.de/notfallnummern\",\"https://www.familienportal.nrw/de/schwangerschaft/gesundheit/fruehgeburt\",\"https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/\",\"https://www.familienplanung.de/schwangerschaft/beschwerden-und-krankheiten/akute-erkrankungen-und-infektionen/blutungen/\"]},\"germany/ja/living/birth-procedures-germany/index.html\":{\"texts\":[\"267ユーロを確定した2027年の支給額とみなさず\",\"18歳未満で生活の本拠が日本にある場合は国籍法第17条\"],\"sources\":[\"https://familienportal.de/familienportal/lebenslagen/schwangerschaft-geburt/anmeldung-standesamt\",\"https://www.duesseldorf.de/standesamt/geburt/fragen\",\"https://www.dus.emb-japan.go.jp/itpr_ja/k_certification.html\",\"https://www.dus.emb-japan.go.jp/itpr_ja/11_000001_01119.html\",\"https://img.myna.go.jp/manual/03-10/0236.html\",\"https://faq.myna.go.jp/faq/show/11441?site_domain=default\",\"https://www.dus.emb-japan.go.jp/itpr_ja/k_certification_mibun_online.html\",\"https://www.dus.emb-japan.go.jp/itpr_ja/11_000001_01107.html\",\"https://familienportal.de/familienportal/lebenslagen/schwangerschaft-geburt/vaterschaftanerkennung\",\"https://familienportal.de/familienportal/familienleistungen/elternzeit/faq/wann-und-wie-muss-ich-elternzeit-beantragen--124810\",\"https://www.tk.de/techniker/versicherung/tk-leistungen/schwangerschaft-und-familie/antrag-mutterschaftsgeld-2009100\",\"https://www.tk.de/techniker/versicherung/tk-leistungen/schwangerschaft-und-familie/geburt-mitteilen-restzahlung-mutterschaftsgeld-2009108\",\"https://www.tk.de/techniker/versicherung/tk-leistungen/schwangerschaft-und-familie/entlastung-fuer-familien/versichert-als-familie-in-der-familienversicherung/antrag-familienversicherung-2005612\",\"https://www.familienportal.nrw/de/elterngeld\",\"https://familienportal.de/familienportal/familienleistungen/elterngeld/faq/wie-kann-ich-elterngeld-beantragen--124762\",\"https://familienportal.de/familienportal/familienleistungen/elterngeld/faq/was-aendert-sich-fuer-geburten-ab-1-april-2024-beim-elterngeld-237122\",\"https://familienportal.de/familienportal/familienleistungen/kindergeld/faq/wie-wird-kindergeld-beantragt-und-ausgezahlt--124954\",\"https://www.arbeitsagentur.de/presse/2025-53-kindergeld-steigt-ab-januar-2026\",\"https://www.bundesregierung.de/breg-de/aktuelles/kindergeld-ohne-antrag-2412916\",\"https://www.dus.emb-japan.go.jp/itpr_ja/konsular_koseki_04.html\",\"https://www.dus.emb-japan.go.jp/itpr_ja/k_passport.html\",\"https://www.gesetze-im-internet.de/stag/__4.html\",\"https://www.gesetze-im-internet.de/aufenthg_2004/__33.html\",\"https://www.gesetze-im-internet.de/aufenthg_2004/__81.html\",\"https://www.gesetze-im-internet.de/bmg/__17.html\",\"https://www.gesetze-im-internet.de/vvg_2008/__198.html\",\"https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html?nn=23996\",\"https://www.ezairyu.mofa.go.jp/RRnet/faq.html\",\"https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/untersuchungen-u1-bis-u9/u2-untersuchung/\",\"https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/untersuchungen-u1-bis-u9/u3-untersuchung/\",\"https://www.deutsche-rentenversicherung.de/BadenWuerttemberg/DE/Presse/Pressemitteilungen/2025/250505_kindererziehungszeiten.html\",\"https://www.gesetze-im-internet.de/estg/__66.html\",\"https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/einkommensteuerreform-2027-2451192\",\"https://houmukyoku.moj.go.jp/tokyo/table/QandA/all/q40.html\"]},\"germany/en/living/birth-procedures-germany/index.html\":{\"texts\":[\"Do not treat €267 as the confirmed 2027 amount\",\"if under 18 and genuinely resident in Japan\"],\"sources\":[\"https://familienportal.de/familienportal/lebenslagen/schwangerschaft-geburt/anmeldung-standesamt\",\"https://www.duesseldorf.de/standesamt/geburt/fragen\",\"https://www.dus.emb-japan.go.jp/itpr_ja/k_certification.html\",\"https://www.dus.emb-japan.go.jp/itpr_ja/11_000001_01119.html\",\"https://img.myna.go.jp/manual/03-10/0236.html\",\"https://faq.myna.go.jp/faq/show/11441?site_domain=default\",\"https://www.dus.emb-japan.go.jp/itpr_ja/k_certification_mibun_online.html\",\"https://www.dus.emb-japan.go.jp/itpr_ja/11_000001_01107.html\",\"https://familienportal.de/familienportal/lebenslagen/schwangerschaft-geburt/vaterschaftanerkennung\",\"https://familienportal.de/familienportal/familienleistungen/elternzeit/faq/wann-und-wie-muss-ich-elternzeit-beantragen--124810\",\"https://www.tk.de/techniker/versicherung/tk-leistungen/schwangerschaft-und-familie/antrag-mutterschaftsgeld-2009100\",\"https://www.tk.de/techniker/versicherung/tk-leistungen/schwangerschaft-und-familie/geburt-mitteilen-restzahlung-mutterschaftsgeld-2009108\",\"https://www.tk.de/techniker/versicherung/tk-leistungen/schwangerschaft-und-familie/entlastung-fuer-familien/versichert-als-familie-in-der-familienversicherung/antrag-familienversicherung-2005612\",\"https://www.familienportal.nrw/de/elterngeld\",\"https://familienportal.de/familienportal/familienleistungen/elterngeld/faq/wie-kann-ich-elterngeld-beantragen--124762\",\"https://familienportal.de/familienportal/familienleistungen/elterngeld/faq/was-aendert-sich-fuer-geburten-ab-1-april-2024-beim-elterngeld-237122\",\"https://familienportal.de/familienportal/familienleistungen/kindergeld/faq/wie-wird-kindergeld-beantragt-und-ausgezahlt--124954\",\"https://www.arbeitsagentur.de/presse/2025-53-kindergeld-steigt-ab-januar-2026\",\"https://www.bundesregierung.de/breg-de/aktuelles/kindergeld-ohne-antrag-2412916\",\"https://www.dus.emb-japan.go.jp/itpr_ja/konsular_koseki_04.html\",\"https://www.dus.emb-japan.go.jp/itpr_ja/k_passport.html\",\"https://www.gesetze-im-internet.de/stag/__4.html\",\"https://www.gesetze-im-internet.de/aufenthg_2004/__33.html\",\"https://www.gesetze-im-internet.de/aufenthg_2004/__81.html\",\"https://www.gesetze-im-internet.de/bmg/__17.html\",\"https://www.gesetze-im-internet.de/vvg_2008/__198.html\",\"https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html?nn=23996\",\"https://www.ezairyu.mofa.go.jp/RRnet/faq.html\",\"https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/untersuchungen-u1-bis-u9/u2-untersuchung/\",\"https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/untersuchungen-u1-bis-u9/u3-untersuchung/\",\"https://www.deutsche-rentenversicherung.de/BadenWuerttemberg/DE/Presse/Pressemitteilungen/2025/250505_kindererziehungszeiten.html\",\"https://www.gesetze-im-internet.de/estg/__66.html\",\"https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/einkommensteuerreform-2027-2451192\",\"https://houmukyoku.moj.go.jp/tokyo/table/QandA/all/q40.html\"]},\"germany/ja/living/birth-registration-foreign-spouse-germany/index.html\":{\"texts\":[\"18歳未満で実際に日本に生活の本拠がある場合\",\"子の出生時に一方の親が5年以上ドイツで適法に通常の居住を続け、無期限の滞在権等の法定条件を満たす\"],\"sources\":[\"https://www.gesetze-im-internet.de/pstg/__18.html\",\"https://www.gesetze-im-internet.de/pstv/__33.html\",\"https://www.gesetze-im-internet.de/pstv/__2.html\",\"https://www.gesetze-im-internet.de/stag/__4.html\",\"https://www.justiz.nrw/Gerichte_Behoerden/anschriften/dolmetscher__u_uebersetzer\",\"https://www.dus.emb-japan.go.jp/itpr_ja/konsular_koseki_04.html\",\"https://www.gesetze-im-internet.de/pstg/__20.html\",\"https://laws.e-gov.go.jp/law/325AC0000000147\",\"https://laws.e-gov.go.jp/law/322AC0000000224\",\"https://houmukyoku.moj.go.jp/tokyo/table/QandA/all/q40.html\"]},\"germany/en/living/birth-registration-foreign-spouse-germany/index.html\":{\"texts\":[\"when the child is under 18 and genuinely resident in Japan\",\"At the child's birth, one parent has been lawfully and habitually resident in Germany for at least five years and meets the statutory conditions, such as a permanent right of residence\"],\"sources\":[\"https://www.gesetze-im-internet.de/pstg/__18.html\",\"https://www.gesetze-im-internet.de/pstv/__33.html\",\"https://www.gesetze-im-internet.de/pstv/__2.html\",\"https://www.gesetze-im-internet.de/stag/__4.html\",\"https://www.justiz.nrw/Gerichte_Behoerden/anschriften/dolmetscher__u_uebersetzer\",\"https://www.dus.emb-japan.go.jp/itpr_ja/konsular_koseki_04.html\",\"https://www.gesetze-im-internet.de/pstg/__20.html\",\"https://laws.e-gov.go.jp/law/325AC0000000147\",\"https://laws.e-gov.go.jp/law/322AC0000000224\",\"https://houmukyoku.moj.go.jp/tokyo/table/QandA/all/q40.html\"]},\"germany/ja/living/family-vaccination-before-birth-germany/index.html\":{\"texts\":[\"基礎疾患によりリスクが高い場合は妊娠初期から\",\"間に合わない場合も自己判断で断念せず\",\"産後の接種は妊娠中の抗体移行に代わるものではありません\"],\"sources\":[\"https://www.g-ba.de/richtlinien/60/\",\"https://www.gesetze-im-internet.de/sgb_5/__20i.html\",\"https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Pertussis/FAQ-Liste_Pertussis_Impfen.html\",\"https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/04_26.pdf?__blob=publicationFile&v=3.#page=17\",\"https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/Faktenblaetter-zum-Impfen/Schwangerschaft.pdf?__blob=publicationFile#page=2\",\"https://www.rki.de/DE/Aktuelles/Publikationen/RKI-Ratgeber/Ratgeber/Ratgeber_Pertussis.html?nn=16776928\"]},\"germany/en/living/family-vaccination-before-birth-germany/index.html\":{\"texts\":[\"from the first trimester if an underlying condition raises the risk of complications\",\"If you have missed that window, do not abandon the plan\",\"Postpartum vaccination cannot replace the prenatal transfer of antibodies\"],\"sources\":[\"https://www.g-ba.de/richtlinien/60/\",\"https://www.gesetze-im-internet.de/sgb_5/__20i.html\",\"https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Pertussis/FAQ-Liste_Pertussis_Impfen.html\",\"https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/04_26.pdf?__blob=publicationFile&v=3.#page=17\",\"https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/Faktenblaetter-zum-Impfen/Schwangerschaft.pdf?__blob=publicationFile#page=2\",\"https://www.rki.de/DE/Aktuelles/Publikationen/RKI-Ratgeber/Ratgeber/Ratgeber_Pertussis.html?nn=16776928\"]}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == field(old, r'<title>(.*?)</title>'), path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want.get('description', field(old, r'<meta name="description" content="([^"]*)"')), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              if want.get('extraImage'):
+                  from collections import Counter
+                  old_images, new_images = Counter(imgs(old)), Counter(imgs(page))
+                  assert not (old_images - new_images), (path, 'existing images lost')
+                  assert new_images - old_images == Counter([want['extraImage']]), (path, 'unexpected extra images')
+              else:
+                  assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, [x for x in want['texts'] if x not in text])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              if want.get('credit'):
+                  assert {want['credit']['source'],want['credit']['license']} <= links.hrefs and want['credit']['author'] in page, (path, 'photo credit missing')
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

@@ -7,7 +7,7 @@ summary: "配偶者が外国籍の家庭がドイツで出生届を出すとき�
 status: "published"
 published: true
 published_at: "2026-11-14"
-updated_at: "2026-12-02"
+updated_at: "2026-12-29"
 last_verified: "2026-11-16"
 next_review: "2027-02-16"
 canonical_url: "/germany/ja/living/birth-registration-foreign-spouse-germany/"
@@ -29,6 +29,14 @@ official_sources:
     url: "https://www.justiz.nrw/Gerichte_Behoerden/anschriften/dolmetscher__u_uebersetzer"
   - title: "在デュッセルドルフ日本国総領事館：出生届"
     url: "https://www.dus.emb-japan.go.jp/itpr_ja/konsular_koseki_04.html"
+  - title: "ドイツ戸籍法第20条：病院などの施設による出生通知（2026年12月29日確認）"
+    url: "https://www.gesetze-im-internet.de/pstg/__20.html"
+  - title: "日本の国籍法第12条・第17条（2026年12月29日確認）"
+    url: "https://laws.e-gov.go.jp/law/325AC0000000147"
+  - title: "日本の戸籍法第104条：出生時の国籍留保"
+    url: "https://laws.e-gov.go.jp/law/322AC0000000224"
+  - title: "東京法務局：留保しなかった日本国籍の再取得（2026年12月29日確認）"
+    url: "https://houmukyoku.moj.go.jp/tokyo/table/QandA/all/q40.html"
 image_caption: "AI生成の編集イメージ。新生児のそばで出生登録の書類を確認する親。"
 image: "/assets/img/living/birth-registration-foreign-spouse-germany-photo-20261202.webp"
 image_credit: "J-Connect"
@@ -70,7 +78,7 @@ image_credit: "J-Connect"
 | 結婚していて、配偶者が外国籍 | 配偶者の出生証明書は配偶者の国で発行されたもの。原本・翻訳・認証の要否を戸籍登録所に確認 | この記事の手順どおり |
 | 結婚していない | 父の認知と共同親権の手続きが別に必要。日本人父と外国人母の場合は、日本国籍のために胎児認知が関わる | 出産前に戸籍登録所と日本の在外公館へ相談 |
 | 配偶者の国の証明が電子発行 | 紙の証明と扱いが異なる場合がある | 電子の証明を受け付けるか、認証が要るかを先に聞く |
-| 外国籍の親がドイツに5年以上住み、無期限の滞在資格がある | 子が出生でドイツ国籍を得る場合がある（国籍法第4条第3項） | 出生登録時に戸籍登録所で確認。日本国籍の留保も必要 |
+| 子の出生時に一方の親が5年以上ドイツで適法に通常の居住を続け、無期限の滞在権等の法定条件を満たす | 子が出生でドイツ国籍を得る場合がある（国籍法第4条第3項） | 出生登録時に戸籍登録所で確認。日本国籍の留保も必要 |
 | 住所と出産する病院の市が違う | 出生届は出生地の戸籍登録所。住所地の窓口ではない | 病院のある市の戸籍登録所の案内を見る |
 
 ## 手順
@@ -119,7 +127,7 @@ image_credit: "J-Connect"
 - 翻訳者の資格：自分や知人の翻訳、ドイツ国外の翻訳が受け付けられるとは限りません。提出先が求める認定資格、署名・押印の形式を事前に確認してください。
 - アポスティーユの思い込み：要否は書類の発行国、紙か電子か、提出先の判断で変わります。ほかの人のケースを一般化せず、自分の書類ごとに確認してください。
 - 原本を送ってしまう：原本が必要か、コピーや電子証明で足りるかは書類と提出先によって異なります。返却の可否も含め、送付前に確認してください。
-- 日本国籍の留保を忘れる：外国のパスポートを作らなくても、子が出生で外国籍を得ていれば留保が必要。3か月を過ぎると後から戻せない。
+- 日本国籍の留保を忘れる：外国のパスポートを作らなくても、子が出生で外国籍を得ていれば留保が必要です。3か月の期限内に留保しないと出生時にさかのぼって日本国籍を失います。ただし、18歳未満で実際に日本に生活の本拠がある場合は、国籍法第17条による届出で再取得できる制度があります。短期滞在では住所の要件を満たしません。期限に間に合わない場合は管轄の公館や法務局にすぐ相談してください。
 
 ## そのまま使えるドイツ語
 
@@ -177,3 +185,4 @@ image_credit: "J-Connect"
 - [NRW州司法：通訳・翻訳者](https://www.justiz.nrw/Gerichte_Behoerden/anschriften/dolmetscher__u_uebersetzer)：NRW州では、翻訳者の認定（Ermächtigung）の申請と問い合わせは州内の上級地方裁判所が受け付ける。根拠はNRW州司法法第33〜39条と裁判所通訳者法（2026年11月15日確認）
 - [国籍法第12条・戸籍法第104条（e-Gov法令検索）](https://laws.e-gov.go.jp/law/322AC0000000224)：国籍留保は出生の日から3か月以内に出生届とともに（2026年11月14日確認）
 - [在デュッセルドルフ日本国総領事館：出生届](https://www.dus.emb-japan.go.jp/itpr_ja/konsular_koseki_04.html)：必要書類（この環境から接続を拒否され未確認）
+- [東京法務局：留保しなかった日本国籍の再取得（2026年12月29日確認）](https://houmukyoku.moj.go.jp/tokyo/table/QandA/all/q40.html)

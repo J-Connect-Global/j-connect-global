@@ -12,7 +12,7 @@ tags: ["クリスマスマーケット","ケルン","デュッセルドルフ","
 status: "published"
 published: true
 published_at: "2026-12-22"
-updated_at: "2026-12-27"
+updated_at: "2026-12-29"
 last_verified: "2026-12-22"
 next_review: "2026-12-30"
 canonical_url: "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/"
@@ -41,6 +41,10 @@ official_sources:
     url: "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2"
   - title: "Rheinbahn：大晦日・元日のダイヤ（2026年12月27日確認）"
     url: "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
+  - title: "ケルン市：大晦日の橋・大聖堂周辺の交通規制（2026年12月29日確認）"
+    url: "https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester"
+  - title: "KVB：大晦日・元日の運行とドイツァー橋閉鎖時の代替路線（2026年12月29日確認）"
+    url: "https://www.kvb.koeln/aktuelles/weihnachten.html"
 source_type: "manual"
 image: "/assets/images/events/cologne-heumarkt-real-20261205.webp"
 image_alt: "ケルン旧市街の屋台の間を縫うホイマルクトのスケートリンク"
@@ -93,9 +97,9 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 ### デュッセルドルフの年末年始は帰りの交通も確認
 
-12月28日（月）は11時ごろから19時ごろまで、テオドール・ケルナー通り、ブルーメン通り、ケーニヒスアレー北側の一部で、市が自動車の臨時規制を予定しています。中心部の市場へは地下鉄のHeinrich-Heine-Allee駅が目安です。路線バスSB50・780・782・785の同名停留所はオペラ座・ホーフガルテン側に移り、Bolker Straße角の停留所には停まりません。
+12月28日（月）の自動車規制と路線バスの臨時停留所は、その日向けの市の案内です。29日以降も規制が続くという意味ではありません。中心部の市場に向かう場合は、市が勧める公共交通機関を利用し、Heinrich-Heine-Allee駅を目安に当日の経路を確認してください。
 
-中心部の市場は12月30日で終了します。31日に観覧車やリンクへ行く場合、Rheinbahnは土曜ダイヤで、多くのバスは21時から翌5時まで大晦日用の運行に切り替わります。1月1日は日曜ダイヤです。帰りが午前0時を過ぎるときは、1月1日を指定して宿までの接続を確認してください。
+中心部の市場は12月30日で終了します。31日に観覧車やリンクへ行く場合、Rheinbahnは土曜ダイヤで、多くのバスは21時〜翌5時に特別ダイヤとなります。U76の夜間運行はKrefeld Rheinstraßeまで延長され、U79はDuisburgまで30分間隔の予定です。1月1日は日曜ダイヤ。午前0時を過ぎる帰路は1月1日を指定し、Rheinbahnのアプリなどで最新の接続を確認してください。
 
 - [デュッセルドルフ市：12月28日の臨時交通規制](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2)
 - [Rheinbahn：大晦日・元日のダイヤ](https://www.rheinbahn.de/fahren/verbindungen/weihnachten)
@@ -149,9 +153,9 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 16時ごろに港へ。川沿いの風が冷たい日は旧市街だけで切り上げても十分です。大晦日は港が20時、ホイマルクトも21時で閉まるので、カウントダウンまで屋台で過ごす計画には向きません。
 
-大晦日の帰りは、ドイツァー橋（Deutzer Brücke）を通る車の経路に注意。ケルン市は2026年12月31日20時ごろからホイマルクト方面を自動車通行止めにし、混雑時は歩行者・自転車も規制する予定です。KVBの市電は大晦日に土曜ダイヤと深夜運行、元日は日曜ダイヤです。ただし、22時30分〜翌1時30分ごろに橋が閉鎖された場合は1・7・9番線が橋を渡りません。旧市街からドイツ地区へ向かうなら、Neumarktで3・4番線に乗り換え、Bahnhof Deutz/Messeへ。午前0時を過ぎて出発するなら、1月1日を指定して宿までの接続を見ておきましょう。
+大晦日の帰りは、ドイツァー橋（Deutzer Brücke）を通る車の経路に注意。ケルン市は2026年12月31日20時ごろからホイマルクト方向の橋を自動車通行止めにし、混雑時は歩行者・自転車も規制する予定です。大聖堂周辺でも18時ごろから道路規制があります。KVBの市電は大晦日に土曜ダイヤと深夜運行、元日は日曜ダイヤです。22時30分〜翌1時30分ごろに橋が閉鎖された場合は1・7・9番線が橋を渡りません。旧市街からドイツ（Deutz）地区へ向かうなら、Neumarktから3・4番線でBahnhof Deutz/Messeへ。運行状況は直前に確認し、午前0時を過ぎる出発には1月1日を指定してください。
 
-[ケルン市の大晦日の交通規制](https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester) · [KVBの年末年始ダイヤ（12月26日確認）](https://www.kvb.koeln/aktuelles/weihnachten.html)
+[ケルン市の大晦日の交通規制（12月29日確認）](https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester) · [KVBの年末年始ダイヤ（12月29日確認）](https://www.kvb.koeln/aktuelles/weihnachten.html)
 
 :::photo-gallery
 ![港の屋台の先に見えるマラコフ塔（2015年撮影）。](/assets/images/events/cologne-gallery-harbour-market-and-tower.webp "港の屋台の先に見えるマラコフ塔（2015年撮影）。")

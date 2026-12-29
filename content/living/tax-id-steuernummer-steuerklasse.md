@@ -36,7 +36,7 @@ image_credit: "J-Connect"
 
 勤務先の入力欄が「IdNr.」でも、手元の税務署の手紙には Steuernummer しか見当たらない場合があります。まず以前の給与税証明書（Lohnsteuerbescheinigung）の Identifikationsnummer 欄を探してください。見つからなければ、別の番号を入力せず、給与担当者に提出期限と後日の提出方法を確認します。
 
-![ドイツの税務書類を番号の役割ごとに整理する日本人居住者](/assets/images/living/japanese-resident-paperwork-editorial-v1.webp "税務の書類は、個人・税務署の案件・給与計算に分けて考える")
+![ドイツの税務書類を番号の役割ごとに整理する日本人居住者](/assets/images/living/japanese-resident-paperwork-editorial-v1.webp "税務の書類は、個人・税務署の案件・給与計算に分けて考える。AI生成の編集イメージ（実在の人物・書類の記録ではありません）。")
 
 住民登録から始める人は[最初の30日チェックリスト](/germany/ja/living/germany-first-30-days/)、ほかの手続きで止まっている人は[渡独直後の案内](/germany/ja/living/routes/new-arrival/)も利用してください。
 

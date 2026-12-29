@@ -51,7 +51,7 @@ jobs:
           const sr=await fetch(origin+'/sitemap.xml?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});assert(sr.ok);
           const liveSitemap=extract(await sr.text());
           const browser=await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
-          let cases=0,sources=0,groups=0,zooms=0,displayed=0,dialogues=0;
+          let cases=0,sources=0,groups=0,zooms=0,displayed=0,dialogues=0;const failures=[];
           async function imageOk(img){await img.scrollIntoViewIfNeeded();assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>0&&e.alt.trim().length>0}));displayed++;}
           try{
             for(const want of tests){
@@ -99,8 +99,21 @@ jobs:
                   const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
                   if(await toc.count()){const anchor=await toc.getAttribute('href');await toc.click();assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(anchor));}
                   await imageOk(page.locator('.article-hero-image'));
-                  const staticImgs=body.locator('img:not([src*="/assets/icons/"]):visible');
-                  assert.equal(await staticImgs.count(),2);for(let i=0;i<await staticImgs.count();i++)await imageOk(staticImgs.nth(i));
+                  const staticImgs=body.locator('img:not([src*="/assets/icons/"])');
+                  assert.equal(await staticImgs.count(),2,want.path+' exact DOM body image count');
+                  const imageState=async img=>img.evaluate(e=>({src:e.getAttribute('src'),currentSrc:e.currentSrc,alt:e.alt,complete:e.complete,naturalWidth:e.naturalWidth,rect:{width:e.getBoundingClientRect().width,height:e.getBoundingClientRect().height},ancestors:[e,...(function*(n){while(n.parentElement){n=n.parentElement;yield n;}})(e)].slice(0,8).map(n=>({tag:n.tagName,cls:n.className,display:getComputedStyle(n).display,visibility:getComputedStyle(n).visibility,contentVisibility:getComputedStyle(n).contentVisibility,hidden:n.hidden}))}));
+                  for(let i=0;i<2;i++){
+                    const img=staticImgs.nth(i);
+                    console.log('IMAGE_BEFORE',JSON.stringify({lang:want.lang,width,index:i,state:await imageState(img)}));
+                    try{
+                      const figure=img.locator('xpath=ancestor::figure[1]');
+                      if(await figure.count())await figure.scrollIntoViewIfNeeded({timeout:15000});
+                      await img.waitFor({state:'visible',timeout:15000});
+                      await imageOk(img);
+                      assert(await img.isVisible(),want.path+' image must remain visible');
+                      console.log('IMAGE_OK',JSON.stringify({lang:want.lang,width,index:i,state:await imageState(img)}));
+                    }catch(e){console.log('IMAGE_FAIL',JSON.stringify({lang:want.lang,width,index:i,state:await imageState(img)}));throw e;}
+                  }
                   const gallery=body.locator('[data-article-gallery], .article-editorial-photo-gallery');assert.equal(await gallery.count(),want.groups);
                   for(let i=0;i<want.groups;i++){
                     const group=gallery.nth(i);await group.scrollIntoViewIfNeeded();
@@ -130,10 +143,10 @@ jobs:
                   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Horizontal overflow '+want.path);
                   assert.deepEqual(errors,[]);assert.deepEqual(maps,[]);
                   cases++;console.log('CASE_OK',JSON.stringify({id:want.id,lang:want.lang,width,groups:want.groups,sources:want.sources.length,exactSource:true}));
-                }finally{await page.close();}
+                }catch(e){const detail={id:want.id,lang:want.lang,width,error:String(e),stack:e.stack};failures.push(detail);console.log('CASE_FAIL',JSON.stringify(detail));}finally{await page.close();}
               }
             }
           }finally{await browser.close();}
-          assert.equal(cases,tests.length*3);assert.equal(await manifest(),expectedSha);
+          assert.equal(await manifest(),expectedSha);assert.deepEqual(failures,[]);assert.equal(cases,tests.length*3);
           console.log('LIVE_QA_OK',JSON.stringify({deployment:expectedSha,shard,cases,groups,sources,displayed,zooms,dialogues,manifestStable:true}));
           JS

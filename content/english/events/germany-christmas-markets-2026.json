@@ -319,7 +319,7 @@
   "会期中のデュッセルドルフからの日帰りなら、駅を降りてすぐ見どころがあるケルン、大聖堂と名物菓子のアーヘン、近場で短く回れるノイス。泊まりなら、木工のドレスデン、屋台料理のニュルンベルク、街並みのローテンブルクが候補です。12月26日以降は、都市名よりも開いている会場名から旅程を組みましょう。": "During market season, day trips from Düsseldorf include Cologne for sights near the station, Aachen for its cathedral and local biscuits, and nearby Neuss for a short visit. For overnight trips, consider Dresden’s woodcraft, Nuremberg’s market food or Rothenburg’s historic streets. After 26 December, plan around markets that are still open, not just city names.",
   "2026年12月28日〜2027年1月10日の営業を比較": "Opening hours from 28 December 2026 to 10 January 2027",
   "12月28〜30日はデュッセルドルフの主要会場が11〜20時（30日が最終日）。一部の店は22時まで延長できると観光局が案内していますが、20時以降はすべての屋台が開いているとは限りません。": "Düsseldorf’s main markets open from 11:00 to 20:00 on 28–30 December, with 30 December the last day. The tourist office says individual traders can extend their hours until 22:00, so do not assume every stall will still be open after 20:00.",
-  "ケルン・ホイマルクトの屋台市は1月10日まで毎日11〜21時。チョコレート博物館隣の港の年末年始市場は12月27日〜1月3日で、12月31日と1月3日は11〜21時、1月1・2日は11〜22時です。スケートや観覧車などの時間は個別に確認してください。": "Cologne’s Heumarkt market opens daily from 11:00 to 21:00 through 10 January. The New Year market beside the Chocolate Museum at the harbour runs from 27 December to 3 January: 11:00–21:00 on 31 December and 3 January, and 11:00–22:00 on 1 and 2 January. Check the ice rink and Ferris wheel hours separately.",
+  "ケルン・ホイマルクトの屋台市は1月10日まで毎日11〜21時。チョコレート博物館隣の港の市場は、主催者の12月29日確認時点の案内では12月26〜30日と1月1〜3日が11〜21時、12月31日は11〜20時です。NRW観光局の掲載時間は大晦日・元日・1月2日について主催者の案内と異なるため、主催者の短い方の営業時間を目安にし、出発前に確認してください。スケートや観覧車などの時間は個別に確認してください。": "Cologne’s Heumarkt market opens daily from 11:00 to 21:00 through 10 January. For the harbour market beside the Chocolate Museum, the organiser’s schedule checked on 29 December lists 11:00–21:00 on 26–30 December and 1–3 January, and 11:00–20:00 on 31 December. Tourism NRW lists different hours for New Year’s Eve, New Year’s Day and 2 January; plan using the organiser’s shorter opening hours and recheck before travelling. Check the ice rink and Ferris wheel hours separately.",
   "ベルリンのジャンダルメンマルクトは12月31日に11〜24時で終了します。通常入場は2ユーロ、12歳未満は無料。大みそかは平日昼の無料入場の対象外です。深夜まで滞在する場合は、別の年越し催事や帰りの交通も確認しましょう。": "Berlin’s Gendarmenmarkt market ends on 31 December, opening from 11:00 until midnight. Standard admission is €2, with free entry for children under 12; the normal weekday free-admission period does not apply on New Year’s Eve. If staying out late, check separate New Year celebrations and return transport.",
   "上記は2026/27年冬の年末年始の案内です。翌年も同じ日程とは限りません。": "These are the published year-end arrangements for winter 2026/27; later editions may differ.",
   "デュッセルドルフ観光局｜営業時間": "Visit Düsseldorf: opening hours",
@@ -328,5 +328,7 @@
   "NRW観光局｜ケルン港の年末年始市場": "Tourism NRW: New Year market at Cologne harbour",
   "NRW観光局｜ケルン港の年末年始市場（2026年12月28日確認）": "Tourism NRW: New Year market at Cologne harbour (checked 28 December 2026)",
   "ベルリンの主催者案内": "Berlin market organiser’s information",
-  "最終更新: 2026-12-28": "Last updated: 28 December 2026"
+  "最終更新: 2026-12-29": "Last updated: 29 December 2026",
+  "ケルン港の市場主催者｜年末年始の特別営業時間（2026年12月29日確認）": "Cologne harbour market organiser: special year-end opening hours (checked 29 December 2026)",
+  "ケルン港の市場主催者｜特別営業時間": "Cologne harbour market organiser: special opening hours"
 }

@@ -8,7 +8,7 @@ summary: "いちご2.5kgを家族で摘むといくら？ 畑の入口、最低�
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 next_review: "2026-12-31"
 canonical_url: "/germany/ja/living/nrw-fruit-picking-guide/"
@@ -48,6 +48,8 @@ official_sources:
     url: "https://www.naturschutzzentrum-bruchhausen.de/aktuelle-nachrichten/"
   - title: "エアクラート自然保護センター｜駐車場と公共交通"
     url: "https://www.naturschutzzentrum-bruchhausen.de/kontakt/"
+  - title: "Gut Clarenhof｜2026年12月27〜30日の冬市営業時間（12月29日確認）"
+    url: "https://gut-clarenhof.de/weihnachten/"
 ---
 
 # デュッセルドルフ発・NRWのフルーツ狩りと花摘み｜親子で選ぶ農園体験9選
@@ -60,7 +62,7 @@ official_sources:
 
 12月下旬は、摘み取りの日と、農園で別の催しを楽しめる日を分けて探すと予定が立てやすくなります。ノイス周辺のDahmenは2026年の摘み取りを終了し、次は2027年シーズンと案内しています。日付や料金は来季の告知を確認してください。 [Dahmenのシーズン案内](https://www.erdbeerhof-dahmen.de/)
 
-今年の冬休みに出かけるなら、⑥フレッヒェンのGut Clarenhofでは、2026年12月27〜30日の12〜21時に小規模のクリスマスマーケットが開きます。花摘みで使う畑ではなく、フレッヒェン直売所側の会場です。花を摘む目的なら夏の開催案内を待ち、冬は温かいものを食べて帰る短い外出として予定を立てられます。 [Gut Clarenhofの年末営業](https://gut-clarenhof.de/)
+⑥フレッヒェンのGut Clarenhofでは、2026年の冬市を12月27〜30日の12〜20時に開催する案内が出ています（12月29日確認）。花摘みの畑ではなく、フレッヒェンの直売所・農園カフェ側の会場です。12月31日以降はこの開催日程の対象外です。花摘みは夏、次の冬市は新しい開催案内を待ちましょう。 [Gut Clarenhofの冬市専用案内](https://gut-clarenhof.de/weihnachten/)
 
 ## 季節で選ぶ9か所｜畑に入れる日と必要な量
 
@@ -203,4 +205,4 @@ Brachter Hofは大人と子どもの最低収穫量、Weegerのサワーチェ�
 
 農園カフェが目的の一つならFrechenの営業案内を、ErkrathならBruchhausenの公開日を確認。子どもが動ける屋内に切り替えたい場合は、デュッセルドルフの[北公園と水族館・自然博物館の家族向けガイド](/germany/ja/living/duesseldorf-family-trip/)に、天候に合わせた過ごし方があります。秋のグループ日程を決めるときには[NRWの学校休暇カレンダー](/germany/ja/living/nrw-school-holidays-2026-2027/)も使えます。
 
-冬の営業と摘み取りの終了案内は2026年12月26日に再確認しました。農園の料金は12月15日に確認した2026年の記録です。来季の料金と開園日は各農園の発表をお待ちください。
+冬の営業と摘み取りの終了案内は2026年12月26日に再確認しました。Gut Clarenhofの冬市の開催時間のみ12月29日に専用案内で再確認しました。農園の料金は12月15日に確認した2026年の記録です。来季の料金と開園日は各農園の発表をお待ちください。

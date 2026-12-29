@@ -56,7 +56,6 @@
   "気づいたこと": "What you notice",
   "次にすること": "Next steps",
   "少量の血が混じった粘液、おしるし": "A small amount of blood-streaked mucus (a “show”)",
-  "これだけでは分娩開始の確定ではありません。出血が増える、痛みが強い、判断に迷う場合は分娩室へ相談します。": "A show alone does not establish that active labour has started. Call the delivery suite if bleeding increases, pain is strong or you are unsure.",
   "軽く不規則な陣痛": "Mild, irregular contractions",
   "症状の変化を確認します。不安がある、休めない、痛みが強くなる場合は相談します。": "Notice how symptoms change. Call if you are worried, cannot rest or the pain is increasing.",
   "規則的に強まる陣痛": "Regular contractions that are becoming stronger",
@@ -81,7 +80,6 @@
   "妊婦健診記録（Mutterpass）、保険証、身分証、入院バッグ": "Maternity record (Mutterpass), insurance card, ID and hospital bag",
   "子どもや家族への連絡担当、帰宅時の赤ちゃんの移動手段": "Who will look after other children or contact family, and how the baby will travel home",
   "本人が望む支援と、触れてほしくないときの伝え方": "What support you would like and how to say when you prefer not to be touched",
-  "電話では「妊娠何週か」「初産か」「いつから何が起きているか」を先に伝えます。陣痛の間隔、破水の有無、出血、胎動、病院までの所要時間も伝えられるようにします。完璧なドイツ語を準備することより、症状を伝えて確認を受けることが優先です。": "On the phone, begin with your pregnancy week, whether this is your first birth and which symptoms started when. Be ready to describe contractions, fluid loss, bleeding, your baby’s movements and travel time. Call even if you are unsure how to explain everything in German.",
   "出産のため病院の分娩施設へ持参した入院バッグと赤ちゃん用品": "A hospital bag and baby supplies brought to the maternity unit",
   "AI生成の編集イメージ。出産のため病院の分娩施設へ持参した入院バッグと赤ちゃん用品。": "AI-generated editorial illustration of a hospital bag and baby supplies at a maternity unit.",
   "母体と赤ちゃんの状態を確認する": "Checking you and your baby",
@@ -117,5 +115,9 @@
   "ドイツ出産の手続き完全ガイド｜出生届・保険・手当・国籍・パスポート": "Complete Guide to German Birth Procedures | Birth Registration, Insurance, Benefits, Citizenship, Passport",
   "ドイツのベビーカーの選び方｜5点セット・車との適合・購入チェック": "Choosing a stroller in Germany: carrycots, car seats and a buying checklist",
   "ドイツの健康保険の選び方｜公的と民間の違い・保険料率14.6%＋追加・加入の流れ": "Choosing health insurance in Germany: public and private cover, the 14.6% rate plus the additional contribution, and how to enrol",
-  "ドイツで医師の予約を取る方法｜かかりつけ医の探し方・夜間は116117・救急は112": "Getting a doctor’s appointment in Germany: finding a GP, calling 116117 for urgent out-of-hours care, and calling 112 in an emergency"
+  "ドイツで医師の予約を取る方法｜かかりつけ医の探し方・夜間は116117・救急は112": "Getting a doctor’s appointment in Germany: finding a GP, calling 116117 for urgent out-of-hours care, and calling 112 in an emergency",
+  "血の混じった少量の粘液だけでは分娩開始は確定しません。出血かどうか判断できない場合も分娩室へ連絡してください。月経と同程度以上の出血や、出血とともに強い下腹部痛・めまい・破水がある場合は直ちに産科のある病院で評価を受けます。大量出血や意識障害は112へ。": "A small amount of blood-streaked mucus does not establish that active labour has started. Contact the maternity unit if you are unsure whether you are bleeding. If bleeding is as heavy as a period or heavier, or accompanied by severe lower abdominal pain, dizziness or loss of amniotic fluid, seek immediate assessment at an obstetric hospital. For heavy bleeding or impaired consciousness, call 112.",
+  "電話では「妊娠何週か」「初産か」「いつから何が起きているか」を先に伝えます。陣痛の間隔、破水の有無、出血、胎動、病院までの所要時間も伝えられるようにします。完璧なドイツ語を準備することより、症状を伝えて確認を受けることが優先です。 言葉が出てこないときは、例えば「Ich bin in der [Woche] Schwangerschaftswoche. Ich glaube, meine Fruchtblase ist geplatzt.」と、妊娠週数と破水の疑いを伝えます。胎動の減少は「Mein Baby bewegt sich deutlich weniger als sonst.」と伝えられます。": "On the phone, begin with your pregnancy week, whether this is your first birth and which symptoms started when. Be ready to describe contractions, fluid loss, bleeding, your baby’s movements and travel time. Call even if you are unsure how to explain everything in German. If words are difficult to find, you can say: “Ich bin in der [Woche] Schwangerschaftswoche. Ich glaube, meine Fruchtblase ist geplatzt.” This gives your pregnancy week and explains that you think your waters have broken. For reduced movement, say: “Mein Baby bewegt sich deutlich weniger als sonst.”",
+  "連邦公衆衛生研究所：妊娠中の出血と受診の目安": "Federal Institute of Public Health: Bleeding during pregnancy and when to seek care",
+  "（2026年12月29日確認）": " (checked 29 December 2026)"
 }

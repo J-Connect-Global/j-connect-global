@@ -87,7 +87,6 @@
   "目に入らないよう、保護メガネをする。": "Protect your eyes with goggles.",
   "作業着はよく洗うか、使い捨てのものを使う。": "Wash work clothes thoroughly afterwards or use disposable clothing.",
   "胞子が舞わないよう、水を入れたスプレーで表面を少し湿らせてから作業する。": "Lightly dampen the affected surface before cleaning to reduce airborne spores.",
-  "市販のカビ取り剤を使う場合は、製品の表示に従い、作業中と作業後に十分換気してください。小さな子どもや体調のすぐれない家族には、作業中は別の部屋にいてもらいましょう。": "If using a commercial mould remover, follow its label and ventilate during and after use. Keep young children and anyone who is unwell out of the room while cleaning.",
   "いちばん大切なのは、": "For a lasting result,",
   "湿気の原因を見つけて取り除くこと": "identify and eliminate the source of the moisture",
   "です。原因がそのままだと、拭き取ってもカビは何度でも戻ってきます（UBA）。": ". When the source persists, mould can return after the visible patch has been removed, warns UBA.",
@@ -139,5 +138,8 @@
   "ドイツの2025年共益費精算｜2026年末の期限・追加請求・異議申立て": "Germany's 2025 service charge statement: The 2026 deadline, extra charges and objections",
   "ドイツの冬時間は10月25日から｜「1時間戻る」日に暮らしはどう変わる？": "Germany’s clocks go back on 25 October: what the extra hour means for everyday life",
   "雪の朝、家の前の歩道は誰が掃除する？｜ドイツの「雪かき・凍結対策の義務」と時間のルール": "Who clears the pavement outside your home after snow? German snow and ice rules and clearing times",
-  "ドイツの暖房ルールが2026年7月改正｜家主・持ち家・借主への影響": "Germany’s new heating rules: what changed in July 2026 for homeowners, landlords and tenants"
+  "ドイツの暖房ルールが2026年7月改正｜家主・持ち家・借主への影響": "Germany’s new heating rules: what changed in July 2026 for homeowners, landlords and tenants",
+  "市販のカビ取り剤を使う場合は、製品表示に従い、薬剤を混ぜず、作業中と作業後に十分換気してください。連邦環境庁によれば、カビ除去で殺菌剤を使うことは一般に必須ではありません。作業前に食品、子どものおもちゃ、衣類などを別の場所に移し、胞子をほかの部屋に広げないようにします。小さな子どもや体調のすぐれない家族は作業場所から離れ、カビの範囲が小さくても健康上の懸念がある場合や原因が不明な場合は専門業者に相談してください。": "If you use a commercial mould remover, follow its instructions, do not mix cleaning chemicals, and ventilate during and after work. The German Environment Agency explains that biocides are generally not necessary for mould remediation. Remove food, children’s toys and clothing before work, and avoid spreading spores into other rooms. Keep young children and vulnerable family members away from the work area; consult a specialist even for a small patch if there are health concerns or an unknown cause.",
+  "湿度の記録は室内の状況を説明する資料の一つであり、カビの原因や責任を単独で証明するものではありません。雨漏りや配管、冷えやすい外壁などが疑われる場合は、写真や発見日とともに管理会社へ知らせ、原因調査と対処を依頼しましょう。": "Humidity readings are one piece of evidence of indoor conditions, not proof on their own of the cause or liability for mould. If a leak, pipe or unusually cold external wall is suspected, inform building management with photos and the date of discovery and request investigation and remediation.",
+  "連邦環境庁：カビの予防・調査・除去のガイド（2026年12月29日確認）": "German Environment Agency: guide to mould prevention, investigation and remediation (checked 29 December 2026)"
 }

@@ -1,0 +1,80 @@
+name: Archived photo reference audit (QA only)
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths: ['.github/workflows/qa-archived-photo-reference-audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.head_ref == 'qa/archived-photo-reference-audit-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '${{ github.event.pull_request.head.sha }}'
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Confirm input and build staging copy (no deploy)
+        run: |
+          test "$(git rev-parse HEAD^)" = "ffe2ed7a10a00415724bf283c23ca38044e7528c"
+          npm ci
+          node scripts/build-pages-artifact.mjs --site-dir _site
+      - name: Audit current source and staged text references
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import html,json,re,subprocess,urllib.parse
+          from pathlib import Path
+          root=Path('.')
+          records=json.loads(Path('content/article-photo-credits.json').read_text())['images']
+          archived=sorted({p for rec in records if rec.get('archived') for p in rec['files']})
+          active={p for rec in records if not rec.get('archived') for p in rec['files']}
+          assert len(archived)==53 and not set(archived)&active
+          patterns={}
+          for p in archived:
+              f=Path(p)
+              group=re.sub(r'-(?:[0-9]+w|og)$','',f.stem,flags=re.I)
+              patterns[p]=(f.name.casefold(), group.casefold())
+          suffixes={'.html','.htm','.js','.mjs','.cjs','.ts','.css','.scss','.json','.xml','.md','.txt','.yml','.yaml','.webmanifest','.svg','.csv','.rss','.atom','.kml','.toml','.ini','.py','.sh'}
+          # Conservative basename and responsive-family matches, including URL/HTML-encoded strings.
+          def scan(paths,base,source):
+              results={p:{'exact':[],'family':[]} for p in archived}
+              scanned=0; bytes_total=0; unread=[]
+              for f in paths:
+                  rel=f.relative_to(base).as_posix()
+                  if not f.is_file() or f.suffix.lower() not in suffixes: continue
+                  if source and (rel=='content/article-photo-credits.json' or rel=='.github/workflows/qa-archived-photo-reference-audit.yml'): continue
+                  try: raw=f.read_text(encoding='utf-8')
+                  except (UnicodeError,OSError): unread.append(rel); continue
+                  scanned+=1;bytes_total+=f.stat().st_size
+                  normalized=urllib.parse.unquote(html.unescape(raw)).replace(r'\/','/').casefold()
+                  for p,(name,group) in patterns.items():
+                      if name in normalized: results[p]['exact'].append(rel)
+                      elif group in normalized: results[p]['family'].append(rel)
+              print('SCAN', 'source' if source else 'stage', scanned, bytes_total, 'UNREADABLE',len(unread), json.dumps(unread))
+              assert not unread
+              return results
+          tracked=[Path(x.decode()) for x in subprocess.check_output(['git','ls-files','-z']).split(b'\0') if x]
+          source=scan(tracked,root,True)
+          stage=scan(Path('_site').rglob('*'),Path('_site'),False)
+          stats={'stage_exact':0,'stage_family_only':0,'stage_no_literal':0,'stage_no_literal_bytes':0,'repo_and_stage_no_literal':0,'repo_and_stage_no_literal_bytes':0}
+          for p in archived:
+              f=Path(p.lstrip('/')); deployed=Path('_site')/f
+              assert f.is_file() and deployed.is_file()
+              assert f.stat().st_size==deployed.stat().st_size
+              s=source[p]; t=stage[p]; size=f.stat().st_size
+              if t['exact']: stats['stage_exact']+=1
+              elif t['family']: stats['stage_family_only']+=1
+              else:
+                  stats['stage_no_literal']+=1;stats['stage_no_literal_bytes']+=size
+                  if not s['exact'] and not s['family']:
+                      stats['repo_and_stage_no_literal']+=1;stats['repo_and_stage_no_literal_bytes']+=size
+              print('ARCHIVED_AUDIT',json.dumps({'path':p,'bytes':size,'source_exact':s['exact'],'source_family':s['family'],'stage_exact':t['exact'],'stage_family':t['family']},ensure_ascii=False))
+          print('ARCHIVED_SUMMARY',json.dumps(stats))
+          print('No assets removed, no source or stage edits beyond normal staging, no deploy. No-literal-reference does not prove absence of direct external URLs or dynamically constructed URLs.')
+          PY

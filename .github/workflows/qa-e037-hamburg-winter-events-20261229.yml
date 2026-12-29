@@ -1,0 +1,55 @@
+name: QA only - E037 Hamburg winter-event alternatives
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-e037-hamburg-winter-events-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/e037-hamburg-winter-events-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify Hamburg winter-event alternatives in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/events/hamburg-christmas-markets-2026-guide/index.html','germany/en/events/hamburg-christmas-markets-2026-guide/index.html'];
+          const allowed=new Set([...expected,'germany/ja/events/index.html','germany/en/events/index.html','sitemap.xml']);
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          assert.ok(changed.every(p=>allowed.has(p)),'no unrelated generated modifications: '+changed.join(', '));
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['HafenCity（Überseeboulevard）が2026年12月30日まで通常12:00〜20:30','Wandsbeker Winterzauberは2027年1月3日まで','2026年12月31日は12:00〜14:00','2027年1月1日は14:00〜16:00']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['normally opens from 12:00 to 20:30 through 30 December 2026','runs through 3 January 2027','31 December 2026 (12:00–14:00)','1 January 2027 (14:00–16:00)']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          for(const path of expected){const html=readFileSync(path,'utf8');assert.ok(html.includes('https://www.weihnachtsmarkt-hafencity.de/'));assert.ok(html.includes('https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/wandsbeker-winterzauber/'));assert.ok(html.includes('article-body'));}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('E037_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/e037.patch
+          wc -c /tmp/e037.patch
+          if [ "$(wc -c < /tmp/e037.patch)" -le 350000 ]; then
+            printf 'E037_PATCH_START\n'
+            cat /tmp/e037.patch
+            printf 'E037_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

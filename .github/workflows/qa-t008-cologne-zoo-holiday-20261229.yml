@@ -1,0 +1,55 @@
+name: QA only - T008 Cologne Zoo holiday practical details
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-t008-cologne-zoo-holiday-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/t008-cologne-zoo-holiday-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify Cologne Zoo corrections in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/living/cologne-family-trip/index.html','germany/en/living/cologne-family-trip/index.html'];
+          const allowed=new Set([...expected,'germany/ja/living/index.html','germany/en/living/index.html','sitemap.xml']);
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          assert.ok(changed.every(p=>allowed.has(p)),'no unrelated generated modifications: '+changed.join(', '));
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['現地窓口に限り団体料金','12月24日・31日は開催されません','夜のイベントには別の入場券','2027年1月31日まで17時30分〜21時']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['group rate applies to day tickets bought at the zoo ticket office only','except on 24 and 31 December','requires a separate event ticket','31 January 2027 from 17:30 to 21:00']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          for(const path of expected){const html=readFileSync(path,'utf8');assert.ok(html.includes('https://koelnerzoo.de/aktuellartical/zoo-du-froehliche/'));assert.ok(html.includes('https://shop.koelnerzoo.de/en/article/165'));assert.ok(html.includes('article-body'));}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('T008_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/t008.patch
+          wc -c /tmp/t008.patch
+          if [ "$(wc -c < /tmp/t008.patch)" -le 350000 ]; then
+            printf 'T008_PATCH_START\n'
+            cat /tmp/t008.patch
+            printf 'T008_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

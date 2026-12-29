@@ -121,7 +121,8 @@ jobs:
                     console.log('IMAGE_BEFORE',JSON.stringify({lang:want.lang,width,index:i,state:await imageState(img)}));
                     try{
                       const figure=img.locator('xpath=ancestor::figure[1]');
-                      if(await figure.count())await figure.scrollIntoViewIfNeeded({timeout:15000});
+                      if(await figure.count() && await figure.isVisible())await figure.scrollIntoViewIfNeeded({timeout:15000});
+                      else await img.scrollIntoViewIfNeeded({timeout:15000});
                       await img.waitFor({state:'visible',timeout:15000});
                       await imageOk(img);
                       assert(await img.isVisible(),want.path+' image must remain visible');

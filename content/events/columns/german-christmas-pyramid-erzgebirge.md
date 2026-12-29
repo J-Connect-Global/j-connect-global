@@ -72,7 +72,7 @@ image_credit: "Wikimedia Commons / Richard Huber / CC BY-SA 3.0"
 
 人形にはキリスト降誕の場面だけでなく、鉱山の作業者、村の人々、動物なども登場します。木の人形を眺めると、信仰の物語だけでなく、かつての地域の日常生活にも出会えます。ザイフェンの博物館には、昔の木工品から新しい作品まで展示されているので、工芸品の背景を知る旅先としても魅力があります。
 
-![約1830年の木製クリスマスピラミッド。上部の羽根車と3段に配された木彫りの人形](/assets/images/events/german-christmas-pyramid-historic.webp "写真：Wikimedia Commons / Klaaschwotzer / CC0 1.0（2013年撮影、縮小・圧縮）")
+![約1830年の木製クリスマスピラミッド。上部の羽根車と3段に配された木彫りの人形](/assets/images/events/german-christmas-pyramid-historic.webp "1830年頃の木製ピラミッド（2013年撮影）。")
 
 歴史資料の参考写真：[1830年頃のピラミッド、シェーンハイデの博物館で2013年撮影](https://commons.wikimedia.org/wiki/File:Weihnachtspyramide_aus_Sch%C3%B6nheide_im_Erzgebirge.jpg)（Klaaschwotzer、[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)）。段ごとに異なる人形が並ぶ様子を確認できます。
 

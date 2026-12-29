@@ -1,0 +1,62 @@
+name: QA only - Germany Christmas atlas alternative venues
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-xmas-de-alternative-year-end-venues-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/xmas-de-alternative-year-end-venues-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify year-end alternatives in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=["germany/ja/events/germany-christmas-markets-2026/index.html","germany/en/events/germany-christmas-markets-2026/index.html"];
+          const allowed=new Set([...expected,'germany/ja/events/index.html','germany/en/events/index.html','germany/ja/index.html','germany/en/index.html','sitemap.xml','assets/data/search-index.json','assets/data/search-index-en.json']);
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          assert.ok(changed.every(p=>allowed.has(p)),'no unrelated generated modifications: '+changed.join(', '));
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['ロンカリ広場','Am Hof 23','1月6日まで','HafenCity','12月30日まで','12月31日は12:00〜14:00','1月1日は14:00〜16:00']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['Roncalliplatz','Am Hof 23','through 6 January','HafenCity','through 30 December','12:00–14:00 on 31 December','14:00–16:00 on 1 January']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          for(const path of expected){const html=readFileSync(path,'utf8'),lang=path.includes('/en/')?'en':'ja';for(const url of ['https://imlichtedesdoms.de/','https://willkommen.koelntourismus.de/veranstaltungen/weihnachtmarkt-am-kurienhaus','https://www.weihnachtsmarkt-hafencity.de/','https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/wandsbeker-winterzauber/','https://www.koeln.de/weihnachten/weihnachtsmaerkte-koeln/weihnachtsmarkt-am-koelner-dom/','/germany/'+lang+'/events/nrw-christmas-markets-after-christmas-2026/','/germany/'+lang+'/events/hamburg-christmas-markets-2026-guide/'])assert.ok(html.includes(url),'missing url '+url);assert.ok(html.includes('article-body'));}
+          const registry=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='E-XMAS-DE-2026');
+          assert.equal(registry.official_sources.length,32);
+          assert.equal(registry.last_verified,'2026-12-26');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-26');
+          assert.equal(registry.review.next_review_due,'2026-12-30');
+          assert.equal(registry.published_at,'2026-11-29');
+          assert.equal(registry.updated_at,'2026-12-29');
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('XMASDE_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/xmasde.patch
+          wc -c /tmp/xmasde.patch
+          if [ "$(wc -c < /tmp/xmasde.patch)" -le 350000 ]; then
+            printf 'XMASDE_PATCH_START\n'
+            cat /tmp/xmasde.patch
+            printf 'XMASDE_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

@@ -1,0 +1,150 @@
+name: Verify five bilingual news safety and policy guides on production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-live-five-news-safety-policy-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/live-five-news-safety-policy-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify five updated article pairs at three widths
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { chromium } from '@playwright/test';
+          const origin='https://j-connect-global.com';
+          const expectedSha='80bfea9e1c415f80849f2b871d357925ab7aec10';
+          const expected={"germany/ja/events/news/building-modernisation-law-germany-2026/index.html":{"texts":["頻繁な故障や部品不足は、暖房の交換候補を早めに調べる理由になります。ただし、ガス臭がする場合は通常の修理待ちではなく、ガス漏れを疑って直ちに安全を確保してください。火気を避け、照明や電気機器のスイッチ、換気扇、室内の電話を使わないでください。安全にできる範囲で窓を開け、住人にノックで知らせ（呼び鈴は押さない）、速やかに建物の外へ出ます。外からガス網事業者の緊急窓口に連絡し、連絡先が分からなければ消防に通報します。排気設備の異常も放置せず、安全な場所から専門家に相談してください。"],"sources":["https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/neues-gebaeudemodernisierungsgesetz-2430284","https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2448548","https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html","https://www.dvgw.de/themen/gas/verbraucherinformationen/was-tun-bei-gasgeruch/"],"bodyImageCount":2,"zoomCount":2,"dialogueCount":0,"groups":[],"groupType":"static"},"germany/en/events/news/building-modernisation-law-germany-2026/index.html":{"texts":["Frequent faults and a shortage of spare parts are reasons to plan a replacement early. If you smell gas, however, treat it as a possible leak rather than waiting for routine repairs. Avoid flames; do not operate lights, electrical switches, fans or a phone indoors. Open windows only if safe to do so, warn other occupants by knocking (not ringing doorbells), and leave the building promptly. From outside, call the gas network operator's emergency service, or the fire service if you do not know the number. Do not ignore suspected exhaust-system faults either; seek specialist advice from a safe place."],"sources":["https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/neues-gebaeudemodernisierungsgesetz-2430284","https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2448548","https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html","https://www.dvgw.de/themen/gas/verbraucherinformationen/was-tun-bei-gasgeruch/"],"bodyImageCount":2,"zoomCount":2,"dialogueCount":0,"groups":[],"groupType":"static"},"germany/ja/events/news/germany-september-2026-changes/index.html":{"texts":["9月1日施行の税務相談法改正により、給与所得者向け税務相談団体の会員が賃貸・小作収入について相談できる金額の上限（従来は単独申告18,000ユーロ、夫婦などの合算申告36,000ユーロ）が撤廃されました。給与など法定の対象所得がある会員に対する相談範囲の拡大です。","これは賃貸収入の申告免除ではありません。税務相談法第4条第3項では、農林業・事業・自営業の所得や付加価値税の課税売上がある会員について原則として対象外とし、同項が明記する一定の完全非課税収入には例外を設けています。相談できる税目も原則として所得税とその付加税に限られます。自営業や国外所得がある場合は、入会前に所得の種類を示して対象範囲を確認してください。","9月の段階導入後、ドイツ鉄道は10月15日から同社の全5,700駅で飲酒禁止を実施しました。DBが管理する駅の利用規則であり、未開封の酒の持ち込みと駅構内の飲食店での飲酒は引き続き認められます。駅での乗り換え中は現地の掲示を確認し、列車内は利用する列車の運送条件を確認してください。","本記事は2026年9月の連邦政府発表を基に、10月14日のDB発表および税務相談法第4条の内容を追記した一般情報です。個別の表示、税務相談、駅の運用は、所管機関、資格ある専門家、現地表示の最新情報を確認してください。"],"sources":["https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-september-2026-2450158","https://www.gesetze-im-internet.de/stberg/__4.html","https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/An-allen-Bahnhoefen-gilt-ab-morgen-das-Alkoholkonsumverbot-14066490"],"bodyImageCount":2,"zoomCount":2,"dialogueCount":0,"groups":[],"groupType":"static"},"germany/en/events/news/germany-september-2026-changes/index.html":{"texts":["The amendment to the Tax Advisory Act effective on 1 September removed the previous annual rental and lease revenue limits of €18,000 for individual assessment and €36,000 for joint assessment. It extends the scope of employee tax assistance associations (Lohnsteuerhilfevereine) for members who have qualifying income such as wages.","This is not an exemption from declaring rental income. Section 4(3) of the Act generally excludes members with agricultural, business or self-employment income or transactions subject to VAT, with exceptions for specified income that is fully tax-exempt. The remit is also generally limited to income tax and its surcharges. If you have self-employment or foreign income, explain the types of income before joining and ask whether your case is within the association's remit.","After the September rollout, Deutsche Bahn implemented the alcohol consumption ban at all 5,700 of its stations on 15 October. This is a rule for DB-managed stations; carrying sealed alcoholic drinks and consumption in station restaurants remain permitted. Check station notices during connections and the conditions of carriage for your train on board.","This guide is general information based on the federal government's September changes, supplemented with DB's 14 October announcement and section 4 of the Tax Advisory Act. For a particular claim, tax case or station, consult the responsible authority, a qualified adviser or the current local notices."],"sources":["https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-september-2026-2450158","https://www.gesetze-im-internet.de/stberg/__4.html","https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/An-allen-Bahnhoefen-gilt-ab-morgen-das-Alkoholkonsumverbot-14066490"],"bodyImageCount":2,"zoomCount":2,"dialogueCount":0,"groups":[],"groupType":"static"},"germany/ja/events/news/baucode-nrw-september-2026/index.html":{"texts":["州建築法第63条第1項第2号では、建設法典第34条の適用区域など法定の条件の下で、屋根裏を住宅へ変更する工事（屋根窓の張り出しを含む）は許可免除の手続きの対象になり得ます。ただし、必要書類の提出は残ります。同条第3項では、必要書類が建築監督当局に届いてから原則1か月後に着工できる仕組みを定めており、自治体の早期通知や通常の許可手続きへの切り替えなどの条件があります。自己判断で着工せず、該当地番と計画図を示して建築監督当局に確認してください。構造、防火、避難、採光、断熱の要件や、共同所有者・家主の同意は別に確認が必要です。"],"sources":["https://www.land.nrw/pressemitteilung/baucode-nrw-drittes-update-zur-landesbauordnung-macht-bauen-einfacher-schneller","https://recht.nrw.de/lrgv/gesetz/01092026-landesbauordnung-2018-bauo-nrw-2018/"],"bodyImageCount":2,"zoomCount":2,"dialogueCount":0,"groups":[],"groupType":"static"},"germany/en/events/news/baucode-nrw-september-2026/index.html":{"texts":["Under section 63(1)(2) of the NRW building code, a residential attic conversion (including dormer construction) may qualify for the building permit exemption procedure in areas covered by section 34 of the Federal Building Code, subject to statutory conditions. Required documents must still be submitted. Under section 63(3), work can generally begin one month after the authority receives the required documents, subject to conditions such as earlier municipal confirmation or referral to the normal permit procedure. Do not begin work on your own assumption; show the building authority the property details and plans. Structural, fire safety, escape route, daylight and insulation requirements, and co-owner or landlord consent, must be checked separately."],"sources":["https://www.land.nrw/pressemitteilung/baucode-nrw-drittes-update-zur-landesbauordnung-macht-bauen-einfacher-schneller","https://recht.nrw.de/lrgv/gesetz/01092026-landesbauordnung-2018-bauo-nrw-2018/"],"bodyImageCount":2,"zoomCount":2,"dialogueCount":0,"groups":[],"groupType":"static"},"germany/ja/events/news/germany-warning-day-2026-results/index.html":{"texts":["スマートフォンへの携帯網を使った一斉配信は「Cell Broadcast」という名称です。専用アプリとは別の経路です。BBKは、対応するOSを更新し、端末の電源を入れ、機内モードを解除しておくよう案内しています。BBKの警報解除専用案内によると、2025年11月25日からCell Broadcastでも警報解除（Entwarnung）が配信されます。解除は最も低い警報レベルで通知され、警報時とは音が異なる場合があります。音が止まったことだけで安全になったと判断せず、警報本文や公的な更新・解除情報を確認してください。"],"sources":["https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-10-bundesweiter-warntag.html","https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/so-werden-sie-gewarnt_node.html","https://warnung.bund.de/","https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html","https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/Entwarnung/entwarnung.html"],"bodyImageCount":2,"zoomCount":2,"dialogueCount":0,"groups":[],"groupType":"static"},"germany/en/events/news/germany-warning-day-2026-results/index.html":{"texts":["Cell Broadcast sends messages over the mobile network, separately from warning apps. The Federal Office of Civil Protection and Disaster Assistance (BBK) advises keeping a compatible operating system updated, the phone switched on and airplane mode off. According to BBK's dedicated all-clear guidance, from 25 November 2025 Cell Broadcast has also transmitted all-clear messages (Entwarnung); they use the lowest warning level, and the sound may differ from the original warning. Do not assume a danger has passed simply because the sound stops. Read the message and check official updates and all-clear notices."],"sources":["https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-10-bundesweiter-warntag.html","https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/so-werden-sie-gewarnt_node.html","https://warnung.bund.de/","https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html","https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/Entwarnung/entwarnung.html"],"bodyImageCount":2,"zoomCount":2,"dialogueCount":0,"groups":[],"groupType":"static"},"germany/ja/events/news/euro-7-germany-2026/index.html":{"texts":["いいえ。最初の日程は新しい車種の型式認証に適用されます。M1・N1の新車全体に対する原則の適用日は2027年11月29日です。小規模生産メーカーには2030年7月1日という別の日程があるため、メーカーと車両固有の適合証明を確認してください。","— 原則として新車の登録・販売"],"sources":["https://www.umweltbundesamt.de/themen/verkehr/emissionsstandards/pkw-leichte-nutzfahrzeuge","https://eur-lex.europa.eu/eli/reg/2024/1257/oj","https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1257-20260923"],"bodyImageCount":2,"zoomCount":2,"dialogueCount":0,"groups":[],"groupType":"static"},"germany/en/events/news/euro-7-germany-2026/index.html":{"texts":["No. The first deadline concerns type approval for new vehicle types. The general deadline for new M1 and N1 vehicles is 29 November 2027. Small-volume manufacturers have a separate deadline of 1 July 2030, so verify the manufacturer and the particular vehicle's certificate of conformity."," — Registration and sale of new vehicles, subject to statutory exceptions"],"sources":["https://www.umweltbundesamt.de/themen/verkehr/emissionsstandards/pkw-leichte-nutzfahrzeuge","https://eur-lex.europa.eu/eli/reg/2024/1257/oj","https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1257-20260923"],"bodyImageCount":2,"zoomCount":2,"dialogueCount":0,"groups":[],"groupType":"static"}};
+          async function manifest(){
+            const response=await fetch(origin+'/deployment-manifest.json?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+            assert(response.ok);return (await response.json()).commit_sha;
+          }
+          let deployed;
+          for(let n=0;n<240;n++){try{if(await manifest()===expectedSha){deployed=expectedSha;break;}}catch{}await new Promise(r=>setTimeout(r,4000));}
+          assert.equal(deployed,expectedSha,'Expected merge not deployed');
+          console.log('START_DEPLOYMENT',deployed);
+          const extractLocs=xml=>new Set([...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(m=>m[1]));
+          const localSitemap=extractLocs(await readFile('sitemap.xml','utf8'));
+          const liveResponse=await fetch(origin+'/sitemap.xml?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+          assert(liveResponse.ok);const liveSitemap=extractLocs(await liveResponse.text());
+          const browser=await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
+          let conditions=0,images=0,groups=0,zooms=0,sourceLinks=0;
+          try{
+            for(const [path,want] of Object.entries(expected)) for(const width of [390,768,1440]){
+              const lang=path.split('/')[1],url=origin+'/'+path.replace(/index\.html$/,''),page=await browser.newPage({viewport:{width,height:900}});
+              const errors=[],maps=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              page.on('request',req=>{const u=new URL(req.url());if(['maps.googleapis.com','maps.google.com'].includes(u.hostname)||u.hostname==='www.google.com'&&u.pathname.startsWith('/maps'))maps.push(u.href);});
+              try{
+                const local=await readFile(path,'utf8');
+                let response;for(let attempt=0;attempt<4;attempt++){response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:45000});if(![429,502,503,504].includes(response.status()))break;console.log('TRANSIENT_HTTP',path,width,response.status(),attempt+1);await new Promise(r=>setTimeout(r,5000*(attempt+1)));}
+                assert.equal(response.status(),200,path+' '+width+' failed after transient retry');
+                const html=await response.text();
+                assert.equal(await page.locator('html').getAttribute('lang'),lang);
+                const content=await page.evaluate(({local,html})=>{
+                  const parse=s=>new DOMParser().parseFromString(s,'text/html');
+                  const snap=d=>{const body=d.querySelector('.article-body');if(!body)throw Error('article body absent');return {intro:d.querySelector('.article-summary,.reader-intro')?.textContent.replace(/\s+/gu,''),text:body.textContent.replace(/\s+/gu,''),headings:[...body.querySelectorAll('h2,h3')].map(e=>e.textContent.replace(/\s+/gu,'')),links:[...body.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')),images:[...d.querySelectorAll('.article-body img,.article-hero-image')].map(e=>[e.getAttribute('src'),e.getAttribute('alt')]),title:d.title,description:d.querySelector('meta[name=description]')?.content,canonical:d.querySelector('link[rel=canonical]')?.getAttribute('href'),related:[...d.querySelectorAll('.reader-related-card')].map(a=>[a.getAttribute('href'),a.textContent.replace(/\s+/gu,' ').trim(),a.querySelector('img')?.getAttribute('alt')||'']),alternates:[...d.querySelectorAll('link[rel=alternate][hreflang]')].map(e=>[e.getAttribute('hreflang'),e.getAttribute('href')])}};
+                  return {source:snap(parse(local)),deployed:snap(parse(html))};
+                },{local,html});
+                const {alternates:sourceAlt,...reference}=content.source,{alternates:liveAlt,...live}=content.deployed;
+                assert.deepEqual(live,reference,'Exact main static article, source links, image attributes and related cards: '+path);
+                assert.equal(live.canonical,url);
+                const ja=url.replace('/en/','/ja/'),en=url.replace('/ja/','/en/'),eligible=localSitemap.has(ja);
+                assert.equal(liveSitemap.has(ja),eligible);assert.equal(liveSitemap.has(en),eligible);
+                const robots=(await page.locator('meta[name=robots]').getAttribute('content')).toLowerCase().split(/[\s,]+/);
+                if(eligible){assert.deepEqual(liveAlt,[['ja',ja],['en',en],['x-default',ja]]);assert(robots.includes('index')&&robots.includes('follow')&&!robots.includes('noindex'));}
+                else {assert.deepEqual(liveAlt,sourceAlt);assert(robots.includes('noindex')&&robots.includes('follow'));}
+                const body=page.locator('.article-body');assert.equal(await body.count(),1);
+                const sourcePanel=page.locator('.official-source-section');assert.equal(await sourcePanel.count(),1);
+                await sourcePanel.waitFor({state:'visible',timeout:15000});
+                const summary=page.locator('.article-summary,.reader-intro');assert.equal(await summary.count(),1);assert(await summary.isVisible(),'Article summary is not visible');
+                const visible=((await body.innerText())+' '+(await summary.innerText())+' '+(await sourcePanel.innerText())).replace(/\s+/gu,' ');
+                const groupedNames=await sourcePanel.locator('a[aria-label]').evaluateAll(anchors=>anchors.filter(a=>a.getClientRects().length).map(a=>({name:a.getAttribute('aria-label'),label:a.innerText.trim(),heading:a.closest('.reader-source-grid > div')?.querySelector('h3')?.innerText.trim()||''})));
+                for(const keyword of want.texts){
+                  const grouped=groupedNames.find(a=>a.name.includes(keyword));
+                  if(!visible.includes(keyword)&&grouped){
+                    assert(grouped.heading&&grouped.label&&visible.includes(grouped.heading)&&visible.includes(grouped.label),path+' missing grouped visible source label');
+                    assert(grouped.name.includes(grouped.label),path+' accessible source label mismatch');
+                    continue;
+                  }
+                  assert(visible.includes(keyword),path+' '+keyword);
+                }
+                const links=await page.evaluate(()=>[...document.querySelectorAll('a[href]')].filter(a=>a.getClientRects().length).map(a=>a.getAttribute('href')));
+                for(const href of want.sources)assert(links.includes(href),path+' missing visible source '+href);
+                sourceLinks+=want.sources.length;
+                const mobile=page.locator('.article-mobile-toc summary');if(await mobile.isVisible())await mobile.click();
+                const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                const anchor=await toc.getAttribute('href');await toc.click();
+                assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(anchor));
+                const hero=page.locator('.article-hero-image');assert.equal(await hero.count(),1);await hero.scrollIntoViewIfNeeded();
+                assert(await hero.evaluate(async img=>{await img.decode();return img.naturalWidth>0}));images++;
+                async function zoom(launch,withNext){
+                  await launch.scrollIntoViewIfNeeded();
+                  assert(await launch.locator('img').evaluate(async img=>{await img.decode();return img.naturalWidth>0&&img.alt.trim().length>0}));
+                  await launch.click();const dialog=page.locator('#jc-article-image-dialog[open]');await dialog.waitFor();
+                  const img=dialog.locator('img');const initial=await img.getAttribute('src');
+                  assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>0}));zooms++;
+                  if(withNext){await dialog.getByRole('button',{name:lang==='ja'?'次の写真':'Next photo',exact:true}).click();assert.notEqual(await img.getAttribute('src'),initial);await page.keyboard.press('ArrowLeft');assert.equal(await img.getAttribute('src'),initial);}
+                  await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden',timeout:8000});
+                }
+                const galleries=body.locator(want.groupType==='lazy'?'[data-article-gallery]':want.groupType==='guide'?'[data-guide-gallery]':'.article-editorial-photo-gallery');
+                assert.equal(await galleries.count(),want.groups.length);
+                if(want.groups.length){for(let i=0;i<want.groups.length;i++){
+                  const group=galleries.nth(i);await group.scrollIntoViewIfNeeded();
+                  if(want.groupType!=='static')await page.waitForFunction(e=>e.classList.contains('is-gallery-ready'),await group.elementHandle(),{timeout:15000});
+                  const list=group.locator('a.article-inline-image-zoom');
+                  const hrefs=await list.evaluateAll(links=>[...new Set(links.map(a=>a.getAttribute('href')))]);
+                  assert.equal(hrefs.length,want.groups[i],path+' gallery '+i+' unique images');
+                  groups++;
+                }}
+                const photos=body.locator('a.article-inline-image-zoom').filter({visible:true});assert.equal(await photos.count(),want.zoomCount);for(const photo of await photos.all())await zoom(photo,false);
+                const articleImages=body.locator('img:not([src*="/assets/icons/"])');assert.equal(await articleImages.count(),want.bodyImageCount);
+                for(const img of await articleImages.all()){await img.scrollIntoViewIfNeeded();assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>0&&e.alt.trim().length>0}));images++;}
+                const detail=body.locator('details').first();if(await detail.count()){const summary=detail.locator('summary');await summary.scrollIntoViewIfNeeded();await summary.click();assert(await detail.evaluate(e=>e.open));await summary.click();assert(!(await detail.evaluate(e=>e.open)));}
+                if(want.extraImage){
+                  const photo=body.locator('figure').filter({has:page.locator('img[src="'+want.extraImage+'"]')});
+                  assert.equal(await photo.count(),1);
+                  assert((await photo.innerText()).includes(want.credit.author));
+                  const hrefs=await photo.locator('a[href]').evaluateAll(anchors=>anchors.map(a=>a.getAttribute('href')));
+                  for(const href of [want.extraImage,want.credit.source,want.credit.license])assert(hrefs.includes(href),path+' photo attribution '+href);
+                  assert.equal(await photo.locator('a.article-inline-image-zoom').count(),1);
+                }
+                if(want.dialogueCount){
+                  const dialog=body.locator('[data-learn-dialogue]');assert.equal(await dialog.count(),want.dialogueCount);
+                  const first=dialog.first(),translation=first.locator('[data-learn-translation]').first();
+                  const hide=first.getByRole('button',{name:lang==='ja'?'日本語を隠す':'Hide English',exact:true});
+                  await hide.waitFor({state:'visible'});assert(await translation.isVisible());await hide.click();assert(!(await translation.isVisible()));
+                  await first.getByRole('button',{name:lang==='ja'?'日本語を表示':'Show English',exact:true}).click();assert(await translation.isVisible());
+                  assert(await page.evaluate(()=>Boolean(window.JCGermanAudio)));
+                  if(await page.evaluate(()=>window.JCGermanAudio.hasClips||window.JCGermanAudio.available()))assert.equal(await body.locator('[data-learn-play-dialogue]').count(),want.dialogueCount);
+                }
+                assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Horizontal overflow '+path);
+                assert.deepEqual(errors,[]);assert.deepEqual(maps,[],'No map requests before deliberate activation');
+                conditions++;console.log('CASE_OK',JSON.stringify({path,width,sources:want.sources.length,galleries:want.groups.length,toc:true,images:true,zoom:true}));
+              }finally{await page.close();}
+            }
+          }finally{await browser.close();}
+          assert.equal(conditions,30);assert.equal(groups,0);assert.equal(sourceLinks,102);assert.equal(images,90);assert.equal(zooms,60);
+          assert.equal(await manifest(),expectedSha,'Production SHA changed during QA');
+          console.log('LIVE_QA_OK',JSON.stringify({deployment:expectedSha,conditions,images,groups,zooms,sourceLinks,manifestStable:true}));
+          JS

@@ -15,7 +15,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-12-14"
-updated_at: "2026-12-14"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/europe-christmas-markets-2026/"
 image: "/assets/img/living/europe-christmas-cities-from-nrw.webp"
@@ -65,6 +65,10 @@ official_sources:
     url: "https://adventbazilika.hu/en/contact"
   - title: "HIS｜都市ラインアップの参考（2026年12月14日確認）"
     url: "https://www.his-j.com/theme/christmasmarket/location.html"
+  - title: "プラハ観光局｜旧市街広場の営業時間（2026年12月28日確認）"
+    url: "https://prague.eu/cs/akce/vanocni-trhy-staromestske-namesti"
+  - title: "プラハ観光局｜大みそかのプログラム（2026年12月28日確認）"
+    url: "https://prague.eu/en/akce/new-years-eve-at-old-town-square-2"
 ---
 
 # ヨーロッパのクリスマスマーケット2026｜20都市の地図と開催日程
@@ -73,7 +77,7 @@ official_sources:
 
 [市営洞窟の会期と入場案内](https://www.kerstmarktgemeentegrot.nl/en/information/information/)
 
-NRWから日帰りならファルケンブルフの洞窟か、マーストリヒトのフライトホフ広場。1泊ならストラスブール、ブルージュ、ブリュッセルも候補です。年明けに屋台を楽しみたいならプラハ旧市街やコペンハーゲンのチボリなど、1月まで会期のある会場から選べます。
+会期中のNRWから日帰りならファルケンブルフの洞窟か、マーストリヒトのフライトホフ広場。1泊ならストラスブール、ブルージュ、ブリュッセルも候補です。年明けに屋台を楽しみたいならプラハ旧市街やコペンハーゲンのチボリなど、1月まで会期のある会場から選べます。
 
 :::article-info
 [開催日程](#2026年の開催日程と注意点) · [番号付き地図](#ヨーロッパのクリスマスマーケット地図) · [写真で選ぶ](#写真で選ぶ20都市) · [楽しみ方](#ヨーロッパでの楽しみ方) · [ドイツ編](/germany/ja/events/germany-christmas-markets-2026/)
@@ -123,6 +127,18 @@ NRWから日帰りならファルケンブルフの洞窟か、マーストリ�
 ## 年末年始・国境を越える旅の準備
 
 プラハ旧市街は1/6まで、ブリュッセルとブルージュは1/3まで。ストラスブールは12/24の18時で屋台が終了し、翌日以降は点灯したツリーの散策が中心です。国境を越える鉄道は、行きと帰りを別々に検索し、祝日ダイヤや乗り換えを確認。チェコ、スイス、デンマーク、ハンガリーでは、屋台の金額を現地通貨で確かめてください。
+
+### 2026年大みそか・2027年年始の営業を比較
+
+ベルギーのブリュッセルは1月3日まで通常12〜22時ですが、12月31日と1月3日は18時閉場。市内のWinter Wondersの散策は無料で、乗り物などの個別料金は別です。大みそかに夜まで屋台を楽しみたいなら、この短縮営業に注意しましょう。
+
+ブルージュはマルクト広場とシモン・ステヴィン広場の市が1月3日まで。通常は日〜木11〜22時、金・土11〜23時30分ですが、大みそかは翌1月1日の午前3時まで開くと観光局が案内しています。市の屋台とスケートリンクの営業時間は別々に確認してください。
+
+プラハ旧市街広場の市は1月6日まで通常10〜22時です。12月31日には17時から子ども向けの催しと音楽の年越しプログラムが別途予定されていますが、ライブが深夜まで続くことは屋台がすべて開いているという意味ではありません。
+
+上記は2026/27年冬の公式案内です。ほかの年の訪問には開催日と営業時間を改めて確認しましょう。
+
+[ブリュッセル・Winter Wonders公式案内](https://www.winterwonders.be/en/practical-info) · [ブルージュ・観光局の営業時間](https://www.visitbruges.be/en/winter-glow/christmas-markets) · [プラハ観光局｜旧市街広場の営業時間](https://prague.eu/cs/akce/vanocni-trhy-staromestske-namesti) · [プラハ観光局｜大みそかのプログラム](https://prague.eu/en/akce/new-years-eve-at-old-town-square-2)
 
 [NRW発・マーストリヒト、ストラスブール、ブルージュの実用ガイド](/germany/ja/living/europe-christmas-cities-from-nrw/)
 

@@ -8,7 +8,7 @@ summary: "ドイツの賃貸・家探しを日本語で解説。敷金は基礎�
 status: "published"
 published: true
 published_at: "2026-06-12"
-updated_at: "2026-12-03"
+updated_at: "2026-12-29"
 last_verified: "2026-12-03"
 next_review: "2027-02-16"
 article_standard: "2026-11"
@@ -26,6 +26,8 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/bmg/__19.html"
   - title: "デュッセルドルフ市：市内転居の住所変更"
     url: "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/208/show"
+  - title: "ドイツ民法568条：住宅賃貸の解約の形式"
+    url: "https://www.gesetze-im-internet.de/bgb/__568.html"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
@@ -64,7 +66,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 すでに新居が決まっている人は[引っ越しチェックリスト](/germany/ja/living/moving-checklist-germany/)へ進めます。信用証明だけ必要な人は[SCHUFAの取得方法と書類の選び方](/germany/ja/living/schufa-guide/)、全体から探したい人は[住まい・引っ越しの案内](/germany/ja/living/routes/housing/)を使ってください。
 
-![ドイツの住居で設備、メーター、契約内容を確認する様子](/assets/images/living/apartment-utility-setup-editorial-v1.webp "家探しでは、部屋の広さだけでなく毎月の費用と設備を見る")
+![ドイツの住居で設備、メーター、契約内容を確認する様子](/assets/images/living/apartment-utility-setup-editorial-v1.webp "家探しでは、部屋の広さだけでなく毎月の費用と設備を見る。AI生成の編集イメージ（実在の物件・契約の記録ではありません）。")
 
 ## ドイツの賃貸は「部屋を借りる」以上の選択
 
@@ -201,9 +203,13 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 契約書の「3か月」は、連絡した日から90日という意味ではありません。通常の無期限住宅賃貸では、月の第3営業日までに解約通知が届くと、その翌々月末が終了日になるのが基本です。具体的な形式と到着記録は[引っ越し時の旧居解約](/germany/ja/living/moving-checklist-germany/)で確認してください。
 
+住宅の解約は、ドイツ民法第568条の書面形式が必要です。通常のメールやメッセージだけでは書面形式を満たしません。共同で契約した借主がいるときは、必要な全員の署名を確認し、署名した通知が家主に届いた日を記録してください。
+
 ## 敷金の上限と支払い
 
 住宅賃貸の敷金は、共益費を除く月額家賃の三か月分が法律上の上限です。現金で支払う敷金は、借主が三回の月払いに分ける権利があり、最初の支払いは契約開始時に行います。
+
+上の900ユーロの基礎家賃の例で敷金が2,700ユーロなら、3回の均等払いは900ユーロずつです。最初の900ユーロは賃貸借開始時、残る2回は次の2か月分の家賃と一緒に支払います。全額を契約署名時に求められた場合は、法定の分割払いを確認しましょう。
 
 敷金は家主の生活費ではなく、借主の義務を担保するお金として、家主の資産と分けて保管されます。振込先の名義が契約相手と一致するかを確認し、現金で渡す場合は受領証を受け取ります。
 
@@ -211,7 +217,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 住宅詐欺を見分ける
 
-![物件、契約書、本人確認書類を照合しながら応募する日本人居住者](/assets/images/living/japanese-resident-paperwork-editorial-v1.webp "急がされても、物件・相手・契約を確認する前に送金しない")
+![物件、契約書、本人確認書類を照合しながら応募する日本人居住者](/assets/images/living/japanese-resident-paperwork-editorial-v1.webp "急がされても、物件・相手・契約を確認する前に送金しない。AI生成の編集イメージ（実在の人物・書類の記録ではありません）。")
 
 市場より極端に安い物件、所有者が海外にいて会えないという説明、鍵を送るための前払い、予約枠のための支払いは警戒すべき兆候です。消費者センターは、見ていない住宅に前払いをしないよう注意を呼びかけています。
 
@@ -311,3 +317,4 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 - [連邦住民登録法19条：入居確認書](https://www.gesetze-im-internet.de/bmg/__19.html)（2026年11月16日確認：家主は入居を書面などで確認する義務）
 - [消費者センター：偽の住宅広告を見分ける方法](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/fakewohnungen-im-internet-so-erkennen-sie-falsche-immobilienanzeigen-27576)（2026年11月16日確認：見ていない部屋に前払いしない）
 - [データ保護監督当局：賃貸応募者の情報取得・2026年版（PDF）](https://datenschutz.hessen.de/sites/datenschutz.hessen.de/files/2026-06/oh_einholung_von_selbstauskuenften_mietinteressenten_01_2026.pdf)（2026年12月3日確認）
+- [ドイツ民法568条：住宅賃貸の解約の形式](https://www.gesetze-im-internet.de/bgb/__568.html)（2026年12月29日確認）

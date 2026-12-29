@@ -7,7 +7,7 @@ summary: "ドイツでスマホを使うには、プリペイドSIMか、毎月�
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-29"
 last_verified: "2026-10-29"
 next_review: "2027-10-29"
 canonical_url: "/germany/ja/living/mobile-phone-sim-germany/"
@@ -30,6 +30,8 @@ official_sources:
     url: "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/wichtige-kundenrechte-fuer-telefon-handy-und-internetvertraege-65879"
   - title: "消費者センター：契約プランかプリペイドか"
     url: "https://www.verbraucherzentrale.de/digi-tools/mobilfunk-laufzeitvertrag-prepaid-video-81745"
+  - title: "連邦ネットワーク庁：プリペイドSIM本人確認の開始日・契約者データFAQ"
+    url: "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/Autom_Auskunftsverfahren/FAQ/artikel.html?nn=697978"
 ---
 
 # ドイツの携帯電話・SIMの選び方｜プリペイドと契約プラン、本人確認、解約のルール
@@ -64,6 +66,8 @@ official_sources:
 ## プリペイドでも本人確認が必要
 
 ドイツでは2017年7月から、プリペイドSIMを使い始める前に、身分証で本人確認をすることが法律で義務になっています（[連邦ネットワーク庁](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/IdentverfahrenPrepaid/start.html)、[電気通信法 第172条](https://www.gesetze-im-internet.de/tkg_2021/__172.html)）。
+
+連邦ネットワーク庁のFAQでは、本人確認義務の開始日を2017年7月1日と明記しています。SIMを購入できることと、回線が有効になって通信できることは別です。本人確認の完了と有効化の通知を確認し、旅行や引っ越しの当日に通信が必要なら、使える代替回線を用意しておきましょう。
 
 本人確認の方法は、お店の窓口で身分証を見せる方法のほか、ビデオ通話で身分証を見せる方法などがあります。日本人の場合は、**パスポート**で確認するのが一般的です。オンラインの本人確認の中には、ドイツの身分証や特定のパスポートにしか対応していないものもあるので、うまくいかないときは、お店の窓口で手続きしましょう。
 

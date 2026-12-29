@@ -4,16 +4,22 @@ id: "E024"
 content_type: "event"
 category: "芸術・文化"
 title: "ケルン・ミュージアムナイト2026｜1枚の券で、夜の美術館と街をめぐる"
-summary: "2026年11月7日に終了したケルン・ミュージアムナイトの記録。美術館の組み合わせ方、公共交通、アート・ケルンとの相互引き換えを紹介します。"
+summary: "2026年11月7日のケルン・ミュージアムナイトの記録と、次回の案内を確認する方法。普段も利用できるMuseumsCard、ルートヴィヒ美術館の夜間開館、ローマ・ゲルマン博物館の現会場を紹介します。"
 official_sources:
   - title: "ケルン・ミュージアムナイト公式サイト"
     url: "https://koelner-museumsnacht.de/"
   - title: "ケルン・ミュージアムナイト：プログラムと参加施設"
     url: "https://koelner-museumsnacht.de/programm/"
   - title: "ケルン市：ケルン・ミュージアムナイト2026"
-    url: "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41384/index.html"
+    url: "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/koelner-museumsnacht-2026"
   - title: "ミュージアムナイト公式FAQ：アート・ケルンとの券の連携"
     url: "https://koelner-museumsnacht.de/faqs/"
+  - title: "ケルン市立美術館・博物館：MuseumsCardと入場券"
+    url: "https://www.museen.koeln/tickets"
+  - title: "ルートヴィヒ美術館：開館時間と第1木曜日の料金"
+    url: "https://www.museum-ludwig.de/de/besuch/informationen/tickets-oeffnungszeiten"
+  - title: "ローマ・ゲルマン博物館：現会場・開館日"
+    url: "https://www.roemisch-germanisches-museum.de/oeffnungszeiten-Eintrittspreise"
 related_articles: ["art-cologne-2026-guide", "cologne-christmas-markets-2026-guide", "cologne-east-asian-art-museum-2026", "cologne-cathedral-632-years"]
 city: "ケルン"
 location: "市内の美術館・博物館と臨時会場"
@@ -24,7 +30,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-26"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/cologne-museumsnacht-2026-guide/"
 official_url: "https://koelner-museumsnacht.de/"
@@ -38,7 +44,7 @@ image_credit: "J-Connect"
 
 **2026年の開催は終了しました。以下は当年の記録です。**
 
-2026年11月7日（土）18時から翌1時まで、ケルンの美術館や博物館が夜に開きました。当年の券やシャトルは終了しています。次回の日程と参加施設は主催者の発表をご確認ください。
+2026年11月7日（土）18時から翌1時まで、ケルンの美術館や博物館が夜に開きました。当年の券やシャトルは終了しています。今回確認した主催者の公式ページでは2027年の日程と参加施設はまだ確定できませんでした。次回の正式発表を待つ間も、通常の夜間開館や市立博物館の共通券で文化施設を楽しめます。
 
 [ケルン・ミュージアムナイト公式案内](https://koelner-museumsnacht.de/)
 
@@ -68,7 +74,7 @@ image_credit: "J-Connect"
 - **20世紀の記憶と向き合う**：ナチス時代の秘密警察の拠点だった建物にあるナチス資料センター。重いテーマですが、ドイツに暮らす上で一度は訪れたい場所です。
 - **気軽に楽しむ**：ライン川沿いのチョコレート博物館、ドイツ・スポーツとオリンピック博物館。子ども連れや、美術館に慣れていない友人とも楽しめます。
 
-ほかにも、中世の宗教美術を教会の空間で見せる館、版画家ケーテ・コルヴィッツの作品を集めた館、工芸とデザインの館なども参加します。どの館がどんな催しを用意しているかは、公式サイトのプログラムで確認できます。
+2026年はほかにも中世の宗教美術、ケーテ・コルヴィッツの版画、工芸やデザインなどを扱う館が参加しました。次回の参加施設と特別プログラムは毎年の公式案内を確認してください。
 
 :::article-info
 **ミュージアムナイト：館の組み合わせ方**
@@ -88,7 +94,7 @@ image_credit: "J-Connect"
 
 ## 移動も含めて、夜の街を楽しむ
 
-会場は市内に散らばっているため、主催者は市内の交通会社による臨時のシャトルバスを用意し、ノイマルクト、ライン川沿いのラインアウハーフェン、ライン川東岸のドイツ地区（Deutz）、ポル地区（Poll）を結びます。入場券には、ケルン周辺の交通連合VRSの乗車券も含まれ、11月7日14時から翌日10時まで有効でした。利用前に乗車券の本人情報を登録する必要がありました。[主催者のFAQ](https://koelner-museumsnacht.de/faqs/)
+会場は市内に散らばっているため、2026年は臨時シャトルバスがノイマルクト、ラインアウハーフェン、ライン川東岸のドイツ地区（Deutz）、ポル地区（Poll）を結びました。当年の入場券にはVRSの乗車券が含まれ、11月7日14時から翌日10時まで有効でした。利用前に乗車券の本人情報を登録する必要がありました。次回も同じ経路・利用時間になるとは限りません。[主催者のFAQ](https://koelner-museumsnacht.de/faqs/)
 
 全部を回ろうとすると、移動と行列で終わってしまいます。見たい館を2〜3か所に絞り、残りは歩きながら気になった場所に入る、くらいの計画が楽しみやすいでしょう。夜遅くまで開いているとはいえ、人気の館は早い時間ほど混み合う傾向があります。
 
@@ -105,6 +111,18 @@ image_credit: "J-Connect"
 | アート・ケルンとの連携 | どちらかの有効な券で、もう一方の券を無料で受け取れる |
 
 次の開催で使える交通券を調べるときは、鑑賞券に乗車券が含まれるか、利用できる範囲と時刻、乗車前の氏名登録が必要かを確認しましょう。
+
+## 次のミュージアムナイトを待つ間に楽しむ方法
+
+![ケルン大聖堂と、その東側にあるルートヴィヒ美術館の波形の屋根](/assets/images/living/cologne-city-museum-ludwig-2010.webp "2010年撮影の実写真。大聖堂の東側にあるルートヴィヒ美術館の波形の屋根。2026年のミュージアムナイト当日の写真ではありません。")
+
+市立博物館のMuseumsCardは、一人18ユーロ、家族券は大人2人と18歳未満の子ども2人で30ユーロです。連続する2開館日に市立館の常設・特別展を見られ、初日だけケルン市内のVRS加盟交通機関にも乗れます。オンライン購入には手数料が加わる場合があります。ミュージアムナイト券とは別の共通券なので、私立のチョコレート博物館なども対象だと考えず、購入前に参加館を確認しましょう。
+
+仕事帰りに一館だけ見たいなら、ルートヴィヒ美術館の毎月第1木曜日（Langer Donnerstag / KölnTag）が候補です。市内居住者は常設展・特別展が無料、市外からの来場者は17時以降7ユーロと案内されています。休館日や当日の企画は美術館の公式ページで確かめましょう。
+
+ローマ時代の展示を目当てにする場合、ローマ・ゲルマン博物館の現在の会場は大聖堂脇の本館ではなく、ノイマルクト近くのベルギー館（Belgisches Haus、Cäcilienstraße 46）です。ルートヴィヒ美術館から歩くなら行き先を間違えないようにしましょう。この館は通常の市立館と休館曜日が異なり、月曜開館・火曜休館です。2館を同じ日に回るなら、両方の最新の開館日を照合してください。
+
+[ケルン市立美術館・博物館：MuseumsCardと入場券](https://www.museen.koeln/tickets) · [ルートヴィヒ美術館：開館時間と第1木曜日の料金](https://www.museum-ludwig.de/de/besuch/informationen/tickets-oeffnungszeiten) · [ローマ・ゲルマン博物館：現会場・開館日](https://www.roemisch-germanisches-museum.de/oeffnungszeiten-Eintrittspreise)
 
 ## 誰に向いている？
 

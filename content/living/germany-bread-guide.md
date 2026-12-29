@@ -8,7 +8,7 @@ summary: "ブレートヒェンからプンパーニッケルまで、ドイツ�
 status: "published"
 published: true
 published_at: "2026-09-21"
-updated_at: "2026-11-30"
+updated_at: "2026-12-29"
 last_verified: "2026-09-21"
 next_review: "2027-03-21"
 canonical_url: "/germany/ja/living/germany-bread-guide/"
@@ -30,6 +30,8 @@ official_sources:
     url: "https://baeckerei-merzenich.de/produkt/koelner-roeggelchen-3er-pack/"
   - title: "セリアック病財団：グルテンを含む穀物（スペルト小麦を含む）"
     url: "https://celiac.org/what-is-gluten/"
+  - title: "連邦栄養センター：パンの購入・表示・保存"
+    url: "https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/brot/brot-vom-einkauf-in-die-kueche"
 image_url: "/assets/img/living/germany-bread-guide-cover-v2.webp"
 ---
 
@@ -211,6 +213,8 @@ note: 種が付いていても、全粒パンとは限りません。粒や硬�
 
 スペルト小麦のグルテンについては、[セリアック病財団の穀物一覧](https://celiac.org/what-is-gluten/)でも確認できます。食品アレルギーなどで避ける材料がある場合は、穀物名だけで判断せず、その商品の原材料・アレルゲン情報を確認してください。
 
+包装されていないパンも、パン屋でアレルゲン情報を確認できます。例えば小麦や牛乳、卵、ゴマを避ける必要があるときは、見た目で判断せず、店員に「Welche Allergene enthält dieses Brot?」（このパンに含まれるアレルゲンは何ですか）と尋ね、原材料と交差接触の可能性を確認します。セリアック病などで厳密な回避が必要な場合は、通常のパン屋での混入にも注意してください。
+
 ## NRWで出会いたい、二つの地域の味
 
 同じNRW州でも、ヴェストファーレン地方と、ケルンやデュッセルドルフを含むライン地方では、パンの表情が変わります。旅先の名物を一つ食べるように、地元のパンを選んでみるのも楽しみです。
@@ -288,3 +292,4 @@ note: ケルンの料理「ハルヴァー・ハーン」は、このパンと�
 写真の出典・作者・利用条件は、各写真の直下に記載しています。写真は形や切り口の参考であり、特定店舗の商品構成や現在の販売状況を示すものではありません。
 
 パンに合わせるチーズや温かいスープを選ぶなら、[ドイツ料理・郷土料理ガイド](/germany/ja/living/german-regional-cuisine-guide/)へ。ケルンで注文できるチーズパンと、スーパーでそろえる材料も紹介しています。
+- [連邦栄養センター：パンの購入・表示・保存](https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/brot/brot-vom-einkauf-in-die-kueche)（2026年12月29日確認）

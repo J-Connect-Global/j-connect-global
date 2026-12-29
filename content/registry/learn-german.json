@@ -61,7 +61,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-08",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-02",
     "tags": ["病院", "小児科", "症状説明", "予約", "電話", "A1", "A2"],
     "home_visible": true,
@@ -83,6 +83,10 @@
       {
         "title": "116117：患者案内（2026年12月2日確認）",
         "url": "https://www.116117.de/de/patienten-navi.php"
+      },
+      {
+        "title": "BIÖG：子どもの症状で受診を急ぐ目安（2026年12月29日確認）",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/"
       }
     ],
     "disclaimer_type": "medical_language",
@@ -1275,7 +1279,7 @@
     "last_verified": "2026-07-19",
     "canonical_url": "/germany/ja/learn-german/travel-german-phrases/",
     "tags": ["旅行", "駅", "ホテル", "観光案内所", "ドイツ語フレーズ"],
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-29",
     "content_type": "phrase",
     "situation": ["travel", "transport", "hotel"],
     "goal": ["daily-life", "travel"],
@@ -1290,6 +1294,10 @@
       {
         "title": "DB公式：移動に不安がある人の旅行準備・乗降支援（2026年12月28日確認）",
         "url": "https://www.bahn.de/service/individuelle-reise/barrierefrei/eingeschraenkte-mobilitaet"
+      },
+      {
+        "title": "DB公式：旅客の権利と列車指定の解除",
+        "url": "https://www.bahn.de/faq/pk/service/buchung/fahrgastrechte"
       }
     ],
     "disclaimer_type": "language_learning",
@@ -1316,7 +1324,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-08-01",
     "tags": ["外国人局", "滞在許可", "Fiktionsbescheinigung", "eAT", "A2", "B1"],
     "home_visible": true,
@@ -1338,6 +1346,10 @@
       {
         "title": "連邦法務省：滞在法第81条",
         "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+      },
+      {
+        "title": "ベルリン州公式：Fiktionsbescheinigungの種類と再入国",
+        "url": "https://service.berlin.de/dienstleistung/326233/"
       }
     ],
     "disclaimer_type": "language_learning",
@@ -1368,7 +1380,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-08-01",
     "tags": ["薬局", "処方箋", "E-Rezept", "薬", "A1", "A2"],
     "home_visible": true,
@@ -1394,6 +1406,18 @@
       {
         "title": "aponet：公式データによる夜間・休日薬局検索",
         "url": "https://www.aponet.de/notdienstsuche"
+      },
+      {
+        "title": "連邦保健省：E-Rezeptの受取方法と電子健康保険証（FAQ）",
+        "url": "https://www.bundesgesundheitsministerium.de/e-rezept/faq-e-rezept-egk/"
+      },
+      {
+        "title": "116117：医師の当番サービスと救急番号の使い分け",
+        "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
+      },
+      {
+        "title": "連邦健康ポータル：E-Rezeptの印刷物・受取方法と紛失時",
+        "url": "https://gesund.bund.de/das-e-rezept"
       }
     ],
     "disclaimer_type": "medical_language",

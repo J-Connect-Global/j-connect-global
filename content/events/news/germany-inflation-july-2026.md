@@ -5,9 +5,9 @@ slug: "germany-inflation-july-2026"
 category: "お金・税金"
 content_type: "news"
 area: "ドイツ全土"
-event_date: "2026年7月（暫定値）"
+event_date: "2026年7月（確報）"
 published_at: "2026-08-08"
-updated_at: "2026-08-30"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 next_review: "2027-03-01"
 summary: "ドイツの2026年7月消費者物価指数は前年同月比2.8％、前月比0.8％で、確報も暫定値と一致しました。全国平均と各家庭の負担が違う理由、食費・エネルギー・固定費を自分の家計で確かめる方法を解説します。"
@@ -16,7 +16,7 @@ status: "published"
 published: true
 source_type: "manual"
 canonical_url: "/germany/ja/events/news/germany-inflation-july-2026/"
-official_url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_270_611.html"
+official_url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html"
 image_alt: "ドイツの家庭で食料品のレシートと光熱費を確認する日本人の夫婦"
 image_caption: "AI生成の編集用イメージ。人物・商品・金額は架空です。"
 image_credit: "AI-generated editorial image / J-Connect"
@@ -25,6 +25,8 @@ official_sources:
     url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_270_611.html"
   - title: "ドイツ連邦統計局：消費者物価指数の概要"
     url: "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Prices/Consumer-Price-Index/_node.html"
+  - title: "ドイツ連邦統計局：2026年7月の消費者物価（8月12日確報）"
+    url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html"
 ---
 
 # ドイツのインフレ率は2026年7月2.8％｜自分の家計との比べ方
@@ -37,9 +39,9 @@ official_sources:
 
 ## 発表された数字
 
-ドイツ連邦統計局の暫定発表では、2026年7月の消費者物価指数は前年同月比で**2.8％上昇**、前月比では**0.8％上昇**しました。エネルギーは前年同月比8.3％、食品は0.4％、食品とエネルギーを除いた指数は2.4％の上昇です。
+ドイツ連邦統計局の8月12日の確報では、2026年7月の消費者物価指数は前年同月比で**2.8％上昇**、前月比では**0.8％上昇**しました。エネルギーは前年同月比8.3％、食品は0.4％、食品とエネルギーを除いた指数は2.4％の上昇です。エネルギー全体には自動車燃料も含まれます。家庭用エネルギーは同1.4％低下した一方、暖房用軽油は34.7％上昇しました。電気・ガス・暖房用軽油を一括りにして家計を計算しないことが重要です。
 
-| 指標 | 2026年7月暫定値 | 読み方 |
+| 指標 | 2026年7月確報値 | 読み方 |
 | --- | ---: | --- |
 | 消費者物価全体 | 前年同月比 +2.8％ | 代表的な買い物全体の平均 |
 | 前月比 | +0.8％ | 6月から7月の短期変化 |
@@ -97,4 +99,4 @@ official_sources:
 
 2.8％はドイツ全体の代表的な買い物の平均で、すべての家庭の支出が同じ率で増えたという数字ではありません。自分の家計では、金額差の大きい項目を価格、使用量、一時費用に分けると、見直すべき場所が見えます。特にエネルギーの上昇が大きい局面では、月額だけでなく単価と年次精算を確認してください。
 
-> 2026年7月値は記事作成時点の暫定値です。最終結果や個別契約の条件は、連邦統計局と契約先の最新情報を確認してください。
+> 2026年7月の消費者物価には8月12日公表の確報を使用しています。個別契約の料金や条件は契約先で確認してください。

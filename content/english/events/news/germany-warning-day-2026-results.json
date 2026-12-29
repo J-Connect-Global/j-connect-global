@@ -54,7 +54,7 @@
   "状況の説明を伝える": "Explain the situation",
   "自分のいる地域に関係する情報": "Information relevant to your location",
   "サイレンは遠くまで注意を引けますが、音だけで危険の種類や細かな行動をすべて伝えることはできません。アプリやラジオなどは、その後の説明を担えます。最初の合図と、内容を理解するための情報がつながっていると考えると分かりやすくなります。": "A siren can draw attention over a wide area. The sound alone cannot describe every hazard or tell everyone exactly what to do. Apps and radio can provide the details after the first signal.",
-  "スマートフォンへの携帯網を使った一斉配信は「Cell Broadcast」という名称です。専用の警報アプリの通知とは別の経路なので、アプリから届いたかどうかと分けて振り返る必要があります。端末ごとの対応や設定は、当局と端末メーカーの案内で確認できます。": "Cell Broadcast sends messages over the mobile network. It uses a different channel from a warning app, so check which one actually alerted you. The authorities and your phone manufacturer provide guidance on compatible devices and settings.",
+  "スマートフォンへの携帯網を使った一斉配信は「Cell Broadcast」という名称です。専用アプリとは別の経路です。BBKは、対応するOSを更新し、端末の電源を入れ、機内モードを解除しておくよう案内しています。BBKの警報解除専用案内によると、2025年11月25日からCell Broadcastでも警報解除（Entwarnung）が配信されます。解除は最も低い警報レベルで通知され、警報時とは音が異なる場合があります。音が止まったことだけで安全になったと判断せず、警報本文や公的な更新・解除情報を確認してください。": "Cell Broadcast sends messages over the mobile network, separately from warning apps. The Federal Office of Civil Protection and Disaster Assistance (BBK) advises keeping a compatible operating system updated, the phone switched on and airplane mode off. According to BBK's dedicated all-clear guidance, from 25 November 2025 Cell Broadcast has also transmitted all-clear messages (Entwarnung); they use the lowest warning level, and the sound may differ from the original warning. Do not assume a danger has passed simply because the sound stops. Read the message and check official updates and all-clear notices.",
   "携帯型のデジタルラジオ受信機": "Portable digital radio receiver",
   "2024年撮影のラジオ。音による注意喚起の後、詳しい状況を伝える経路の一つです。": "Radio photographed in 2024. A radio can provide more information after an audible warning.",
   "／ 作者：Plaretyagain ／ 利用条件：": " / Author: Plaretyagain / Licence:",
@@ -86,5 +86,8 @@
   "を使って、地名、対象時刻、行動を促す動詞の順に印を付けてみてください。": " to mark the place, the time and the verb telling you what to do.",
   "2026年の調査の回答期限は9月17日でした。次回は開催日とアンケートの締め切りを分けて確認してください。": "The response deadline for the 2026 survey was 17 September. Check the survey deadline separately from the next exercise date.",
   "次回の全国警報訓練は2027年9月9日です。前回、家族の端末で受信状況が違った場合は、同じ場所にいたか、どの端末でどの通知を受け取ったかを記録しておくと、次回に比較できます。実際の警報が届いたら、まず本文で対象地域と行動指示を確認してください。": "The next nationwide warning day is 9 September 2027. If household members received different alerts last time, note where each person was and which device received which message. For an actual warning, first read the area covered and the instructions in the message.",
-  "連邦市民保護・災害救援庁の次回日程": "BBK warning day schedule"
+  "連邦市民保護・災害救援庁の次回日程": "BBK warning day schedule",
+  "最終更新: 2026-12-29": "Last updated: 29 December 2026",
+  "連邦市民保護・災害救援庁：Cell Broadcastの受信条件": "BBK: Receiving Cell Broadcast alerts",
+  "連邦市民保護・災害救援庁：Cell Broadcastによる警報解除": "BBK: All-clear messages via Cell Broadcast"
 }

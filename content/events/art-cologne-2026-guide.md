@@ -7,10 +7,10 @@ city: "Köln"
 location: "Koelnmesse"
 event_date: "2026-11-05〜2026-11-08"
 published_at: "2026-08-29"
-updated_at: "2026-10-19"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 next_review: "2027-03-01"
-summary: "2026年11月5〜8日のART COLOGNEを、購入予定のない人にも開かれた現代美術の観察場所として紹介。美術館との違い、ギャラリーの選択、価格と評価、作品との対話を解説します。"
+summary: "2026年展を振り返り、2027年10月28〜31日の次回展に向けた準備と、購入予定がない人でも楽しめる現代美術の鑑賞方法を紹介します。"
 tags: ["ART COLOGNE", "ケルン", "現代美術", "アートフェア", "ギャラリー", "美術市場"]
 status: "published"
 published: true
@@ -26,8 +26,16 @@ official_sources:
     url: "https://www.artcologne.com/"
   - title: "ART COLOGNE：日程・開場時間"
     url: "https://www.artcologne.de/fuer-besucher/termine-oeffnungszeiten/"
-  - title: "ART COLOGNE：2026年チケット"
+  - title: "ART COLOGNE：次回会期・チケット販売（ドイツ語）"
     url: "https://www.artcologne.de/fuer-besucher/tickets/tickets-kaufen/"
+  - title: "ART COLOGNE：次回会期・チケット販売（英語）"
+    url: "https://www.artcologne.com/for-visitors/tickets/buy-tickets/"
+  - title: "ART COLOGNE：会場への交通案内"
+    url: "https://www.artcologne.de/fuer-besucher/anreise-aufenthalt/anreise/"
+  - title: "Koelnmesse：バリアフリー会場案内"
+    url: "https://www.koelnmesse.com/location-and-services/travel-and-accommodation/barrier-free-trade-fair-visit/"
+  - title: "ART COLOGNE：開催日・開場時間（英語）"
+    url: "https://www.artcologne.com/for-visitors/dates-opening-hours/"
 ---
 
 # ART COLOGNE 2026｜作品・ギャラリー・市場をどう見る？
@@ -36,9 +44,23 @@ official_sources:
 
 [ART COLOGNEの次回会期とチケット](https://www.artcologne.de/fuer-besucher/tickets/tickets-kaufen/)
 
-この記事は、2026年11月5〜8日のART COLOGNEを、作品を買う人だけの商談会ではなく、現代美術がどのように選ばれ、紹介され、値段を持つのかを見られる場所として紹介します。美術に詳しくない人や、購入予定なしで初めて訪れる人向けです。美術館との違いを知り、作品、ギャラリー、観客の関係を楽しむ見方が分かります。
+この記事は2026年11月5〜8日の第59回ART COLOGNEを振り返りながら、次回展にも使える鑑賞方法を紹介します。作品を買わなくても、美術館との違い、ギャラリーが作家を選ぶ視点、現代美術の価格が持つ意味を楽しめます。
 
-## 2026年の開催概要
+## 2027年展を予約する前に
+
+第60回は2027年10月28日（木）〜31日（日）に開催されます。公式チケットショップは秋に開く予定です。2026年のヴェルニサージュ券や一般券の価格は次回の見積りに使わず、販売開始後に一般入場日・券種・割引対象を確認してください。
+
+ケルン見本市へはKöln Messe/Deutz駅を目印にすると計画を立てやすくなります。会場の通常の交通案内では、南入口側はS6・S11・S12・S19と市内電車1・9系統です。次回の入口・運行・乗車券条件は来場日に合わせて確認しましょう。
+
+車いすや歩行補助具を使う場合は、Koelnmesseのバリアフリー会場図でトイレとエレベーターを探し、実際に使うホールと段差の少ない経路が決まってから会場スタッフに相談してください。会場全体にトイレがあっても、当日の入口からの移動経路はホールごとに異なります。
+
+[公式チケットショップ（英語）](https://www.artcologne.com/for-visitors/tickets/buy-tickets/)
+
+[会場への交通案内](https://www.artcologne.de/fuer-besucher/anreise-aufenthalt/anreise/)
+
+[バリアフリー会場図・案内](https://www.koelnmesse.com/location-and-services/travel-and-accommodation/barrier-free-trade-fair-visit/)
+
+## 2026年展の開催記録（終了済み）
 
 | 項目 | 内容 |
 | --- | --- |
@@ -53,9 +75,9 @@ official_sources:
 | 16時以降券 | 29ユーロ |
 | ヴェルニサージュ券 | 60ユーロ |
 
-12歳以下は保護者同伴で無料です。ドイツの美術大学の学生は11月6日に無料入場できます。出展者や作品は販売と貸出の状況で変わることがあります。前年の会場図や価格ではなく、2026年版の案内を使います。
+2026年版では12歳以下は保護者同伴で無料、ドイツの美術大学の学生は11月6日に無料入場できると案内されました。この表の価格・割引・時間は2026年展の記録であり、2027年の条件ではありません。
 
-入場はKoelnmesseの南入口です。手荷物・人物検査があり、飲食物と犬は会場へ持ち込めないと主催者が案内しています。条件変更に備え、来場前に[開場時間](https://www.artcologne.de/fuer-besucher/termine-oeffnungszeiten/)と[チケット](https://www.artcologne.de/fuer-besucher/tickets/tickets-kaufen/)を再確認してください。
+2026年展の案内には南入口での入場、手荷物と人物の検査、食品と犬の持込み制限が記載されていました。次回の入口や持込み条件は2027年版の発表後に確認しましょう。
 
 ## 美術館とアートフェアは何が違う？
 
@@ -105,4 +127,4 @@ official_sources:
 
 ART COLOGNEの価値は、有名作家を何人見たかだけではありません。作品を選ぶギャラリー、価格が作る関係、観客の反応を一緒に見ると、現代美術が文化と市場の間で動く姿が見えます。テーマを一つ持ち、三作品と深く向き合うだけでも十分です。
 
-> 開場時間、チケット、出展者、会場案内は、来場前に2026年の公式情報を確認してください。入場検査を見込み、予約した時間に余裕を持って向かいましょう。
+> 2027年展の会期は発表済みですが、チケット・各日の開場時間・出展者・会場図は次回版が出てから確認してください。入場時の検査も見込んで余裕を持つと安心です。

@@ -10,12 +10,18 @@ official_sources:
     url: "https://www.bahn.de/faq/kuendigung"
   - title: "Deutsche Bahn：Deutschlandticketの契約変更FAQ（回答期限・撤回・48時間の反映）"
     url: "https://www.bahn.de/bahnbusiness/faq/pk/angebot/regionale-angebote/deutschland-ticket/vertragsaenderungen-dt"
-  - title: "Deutsche Bahn：Deutschlandticket全般・Deutschland-SemesterticketのFAQ"
+  - title: "Deutsche Bahn：Deutschlandticket全般のFAQ（契約番号・アプリ・重複請求）"
     url: "https://www.bahn.de/faq/pk/angebot/regionale-angebote/deutschland-ticket"
   - title: "連邦政府：Deutschlandticketの質問と回答（2026年11月5日公表・全国の価格調整と同意）"
     url: "https://www.bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074"
   - title: "Deutsche Bahn：Jobticketの契約変更FAQ（2027年価格・会社全額負担の例外）"
     url: "https://www.bahn.de/faq/gk/angebot/zeitkarten/deutschland-ticket/kuendigung"
+  - title: "Deutsche Bahn：Aboverwaltungに定期券が表示されない場合の確認手順"
+    url: "https://www.bahn.de/faq/deutschland-ticket-im-abo-portal-finden"
+  - title: "Deutsche Bahn：他の利用者の契約変更・再有効化を行う方法"
+    url: "https://www.bahn.de/faq/vertragsaenderung-anderer-reisender"
+  - title: "Deutsche Bahn：Deutschland-Semesterticketの価格改定FAQ"
+    url: "https://www.bahn.de/faq/deutschlandsemesterticket"
 related_articles: ["db-2027-timetable-family-ticket", "germany-train-travel-guide"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -27,8 +33,8 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-19"
-updated_at: "2026-12-21"
-last_verified: "2026-12-21"
+updated_at: "2026-12-29"
+last_verified: "2026-12-29"
 canonical_url: "/germany/ja/events/news/deutschlandticket-2027-price-consent/"
 official_url: "https://www.bahn.de/faq/kuendigung"
 image: "/assets/images/living/german-regional-train-editorial-v1.webp"
@@ -54,7 +60,7 @@ DBで2026年11月30日の回答期限を逃し、Deutschlandticketが「解約�
 - **2 契約状態を確認** — 「Kündigung eingeleitet」なら再有効化を検討
 - **3 12月31日までに操作** — 「Abo reaktivieren」を選ぶ ／ 「aktiv」への変更を確認
 
-整理：J-Connect。2026年12月21日確認のDB公式FAQに基づく。公式画面の再現ではありません。
+整理：J-Connect。2026年12月29日確認のDB公式FAQに基づく。公式画面の再現ではありません。
 :::
 
 | 項目 | 内容 |
@@ -74,11 +80,15 @@ DBで2026年10月14日までに注文した既存の個人契約については�
 
 ここで重要なのは、操作する人です。利用者本人ではなく、定期券を注文した契約者だけが同意できます。親が子どもの分を注文した場合や、家族の一人がまとめて契約した場合は、注文者のアカウントを確認します。
 
+家族など別の人の券を管理していて回答・再有効化のボタンが出ない場合は、乗車する人の情報で契約がひも付けられている可能性があります。DBの案内では、注文者の生年月日と郵便番号で契約を登録し直します。再有効化の操作も契約者本人にしか表示されません。
+
 ## 11月30日を過ぎたDB契約は12月31日まで再有効化
 
 DBは、11月30日までに同意しなかった、または継続を拒否した契約を2026年12月31日付で終了すると案内しています。現在の契約状態が「Kündigung eingeleitet」であれば、12月31日まではAboportalまたはDB Navigatorの「Abo reaktivieren」から再有効化できます。
 
-再有効化すると、契約は月66.80ユーロと追加運賃条件で継続し、状態は「aktiv」に変わります。2027年1月以降に必要になった場合は、DB Navigatorまたはbahn.deで新しい契約を申し込みます。1月1日以降、期限切れの券のまま乗車すると最低60ユーロの増額運賃を請求されるため、乗車前に有効な券を確認してください。
+再有効化すると、契約は月66.80ユーロと追加運賃条件で継続し、状態は「aktiv」に変わります。期限までに再有効化できず、2027年1月以降も利用したい場合は、DB Navigatorまたはbahn.deで新しい契約を申し込みます。1月1日以降、期限切れの券のまま乗車すると最低60ユーロの増額運賃を請求される可能性があるため、乗車前に有効な券を確認してください。
+
+契約が管理画面に表示されないときは、契約番号（Abonummer）を確認します。ABで始まる番号はDB Kundenkontoの「Abos」、数字で始まる番号はAboportalを確認します。どちらにも表示されないのに有効化メールが届いている場合は、DBの問い合わせフォームからアプリのバージョンと状況が分かる画面を添えて連絡してください。アプリで券が見つからないだけで解約済みと判断せず、契約が有効かを確認してから新規契約を申し込み、二重契約を避けましょう。
 
 10月15日以降にDBで注文した人は、申込時に新料金と条件を知らされているため、別の同意操作は不要とされています。DBは、回答後の画面表示が更新されるまで最大48時間かかる場合があると案内しています。すぐに反映されなくても、Aboportalまたはチケット画面で「Vertragsänderung einsehen」を開き、受付日時と結果を確認してください。確認画面やメールは保存しておくと安心です。
 
@@ -98,7 +108,7 @@ DBの職場向け定期券（Jobticket）も、通常の個人契約と同じだ
 
 ## 大学のDeutschland-Semesterticketは別扱い
 
-大学の学生向け定期券であるDeutschland-Semesterticketは、通常のDB購入契約と同じ手続きではありません。DBの公式FAQでは、2027年の価格変更は2026/27年の冬学期と2027年の夏学期には影響せず、この時点で個別の同意操作は不要と案内されています。現行の運賃条件では、2027年6月1日以降に始まる学期から新しい割引価格が適用され、大学や学生自治会が学期料金を事前に知らせます（[DBのDeutschlandticket・Semesterticket FAQ](https://www.bahn.de/faq/pk/angebot/regionale-angebote/deutschland-ticket)）。
+大学の学生向け定期券であるDeutschland-Semesterticketは、通常のDB購入契約と同じ手続きではありません。DBの公式FAQでは、2027年の価格変更は2026/27年の冬学期と2027年の夏学期には影響せず、この時点で個別の同意操作は不要と案内されています。現行の運賃条件では、2027年6月1日以降に始まる学期から新しい割引価格が適用され、大学や学生自治会が学期料金を事前に知らせます（[DBのSemesterticket専用FAQ](https://www.bahn.de/faq/deutschlandsemesterticket)）。
 
 したがって、学生向け定期券を持っている人は、DBの11月30日という通常契約の期限をそのまま当てはめず、所属大学・学生自治会・交通窓口の案内を確認してください。大学が販売する券と、個人でDBから購入したDeutschlandticketは、購入先と契約条件を分けて判断する必要があります。
 
@@ -109,6 +119,8 @@ DBの職場向け定期券（Jobticket）も、通常の個人契約と同じだ
 新料金を12か月使うと801.60ユーロです。2026年の月63ユーロを12か月使った756ユーロと比べると、年45.60ユーロ増えます。家族で複数契約している場合は、人数分の影響があります。
 
 ただし、長距離列車や一部の交通機関はDeutschlandticketの対象外です。値上げ後も自分の移動で得かを考える時は、通勤・通学の地域定期、利用頻度、勤務先や自治体の補助を一緒に比較してください。
+
+通勤区間の列車が対象か分からないときは、[長距離列車と地域交通の違い](/germany/ja/living/germany-train-travel-guide/#長距離列車と地域交通の違い)で、検索結果の列車種別を確認できます。年末年始に家族でICEに乗る予定なら、定期券の再有効化とは別に、[長距離の家族券と年末年始のダイヤ](/germany/ja/events/news/db-2027-timetable-family-ticket/)で必要な乗車券と空席を確かめましょう。
 
 ## 12月31日までに確認する四点
 

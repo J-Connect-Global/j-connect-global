@@ -16,6 +16,10 @@ official_sources:
     url: "https://www.dresdnerstollen.com/en/the-stollen-alphabet/"
   - title: "ドレスデン・シュトレン保護協会：シュトレン祭2026（2026年11月28日確認）"
     url: "https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/"
+  - title: "MDR：2026年12月5日のシュトレン祭の現地報道（2026年12月28日確認）"
+    url: "https://www.ardmediathek.de/video/mdr-sachsenspiegel/dresden-feiert-stollenfest/mdr/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy8zMWU1MDViOS01OTg0LTQzNmYtYjhjMi04ZTFkNmRkMGM1MTI"
+  - title: "ドレスデン・シュトレン保護協会：認証済み工房の一覧（2026年12月28日確認）"
+    url: "https://www.dresdnerstollen.com/baecker/"
 related_articles: ["advent-wreath-calendar-origin", "german-bread-culture", "christmas-tree-origin-germany", "christmas-markets-duesseldorf"]
 city: "ドイツ全土・ドレスデン"
 area: "ドイツ全土"
@@ -27,7 +31,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-28"
-updated_at: "2026-11-29"
+updated_at: "2026-12-28"
 last_verified: "2026-11-28"
 canonical_url: "/germany/ja/events/columns/german-stollen-guide/"
 official_url: "https://www.dresdnerstollen.com/dresdner-christstollen/"
@@ -59,7 +63,9 @@ image_credit: "AI-generated editorial image / J-Connect Global"
 
 さらに1730年には、ザクセン選帝侯アウグスト強王のために約1.8トンもの巨大なシュトレンが作られました。ただし、州の案内も、その配合は現在のものとは違ったと断っています。今日の菓子が、そのまま同じ姿で何百年も続いたわけではありません。
 
-質素な食べ物が豊かなお祝いの菓子へ変わり、街の職人文化を代表するようになる。その道のりを知ると、一切れの見え方も変わります。巨大なシュトレンの記憶は、ドレスデンのシュトレン祭にも受け継がれています。2026年は12月5日の開催が案内されています。訪問する場合は[主催者の最新案内](https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/)で時刻や会場を確認してください（2026年11月28日確認）。
+質素な食べ物が豊かなお祝いの菓子へ変わり、街の職人文化を代表するようになる。その道のりを知ると、一切れの見え方も変わります。巨大なシュトレンの記憶は、ドレスデンのシュトレン祭にも受け継がれています。2026年12月5日の第31回の祭では、約3mの巨大シュトレンが市街地を巡り、切り分けて来場者に販売されたと公共放送MDRが報じました。
+
+主催者の案内では、毎年の祭は第2アドベントの前の土曜日に開かれます。2027年の正式な開催日時・会場は2026年12月28日時点で未確認です。次の冬に訪れるときは、[主催者の最新案内](https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/)で確定した日程と会場を確認しましょう。
 
 出典：[ザクセン州公式ポータル](https://www.regionales.sachsen.de/spezialitaeten/details/dresdner-stollen)（2026年11月28日確認）。1474年は同地の文書記録の年であり、シュトレン全体の発明年を示すものではありません。
 
@@ -88,6 +94,8 @@ image_credit: "AI-generated editorial image / J-Connect Global"
 | 原材料と製造者の表示 | 実際に何を使い、どこが作った商品か |
 
 金色の飾りの箱や街の写真だけで判断せず、名称・シール・製造者を一緒に見るのがポイントです。シールがない別の地域のシュトレンを、一律に「偽物」と決めつけるものでもありません。
+
+ドレスデン以外に住んでいても、保護協会の[認証済み工房一覧](https://www.dresdnerstollen.com/baecker/)から工房の所在地や連絡先を確認できます。オンライン注文に対応している工房もあります。クリスマス後に買うなら、当日の営業時間・在庫・配送日を個別に問い合わせてから出かけると無駄足を防げます。
 
 出典：[保護協会：シュトレンとEUのシール](https://www.dresdnerstollen.com/nur-echt-mit-dem-siegel/)（2026年11月28日確認）。
 
@@ -132,3 +140,5 @@ image_credit: "AI-generated editorial image / J-Connect Global"
 - [同協会：認証シールと産地表示](https://www.dresdnerstollen.com/nur-echt-mit-dem-siegel/)（2026年11月28日確認）
 - [同協会：文化・切り方・保存](https://www.dresdnerstollen.com/en/the-stollen-alphabet/)（2026年11月28日確認）
 - [同協会：シュトレン祭2026](https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/)（2026年11月28日確認）
+- [MDR：2026年12月5日のシュトレン祭の現地報道](https://www.ardmediathek.de/video/mdr-sachsenspiegel/dresden-feiert-stollenfest/mdr/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy8zMWU1MDViOS01OTg0LTQzNmYtYjhjMi04ZTFkNmRkMGM1MTI)（2026年12月28日確認）
+- [ドレスデン・シュトレン保護協会：認証済み工房の一覧](https://www.dresdnerstollen.com/baecker/)（2026年12月28日確認）

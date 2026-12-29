@@ -502,7 +502,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-28",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "熱波",
@@ -530,6 +530,10 @@
       {
         "title": "連邦公衆衛生研究所の暑さ対策（2026年12月26日確認）",
         "url": "https://www.klima-mensch-gesundheit.de/hitzeschutz/empfehlungen-bei-hitze/"
+      },
+      {
+        "title": "連邦公衆衛生研究所：熱中症の症状と応急手当",
+        "url": "https://www.klima-mensch-gesundheit.de/hitzeschutz/gesundheitsrisiken-von-hitze/"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -989,7 +993,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "全日保育",
@@ -1029,6 +1033,18 @@
       {
         "title": "連邦家族ポータル：全日保育の権利",
         "url": "https://familienportal.de/familienportal/meta/aktuelles/aktuelle-meldungen/rechtsanspruch-auf-ganztagsbetreuung-ab-2026-beschlossen-185662"
+      },
+      {
+        "title": "社会法典第8編第24条：全日保育の法的権利",
+        "url": "https://www.gesetze-im-internet.de/sgb_8/__24.html"
+      },
+      {
+        "title": "社会法典第8編第7条：平日の定義",
+        "url": "https://www.gesetze-im-internet.de/sgb_8/__7.html"
+      },
+      {
+        "title": "NRW州法：2026年7月21日改正・第30条の閉所期間",
+        "url": "https://recht.nrw.de/gvnrw/2026-s525/"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1230,7 +1246,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "暖房",
@@ -1262,6 +1278,10 @@
       {
         "title": "Bundesnetzagentur：エネルギー価格とAbschlag",
         "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html"
+      },
+      {
+        "title": "ドイツガス・水道技術協会（DVGW）：ガス臭がするときの安全行動",
+        "url": "https://www.dvgw.de/themen/gas/verbraucherinformationen/was-tun-bei-gasgeruch/"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1295,7 +1315,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ雇用",
@@ -1323,6 +1343,18 @@
       {
         "title": "ドイツ連邦雇用庁：失業給付と求職・失業登録",
         "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：求職登録の期限と方法",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitsuchend-melden"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：失業登録の期限と本人確認",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：2026年8月の労働市場",
+        "url": "https://www.arbeitsagentur.de/presse/2026-31-arbeitsmarkt-im-august-2026"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1356,7 +1388,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ物価",
@@ -1374,8 +1406,8 @@
     "canonical_url": "/germany/ja/events/news/germany-inflation-july-2026/",
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026年7月（暫定値）",
-    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_270_611.html",
+    "event_date": "2026年7月（確報）",
+    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html",
     "official_sources": [
       {
         "title": "ドイツ連邦統計局：2026年7月の消費者物価（暫定値）",
@@ -1384,6 +1416,10 @@
       {
         "title": "ドイツ連邦統計局：消費者物価指数の概要",
         "url": "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Prices/Consumer-Price-Index/_node.html"
+      },
+      {
+        "title": "ドイツ連邦統計局：2026年7月の消費者物価（8月12日確報）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1417,7 +1453,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ライン川",
@@ -1443,7 +1479,7 @@
         "url": "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100"
       },
       {
-        "title": "WSV PEGELONLINE API：Kaubの測定値",
+        "title": "WSV PEGELONLINE API：Kaubの直近14日間の測定値",
         "url": "https://www.pegelonline.wsv.de/webservices/rest-api/v2/stations/25700100/W/measurements.json?start=P14D"
       },
       {
@@ -1457,6 +1493,14 @@
       {
         "title": "ドイツ連邦水文学研究所：2018年低水位の記録",
         "url": "https://undine.bafg.de/rhein/extremereignisse/rhein_nw2018.html"
+      },
+      {
+        "title": "WSV PEGELONLINE：過去の測定値のダウンロード方法（公式ヘルプ）",
+        "url": "https://m.pegelonline.wsv.de/gast/hilfe"
+      },
+      {
+        "title": "ZDF：2026年8月5日の17cmの観測に関する翌日の報道",
+        "url": "https://www.zdfheute.de/briefing/niedrigwasser-rhein-bilger-srowig-zdfheute-update-100.html"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1565,7 +1609,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-08-08",
     "tags": [
       "ドイツ企業",
@@ -1589,6 +1633,10 @@
       {
         "title": "ドイツ連邦銀行月報2026年7月：企業部門の官僚的負担",
         "url": "https://publikationen.bundesbank.de/publikationen-en/reports-studies/monthly-reports/monthly-report-july-2026-1003480?article=bureaucratic-burdens-in-germany-s-corporate-sector-causes-and-effects-1001558"
+      },
+      {
+        "title": "ドイツ連邦銀行：企業の手続き負担調査の概要（2026年7月29日）",
+        "url": "https://www.bundesbank.de/de/aufgaben/themen/bundesbank-monatsbericht-buerokratiekosten-in-deutschland-messbar-gestiegen-1004094"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1623,7 +1671,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツGDP",
@@ -1641,8 +1689,8 @@
     "canonical_url": "/germany/ja/events/news/germany-gdp-q2-2026/",
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026年第2四半期（暫定値）",
-    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_269_811.html",
+    "event_date": "2026年第2四半期（詳細発表）",
+    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_303_811.html",
     "official_sources": [
       {
         "title": "ドイツ連邦統計局：2026年第2四半期GDP速報",
@@ -1651,6 +1699,10 @@
       {
         "title": "ドイツ連邦統計局：国民経済計算",
         "url": "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/National-Accounts-Domestic-Product/_node.html"
+      },
+      {
+        "title": "ドイツ連邦統計局：2026年第2四半期GDP詳細発表（8月25日・9月30日訂正）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_303_811.html"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1685,7 +1737,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-08-08",
     "tags": [
       "ドイツ航空券",
@@ -1741,7 +1793,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ輸入物価",
@@ -2082,13 +2134,13 @@
     "image_credit": "AI-generated editorial image / J-Connect",
     "category": "芸術・文化",
     "content_type": "event",
-    "summary": "2026年11月5〜8日のART COLOGNEを、購入予定のない人にも開かれた現代美術の観察場所として紹介。美術館との違い、ギャラリーの選択、価格と評価、作品との対話を解説します。",
+    "summary": "2026年展を振り返り、2027年10月28〜31日の次回展に向けた準備と、購入予定がない人でも楽しめる現代美術の鑑賞方法を紹介します。",
     "url": "/germany/ja/events/art-cologne-2026-guide/",
     "markdown_path": "/content/events/art-cologne-2026-guide.md",
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-10-19",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "tags": [
       "ART COLOGNE",
@@ -2118,8 +2170,24 @@
         "url": "https://www.artcologne.de/fuer-besucher/termine-oeffnungszeiten/"
       },
       {
-        "title": "ART COLOGNE：2026年チケット",
+        "title": "ART COLOGNE：次回会期・チケット販売（ドイツ語）",
         "url": "https://www.artcologne.de/fuer-besucher/tickets/tickets-kaufen/"
+      },
+      {
+        "title": "ART COLOGNE：次回会期・チケット販売（英語）",
+        "url": "https://www.artcologne.com/for-visitors/tickets/buy-tickets/"
+      },
+      {
+        "title": "ART COLOGNE：会場への交通案内",
+        "url": "https://www.artcologne.de/fuer-besucher/anreise-aufenthalt/anreise/"
+      },
+      {
+        "title": "Koelnmesse：バリアフリー会場案内",
+        "url": "https://www.koelnmesse.com/location-and-services/travel-and-accommodation/barrier-free-trade-fair-visit/"
+      },
+      {
+        "title": "ART COLOGNE：開催日・開場時間（英語）",
+        "url": "https://www.artcologne.com/for-visitors/dates-opening-hours/"
       }
     ],
     "disclaimer_type": "event",
@@ -2153,7 +2221,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "2026年9月",
@@ -2177,6 +2245,14 @@
       {
         "title": "ドイツ連邦政府：2026年9月の法令・制度変更",
         "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-september-2026-2450158"
+      },
+      {
+        "title": "税務相談法第4条：給与所得者向け税務相談団体の権限",
+        "url": "https://www.gesetze-im-internet.de/stberg/__4.html"
+      },
+      {
+        "title": "ドイツ鉄道：10月15日からの全駅飲酒禁止",
+        "url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/An-allen-Bahnhoefen-gilt-ab-morgen-das-Alkoholkonsumverbot-14066490"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -2211,7 +2287,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "NRW",
@@ -2235,6 +2311,10 @@
       {
         "title": "NRW州政府：BauCode NRW・州建築法第3次改正",
         "url": "https://www.land.nrw/pressemitteilung/baucode-nrw-drittes-update-zur-landesbauordnung-macht-bauen-einfacher-schneller"
+      },
+      {
+        "title": "NRW州建築法2018（2026年9月1日施行版）：第63条の許可免除",
+        "url": "https://recht.nrw.de/lrgv/gesetz/01092026-landesbauordnung-2018-bauo-nrw-2018/"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -2268,7 +2348,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ雇用",
@@ -2296,6 +2376,18 @@
       {
         "title": "ドイツ連邦雇用庁：求職・失業登録",
         "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：求職登録の期限と方法",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitsuchend-melden"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：失業登録の期限と本人確認",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：2026年7月の労働市場",
+        "url": "https://www.arbeitsagentur.de/presse/2026-30-arbeitsmarkt-im-juli-2026"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -2452,6 +2544,18 @@
       {
         "title": "エッセン市：第11回光の祭典の開催結果",
         "url": "https://essen.de/meldungen/pressemeldung_1606645.de.html"
+      },
+      {
+        "title": "Visit Essen：2027年光の祭典の日程（独語、2026年12月28日確認）",
+        "url": "https://visitessen.de/festivals-highlights/essen-light-festival/"
+      },
+      {
+        "title": "Visit Essen：2027年光の祭典の日程（英語、2026年12月28日確認）",
+        "url": "https://visitessen.de/en/festivals-highlights/essen-light-festival/"
+      },
+      {
+        "title": "Visit Essen：2026–27年エッセン・リヒトヴォッヘン開催案内（2026年12月28日確認）",
+        "url": "https://visitessen.de/festivals-highlights/essener-lichtwochen/"
       }
     ],
     "related_articles": [
@@ -2475,7 +2579,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-09-18",
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-10-19",
     "canonical_url": "/germany/ja/events/essen-light-festival-2026-guide/",
     "official_url": "https://essen.de/meldungen/pressemeldung_1605407.de.html",
@@ -2575,7 +2679,7 @@
     "content_type": "event",
     "category": "季節行事",
     "title": "コメルンの聖マルティン祭2026｜ランタンの灯りと「分け合う」物語",
-    "summary": "2026年11月8日、コメルン野外博物館で聖マルティンの行列。ランタン、マントを分ける物語、人形型のパンから、ラインラントで受け継がれる秋の文化を読み解きます。",
+    "summary": "コメルン野外博物館の聖マルティン行列2026を振り返り、市が発表した2027年11月7日17時の次回予定、通常の博物館入場料、予約制バス、歩きやすい道を案内します。",
     "official_sources": [
       {
         "title": "LVRのラインラント方言辞典：Weckmann",
@@ -2590,12 +2694,32 @@
         "url": "https://www.mechernich.de/detail/martinszuege-im-stadtgebiet-mechernich-1"
       },
       {
-        "title": "コメルン野外博物館：2026年11月8日の聖マルティン行列",
-        "url": "https://www.lvr.de/kultur/aktuelles/veranstaltungen/"
+        "title": "LVR：2026年の聖マルティン行列（年間プログラムPDF）",
+        "url": "https://www.lvr.de/freilichtmuseum-kommern/media/redaktionelle-medien/dateien/veranstaltungen/jahresprogramm.pdf#page=8"
       },
       {
         "title": "ドイツ・ユネスコ委員会：ラインラントの聖マルティンの伝統",
         "url": "https://www.unesco.de/staette/martinstradition-im-rheinland/"
+      },
+      {
+        "title": "LVR野外博物館：開催プログラム",
+        "url": "https://www.lvr.de/freilichtmuseum-kommern/veranstaltungen/veranstaltungsprogramm/"
+      },
+      {
+        "title": "LVR野外博物館：通常の開館時間・入場料",
+        "url": "https://www.lvr.de/freilichtmuseum-kommern/besuch-planen/oeffnungszeiten-und-eintrittspreise/"
+      },
+      {
+        "title": "LVR野外博物館：公共交通・アクセス",
+        "url": "https://www.lvr.de/freilichtmuseum-kommern/besuch-planen/anfahrt/"
+      },
+      {
+        "title": "LVR野外博物館：歩きやすい道・バリアフリー情報",
+        "url": "https://www.lvr.de/freilichtmuseum-kommern/besuch-planen/barrierefreiheit/"
+      },
+      {
+        "title": "メヒャーニヒ市：2027年11月7日の聖マルティン行列",
+        "url": "https://www.mechernich.de/tourismus-und-freizeit/veranstaltungskalender/veranstaltung/martinszug-wie-frueher-auf-dem-dorf"
       }
     ],
     "related_articles": [
@@ -2619,10 +2743,10 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-09-18",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/kommern-saint-martin-2026-guide/",
-    "official_url": "https://www.lvr.de/kultur/aktuelles/veranstaltungen/",
+    "official_url": "https://www.lvr.de/freilichtmuseum-kommern/veranstaltungen/veranstaltungsprogramm/",
     "image": "/assets/img/events/kommern-saint-martin-2026-guide-photo-20261202.webp",
     "image_alt": "歴史あるドイツの村を手作りのランタンを持って歩く家族のイメージ",
     "image_caption": "AI生成の編集イメージ。歴史あるドイツの村を手作りのランタンを持って歩く家族のイメージ。",
@@ -2804,6 +2928,14 @@
       {
         "title": "連邦の警報ポータル",
         "url": "https://warnung.bund.de/"
+      },
+      {
+        "title": "連邦市民保護・災害救援庁：Cell Broadcastの受信条件",
+        "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html"
+      },
+      {
+        "title": "連邦市民保護・災害救援庁：Cell Broadcastによる警報解除",
+        "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/Entwarnung/entwarnung.html"
       }
     ],
     "related_articles": [
@@ -2828,7 +2960,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-09-18",
-    "updated_at": "2026-09-18",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/germany-warning-day-2026-results/",
     "official_url": "https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-10-bundesweiter-warntag.html",
@@ -3014,7 +3146,7 @@
         "url": "https://www.bahn.de/bahnbusiness/faq/pk/angebot/regionale-angebote/deutschland-ticket/vertragsaenderungen-dt"
       },
       {
-        "title": "Deutsche Bahn：Deutschlandticket全般・Deutschland-SemesterticketのFAQ",
+        "title": "Deutsche Bahn：Deutschlandticket全般のFAQ（契約番号・アプリ・重複請求）",
         "url": "https://www.bahn.de/faq/pk/angebot/regionale-angebote/deutschland-ticket"
       },
       {
@@ -3024,6 +3156,18 @@
       {
         "title": "Deutsche Bahn：Jobticketの契約変更FAQ（2027年価格・会社全額負担の例外）",
         "url": "https://www.bahn.de/faq/gk/angebot/zeitkarten/deutschland-ticket/kuendigung"
+      },
+      {
+        "title": "Deutsche Bahn：Aboverwaltungに定期券が表示されない場合の確認手順",
+        "url": "https://www.bahn.de/faq/deutschland-ticket-im-abo-portal-finden"
+      },
+      {
+        "title": "Deutsche Bahn：他の利用者の契約変更・再有効化を行う方法",
+        "url": "https://www.bahn.de/faq/vertragsaenderung-anderer-reisender"
+      },
+      {
+        "title": "Deutsche Bahn：Deutschland-Semesterticketの価格改定FAQ",
+        "url": "https://www.bahn.de/faq/deutschlandsemesterticket"
       }
     ],
     "related_articles": [
@@ -3049,8 +3193,8 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-19",
-    "updated_at": "2026-12-21",
-    "last_verified": "2026-12-21",
+    "updated_at": "2026-12-29",
+    "last_verified": "2026-12-29",
     "canonical_url": "/germany/ja/events/news/deutschlandticket-2027-price-consent/",
     "official_url": "https://www.bahn.de/faq/kuendigung",
     "url": "/germany/ja/events/news/deutschlandticket-2027-price-consent/",
@@ -3063,8 +3207,8 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect editorial (DB official FAQs checked 2026-12-21; seller-specific deadlines not generalized)",
-      "last_reviewed_at": "2026-12-21",
+      "reviewed_by": "J-Connect editorial (AI checked DB and federal official sources 2026-12-29; clarified account lookup and purchaser-only reactivation; semester FAQ verified)",
+      "last_reviewed_at": "2026-12-29",
       "next_review_due": "2027-01-02"
     },
     "image": "/assets/images/living/german-regional-train-editorial-v1.webp",
@@ -3539,7 +3683,7 @@
       "ドイツ生活",
       "Lüften"
     ],
-    "updated_at": "2026-10-26",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "rent-apartment-germany",
       "nebenkostenabrechnung-2025-deadline",
@@ -3575,6 +3719,10 @@
       {
         "title": "ドイツ民法典 §536c（賃借人の欠陥通知義務）",
         "url": "https://www.gesetze-im-internet.de/bgb/__536c.html"
+      },
+      {
+        "title": "連邦環境庁：カビの予防・調査・除去のガイド（2026年12月29日確認）",
+        "url": "https://www.umweltbundesamt.de/system/files/medien/4031/publikationen/240513_uba_fb_schimmelleitfaden_0.pdf#page=128"
       }
     ],
     "image": "/assets/img/events/germany-winter-mold-ventilation.webp",
@@ -3792,7 +3940,7 @@
       "バイエルン",
       "NRW"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "german-bread-culture",
       "cologne-city-guide",
@@ -3826,6 +3974,22 @@
       {
         "title": "連邦統計局：2025年のビール販売量",
         "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_037_73.html"
+      },
+      {
+        "title": "ビール令 第1条（名称の保護・輸入品）",
+        "url": "https://www.gesetze-im-internet.de/bierv/__1.html"
+      },
+      {
+        "title": "ドイツ醸造者連盟：特別なビールと例外",
+        "url": "https://brauer-bund.de/biervielfalt/besondere-biere/"
+      },
+      {
+        "title": "青少年保護法 第9条",
+        "url": "https://www.gesetze-im-internet.de/juschg/__9.html"
+      },
+      {
+        "title": "青少年保護法 第1条（年齢と保護者の定義）",
+        "url": "https://www.gesetze-im-internet.de/juschg/__1.html"
       }
     ],
     "image": "/assets/img/events/german-beer-purity-law.webp",
@@ -4145,7 +4309,7 @@
     },
     "title": "アドベントクランツとアドベントカレンダーはドイツ生まれ？｜ろうそく4本と24の扉の物語",
     "category": "季節・文化",
-    "summary": "クリスマス前の4週間、ドイツの家庭や街を彩るアドベントクランツとアドベントカレンダー。どちらもドイツで生まれた習慣です。1839年にハンブルクで生まれたろうそくの輪、20世紀初頭に登場した印刷のカレンダー、2026年のアドベントの日程を紹介します。",
+    "summary": "クリスマスを待つアドベントクランツとカレンダーのドイツでの起源。2027年の4回の日曜日、準備の目安、家庭での楽しみ方を紹介します。",
     "published_at": "2026-10-27",
     "last_verified": "2026-10-27",
     "tags": [
@@ -4157,7 +4321,7 @@
       "季節文化",
       "ハンブルク"
     ],
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "christmas-markets-duesseldorf",
       "rhineland-carnival-11-11",
@@ -4168,7 +4332,7 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026-11-29 第1アドベント",
+    "event_date": "2027-11-28 第1アドベント",
     "official_url": "https://katholisch.de/artikel/15632-der-erfinder-des-adventskranzes",
     "official_sources": [
       {
@@ -4192,7 +4356,7 @@
         "url": "https://www.ekd.de/news_081128_adventskalender.htm"
       },
       {
-        "title": "ケルン大司教区：2026年と2027年の移動祝日",
+        "title": "ケルン大司教区：2027年・2028年の移動祝日（2026年12月28日確認）",
         "url": "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/"
       }
     ],
@@ -5021,7 +5185,7 @@
     },
     "title": "クリスマスマーケットのグリューワインとは？｜EUの法律で決まった「定義」と、ラベルに材料が書かれない理由",
     "category": "季節・文化",
-    "summary": "グリューワインのアルコール度数は7%以上。2026年改正後のロゼの表示、瓶の原材料をラベルやQRコードで確認する方法、旧在庫の例外、子ども向けの飲み物を紹介します。",
+    "summary": "ブドウ酒ベースのグリューワインは7%以上、条件を満たす果実酒ベースは5%以上。2026年改正後の表示、瓶の原材料・QRコード、子ども向けの飲み物を紹介します。",
     "published_at": "2026-10-29",
     "last_verified": "2026-12-03",
     "tags": [
@@ -5033,7 +5197,7 @@
       "食文化",
       "冬"
     ],
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "christmas-markets-duesseldorf",
       "german-wine-regions-guide",
@@ -5067,6 +5231,10 @@
       {
         "title": "消費者センター：食品に隠れたアルコール",
         "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/alkohol-in-lebensmitteln-wie-erkenne-ich-versteckte-zutaten-59477"
+      },
+      {
+        "title": "EU規則 第2026/471号（改正文・適用日）",
+        "url": "https://eur-lex.europa.eu/eli/reg/2026/471/oj/eng"
       }
     ],
     "image": "/assets/img/events/gluehwein-christmas-market-guide.webp",
@@ -5110,7 +5278,7 @@
       "季節文化",
       "ラインラント"
     ],
-    "updated_at": "2026-12-01",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "advent-wreath-calendar-origin",
       "kommern-saint-martin-2026-guide",
@@ -5119,7 +5287,7 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026-12-06 聖ニコラウスの日",
+    "event_date": "2027-12-06 聖ニコラウスの日",
     "official_url": "https://www.katholisch.de/kirche-erklaert/riten-braeuche-und-traditionen/nikolaus/nikolaus-die-wichtigsten-fakten",
     "official_sources": [
       {
@@ -5145,6 +5313,10 @@
       {
         "title": "LVR 方言地図：ヴェックマン",
         "url": "https://dat-portal.lvr.de/orte/regiolektkarten/wortkarten-regiolekt/weckmann"
+      },
+      {
+        "title": "ケルン大司教区：2027年・2028年の移動祝日（2026年12月28日確認）",
+        "url": "https://www.erzbistum-koeln.de/presse_und_medien/magazin/Katholische-bewegliche-Feiertage-und-Hochfeste/"
       }
     ],
     "image": "/assets/img/events/saint-nicholas-day-germany.webp",
@@ -5672,7 +5844,7 @@
       "燃料税",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "germany-january-2027-changes",
       "health-insurance-zusatzbeitrag-2027"
@@ -5683,7 +5855,7 @@
     "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html",
     "official_sources": [
       {
-        "title": "連邦統計局：2026年9月の消費者物価・確定値（10月13日）",
+        "title": "連邦統計局：2026年9月の消費者物価・確定値（10月13日公表、11月17日訂正）",
         "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html"
       },
       {
@@ -5701,6 +5873,10 @@
       {
         "title": "連邦議会：燃料税の一時引き下げを可決（2026年9月25日）",
         "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw39-de-versicherung-aufsicht-1216898"
+      },
+      {
+        "title": "連邦統計局：2026年11月の消費者物価・確報値（12月10日）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
       }
     ],
     "image": "/assets/img/events/germany-inflation-september-2026.webp",
@@ -6160,7 +6336,7 @@
       "冬",
       "ドイツ生活"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "doctor-appointment-germany",
       "health-insurance-guide",
@@ -6191,6 +6367,14 @@
       {
         "title": "連邦公衆衛生研究所（infektionsschutz.de）：インフルエンザワクチンのよくある質問",
         "url": "https://www.infektionsschutz.de/impfen/fuer-erwachsene/grippe-impfung-bei-erwachsenen/fragen-und-antworten-zur-grippeimpfung/"
+      },
+      {
+        "title": "連邦合同委員会：COVID-19予防接種指針の改訂（2026年10月29日発効、12月29日確認）",
+        "url": "https://www.g-ba.de/beschluesse/8001/"
+      },
+      {
+        "title": "RKI：疫学速報28/2026の勧告原文PDF（2026年12月29日確認）",
+        "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/28_26.pdf?__blob=publicationFile#page=3"
       }
     ],
     "image": "/assets/img/events/flu-covid-vaccination-2026-27.webp",
@@ -6350,7 +6534,7 @@
       "交通",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "winter-tires-germany-2026",
       "germany-autobahn-speed-limit",
@@ -6377,6 +6561,10 @@
       {
         "title": "Stiftung Warentest（test.de）：自動車保険の解約と乗り換え",
         "url": "https://www.test.de/Kfz-Versicherung-wechseln-so-gehts-6160032-0/"
+      },
+      {
+        "title": "ドイツ保険契約法第40条：保険料値上げ時の解約",
+        "url": "https://www.gesetze-im-internet.de/vvg_2008/__40.html"
       }
     ],
     "image": "/assets/img/events/car-insurance-switch-november-2026.webp",
@@ -6405,9 +6593,9 @@
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-04"
     },
-    "title": "ドイツで病気で仕事を休むときのルール｜電話での診断書は廃止の方針、子どもの看病休暇は年15日",
+    "title": "ドイツの病欠ルール｜診断書の期限・電話診療の改正方針・2027年の子どもの看病手当",
     "category": "仕事",
-    "summary": "ドイツでは、病気で仕事を休むとき、まず会社に連絡し、多くの場合は4日目から医師の診断書が必要です。診断書は今は電子で保険組合に送られます。政府の連立与党は、電話で出せる診断書をやめ、1日目から診断書を必要にする方針を決めましたが、2026年10月時点では今のルールが続いています。子どもの看病で休めるのは、親1人につき子ども1人あたり年15日です。",
+    "summary": "ドイツで病欠するときの会社への連絡、3暦日を超える場合の診断書の期限、電子証明と電話診療の改正方針を整理。子どもの看病手当は2026年の特例と、2027年からの現行法上の日数を比較します。",
     "published_at": "2026-10-29",
     "last_verified": "2026-12-26",
     "tags": [
@@ -6420,7 +6608,7 @@
       "働き方",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "flu-covid-vaccination-2026-27",
       "doctor-appointment-germany",
@@ -6428,7 +6616,7 @@
     ],
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026年10月時点のルール（電話での診断書の廃止は未実施）",
+    "event_date": "2026年12月末時点（電話での診断書の改正は未実施・2027年の看病手当）",
     "official_url": "https://www.bundesregierung.de/breg-de/aktuelles/telefonische-krankschreibung-1800026",
     "official_sources": [
       {
@@ -6454,6 +6642,26 @@
       {
         "title": "保険医協会全国連合会（KBV）：電話での診断書の廃止方針への批判",
         "url": "https://www.kbv.de/praxis/tools-und-services/praxisnachrichten/2026/07-02/scharfe-kritik-an-geplanter-abschaffung-der-telefon-au"
+      },
+      {
+        "title": "賃金継続支払法 第3条（給与継続の条件）",
+        "url": "https://www.gesetze-im-internet.de/entgfg/__3.html"
+      },
+      {
+        "title": "社会法第5編第45条（子どもの看病手当）",
+        "url": "https://www.gesetze-im-internet.de/sgb_5/__45.html"
+      },
+      {
+        "title": "TK：2027年の子どもの看病手当の日数",
+        "url": "https://www.tk.de/techniker/versicherung/tk-leistungen/weitere-leistungen/krankengeld/kinderkrankengeld/dauer-kinderkrankengeld-2006530"
+      },
+      {
+        "title": "連邦政府：2026年12月21日政府記者会見",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/pressekonferenzen/regierungspressekonferenz-vom-21-dezember-2026-2467578"
+      },
+      {
+        "title": "連邦共同委員会：就労不能証明の条件",
+        "url": "https://www.g-ba.de/themen/veranlasste-leistungen/arbeitsunfaehigkeit/"
       }
     ],
     "image": "/assets/img/events/sick-note-rules-germany-2026.webp",
@@ -6976,10 +7184,10 @@
     },
     "title": "ドイツの聖マルティン祭とは？｜11月11日のランタン行列と参加前の確認",
     "category": "季節・文化",
-    "summary": "聖マルティン祭は毎年11月11日。2026年のNRWの行列は11月13日までに終わりました。行列の日程の探し方、一般参加の確認方法、子どものランタンの安全を、2026年の開催例とともに整理します。",
+    "summary": "聖マルティン祭の記念日は2027年も11月11日。行列は主催者ごとの日程です。2026年の開催例を参考に、2027年の情報の探し方と一般参加・安全の確認を整理します。",
     "published_at": "2026-11-01",
     "last_verified": "2026-11-15",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-28",
     "next_review": "2027-10-15",
     "canonical_url": "/germany/ja/events/columns/st-martin-day-germany/",
     "tags": [
@@ -7023,7 +7231,7 @@
     "city": "ドイツ全土（2026年の開催例はNRW）",
     "area": "ドイツ全土",
     "location": "",
-    "event_date": "2026-11-11 Martinstag",
+    "event_date": "2027-11-11 Martinstag（記念日）",
     "image_url": "/assets/img/events/st-martin-day-germany.webp",
     "image_alt": "聖マルティン祭の夕方、色とりどりのランタンを手に歩く子どもたち",
     "image": "/assets/img/events/st-martin-day-germany.webp",
@@ -7502,7 +7710,7 @@
     "content_type": "event",
     "category": "芸術・文化",
     "title": "ケルン・ミュージアムナイト2026｜1枚の券で、夜の美術館と街をめぐる",
-    "summary": "2026年11月7日に終了したケルン・ミュージアムナイトの記録。美術館の組み合わせ方、公共交通、アート・ケルンとの相互引き換えを紹介します。",
+    "summary": "2026年11月7日のケルン・ミュージアムナイトの記録と、次回の案内を確認する方法。普段も利用できるMuseumsCard、ルートヴィヒ美術館の夜間開館、ローマ・ゲルマン博物館の現会場を紹介します。",
     "official_sources": [
       {
         "title": "ケルン・ミュージアムナイト公式サイト",
@@ -7514,11 +7722,23 @@
       },
       {
         "title": "ケルン市：ケルン・ミュージアムナイト2026",
-        "url": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41384/index.html"
+        "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/koelner-museumsnacht-2026"
       },
       {
         "title": "ミュージアムナイト公式FAQ：アート・ケルンとの券の連携",
         "url": "https://koelner-museumsnacht.de/faqs/"
+      },
+      {
+        "title": "ケルン市立美術館・博物館：MuseumsCardと入場券",
+        "url": "https://www.museen.koeln/tickets"
+      },
+      {
+        "title": "ルートヴィヒ美術館：開館時間と第1木曜日の料金",
+        "url": "https://www.museum-ludwig.de/de/besuch/informationen/tickets-oeffnungszeiten"
+      },
+      {
+        "title": "ローマ・ゲルマン博物館：現会場・開館日",
+        "url": "https://www.roemisch-germanisches-museum.de/oeffnungszeiten-Eintrittspreise"
       }
     ],
     "related_articles": [
@@ -7543,7 +7763,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/cologne-museumsnacht-2026-guide/",
     "official_url": "https://koelner-museumsnacht.de/",
@@ -7743,6 +7963,10 @@
       {
         "title": "www.boot.de｜2026年の開催実績（PDF）",
         "url": "https://www.boot.de/cgi-bin/md_boot/lib/pub/object/downloadfile.cgi/Web_boo2102_00044_DE.pdf?lang=1&oid=50968"
+      },
+      {
+        "title": "boot Düsseldorf｜バリアフリー設備・移動補助具・おむつ替え（2026年12月28日確認）",
+        "url": "https://www.boot.de/de/Besuchen/Vorbereitung/Barrierefreiheit"
       }
     ],
     "related_articles": [
@@ -7766,7 +7990,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-12-22",
     "canonical_url": "/germany/ja/events/boot-duesseldorf-2027-guide/",
     "official_url": "https://www.boot.de/",
@@ -9189,7 +9413,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-07",
-    "updated_at": "2026-11-22",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "next_review": "2026-11-29",
     "tags": [
@@ -9269,7 +9493,7 @@
     "category": "お金・税金",
     "summary": "連邦統計局が2026年11月17日に訂正した10月の確報では、消費者物価は前年比2.8％上昇、前月比0.1％低下。9月の3.3％から鈍化し、エネルギーは前年比12.7％上昇、食品・エネルギーを除く指数は2.1％でした。家計で確認すべき点を整理します。",
     "published_at": "2026-11-07",
-    "updated_at": "2026-11-21",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "物価",
@@ -9303,6 +9527,18 @@
       {
         "title": "連邦統計局：2026年9月の消費者物価・確定値（10月13日）",
         "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html"
+      },
+      {
+        "title": "連邦統計局：2026年7月の消費者物価・確報値（8月12日）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html"
+      },
+      {
+        "title": "連邦統計局：2026年8月の消費者物価・確報値（9月10日）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_320_611.html"
+      },
+      {
+        "title": "連邦統計局：2026年11月の消費者物価・確報値（12月10日）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
       }
     ],
     "image": "/assets/img/events/germany-inflation-october-2026.webp",
@@ -9336,7 +9572,7 @@
     "category": "仕事",
     "summary": "連邦雇用庁の2026年10月統計では、登録失業者は295万5,000人、失業率は6.3％でした。前月比4万人減でも、季節調整後は4,000人増、前年同月比では4万4,000人増です。求人と広義の雇用不足指標を分け、求職者が地域・職種の状況を確認する方法を整理します。",
     "published_at": "2026-11-07",
-    "updated_at": "2026-11-05",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ雇用",
@@ -9386,6 +9622,10 @@
       {
         "title": "法令：社会法典第3編第141条（失業登録）",
         "url": "https://www.gesetze-im-internet.de/sgb_3/__141.html"
+      },
+      {
+        "title": "連邦雇用庁：2026年11月の労働市場（11月27日）",
+        "url": "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
       }
     ],
     "image": "/assets/img/events/germany-labour-market-october-2026.webp",
@@ -9753,7 +9993,7 @@
       "アドベント",
       "季節文化"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "advent-wreath-calendar-origin",
       "german-bread-culture",
@@ -9784,6 +10024,14 @@
       {
         "title": "ドレスデン・シュトレン保護協会：シュトレン祭2026（2026年11月28日確認）",
         "url": "https://www.dresdnerstollen.com/stollenfest-schutzverband-dresdner-stollen-e-v/"
+      },
+      {
+        "title": "MDR：2026年12月5日のシュトレン祭の現地報道（2026年12月28日確認）",
+        "url": "https://www.ardmediathek.de/video/mdr-sachsenspiegel/dresden-feiert-stollenfest/mdr/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy8zMWU1MDViOS01OTg0LTQzNmYtYjhjMi04ZTFkNmRkMGM1MTI"
+      },
+      {
+        "title": "ドレスデン・シュトレン保護協会：認証済み工房の一覧（2026年12月28日確認）",
+        "url": "https://www.dresdnerstollen.com/baecker/"
       }
     ],
     "image": "/assets/img/events/german-stollen-guide.webp",
@@ -10052,7 +10300,7 @@
       "2026年12月",
       "NRW"
     ],
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "europe-christmas-markets-2026",
       "christmas-market-food-guide",
@@ -10185,6 +10433,21 @@
         "title": "HIS｜都市ラインアップの参考（2026年12月14日確認）",
         "url": "https://www.his-j.com/theme/christmasmarket/location.html",
         "group": "reference"
+      },
+      {
+        "title": "デュッセルドルフ観光局｜営業時間（2026年12月28日確認）",
+        "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf",
+        "group": "reference"
+      },
+      {
+        "title": "NRW観光局｜ケルン港の年末年始市場（2026年12月28日確認）",
+        "url": "https://www.nrw-tourismus.de/events/koelner-hafen-weihnachtsmarkt",
+        "group": "reference"
+      },
+      {
+        "title": "ケルン港の市場主催者｜年末年始の特別営業時間（2026年12月29日確認）",
+        "url": "https://hafen-weihnachtsmarkt.de/de/besuch",
+        "group": "reference"
       }
     ],
     "image": "/assets/img/events/germany-christmas-markets-heidelberg-press.webp",
@@ -10222,7 +10485,7 @@
       "2026年12月",
       "NRW"
     ],
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "germany-christmas-markets-2026",
       "europe-christmas-cities-from-nrw",
@@ -10318,6 +10581,14 @@
       {
         "title": "HIS｜都市ラインアップの参考（2026年12月14日確認）",
         "url": "https://www.his-j.com/theme/christmasmarket/location.html"
+      },
+      {
+        "title": "プラハ観光局｜旧市街広場の営業時間（2026年12月28日確認）",
+        "url": "https://prague.eu/cs/akce/vanocni-trhy-staromestske-namesti"
+      },
+      {
+        "title": "プラハ観光局｜大みそかのプログラム（2026年12月28日確認）",
+        "url": "https://prague.eu/en/akce/new-years-eve-at-old-town-square-2"
       }
     ],
     "image": "/assets/img/living/europe-christmas-cities-from-nrw.webp",
@@ -10998,7 +11269,7 @@
       "ドイツ文化",
       "花のある暮らし"
     ],
-    "updated_at": "2026-12-01",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "advent-wreath-calendar-origin",
       "saint-nicholas-day-germany",
@@ -11024,6 +11295,10 @@
       {
         "title": "バイエルン農業者協会：バルバラの枝（2020年12月4日掲載、2026年12月1日確認）",
         "url": "https://www.bayerischerbauernverband.de/themen/ernaehrung-verbraucher/barbarazweige-16391"
+      },
+      {
+        "title": "連邦自然保護法第39条：野生植物と枝の採取",
+        "url": "https://www.gesetze-im-internet.de/bnatschg_2009/__39.html"
       }
     ],
     "image": "/assets/img/events/barbara-branches-germany.webp",
@@ -11615,9 +11890,9 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-20",
-    "updated_at": "2026-12-28",
-    "last_verified": "2026-12-27",
-    "next_review": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "last_verified": "2026-12-29",
+    "next_review": "2027-01-07",
     "canonical_url": "/germany/ja/events/duesseldorf-eyes-on-japan-2027/",
     "official_url": "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html",
     "related_articles": [
@@ -11674,9 +11949,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect editorial: official consulate programme and three individual venue listings rechecked 2026-12-27; photo-credit records matched; seat availability unconfirmed, no human review claimed",
-      "last_reviewed_at": "2026-12-27",
-      "next_review_due": "2026-12-29"
+      "reviewed_by": "J-Connect editorial: all 22 official programme sessions, three individual venue listings and five official access pages rechecked 2026-12-29; matched existing photo-credit ledger records; seats unconfirmed; no human review claimed",
+      "last_reviewed_at": "2026-12-29",
+      "next_review_due": "2027-01-07"
     },
     "image": "/assets/img/events/duesseldorf-eyes-on-japan-2027.webp",
     "image_alt": "デュッセルドルフ映画博物館・Black Boxの入口（2012年撮影）",
@@ -11785,7 +12060,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-22",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-22",
     "next_review": "2026-12-30",
     "canonical_url": "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/",
@@ -11822,7 +12097,7 @@
         "url": "https://www.heinzels-wintermaerchen.de/programm/"
       },
       {
-        "title": "Kö on Iceの施設別・祝日営業時間（2026年12月27日確認）",
+        "title": "Kö on Ice：滑走欄と飲食・Almの祝日営業時間（2026年12月29日確認）",
         "url": "https://deg-winterwelt.de/oeffnungszeiten"
       },
       {
@@ -11840,6 +12115,22 @@
       {
         "title": "Rheinbahn：大晦日・元日のダイヤ（2026年12月27日確認）",
         "url": "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
+      },
+      {
+        "title": "ケルン市：大晦日の橋・大聖堂周辺の交通規制（2026年12月29日確認）",
+        "url": "https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester"
+      },
+      {
+        "title": "KVB：大晦日・元日の運行とドイツァー橋閉鎖時の代替路線（2026年12月29日確認）",
+        "url": "https://www.kvb.koeln/aktuelles/weihnachten.html"
+      },
+      {
+        "title": "チョコレート博物館：大晦日・元日の営業時間と最終入館（2026年12月28日確認）",
+        "url": "https://www.schokoladenmuseum.de/besuch-planen/"
+      },
+      {
+        "title": "Kö on Ice：滑走料金・貸し靴と子ども料金の年齢条件（2026年12月28日確認）",
+        "url": "https://deg-winterwelt.de/eislaufen"
       }
     ],
     "source_type": "manual",

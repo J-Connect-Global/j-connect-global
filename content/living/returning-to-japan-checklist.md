@@ -7,7 +7,7 @@ summary: "本帰国が決まったら、住まいの解約は3か月前、住民
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-12-02"
+updated_at: "2026-12-29"
 last_verified: "2026-10-29"
 next_review: "2027-04-30"
 canonical_url: "/germany/ja/living/returning-to-japan-checklist/"
@@ -34,6 +34,10 @@ official_sources:
     url: "https://www.nenkin.go.jp/service/scenebetsu/kaigai.html"
   - title: "厚生労働省：国民健康保険の加入・脱退"
     url: "https://www.mhlw.go.jp/stf/newpage_21539.html"
+  - title: "社会法典第6編第210条：年金保険料の払い戻し（2026年12月29日確認）"
+    url: "https://www.gesetze-im-internet.de/sgb_6/__210.html"
+  - title: "ドイツ年金保険：ドイツと日本で働く人の年金案内（2026年12月29日確認）"
+    url: "https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Broschueren/international/weitere_abkommen/27_arbeiten_in_deutschland_und_japan.pdf?__blob=publicationFile&v=5#page=12"
 ---
 
 # ドイツから本帰国するときの手続き｜3か月前から帰国後まで、やることを時期順に
@@ -109,7 +113,9 @@ official_sources:
 
 ドイツで払った年金の保険料は、ドイツを離れても加入の記録として残ります。日本とドイツには社会保障協定があり、両方の国の加入期間を合わせて、年金を受け取る資格を判断できます。
 
-一方で、条件を満たせば、保険料の払い戻し（Beitragserstattung）を申請できる場合もあります。ドイツ年金保険によると、ドイツ国籍がなく、外国に住み、任意で加入を続ける権利がない人は、保険の義務がなくなってから **24か月たった後**に払い戻しを申請できます。日本国籍の人がドイツで任意加入を続けられるのは、ドイツで60か月以上保険料を払った場合とされています。払い戻しを受けると、それまでの加入期間はなくなります（[ドイツ年金保険の解説](https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/01_GRA_SGB/06_SGB_VI/pp_0201_225/gra_sgb006_p_0210.html)）。
+日本へ戻る日本国籍の人は、ドイツの強制加入が終了してから24暦月が経過し、その間に再びドイツの強制加入が生じず、任意加入の権利もないなどの条件を満たせば、年金保険料の払い戻しを申請できる場合があります。日本に通常居住し、ドイツの年金保険料を60か月以上有効に納めた日本国籍の人は、日独協定上、任意加入が可能となるため、この払い戻しの対象外です。退職・出国だけで自動的に払い戻されるわけではありません。
+
+通常の会社員では、自分が負担した年金保険料が払い戻しの対象となり、会社負担分まで受け取れるわけではありません。払い戻すと、それ以前のドイツ年金の加入期間に基づく権利が失われます。日独の加入期間を合算して将来受給できる可能性もあるため、まずドイツ年金保険に加入記録と見込み額の確認を依頼しましょう。
 
 払い戻しと、将来ドイツの年金として受け取るのとでは、どちらが有利かは人によって違います。決める前に、ドイツ年金保険の相談窓口や日本年金機構に相談してください。協定のしくみは「[日独社会保障協定と年金](/germany/ja/living/japan-germany-social-security-pension/)」でくわしく説明しています。
 
@@ -164,3 +170,5 @@ official_sources:
 - [外務省：在留届FAQ](https://www.ezairyu.mofa.go.jp/RRnet/faq.html)
 - [日本年金機構：海外への転出／海外からの転入](https://www.nenkin.go.jp/service/scenebetsu/kaigai.html)
 - [厚生労働省：国民健康保険の加入・脱退](https://www.mhlw.go.jp/stf/newpage_21539.html)
+- [社会法典第6編第210条：年金保険料の払い戻し（2026年12月29日確認）](https://www.gesetze-im-internet.de/sgb_6/__210.html)
+- [ドイツ年金保険：ドイツと日本で働く人の年金案内（2026年12月29日確認）](https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Broschueren/international/weitere_abkommen/27_arbeiten_in_deutschland_und_japan.pdf?__blob=publicationFile&v=5#page=12)

@@ -8,7 +8,7 @@ summary: "ドイツの病院で出産する日の流れを日本語の図で確�
 status: "published"
 published: true
 published_at: "2026-10-11"
-updated_at: "2026-10-20"
+updated_at: "2026-12-29"
 last_verified: "2026-10-11"
 next_review: "2027-01-11"
 canonical_url: "/germany/ja/living/birth-day-germany/"
@@ -26,6 +26,8 @@ official_sources:
     url: "https://www.familienportal.nrw/de/schwangerschaft/gesundheit/fruehgeburt"
   - title: "英国NHS：陣痛・破水などの相談が必要なサイン"
     url: "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/"
+  - title: "連邦公衆衛生研究所：妊娠中の出血と受診の目安"
+    url: "https://www.familienplanung.de/schwangerschaft/beschwerden-und-krankheiten/akute-erkrankungen-und-infektionen/blutungen/"
 image_caption: "AI生成の編集イメージ。実在の人物・施設・出来事を記録したものではありません。"
 ---
 
@@ -64,7 +66,7 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 
 | 気づいたこと | 次にすること |
 | --- | --- |
-| 少量の血が混じった粘液、おしるし | これだけでは分娩開始の確定ではありません。出血が増える、痛みが強い、判断に迷う場合は分娩室へ相談します。 |
+| 少量の血が混じった粘液、おしるし | 血の混じった少量の粘液だけでは分娩開始は確定しません。出血かどうか判断できない場合も分娩室へ連絡してください。月経と同程度以上の出血や、出血とともに強い下腹部痛・めまい・破水がある場合は直ちに産科のある病院で評価を受けます。大量出血や意識障害は112へ。 |
 | 軽く不規則な陣痛 | 症状の変化を確認します。不安がある、休めない、痛みが強くなる場合は相談します。 |
 | 規則的に強まる陣痛 | 間隔・持続時間・妊娠週数を伝え、分娩室の来院指示に従います。 |
 | 破水したかもしれない | 少量ずつの漏れでも連絡します。始まった時刻、液体の色・においを伝え、陣痛を待たずに相談します。 |
@@ -75,7 +77,7 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 
 ## 出産前に二人で決めておくこと
 
-![ドイツの診療所で妊娠中の受診について受付と確認する様子](/assets/images/living/german-clinic-reception-editorial-v1.webp "連絡先・必要書類・来院方法は、出産前の相談で確認しておく")
+![ドイツの診療所で妊娠中の受診について受付と確認する様子](/assets/images/living/german-clinic-reception-editorial-v1.webp "連絡先・必要書類・来院方法は、出産前の相談で確認しておく。AI生成の編集イメージ（実在の診療所・患者・職員の記録ではありません）。")
 
 連絡先や荷物は、症状が始まってから探さずに済む形にしておきます。付き添いは夫に限りません。本人が希望するパートナー、家族などと共有してください。
 
@@ -85,7 +87,7 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 - 子どもや家族への連絡担当、帰宅時の赤ちゃんの移動手段
 - 本人が望む支援と、触れてほしくないときの伝え方
 
-電話では「妊娠何週か」「初産か」「いつから何が起きているか」を先に伝えます。陣痛の間隔、破水の有無、出血、胎動、病院までの所要時間も伝えられるようにします。完璧なドイツ語を準備することより、症状を伝えて確認を受けることが優先です。
+電話では「妊娠何週か」「初産か」「いつから何が起きているか」を先に伝えます。陣痛の間隔、破水の有無、出血、胎動、病院までの所要時間も伝えられるようにします。完璧なドイツ語を準備することより、症状を伝えて確認を受けることが優先です。 言葉が出てこないときは、例えば「Ich bin in der [Woche] Schwangerschaftswoche. Ich glaube, meine Fruchtblase ist geplatzt.」と、妊娠週数と破水の疑いを伝えます。胎動の減少は「Mein Baby bewegt sich deutlich weniger als sonst.」と伝えられます。
 
 ![出産のため病院の分娩施設へ持参した入院バッグと赤ちゃん用品](/assets/images/living/birth-day-germany-scene-20261202.webp "AI生成の編集イメージ。出産のため病院の分娩施設へ持参した入院バッグと赤ちゃん用品。")
 
@@ -130,5 +132,6 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 - [ドイツ連邦保健ポータル：緊急電話番号](https://gesund.bund.de/notfallnummern)
 - [NRW家族ポータル：早産のサイン](https://www.familienportal.nrw/de/schwangerschaft/gesundheit/fruehgeburt)
 - [英国NHS：陣痛・破水などの相談が必要なサイン](https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/)
+- [連邦公衆衛生研究所：妊娠中の出血と受診の目安](https://www.familienplanung.de/schwangerschaft/beschwerden-und-krankheiten/akute-erkrankungen-und-infektionen/blutungen/)（2026年12月29日確認）
 
 参照日：2026年10月11日。一般的な情報であり、診断や個別の来院指示の代わりにはなりません。

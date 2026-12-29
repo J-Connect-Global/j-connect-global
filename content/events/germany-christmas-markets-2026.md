@@ -15,7 +15,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
-updated_at: "2026-12-14"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/germany-christmas-markets-2026/"
 image: "/assets/img/events/germany-christmas-markets-heidelberg-press.webp"
@@ -94,6 +94,15 @@ official_sources:
   - title: "HIS｜都市ラインアップの参考（2026年12月14日確認）"
     url: "https://www.his-j.com/theme/christmasmarket/location.html"
     group: "reference"
+  - title: "デュッセルドルフ観光局｜営業時間（2026年12月28日確認）"
+    url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
+    group: "reference"
+  - title: "NRW観光局｜ケルン港の年末年始市場（2026年12月28日確認）"
+    url: "https://www.nrw-tourismus.de/events/koelner-hafen-weihnachtsmarkt"
+    group: "reference"
+  - title: "ケルン港の市場主催者｜年末年始の特別営業時間（2026年12月29日確認）"
+    url: "https://hafen-weihnachtsmarkt.de/de/besuch"
+    group: "reference"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
 ---
 
@@ -101,7 +110,7 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 
 12月26日以降に屋台を目当てに出かけるなら、都市名に加えて広場の名前も確認しましょう。デュッセルドルフの主要6会場は12月30日まで。ケルンでは大聖堂前の市は終了していますが、ホイマルクトは1月10日までです。年明けの予定には会場別の休業日も書き添えてください。
 
-デュッセルドルフからの日帰りなら、駅を降りてすぐ見どころがあるケルン、大聖堂と名物菓子のアーヘン、近場で短く回れるノイス。泊まりなら、木工のドレスデン、屋台料理のニュルンベルク、街並みのローテンブルクが候補です。12月26日以降は、都市名よりも開いている会場名から旅程を組みましょう。
+会期中のデュッセルドルフからの日帰りなら、駅を降りてすぐ見どころがあるケルン、大聖堂と名物菓子のアーヘン、近場で短く回れるノイス。泊まりなら、木工のドレスデン、屋台料理のニュルンベルク、街並みのローテンブルクが候補です。12月26日以降は、都市名よりも開いている会場名から旅程を組みましょう。
 
 :::article-info
 [開催日程](#2026年の開催日程と営業時間) · [番号付き地図](#ドイツのクリスマスマーケット地図) · [写真で選ぶ](#写真で選ぶ16会場) · [楽しみ方](#クリスマスマーケットの楽しみ方) · [欧州編](/germany/ja/events/europe-christmas-markets-2026/)
@@ -176,6 +185,18 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 ## 12月24日以降・年末年始
 
 12月24日午後に着くなら、ドレスデン・ニュルンベルク・ミュンヘンの代表会場は14時で終了。26日以降はデュッセルドルフの旧市街（12/30まで）、ベルリンのジャンダルメンマルクト（12/31まで）、ケルンのホイマルクト（1/10まで）や港（1/3まで）が候補です。ケルンのホイマルクトと港は12/24・25休業。ノイスはミュンスター広場の市が12/23まで、アム・コンヴェントの別会場は1/6までです。
+
+### 2026年12月28日〜2027年1月10日の営業を比較
+
+12月28〜30日はデュッセルドルフの主要会場が11〜20時（30日が最終日）。一部の店は22時まで延長できると観光局が案内していますが、20時以降はすべての屋台が開いているとは限りません。
+
+ケルン・ホイマルクトの屋台市は1月10日まで毎日11〜21時。チョコレート博物館隣の港の市場は、主催者の12月29日確認時点の案内では12月26〜30日と1月1〜3日が11〜21時、12月31日は11〜20時です。NRW観光局の掲載時間は大晦日・元日・1月2日について主催者の案内と異なるため、主催者の短い方の営業時間を目安にし、出発前に確認してください。スケートや観覧車などの時間は個別に確認してください。
+
+ベルリンのジャンダルメンマルクトは12月31日に11〜24時で終了します。通常入場は2ユーロ、12歳未満は無料。大みそかは平日昼の無料入場の対象外です。深夜まで滞在する場合は、別の年越し催事や帰りの交通も確認しましょう。
+
+上記は2026/27年冬の年末年始の案内です。翌年も同じ日程とは限りません。
+
+[デュッセルドルフ観光局｜営業時間](https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf) · [ホイマルクトの公式営業時間](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/) · [ケルン港の市場主催者｜特別営業時間](https://hafen-weihnachtsmarkt.de/de/besuch) · [NRW観光局｜ケルン港の年末年始市場](https://www.nrw-tourismus.de/events/koelner-hafen-weihnachtsmarkt) · [ベルリンの主催者案内](https://www.weihnachtsmarkt-berlin.de/kontakt/)
 
 - [クリスマスイブの礼拝・贈り物・招待への準備を知る](/germany/ja/events/columns/christmas-eve-in-germany/)
 

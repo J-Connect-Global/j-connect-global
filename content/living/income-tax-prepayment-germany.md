@@ -7,7 +7,7 @@ summary: "給与から税金が引かれている会社員でも、確定申告�
 status: "published"
 published: true
 published_at: "2026-11-14"
-updated_at: "2026-12-02"
+updated_at: "2026-12-29"
 last_verified: "2026-11-16"
 next_review: "2027-02-16"
 canonical_url: "/germany/ja/living/income-tax-prepayment-germany/"
@@ -25,6 +25,12 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/estg/__32b.html"
   - title: "ELSTER（税務オンライン申請）"
     url: "https://www.elster.de/"
+  - title: "租税通則法第108条：納期限の計算（2026年12月29日確認）"
+    url: "https://www.gesetze-im-internet.de/ao_1977/__108.html"
+  - title: "租税通則法第361条：異議と執行停止（2026年12月29日確認）"
+    url: "https://www.gesetze-im-internet.de/ao_1977/__361.html"
+  - title: "ELSTER：前払い調整の専用フォーム（2026年12月29日確認）"
+    url: "https://www.elster.de/eportal/formulare-leistungen/alleformulare/eingvorauszlg"
 image_caption: "AI生成の編集イメージ。税務署からの通知を開き自宅で金額を確認する人。"
 image: "/assets/img/living/income-tax-prepayment-germany-photo-20261202.webp"
 image_credit: "J-Connect"
@@ -72,7 +78,7 @@ image_credit: "J-Connect"
 :::article-info
 **前払い税の納期は年4回**
 
-毎年同じ日。土日・祝日の場合の扱いは通知で確認します
+原則毎年同じ日。土曜・日曜・法定祝日に当たる法定納期限は次の営業日に繰り下がります（租税通則法第108条等）。実際の通知で対象年と納期を確認します。
 
 - **1. 3月10日** — 1〜3月分。前の年の申告の結果をもとに決まった額を払う
 - **2. 6月10日** — 4〜6月分。収入が変わったら、この前に調整を申請しておく
@@ -89,8 +95,10 @@ image_credit: "J-Connect"
 1. 通知を読む：前払いの通知に、各納期の額、対象の年、根拠になった申告の年が書いてある。自動引き落とし（SEPA）を登録していなければ、期日までに振り込む。
 2. 収入の見込みを整理する：その年の給与、給付、給与以外の収入、控除を見込みで書き出す。育休や時短で収入が減るなら、その期間と額。
 3. ELSTERにログインする：ELSTERのアカウントでログインする。ログインには、登録時に決めたパスワードと、保存した証明書ファイルの両方が必要。アカウントがない場合は先に登録する。登録にかかる日数は未確認。
-4. 調整を申請する：ELSTERの「フォームとサービス」の一覧から「Antrag auf Anpassung von Vorauszahlungen」（前払いの調整の申請）を選び、対象の年、見込みの所得、理由を書いて送る。
+4. 調整を申請する：ELSTERの「フォームとサービス」から「Antrag auf Anpassung von Vorauszahlungen」（前払いの調整の申請）を選び、対象年、見込み所得、理由、必要な根拠資料を整理して送信します。
 5. 結果を待つ：税務署が認めると、新しい前払いの通知が届く。届くまでは、すでに決まった前払いは払う。
+
+たとえば年600ユーロを4回に分ける決定なら、変更がない場合の各回は150ユーロです。仮に今年の所得見込みが変わっても、自分で150ユーロを減らすのではなく、既納付額と今年の見込みを税務署へ伝え、調整の決定を受けてください。確定申告後は、納付済みの前払いが所得税額に充当されます。
 6. 翌年の申告で精算する：実際の税と払った前払いの差は、次の確定申告で精算される。
 
 ## 落とし穴
@@ -98,7 +106,7 @@ image_credit: "J-Connect"
 - 給与から引かれているから関係ないと思う：夫婦の税区分の組み合わせや給付があると、申告で追加の納税が出て、前払いにつながる。
 - 収入が減ったのに放っておく：前払いは前の年の申告をもとに決まる。育休で収入が下がった年は、調整を申請しないと払いすぎになり、戻るのは翌年の申告の後になる。
 - 見込みを低く書きすぎる：調整で前払いを下げすぎると、翌年の申告でまとめて払うことになる。根拠のある見込みを書く。
-- 申請中に払わない：申請しても、決まった前払いの義務はすぐには消えない。新しい通知が来るまでは払う。
+- 申請中に払わない：減額申請だけで既存の納付義務が消えるわけではありません。異議申立てだけでも徴収は止まりません。変更通知や、別途の執行停止が認められたことを確認するまで、現在の納期限に注意してください。
 - 増額の通知の期限：前払いが後から増やされた場合、増えた分は通知から1か月以内に払う（第37条第4項）。
 
 ## そのまま使えるドイツ語
@@ -140,3 +148,6 @@ image_credit: "J-Connect"
 - [所得税法第32b条：累進の留保](https://www.gesetze-im-internet.de/estg/__32b.html)（2026年11月14日確認）
 - [ELSTER：フォームの一覧](https://www.elster.de/eportal/formulare-leistungen/alleformulare)：「Antrag auf Anpassung von Vorauszahlungen」（2026年11月15日確認）
 - [ELSTER：やさしいドイツ語の案内](https://www.elster.de/elsterweb/infoseite/leichte_sprache)：ログインにパスワードと証明書ファイルの両方が必要（2026年11月15日確認）。登録にかかる日数は未確認
+- [租税通則法第108条：納期限の計算（2026年12月29日確認）](https://www.gesetze-im-internet.de/ao_1977/__108.html)
+- [租税通則法第361条：異議と執行停止（2026年12月29日確認）](https://www.gesetze-im-internet.de/ao_1977/__361.html)
+- [ELSTER：前払い調整の専用フォーム（2026年12月29日確認）](https://www.elster.de/eportal/formulare-leistungen/alleformulare/eingvorauszlg)

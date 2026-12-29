@@ -31,7 +31,7 @@
       "分娩室",
       "付き添い"
     ],
-    "updated_at": "2026-10-20",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "pregnancy-birth-germany",
       "birth-procedures-germany",
@@ -59,6 +59,10 @@
       {
         "title": "英国NHS：陣痛・破水などの相談が必要なサイン",
         "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/"
+      },
+      {
+        "title": "連邦公衆衛生研究所：妊娠中の出血と受診の目安",
+        "url": "https://www.familienplanung.de/schwangerschaft/beschwerden-und-krankheiten/akute-erkrankungen-und-infektionen/blutungen/"
       }
     ],
     "image": "/assets/img/living/birth-day-germany.webp",
@@ -97,7 +101,7 @@
       "引っ越し",
       "生活立ち上げ"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-28",
     "related_articles": [
       "germany-pfand-return-guide",
       "moving-checklist-germany",
@@ -143,6 +147,26 @@
       {
         "title": "AWISTA Kommunal：生ごみ容器の回収頻度",
         "url": "https://www.awista-kommunal.de/privathaushalte/biotonne"
+      },
+      {
+        "title": "AWISTA Kommunal：2026/27年末年始の収集日変更（2026年12月16日発表）",
+        "url": "https://www.awista-kommunal.de/aktuelles/weihnachten-terminverschiebung-durch-die-feiertage"
+      },
+      {
+        "title": "AWISTA Kommunal：2027年の隔週回収と暦週の変更（2026年12月14日発表）",
+        "url": "https://www.awista-kommunal.de/aktuelles/besonderheit-zum-jahreswechsel-aenderung-der-kalenderwoche-bei-14-taegiger-leerung"
+      },
+      {
+        "title": "AWISTA Kommunal：2027年のクリスマスツリー回収日と出し方（2026年12月14日発表）",
+        "url": "https://www.awista-kommunal.de/aktuelles/awista-kommunal-holt-weihnachtsbaeume-ab-termine-2026"
+      },
+      {
+        "title": "AWISTA Kommunal：2027年地区別クリスマスツリー回収表",
+        "url": "https://www.awista-kommunal.de/weihnachtsbaum"
+      },
+      {
+        "title": "AWISTA Kommunal：2026年末と2027年1月2日の持ち込み施設営業案内",
+        "url": "https://www.awista-kommunal.de/aktuelles/recyclinghoefe-zentraldeponie-hubbelrath-und-kompostierungsanlagen-sind-heiligabend-und-silvester-geschlossen"
       }
     ],
     "image": "/assets/img/living/germany-waste-sorting-guide.webp",
@@ -240,7 +264,7 @@
       "ライ麦",
       "全粒粉"
     ],
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "german-bread-culture",
       "germany-flour-types-405-550",
@@ -278,6 +302,10 @@
       {
         "title": "セリアック病財団：グルテンを含む穀物（スペルト小麦を含む）",
         "url": "https://celiac.org/what-is-gluten/"
+      },
+      {
+        "title": "連邦栄養センター：パンの購入・表示・保存",
+        "url": "https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/brot/brot-vom-einkauf-in-die-kueche"
       }
     ],
     "image": "/assets/img/living/germany-bread-guide-cover-v2.webp",
@@ -3219,7 +3247,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-03",
     "tags": [
       "賃貸",
@@ -3263,6 +3291,10 @@
       {
         "title": "デュッセルドルフ市：市内転居の住所変更",
         "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/208/show"
+      },
+      {
+        "title": "ドイツ民法568条：住宅賃貸の解約の形式",
+        "url": "https://www.gesetze-im-internet.de/bgb/__568.html"
       }
     ],
     "disclaimer_type": "housing",
@@ -3285,7 +3317,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-03-10",
-    "updated_at": "2026-10-17",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-10-17",
     "tags": [
       "信用情報",
@@ -3322,6 +3354,14 @@
       {
         "title": "データ保護監督当局：賃貸応募者の情報取得（2026年版）",
         "url": "https://datenschutz.hessen.de/sites/datenschutz.hessen.de/files/2026-06/oh_einholung_von_selbstauskuenften_mietinteressenten_01_2026.pdf"
+      },
+      {
+        "title": "SCHUFA：登録内容の訂正申請と処理状況（公式FAQ）",
+        "url": "https://www.schufa.de/faq/privatpersonen/account/ich-habe-unstimmige-daten-in-meinem-schufa-account-entdeckt-wie-kann-ich-sie-aendern-lassen.html"
+      },
+      {
+        "title": "EU一般データ保護規則：第12条・第16条（訂正と回答期限）",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679"
       }
     ],
     "disclaimer_type": "finance_contract",
@@ -3347,7 +3387,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-11-15",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-11-15",
     "tags": [
       "銀行口座",
@@ -3387,6 +3427,22 @@
       {
         "title": "欧州委員会：IBAN discrimination",
         "url": "https://finance.ec.europa.eu/consumer-finance-and-payments/payment-services/payment-services/iban-discrimination_en"
+      },
+      {
+        "title": "ドイツ連邦銀行：即時振込と受取人照合（VoP）のFAQ",
+        "url": "https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/veroeffentlichungen/fragen-und-antworten-zu-echtzeitueberweisungen-und-empfaengerueberpruefung"
+      },
+      {
+        "title": "決済口座法第31条：基本口座の契約提示と受領確認",
+        "url": "https://www.gesetze-im-internet.de/zkg/__31.html"
+      },
+      {
+        "title": "決済口座法第33条：基本口座の申請用紙",
+        "url": "https://www.gesetze-im-internet.de/zkg/__33.html"
+      },
+      {
+        "title": "決済口座法第35条：既存口座を理由とする拒否",
+        "url": "https://www.gesetze-im-internet.de/zkg/__35.html"
       }
     ],
     "disclaimer_type": "finance",
@@ -3478,7 +3534,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-11-15",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-11-15",
     "tags": [
       "妊娠",
@@ -3523,6 +3579,14 @@
       {
         "title": "連邦共同委員会（G-BA）：予防接種指針",
         "url": "https://www.g-ba.de/richtlinien/60/"
+      },
+      {
+        "title": "BIÖG：妊娠中の出血と緊急受診",
+        "url": "https://www.familienplanung.de/schwangerschaft/beschwerden-und-krankheiten/schwangerschaftsbeschwerden/blutungen-und-zwischenblutungen/"
+      },
+      {
+        "title": "連邦保健ポータル：緊急通報と救急外来",
+        "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/notruf-und-notaufnahme"
       }
     ],
     "disclaimer_type": "medical_family",
@@ -3545,7 +3609,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-11-15",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-11-15",
     "tags": [
       "保育施設",
@@ -3619,7 +3683,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-12",
-    "updated_at": "2026-10-17",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-10-17",
     "tags": [
       "引っ越し",
@@ -3673,6 +3737,18 @@
       {
         "title": "デュッセルドルフ市：市外からの住所登録",
         "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show"
+      },
+      {
+        "title": "連邦ネットワーク庁：電力契約・転居時の切替え（2026年12月28日確認）",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/_FAQ_Lieferantenwechsel/table1.html"
+      },
+      {
+        "title": "連邦ネットワーク庁：MaLo-IDと供給地点の特定（2026年12月28日確認）",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/_FAQ_Lieferantenwechsel/table2.html"
+      },
+      {
+        "title": "連邦ネットワーク庁：転居時のエネルギー契約の解約（2026年12月28日確認）",
+        "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Kuendigung/start.html"
       }
     ],
     "disclaimer_type": "administrative",
@@ -3783,7 +3859,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-07",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-10",
     "tags": [
       "初渡独",
@@ -3815,6 +3891,10 @@
       {
         "title": "ドイツ滞在令第41条：日本国籍者等の入国後申請",
         "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+      },
+      {
+        "title": "ドイツ滞在法第81条：適法な滞在中の申請と審査中の扱い",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
       }
     ],
     "disclaimer_type": "administrative",
@@ -3840,7 +3920,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-07",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-03",
     "tags": [
       "健康保険",
@@ -3889,6 +3969,18 @@
       {
         "title": "連邦健康情報ポータル：ePAの管理とアクセス",
         "url": "https://gesund.bund.de/wie-verwalte-ich-meine-epa"
+      },
+      {
+        "title": "社会法第5編第6条：一般基準と経過措置",
+        "url": "https://www.gesetze-im-internet.de/sgb_5/__6.html"
+      },
+      {
+        "title": "社会法第5編第223条：健康保険料の算定上限",
+        "url": "https://www.gesetze-im-internet.de/sgb_5/__223.html"
+      },
+      {
+        "title": "社会法第5編第10条：家族加入の条件",
+        "url": "https://www.gesetze-im-internet.de/sgb_5/__10.html"
       }
     ],
     "disclaimer_type": "medical_insurance",
@@ -3913,7 +4005,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-10-20",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-08-30",
     "tags": [
       "ワールドカップ",
@@ -3948,6 +4040,18 @@
       {
         "title": "ドイツテレコム：全104試合の配信概要",
         "url": "https://www.telekom.com/de/medien/medieninformationen/detail/telekom-und-sky-machen-die-fifa-wm-2026-in-ganz-deutschland-erlebbar-1104722"
+      },
+      {
+        "title": "FIFA：2026年大会の全試合結果",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums"
+      },
+      {
+        "title": "FIFA：日本対ブラジルの大会記録",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/brazil-paraguay-round-32-review-highlights"
+      },
+      {
+        "title": "ZDF：大会放送の視聴実績（2026年7月20日発表）",
+        "url": "https://presseportal.zdf.de/pressemitteilung/erfolgreiche-wm-bilanz-fuer-das-zdf"
       }
     ],
     "disclaimer_type": "living",
@@ -4364,7 +4468,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-11",
-    "updated_at": "2026-10-17",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-10-11",
     "home_visible": true,
     "home_order": 15,
@@ -4422,6 +4526,14 @@
       {
         "title": "Rheinbahn：ベビーカー利用時のバス乗車口",
         "url": "https://www.rheinbahn.de/fahren/gut-zu-wissen/buseinstieg"
+      },
+      {
+        "title": "ADAC：中古チャイルドシートの選び方・使用期間",
+        "url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/kindersitze/kindersitzberater/kindersitze-wie-alt/"
+      },
+      {
+        "title": "ADAC：乳児の車内での安全な固定（PDF）",
+        "url": "https://assets.adac.de/image/upload/v1763706825/ADAC-eV/KOR/Text/PDF/2024_ADAC_SIA_2832970_DieRichtigeKindersicherung_final_mczfcr.pdf#page=8"
       }
     ],
     "image_url": "/assets/images/living/stroller-germany-thumbnail.webp",
@@ -4462,7 +4574,7 @@
       "パスポート",
       "NRW"
     ],
-    "updated_at": "2026-11-14",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "pregnancy-birth-germany",
       "elterngeld-guide-germany",
@@ -4595,6 +4707,18 @@
       {
         "title": "ドイツ年金保険：育児期間の申告・両親間の配分",
         "url": "https://www.deutsche-rentenversicherung.de/BadenWuerttemberg/DE/Presse/Pressemitteilungen/2025/250505_kindererziehungszeiten.html"
+      },
+      {
+        "title": "所得税法第66条：児童手当額（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/estg/__66.html"
+      },
+      {
+        "title": "連邦政府：2027年所得税改革の審議状況（2026年12月29日確認）",
+        "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/einkommensteuerreform-2027-2451192"
+      },
+      {
+        "title": "東京法務局：留保しなかった日本国籍の再取得（2026年12月29日確認）",
+        "url": "https://houmukyoku.moj.go.jp/tokyo/table/QandA/all/q40.html"
       }
     ],
     "image_url": "/assets/images/living/birth-procedures-germany.webp",
@@ -4830,7 +4954,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-20",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-10-20",
     "home_visible": false,
     "home_order": 7,
@@ -5010,7 +5134,7 @@
       "医療情報",
       "プライバシー"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "health-insurance-guide",
       "doctor-appointment-germany",
@@ -5032,6 +5156,10 @@
       {
         "title": "連邦健康情報ポータル：電子患者記録の概要",
         "url": "https://gesund.bund.de/die-elektronische-patientenakte"
+      },
+      {
+        "title": "gematik：ePAの設定・異議とアクセス管理（2026年12月29日確認）",
+        "url": "https://www.gematik.de/media/gematik/Medien/ePA_fuer_alle/05_Pflege/gematik_ePA-Infopaket_Pflege_FAQ_Pflegekraefte.pdf#page=5"
       }
     ],
     "image": "/assets/img/living/epa-guide-germany-photo-20261202.webp"
@@ -5436,7 +5564,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-10-29",
     "next_review": "2027-04-30",
     "home_visible": false,
@@ -5496,6 +5624,14 @@
       {
         "title": "厚生労働省：国民健康保険の加入・脱退",
         "url": "https://www.mhlw.go.jp/stf/newpage_21539.html"
+      },
+      {
+        "title": "社会法典第6編第210条：年金保険料の払い戻し（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/sgb_6/__210.html"
+      },
+      {
+        "title": "ドイツ年金保険：ドイツと日本で働く人の年金案内（2026年12月29日確認）",
+        "url": "https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Broschueren/international/weitere_abkommen/27_arbeiten_in_deutschland_und_japan.pdf?__blob=publicationFile&v=5#page=12"
       }
     ],
     "image_alt": "ドイツの住まいで荷物を段ボール箱やスーツケースに詰める夫婦",
@@ -5580,7 +5716,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-10-29",
     "next_review": "2027-10-29",
     "home_visible": false,
@@ -5633,6 +5769,10 @@
       {
         "title": "消費者センター：契約プランかプリペイドか",
         "url": "https://www.verbraucherzentrale.de/digi-tools/mobilfunk-laufzeitvertrag-prepaid-video-81745"
+      },
+      {
+        "title": "連邦ネットワーク庁：プリペイドSIM本人確認の開始日・契約者データFAQ",
+        "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/Autom_Auskunftsverfahren/FAQ/artikel.html?nn=697978"
       }
     ],
     "image_alt": "携帯電話とSIMカードを確認する人の手元",
@@ -6024,7 +6164,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-11-14",
     "next_review": "2027-04-30",
     "home_visible": false,
@@ -6076,6 +6216,10 @@
       {
         "title": "連邦健康ポータル：歯科の受診",
         "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/aerztliche-betreuung/zahnaerztliche-versorgung"
+      },
+      {
+        "title": "法定保険歯科医師連邦協会（KZBV）：定額補助・ボーナス・負担軽減（2026年12月29日確認）",
+        "url": "https://www.kzbv.de/patienten/patient-und-krankenkasse/zahnersatz/festzuschuesse-zum-zahnersatz/"
       }
     ],
     "image_alt": "明るい歯科診療室で定期健診を受ける患者",
@@ -6570,7 +6714,7 @@
       "在宅勤務",
       "税金"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "tax-id-steuernummer-steuerklasse",
       "minijob-grenze-2027",
@@ -6629,6 +6773,14 @@
       {
         "title": "消費者センター：確定申告は誰がいつ出すのか",
         "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/steuererklaerung-wer-sie-wann-beim-finanzamt-abgeben-muss-24899"
+      },
+      {
+        "title": "租税通則法第122条：通知日（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/ao_1977/__122.html"
+      },
+      {
+        "title": "租税通則法第361条：異議と執行停止（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/ao_1977/__361.html"
       }
     ],
     "image": "/assets/img/living/income-tax-return-germany.webp",
@@ -6772,7 +6924,7 @@
       "共働き",
       "給付金"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "birth-procedures-germany",
       "pregnancy-birth-germany",
@@ -6872,7 +7024,7 @@
       "国籍留保",
       "永住許可"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "permanent-residence-germany",
       "residence-permit-renewal-germany",
@@ -6919,6 +7071,18 @@
       {
         "title": "連邦政府の専門人材向けポータル：ビザと滞在",
         "url": "https://www.make-it-in-germany.com/en/visa-residence"
+      },
+      {
+        "title": "ドイツ連邦帰化案内：申請時の語学・社会知識の証明（2026年12月29日確認）",
+        "url": "https://www.einbuergerung.de/ablauf.php"
+      },
+      {
+        "title": "日本法務省：国籍の選択・期限・選択方法（2026年12月29日確認）",
+        "url": "https://www.moj.go.jp/MINJI/minji06.html"
+      },
+      {
+        "title": "日本法務省：国籍Q&A・日本国籍の選択宣言と離脱努力義務（2026年12月29日確認）",
+        "url": "https://www.moj.go.jp/MINJI/minji78"
       }
     ],
     "image": "/assets/img/living/einbuergerung-germany-japanese.webp",
@@ -6960,7 +7124,7 @@
       "日本人",
       "Aufenthaltserlaubnis"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "residence-permit-renewal-germany",
       "eu-blue-card-germany",
@@ -7016,6 +7180,22 @@
       {
         "title": "滞在令第45条：滞在許可の手数料",
         "url": "https://www.gesetze-im-internet.de/aufenthv/__45.html"
+      },
+      {
+        "title": "滞在法第81条：正式申請と審査中の滞在（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+      },
+      {
+        "title": "ベルリン州公式案内：仮滞在証明の種類と就労・再入国（2026年12月29日確認）",
+        "url": "https://service.berlin.de/dienstleistung/326233/"
+      },
+      {
+        "title": "滞在法第9条：一般永住許可（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__9.html"
+      },
+      {
+        "title": "滞在法第18c条：専門人材の永住許可（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html"
       }
     ],
     "image": "/assets/img/living/germany-visa-types-japanese.webp",
@@ -7045,7 +7225,7 @@
     "canonical_url": "/germany/ja/living/chancenkarte-germany-japanese/",
     "title": "ドイツのチャンスカード（求職ビザ）｜6点の点数制、生活費の証明、週20時間の就労、日本で申請する流れ",
     "category": "役所・滞在",
-    "summary": "チャンスカードは、大学の学位や2年以上の職業資格を持つ人が、最長1年ドイツで仕事を探せる滞在許可です。ドイツ語A1または英語B2と、6点以上の点数（資格の認定、語学、職務経験、年齢など）が条件で、探している間は週20時間まで働けます。点数の計算、生活費の目安（月1,091ユーロ）、日本で申請する理由、仕事が見つかった後の切り替えを滞在法の条文に沿って整理します。",
+    "summary": "チャンスカードは、最長1年間ドイツで求職や職業資格の認定に向けた手続きができる滞在許可です。ドイツで認められた専門人材は点数・語学試験が不要で、それ以外は原則ドイツ語A1または英語B2と6点以上が必要。平均週20時間の就労、2026年の生活費証明（月1,091ユーロ）、日本での申請と就職後の切り替えを解説します。",
     "published_at": "2026-11-06",
     "last_verified": "2026-11-06",
     "tags": [
@@ -7057,7 +7237,7 @@
       "点数制",
       "転職"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "germany-visa-types-japanese",
       "eu-blue-card-germany",
@@ -7093,6 +7273,14 @@
       {
         "title": "連邦雇用エージェンシー：チャンスカード（2026年のニュースレター）",
         "url": "https://www.arbeitsagentur.de/vor-ort/zav/working-and-living-in-germany/newsletter-iss/02-2026/chancenkarte"
+      },
+      {
+        "title": "連邦政府の専門人材ポータル：チャンスカード申請手順・2026年の資金目安（2026年12月29日確認）",
+        "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Grafik_Chancenkarte-zur-Jobsuche_EN.pdf"
+      },
+      {
+        "title": "連邦経済省：専門人材移住の選択肢・後続チャンスカード（2026年12月29日確認）",
+        "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/BMWE_Moeglichkeiten_der_FKE_2026_DE.pdf"
       }
     ],
     "image": "/assets/img/living/chancenkarte-germany-japanese.webp",
@@ -7134,7 +7322,7 @@
       "アルバイト",
       "海外旅行保険"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "germany-visa-types-japanese",
       "germany-first-30-days",
@@ -7170,6 +7358,14 @@
       {
         "title": "社会法典第4編第8条：ミニジョブ",
         "url": "https://www.gesetze-im-internet.de/sgb_4/__8.html"
+      },
+      {
+        "title": "在日ドイツ公館：ワーキングホリデー申請書類チェックリスト（2026年12月29日確認）",
+        "url": "https://japan.diplo.de/resource/blob/2802170/e37404769152b9307e5aa8d98d642240/merkblatt-working-holiday-data.pdf"
+      },
+      {
+        "title": "連邦政府：最低賃金と法定の例外（2026年12月29日確認）",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-faq-1688186"
       }
     ],
     "image": "/assets/img/living/working-holiday-germany.webp",
@@ -7211,7 +7407,7 @@
       "学費",
       "アルバイト"
     ],
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "germany-visa-types-japanese",
       "health-insurance-guide",
@@ -7247,6 +7443,22 @@
       {
         "title": "滞在令第45条：滞在許可の手数料",
         "url": "https://www.gesetze-im-internet.de/aufenthv/__45.html"
+      },
+      {
+        "title": "DAAD：学部の入学資格データベース",
+        "url": "https://www.daad.de/en/studying-in-germany/requirements/admission-database/"
+      },
+      {
+        "title": "uni-assist：日本の学歴書類",
+        "url": "https://www.uni-assist.de/en/tools/info-country-by-country/details-country/?cHash=3a05640324744da276b644f972652fb73e631c0e60520a213c67b9ae208457ea&tx_uniassistcountries_countrylisting%5Baction%5D=show&tx_uniassistcountries_countrylisting%5Bcountry%5D=34"
+      },
+      {
+        "title": "TK：任意の公的健康保険の加入条件",
+        "url": "https://www.tk.de/techniker/versicherung/gut-versichert-in-jeder-lebenslage/freiwillige-krankenversicherung-tk/personenkreis-freiwillige-versicherung-2006626"
+      },
+      {
+        "title": "Make it in Germany：2026年の生活費証明の金額一覧",
+        "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Lebensunterhaltssicherung_Uebersicht_EN.pdf#page=2"
       }
     ],
     "image": "/assets/img/living/study-in-germany-student-visa.webp",
@@ -7380,7 +7592,7 @@
     "canonical_url": "/germany/ja/living/ausbildung-germany-japanese/",
     "title": "ドイツの職業訓練（Ausbildung）｜給料をもらいながら資格を取るしくみ、2027年の最低手当764ユーロ、日本人の滞在許可とドイツ語",
     "category": "仕事・お金",
-    "summary": "ドイツの職業訓練は、会社で働きながら職業学校で学び、2〜3年半で国家資格を取るしくみです。訓練中は毎月の手当が支払われ、2027年に始める訓練の最低額は1年目764ユーロです。訓練先の探し方、日本人が使う職業訓練の滞在許可とドイツ語B1の条件、訓練中に週20時間まで働けること、修了後の就職と永住への道を整理します。",
+    "summary": "ドイツのデュアル職業訓練は会社と職業学校で学びながら資格を取るしくみです。2027年開始の法定最低手当は原則1年目764ユーロ（月額・税引前）ですが、適用範囲と労働協約の例外があります。学校中心の訓練との違い、滞在許可に必要な生活費の証明、ドイツ語と修了後の就職を整理します。",
     "published_at": "2026-11-06",
     "last_verified": "2026-11-06",
     "tags": [
@@ -7392,7 +7604,7 @@
       "資格",
       "手当"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "germany-visa-types-japanese",
       "employment-contract-germany",
@@ -7432,6 +7644,18 @@
       {
         "title": "滞在法第18a条：職業資格を持つ専門人材",
         "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18a.html"
+      },
+      {
+        "title": "BIBB：2027年の最低訓練手当と労働協約の例外",
+        "url": "https://www.bibb.de/de/199658.php"
+      },
+      {
+        "title": "連邦雇用エージェンシー：職業訓練の手当と費用",
+        "url": "https://www.arbeitsagentur.de/bildung/ausbildung/was-du-in-der-ausbildung-verdienst"
+      },
+      {
+        "title": "Make it in Germany：職業訓練ビザの条件と生活費証明",
+        "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/training"
       }
     ],
     "image": "/assets/img/living/ausbildung-germany-japanese.webp",
@@ -7461,7 +7685,7 @@
     "canonical_url": "/germany/ja/living/sick-leave-germany/",
     "title": "ドイツで病気になって仕事を休むとき｜連絡と診断書、電子の病欠証明、6週間の給与、傷病手当金、子どもの看病休暇（2027年は10日に）",
     "category": "仕事・お金",
-    "summary": "ドイツで病気のため仕事を休むときは、すぐに職場へ連絡し、4日目以降は医師の病欠証明が必要です。公的保険の人は証明が電子で会社に届きます。会社は最長6週間給与を払い続け、その後は健康保険から手取りの最大90%の傷病手当金が出ます。子どもの看病のための休暇は2026年は1人15日ですが、法律が変わらなければ2027年は10日に戻ります。",
+    "summary": "ドイツで病気で休む際の連絡・病欠証明、電子証明の例外、給与継続と傷病手当金（原則総支給の70%、手取りの90%以下）を解説。子どもの看病は2026年は原則15日、2027年は法改正がなければ10日に戻ります。",
     "published_at": "2026-11-06",
     "last_verified": "2026-11-06",
     "tags": [
@@ -7473,7 +7697,7 @@
       "給与",
       "健康保険"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "doctor-appointment-germany",
       "health-insurance-guide",
@@ -7509,6 +7733,14 @@
       {
         "title": "連邦休暇法第9条：休暇中の病気",
         "url": "https://www.gesetze-im-internet.de/burlg/__9.html"
+      },
+      {
+        "title": "連邦保健省：傷病手当金と子どもの看病（2026年12月29日確認）",
+        "url": "https://www.bundesgesundheitsministerium.de/krankengeld/"
+      },
+      {
+        "title": "KBV：電子病欠証明の患者向け解説（2026年12月29日確認）",
+        "url": "https://www.kbv.de/media/sp/Patienteninformation_eAU.pdf"
       }
     ],
     "image": "/assets/img/living/sick-leave-germany.webp",
@@ -7538,7 +7770,7 @@
     "canonical_url": "/germany/ja/living/employment-contract-germany/",
     "title": "ドイツの労働契約で確認したいこと｜試用期間、解約の予告期間、有給休暇、労働時間と休憩、有期契約、解雇されたときの3週間",
     "category": "仕事・お金",
-    "summary": "ドイツで働き始める前に、労働契約で確認したい項目を法律に沿って整理します。試用期間は最長6か月で予告は2週間、通常の予告期間は4週間、有給休暇は週5日勤務で最低20日、1日の労働時間は原則8時間、退職や解雇は紙に署名した書面でのみ有効です。有期契約の上限、解雇されたときに3週間以内に取るべき行動、退職時の勤務証明書までを日本人向けに説明します。",
+    "summary": "ドイツで働き始める前に、労働契約で確認したい項目を法律に沿って整理します。合意した試用期間の最初の6か月は原則2週間の予告、通常の予告期間は原則4週間（有期契約は別条件）、有給休暇は週5日勤務で最低20日、1日の労働時間は原則8時間、退職や解雇は紙に署名した書面でのみ有効です。有期契約の上限、解雇されたときに3週間以内に取るべき行動、退職時の勤務証明書までを日本人向けに説明します。",
     "published_at": "2026-11-06",
     "last_verified": "2026-11-06",
     "tags": [
@@ -7550,7 +7782,7 @@
       "労働時間",
       "ドイツ就職"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "sick-leave-germany",
       "tax-id-steuernummer-steuerklasse",
@@ -7610,6 +7842,22 @@
       {
         "title": "営業法第109条：勤務証明書",
         "url": "https://www.gesetze-im-internet.de/gewo/__109.html"
+      },
+      {
+        "title": "パートタイム・有期労働法第15条：有期契約の終了・解約",
+        "url": "https://www.gesetze-im-internet.de/tzbfg/__15.html"
+      },
+      {
+        "title": "パートタイム・有期労働法第17条：有期の定めを争う期限",
+        "url": "https://www.gesetze-im-internet.de/tzbfg/__17.html"
+      },
+      {
+        "title": "母性保護法第17条：解雇の制限",
+        "url": "https://www.gesetze-im-internet.de/muschg_2018/__17.html"
+      },
+      {
+        "title": "連邦雇用エージェンシー：求職登録の期限（2026年版）",
+        "url": "https://www.arbeitsagentur.de/datei/merkblatt-fuer-arbeitslose_ba015368.pdf#page=14"
       }
     ],
     "image": "/assets/img/living/employment-contract-germany.webp",
@@ -7639,7 +7887,7 @@
     "canonical_url": "/germany/ja/living/werkstudent-student-jobs-germany/",
     "title": "ドイツの学生の働き方｜ワークスチューデント・ミニジョブ・インターンの違い、週20時間の目安、社会保険と税金、留学生の日数の上限",
     "category": "仕事・お金",
-    "summary": "ドイツの大学生は、ワークスチューデント、ミニジョブ、インターンなどの形で働けます。講義期間中に週20時間までのワークスチューデントは健康保険・失業保険の保険料がかからず、年金の保険料だけを払います。それぞれの社会保険と税金の扱い、2026年の所得税の基礎控除1万2,348ユーロ、インターンの最低賃金、日本人留学生の年140日分の上限を整理します。",
+    "summary": "学生のワークスチューデント・ミニジョブ・インターンを比較し、給与からの社会保険料と別途必要な健康保険、20時間・26週の条件、所得税、留学生の年140日分の枠を整理します。",
     "published_at": "2026-11-06",
     "last_verified": "2026-11-06",
     "tags": [
@@ -7651,7 +7899,7 @@
       "インターン",
       "社会保険"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "study-in-germany-student-visa",
       "minijob-grenze-2027",
@@ -7687,6 +7935,22 @@
       {
         "title": "滞在法第16b条：留学生の働ける日数",
         "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html"
+      },
+      {
+        "title": "TK：講義のない期間・週20時間と26週の判定",
+        "url": "https://www.tk.de/firmenkunden/versicherung/versicherung-richtig-einstufen/haeufige-fragen-zu-studenten-und-praktikanten/mehrarbeit-20-std-werkstudent-vorlesungsfreie-zeit-2036718"
+      },
+      {
+        "title": "TK：26週の合算方法",
+        "url": "https://www.tk.de/firmenkunden/versicherung/versicherung-richtig-einstufen/haeufige-fragen-zu-studenten-und-praktikanten/wie-oft-duerfen-werkstudenten-ueber-20-std-arbeiten-2036712"
+      },
+      {
+        "title": "TK：在学中の必修実習の社会保険",
+        "url": "https://www.tk.de/firmenkunden/versicherung/versicherung-richtig-einstufen/praktikanten/wann-ist-ein-zwischenpraktikum-versicherungsfrei-2036554"
+      },
+      {
+        "title": "TK：入学前・卒業後の実習の社会保険",
+        "url": "https://www.tk.de/firmenkunden/versicherung/versicherung-richtig-einstufen/praktikanten/vor-und-nachpraktika-versicherungspflichtig-2036562"
       }
     ],
     "image": "/assets/img/living/werkstudent-student-jobs-germany.webp",
@@ -7826,7 +8090,7 @@
       "税金",
       "教会離脱"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "anmeldung-guide",
       "tax-id-steuernummer-steuerklasse",
@@ -7850,6 +8114,14 @@
       {
         "title": "ノルトライン＝ヴェストファーレン州司法省：教会からの離脱",
         "url": "https://www.justiz.nrw/node/1133"
+      },
+      {
+        "title": "NRW州教会税法第3条：納税義務と終了時期",
+        "url": "https://recht.nrw.de/lrgv/gesetz/29112019-gesetz-ueber-die-erhebung-von-kirchensteuern-im-land-nordrhein-westfalen/"
+      },
+      {
+        "title": "NRW州教会離脱法：届出方法と効力",
+        "url": "https://recht.nrw.de/taxonomy/term/27513/"
       }
     ],
     "image": "/assets/img/living/church-tax-germany.webp",
@@ -7891,7 +8163,7 @@
       "子ども",
       "盗難"
     ],
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "germany-train-travel-guide",
       "drivers-license-japan-germany",
@@ -7935,6 +8207,10 @@
       {
         "title": "刑法第316条：酒気を帯びた運転",
         "url": "https://www.gesetze-im-internet.de/stgb/__316.html"
+      },
+      {
+        "title": "車両登録規則第63a条：電動アシスト自転車の定義（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/stvzo_2012/__63a.html"
       }
     ],
     "image": "/assets/img/living/bicycle-rules-germany.webp",
@@ -8203,7 +8479,7 @@
       "2027年",
       "プライバシー"
     ],
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "germany-january-2027-changes"
     ],
@@ -8221,8 +8497,8 @@
         "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw42-de-digitale-identitaeten-gesetz-1223586"
       },
       {
-        "title": "ベルリン州政府：2026年11月20日の連邦参議院会議予定",
-        "url": "https://www.berlin.de/rbmskzl/politik/senatskanzlei/bundesangelegenheiten/der-bundesrat/vorschau-auf-die-bundesratssitzung-1616077.php"
+        "title": "ドイツ連邦議会DIP：デジタルID法の成立・公布・施行（BGBl. 2026 I Nr. 372）",
+        "url": "https://dip.bundestag.de/vorgang/gesetz-zur-durchf%C3%BChrung-der-unionsrechtlichen-vorschriften-%C3%BCber-die-europ%C3%A4ische-brieftasche/335473"
       },
       {
         "title": "欧州委員会：European Digital Identity Wallet",
@@ -8237,7 +8513,7 @@
         "url": "https://d-you.gov.de/erste-schritte"
       },
       {
-        "title": "d-you公式：FAQ（2026年12月27日確認）",
+        "title": "d-you公式：FAQ（2026年12月29日確認）",
         "url": "https://d-you.gov.de/faq"
       },
       {
@@ -8447,7 +8723,7 @@
     "category": "家族・子育て",
     "summary": "配偶者が外国籍の家庭がドイツで出生届を出すときの準備を、書類の原本・翻訳者の資格・アポスティーユの要否に分けて整理します。出生地の戸籍登録所へ事前確認する項目、日本側の出生届と国籍留保の期限も解説します。",
     "published_at": "2026-11-14",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-11-16",
     "next_review": "2027-02-14",
     "canonical_url": "/germany/ja/living/birth-registration-foreign-spouse-germany/",
@@ -8490,6 +8766,22 @@
       {
         "title": "在デュッセルドルフ日本国総領事館：出生届",
         "url": "https://www.dus.emb-japan.go.jp/itpr_ja/konsular_koseki_04.html"
+      },
+      {
+        "title": "ドイツ戸籍法第20条：病院などの施設による出生通知（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/pstg/__20.html"
+      },
+      {
+        "title": "日本の国籍法第12条・第17条（2026年12月29日確認）",
+        "url": "https://laws.e-gov.go.jp/law/325AC0000000147"
+      },
+      {
+        "title": "日本の戸籍法第104条：出生時の国籍留保",
+        "url": "https://laws.e-gov.go.jp/law/322AC0000000224"
+      },
+      {
+        "title": "東京法務局：留保しなかった日本国籍の再取得（2026年12月29日確認）",
+        "url": "https://houmukyoku.moj.go.jp/tokyo/table/QandA/all/q40.html"
       }
     ],
     "image_url": "/assets/images/living/birth-procedures-germany.webp",
@@ -8521,7 +8813,7 @@
     "category": "役所・滞在",
     "summary": "出生届や住民登録、滞在許可で外国語の書類を出すときに求められる認定翻訳について、州の公的検索サイト、見積もりで確認する項目、依頼メールの文例を整理します。提出先が求める資格や書式を確認する手順も解説します。",
     "published_at": "2026-11-14",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-28",
     "last_verified": "2026-11-16",
     "next_review": "2027-05-14",
     "canonical_url": "/germany/ja/living/certified-translation-germany/",
@@ -8555,6 +8847,18 @@
       {
         "title": "州司法当局の通訳・翻訳者データベース",
         "url": "https://www.justiz-dolmetscher.de/"
+      },
+      {
+        "title": "戸籍法第18条：出生の通知期限",
+        "url": "https://www.gesetze-im-internet.de/pstg/__18.html"
+      },
+      {
+        "title": "戸籍法第20条：医療機関等での出生通知",
+        "url": "https://www.gesetze-im-internet.de/pstg/__20.html"
+      },
+      {
+        "title": "連邦情報セキュリティ庁（BSI）：電子メールの安全な利用（PDF）",
+        "url": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Internetsicherheit/isi_mail_client_leitlinie_pdf.pdf?__blob=publicationFile&v=1"
       }
     ],
     "image_url": "/assets/images/living/japanese-resident-paperwork-editorial-v1.webp",
@@ -8584,7 +8888,7 @@
     "category": "お金・税金",
     "summary": "給与から税金が引かれている会社員でも、確定申告で追加の納税が出ると、税務署から所得税の前払い（Vorauszahlung）を求められることがあります。3月・6月・9月・12月の納期、収入が減ったときにELSTERで調整を申請する流れ、そのまま使えるドイツ語を整理します。",
     "published_at": "2026-11-14",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-11-16",
     "next_review": "2027-05-14",
     "canonical_url": "/germany/ja/living/income-tax-prepayment-germany/",
@@ -8617,6 +8921,18 @@
       {
         "title": "ELSTER（税務オンライン申請）",
         "url": "https://www.elster.de/"
+      },
+      {
+        "title": "租税通則法第108条：納期限の計算（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/ao_1977/__108.html"
+      },
+      {
+        "title": "租税通則法第361条：異議と執行停止（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/ao_1977/__361.html"
+      },
+      {
+        "title": "ELSTER：前払い調整の専用フォーム（2026年12月29日確認）",
+        "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/eingvorauszlg"
       }
     ],
     "image_url": "/assets/images/living/japanese-resident-paperwork-editorial-v1.webp",
@@ -8648,7 +8964,7 @@
     "category": "医療・健康",
     "summary": "公的保険を補う歯科補助保険（Zahnzusatzversicherung）は、契約前に始まった治療や勧められた治療を補償しない場合があります。加入前に確認する質問、支払拒否通知の読み方、根拠を整理して異議を申し立てる手順を解説します。",
     "published_at": "2026-11-14",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-11-16",
     "next_review": "2027-05-14",
     "canonical_url": "/germany/ja/living/dental-supplementary-insurance-germany/",
@@ -8677,6 +8993,26 @@
       {
         "title": "民間医療・介護保険オンブズマン",
         "url": "https://www.pkv-ombudsmann.de/"
+      },
+      {
+        "title": "民法第195条：通常の時効期間（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/bgb/__195.html"
+      },
+      {
+        "title": "民法第199条：時効の起算（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/bgb/__199.html"
+      },
+      {
+        "title": "保険契約法第15条：保険金請求時の時効停止（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/vvg_2008/__15.html"
+      },
+      {
+        "title": "民法第204条：権利行使による時効停止（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/bgb/__204.html"
+      },
+      {
+        "title": "民間医療・介護保険オンブズマン：調停規程第7条（2026年12月29日確認）",
+        "url": "https://www.pkv-ombudsmann.de/schlichtungsverfahren/statut/"
       }
     ],
     "image_url": "/assets/images/living/german-clinic-reception-editorial-v1.webp",
@@ -8706,7 +9042,7 @@
     "category": "家族・子育て",
     "summary": "妊婦本人の百日咳接種と、同居家族・世話をする人の追加接種を分けて整理します。過去10年の接種歴、できれば出産4週間前までという目安、インフルエンザなどの対象・時期、医師への確認方法を紹介します。",
     "published_at": "2026-11-14",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-11-16",
     "next_review": "2027-05-14",
     "canonical_url": "/germany/ja/living/family-vaccination-before-birth-germany/",
@@ -8736,6 +9072,18 @@
       {
         "title": "ロベルト・コッホ研究所：百日咳予防接種FAQ（近い接触者・出産4週間前の目安）",
         "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Pertussis/FAQ-Liste_Pertussis_Impfen.html"
+      },
+      {
+        "title": "STIKO：2026年の予防接種推奨・百日咳（2026年12月29日確認）",
+        "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/04_26.pdf?__blob=publicationFile&v=3.#page=17"
+      },
+      {
+        "title": "RKI：妊娠中の予防接種のファクトシート（2026年12月29日確認）",
+        "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/Faktenblaetter-zum-Impfen/Schwangerschaft.pdf?__blob=publicationFile#page=2"
+      },
+      {
+        "title": "RKI：百日咳の医療・予防接種情報（2026年12月29日確認）",
+        "url": "https://www.rki.de/DE/Aktuelles/Publikationen/RKI-Ratgeber/Ratgeber/Ratgeber_Pertussis.html?nn=16776928"
       }
     ],
     "image_url": "/assets/images/living/german-clinic-reception-editorial-v1.webp",
@@ -8767,7 +9115,7 @@
     "category": "家族・子育て",
     "summary": "ドイツで出産する家庭向けに、新生児用品をおむつ替え・授乳・お風呂と体調・衣類と移動の4つに分け、ドラッグストアのdmやRossmannで探せるドイツ語の商品名と並べました。退院時に車で帰るなら乳児用チャイルドシートが必要なことなど、買い忘れやすい点もまとめます。",
     "published_at": "2026-11-14",
-    "updated_at": "2026-11-14",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-11-14",
     "next_review": "2027-05-14",
     "canonical_url": "/germany/ja/living/newborn-items-checklist-germany/",
@@ -8789,6 +9137,18 @@
       {
         "title": "道路交通規則第21条第1a項：子どもの乗車時のチャイルドシート",
         "url": "https://www.gesetze-im-internet.de/stvo_2013/__21.html"
+      },
+      {
+        "title": "dm：新生児おむつのサイズ表示例",
+        "url": "https://www.dm.de/p/d/1638403/babylove-windeln-premium-gr-1-newborn-2-5-kg"
+      },
+      {
+        "title": "Rossmann：新生児おむつのサイズ表示例",
+        "url": "https://www.rossmann.de/de/baby-und-spielzeug-pampers-premium-protection-new-baby-windeln-gr1-newborn-2-5kg/p/8006530131629"
+      },
+      {
+        "title": "BIÖG：赤ちゃんの安全な睡眠環境",
+        "url": "https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/sicher-schlafen"
       }
     ],
     "image_url": "/assets/images/living/birth-procedures-germany.webp",
@@ -8912,7 +9272,7 @@
       "賃貸",
       "冬"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "electricity-internet-contracts-germany",
       "nebenkostenabrechnung-2025-deadline",
@@ -8943,6 +9303,22 @@
       {
         "title": "連邦市民保護・災害支援庁：停電への備え",
         "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html"
+      },
+      {
+        "title": "暖房費精算規則第7条：暖房費の配分（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/heizkostenv/__7.html"
+      },
+      {
+        "title": "暖房費精算規則第11条：例外（2026年12月29日確認）",
+        "url": "https://www.gesetze-im-internet.de/heizkostenv/__11.html"
+      },
+      {
+        "title": "連邦リスク評価研究所：炭火グリルは屋外のみ（2026年12月29日確認）",
+        "url": "https://www.bfr.bund.de/presseinformation/grillen-eine-sommerfreude-nur-fuer-den-aussenbereich/"
+      },
+      {
+        "title": "連邦保健ポータル：緊急通報と救急外来（2026年12月29日確認）",
+        "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/notruf-und-notaufnahme"
       }
     ],
     "image": "/assets/img/living/germany-heating-ventilation-mold-guide.webp",

@@ -65,7 +65,6 @@
   "配偶者の国の証明が電子発行": "The other parent’s country issues electronic certificates",
   "紙の証明と扱いが異なる場合がある": "Electronic certificates can be treated differently from paper ones.",
   "電子の証明を受け付けるか、認証が要るかを先に聞く": "First ask whether electronic documents are accepted and whether they need authentication.",
-  "外国籍の親がドイツに5年以上住み、無期限の滞在資格がある": "A foreign-national parent has lived lawfully in Germany for at least five years and has a qualifying permanent right of residence",
   "子が出生でドイツ国籍を得る場合がある（国籍法第4条第3項）": "The child may acquire German citizenship at birth under section 4(3) of the Nationality Act.",
   "出生登録時に戸籍登録所で確認。日本国籍の留保も必要": "Confirm citizenship during registration. If the child also acquires Japanese nationality, address Japanese nationality retention.",
   "住所と出産する病院の市が違う": "Home and hospital are in different municipalities",
@@ -124,7 +123,6 @@
   "翻訳者の資格：自分や知人の翻訳、ドイツ国外の翻訳が受け付けられるとは限りません。提出先が求める認定資格、署名・押印の形式を事前に確認してください。": "Translator qualifications: A translation by you, a friend or a translator outside Germany may not be accepted. Check recognition, signature and seal requirements first.",
   "アポスティーユの思い込み：要否は書類の発行国、紙か電子か、提出先の判断で変わります。ほかの人のケースを一般化せず、自分の書類ごとに確認してください。": "Assuming an apostille is always necessary: The issuing country, paper or electronic format and receiving authority all matter. Ask about each document.",
   "原本を送ってしまう：原本が必要か、コピーや電子証明で足りるかは書類と提出先によって異なります。返却の可否も含め、送付前に確認してください。": "Posting originals without checking: Confirm whether the office needs an original, copy or electronic certificate and how originals will be returned before sending anything.",
-  "日本国籍の留保を忘れる：外国のパスポートを作らなくても、子が出生で外国籍を得ていれば留保が必要。3か月を過ぎると後から戻せない。": "Forgetting nationality retention: A child can acquire another nationality at birth without ever holding its passport. The three-month retention deadline is separate from passport applications.",
   "場面": "Situation",
   "日本語": "English meaning",
   "電話の最初の一言": "How to start the call",
@@ -174,5 +172,11 @@
   "戸籍法施行令（Personenstandsverordnung）第33条：出生届の添付書類": "German Civil Status Ordinance (Personenstandsverordnung), section 33: Supporting documents",
   "戸籍法施行令第2条：外国語の書類の翻訳": "Civil Status Ordinance, section 2: Translation of foreign-language documents",
   "国籍法（StAG）第4条：出生によるドイツ国籍の取得": "German Nationality Act (StAG), section 4: German citizenship at birth",
-  "NRW州司法：通訳・翻訳者の認定と検索": "NRW justice authorities: Authorised interpreters and translators and the official directory"
+  "NRW州司法：通訳・翻訳者の認定と検索": "NRW justice authorities: Authorised interpreters and translators and the official directory",
+  "日本国籍の留保を忘れる：外国のパスポートを作らなくても、子が出生で外国籍を得ていれば留保が必要です。3か月の期限内に留保しないと出生時にさかのぼって日本国籍を失います。ただし、18歳未満で実際に日本に生活の本拠がある場合は、国籍法第17条による届出で再取得できる制度があります。短期滞在では住所の要件を満たしません。期限に間に合わない場合は管轄の公館や法務局にすぐ相談してください。": "Forgetting nationality retention: a child may acquire another nationality at birth without ever holding its passport. Missing the three-month retention deadline causes loss of Japanese nationality retroactive to birth. However, Article 17 of the Nationality Act allows reacquisition through notification when the child is under 18 and genuinely resident in Japan; a short stay does not satisfy this residence requirement. If you cannot meet the deadline, contact the competent consular office or Legal Affairs Bureau promptly.",
+  "子の出生時に一方の親が5年以上ドイツで適法に通常の居住を続け、無期限の滞在権等の法定条件を満たす": "At the child's birth, one parent has been lawfully and habitually resident in Germany for at least five years and meets the statutory conditions, such as a permanent right of residence",
+  "ドイツ戸籍法第20条：病院などの施設による出生通知（2026年12月29日確認）": "German Civil Status Act section 20: Notification by hospitals and other institutions (checked 29 December 2026)",
+  "日本の国籍法第12条・第17条（2026年12月29日確認）": "Japanese Nationality Act Articles 12 and 17 (checked 29 December 2026)",
+  "日本の戸籍法第104条：出生時の国籍留保": "Japanese Family Registration Act Article 104: Retention of nationality at birth",
+  "東京法務局：留保しなかった日本国籍の再取得（2026年12月29日確認）": "Tokyo Legal Affairs Bureau: Reacquisition of Japanese nationality after non-retention (checked 29 December 2026)"
 }

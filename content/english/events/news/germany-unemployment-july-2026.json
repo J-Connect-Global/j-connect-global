@@ -46,7 +46,6 @@
   "求人票と応募書類を確認しながら、仕事探しの方向を考える様子": "A jobseeker comparing vacancies with application documents",
   "AI生成の編集イメージ。人物、企業、求人情報は架空です。": "AI-generated editorial illustration. The people, companies and job listings are fictional.",
   "雇用契約が終わると分かった段階で行う求職の登録と、実際に仕事がなくなった時点の失業登録は、目的と時期が異なります。期限を逃すと給付へ影響する可能性があるため、解雇通知を受けた人や有期契約の終了が近い人は、連邦雇用庁の最新案内で早めに確認してください。": "Registering as a jobseeker (arbeitsuchend) when you learn that your contract is ending and registering as unemployed (arbeitslos) when work actually ends serve different purposes and have different deadlines. Late registration can affect benefits. If you have received notice or a fixed-term contract is ending, check the agency’s current guidance early.",
-  "この記事では個別の期限を一律に断定しません。通知を受けた日、契約終了日、オンライン手続きの受付記録を残し、不明点は連邦雇用庁へ確認します。": "Deadlines depend on your circumstances. Keep the date you learned about the end of employment, the contract end date and confirmation of any online registration. Ask the agency about anything unclear.",
   "契約終了日と通知を受けた日を確認する": "Check the contract end date and the date you received notice.",
   "連邦雇用庁で必要な登録と期限を確認する": "Ask the employment agency which registrations and deadlines apply.",
   "給与明細、雇用契約、終了通知などを保存する": "Keep payslips, the employment contract and the termination notice.",
@@ -80,5 +79,12 @@
   "失業給付の申請手順": "unemployment benefit checklist",
   "と照らして、それぞれの登録日を控えてください。": " to record the date of each registration.",
   "7月の登録失業者は300万7,000人、8月は306万1,000人でした。差は5万4,000人ですが、8月の季節調整後の増加は4,000人です。求人を探すときは、全国の人数と、希望する地域・職種の新着求人件数を分けて記録すると、応募先を広げるべきか判断しやすくなります。": "Registered unemployment rose from 3,007,000 in July to 3,061,000 in August. That increase of 54,000 was 4,000 after seasonal adjustment. Track new vacancies for your occupation and region separately to decide whether to broaden your search.",
-  "連邦雇用庁の8月の発表": "Federal Employment Agency report for August"
+  "連邦雇用庁の8月の発表": "Federal Employment Agency report for August",
+  "7月の公表では、登録失業より広い指標の過少雇用（Unterbeschäftigung）は364万5,000人で、季節調整後は前月から横ばいでした。一方、BAに届けられた求人は65万3,000件で、求人指数BA-Xは103ポイントでした。登録失業、過少雇用、求人はそれぞれ対象が違うため、同じ人数として足し引きしません。": "In the July release, the broader underemployment measure (Unterbeschäftigung) covered 3,645,000 people and was unchanged from June after seasonal adjustment. The agency had 653,000 registered vacancies and its BA-X vacancy index was 103 points. Registered unemployment, underemployment and vacancies measure different populations; they cannot simply be added or subtracted.",
+  "求職登録（arbeitsuchend）は原則として契約終了の3か月前までに行い、終了を知った時点で残り3か月未満なら、その日から3日以内に行います。失業登録（arbeitslos）は別の手続きで、失業の3か月前から可能、遅くとも原則として失業初日までです。オンラインで本人確認できない場合は窓口へ行き、初日に窓口が閉まっている場合の扱いも事前に確認してください。": "As a rule, register as a jobseeker (arbeitsuchend) at least three months before your contract ends. If you learn of the end less than three months in advance, register within three days of learning about it. Unemployment registration (arbeitslos) is separate: it is possible up to three months in advance and generally due no later than the first day of unemployment. If you cannot verify your identity online, go in person; check beforehand how to proceed if the office is closed on the first day.",
+  "通知を受けた日、契約終了日、登録の受付記録を残し、求職登録義務の例外がある訓練契約などは連邦雇用庁に確認します。": "Keep a record of the date you learned the end date, the contract end date and registration confirmation. Check with the agency about exceptions to the jobseeker registration duty, including certain training contracts.",
+  "最終更新: 2026-12-29": "Last updated: 2026-12-29",
+  "ドイツ連邦雇用庁：求職登録の期限と方法": "Federal Employment Agency: jobseeker registration deadlines and procedure",
+  "ドイツ連邦雇用庁：失業登録の期限と本人確認": "Federal Employment Agency: unemployment registration deadlines and identity checks",
+  "ドイツ連邦雇用庁：2026年8月の労働市場": "Federal Employment Agency: the labour market in August 2026"
 }

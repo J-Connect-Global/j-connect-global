@@ -7,7 +7,7 @@ summary: "ドイツのデジタル身分証ウォレット「d-you」は2027年1
 status: "published"
 published: true
 published_at: "2026-11-07"
-updated_at: "2026-12-27"
+updated_at: "2026-12-29"
 last_verified: "2026-11-05"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/d-you-eudi-wallet-germany-2027/"
@@ -22,15 +22,15 @@ official_sources:
     url: "https://www.bundesregierung.de/breg-de/aktuelles/digital-wallet-2452384"
   - title: "ドイツ連邦議会：EUDI Wallet関連法案の可決と2027年1月2日の開始予定（2026年10月15日）"
     url: "https://www.bundestag.de/dokumente/textarchiv/2026/kw42-de-digitale-identitaeten-gesetz-1223586"
-  - title: "ベルリン州政府：2026年11月20日の連邦参議院会議予定"
-    url: "https://www.berlin.de/rbmskzl/politik/senatskanzlei/bundesangelegenheiten/der-bundesrat/vorschau-auf-die-bundesratssitzung-1616077.php"
+  - title: "ドイツ連邦議会DIP：デジタルID法の成立・公布・施行（BGBl. 2026 I Nr. 372）"
+    url: "https://dip.bundestag.de/vorgang/gesetz-zur-durchf%C3%BChrung-der-unionsrechtlichen-vorschriften-%C3%BCber-die-europ%C3%A4ische-brieftasche/335473"
   - title: "欧州委員会：European Digital Identity Wallet"
     url: "https://digital-strategy.ec.europa.eu/en/factpages/european-digital-identity-wallet"
   - title: "EU規則2024/1183：欧州デジタルIDの法的枠組み"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1183"
   - title: "d-you公式：初期設定・対応端末・電子滞在許可証（2026年12月27日確認）"
     url: "https://d-you.gov.de/erste-schritte"
-  - title: "d-you公式：FAQ（2026年12月27日確認）"
+  - title: "d-you公式：FAQ（2026年12月29日確認）"
     url: "https://d-you.gov.de/faq"
   - title: "連邦議会資料21/9739：対応端末とeATによる本人確認（2026年12月7・8日答弁、12月27日確認）"
     url: "https://dserver.bundestag.de/btd/21/097/2109739.pdf#page=103"
@@ -40,7 +40,7 @@ image_credit: "J-Connect"
 
 # ドイツのデジタル身分証「d-you」とは？2027年1月開始予定と日本人居住者の注意点
 
-ドイツのEUデジタル身分証ウォレット「d-you」は2027年1月2日に開始予定です。連邦政府はデジタルID法（DIdG）が2026年12月12日に施行されたと公表しました。日本人などの外国籍居住者にとって重要なのは、公式の初期設定案内に電子滞在許可証（eAT）が明記されたことです。オンライン本人確認機能が有効なカード、6桁のPIN、対応端末を準備します。ただし12月27日現在、アプリの公開後の実動作と利用先の個別対応はまだ確認できません。
+ドイツのEUデジタル身分証ウォレット「d-you」は2027年1月2日に開始予定です。連邦政府はデジタルID法（DIdG）が2026年12月12日に施行されたと公表しました。日本人などの外国籍居住者にとって重要なのは、公式の初期設定案内に電子滞在許可証（eAT）が明記されたことです。オンライン本人確認機能が有効なカード、6桁のPIN、対応端末を準備します。ただし12月29日現在、アプリの公開後の実動作と利用先の個別対応はまだ確認できません。
 
 :::article-info
 **d-you：法案審議から開始予定まで**
@@ -65,11 +65,11 @@ image_credit: "J-Connect"
 
 ![窓口でスマートフォンを使って本人確認をする場面のイメージ](/assets/images/living/d-you-eudi-wallet-germany-2027-scene-20261202.webp "AI生成の編集イメージ。窓口でスマートフォンを使って本人確認をする場面のイメージ。")
 
-## 2026年12月27日時点の結論
+## 2026年12月29日時点の結論
 
-- 連邦政府とd-you公式サイトは2027年1月2日の開始予定を案内しています。
+- d-you公式サイトと連邦議会答弁は2027年1月2日の開始予定を示し、連邦政府の一般案内は1月初旬と説明しています。
 - 連邦議会は2026年10月15日にデジタルID関連法案を可決しました。
-- 連邦参議院は2026年11月20日に同意し、連邦政府によるとデジタルID法は12月12日に施行されました。
+- 連邦参議院は2026年11月20日に同意し、デジタルID法は12月11日に公布（BGBl. 2026 I Nr. 372）、12月12日に施行されました。
 - 利用は無料・任意で、紙の書類や対面手続きなどの代替手段は引き続き残ると政府は説明しています。
 - オンライン本人確認機能が有効なeATと6桁のカードPINが、公式の初期設定要件に含まれます。日本のパスポートだけで設定できるとは案内されていません。
 
@@ -98,6 +98,8 @@ EUDI Wallet（European Digital Identity Wallet）は、スマートフォン上�
 一方、連邦議会の専門家公聴会では、初期版はEU規則が求める全機能を最初から備えるわけではないとの説明がありました。特に、サービスごとに異なる仮名を使って本人の追跡を抑える機能について、個人情報保護上の課題が指摘されています。連邦議会の決議も、この機能が開始時点で利用できない場合には、できるだけ早く追加するよう政府に求めています。
 
 したがって、「2027年1月からすべての行政・民間手続きがスマートフォンだけで完了する」と考えるのは早すぎます。どのサービスが開始日に対応するか、どの証明書を追加できるかを個別に確認してください。
+
+12月29日に確認したd-you公式FAQでは、開始時の本人確認の保証レベルはeIDASの「相当（substantial）」で、この水準で足りる用途から提供すると説明しています。より高い保証レベルが必要な手続きは、サービスごとの対応を確認し、必要なら従来の本人確認を使ってください。
 
 ## 日本人など外国籍の居住者は使える？
 
@@ -133,6 +135,8 @@ EU規則が「居住者」を対象にしていることと、すべての種類
 
 したがって、開始後もパスポートや在留カードなどの現物は保管し、必要な場面では従来どおり提示できるようにしてください。d-youの開始だけを理由に、既存の身分証やオンライン本人確認手段を解約・廃止する必要はありません。
 
+ウォレット自体は無料ですが、公式FAQによると、証明書の発行機関が別途手数料を請求することはあります。必要な証明書の発行条件・費用は、発行機関の案内を確認してください。
+
 ## プライバシーと安全性で確認したいこと
 
 EUの枠組みは、利用者が共有する情報を選び、必要以上の個人情報を相手に渡さないことを目指しています。ただし、実際の保護水準は、初期版の機能、利用先のデータ要求、スマートフォン自体の安全性にも左右されます。
@@ -145,9 +149,11 @@ EUの枠組みは、利用者が共有する情報を選び、必要以上の個
 4. 年齢確認など一つの属性だけで足りる場面で、身分証全体の情報を共有しない。
 5. 政府・監督機関が公表する正式なアプリ配布先とプライバシー説明を確認する。
 
+端末の紛失・買い替えにも備えましょう。公式FAQでは、初期設定で発行される削除キー（Löschschlüssel）をスマートフォンとは別の安全な場所に保管し、紛失時にはd-you公式サイトの削除手続きでウォレットを停止できると説明しています。実際の端末上の削除には通知の受信やアプリの起動が必要な場合があります。削除は元に戻せず、新端末ではウォレットと証明書を設定し直します。
+
 ## 今から準備すること
 
-2026年12月27日はまだ開始前です。急いで非公式アプリを探さず、次の準備を進めてください。
+2026年12月29日はまだ開始前です。急いで非公式アプリを探さず、次の準備を進めてください。
 
 - パスポート、在留カード、電子滞在許可証など現物の有効期限を確認する。
 - 端末のOSバージョン、NFCとセキュリティ更新を確認する。
@@ -182,9 +188,9 @@ EUの枠組みは、利用者が共有する情報を選び、必要以上の個
 - [連邦政府：デジタルID法の施行とd-you開始予定（2026年12月27日確認）](https://www.bundesregierung.de/breg-de/aktuelles/digitale-brieftasche-2431500)
 - [連邦政府：d-youの2027年1月初旬開始、参加パートナー、無料・任意利用に関する現行案内](https://www.bundesregierung.de/breg-de/aktuelles/digital-wallet-2452384)
 - [ドイツ連邦議会：EUDI Wallet関連法案・公聴会・決議（2026年10月15日までの審議）](https://www.bundestag.de/dokumente/textarchiv/2026/kw42-de-digitale-identitaeten-gesetz-1223586)
-- [ベルリン州政府：2026年11月20日の連邦参議院会議予定（2026年10月30日現在）](https://www.berlin.de/rbmskzl/politik/senatskanzlei/bundesangelegenheiten/der-bundesrat/vorschau-auf-die-bundesratssitzung-1616077.php)
+- [ドイツ連邦議会DIP：デジタルID法の成立・公布・施行（BGBl. 2026 I Nr. 372）](https://dip.bundestag.de/vorgang/gesetz-zur-durchf%C3%BChrung-der-unionsrechtlichen-vorschriften-%C3%BCber-die-europ%C3%A4ische-brieftasche/335473)
 - [欧州委員会：European Digital Identity Wallet](https://digital-strategy.ec.europa.eu/en/factpages/european-digital-identity-wallet)
 - [EU規則2024/1183：欧州デジタルIDの法的枠組み](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1183)
 - [d-you公式：初期設定・対応端末・電子滞在許可証（2026年12月27日確認）](https://d-you.gov.de/erste-schritte)
-- [d-you公式：FAQ（2026年12月27日確認）](https://d-you.gov.de/faq)
+- [d-you公式：FAQ（2026年12月29日確認）](https://d-you.gov.de/faq)
 - [連邦議会資料21/9739：対応端末とeATによる本人確認（2026年12月7・8日答弁、12月27日確認）](https://dserver.bundestag.de/btd/21/097/2109739.pdf#page=103)

@@ -989,7 +989,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "全日保育",
@@ -1029,6 +1029,18 @@
       {
         "title": "連邦家族ポータル：全日保育の権利",
         "url": "https://familienportal.de/familienportal/meta/aktuelles/aktuelle-meldungen/rechtsanspruch-auf-ganztagsbetreuung-ab-2026-beschlossen-185662"
+      },
+      {
+        "title": "社会法典第8編第24条：全日保育の法的権利",
+        "url": "https://www.gesetze-im-internet.de/sgb_8/__24.html"
+      },
+      {
+        "title": "社会法典第8編第7条：平日の定義",
+        "url": "https://www.gesetze-im-internet.de/sgb_8/__7.html"
+      },
+      {
+        "title": "NRW州法：2026年7月21日改正・第30条の閉所期間",
+        "url": "https://recht.nrw.de/gvnrw/2026-s525/"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1360,7 +1372,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ物価",
@@ -1378,8 +1390,8 @@
     "canonical_url": "/germany/ja/events/news/germany-inflation-july-2026/",
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026年7月（暫定値）",
-    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_270_611.html",
+    "event_date": "2026年7月（確報）",
+    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html",
     "official_sources": [
       {
         "title": "ドイツ連邦統計局：2026年7月の消費者物価（暫定値）",
@@ -1388,6 +1400,10 @@
       {
         "title": "ドイツ連邦統計局：消費者物価指数の概要",
         "url": "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Prices/Consumer-Price-Index/_node.html"
+      },
+      {
+        "title": "ドイツ連邦統計局：2026年7月の消費者物価（8月12日確報）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1569,7 +1585,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-08-08",
     "tags": [
       "ドイツ企業",
@@ -1593,6 +1609,10 @@
       {
         "title": "ドイツ連邦銀行月報2026年7月：企業部門の官僚的負担",
         "url": "https://publikationen.bundesbank.de/publikationen-en/reports-studies/monthly-reports/monthly-report-july-2026-1003480?article=bureaucratic-burdens-in-germany-s-corporate-sector-causes-and-effects-1001558"
+      },
+      {
+        "title": "ドイツ連邦銀行：企業の手続き負担調査の概要（2026年7月29日）",
+        "url": "https://www.bundesbank.de/de/aufgaben/themen/bundesbank-monatsbericht-buerokratiekosten-in-deutschland-messbar-gestiegen-1004094"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1627,7 +1647,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツGDP",
@@ -1645,8 +1665,8 @@
     "canonical_url": "/germany/ja/events/news/germany-gdp-q2-2026/",
     "city": "ドイツ全土",
     "location": "",
-    "event_date": "2026年第2四半期（暫定値）",
-    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_269_811.html",
+    "event_date": "2026年第2四半期（詳細発表）",
+    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_303_811.html",
     "official_sources": [
       {
         "title": "ドイツ連邦統計局：2026年第2四半期GDP速報",
@@ -1655,6 +1675,10 @@
       {
         "title": "ドイツ連邦統計局：国民経済計算",
         "url": "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/National-Accounts-Domestic-Product/_node.html"
+      },
+      {
+        "title": "ドイツ連邦統計局：2026年第2四半期GDP詳細発表（8月25日・9月30日訂正）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_303_811.html"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1689,7 +1713,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-08-08",
     "tags": [
       "ドイツ航空券",
@@ -1745,7 +1769,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ輸入物価",

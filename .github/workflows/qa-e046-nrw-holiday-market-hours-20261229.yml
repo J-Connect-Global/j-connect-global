@@ -1,0 +1,62 @@
+name: QA only - NRW holiday market hours
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-e046-nrw-holiday-market-hours-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/e046-nrw-holiday-market-hours-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify market and museum hours in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=["germany/ja/events/nrw-christmas-markets-after-christmas-2026/index.html","germany/en/events/nrw-christmas-markets-after-christmas-2026/index.html"];
+          const allowed=new Set([...expected,'germany/ja/events/index.html','germany/en/events/index.html','germany/ja/index.html','germany/en/index.html','sitemap.xml','assets/data/search-index.json','assets/data/search-index-en.json']);
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          assert.ok(changed.every(p=>allowed.has(p)),'no unrelated generated modifications: '+changed.join(', '));
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['ロンカリ広場','Am Hof 23','2027年1月6日まで','1/4（月）〜7（木）','1/8（金）〜9（土）','1/10（日）','1月11日〜3月15日','最終入館17時','27〜30日を11:00〜22:00']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['Roncalliplatz','Am Hof 23','through 6 January 2027','4–7 Jan, Mon–Thu','8–9 Jan, Fri–Sat','10 Jan, Sun','11 January to 15 March 2027','last admission 17:00','11:00–22:00 for 27–30 December']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          for(const path of expected){const html=readFileSync(path,'utf8');assert.ok(html.includes('https://imlichtedesdoms.de/'));assert.ok(html.includes('https://willkommen.koelntourismus.de/veranstaltungen/weihnachtmarkt-am-kurienhaus'));assert.ok(html.includes('https://www.koeln.de/weihnachten/weihnachtsmaerkte-koeln/weihnachtsmarkt-am-koelner-dom/'));assert.ok(html.includes('article-body'));}
+          const registry=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='E046');
+          assert.equal(registry.official_sources.length,18);
+          assert.equal(registry.last_verified,'2026-12-22');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-22');
+          assert.equal(registry.review.next_review_due,'2026-12-30');
+          assert.equal(registry.published_at,'2026-12-22');
+          assert.equal(registry.updated_at,'2026-12-29');
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('E046_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/e046.patch
+          wc -c /tmp/e046.patch
+          if [ "$(wc -c < /tmp/e046.patch)" -le 350000 ]; then
+            printf 'E046_PATCH_START\n'
+            cat /tmp/e046.patch
+            printf 'E046_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

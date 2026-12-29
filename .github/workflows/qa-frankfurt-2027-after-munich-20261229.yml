@@ -1,0 +1,152 @@
+name: Verify Frankfurt 2027 dates and 2026 historical context
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-frankfurt-2027-after-munich-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/frankfurt-2027-after-munich-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Verify dates, historical context and official links in both languages
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = {'assets/data/search-index.json','assets/data/search-index-en.json','sitemap.xml'}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(p in allowed or re.fullmatch(r'germany/(ja|en)/[a-zA-Z0-9_/-]+/index\.html',p) for p in changed), changed
+          expected = json.loads("{\"germany/ja/events/frankfurt-christmas-market-2026-guide/index.html\":{\"title\":\"フランクフルトのクリスマスマーケット完全ガイド | J-Connect Germany\",\"h1\":\"フランクフルトのクリスマスマーケット完全ガイド\",\"description\":\"フランクフルトのクリスマスマーケット2026は11月23日〜12月22日。6エリアの写真と地図、営業時間、名物ベートマンヒェン、金管演奏、Rosa Weihnacht、Mainkaiの工作・無料船上プログラム、空港・中央駅からの行き方を紹介します。\",\"texts\":[\"以下の会場・催し・時間帯は2026年の開催記録であり、2027年の個別プログラムを保証するものではありません。\",\"2026年の開催記録から選ぶ、フランクフルトらしい楽しみ\",\"2027年の展示を訪ねる際は、主催者の新しい日程を確認してください。\",\"2027年1月6日まで残ります\",\"2027年は11月22日（月）から12月22日（水）まで\"],\"sources\":[\"https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt\",\"https://www.visitfrankfurt.travel/presse/pressemeldungen/details/frankfurter-weihnachtsmarkt-2026\",\"https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt\",\"https://www.regenbogenevents.de/rosa-weihnacht\",\"https://www.primus-linie.de/de/fahrten/weihnachtsschiff-auf-dem-kinderweihnachtsmarkt-193\",\"https://bbk-frankfurt.de/index.php/home\",\"https://frankfurt.de/de-de/aktuelle-meldung/meldungen/adventskalender-als-lichtprojektion-am-hmf/\",\"https://frankfurt.de/de-de/aktuelle-meldung/meldungen/mit-bus-und-bahn-durch-die-adventszeit/\",\"https://www.frankfurt-airport.com/de/anreise-parken/an-und-abreise/mit-der-bahn.html\",\"https://www.hessen-tourismus.de/essen-trinken/hessische-spezialitaeten/frankfurter-bethmaennchen\",\"https://statistikportal.frankfurt.de/statistik_aktuell/2025/FSA_2025_17.html\",\"https://www.visitfrankfurt.travel/presse/pressemeldungen/details/frankfurter-weihnachtsmarkt-2024\",\"https://frankfurt.de/de-de/aktuelle-meldung/meldungen/bilanz-weihnachtsmarkt/\"]},\"germany/en/events/frankfurt-christmas-market-2026-guide/index.html\":{\"title\":\"Frankfurt Christmas market: complete guide | J-Connect Germany\",\"h1\":\"Frankfurt Christmas market: complete guide\",\"description\":\"Frankfurt Christmas Market 2026 runs from 23 November to 22 December. Explore six areas with photos and a map, opening hours, Bethmännchen, tower brass music, Rosa Weihnacht, Mainkai crafts and free onboard programmes, plus directions from the airport and main station.\",\"texts\":[\"The venues, events and hours documented below are from the 2026 season; individual events for 2027 are not yet confirmed.\",\"Choose your Frankfurt Christmas market experience from the 2026 record\",\"Check the organiser’s new schedule before visiting an exhibition in 2027.\",\"until 6 January 2027\",\"from Monday 22 November to Wednesday 22 December\"],\"sources\":[\"https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt\",\"https://www.visitfrankfurt.travel/presse/pressemeldungen/details/frankfurter-weihnachtsmarkt-2026\",\"https://www.visitfrankfurt.travel/event/frankfurter-weihnachtsmarkt\",\"https://www.regenbogenevents.de/rosa-weihnacht\",\"https://www.primus-linie.de/de/fahrten/weihnachtsschiff-auf-dem-kinderweihnachtsmarkt-193\",\"https://bbk-frankfurt.de/index.php/home\",\"https://frankfurt.de/de-de/aktuelle-meldung/meldungen/adventskalender-als-lichtprojektion-am-hmf/\",\"https://frankfurt.de/de-de/aktuelle-meldung/meldungen/mit-bus-und-bahn-durch-die-adventszeit/\",\"https://www.frankfurt-airport.com/de/anreise-parken/an-und-abreise/mit-der-bahn.html\",\"https://www.hessen-tourismus.de/essen-trinken/hessische-spezialitaeten/frankfurter-bethmaennchen\",\"https://statistikportal.frankfurt.de/statistik_aktuell/2025/FSA_2025_17.html\",\"https://www.visitfrankfurt.travel/presse/pressemeldungen/details/frankfurter-weihnachtsmarkt-2024\",\"https://frankfurt.de/de-de/aktuelle-meldung/meldungen/bilanz-weihnachtsmarkt/\"]}}")
+          assert set(expected) <= set(changed), changed
+          registry=json.loads(Path('content/registry/events.json').read_text())
+          entries={x['id']:x for x in registry if x['id']=='E030'}
+          assert set(entries)=={'E030'}
+          entry=entries['E030']
+          assert (entry['published_at'],entry['last_verified'],entry['review']['next_review_due'],len(entry['official_sources']))==("2026-11-01","2026-12-26","2027-09-01",13)
+          assert entry['review']['last_reviewed_at']=="2026-12-26" and entry['updated_at']=="2026-12-29" and entry['status']=='published'
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == want['title'], path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want.get('description', field(old, r'<meta name="description" content="([^"]*)"')), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == want['h1'], path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              if want.get('extraImage'):
+                  from collections import Counter
+                  old_images, new_images = Counter(imgs(old)), Counter(imgs(page))
+                  assert not (old_images - new_images), (path, 'existing images lost')
+                  assert new_images - old_images == Counter([want['extraImage']]), (path, 'unexpected extra images')
+              else:
+                  assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, [x for x in want['texts'] if x not in text])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              if want.get('credit'):
+                  assert {want['credit']['source'],want['credit']['license']} <= links.hrefs and want['credit']['author'] in page, (path, 'photo credit missing')
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          class Body(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=False)
+                  self.depth = 0
+                  self.parts = []
+              def handle_starttag(self, tag, attrs):
+                  if self.depth:
+                      self.parts.append((tag, attrs))
+                      self.depth += int(tag == 'div')
+                  elif tag == 'div' and 'article-body' in dict(attrs).get('class', '').split():
+                      self.depth = 1
+              def handle_endtag(self, tag):
+                  if self.depth:
+                      self.parts.append(('/'+tag,))
+                      self.depth -= int(tag == 'div')
+              def handle_data(self, data):
+                  if self.depth:
+                      self.parts.append((data,))
+              def handle_entityref(self, name):
+                  if self.depth:
+                      self.parts.append(('entity', name))
+              def handle_charref(self, name):
+                  if self.depth:
+                      self.parts.append(('char', name))
+          for path in changed:
+              if path.endswith('/index.html') and path not in expected and '/events/index.html' not in path:
+                  a,b=Body(),Body()
+                  a.feed(git('show','HEAD:'+path).decode())
+                  b.feed(Path(path).read_text())
+                  assert a.parts == b.parts, (path, 'unrelated article body changed')
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

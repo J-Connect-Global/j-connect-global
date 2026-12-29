@@ -8,7 +8,7 @@ summary: "子連れでケルンへ。ライン公園の遊び場、動物園の�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-28"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 next_review: "2027-01-01"
 canonical_url: "/germany/ja/living/cologne-family-trip/"
@@ -53,6 +53,10 @@ official_sources:
     url: "https://koelnerzoo.de/aktuell/"
   - title: "ケルン交通局｜大みそか・元日の運行ダイヤ（2026年12月28日確認）"
     url: "https://www.kvb.koeln/aktuelles/weihnachten.html"
+  - title: "ケルン動物園｜12月31日の窓口団体料金と年末年始の営業（2026年12月29日確認）"
+    url: "https://koelnerzoo.de/aktuellartical/zoo-du-froehliche/"
+  - title: "ケルン動物園｜China Lightsの開催日・夜間入場券（2026年12月29日確認）"
+    url: "https://shop.koelnerzoo.de/en/article/165"
 ---
 
 # 子連れケルン｜ライン公園と屋内施設で街を楽しむ
@@ -82,6 +86,10 @@ official_sources:
 ## 位置関係と基本ルート
 
 2026年12月31日にケルン動物園へ行くなら、午前のうちに好きな動物を一つ見に行きましょう。大みそかは9時開園、13時30分に入園と窓口販売が終了し、14時に閉園します。昼食後の到着になりそうなら、移動時間を引いて園内で過ごせる時間を確かめてください。
+
+2026年12月31日の1日券は、現地窓口に限り団体料金が適用されます。オンラインは通常どおり変動料金なので、窓口料金とは分けて家族分の合計を比較しましょう。
+
+夜のイルミネーション「China Lights」は2027年1月31日まで17時30分〜21時（最終入場20時30分）ですが、12月24日・31日は開催されません。夜のイベントには別の入場券が必要です。元日に昼の動物園と夜のイベントを両方楽しむ場合も、それぞれの入場券と休憩時間を確認してください。
 
 [ケルン動物園の開園時間](https://koelnerzoo.de/besuch/) · [ケルン市博物館の開館日](https://www.koelnisches-stadtmuseum.de/besuchen/oeffnungszeiten/)
 

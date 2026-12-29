@@ -1,0 +1,116 @@
+name: Verify five bilingual news safety and policy guides
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-news-safety-policy-scope-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/news-safety-policy-scope-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Record regenerated public files and verify five bilingual news safety and policy guides
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = set(json.loads("[\"germany/ja/events/news/building-modernisation-law-germany-2026/index.html\",\"germany/en/events/news/building-modernisation-law-germany-2026/index.html\",\"germany/ja/events/news/germany-september-2026-changes/index.html\",\"germany/en/events/news/germany-september-2026-changes/index.html\",\"germany/ja/events/news/baucode-nrw-september-2026/index.html\",\"germany/en/events/news/baucode-nrw-september-2026/index.html\",\"germany/ja/events/news/germany-warning-day-2026-results/index.html\",\"germany/en/events/news/germany-warning-day-2026-results/index.html\",\"germany/ja/events/news/euro-7-germany-2026/index.html\",\"germany/en/events/news/euro-7-germany-2026/index.html\",\"assets/data/search-index-en.json\",\"assets/data/search-index.json\",\"germany/ja/events/index.html\",\"germany/en/events/index.html\",\"germany/ja/events/news/index.html\",\"germany/en/events/news/index.html\",\"germany/ja/index.html\",\"germany/en/index.html\",\"sitemap.xml\"]"))
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert set(changed) <= allowed, changed
+          expected = json.loads("{\"germany/ja/events/news/building-modernisation-law-germany-2026/index.html\":{\"texts\":[\"頻繁な故障や部品不足は、暖房の交換候補を早めに調べる理由になります。ただし、ガス臭がする場合は通常の修理待ちではなく、ガス漏れを疑って直ちに安全を確保してください。火気を避け、照明や電気機器のスイッチ、換気扇、室内の電話を使わないでください。安全にできる範囲で窓を開け、住人にノックで知らせ（呼び鈴は押さない）、速やかに建物の外へ出ます。外からガス網事業者の緊急窓口に連絡し、連絡先が分からなければ消防に通報します。排気設備の異常も放置せず、安全な場所から専門家に相談してください。\"],\"sources\":[\"https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/neues-gebaeudemodernisierungsgesetz-2430284\",\"https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2448548\",\"https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html\",\"https://www.dvgw.de/themen/gas/verbraucherinformationen/was-tun-bei-gasgeruch/\"]},\"germany/en/events/news/building-modernisation-law-germany-2026/index.html\":{\"texts\":[\"Frequent faults and a shortage of spare parts are reasons to plan a replacement early. If you smell gas, however, treat it as a possible leak rather than waiting for routine repairs. Avoid flames; do not operate lights, electrical switches, fans or a phone indoors. Open windows only if safe to do so, warn other occupants by knocking (not ringing doorbells), and leave the building promptly. From outside, call the gas network operator's emergency service, or the fire service if you do not know the number. Do not ignore suspected exhaust-system faults either; seek specialist advice from a safe place.\"],\"sources\":[\"https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/neues-gebaeudemodernisierungsgesetz-2430284\",\"https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2448548\",\"https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html\",\"https://www.dvgw.de/themen/gas/verbraucherinformationen/was-tun-bei-gasgeruch/\"]},\"germany/ja/events/news/germany-september-2026-changes/index.html\":{\"texts\":[\"9月1日施行の税務相談法改正により、給与所得者向け税務相談団体（Lohnsteuerhilfeverein）の会員が賃貸・小作収入について相談できる金額の上限（従来は単独申告18,000ユーロ、夫婦などの合算申告36,000ユーロ）が撤廃されました。給与など法定の対象所得がある会員に対する相談範囲の拡大です。\",\"これは賃貸収入の申告免除ではありません。税務相談法第4条第3項では、農林業・事業・自営業の所得や付加価値税の課税売上がある会員について原則として対象外とし、同項が明記する一定の完全非課税収入には例外を設けています。相談できる税目も原則として所得税とその付加税に限られます。自営業や国外所得がある場合は、入会前に所得の種類を示して対象範囲を確認してください。\",\"9月の段階導入後、ドイツ鉄道は10月15日から同社の全5,700駅で飲酒禁止を実施しました。DBが管理する駅の利用規則であり、未開封の酒の持ち込みと駅構内の飲食店での飲酒は引き続き認められます。駅での乗り換え中は現地の掲示を確認し、列車内は利用する列車の運送条件を確認してください。\",\"本記事は2026年9月の連邦政府発表を基に、10月14日のDB発表および税務相談法第4条の内容を追記した一般情報です。個別の表示、税務相談、駅の運用は、所管機関、資格ある専門家、現地表示の最新情報を確認してください。\"],\"sources\":[\"https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-september-2026-2450158\",\"https://www.gesetze-im-internet.de/stberg/__4.html\",\"https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/An-allen-Bahnhoefen-gilt-ab-morgen-das-Alkoholkonsumverbot-14066490\"]},\"germany/en/events/news/germany-september-2026-changes/index.html\":{\"texts\":[\"The amendment to the Tax Advisory Act effective on 1 September removed the previous annual rental and lease revenue limits of €18,000 for individual assessment and €36,000 for joint assessment. It extends the scope of employee tax assistance associations (Lohnsteuerhilfevereine) for members who have qualifying income such as wages.\",\"This is not an exemption from declaring rental income. Section 4(3) of the Act generally excludes members with agricultural, business or self-employment income or transactions subject to VAT, with exceptions for specified income that is fully tax-exempt. The remit is also generally limited to income tax and its surcharges. If you have self-employment or foreign income, explain the types of income before joining and ask whether your case is within the association's remit.\",\"After the September rollout, Deutsche Bahn implemented the alcohol consumption ban at all 5,700 of its stations on 15 October. This is a rule for DB-managed stations; carrying sealed alcoholic drinks and consumption in station restaurants remain permitted. Check station notices during connections and the conditions of carriage for your train on board.\",\"This guide is general information based on the federal government's September changes, supplemented with DB's 14 October announcement and section 4 of the Tax Advisory Act. For a particular claim, tax case or station, consult the responsible authority, a qualified adviser or the current local notices.\"],\"sources\":[\"https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-september-2026-2450158\",\"https://www.gesetze-im-internet.de/stberg/__4.html\",\"https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/An-allen-Bahnhoefen-gilt-ab-morgen-das-Alkoholkonsumverbot-14066490\"]},\"germany/ja/events/news/baucode-nrw-september-2026/index.html\":{\"texts\":[\"州建築法第63条第1項第2号では、建設法典第34条の適用区域など法定の条件の下で、屋根裏を住宅へ変更する工事（屋根窓の張り出しを含む）は許可免除の手続きの対象になり得ます。ただし、必要書類の提出は残ります。同条第3項では、必要書類が建築監督当局に届いてから原則1か月後に着工できる仕組みを定めており、自治体の早期通知や通常の許可手続きへの切り替えなどの条件があります。自己判断で着工せず、該当地番と計画図を示して建築監督当局に確認してください。構造、防火、避難、採光、断熱の要件や、共同所有者・家主の同意は別に確認が必要です。\"],\"sources\":[\"https://www.land.nrw/pressemitteilung/baucode-nrw-drittes-update-zur-landesbauordnung-macht-bauen-einfacher-schneller\",\"https://recht.nrw.de/lrgv/gesetz/01092026-landesbauordnung-2018-bauo-nrw-2018/\"]},\"germany/en/events/news/baucode-nrw-september-2026/index.html\":{\"texts\":[\"Under section 63(1)(2) of the NRW building code, a residential attic conversion (including dormer construction) may qualify for the building permit exemption procedure in areas covered by section 34 of the Federal Building Code, subject to statutory conditions. Required documents must still be submitted. Under section 63(3), work can generally begin one month after the authority receives the required documents, subject to conditions such as earlier municipal confirmation or referral to the normal permit procedure. Do not begin work on your own assumption; show the building authority the property details and plans. Structural, fire safety, escape route, daylight and insulation requirements, and co-owner or landlord consent, must be checked separately.\"],\"sources\":[\"https://www.land.nrw/pressemitteilung/baucode-nrw-drittes-update-zur-landesbauordnung-macht-bauen-einfacher-schneller\",\"https://recht.nrw.de/lrgv/gesetz/01092026-landesbauordnung-2018-bauo-nrw-2018/\"]},\"germany/ja/events/news/germany-warning-day-2026-results/index.html\":{\"texts\":[\"スマートフォンへの携帯網を使った一斉配信は「Cell Broadcast」という名称です。専用アプリとは別の経路です。BBKは、対応するOSを更新し、端末の電源を入れ、機内モードを解除しておくよう案内しています。BBKの警報解除専用案内によると、2025年11月25日からCell Broadcastでも警報解除（Entwarnung）が配信されます。解除は最も低い警報レベルで通知され、警報時とは音が異なる場合があります。音が止まったことだけで安全になったと判断せず、警報本文や公的な更新・解除情報を確認してください。\"],\"sources\":[\"https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-10-bundesweiter-warntag.html\",\"https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/so-werden-sie-gewarnt_node.html\",\"https://warnung.bund.de/\",\"https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html\",\"https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/Entwarnung/entwarnung.html\"]},\"germany/en/events/news/germany-warning-day-2026-results/index.html\":{\"texts\":[\"Cell Broadcast sends messages over the mobile network, separately from warning apps. The Federal Office of Civil Protection and Disaster Assistance (BBK) advises keeping a compatible operating system updated, the phone switched on and airplane mode off. According to BBK's dedicated all-clear guidance, from 25 November 2025 Cell Broadcast has also transmitted all-clear messages (Entwarnung); they use the lowest warning level, and the sound may differ from the original warning. Do not assume a danger has passed simply because the sound stops. Read the message and check official updates and all-clear notices.\"],\"sources\":[\"https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-10-bundesweiter-warntag.html\",\"https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/so-werden-sie-gewarnt_node.html\",\"https://warnung.bund.de/\",\"https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html\",\"https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/Entwarnung/entwarnung.html\"]},\"germany/ja/events/news/euro-7-germany-2026/index.html\":{\"texts\":[\"いいえ。最初の日程は新しい車種の型式認証に適用されます。M1・N1の新車全体に対する原則の適用日は2027年11月29日です。小規模生産メーカーには2030年7月1日という別の日程があるため、メーカーと車両固有の適合証明を確認してください。\",\"— 原則として新車の登録・販売\"],\"sources\":[\"https://www.umweltbundesamt.de/themen/verkehr/emissionsstandards/pkw-leichte-nutzfahrzeuge\",\"https://eur-lex.europa.eu/eli/reg/2024/1257/oj\",\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1257-20260923\"]},\"germany/en/events/news/euro-7-germany-2026/index.html\":{\"texts\":[\"No. The first deadline concerns type approval for new vehicle types. The general deadline for new M1 and N1 vehicles is 29 November 2027. Small-volume manufacturers have a separate deadline of 1 July 2030, so verify the manufacturer and the particular vehicle's certificate of conformity.\",\" — Registration and sale of new vehicles, subject to statutory exceptions\"],\"sources\":[\"https://www.umweltbundesamt.de/themen/verkehr/emissionsstandards/pkw-leichte-nutzfahrzeuge\",\"https://eur-lex.europa.eu/eli/reg/2024/1257/oj\",\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1257-20260923\"]}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == field(old, r'<title>(.*?)</title>'), path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want.get('description', field(old, r'<meta name="description" content="([^"]*)"')), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              if want.get('extraImage'):
+                  from collections import Counter
+                  old_images, new_images = Counter(imgs(old)), Counter(imgs(page))
+                  assert not (old_images - new_images), (path, 'existing images lost')
+                  assert new_images - old_images == Counter([want['extraImage']]), (path, 'unexpected extra images')
+              else:
+                  assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, [x for x in want['texts'] if x not in text])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              if want.get('credit'):
+                  assert {want['credit']['source'],want['credit']['license']} <= links.hrefs and want['credit']['author'] in page, (path, 'photo credit missing')
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

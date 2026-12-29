@@ -11873,9 +11873,9 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-20",
-    "updated_at": "2026-12-28",
-    "last_verified": "2026-12-27",
-    "next_review": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "last_verified": "2026-12-29",
+    "next_review": "2027-01-07",
     "canonical_url": "/germany/ja/events/duesseldorf-eyes-on-japan-2027/",
     "official_url": "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html",
     "related_articles": [
@@ -11932,9 +11932,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect editorial: official consulate programme and three individual venue listings rechecked 2026-12-27; photo-credit records matched; seat availability unconfirmed, no human review claimed",
-      "last_reviewed_at": "2026-12-27",
-      "next_review_due": "2026-12-29"
+      "reviewed_by": "J-Connect editorial: all 22 official programme sessions, three individual venue listings and five official access pages rechecked 2026-12-29; matched existing photo-credit ledger records; seats unconfirmed; no human review claimed",
+      "last_reviewed_at": "2026-12-29",
+      "next_review_due": "2027-01-07"
     },
     "image": "/assets/img/events/duesseldorf-eyes-on-japan-2027.webp",
     "image_alt": "デュッセルドルフ映画博物館・Black Boxの入口（2012年撮影）",

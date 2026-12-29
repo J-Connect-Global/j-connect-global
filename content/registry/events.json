@@ -1453,7 +1453,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ライン川",
@@ -1479,7 +1479,7 @@
         "url": "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100"
       },
       {
-        "title": "WSV PEGELONLINE API：Kaubの測定値",
+        "title": "WSV PEGELONLINE API：Kaubの直近14日間の測定値",
         "url": "https://www.pegelonline.wsv.de/webservices/rest-api/v2/stations/25700100/W/measurements.json?start=P14D"
       },
       {
@@ -1493,6 +1493,14 @@
       {
         "title": "ドイツ連邦水文学研究所：2018年低水位の記録",
         "url": "https://undine.bafg.de/rhein/extremereignisse/rhein_nw2018.html"
+      },
+      {
+        "title": "WSV PEGELONLINE：過去の測定値のダウンロード方法（公式ヘルプ）",
+        "url": "https://m.pegelonline.wsv.de/gast/hilfe"
+      },
+      {
+        "title": "ZDF：2026年8月5日の17cmの観測に関する翌日の報道",
+        "url": "https://www.zdfheute.de/briefing/niedrigwasser-rhein-bilger-srowig-zdfheute-update-100.html"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -3138,7 +3146,7 @@
         "url": "https://www.bahn.de/bahnbusiness/faq/pk/angebot/regionale-angebote/deutschland-ticket/vertragsaenderungen-dt"
       },
       {
-        "title": "Deutsche Bahn：Deutschlandticket全般・Deutschland-SemesterticketのFAQ",
+        "title": "Deutsche Bahn：Deutschlandticket全般のFAQ（契約番号・アプリ・重複請求）",
         "url": "https://www.bahn.de/faq/pk/angebot/regionale-angebote/deutschland-ticket"
       },
       {
@@ -3148,6 +3156,18 @@
       {
         "title": "Deutsche Bahn：Jobticketの契約変更FAQ（2027年価格・会社全額負担の例外）",
         "url": "https://www.bahn.de/faq/gk/angebot/zeitkarten/deutschland-ticket/kuendigung"
+      },
+      {
+        "title": "Deutsche Bahn：Aboverwaltungに定期券が表示されない場合の確認手順",
+        "url": "https://www.bahn.de/faq/deutschland-ticket-im-abo-portal-finden"
+      },
+      {
+        "title": "Deutsche Bahn：他の利用者の契約変更・再有効化を行う方法",
+        "url": "https://www.bahn.de/faq/vertragsaenderung-anderer-reisender"
+      },
+      {
+        "title": "Deutsche Bahn：Deutschland-Semesterticketの価格改定FAQ",
+        "url": "https://www.bahn.de/faq/deutschlandsemesterticket"
       }
     ],
     "related_articles": [
@@ -3173,8 +3193,8 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-19",
-    "updated_at": "2026-12-21",
-    "last_verified": "2026-12-21",
+    "updated_at": "2026-12-29",
+    "last_verified": "2026-12-29",
     "canonical_url": "/germany/ja/events/news/deutschlandticket-2027-price-consent/",
     "official_url": "https://www.bahn.de/faq/kuendigung",
     "url": "/germany/ja/events/news/deutschlandticket-2027-price-consent/",
@@ -3187,8 +3207,8 @@
     "disclaimer_type": "news_explainer",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect editorial (DB official FAQs checked 2026-12-21; seller-specific deadlines not generalized)",
-      "last_reviewed_at": "2026-12-21",
+      "reviewed_by": "J-Connect editorial (AI checked DB and federal official sources 2026-12-29; clarified account lookup and purchaser-only reactivation; semester FAQ verified)",
+      "last_reviewed_at": "2026-12-29",
       "next_review_due": "2027-01-02"
     },
     "image": "/assets/images/living/german-regional-train-editorial-v1.webp",
@@ -5824,7 +5844,7 @@
       "燃料税",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "germany-january-2027-changes",
       "health-insurance-zusatzbeitrag-2027"
@@ -5835,7 +5855,7 @@
     "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html",
     "official_sources": [
       {
-        "title": "連邦統計局：2026年9月の消費者物価・確定値（10月13日）",
+        "title": "連邦統計局：2026年9月の消費者物価・確定値（10月13日公表、11月17日訂正）",
         "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html"
       },
       {
@@ -5853,6 +5873,10 @@
       {
         "title": "連邦議会：燃料税の一時引き下げを可決（2026年9月25日）",
         "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw39-de-versicherung-aufsicht-1216898"
+      },
+      {
+        "title": "連邦統計局：2026年11月の消費者物価・確報値（12月10日）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
       }
     ],
     "image": "/assets/img/events/germany-inflation-september-2026.webp",
@@ -9469,7 +9493,7 @@
     "category": "お金・税金",
     "summary": "連邦統計局が2026年11月17日に訂正した10月の確報では、消費者物価は前年比2.8％上昇、前月比0.1％低下。9月の3.3％から鈍化し、エネルギーは前年比12.7％上昇、食品・エネルギーを除く指数は2.1％でした。家計で確認すべき点を整理します。",
     "published_at": "2026-11-07",
-    "updated_at": "2026-11-21",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "物価",
@@ -9503,6 +9527,18 @@
       {
         "title": "連邦統計局：2026年9月の消費者物価・確定値（10月13日）",
         "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html"
+      },
+      {
+        "title": "連邦統計局：2026年7月の消費者物価・確報値（8月12日）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html"
+      },
+      {
+        "title": "連邦統計局：2026年8月の消費者物価・確報値（9月10日）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_320_611.html"
+      },
+      {
+        "title": "連邦統計局：2026年11月の消費者物価・確報値（12月10日）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
       }
     ],
     "image": "/assets/img/events/germany-inflation-october-2026.webp",
@@ -9536,7 +9572,7 @@
     "category": "仕事",
     "summary": "連邦雇用庁の2026年10月統計では、登録失業者は295万5,000人、失業率は6.3％でした。前月比4万人減でも、季節調整後は4,000人増、前年同月比では4万4,000人増です。求人と広義の雇用不足指標を分け、求職者が地域・職種の状況を確認する方法を整理します。",
     "published_at": "2026-11-07",
-    "updated_at": "2026-11-05",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ雇用",
@@ -9586,6 +9622,10 @@
       {
         "title": "法令：社会法典第3編第141条（失業登録）",
         "url": "https://www.gesetze-im-internet.de/sgb_3/__141.html"
+      },
+      {
+        "title": "連邦雇用庁：2026年11月の労働市場（11月27日）",
+        "url": "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
       }
     ],
     "image": "/assets/img/events/germany-labour-market-october-2026.webp",
@@ -10260,7 +10300,7 @@
       "2026年12月",
       "NRW"
     ],
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "europe-christmas-markets-2026",
       "christmas-market-food-guide",
@@ -10402,6 +10442,11 @@
       {
         "title": "NRW観光局｜ケルン港の年末年始市場（2026年12月28日確認）",
         "url": "https://www.nrw-tourismus.de/events/koelner-hafen-weihnachtsmarkt",
+        "group": "reference"
+      },
+      {
+        "title": "ケルン港の市場主催者｜年末年始の特別営業時間（2026年12月29日確認）",
+        "url": "https://hafen-weihnachtsmarkt.de/de/besuch",
         "group": "reference"
       }
     ],
@@ -11845,9 +11890,9 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-20",
-    "updated_at": "2026-12-28",
-    "last_verified": "2026-12-27",
-    "next_review": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "last_verified": "2026-12-29",
+    "next_review": "2027-01-07",
     "canonical_url": "/germany/ja/events/duesseldorf-eyes-on-japan-2027/",
     "official_url": "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html",
     "related_articles": [
@@ -11904,9 +11949,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect editorial: official consulate programme and three individual venue listings rechecked 2026-12-27; photo-credit records matched; seat availability unconfirmed, no human review claimed",
-      "last_reviewed_at": "2026-12-27",
-      "next_review_due": "2026-12-29"
+      "reviewed_by": "J-Connect editorial: all 22 official programme sessions, three individual venue listings and five official access pages rechecked 2026-12-29; matched existing photo-credit ledger records; seats unconfirmed; no human review claimed",
+      "last_reviewed_at": "2026-12-29",
+      "next_review_due": "2027-01-07"
     },
     "image": "/assets/img/events/duesseldorf-eyes-on-japan-2027.webp",
     "image_alt": "デュッセルドルフ映画博物館・Black Boxの入口（2012年撮影）",

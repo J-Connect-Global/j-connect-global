@@ -15,7 +15,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
-updated_at: "2026-12-28"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/germany-christmas-markets-2026/"
 image: "/assets/img/events/germany-christmas-markets-heidelberg-press.webp"
@@ -99,6 +99,9 @@ official_sources:
     group: "reference"
   - title: "NRW観光局｜ケルン港の年末年始市場（2026年12月28日確認）"
     url: "https://www.nrw-tourismus.de/events/koelner-hafen-weihnachtsmarkt"
+    group: "reference"
+  - title: "ケルン港の市場主催者｜年末年始の特別営業時間（2026年12月29日確認）"
+    url: "https://hafen-weihnachtsmarkt.de/de/besuch"
     group: "reference"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
 ---
@@ -187,13 +190,13 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 
 12月28〜30日はデュッセルドルフの主要会場が11〜20時（30日が最終日）。一部の店は22時まで延長できると観光局が案内していますが、20時以降はすべての屋台が開いているとは限りません。
 
-ケルン・ホイマルクトの屋台市は1月10日まで毎日11〜21時。チョコレート博物館隣の港の年末年始市場は12月27日〜1月3日で、12月31日と1月3日は11〜21時、1月1・2日は11〜22時です。スケートや観覧車などの時間は個別に確認してください。
+ケルン・ホイマルクトの屋台市は1月10日まで毎日11〜21時。チョコレート博物館隣の港の市場は、主催者の12月29日確認時点の案内では12月26〜30日と1月1〜3日が11〜21時、12月31日は11〜20時です。NRW観光局の掲載時間は大晦日・元日・1月2日について主催者の案内と異なるため、主催者の短い方の営業時間を目安にし、出発前に確認してください。スケートや観覧車などの時間は個別に確認してください。
 
 ベルリンのジャンダルメンマルクトは12月31日に11〜24時で終了します。通常入場は2ユーロ、12歳未満は無料。大みそかは平日昼の無料入場の対象外です。深夜まで滞在する場合は、別の年越し催事や帰りの交通も確認しましょう。
 
 上記は2026/27年冬の年末年始の案内です。翌年も同じ日程とは限りません。
 
-[デュッセルドルフ観光局｜営業時間](https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf) · [ホイマルクトの公式営業時間](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/) · [NRW観光局｜ケルン港の年末年始市場](https://www.nrw-tourismus.de/events/koelner-hafen-weihnachtsmarkt) · [ベルリンの主催者案内](https://www.weihnachtsmarkt-berlin.de/kontakt/)
+[デュッセルドルフ観光局｜営業時間](https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf) · [ホイマルクトの公式営業時間](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/) · [ケルン港の市場主催者｜特別営業時間](https://hafen-weihnachtsmarkt.de/de/besuch) · [NRW観光局｜ケルン港の年末年始市場](https://www.nrw-tourismus.de/events/koelner-hafen-weihnachtsmarkt) · [ベルリンの主催者案内](https://www.weihnachtsmarkt-berlin.de/kontakt/)
 
 - [クリスマスイブの礼拝・贈り物・招待への準備を知る](/germany/ja/events/columns/christmas-eve-in-germany/)
 

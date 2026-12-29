@@ -78,7 +78,7 @@ image_credit: "J-Connect"
 
 住民登録証明や税務識別番号がまだないことを自己判断で空欄にせず、「後日提出できるか」「別の商品なら申し込めるか」を確認します。渡独直後の準備全体は[最初の30日チェックリスト](/germany/ja/living/germany-first-30-days/)で確認できます。
 
-![ドイツで書類を確認しながら生活口座を検討する日本人居住者](/assets/images/living/japanese-resident-paperwork-editorial-v1.webp "口座選びでは、毎月の費用と普段の使い方を先に整理したい")
+![ドイツで書類を確認しながら生活口座を検討する日本人居住者](/assets/images/living/japanese-resident-paperwork-editorial-v1.webp "口座選びでは、毎月の費用と普段の使い方を先に整理したい。AI生成の編集イメージ（実在の人物・書類の記録ではありません）。")
 
 ## Girokontoとは：ドイツ生活で口座が必要になる理由
 

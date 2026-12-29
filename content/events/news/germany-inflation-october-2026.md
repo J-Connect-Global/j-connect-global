@@ -9,7 +9,7 @@ city: "ドイツ全土"
 location: ""
 event_date: "2026年10月統計・2026年11月17日訂正"
 published_at: "2026-11-07"
-updated_at: "2026-11-21"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 next_review: "2027-01-15"
 summary: "連邦統計局が2026年11月17日に訂正した10月の確報では、消費者物価は前年比2.8％上昇、前月比0.1％低下。9月の3.3％から鈍化し、エネルギーは前年比12.7％上昇、食品・エネルギーを除く指数は2.1％でした。家計で確認すべき点を整理します。"
@@ -29,6 +29,12 @@ official_sources:
     url: "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
   - title: "連邦統計局：2026年9月の消費者物価・確定値（10月13日）"
     url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html"
+  - title: "連邦統計局：2026年7月の消費者物価・確報値（8月12日）"
+    url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html"
+  - title: "連邦統計局：2026年8月の消費者物価・確報値（9月10日）"
+    url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_320_611.html"
+  - title: "連邦統計局：2026年11月の消費者物価・確報値（12月10日）"
+    url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
 image: "/assets/img/events/germany-inflation-october-2026.webp"
 image_alt: "食料品の入ったカートと買い物レシートを確認する手元"
 image_caption: "AI生成の編集イメージ。食料品の入ったカートと買い物レシートを確認する手元。"
@@ -53,7 +59,7 @@ image_credit: "J-Connect"
 
 ## 9月から何が変わったか
 
-以下は連邦統計局が公表した前年同月比の変化率です。10月の確報値と、7〜9月の比較値を並べています。
+以下は連邦統計局が公表した前年同月比の変化率です。7月・8月は各月の確報、9月・10月は11月17日の訂正後の確報を使っています。各月の原典は末尾の出典一覧から確認できます。
 
 | 指標 | 7月 | 8月 | 9月 | 10月確報 |
 | --- | ---: | ---: | ---: | ---: |
@@ -118,6 +124,6 @@ image_credit: "J-Connect"
 - [連邦統計局：消費者物価指数](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html)
 - [連邦統計局：2026年9月の消費者物価・確定値（2026年10月13日）](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html)
 
-追記（2026年12月26日）。9月のエネルギー価格の前年比を14.9％から15.1％に訂正しました。10月は12.7％、11月は9.6％です。11月も前年より高く、上昇率が下がった分だけ請求額が減るわけではありません。
+追記（2026年12月29日）。12月10日の11月確報では、総合の前年比は＋2.6％、前月比は−0.5％、食品・エネルギーを除く指数の前年比は＋2.2％でした。総合の上昇率は10月より下がった一方、基調指数は10月の＋2.1％から上がりました。エネルギーの前年比は9月の訂正後＋15.1％、10月＋12.7％、11月＋9.6％です。各指標の動きが異なることに注意してください。
 
 [連邦統計局の11月確報とエネルギー価格の比較](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html)

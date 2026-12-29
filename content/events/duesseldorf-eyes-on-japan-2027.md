@@ -12,9 +12,9 @@ tags: ["デュッセルドルフ","日本映画","Eyes on Japan","2027年1月","
 status: "published"
 published: true
 published_at: "2026-12-20"
-updated_at: "2026-12-28"
-last_verified: "2026-12-27"
-next_review: "2026-12-29"
+updated_at: "2026-12-29"
+last_verified: "2026-12-29"
+next_review: "2027-01-07"
 canonical_url: "/germany/ja/events/duesseldorf-eyes-on-japan-2027/"
 official_url: "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html"
 related_articles: ["japan-day-duesseldorf","bonn-japanese-film-festival","germany-events-2027"]
@@ -71,7 +71,7 @@ image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
 
 ## 上映日程：観たい回を選ぶ
 
-2026年12月27日に総領事館の公式プログラムと3会場の個別案内を再確認しました。時刻は現地時間の開演時刻で、字幕と年齢区分は今回の主催者の案内に基づきます。
+2026年12月29日に総領事館の公式プログラム全22回と3会場の個別案内を再確認しました。時刻は現地時間の開演時刻で、字幕と年齢区分は今回の主催者の案内に基づきます。
 
 :::article-info
 | 日付 | 開演 | 作品・企画 | 会場 | 字幕 | 年齢区分 |
@@ -100,7 +100,7 @@ image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
 | 1/24（日） | 16:00 | 今日も嫌がらせ弁当・食文化紹介 | Black Box | 英 | 18 |
 :::
 
-市立博物館の案内は1月14日の企画を18:00〜21:00、Haus der Universitätは1月22日の上映・専門家トークを18:00〜21:30と案内しています。終了時刻は当日の進行で変わる可能性があります。
+1月14日の市立博物館（18:00〜21:00予定）では、ドキュメンタリーの前に約30分の自由参加のカラオケがあります。1月22日のHaus der Universität（18:00〜21:30予定）では、上映後にハインリヒ・ハイネ大学の現代日本研究所のアンネッテ・シャート＝ザイフェルト教授（Annette Schad-Seifert）との専門家トークが予定されています。終了時刻は当日の進行で変わる可能性があります。
 
 独＝ドイツ語字幕、英＝英語字幕。年齢区分は公式プログラムに掲げられたFSKの数字です。作品の日本国内の区分とは必ずしも同じではありません。特に『仁太坊』はアニメですが、今回の公式案内では18と記載されています。未成年者と参加する場合は、会場の当日の入場条件を必ず確認してください。
 
@@ -120,7 +120,9 @@ image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
 
 ## 1月19日だけは12月28日から予約が必要
 
-EKŌ-Hausでは『仁太坊』の前に三味線の演奏が予定されています。会場の案内では18:00〜20:10、入場無料。12月28日に公式案内で申込開始日を再確認しました。メールを送っても、確認返信を受け取るまでは参加確定ではありません。確認した案内には残席数の記載がないため、会場に確認してください。連絡先・申込条件は[EKŌ-Hausの公式ページ](https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/)で確認してください。
+1月19日のEKŌ-Haus（EKŌ-Saal）では『仁太坊』の前に三味線演奏が予定されています。会場の案内では18:00〜20:10、入場無料。12月29日に公式案内を再確認したところ、メール申込は12月28日から受け付けると案内されています。確認返信を受け取るまでは参加確定ではありません。確認した公式案内には残席数の記載がないため、会場に確認してください。連絡先・申込条件は[EKŌ-Hausの公式ページ](https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/)で確認してください。
+
+通常の見学は2027年1月6日まで冬季休館ですが、1月19日の映画祭企画は別に案内されています。休館中に窓口へ直接行くのではなく、公式の映画申込用メールアドレスを利用し、確認返信を待ちましょう。
 
 宛先は公式案内の bdk@eko-haus.de。件名に「仁太坊」と1月19日の上映日、本文に代表者名と自分を含めた合計人数を書くと、どの回の申込か伝わります。返信が見つからなければ送信済みと迷惑メールを確認し、出発前に会場へ問い合わせてください。メールの書き方は[予約のドイツ語フレーズ](/germany/ja/learn-german/appointment-phrase/)を参考にしてください。
 
@@ -132,11 +134,11 @@ EKŌ-Hausでは『仁太坊』の前に三味線の演奏が予定されてい�
 
 写真：[RalfHuels / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stadtmuseum_D%C3%BCsseldorf_Eingang.jpg)、2010年5月14日撮影、[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。縦横比を維持して縮小・WebP変換。同ライセンス。
 
-Black Boxは旧市街の映画博物館内、市立博物館はBerger Alleeの別施設です。Haus der UniversitätはSchadowplatz、EKŌ-Hausはライン川の西側にあります。同じ映画祭でも場所は一つではないので、地図検索には会場名と住所をセットで使いましょう。出発前に公共交通の当日経路と、必要なら段差のないルート・会場内の車いす対応を確認してください。
+Black Boxは旧市街の映画博物館内、市立博物館の上映室はBerger AlleeにあるIbach-Saalです。Haus der UniversitätはSchadowplatz、EKŌ-Hausはライン川の西側にあり、1月19日の上映室はEKŌ-Saalです。同じ映画祭でも場所は一つではないので、地図検索には会場名と住所をセットで使いましょう。出発前に公共交通の当日経路と、必要なら段差のないルート・会場内の車いす対応を確認してください。
 
 ### 車いすや移動に配慮が必要な方へ
 
-以下は2026年12月28日に確認した各会場の一般的な設備・アクセス案内です。映画祭当日の座席や支援の確保を保証するものではありません。
+以下は2026年12月29日に再確認した各会場の一般的な設備・アクセス案内です。映画祭当日の座席や支援の確保を保証するものではありません。
 
 - Black Box：車いす席は公式案内上1席。通常の券配布とは別に、必要な席や付き添い席を上映前に映画博物館に相談してください。
 - 市立博物館：入口は段差なし（呼び鈴あり）、館内にエレベーターと車いす対応トイレがあります。ただし市の案内ではBerger Alleeの一部の工事により下側の通路が段差のない経路ではなくなっています。CitadellstraßeまたはBäckerstraßeからの経路を検討し、当日の状況を館に確認してください。
@@ -158,15 +160,15 @@ Black Boxは旧市街の映画博物館内、市立博物館はBerger Alleeの�
 
 ## 公式情報・参考ソース
 
-- [在デュッセルドルフ日本国総領事館：第20回日本映画祭の上映日程・入場方法](https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html)（2026年12月27日確認）
-- [EKŌ-Haus：1月19日『仁太坊』の申込と会場](https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/)（2026年12月27日確認）
-- [デュッセルドルフ市：1月14日の市立博物館上映](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/20-japanische-filmtage-eyes-on-japan)（2026年12月27日確認）
-- [ハインリヒ・ハイネ大学：1月22日の上映と専門家トーク](https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf)（2026年12月27日確認）
+- [在デュッセルドルフ日本国総領事館：第20回日本映画祭の上映日程・入場方法](https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html)（2026年12月29日確認）
+- [EKŌ-Haus：1月19日『仁太坊』の申込と会場](https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/)（2026年12月29日確認）
+- [デュッセルドルフ市：1月14日の市立博物館上映](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/20-japanische-filmtage-eyes-on-japan)（2026年12月29日確認）
+- [ハインリヒ・ハイネ大学：1月22日の上映と専門家トーク](https://www.hdu.hhu.de/programm/einzeltermin/termin_filmvorfuehrung-und-fachgespraech-eyes-on-japan-20-japanische-filmtage-duesseldorf)（2026年12月29日確認）
 
-- [デュッセルドルフ映画博物館：Black Boxの座席・車いす席](https://www.duesseldorf.de/filmmuseum/black-box/das-kino)（2026年12月28日確認）
-- [デュッセルドルフ市立博物館：入口・館内設備](https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete/zugaenge)（2026年12月28日確認）
-- [デュッセルドルフ市立博物館：Berger Allee工事・迂回案内](https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete)（2026年12月28日確認）
-- [ハインリヒ・ハイネ大学：会場アクセス・車いす用リフト](https://www.hdu.hhu.de/kontakt)（2026年12月28日確認）
-- [EKŌ-Haus：来館情報・移動に関する相談](https://eko-haus.de/ueber-uns/besucherinfo/)（2026年12月28日確認）
+- [デュッセルドルフ映画博物館：Black Boxの座席・車いす席](https://www.duesseldorf.de/filmmuseum/black-box/das-kino)（2026年12月29日確認）
+- [デュッセルドルフ市立博物館：入口・館内設備](https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete/zugaenge)（2026年12月29日確認）
+- [デュッセルドルフ市立博物館：Berger Allee工事・迂回案内](https://www.duesseldorf.de/stadtmuseum/barrierefreiheit-und-gefluechtete)（2026年12月29日確認）
+- [ハインリヒ・ハイネ大学：会場アクセス・車いす用リフト](https://www.hdu.hhu.de/kontakt)（2026年12月29日確認）
+- [EKŌ-Haus：来館情報・移動に関する相談](https://eko-haus.de/ueber-uns/besucherinfo/)（2026年12月29日確認）
 
 掲載の日時・入場条件は変更されることがあります。直前には総領事館と各会場の最新情報を確認してください。

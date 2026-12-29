@@ -111,7 +111,6 @@
   "ドイツでは、妊婦健診を行う婦人科、妊娠中と産後を支える助産師、実際に出産する病院や助産院が、別々であることが一般的です。一つの施設が妊娠から産後まで自動的に担当するとは限りません。": "In Germany, the gynaecologist who carries out prenatal check-ups, the midwife who supports you during pregnancy and after birth, and the hospital or birth centre where you deliver your baby are often separate providers. You should not assume that one facility will automatically take care of everything from pregnancy through the postpartum period.",
   "この分業は複雑に見えますが、それぞれに役割があります。婦人科は医学的な経過を確認し、助産師は生活や授乳、産後の回復を支え、出産施設は分娩を担います。三者の連絡先を早めに持つことが、安心の土台になります。": "The division of responsibilities may seem complicated, but each provider has a distinct role. The gynaecologist monitors medical progress, the midwife supports everyday life, feeding and postpartum recovery, and the birth facility handles delivery. Having contact details for all three early gives you a solid foundation.",
   "婦人科を予約する": "Book a gynaecologist",
-  "自宅の検査で妊娠が分かったら、婦人科へ連絡します。初診の時期は、最終月経、症状、既往歴によって判断されます。強い腹痛、大量の出血、失神などがある場合は、通常予約を待たず医療機関へ相談してください。": "If a home pregnancy test is positive, contact a gynaecologist. The timing of the first appointment depends on your last menstrual period, symptoms and medical history. Severe abdominal pain, heavy bleeding or fainting require urgent medical attention; do not wait for a routine appointment. Call 112 in a life-threatening emergency.",
   "都市部では新規患者を受け付けていない診療所もあります。見つからないときは、健康保険者の検索、診療予約サービスの116117、近隣の病院を利用します。受診の基本は": "Some practices in cities do not accept new patients. If you have difficulty finding one, use your insurer's search service, the 116117 appointment service or contact a nearby hospital. See the ",
   "病院予約ガイド": "guide to making medical appointments",
   "で説明しています。": " for more information.",
@@ -139,7 +138,6 @@
   "出産前登録の時期と説明会": "Pre-registration timing and information sessions",
   "「希望どおりの出産」を計画することは大切ですが、出産時の安全に応じて方法が変わる余地も残します。希望は優先順位を付け、譲れない点と状況に応じて変えられる点を医療者と共有します。": "Planning for the birth you would like is important, but leave room for changes if safety requires them. Prioritise your preferences, and tell your care team which are most important and which you can adapt to circumstances.",
   "妊娠・出産の主な流れ": "Key stages of pregnancy and childbirth",
-  "医療・助産師・行政を同時に進めます。強い痛み・出血・呼吸困難などは医療機関へ相談してください。": "Medical care, midwife support and paperwork proceed in parallel. Seek medical care promptly for severe pain, bleeding or breathing difficulties; call 112 for a life-threatening emergency.",
   "妊娠判明": "Pregnancy confirmed",
   "Frauenarzt、保険の確認。": "Gynaecologist (Frauenarzt), check insurance.",
   "妊娠中": "During pregnancy",
@@ -259,5 +257,10 @@
   "ドイツのベビーカーの選び方｜5点セット・車との適合・購入チェック": "Choosing a pram in Germany: five-piece sets, car compatibility and buying checklist",
   "NRWでKitaと保育ママを探す｜8月入園が基本・1歳台の枠は少ない【2026年 編集部の照会記録】": "Finding a Kita and childminder in NRW: August entry, limited places for one-year-olds (2026 editorial enquiries)",
   "ドイツの健康保険の選び方｜公的と民間の違い・保険料率14.6%＋追加・加入の流れ": "Choosing health insurance in Germany: statutory and private options, the 14.6% rate plus supplementary contributions, and enrolment",
-  "（2026年12月3日確認）": " (checked 3 December 2026)"
+  "（2026年12月3日確認）": " (checked 3 December 2026)",
+  "自宅の検査で妊娠が分かったら、婦人科へ連絡します。初診の時期は、最終月経、症状、既往歴によって判断されます。妊娠中の出血は少量でも助産師または婦人科に相談してください。月経と同程度以上の出血、出血に伴う強い下腹部痛やめまいがあれば、通常予約を待たず直ちに産科のある病院で診察を受けてください。大量出血、意識消失、重い呼吸困難など命に関わる可能性がある場合は112へ通報してください。": "If a home pregnancy test is positive, contact a gynaecologist. The timing of the first appointment depends on your last menstrual period, symptoms and medical history. Contact your midwife or gynaecologist about any bleeding during pregnancy, even if it is light. If the bleeding is as heavy as a period or heavier, or accompanied by severe lower abdominal pain or dizziness, seek immediate assessment at a hospital with obstetric services rather than waiting for a routine appointment. Call 112 in a potentially life-threatening emergency such as heavy bleeding, loss of consciousness or severe difficulty breathing.",
+  "医療・助産師・行政を同時に進めます。強い痛みや出血は速やかに医療機関で評価を受け、意識消失・大量出血・重い呼吸困難などの緊急時は112へ。": "Arrange medical care, midwife support and administration in parallel. Seek prompt medical assessment for severe pain or bleeding; call 112 for emergencies such as loss of consciousness, heavy bleeding or severe breathing difficulties.",
+  "BIÖG：妊娠中の出血と緊急受診": "BIÖG: bleeding during pregnancy and when to seek urgent care",
+  "連邦保健ポータル：緊急通報と救急外来": "Federal health portal: emergency calls and emergency departments",
+  "（2026年12月29日確認）": "(checked 29 December 2026)"
 }

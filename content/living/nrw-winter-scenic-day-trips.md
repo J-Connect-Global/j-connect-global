@@ -7,7 +7,7 @@ summary: "NRWで冬景色を楽しむ4コース。デュイスブルクの工場
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 next_review: "2027-01-08"
 canonical_url: "/germany/ja/living/nrw-winter-scenic-day-trips/"
@@ -32,6 +32,8 @@ official_sources:
     url: "https://www.nationalpark-eifel.de/de/nationalpark-erleben/gefuehrte-wanderungen/ranger-touren/detail/Rangertour-Wilder-Kermeter-7G/"
   - title: "ヴィンターベルク観光局｜カーラー・アステンのライブカメラ"
     url: "https://www.winterberg.de/service-kontakt/wetter-webcams/"
+  - title: "デュイスブルク北景観公園｜路面・車いす対応駐車区画・設備（2026年12月29日確認）"
+    url: "https://www.landschaftspark.de/besucherinformationen/barrierfreiheit/"
 ---
 
 # デュッセルドルフ発・冬の絶景日帰り4選｜ライン川の展望台、アイフェルの湖、雪の高原へ
@@ -87,15 +89,19 @@ official_sources:
 
 [年末年始の営業と点灯](https://www.landschaftspark.de/news/offnungszeiten-im-dezember-2026/) · [通常の点灯日](https://www.landschaftspark.de/freizeitangebote/lichtinstallation/) · [煙突の色と再点灯](https://www.landschaftspark.de/aktuelles/kaminringe-erhellen-den-lichtermarkt/) · [通常の開館時間](https://www.landschaftspark.de/besucherinformationen/offnungszeiten/)
 
-### ベビーカーなら地上で折り返す
+### 車いすやベビーカーで高炉を地上から見る
 
 正面入口から旧配電所のビジターセンター（Hauptschalthaus）を目印に歩き、明るいうちに帰り道を確かめます。第5高炉の展望台までは鉄階段が252段。上り下りに自信があれば、先に展望台から見た第2高炉を、地上に戻ってから探す楽しみ方もあります。
 
 デュッセルドルフ中央駅からデュイスブルク中央駅へ。路面電車903番で「Landschaftspark-Nord」下車後、入口まで約700mです。歩く距離を減らしたいときは、入口前のバス停「Landschaftspark Haupteingang」に停まる936番の接続も候補です。車なら正面入口向かいの無料駐車場へ。住所は Emscherstraße 71, 47137 Duisburg (Meiderich)。同じ通り名のあるFahrn地区と間違えないようにしましょう。
 
+車いすやベビーカーなら、正面入口から主要エリアを通って第2高炉を地上から見上げ、同じ道を戻る短い散策を候補にしてください。公園は路面が場所によって異なり、主要エリアの外では介助が必要と案内しています。全区間が平坦という意味ではありません。明るいうちに通行状況を確かめ、凍結や段差で難しければ無理に進まず引き返しましょう。
+
+Emscherstraßeの主駐車場とLösorter Straßeの駐車場には、合わせて10台分の車いす利用者向け駐車区画があります。入口までそれぞれ約10m、約50mです。Hauptschalthausの入口は地上と同じ高さで、扉の有効幅は公園の案内で90cm以上。園内には休憩席もありますが、年末年始の休館日は屋内に入れないため注意してください。
+
 ビジターセンターとレストランが休みの日は、園内のトイレの場所も先に確認しておきましょう。公園は、ヒュッテンマガツィーン脇のビオトープにある屋外トイレの冬季利用時間を9〜19時と案内しています。同館の車いす対応トイレは施錠されており、鍵の受取先は正面入口の守衛所です。
 
-[公園のトイレ・車いす対応設備](https://www.landschaftspark.de/besucherinformationen/toiletten/)
+[公園のトイレ・車いす対応設備](https://www.landschaftspark.de/besucherinformationen/toiletten/) · [路面と車いす対応駐車区画](https://www.landschaftspark.de/besucherinformationen/barrierfreiheit/)
 
 [展望台の階段と閉鎖条件](https://www.landschaftspark.de/freizeitangebote/aussichtsplattform/) · [園内の散策路](https://www.landschaftspark.de/freizeitangebote/wanderwege/) · [電車・バスと駐車場](https://www.landschaftspark.de/besucherinformationen/anfahrt/)
 

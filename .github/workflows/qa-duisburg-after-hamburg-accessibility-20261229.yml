@@ -1,0 +1,152 @@
+name: Verify Duisburg accessibility after Hamburg cumulative changes
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-duisburg-after-hamburg-accessibility-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/duisburg-after-hamburg-accessibility-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Verify access guidance and preserve holiday illumination
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = {'assets/data/search-index.json','assets/data/search-index-en.json','sitemap.xml'}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(p in allowed or re.fullmatch(r'germany/(ja|en)/[a-zA-Z0-9_/-]+/index\.html',p) for p in changed), changed
+          expected = json.loads("{\"germany/ja/living/nrw-winter-scenic-day-trips/index.html\":{\"title\":\"デュッセルドルフ発・冬の絶景日帰り4選｜ライン川の展望台、アイフェルの湖、雪の高原へ | J-Connect Germany\",\"h1\":\"デュッセルドルフ発・冬の絶景日帰り4選｜ライン川の展望台、アイフェルの湖、雪の高原へ\",\"texts\":[\"車いすやベビーカーで高炉を地上から見る\",\"車いすやベビーカーなら、正面入口から主要エリアを通って第2高炉を地上から見上げ、同じ道を戻る短い散策を候補にしてください。公園は路面が場所によって異なり、主要エリアの外では介助が必要と案内しています。全区間が平坦という意味ではありません。明るいうちに通行状況を確かめ、凍結や段差で難しければ無理に進まず引き返しましょう。\",\"Emscherstraßeの主駐車場とLösorter Straßeの駐車場には、合わせて10台分の車いす利用者向け駐車区画があります。入口までそれぞれ約10m、約50mです。Hauptschalthausの入口は地上と同じ高さで、扉の有効幅は公園の案内で90cm以上。園内には休憩席もありますが、年末年始の休館日は屋内に入れないため注意してください。\",\"路面と車いす対応駐車区画\",\"1月6日までは園の特別点灯が毎晩あります。1月7日以降に高炉まで照らされる景色を見たいなら、通常の全面点灯日である金〜日曜、祝日またはその前日を選びます。園内レストランは1月13日まで休業なので、暗くなる前に暖かい休憩場所も決めておきましょう。\"],\"sources\":[\"https://www.landschaftspark.de/freizeitangebote/lichtinstallation/\",\"https://www.drachenfelsbahn.de/fahrplan\",\"https://www.nationalpark-eifel.de/de/nationalpark-erleben/barrierefrei-unterwegs/wilder-kermeter-und-wilder-weg/wilder-kermeter/\",\"https://www.winterberg.de/poi-detail/der-kahle-asten-5455\",\"https://www.landschaftspark.de/news/offnungszeiten-im-dezember-2026/\",\"https://www.nationalpark-eifel.de/de/nationalpark-erleben/gefuehrte-wanderungen/ranger-touren/detail/Rangertour-Wilder-Kermeter-7G/\",\"https://www.winterberg.de/service-kontakt/wetter-webcams/\",\"https://www.landschaftspark.de/besucherinformationen/barrierfreiheit/\"]},\"germany/en/living/nrw-winter-scenic-day-trips/index.html\":{\"title\":\"Four Winter Day Trips from Düsseldorf: Rhine Views, Eifel Lakes and Snowy Uplands | J-Connect Germany\",\"h1\":\"Four winter day trips from Düsseldorf: the Rhine, an Eifel lake and snowy uplands\",\"texts\":[\"See the blast furnaces at ground level with a wheelchair or pushchair\",\"With a wheelchair or pushchair, consider a short out-and-back visit from the main entrance through the core area to view blast furnace 2 from ground level. The park warns that surfaces vary and assistance is necessary outside the core area. This does not mean the whole route is level. Check conditions in daylight and turn back if ice or uneven surfaces make the route difficult.\",\"There are ten designated accessible parking spaces in total at the main car park on Emscherstraße and the car park on Lösorter Straße, approximately 10 m and 50 m from the entrance respectively. The Hauptschalthaus entrance is at ground level, with door widths of at least 90 cm according to the park. Seating is available around the site, but the indoor facilities are unavailable on their holiday closure dates.\",\"Path surfaces and accessible parking spaces\",\"The park’s holiday lighting runs every evening through 6 January. From 7 January, choose a Friday, Saturday, Sunday, public holiday or the evening before a public holiday to see the full installation under the usual schedule. The park restaurant is closed through 13 January, so pick somewhere warm to take a break before it gets dark.\"],\"sources\":[\"https://www.landschaftspark.de/freizeitangebote/lichtinstallation/\",\"https://www.drachenfelsbahn.de/fahrplan\",\"https://www.nationalpark-eifel.de/de/nationalpark-erleben/barrierefrei-unterwegs/wilder-kermeter-und-wilder-weg/wilder-kermeter/\",\"https://www.winterberg.de/poi-detail/der-kahle-asten-5455\",\"https://www.landschaftspark.de/news/offnungszeiten-im-dezember-2026/\",\"https://www.nationalpark-eifel.de/de/nationalpark-erleben/gefuehrte-wanderungen/ranger-touren/detail/Rangertour-Wilder-Kermeter-7G/\",\"https://www.winterberg.de/service-kontakt/wetter-webcams/\",\"https://www.landschaftspark.de/besucherinformationen/barrierfreiheit/\"]}}")
+          assert set(expected) <= set(changed), changed
+          registry=json.loads(Path('content/registry/living.json').read_text())
+          entries={x['id']:x for x in registry if x['id']=='S-NRW-WINTER'}
+          assert set(entries)=={'S-NRW-WINTER'}
+          entry=entries['S-NRW-WINTER']
+          assert (entry['published_at'],entry['last_verified'],entry['review']['next_review_due'],len(entry['official_sources']))==('2026-11-29','2026-12-26','2027-01-08',8)
+          assert entry['review']['last_reviewed_at']=='2026-12-26' and entry['updated_at']=='2026-12-29' and entry['status']=='published'
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == want['title'], path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want.get('description', field(old, r'<meta name="description" content="([^"]*)"')), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == want['h1'], path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              if want.get('extraImage'):
+                  from collections import Counter
+                  old_images, new_images = Counter(imgs(old)), Counter(imgs(page))
+                  assert not (old_images - new_images), (path, 'existing images lost')
+                  assert new_images - old_images == Counter([want['extraImage']]), (path, 'unexpected extra images')
+              else:
+                  assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, [x for x in want['texts'] if x not in text])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              if want.get('credit'):
+                  assert {want['credit']['source'],want['credit']['license']} <= links.hrefs and want['credit']['author'] in page, (path, 'photo credit missing')
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          class Body(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=False)
+                  self.depth = 0
+                  self.parts = []
+              def handle_starttag(self, tag, attrs):
+                  if self.depth:
+                      self.parts.append((tag, attrs))
+                      self.depth += int(tag == 'div')
+                  elif tag == 'div' and 'article-body' in dict(attrs).get('class', '').split():
+                      self.depth = 1
+              def handle_endtag(self, tag):
+                  if self.depth:
+                      self.parts.append(('/'+tag,))
+                      self.depth -= int(tag == 'div')
+              def handle_data(self, data):
+                  if self.depth:
+                      self.parts.append((data,))
+              def handle_entityref(self, name):
+                  if self.depth:
+                      self.parts.append(('entity', name))
+              def handle_charref(self, name):
+                  if self.depth:
+                      self.parts.append(('char', name))
+          for path in changed:
+              if path.endswith('/index.html') and path not in expected and '/events/index.html' not in path:
+                  a,b=Body(),Body()
+                  a.feed(git('show','HEAD:'+path).decode())
+                  b.feed(Path(path).read_text())
+                  assert a.parts == b.parts, (path, 'unrelated article body changed')
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

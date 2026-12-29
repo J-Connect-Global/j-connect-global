@@ -130,5 +130,9 @@
   "電話では長い単語を言い切れなくても、先に聞き取れた部分を伝えられます。": "On the phone, start with the part you caught, even if you cannot say the whole word.",
   "「Bestätigung というところは分かりました。書類の正式な名前を教えていただけますか？」": "“I caught the word Bestätigung. What is the document called exactly?”",
   "「その名前を一文字ずつ言っていただけますか？」。聞いた名前をメモし、案内の表記と照らし合わせます。": "“Could you spell the name for me?” Write it down and compare it with the wording on the website.",
-  "ベルリン市の住民登録案内": "Berlin’s residence registration guide"
+  "ベルリン市の住民登録案内": "Berlin’s residence registration guide",
+  "聞き取った予約を変更するときの練習": "Practise changing an appointment you have heard",
+  "架空の予約で「Der Termin ist am Mittwoch, dem 15., um halb zehn.」と聞いたとします。halb zehn は9時30分です。15日・水曜・9時30分を別々にメモし、予定表と照らし合わせてください。": "Imagine you hear “Der Termin ist am Mittwoch, dem 15., um halb zehn.” for a fictional appointment. Halb zehn means 9:30. Write down the 15th, Wednesday and 9:30 separately, then compare them with your calendar.",
+  "その時間に行けない場合は「Leider kann ich um 9:30 Uhr nicht kommen. Wäre ein Termin am Nachmittag möglich?（残念ながら9時30分には行けません。午後の予約は可能ですか）」と答えます。変更を希望するだけで予約が変更されたと考えず、新しい日時と場所を相手の返答から確認しましょう。": "If you cannot make that time, answer “Leider kann ich um 9:30 Uhr nicht kommen. Wäre ein Termin am Nachmittag möglich?” (Unfortunately I cannot come at 9:30. Would an afternoon appointment be possible?). Requesting a change does not itself confirm a new booking; check the new date, time and location in the reply.",
+  "最終更新: 2026-12-29": "Last updated: 29 December 2026"
 }

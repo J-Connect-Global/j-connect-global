@@ -11,7 +11,7 @@ last_verified: "2026-12-26"
 tags: ["子育て","Kita","A1"]
 canonical_url: "/germany/ja/learn-german/parenting-phrases/"
 image_caption: "AI生成の編集イメージ。ドイツの保育施設で保育者と会話する日本人の親子。"
-updated_at: "2026-12-26"
+updated_at: "2026-12-29"
 image: "/assets/img/learn-german/parenting-phrases.webp"
 image_alt: "ドイツの保育施設で保育者と会話する日本人の親子"
 image_credit: "J-Connect"
@@ -179,6 +179,12 @@ image_credit: "J-Connect"
 - 迎えに来る時間を自分の予定に置き換え、時刻を一回声に出す。
 - 体調、睡眠、持ち物を一文ずつ伝えられるようにする。
 - お迎えの変更を練習する。まず「Heute holt [Name] mein Kind um [Uhrzeit] ab.（今日は［名前］が［時刻］に迎えに行きます）」と伝え、「Was muss ich dafür vorab bei Ihnen hinterlegen?（事前にそちらへ何を届け出ればよいですか？）」と園の手順を確認する。
+
+### お迎え時の返答を自分の言葉で確認する
+
+架空の会話で保育者から「Sie hat heute wenig gegessen, aber gut geschlafen.」と言われたら、食事は少なかった一方で、よく眠ったと読み取れます。食事と睡眠を一つの情報にまとめず、それぞれ確認しましょう。
+
+「Habe ich richtig verstanden: Sie hat wenig gegessen, aber gut geschlafen?（食事は少なかったけれど、よく眠ったということで合っていますか）」と復唱します。そのあと「Wann hat sie zuletzt etwas gegessen?（最後に何か食べたのはいつですか）」と、知りたい点を一つだけ追加します。練習では主語や時刻を変えてみましょう。
 
 ## 関連記事
 

@@ -6,8 +6,8 @@ category: "経済"
 title: "ドイツの11月輸入物価は11.3％上昇｜輸入電力の価格は2倍超、家庭の電気代はなぜ下落？"
 summary: "輸入電力の価格は前年同月比132.5％上昇し、家庭向けの電気料金は3.9％下落。12月23日発表のドイツの統計を、年次精算書の計算例やクリスマスの食材の値動きから読み解きます。"
 official_sources:
-  - title: "ドイツ連邦統計局｜11月の輸入・輸出物価、12月23日発表（第455号）（2026年12月23日確認）"
-    url: "https://www.destatis.de/EN/Press/2026/12/PE26_455_614.html"
+  - title: "ドイツ連邦統計局｜11月の輸入・輸出物価、12月23日発表（第455号、ドイツ語正本）（2026年12月27日確認）"
+    url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html"
   - title: "ドイツ連邦統計局｜11月の消費者物価、12月10日発表（第429号）（2026年12月23日確認）"
     url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
   - title: "ドイツ連邦ネットワーク庁｜電気料金の内訳、従量単価、基本料金と概算払い（2026年12月23日確認）"
@@ -27,10 +27,10 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-12-23"
-updated_at: "2026-12-23"
+updated_at: "2026-12-29"
 last_verified: "2026-12-23"
 canonical_url: "/germany/ja/events/news/germany-import-prices-november-2026/"
-official_url: "https://www.destatis.de/EN/Press/2026/12/PE26_455_614.html"
+official_url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html"
 image: "/assets/images/living/hamburg-burchardkai-cargo-2023.webp"
 image_alt: "夕暮れのハンブルク港に並ぶコンテナ船とクレーン"
 image_caption: "ハンブルク港のコンテナ埠頭、ブルヒャルトカイ（Burchardkai）に並ぶ貨物船。2023年の資料写真。"
@@ -111,6 +111,8 @@ image_credit: "Shotbyp4ul · CC BY-SA 4.0"
 仮に月80ユーロを12回払っていたら、支払済みは960ユーロです。年額944ユーロの家には16ユーロが戻り、1,072ユーロの家は112ユーロを追加で払う計算です。同じ料金プランでも、精算書の最後に出る金額はここまで違います。
 
 実際の精算書では、最初に請求期間と検針値を見ます。引っ越しをした年は12か月分がそろわないことがあります。途中で価格が変わった場合は、期間ごとに使った量と単価を掛け合わせます。最後に、契約先が計上した概算払いの合計を口座の引き落とし履歴と見比べてください。
+
+検針値や支払済みの金額が手元の記録と合わないときは、[電気の請求に違和感があるときの確認手順](/germany/ja/living/electricity-internet-contracts-germany/#請求に違和感があるとき)を参照してください。精算書が電気代と暖房費のどちらを示すか迷ったら、[請求書に出るドイツ語と費目](/germany/ja/living/germany-heating-ventilation-mold-guide/#請求書はこのドイツ語を確認)から確認できます。
 
 ## 給油と暖房では、下がったと感じにくい理由
 

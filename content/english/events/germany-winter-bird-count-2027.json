@@ -1,6 +1,7 @@
 {
+  "2026年12月29日時点で、LBVの報告フォームには2026年版の終了案内が表示されていました。1月8日以降に参加案内からフォームを開き直し、2027年版であることを確認してから提出してください。受付前なら記録を手元に残しましょう。": "On 29 December 2026, the LBV reporting form still displayed the notice closing the 2026 count. Reopen it from the official participation guide on or after 8 January and verify that it is the 2027 form before submitting. Keep your notes if submissions are not yet open.",
   "ドイツの冬の野鳥観察2027｜1月8〜10日、親子で参加する全国一斉調査「Stunde der Wintervögel」": "Germany’s 2027 Winter Bird Count: A family-friendly nationwide survey on 8–10 January",
-  "2027年1月8〜10日のドイツ全国野鳥調査。庭・ベランダ・公園で1時間、種類ごとの同時最大数を数え、1月18日までに報告する方法を初心者や親子向けに解説します。": "Join Germany's winter bird survey on 8–10 January 2027. Spend one hour in a garden, on a balcony or in a park, record the highest number of each species seen at once, and submit your results by 18 January.",
+  "2027年1月8〜10日のドイツ全国野鳥調査。庭・ベランダ・公園で1時間、種類ごとの同時最大数を数え、観察地点に応じた主催者へ報告する方法を初心者や親子向けに解説します。": "Join Germany’s winter bird survey on 8–10 January 2027. Spend one hour in a garden, on a balcony or in a park, record the highest number of each species seen at once, and report to the organiser responsible for your observation location.",
   "季節行事": "Seasonal events",
   "ドイツ全土": "Throughout Germany",
   "庭・ベランダ・公園など": "Gardens, balconies, parks and similar places",
@@ -13,7 +14,7 @@
   "2027年": "2027",
   "NABU：2027年の開催日・参加方法・数え方（2026年12月20日確認）": "NABU: 2027 dates, participation and counting instructions (checked 20 December 2026)",
   "NABU NRW：2027年の冬の野鳥調査・報告期限（2026年12月20日確認）": "NABU NRW: winter bird count 2027 and submission deadline (checked 20 December 2026)",
-  "LBV：2027年の調査方法・報告（2026年12月20日確認）": "LBV: 2027 survey instructions and reporting (checked 20 December 2026)",
+  "LBV：2027年バイエルン州のオンライン・郵送・ファクス報告（2026年12月29日確認）": "LBV: online, postal and fax reporting in Bavaria for 2027 (checked 29 December 2026)",
   "NAJU：子ども・学校向け観察資料（2026年12月20日確認）": "NAJU: observation resources for children and schools (checked 20 December 2026)",
   "雪の枝にとまるシジュウカラ（2014年、ベルリン）": "Great tit on a snowy branch (Berlin, 2014)",
   "2014年1月27日、ベルリン植物園で撮影。2027年の調査記録ではありません。": "Photographed at Berlin Botanical Garden on 27 January 2014. This is not a record of the 2027 survey.",
@@ -34,7 +35,7 @@
   "費用": "Cost",
   "参加無料。道具の購入は必須ではない": "Free to participate; no equipment purchase is required",
   "報告": "Reporting",
-  "NRWなどバイエルン州外はNABU、バイエルン州はLBVへ。NABUの報告期限は1月18日": "Submit to NABU outside Bavaria, including NRW; in Bavaria, use LBV. NABU's reporting deadline is 18 January.",
+  "バイエルン州外はNABU（1月18日締切）。バイエルン州はLBV（オンラインは1月8日から、郵送は1月18日まで）": "Outside Bavaria, submit to NABU by 18 January. In Bavaria, use LBV: online submissions open on 8 January and the postal deadline is 18 January.",
   "あなたはどのケース？": "Which situation applies to you?",
   "状況": "Situation",
   "おすすめの観察方法": "Suggested approach",
@@ -62,7 +63,7 @@
   "NABUの参加・報告ページ": " the NABU reporting page",
   "、バイエルン州は": ". In Bavaria, use",
   "LBVの参加・報告ページ": " the LBV reporting page",
-  "へ。観察場所・時間・種類別の数を入力し、1月18日までに提出してください。バイエルン州のオンライン受付は1月8日開始です。": ". Enter your location, observation time and counts by species, and submit by 18 January. Bavaria’s online form opens on 8 January.",
+  "へ。記録した観察地点・時間・種類ごとの数を用意します。NABUの締切は1月18日です。LBVのオンライン受付は1月8日開始。郵送は1月18日までで、公式案内にはファクスの提出先も載っています。": ". Have the location, time and counts by species ready. The NABU deadline is 18 January. LBV opens online submissions on 8 January, accepts postal submissions until 18 January and lists a fax number on its official page.",
   "数え方の例：合計ではなく、同時に見えた最多数": "Counting example: the highest number together, not the total",
   "次は編集部が考えた説明用の架空の記録です。実際の調査結果ではありません。": "This fictional example was created by our editors to explain the method; it is not actual survey data.",
   "時刻": "Time",
@@ -127,7 +128,7 @@
   "3日間": "Three days",
   "ドイツの冬の野鳥観察2027｜1月8〜10日、親子で参加する全国一斉調査「Stunde der Wintervögel」 | J-Connect Germany": "Germany’s 2027 Winter Bird Count: A family-friendly nationwide survey on 8–10 January | J-Connect Germany",
   "住宅地やその周辺の公園など、見渡せる一角を選び、日付、開始時刻、観察場所を記録します。鳥を追って歩き回るのではなく、同じ場所を見続けます。住宅地外の森林・野原などは原則対象外ですが、住居から直接見える林縁や水辺などは観察対象にできます。": "Choose a spot with a clear view in a residential area or nearby park, and record the date, start time and location. Stay in one place rather than following birds on a walk. Forests and fields outside settled areas are generally excluded; woodland edges or watersides directly visible from an inhabited house can be counted.",
-  "集計するのは1時間に現れた鳥の延べ羽数ではなく、種類ごとに同時に見えた最大羽数です。参加するために野鳥の専門知識は必要ありません。NABUは2027年版の公式ページでオンライン報告を案内しており、NABU NRWは報告期限を1月18日と案内しています。バイエルン州では1月8日からLBVのオンライン報告が始まり、郵送報告の期限は1月18日です。オンライン以外の詳しい方法は地域の公式案内で確認してください。": "Record the highest number of individuals of each species you see together, not the total number of sightings over the hour. You do not need specialist knowledge. NABU’s 2027 action page explains online reporting; NABU NRW confirms the 18 January deadline. LBV opens online reporting in Bavaria on 8 January and the postal reporting deadline is 18 January. Consult your regional organiser for detailed offline reporting options.",
+  "1時間に現れた鳥を足し上げず、種類ごとに同時に見えた最大羽数を記録します。報告先は観察地点の州で選びます。たとえばNRWからバイエルン州へ旅行して現地で数えた場合は、バイエルン州のLBVへ送ります。": "For each species, record the largest number you see at the same time during your hour. Choose the reporting service by where you counted. If you live in NRW but count birds while visiting Bavaria, report those observations to LBV.",
   "／ 作者：Evas-naturfotografie ／ 利用条件：": " / Author: Evas-naturfotografie / License: ",
   "／ 加工：トリミング・縮小・WebP/JPEG変換。同じCC BY-SA 4.0で掲載。2014年1月27日撮影。": " / Modifications: cropped, resized and converted to WebP/JPEG; same CC BY-SA 4.0 license. Photo taken on 27 January 2014.",
   "／ 作者：Stephan Sprinz ／ 利用条件：": " / Author: Stephan Sprinz / License: ",
@@ -139,5 +140,6 @@
   "飛んで通り過ぎる鳥も、住宅地で決めた観察地点から種類を見分けられれば数えられます。普段は見かける鳥でも、その1時間に見なかったものは含めません。3日間のうち複数回参加するなら、別々の地点を選び、1時間ごとに結果を分けて報告します。珍しい鳥を見かけたときは、無理に近づかず写真を撮っておくと、主催者が記録を確認する際の手掛かりになります。": "Birds flying past also count if you can identify the species from your chosen observation point in a built-up area. Do not include birds you normally see but did not observe during that hour. If you take part more than once over the three days, choose different locations and submit a separate report for each hour. For an unusual sighting, a photograph taken without getting too close can help the organisers check the record.",
   "絵入りのカウント用紙にはよく見かける冬鳥15種類が載っており、種類ごとに最多数を記録できます。年度共通の観察用紙なので、2027年の日程・報告方法は上記の当年の公式案内を確認してください。": "The illustrated counting sheet shows 15 common winter birds and has space for each species' maximum count. It is a reusable observation aid; use the current 2027 organiser information above for the dates and reporting instructions.",
   "観察前に印刷：絵入りカウント用紙（PDF）": "Print before watching: illustrated counting sheet (PDF)",
-  "似ている野鳥の見分け方": "How to distinguish similar-looking birds"
+  "似ている野鳥の見分け方": "How to distinguish similar-looking birds",
+  "LBV：オンライン報告フォーム（2026年版終了表示を2026年12月29日確認）": "LBV: online reporting form (2026 closure notice observed on 29 December 2026)"
 }

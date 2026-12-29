@@ -7,7 +7,7 @@ summary: "12月25日も屋台が開く街、年始までスケートができる
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-11-29"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 next_review: "2026-12-30"
 canonical_url: "/germany/ja/living/europe-christmas-cities-from-nrw/"
@@ -28,6 +28,10 @@ official_sources:
     url: "https://noel.strasbourg.eu/foire-aux-questions/"
   - title: "www.visitbruges.be｜市観光局のマーケット案内"
     url: "https://www.visitbruges.be/en/winter-glow/christmas-markets"
+  - title: "Visit Bruges｜大みそかの夜間交通と1月2・3日の割引券（2026年12月29日確認）"
+    url: "https://www.visitbruges.be/en/winter-glow/mobility"
+  - title: "Visit Bruges｜1月30・31日のウミの行列（2026年12月29日確認）"
+    url: "https://www.visitbruges.be/en/winter-glow/winter-giant"
 ---
 
 # クリスマスに訪れたいヨーロッパの街3選｜マーストリヒト・ストラスブール・ブルージュ
@@ -83,6 +87,14 @@ official_sources:
 
 市の冬イベント「Wintergloed」全体は1月31日まで。**屋台とリンクは1月3日で終了**するので、1月後半の旅行で同じ内容は楽しめません。小さな子と午前に着く日は、11時から開く屋台の前にリンクに寄る手もあります。[市観光局のマーケット案内](https://www.visitbruges.be/en/winter-glow/christmas-markets) ／ [リンクの営業時間・料金](https://www.visitbruges.be/en/winter-glow/ice-rink) ／ [駐車場別のバス系統・所要時間](https://www.visitbruges.be/en/winter-glow/mobility)
 
+### 大みそか・年始・1月末で帰り方と見どころを変える
+
+大みそかのブルージュではDe Lijnの特別夜間便が12月31日20時から1月1日7時まで無料です。宿や駐車場への経路は、実際の帰宅日と時刻で検索してください。1月2日・3日はブルージュ市内と対象の周辺自治体へ往復1ユーロの割引券があります。De Lijnのアプリまたはウェブで購入でき、ベルギーの携帯番号ならSMSでも購入できます。
+
+屋台とリンクが閉まったあと、1月30日と31日には大きな操り人形「ウミ」の無料の行列が予定されています。30日は19時にクライスポールト門（Kruispoort）を出発、19時45分ごろブルク広場（Burg）へ。31日は17時30分にザント広場（’t Zand）を出発、18時15分ごろブルク広場へ到着予定です。出発地点から歩くか、宿に近ければ広場で待つと移動を減らせます。
+
+[Visit Brugesの年末年始交通と割引券](https://www.visitbruges.be/en/winter-glow/mobility) ／ [ウミの行列の時刻と経路](https://www.visitbruges.be/en/winter-glow/winter-giant)（2026年12月29日確認）
+
 ## 予約前にスマートフォンへ保存するもの
 
 1. **往復それぞれの列車かP+Rの詳細。** 目的地は街の名前だけでなく「Maastricht」「Strasbourg」「Brugge」の駅名で検索。夕食後に帰る人は、国際列車だけでなく会場から駅・駐車場へ戻る区間も保存します。
@@ -91,4 +103,4 @@ official_sources:
 
 滞在を延ばすなら[ストラスブール旧市街の1泊2日ルート](/germany/ja/living/strasbourg-weekend-trip/)と[ブリュッセルの週末ガイド](/germany/ja/living/brussels-weekend-trip/)へ。近場を日帰りで巡る場合は[NRWと近隣国のクリスマスマーケット比較](/germany/ja/events/nrw-christmas-market-day-trips-2026/)も参考になります。
 
-開催日・料金・アクセスは2026年11月29日に主催者、自治体、観光局、交通事業者の案内を確認しました。
+2026年11月29日に開催日・料金・アクセスを確認し、12月29日にVisit Brugesの案内に基づき年末年始の交通と1月末の催しを追記しました。

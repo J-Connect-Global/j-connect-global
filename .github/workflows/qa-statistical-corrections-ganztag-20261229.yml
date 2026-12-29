@@ -1,0 +1,116 @@
+name: Verify six bilingual statistical corrections and childcare entitlement
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-statistical-corrections-ganztag-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/statistical-corrections-ganztag-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Record regenerated public files and verify six bilingual statistical corrections and childcare entitlement
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = set(json.loads("[\"germany/ja/events/news/germany-inflation-july-2026/index.html\",\"germany/en/events/news/germany-inflation-july-2026/index.html\",\"germany/ja/events/news/germany-bureaucracy-costs-2026/index.html\",\"germany/en/events/news/germany-bureaucracy-costs-2026/index.html\",\"germany/ja/events/news/germany-gdp-q2-2026/index.html\",\"germany/en/events/news/germany-gdp-q2-2026/index.html\",\"germany/ja/events/news/germany-flight-prices-2026/index.html\",\"germany/en/events/news/germany-flight-prices-2026/index.html\",\"germany/ja/events/news/germany-import-prices-june-2026/index.html\",\"germany/en/events/news/germany-import-prices-june-2026/index.html\",\"germany/ja/events/news/ganztag-primary-school-nrw-2026/index.html\",\"germany/en/events/news/ganztag-primary-school-nrw-2026/index.html\",\"assets/data/search-index-en.json\",\"assets/data/search-index.json\",\"germany/ja/events/index.html\",\"germany/en/events/index.html\",\"germany/ja/events/news/index.html\",\"germany/en/events/news/index.html\",\"germany/ja/index.html\",\"germany/en/index.html\",\"sitemap.xml\"]"))
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert set(changed) <= allowed, changed
+          expected = json.loads("{\"germany/ja/events/news/germany-inflation-july-2026/index.html\":{\"texts\":[\"ドイツ連邦統計局の8月12日の確報では、2026年7月の消費者物価指数は前年同月比で\",\"2026年7月確報値\",\"しました。エネルギーは前年同月比8.3％、食品は0.4％、食品とエネルギーを除いた指数は2.4％の上昇です。エネルギー全体には自動車燃料も含まれます。家庭用エネルギーは同1.4％低下した一方、暖房用軽油は34.7％上昇しました。電気・ガス・暖房用軽油を一括りにして家計を計算しないことが重要です。\",\"2026年7月の消費者物価には8月12日公表の確報を使用しています。個別契約の料金や条件は契約先で確認してください。\"],\"sources\":[\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_270_611.html\",\"https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Prices/Consumer-Price-Index/_node.html\",\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html\"]},\"germany/en/events/news/germany-inflation-july-2026/index.html\":{\"texts\":[\"In its final release on 12 August, Germany's Federal Statistical Office confirmed that July consumer prices were\",\"Final figure for July 2026\",\". Energy prices rose 8.3% year on year, food rose 0.4%, and the index excluding food and energy rose 2.4%. The energy category includes vehicle fuel. Household energy was 1.4% cheaper overall, while heating oil was 34.7% more expensive. Calculate electricity, gas and heating oil separately when reviewing your budget.\",\"This article uses the final July consumer price figures published on 12 August. Check individual prices and contract terms with your provider.\"],\"sources\":[\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_270_611.html\",\"https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Prices/Consumer-Price-Index/_node.html\",\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html\"]},\"germany/ja/events/news/germany-bureaucracy-costs-2026/index.html\":{\"texts\":[\"ドイツ連邦銀行の2026年7月月報は、企業オンラインパネル（BOP-F）で約7,000社に尋ねた調査を基に、会社が報告する手続き負担の売上高比が2022年の約5％から2024年の約7％へ増えたと推計しました。税務・財務報告、雇用、環境、データ保護などが関連する分野です。\"],\"sources\":[\"https://publikationen.bundesbank.de/publikationen-en/reports-studies/monthly-reports/monthly-report-july-2026-1003480?article=bureaucratic-burdens-in-germany-s-corporate-sector-causes-and-effects-1001558\",\"https://www.bundesbank.de/de/aufgaben/themen/bundesbank-monatsbericht-buerokratiekosten-in-deutschland-messbar-gestiegen-1004094\"]},\"germany/en/events/news/germany-bureaucracy-costs-2026/index.html\":{\"texts\":[\"The Bundesbank's July 2026 Monthly Report drew on a survey of around 7,000 companies in its online business panel (BOP-F). It estimated that the administrative burden reported by firms increased from about 5% of annual turnover in 2022 to about 7% in 2024. The areas involved include tax and financial reporting, employment, environmental requirements and data protection.\"],\"sources\":[\"https://publikationen.bundesbank.de/publikationen-en/reports-studies/monthly-reports/monthly-report-july-2026-1003480?article=bureaucratic-burdens-in-germany-s-corporate-sector-causes-and-effects-1001558\",\"https://www.bundesbank.de/de/aufgaben/themen/bundesbank-monatsbericht-buerokratiekosten-in-deutschland-messbar-gestiegen-1004094\"]},\"germany/ja/events/news/germany-gdp-q2-2026/index.html\":{\"texts\":[\"7月30日の速報では前期比0.2％増でしたが、8月25日の詳細発表で0.3％増に改定されました。前年同期比（価格・暦調整済み）も0.9％増から1.0％増へ改定されました。下の表は詳細発表の数字です。9月30日の訂正は国民所得の計算に関するものです。\",\"この記事は、ドイツの国内総生産（GDP）が2026年4〜6月期に0.3％増えたという改定後の数字を、働く人や家庭の暮らしに引き寄せて読むための解説です。「景気が良くなったのか」「求人や給料もすぐ増えるのか」が気になる人に向け、数字が示すことと示さないことを分けます。\",\"ドイツ連邦統計局の8月25日の詳細発表によると、2026年第2四半期の実質GDPは前期比で0.3％増（価格・季節・暦調整済み）、前年同期比で1.0％増（価格・暦調整済み）でした。\",\"詳細発表では、輸出の動きが成長の主な要因と説明されています。速報後に小売・卸売の売上高や6月の商品輸出の情報が加わり、見通しが上方修正されました。GDPの伸びは、国内の家計消費や全産業が同じように伸びたことを意味しません。\",\"GDPは、国内で一定期間に生み出された物やサービスの付加価値をまとめた数字です。国全体の活動が前の四半期より少し拡大したことは分かりますが、すべての会社、地域、家庭が0.3％豊かになったという意味ではありません。\",\"現在の仕事に不安がある人も、0.3％という一つの数字から退職や大きな買い物を急がないでください。会社からの説明、労働時間、受注、組織変更など自分に近い情報と合わせて判断します。\",\"2026年4〜6月期の詳細発表で示された0.3％増は、ドイツ経済が前期よりわずかに拡大したことを示します。好景気の宣言でも、各家庭の収入予測でもありません。国全体の方向を知る材料として受け止め、仕事は業界と求人、家計は賃金と物価という、より身近な数字で判断してください。\",\"本記事は8月25日の詳細発表に基づきます。国民経済計算は後続の発表で改定される可能性があり、個別の雇用・投資・家計判断を保証するものではありません。\",\"8月25日の詳細発表\"],\"sources\":[\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_269_811.html\",\"https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/National-Accounts-Domestic-Product/_node.html\",\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_303_811.html\"]},\"germany/en/events/news/germany-gdp-q2-2026/index.html\":{\"texts\":[\"The 30 July flash estimate put quarterly growth at 0.2%; the detailed release on 25 August revised it to 0.3%. Year-on-year growth, adjusted for prices and calendar effects, was also revised from 0.9% to 1.0%. The table uses the detailed release. The 30 September correction concerned the calculation of national income.\",\"Germany's real GDP grew 0.3% in the second quarter of 2026 after the revision. Does this mean job openings or salaries will rise? Here is how to read the figure and which indicators come closer to the decisions workers and households face.\",\"According to the detailed Destatis release of 25 August, real GDP in Q2 2026 rose 0.3% quarter on quarter (price-, seasonally and calendar-adjusted) and 1.0% year on year (price- and calendar-adjusted).\",\"Destatis attributed growth mainly to exports in the detailed release. Additional retail and wholesale turnover data and information about June goods exports led to an upward revision. Aggregate GDP growth does not mean household consumption or every industry grew at the same pace.\",\"GDP measures the value added by goods and services produced in a country over a given period. Economic output grew slightly from the previous quarter. This does not imply that every company, region or household became 0.3% better off.\",\"If your job feels uncertain, do not base resignation or a major purchase on a single 0.3% figure. Consider company announcements, working hours, orders and organisational changes.\",\"The detailed 0.3% figure for April to June shows a small expansion from the previous quarter. It is not a declaration of prosperity or a forecast of household income. Use it for national context; look at sector-specific hiring for job decisions and wages and prices for household budgets.\",\"This article uses the detailed release of 25 August. National accounts may be revised in later releases; aggregate data cannot predict an individual's employment, investment or household finances.\",\"Detailed release, 25 August\"],\"sources\":[\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_269_811.html\",\"https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/National-Accounts-Domestic-Product/_node.html\",\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_303_811.html\"]},\"germany/ja/events/news/germany-flight-prices-2026/index.html\":{\"texts\":[\"しました。国内線は9.5％上昇しました。国際線の地域別の数字はエコノミークラスに限った集計で、欧州内国際線は11.5％、アジア・オーストラリア方面は4.9％の上昇でした。\",\"欧州内国際線（エコノミー）\",\"アジア・オーストラリア方面（エコノミー）\"],\"sources\":[\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_N047_61.html?nn=2110\"]},\"germany/en/events/news/germany-flight-prices-2026/index.html\":{\"texts\":[\"in the first half of 2026 compared with a year earlier. Domestic fares rose 9.5%. The destination-specific international figures cover economy class: fares within Europe rose 11.5%, and those to Asia and Australia rose 4.9%.\",\"International flights within Europe (economy)\",\"Flights to Asia and Australia (economy)\"],\"sources\":[\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_N047_61.html?nn=2110\"]},\"germany/ja/events/news/germany-import-prices-june-2026/index.html\":{\"texts\":[\"6月の輸入農産物は前年同月比6.5％低下し、輸入食品は6.4％低下しました。別々に集計された輸入段階の指数です。加工、冷蔵、包装、人件費、店舗費用が上がれば、レシートの合計は下がらないことがあります。季節や産地も異なるため、よく買う品目を数か月で比べるほうが役立ちます。\",\"輸入農産物\",\"輸入食品\"],\"sources\":[\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_268_614.html\",\"https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Prices/Import-Export-Prices/_node.html\"]},\"germany/en/events/news/germany-import-prices-june-2026/index.html\":{\"texts\":[\"In June, agricultural import prices fell 6.5% from a year earlier and food import prices fell 6.4%. They are separate indices measured at the import stage. Processing, refrigeration, packaging, labour and premises costs can still keep retail bills high. Season and origin also matter, so compare items you buy regularly over several months.\",\"Imported agricultural products\",\"Imported food\"],\"sources\":[\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_268_614.html\",\"https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Prices/Import-Export-Prices/_node.html\"]},\"germany/ja/events/news/ganztag-primary-school-nrw-2026/index.html\":{\"texts\":[\"社会法典第8編第24条第4項と第7条第4項により、法的権利は月曜から金曜（法定祝日を除く）に1日8時間で、授業時間も含まれます。たとえば朝8時から授業が始まるなら、全体として午後4時ごろまでが一つの目安です。必要に応じた8時間を超える保育の提供も法律に規定されていますが、時間帯や利用できる施設は自治体に確認してください。\",\"休暇中も権利の対象ですが、社会法典第8編第24条第4項は州法による閉所期間を認めています。NRWの児童・青少年援助法施行法第30条では、学校休暇中に1学年度につき合計4週間以内の閉所期間を設定できます。公共または認定民間の青少年援助機関による休暇中のプログラムも権利を満たす場合があります。年度ごとの具体的な閉所日、休暇中の預かり先、代替案は学校と自治体の青少年局（Jugendamt）に確認してください。\"],\"sources\":[\"https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2448548\",\"https://www.bundesregierung.de/breg-de/aktuelles/recht-auf-ganztagsfoerderung-2386432\",\"https://www.schulministerium.nrw/ganztag-im-primarbereich\",\"https://www.schulministerium.nrw/faq-gemeinsamer-ogs-erlass\",\"https://familienportal.de/familienportal/meta/aktuelles/aktuelle-meldungen/rechtsanspruch-auf-ganztagsbetreuung-ab-2026-beschlossen-185662\",\"https://www.gesetze-im-internet.de/sgb_8/__24.html\",\"https://www.gesetze-im-internet.de/sgb_8/__7.html\",\"https://recht.nrw.de/gvnrw/2026-s525/\"]},\"germany/en/events/news/ganztag-primary-school-nrw-2026/index.html\":{\"texts\":[\"Sections 24(4) and 7(4) of Book VIII of the Social Code provide an entitlement to eight hours each day from Monday to Friday, excluding public holidays. School lessons count towards the eight hours. If school begins at 8 am, 4 pm is an illustrative end time. The law also requires provision beyond eight hours according to need; check availability, location and hours with your municipality.\",\"The entitlement also covers school holidays, but section 24(4) allows closures under state law. Section 30 of NRW's implementing law permits up to four weeks of closure during school holidays per school year. Holiday programmes run by public or recognised independent youth welfare providers can also fulfil the entitlement. Ask the school and municipal youth welfare office (Jugendamt) about the actual closure dates, holiday care location and alternatives.\"],\"sources\":[\"https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2448548\",\"https://www.bundesregierung.de/breg-de/aktuelles/recht-auf-ganztagsfoerderung-2386432\",\"https://www.schulministerium.nrw/ganztag-im-primarbereich\",\"https://www.schulministerium.nrw/faq-gemeinsamer-ogs-erlass\",\"https://familienportal.de/familienportal/meta/aktuelles/aktuelle-meldungen/rechtsanspruch-auf-ganztagsbetreuung-ab-2026-beschlossen-185662\",\"https://www.gesetze-im-internet.de/sgb_8/__24.html\",\"https://www.gesetze-im-internet.de/sgb_8/__7.html\",\"https://recht.nrw.de/gvnrw/2026-s525/\"]}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == field(old, r'<title>(.*?)</title>'), path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want.get('description', field(old, r'<meta name="description" content="([^"]*)"')), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              if want.get('extraImage'):
+                  from collections import Counter
+                  old_images, new_images = Counter(imgs(old)), Counter(imgs(page))
+                  assert not (old_images - new_images), (path, 'existing images lost')
+                  assert new_images - old_images == Counter([want['extraImage']]), (path, 'unexpected extra images')
+              else:
+                  assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, [x for x in want['texts'] if x not in text])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              if want.get('credit'):
+                  assert {want['credit']['source'],want['credit']['license']} <= links.hrefs and want['credit']['author'] in page, (path, 'photo credit missing')
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

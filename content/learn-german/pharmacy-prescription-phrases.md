@@ -9,7 +9,7 @@ tags: ["薬局", "処方箋", "E-Rezept", "薬", "A1", "A2"]
 status: "published"
 published: true
 published_at: "2026-08-01"
-updated_at: "2026-12-28"
+updated_at: "2026-12-29"
 last_verified: "2026-08-01"
 canonical_url: "/germany/ja/learn-german/pharmacy-prescription-phrases/"
 image_alt: "ドイツの薬局で電子健康保険証を提示し薬剤師から薬の説明を受ける様子"
@@ -24,6 +24,8 @@ official_sources:
     url: "https://www.bundesgesundheitsministerium.de/e-rezept/faq-e-rezept-egk/"
   - title: "116117：医師の当番サービスと救急番号の使い分け"
     url: "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
+  - title: "連邦健康ポータル：E-Rezeptの印刷物・受取方法と紛失時"
+    url: "https://gesund.bund.de/das-e-rezept"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
 
@@ -67,7 +69,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 | 複数 | Sind für mich mehrere E-Rezepte abrufbar? | 私の電子処方箋は複数件、呼び出せますか。 |
 | 一部だけ | Ich möchte heute nur dieses Medikament abholen. | 今日はこの薬だけ受け取りたいです。 |
 
-eGKには処方内容そのものは保存されません。医師が処方を電子署名し、専用システムに登録したあと、薬局がカードを使って呼び出します。薬局のカードリーダーで受け取る方法ではPINは不要です。紙の印刷物も処方内容の保存先ではなく、処方を呼び出すコードです。呼び出せない場合は、薬剤師にカードの読み取りを確認し、診療所に電子署名・登録が済んだかを聞きましょう。
+eGKには処方内容そのものは保存されません。医師が処方を電子署名し、専用システムに登録したあと、薬局がカードを使って呼び出します。薬局のカードリーダーではPINは不要ですが、アプリの設定とは別です。紙の印刷物には処方された薬の情報と薬局が読み取るための処方コードが載っています。薬を代理で受け取ってもらう場合は信頼できる相手へ渡し、コードをSNSなどに公開しないでください。紙をなくしても、eGKや対応アプリで受け取るか、診療所に再印刷を頼めます。呼び出せない場合は、薬剤師にカードの読み取りを確認し、診療所に電子署名・登録が済んだかを聞きましょう。
 
 ### 処方箋が見つからないときに診療所へ聞く
 

@@ -1,0 +1,146 @@
+name: Verify bilingual heat emergency and employment registration deadlines
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-heat-and-unemployment-deadlines-cumulative-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/heat-and-unemployment-deadlines-cumulative-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Record regenerated public files and verify bilingual heat emergency and employment registration deadlines
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = {'assets/data/search-index.json','assets/data/search-index-en.json','sitemap.xml'}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(p in allowed or re.fullmatch(r'germany/(ja|en)/[a-zA-Z0-9_/-]+/index\.html',p) for p in changed), changed
+          expected = json.loads("{\"germany/ja/events/news/europe-heatwave-basic-checks/index.html\":{\"title\":\"ドイツの熱波を暮らしから考える｜住まい・体調・街の暑さ | J-Connect Germany\",\"h1\":\"ドイツの熱波を暮らしから考える｜住まい・体調・街の暑さ\",\"description\":\"ドイツで高温が続くとき、冷房の少ない住宅、夜間の蓄熱、子ども・高齢者、移動へどんな影響が出るかを解説。必要な暑さ対策と危険症状を絞ってまとめます。\",\"texts\":[\"熱射病が疑われたら112に電話し、救急隊を待つ間も体を冷やし続けます。涼しい場所へ移し、余分な衣服を外して、冷たい水で湿らせた布を当てたり風を送ったりします。保冷剤は布で包み、直接皮膚に当てません。体温が40度に達するのを待って通報する必要はありません。\",\"意識がない人や強く混乱している人には飲み物を与えないでください。正常な呼吸があれば回復体位（横向き）にし、呼吸を確認し続けます。正常な呼吸がなければ、112の指示に従って心肺蘇生を始めます。\"],\"sources\":[\"https://gesund.bund.de/hitze-und-gesundheit\",\"https://www.klima-mensch-gesundheit.de/hitzeschutz/empfehlungen-bei-hitze/\",\"https://www.klima-mensch-gesundheit.de/hitzeschutz/gesundheitsrisiken-von-hitze/\"]},\"germany/en/events/news/europe-heatwave-basic-checks/index.html\":{\"title\":\"Coping with a heatwave in Germany: your home, your health and the city | J-Connect Germany\",\"h1\":\"Coping with a heatwave in Germany: your home, your health and the city\",\"description\":\"What several hot days mean for homes without air conditioning, nights that stay warm, children, older people and everyday travel. How to keep cool and recognise symptoms that need urgent help.\",\"texts\":[\"If heatstroke is suspected, call 112 and keep cooling the person while help is on its way. Move them somewhere cool, remove excess clothing and use wet cool cloths or fan them. Wrap cold packs in cloth rather than putting them directly against the skin. Do not wait for a temperature reading of 40°C before calling.\",\"Do not give drinks to someone who is unconscious or severely confused. If they are breathing normally, place them in the recovery position and keep checking their breathing. If they are not breathing normally, start CPR as instructed by the 112 dispatcher.\"],\"sources\":[\"https://gesund.bund.de/hitze-und-gesundheit\",\"https://www.klima-mensch-gesundheit.de/hitzeschutz/empfehlungen-bei-hitze/\",\"https://www.klima-mensch-gesundheit.de/hitzeschutz/gesundheitsrisiken-von-hitze/\"]},\"germany/ja/events/news/germany-unemployment-july-2026/index.html\":{\"title\":\"ドイツの失業者が300万人台に｜2026年7月統計の正しい読み方 | J-Connect Germany\",\"h1\":\"ドイツの失業者が300万人台に｜2026年7月統計の正しい読み方\",\"description\":\"ドイツの2026年7月登録失業者は300万7,000人、失業率6.4％。季節要因、登録失業と求職登録の違い、仕事の終了が見えた人が早めに確認したい給付・保険・在留手続きを解説します。\",\"texts\":[\"7月の公表では、登録失業より広い指標の過少雇用（Unterbeschäftigung）は364万5,000人で、季節調整後は前月から横ばいでした。一方、BAに届けられた求人は65万3,000件で、求人指数BA-Xは103ポイントでした。登録失業、過少雇用、求人はそれぞれ対象が違うため、同じ人数として足し引きしません。\",\"求職登録（arbeitsuchend）は原則として契約終了の3か月前までに行い、終了を知った時点で残り3か月未満なら、その日から3日以内に行います。失業登録（arbeitslos）は別の手続きで、失業の3か月前から可能、遅くとも原則として失業初日までです。オンラインで本人確認できない場合は窓口へ行き、初日に窓口が閉まっている場合の扱いも事前に確認してください。\",\"通知を受けた日、契約終了日、登録の受付記録を残し、求職登録義務の例外がある訓練契約などは連邦雇用庁に確認します。\"],\"sources\":[\"https://www.arbeitsagentur.de/presse/2026-30-arbeitsmarkt-im-juli-2026\",\"https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld\",\"https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitsuchend-melden\",\"https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden\",\"https://www.arbeitsagentur.de/presse/2026-31-arbeitsmarkt-im-august-2026\"]},\"germany/en/events/news/germany-unemployment-july-2026/index.html\":{\"title\":\"German unemployment passes three million: how to read the July 2026 figures | J-Connect Germany\",\"h1\":\"Germany’s unemployment count passes three million: how to read the July 2026 figures\",\"description\":\"Germany recorded 3,007,000 registered unemployed people in July 2026, a rate of 6.4%. What the summer figures mean, how jobseeker registration differs from unemployment registration, and what to check about benefits, insurance and residence status when a job ends.\",\"texts\":[\"In the July release, the broader underemployment measure (Unterbeschäftigung) covered 3,645,000 people and was unchanged from June after seasonal adjustment. The agency had 653,000 registered vacancies and its BA-X vacancy index was 103 points. Registered unemployment, underemployment and vacancies measure different populations; they cannot simply be added or subtracted.\",\"As a rule, register as a jobseeker (arbeitsuchend) at least three months before your contract ends. If you learn of the end less than three months in advance, register within three days of learning about it. Unemployment registration (arbeitslos) is separate: it is possible up to three months in advance and generally due no later than the first day of unemployment. If you cannot verify your identity online, go in person; check beforehand how to proceed if the office is closed on the first day.\",\"Keep a record of the date you learned the end date, the contract end date and registration confirmation. Check with the agency about exceptions to the jobseeker registration duty, including certain training contracts.\"],\"sources\":[\"https://www.arbeitsagentur.de/presse/2026-30-arbeitsmarkt-im-juli-2026\",\"https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld\",\"https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitsuchend-melden\",\"https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden\",\"https://www.arbeitsagentur.de/presse/2026-31-arbeitsmarkt-im-august-2026\"]},\"germany/ja/events/news/germany-labour-market-august-2026/index.html\":{\"title\":\"ドイツの失業者306.1万人｜2026年8月雇用統計を仕事探しにどう読む？ | J-Connect Germany\",\"h1\":\"ドイツの失業者306.1万人｜2026年8月雇用統計を仕事探しにどう読む？\",\"description\":\"ドイツの2026年8月登録失業者は306万1,000人、失業率6.5％。季節要因と全国平均の限界を押さえ、求職中の人や転職を考える人が自分の職種・地域の状況を確かめる方法を解説します。\",\"texts\":[\"8月の過少雇用（Unterbeschäftigung）は367万4,000人で、季節調整後は前月より3,000人減っています。登録失業は同じ条件で4,000人増えており、両者は異なる動きでした。登録求人は7月の65万3,000件から8月の65万6,000件になりましたが、求人指数BA-Xは両月とも103ポイントです。求人の在庫件数だけで景気回復と判断できません。\",\"求職登録の目安は契約終了の3か月前まで、終了を知ってから3か月未満の場合はその日から3日以内です。求職登録だけでは失業登録を済ませたことにはならず、失業初日までに別途登録が必要です。訓練契約などの例外や個別事情は、下記の連邦雇用庁の正式な案内で確認してください。\",\"2026年8月の値\",\"月次統計と自分の応募記録で見るもの\",\"その後の公表で季節調整後の動きが続いたか\"],\"sources\":[\"https://www.arbeitsagentur.de/presse/2026-31-arbeitsmarkt-im-august-2026\",\"https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld\",\"https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitsuchend-melden\",\"https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden\",\"https://www.arbeitsagentur.de/presse/2026-30-arbeitsmarkt-im-juli-2026\"]},\"germany/en/events/news/germany-labour-market-august-2026/index.html\":{\"title\":\"Germany recorded 3.061 million unemployed in August 2026. What does it mean for jobseekers? | J-Connect Germany\",\"h1\":\"3.061 million unemployed in Germany: what the August 2026 figures mean for jobseekers\",\"description\":\"Germany had 3,061,000 registered unemployed people in August 2026, an unemployment rate of 6.5%. How summer affects the figures and how to assess vacancies in your own occupation and area.\",\"texts\":[\"Underemployment (Unterbeschäftigung) stood at 3,674,000 in August and fell by 3,000 from July after seasonal adjustment. Registered unemployment rose by 4,000 on the same basis, so the two measures moved in different directions. Registered vacancies went from 653,000 in July to 656,000 in August, but the BA-X index was 103 points in both months. A change in the stock of vacancies alone does not establish a recovery.\",\"The usual jobseeker registration deadline is three months before employment ends, or within three days of learning of the end if less than three months remain. Registering as a jobseeker does not complete unemployment registration, which is generally due by the first day of unemployment. Check the agency’s official guidance below for exceptions such as certain training contracts and individual circumstances.\",\"August 2026 figure\",\"What to track in monthly statistics and your own applications\",\"Whether subsequent releases show the same seasonally adjusted trend\"],\"sources\":[\"https://www.arbeitsagentur.de/presse/2026-31-arbeitsmarkt-im-august-2026\",\"https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld\",\"https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitsuchend-melden\",\"https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden\",\"https://www.arbeitsagentur.de/presse/2026-30-arbeitsmarkt-im-juli-2026\"]}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == want['title'], path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want.get('description', field(old, r'<meta name="description" content="([^"]*)"')), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == want['h1'], path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              if want.get('extraImage'):
+                  from collections import Counter
+                  old_images, new_images = Counter(imgs(old)), Counter(imgs(page))
+                  assert not (old_images - new_images), (path, 'existing images lost')
+                  assert new_images - old_images == Counter([want['extraImage']]), (path, 'unexpected extra images')
+              else:
+                  assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, [x for x in want['texts'] if x not in text])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              if want.get('credit'):
+                  assert {want['credit']['source'],want['credit']['license']} <= links.hrefs and want['credit']['author'] in page, (path, 'photo credit missing')
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          class Body(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=False)
+                  self.depth = 0
+                  self.parts = []
+              def handle_starttag(self, tag, attrs):
+                  if self.depth:
+                      self.parts.append((tag, attrs))
+                      self.depth += int(tag == 'div')
+                  elif tag == 'div' and 'article-body' in dict(attrs).get('class', '').split():
+                      self.depth = 1
+              def handle_endtag(self, tag):
+                  if self.depth:
+                      self.parts.append(('/'+tag,))
+                      self.depth -= int(tag == 'div')
+              def handle_data(self, data):
+                  if self.depth:
+                      self.parts.append((data,))
+              def handle_entityref(self, name):
+                  if self.depth:
+                      self.parts.append(('entity', name))
+              def handle_charref(self, name):
+                  if self.depth:
+                      self.parts.append(('char', name))
+          for path in changed:
+              if path.endswith('/index.html') and path not in expected and '/events/index.html' not in path:
+                  a,b=Body(),Body()
+                  a.feed(git('show','HEAD:'+path).decode())
+                  b.feed(Path(path).read_text())
+                  assert a.parts == b.parts, (path, 'unrelated article body changed')
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

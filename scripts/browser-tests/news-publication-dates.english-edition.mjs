@@ -15,7 +15,7 @@ for (const language of ['ja', 'en']) {
     })));
     expect(rows.length).toBeGreaterThan(2);
     for (const row of rows) {
-      expect(row.published).toMatch(/^\\d{4}-\\d{2}-\\d{2}$/);
+      expect(row.published).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       expect(row.date).toBe(row.published);
       expect(row.visibleDate).toBe(row.published);
       expect(row.datetime).toBe(row.published);

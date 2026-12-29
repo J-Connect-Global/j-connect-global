@@ -78,6 +78,43 @@ export function trimArticleIndentation(html) {
   return parts.join("") + html.slice(offset);
 }
 
+// Limit compaction to the outlined diagrams tested for pixel parity. Preserve
+// all coordinates, command case, IDs, title, description and source files.
+export function compactSvgPaths(svg) {
+  return svg.replace(/<path\s+d="([0-9., +\-eEMmLlHhVvCcSsQqTtAaZz]+)"\s+id="(path[0-9]+)"\s*\/>/g,
+    (_, d, id) => '<path d="' + d.replace(/ *([MmLlHhVvCcSsQqTtAaZz]) */g, "$1") + '" id="' + id + '"/>');
+}
+
+async function compactStagedDiagrams(siteDir) {
+  let saved = 0;
+  for (const relativePath of [
+    "assets/images/events/natsu-day-plan.svg",
+    "assets/images/learn-german/behoerde-dialogue-route.svg",
+    "assets/images/living/anmeldung-route.svg",
+    "assets/images/living/bank-account-choice.svg",
+    "assets/images/living/birth-procedures-offices-mobile.svg",
+    "assets/images/living/birth-procedures-offices.svg",
+    "assets/images/living/first-30-days-dependency.svg",
+    "assets/images/living/health-insurance-decision.svg",
+    "assets/images/living/kita-search-timeline.svg",
+    "assets/images/living/moving-timeline.svg",
+    "assets/images/living/pregnancy-birth-timeline.svg",
+    "assets/images/living/rent-application-pack.svg",
+    "assets/images/living/schufa-document-choice.svg",
+    "assets/images/living/tax-number-map.svg"
+  ]) {
+    const file = path.join(siteDir, relativePath);
+    if (!await existsType(file, "file")) continue;
+    const svg = await readFile(file, "utf8");
+    if (svg.includes("\uFFFD") || /<(?:script|style|foreignObject)\b|<!\[CDATA\[/i.test(svg)) continue;
+    const compact = compactSvgPaths(svg);
+    if (compact.length >= svg.length) continue;
+    await writeFile(file, compact, "utf8");
+    saved += svg.length - compact.length;
+  }
+  console.log("Staged SVG path whitespace saved " + saved + " bytes.");
+}
+
 export async function compactStagedArticles(siteDir) {
   let saved = 0, count = 0;
   for (const lang of ["ja", "en"]) {
@@ -149,6 +186,7 @@ export async function buildPagesArtifact({
   if (englishRelease.enabled) await publishPwa(resolvedSite);
   await publishAdvertising(resolvedSite, englishRelease.enabled, { preview });
   await compactStagedArticles(resolvedSite);
+  await compactStagedDiagrams(resolvedSite);
   await checkEditorialLanguage(path.join(rootDir, "content"));
   await checkEditorialLanguage(resolvedSite);
   return { siteDir: resolvedSite, commitSha: resolvedCommitSha, ...generated };

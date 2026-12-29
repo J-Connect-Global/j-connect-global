@@ -7,7 +7,7 @@ summary: "ドイツの公的健康保険では、大人の歯の健診が年2回
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-12-02"
+updated_at: "2026-12-29"
 last_verified: "2026-11-14"
 article_standard: "2026-11"
 next_review: "2027-04-30"
@@ -31,6 +31,8 @@ official_sources:
     url: "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/alle-kassenleistungen-der-zahnmedizin-im-ueberblick-12921"
   - title: "連邦健康ポータル：歯科の受診"
     url: "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/aerztliche-betreuung/zahnaerztliche-versorgung"
+  - title: "法定保険歯科医師連邦協会（KZBV）：定額補助・ボーナス・負担軽減（2026年12月29日確認）"
+    url: "https://www.kzbv.de/patienten/patient-und-krankenkasse/zahnersatz/festzuschuesse-zum-zahnersatz/"
 ---
 
 # ドイツの歯医者のかかり方｜保険で受けられる健診、クリーニングの費用、ボーナス手帳
@@ -89,9 +91,9 @@ official_sources:
 
 ## ボーナス手帳（Bonusheft）で補助が増える
 
-かぶせ物（クラウン）、ブリッジ、入れ歯などの治療では、保険組合が決まった額の補助（Festzuschuss）を出します。補助の基本は、標準的な治療の費用の60％です。
+かぶせ物（クラウン）、ブリッジ、入れ歯などの治療では、保険者が診断内容に応じた定額補助（Festzuschuss）を出します。基本の60％は標準治療（Regelversorgung）の平均費用を基準とする割合で、選んだ治療の実際の請求額の60％という意味ではありません。例えば標準治療の計算額が1,000ユーロ、選択する治療の費用が1,500ユーロなら、基本補助は600ユーロ、5年のボーナスがあれば700ユーロ、10年なら750ユーロで、自己負担はそれぞれ900、800、750ユーロです。これは仕組みを説明する仮の金額で、実際の治療費は見積もりで確認します。所得が低い場合はHärtefall（負担軽減）制度があるので、標準治療の費用を全額補助できる条件に該当するかを保険者に相談してください。
 
-毎年の健診を受けた記録を「ボーナス手帳」に残しておくと、補助が増えます。5年続けて健診を受けていれば70％、10年続けていれば75％になります（[消費者センター：入れ歯・かぶせ物の補助](https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/zahnersatz-wie-viel-uebernimmt-die-gesetzliche-krankenkasse-12884)）。
+毎年の健診を受けた記録を「ボーナス手帳」に残しておくと、補助が増えます。5年続けて健診を受けていれば70％、10年続けていれば75％になります。ただし10年の要件では、やむを得ない理由があり保険者が認める場合に1回の未受診が例外となることがあります（[消費者センター：入れ歯・かぶせ物の補助](https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/zahnersatz-wie-viel-uebernimmt-die-gesetzliche-krankenkasse-12884)）。
 
 **ボーナス手帳は、健診のたびに歯科で押印やシールをもらいます。** 最近は、アプリや電子の記録に対応している保険組合もあります。ドイツに来て最初の健診のときに、手帳をもらえるか聞いてみましょう。
 
@@ -174,3 +176,4 @@ J-Connect編集部メンバーの実例（2026年、デュッセルドルフ近�
 - [消費者センター：保険で受けられる歯科の治療の一覧](https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/alle-kassenleistungen-der-zahnmedizin-im-ueberblick-12921)（2026年10月29日確認）
 - [連邦健康ポータル：歯科の受診](https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/aerztliche-betreuung/zahnaerztliche-versorgung)（2026年10月29日確認）
 - [社会法典第5編第55条：かぶせ物・入れ歯の補助（60％・70％・75％）](https://www.gesetze-im-internet.de/sgb_5/__55.html)（2026年11月14日確認）
+- [法定保険歯科医師連邦協会（KZBV）：定額補助・ボーナス・負担軽減（2026年12月29日確認）](https://www.kzbv.de/patienten/patient-und-krankenkasse/zahnersatz/festzuschuesse-zum-zahnersatz/)

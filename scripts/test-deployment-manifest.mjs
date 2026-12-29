@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
-import { mkdtemp, readFile, rm } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
-import { trimArticleIndentation, writeDeploymentManifest } from "./build-pages-artifact.mjs";
+import { compactStagedArticles, trimArticleIndentation, writeDeploymentManifest } from "./build-pages-artifact.mjs";
 import { verifyDeploymentSha } from "./verify-deployment-sha.mjs";
 
 // Protect text content, script data, attributes, and preformatted or editable
@@ -36,6 +36,30 @@ const staleSha = "b".repeat(40);
 const builtAt = new Date("2026-07-23T10:00:00.000Z");
 const tempDir = await mkdtemp(path.join(os.tmpdir(), "jconnect-deployment-"));
 try {
+  const cases = [
+    ["ja/events/news/story", article, compact],
+    ["en/events/columns/story", article, compact],
+    ["en/events/news/not-an-article", "<main>\n   <p>List</p></main>", null],
+    ["ja/events/columns/damaged", article + "\uFFFD", null],
+    ["ja/learn-german/hospital-phrases", article, compact],
+    ["en/learn-german/telephone-phrases", article, compact],
+    ["ja/learn-german", article, null],
+    ["en/learn-german/flashcards", "<main>\n   <div>Cards</div></main>", null],
+    ["ja/learn-german/tools/deck", article, null],
+    ["ja/living/routes/family", article, null],
+    ["en/advertising/example", article, null]
+  ];
+  for (const [route, html] of cases) {
+    const dir = path.join(tempDir, "germany", route);
+    await mkdir(dir, { recursive: true });
+    await writeFile(path.join(dir, "index.html"), html);
+  }
+  await compactStagedArticles(tempDir);
+  for (const [route, original, expected] of cases) {
+    assert.equal(await readFile(path.join(tempDir, "germany", route, "index.html"), "utf8"),
+      expected ?? original, route);
+  }
+
   await writeDeploymentManifest(tempDir, { commitSha: expectedSha, now: builtAt });
   assert.deepEqual(
     JSON.parse(await readFile(path.join(tempDir, "deployment-manifest.json"), "utf8")),

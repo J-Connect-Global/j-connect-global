@@ -3,6 +3,19 @@
   "images": [
     {
       "source_name": "Wikimedia Commons",
+      "source_title": "Aachen Rathaus Karlsbrunnen Winter.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_Rathaus_Karlsbrunnen_Winter.jpg",
+      "author": "© Geolina",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/aachen-venue-1-markt-karlsbrunnen-2010.webp",
+        "/assets/images/events/aachen-venue-1-markt-karlsbrunnen-2010-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Neanderkirche,_Portal_Bolkerstra%C3%9Fe,_D%C3%BCsseldorf-Altstadt.jpg",
       "author": "Jula2812",
       "license": "CC BY-SA 4.0",
@@ -2505,6 +2518,7 @@
       "license": "公式プレス写真（編集用途限定）",
       "license_url": "https://www.stuttgarter-weihnachtsmarkt.de/de/servicenavigation/presse",
       "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "archived": true,
       "files": [
         "/assets/img/events/stuttgart-marktplatz-real-20261206.webp",
         "/assets/img/events/stuttgart-marktplatz-real-20261206-768w.webp",
@@ -2830,7 +2844,7 @@
     },
     {
       "source_name": "Nürnberger Feuerzangenbowle / Die Kessel GbR press gallery",
-      "source_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
+      "source_url": "https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2823%29.jpg",
       "author": "© CTZ Nürnberg / Kristof Göttling",
       "license": "Organizer press permission: Abdruck honorarfrei – Belegexemplar erbeten",
       "license_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
@@ -2839,7 +2853,8 @@
         "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206.webp",
         "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206-768w.webp",
         "/assets/images/events/nuremberg-feuerzangenbowle-real-20261206-480w.webp"
-      ]
+      ],
+      "source_title": "Feuerzangenbowle Fleischbrücke 2023 (23)"
     },
     {
       "source_name": "Wikimedia Commons",
@@ -19376,8 +19391,7 @@
       "files": [
         "/assets/images/events/n050-heat-cost-allocator-2004.jpg"
       ]
-    }
-  ,
+    },
     {
       "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Prague_September_2016-14.jpg",
@@ -19419,8 +19433,7 @@
         "/assets/images/living/prague-mala-strana-tram-2012-768w.webp",
         "/assets/images/living/prague-mala-strana-tram-2012-480w.webp"
       ]
-    }
-  ,
+    },
     {
       "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:POL_Warszawa_Vistula_Boulevards_47.jpg",
@@ -19978,6 +19991,144 @@
         "/assets/images/events/karneval-2027/venues/h2a.webp",
         "/assets/images/events/karneval-2027/venues/h2a-768w.webp",
         "/assets/images/events/karneval-2027/venues/h2a-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Stuttgart_vom_Rathaus_aus_gesehen.jpg",
+      "author": "Laserlicht",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/stuttgart-marktplatz-rathaus-overlook-2024.webp",
+        "/assets/images/events/stuttgart-marktplatz-rathaus-overlook-2024-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_vor_dem_Rathaus.jpg",
+      "author": "Marek Śliwecki",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/stuttgart-marktplatz-clocktower-stalls-2014.webp",
+        "/assets/images/events/stuttgart-marktplatz-clocktower-stalls-2014-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgarter_Rathaus_in_Weihnachtskleid.jpg",
+      "author": "BohunkaNika",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。サムネイル表示のみトリミング。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/stuttgart-marktplatz-advent-windows-2018.webp",
+        "/assets/images/events/stuttgart-marktplatz-advent-windows-2018-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgarter_Weihnachtsmarkt_(mit_Spielwarten_Kurtz)_-_panoramio.jpg",
+      "author": "qwesy qwesy",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "下部をトリミングし、縮小・WebP変換。同じライセンスで掲載",
+      "files": [
+        "/assets/images/events/stuttgart-marktplatz-decorated-roofs-2008.webp",
+        "/assets/images/events/stuttgart-marktplatz-decorated-roofs-2008-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_-_Stuttgart_-_panoramio_(11).jpg",
+      "author": "Baden de",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。",
+      "files": [
+        "/assets/images/events/stuttgart-marktplatz-wooden-gifts-2014.webp",
+        "/assets/images/events/stuttgart-marktplatz-wooden-gifts-2014-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Nürnberger Feuerzangenbowle / Die Kessel GbR press gallery",
+      "source_title": "Feuerzangenbowle Fleischbrücke 2023 (34)",
+      "source_url": "https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2834%29.jpg",
+      "author": "© CTZ Nürnberg / Kristof Göttling",
+      "license": "Organizer press permission: Abdruck honorarfrei – Belegexemplar erbeten",
+      "license_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
+      "modifications": "縦横比を保持して768px幅・480px幅に縮小しWebP変換。トリミングなし。原画像の右下クレジットを保持。",
+      "files": [
+        "/assets/images/events/nuremberg-feuerzangenbowle-2023-34.webp",
+        "/assets/images/events/nuremberg-feuerzangenbowle-2023-34-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Nürnberger Feuerzangenbowle / Die Kessel GbR press gallery",
+      "source_title": "Feuerzangenbowle Fleischbrücke 2023 (29)",
+      "source_url": "https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2829%29.jpg",
+      "author": "© CTZ Nürnberg / Kristof Göttling",
+      "license": "Organizer press permission: Abdruck honorarfrei – Belegexemplar erbeten",
+      "license_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
+      "modifications": "縦横比を保持して768px幅・480px幅に縮小しWebP変換。トリミングなし。原画像の右下クレジットを保持。",
+      "files": [
+        "/assets/images/events/nuremberg-feuerzangenbowle-2023-29.webp",
+        "/assets/images/events/nuremberg-feuerzangenbowle-2023-29-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Nürnberger Feuerzangenbowle / Die Kessel GbR press gallery",
+      "source_title": "Feuerzangenbowle Fleischbrücke 2023 (26)",
+      "source_url": "https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2826%29.jpg",
+      "author": "© CTZ Nürnberg / Kristof Göttling",
+      "license": "Organizer press permission: Abdruck honorarfrei – Belegexemplar erbeten",
+      "license_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
+      "modifications": "縦横比を保持して768px幅・480px幅に縮小しWebP変換。トリミングなし。原画像の右下クレジットを保持。",
+      "files": [
+        "/assets/images/events/nuremberg-feuerzangenbowle-2023-26.webp",
+        "/assets/images/events/nuremberg-feuerzangenbowle-2023-26-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Nürnberger Feuerzangenbowle / Die Kessel GbR press gallery",
+      "source_title": "Feuerzangenbowle Fleischbrücke 2023 (7)",
+      "source_url": "https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%287%29.jpg",
+      "author": "© CTZ Nürnberg / Kristof Göttling",
+      "license": "Organizer press permission: Abdruck honorarfrei – Belegexemplar erbeten",
+      "license_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
+      "modifications": "縦横比を保持して768px幅・480px幅に縮小しWebP変換。トリミングなし。原画像の右下クレジットを保持。",
+      "files": [
+        "/assets/images/events/nuremberg-feuerzangenbowle-2023-7.webp",
+        "/assets/images/events/nuremberg-feuerzangenbowle-2023-7-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Nürnberger Feuerzangenbowle / Die Kessel GbR press gallery",
+      "source_title": "Feuerzangenbowle Fleischbrücke 2023 (35)",
+      "source_url": "https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2835%29.jpg",
+      "author": "© CTZ Nürnberg / Kristof Göttling",
+      "license": "Organizer press permission: Abdruck honorarfrei – Belegexemplar erbeten",
+      "license_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
+      "modifications": "縦横比を保持して768px幅・480px幅に縮小しWebP変換。トリミングなし。原画像の右下クレジットを保持。",
+      "files": [
+        "/assets/images/events/nuremberg-feuerzangenbowle-2023-35.webp",
+        "/assets/images/events/nuremberg-feuerzangenbowle-2023-35-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Nürnberger Feuerzangenbowle / Die Kessel GbR press gallery",
+      "source_title": "Feuerzangenbowle Fleischbrücke 2023 (27)",
+      "source_url": "https://www.nuernberger-feuerzangenbowle.de/files/Tourismuszentrale%20NBG/Feuerzangenbowle_Fleischbruecke_2023%20%2827%29.jpg",
+      "author": "© CTZ Nürnberg / Kristof Göttling",
+      "license": "Organizer press permission: Abdruck honorarfrei – Belegexemplar erbeten",
+      "license_url": "https://www.nuernberger-feuerzangenbowle.de/presse.html",
+      "modifications": "縦横比を保持して768px幅・480px幅に縮小しWebP変換。トリミングなし。原画像の右下クレジットを保持。",
+      "files": [
+        "/assets/images/events/nuremberg-feuerzangenbowle-2023-27.webp",
+        "/assets/images/events/nuremberg-feuerzangenbowle-2023-27-480w.webp"
       ]
     }
   ]

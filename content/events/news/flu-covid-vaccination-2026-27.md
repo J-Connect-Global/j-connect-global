@@ -16,6 +16,10 @@ official_sources:
     url: "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Influenza/FAQ_Liste_Impfempfehlung.html"
   - title: "連邦公衆衛生研究所（infektionsschutz.de）：インフルエンザワクチンのよくある質問"
     url: "https://www.infektionsschutz.de/impfen/fuer-erwachsene/grippe-impfung-bei-erwachsenen/fragen-und-antworten-zur-grippeimpfung/"
+  - title: "連邦合同委員会：COVID-19予防接種指針の改訂（2026年10月29日発効、12月29日確認）"
+    url: "https://www.g-ba.de/beschluesse/8001/"
+  - title: "RKI：疫学速報28/2026の勧告原文PDF（2026年12月29日確認）"
+    url: "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/28_26.pdf?__blob=publicationFile#page=3"
 related_articles: ["doctor-appointment-germany", "health-insurance-guide", "sick-note-rules-germany-2026", "europe-heatwave-basic-checks"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -27,7 +31,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-02"
+updated_at: "2026-12-29"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/flu-covid-vaccination-2026-27/"
 official_url: "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfungen-A-Z/COVID-19/Impfempfehlung-Zusfassung.html"
@@ -52,14 +56,16 @@ image_credit: "J-Connect"
 - **毎年の接種を標準とする年齢を75歳以上に**：これまでは60歳以上でした。
 - **大人の「基礎免疫」をつくる勧告をなくす**：多くの大人は、ワクチンや感染を通じてすでに免疫を持っているためです。健康な妊婦も含まれます。
 
-ただし、75歳未満でも、持病がある人などには引き続き毎年の接種が勧められています。介護施設に入居している人や、入居者と直接接する職員も対象です（[RKI：STIKOの新型コロナワクチン勧告](https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfungen-A-Z/COVID-19/Impfempfehlung-Zusfassung.html)）。接種の時期は、流行が始まる前の**夏の終わりから秋の初め**が勧められています。
+75歳未満でも、重症化リスクの高い持病がある生後6か月以上の人、妊娠中の持病・合併症で重症化リスクが高い妊婦（妊娠中期から）、介護施設の入居者と直接接する職員、感染リスクの高い医療職やハイリスク患者の担当医療職などは接種の対象となります。接種しても十分な免疫応答が期待できない人の家族や密接な接触者（生後6か月以上）も対象です。
+
+推奨時期の夏の終わりから秋の初めを逃しても、接種対象者は流行期の途中で医師に相談してください。免疫機能が正常な対象者がその年に感染した場合、追加接種を省略できることがあります。免疫機能が弱い人は追加の接種回数や間隔が異なる場合があるため、感染日や接種記録を医師に伝えて判断を受けてください。
 
 :::article-info
 **2026/27年の冬：誰にワクチンが勧められている？**
 
 STIKO（予防接種委員会）の勧告
 
-- **新型コロナ（2026年7月に改訂）** — 毎年の接種の標準：75歳以上 ／ （これまでは60歳以上） ／ 持病がある人は年齢を問わず ／ 介護施設の入居者・職員 ／ 時期：夏の終わり〜秋の初め
+- **新型コロナ（2026年7月に改訂）** — 毎年の接種の標準：75歳以上 ／ （これまでは60歳以上） ／ 重症化リスクとなる持病がある生後6か月以上の人 ／ 介護施設の入居者・職員 ／ 時期：夏の終わり〜秋の初め
 - **インフルエンザ** — 60歳以上：毎年秋に ／ 妊婦（妊娠中期から） ／ 持病がある人 ／ 介護施設の入居者 ／ 医療・介護で働く人など
 
 出典：RKI（2026年10月29日参照）
@@ -76,7 +82,7 @@ STIKO（予防接種委員会）の勧告
 このほか、次のような人にも接種が勧められています（[infektionsschutz.de](https://www.infektionsschutz.de/impfen/fuer-erwachsene/grippe-impfung-bei-erwachsenen/fragen-und-antworten-zur-grippeimpfung/)）。
 
 - 妊婦（妊娠中期から。持病がある場合は妊娠初期から）
-- 持病がある人（年齢を問わない）
+- 持病で重症化リスクが高い生後6か月以上の人
 - 介護施設の入居者
 - 医療や介護の仕事をしている人など、感染が広がりやすい環境で働く人
 
@@ -84,11 +90,11 @@ RKIによると、コロナのワクチンはインフルエンザより早い�
 
 ## 費用は健康保険で出る？
 
-公的な健康保険（GKV）では、**STIKOが勧めている人**のワクチンの費用は、保険組合が負担します（[infektionsschutz.de](https://www.infektionsschutz.de/impfen/fuer-erwachsene/grippe-impfung-bei-erwachsenen/fragen-und-antworten-zur-grippeimpfung/)）。
+公的医療保険（GKV）の標準給付は、STIKOの勧告に加えて連邦合同委員会（G-BA）の予防接種指針で決まります。今回のCOVID-19勧告を反映した指針の改訂は2026年10月29日に発効しました。接種の対象となる条件や間隔は指針と医師の判断で確認し、勧告対象外で追加の給付があるかは各保険組合へ確認しましょう。
 
 一方、勧告の対象ではない健康な60歳未満の人がインフルエンザのワクチンを受ける場合は、保険組合ごとの判断になります。多くの保険組合が、独自のサービスとして費用を出していますが、出さないところもあります（[infektionsschutz.de](https://www.infektionsschutz.de/impfen/fuer-erwachsene/grippe-impfung-bei-erwachsenen/fragen-und-antworten-zur-grippeimpfung/)）。受ける前に、加入している保険組合のウェブサイトやアプリで確認しておきましょう。
 
-コロナのワクチンも、75歳未満で持病などがない場合は勧告の対象外になります。費用の扱いは保険組合に確認してください。
+75歳未満で上記のリスク条件や職業上の適応などに該当しない健康な人は、原則として毎年のCOVID-19接種勧告の対象外です。個別の適応と費用は医師・保険組合へ確認してください。
 
 :::article-info
 **ワクチンの費用は健康保険で出る？**
@@ -129,3 +135,5 @@ RKIによると、コロナのワクチンはインフルエンザより早い�
 - [infektionsschutz.de：インフルエンザワクチンのよくある質問](https://www.infektionsschutz.de/impfen/fuer-erwachsene/grippe-impfung-bei-erwachsenen/fragen-und-antworten-zur-grippeimpfung/)
 
 本記事は公開情報をもとにした一般的な情報で、医療上の助言ではありません。接種するかどうかや時期は、かかりつけ医にご相談ください。
+- [連邦合同委員会：COVID-19予防接種指針の改訂（2026年10月29日発効、12月29日確認）](https://www.g-ba.de/beschluesse/8001/)
+- [RKI：疫学速報28/2026の勧告原文PDF（2026年12月29日確認）](https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/28_26.pdf?__blob=publicationFile#page=3)

@@ -4,7 +4,7 @@ id: "C024"
 content_type: "column"
 category: "季節・文化"
 title: "ドアに書かれた「20∗C+M+B+27」とは？｜1月6日の三賢王の日と、家々を回る子どもたち「シュテルンジンガー」"
-summary: "「20*C+M+B+27」は2027年の家の祝福です。玄関に残る文字と星の読み方、シュテルンジンガーの訪問を希望するときの調べ方、ケルンの市章に冠が三つ並ぶ理由を紹介します。"
+summary: "2027年1月6日の三賢王の日。玄関の20*C+M+B+27の意味、シュテルンジンガーの訪問、1月中旬以降に申し込める祝福シールと州別の祝日を紹介します。"
 official_sources:
   - title: "シュテルンジンガー｜祝福の表記・訪問・参加・募金の仕組み（2026年12月15日確認）"
     url: "https://www.sternsinger.de/sternsingen/faq/"
@@ -22,6 +22,8 @@ official_sources:
     url: "https://www.koelner-dom.de/kunstwerke/dreikoenigenschrein"
   - title: "ケルン市｜市章の冠と三賢王（PDF）（2026年12月15日確認）"
     url: "https://www.stadt-koeln.de/mediaasset/content/pdf-ob/reden/230106_rede_goldenes_buch_bundestagspr%C3%A4sidentin_bas.pdf"
+  - title: "シュテルンジンガー｜デジタル祝福・2027年のシール申込（2026年12月28日確認）"
+    url: "https://www.sternsinger.de/sternsingen/digitaler-segen/"
 related_articles: ["cologne-cathedral-632-years", "saint-nicholas-day-germany", "germany-silvester-fireworks-rules", "christmas-tree-origin-germany"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -33,7 +35,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-28"
 last_verified: "2026-12-15"
 canonical_url: "/germany/ja/events/columns/three-kings-day-sternsinger/"
 official_url: "https://www.sternsinger.de/sternsingen/"
@@ -109,6 +111,16 @@ image_credit: "J-Connect"
 迎えたいときは、玄関先で歌や短い詩に耳を傾けてみてください。募金するかどうかは自分で決められます。訪問したグループを確かめたい場合、主催団体は子どもたちの班か付き添いの人が、地元の教会の印がある証明書を携帯するよう勧めています。
 
 玄関に直接チョークで書くのを避けたいなら、祝福の言葉を印刷したシールがあるか尋ねてみましょう。不在で訪問を逃したときも、シールを希望する場合の最初の相談先は地元の教会です。
+
+### 訪問を逃したとき
+
+地元の教会に相談しても訪問を受けられない場合は、主催団体のウェブサイトで動画による祝福を受けたり、オンラインで募金したりできます。
+
+2027年は1月中旬から、個人宅向けの祝福シールを申し込むフォームが公式ページに掲載される予定です。主催団体は発送開始も1月中旬以降で、発送には最長2週間ほどかかる場合があると案内しています。
+
+この案内は2026年12月28日に確認しました。申込開始後は公式フォームで最新の案内をご覧ください。
+
+- [シュテルンジンガー｜デジタル祝福・2027年のシール申込（2026年12月28日確認）](https://www.sternsinger.de/sternsingen/digitaler-segen/)
 
 ### 子どもが星を持って歩きたいとき
 

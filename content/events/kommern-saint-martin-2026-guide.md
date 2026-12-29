@@ -4,7 +4,7 @@ id: "E020"
 content_type: "event"
 category: "季節行事"
 title: "コメルンの聖マルティン祭2026｜ランタンの灯りと「分け合う」物語"
-summary: "2026年11月8日、コメルン野外博物館で聖マルティンの行列。ランタン、マントを分ける物語、人形型のパンから、ラインラントで受け継がれる秋の文化を読み解きます。"
+summary: "コメルン野外博物館の聖マルティン行列2026を振り返り、市が発表した2027年11月7日17時の次回予定、通常の博物館入場料、予約制バス、歩きやすい道を案内します。"
 official_sources:
   - title: "LVRのラインラント方言辞典：Weckmann"
     url: "https://dat-portal.lvr.de/woerterbuch?page=275"
@@ -12,10 +12,20 @@ official_sources:
     url: "https://www.mechernich.de/tourismus-und-freizeit/erlebenswert/lvr-freilichtmuseum-kommern"
   - title: "メヒャーニヒ市：2026年の聖マルティン行列一覧"
     url: "https://www.mechernich.de/detail/martinszuege-im-stadtgebiet-mechernich-1"
-  - title: "コメルン野外博物館：2026年11月8日の聖マルティン行列"
-    url: "https://www.lvr.de/kultur/aktuelles/veranstaltungen/"
+  - title: "LVR：2026年の聖マルティン行列（年間プログラムPDF）"
+    url: "https://www.lvr.de/freilichtmuseum-kommern/media/redaktionelle-medien/dateien/veranstaltungen/jahresprogramm.pdf#page=8"
   - title: "ドイツ・ユネスコ委員会：ラインラントの聖マルティンの伝統"
     url: "https://www.unesco.de/staette/martinstradition-im-rheinland/"
+  - title: "LVR野外博物館：開催プログラム"
+    url: "https://www.lvr.de/freilichtmuseum-kommern/veranstaltungen/veranstaltungsprogramm/"
+  - title: "LVR野外博物館：通常の開館時間・入場料"
+    url: "https://www.lvr.de/freilichtmuseum-kommern/besuch-planen/oeffnungszeiten-und-eintrittspreise/"
+  - title: "LVR野外博物館：公共交通・アクセス"
+    url: "https://www.lvr.de/freilichtmuseum-kommern/besuch-planen/anfahrt/"
+  - title: "LVR野外博物館：歩きやすい道・バリアフリー情報"
+    url: "https://www.lvr.de/freilichtmuseum-kommern/besuch-planen/barrierefreiheit/"
+  - title: "メヒャーニヒ市：2027年11月7日の聖マルティン行列"
+    url: "https://www.mechernich.de/tourismus-und-freizeit/veranstaltungskalender/veranstaltung/martinszug-wie-frueher-auf-dem-dorf"
 related_articles: ["christmas-markets-duesseldorf", "german-bread-culture", "germany-autumn-forest-walk"]
 city: "メヒャーニヒ"
 location: "コメルン野外博物館"
@@ -26,10 +36,10 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-09-18"
-updated_at: "2026-12-26"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/kommern-saint-martin-2026-guide/"
-official_url: "https://www.lvr.de/kultur/aktuelles/veranstaltungen/"
+official_url: "https://www.lvr.de/freilichtmuseum-kommern/veranstaltungen/veranstaltungsprogramm/"
 image: "/assets/img/events/kommern-saint-martin-2026-guide-photo-20261202.webp"
 image_alt: "歴史あるドイツの村を手作りのランタンを持って歩く家族のイメージ"
 image_caption: "AI生成の編集イメージ。歴史あるドイツの村を手作りのランタンを持って歩く家族のイメージ。"
@@ -72,7 +82,7 @@ image_credit: "J-Connect"
 
 ## 人の形のパンも、季節の記憶になる
 
-この時期に見かける人形型の焼き菓子パンは、地域で「ヴェックマン」などと呼ばれます。販売や配布の有無は年によって変わり得るため、当日の案内で確認してください。入場に含まれると決めつけず、文化の一部として形や香りにも目を向けると楽しめます。
+この時期に見かける人形型のパンは、地域で「ヴェックマン」などと呼ばれます。2026年の主催者案内では、行列の後に歴史的なダンスホールでパンを配る予定でした。次回も同じ場所や方法で配られるとは限りません。入場に含まれると決めつけず、その年の案内を確認しましょう。
 
 行列、灯り、物語に、食べ物の形や香りが加わることで、季節の行事は覚えやすくなります。日本でも特定の祭りと結び付く食べ物があるように、「この形を見かけると、その季節だと分かる」という感覚は、異なる土地の暮らしを知る入口です。
 
@@ -85,15 +95,27 @@ image_credit: "J-Connect"
 | 日程 | 2026年11月8日（日）17:00開始（市の告知） |
 | 場所 | コメルン野外博物館、メヒャーニヒ市コメルン地区 |
 | 主な内容 | 騎馬の聖マルティン、ランタン行列、たき火前でのマント分け |
-| 入場・受付 | 次回の料金と受付は博物館の案内で確認 |
+| 入場・受付 | 2026年は来場者が入場料を決める日。通常券の販売なし |
 
 メヒャーニヒ市の2026年の一覧では、地区の行列は11月6日18時に小学校前、野外博物館の行列は11月8日17時開始でした。コメルンには同じ年に会場の異なる二つの行列があったため、次回も日付と集合場所をセットで確認してください。
 
-会場は屋外で、11月の夕方は暗くなります。歩く距離や路面が気になる場合は博物館に確認し、明るいうちの建物見学も組み合わせるなら当日の運用に合わせてください。普段の博物館の時間表だけで予定を立てないことが、この催しで必要な実用上の要点です。
+2026年の博物館年間プログラムでは、11月8日は来場者が自分で入場料を決める日（Zahl was du willst Tag）とされ、通常券は販売されませんでした。これは当時の特別条件です。通常の入場料や次の行列の条件とは区別してください。
 
-[メヒャーニヒ市：2026年の聖マルティン行列一覧](https://www.mechernich.de/detail/martinszuege-im-stadtgebiet-mechernich-1)
+[メヒャーニヒ市：2026年の聖マルティン行列一覧](https://www.mechernich.de/detail/martinszuege-im-stadtgebiet-mechernich-1) · [LVR：2026年の聖マルティン行列（年間プログラムPDF）](https://www.lvr.de/freilichtmuseum-kommern/media/redaktionelle-medien/dateien/veranstaltungen/jahresprogramm.pdf#page=8)
 
 [デュッセルドルフのクリスマスマーケット](/germany/ja/events/christmas-markets-duesseldorf/)
+
+## 次の聖マルティン祭と通常の博物館訪問を分けて計画する
+
+2026年の行列は終了しました。メヒャーニヒ市の公式カレンダーには、次回は2027年11月7日（日）17時から同じ野外博物館で開く予定と掲載されています。市の案内では来場者が入場料を決める方式ですが、主催者の2027年の個別プログラムも公開後に確認しましょう。秋に予定を組むなら、日付・開始時刻・集合場所と帰りの交通をセットで確かめてください。
+
+行列のない日でも、移築された木組みの建物を見学し、屋根や窓、以前の住まい方を比べられます。博物館の通常料金は大人11ユーロ、18歳未満は無料です。公共交通で来館し乗車券を窓口で見せると大人10ユーロになります。毎月第2金曜日は通常入場無料。大人2人と18歳未満の子ども2人の通常入場は22ユーロ、公共交通割引なら20ユーロです（交通費や特別催事の料金は別）。
+
+メヒャーニヒ駅からのMiKE 773番は予約制で、希望する発車時刻の30分以上前に電話（02441 99454-545）かRVKのオンライン窓口・アプリで申し込みます。夕方の行列を見に行く場合は帰りも予約し、時間に余裕を持たせましょう。5人以上の団体は3営業日前までの予約が案内されています。博物館は時間やアクセシビリティが重要な場合にタクシーという代替手段も勧めています。
+
+敷地には勾配6％未満の案内ルートと休憩場所がありますが、古い家には高い敷居や段差が残る場所もあります。車いすやベビーカーで行くなら地図で道を選び、暗い時間帯の行列でそのルートを使えるかは事前に博物館へ確認してください。通常の冬の開館時間は11月から2月まで10〜16時（最終入場15時）ですが、特別行事と年末年始には別の時間があり得ます。
+
+[メヒャーニヒ市：2027年11月7日の聖マルティン行列](https://www.mechernich.de/tourismus-und-freizeit/veranstaltungskalender/veranstaltung/martinszug-wie-frueher-auf-dem-dorf) · [LVR野外博物館：開催プログラム](https://www.lvr.de/freilichtmuseum-kommern/veranstaltungen/veranstaltungsprogramm/) · [LVR野外博物館：通常の開館時間・入場料](https://www.lvr.de/freilichtmuseum-kommern/besuch-planen/oeffnungszeiten-und-eintrittspreise/) · [LVR野外博物館：公共交通・アクセス](https://www.lvr.de/freilichtmuseum-kommern/besuch-planen/anfahrt/) · [LVR野外博物館：歩きやすい道・バリアフリー情報](https://www.lvr.de/freilichtmuseum-kommern/besuch-planen/barrierefreiheit/)
 
 ## 灯りがつなぐ、秋と冬のあいだ
 
@@ -101,7 +123,7 @@ image_credit: "J-Connect"
 
 ## 写真の出典
 
-- 主画像：[コメルン野外博物館に移築された木組みの貯蔵建物](https://commons.wikimedia.org/wiki/File:Speicher_aus_Luerrip_56_1996.jpg) — Rigorius / [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)。
+- 本文の貯蔵建物：[コメルン野外博物館に移築された木組みの貯蔵建物](https://commons.wikimedia.org/wiki/File:Speicher_aus_Luerrip_56_1996.jpg) — Rigorius / [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)。
 - 本文写真1：[ランタンを持って聖マルティンの行列に参加する子どもたち](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_194-0273-38%2C_Sankt_Martinszug.jpg) — Bundesarchiv, Bild 194-0273-38 / Hans Lachmann / [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en)。
 - 本文写真2：[コメルン野外博物館の木組みとわらぶき屋根](https://commons.wikimedia.org/wiki/File:RFK-004-Fachwerk-mit-Strohdach-17-Jh.JPG) — HOWI -  Horsch, Willy / [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)。
 

@@ -8,7 +8,7 @@ summary: "ドイツへの移住後、実際の入居日を起点に住民登録�
 status: "published"
 published: true
 published_at: "2026-06-07"
-updated_at: "2026-12-10"
+updated_at: "2026-12-29"
 last_verified: "2026-12-10"
 next_review: "2027-03-10"
 official_sources:
@@ -16,6 +16,8 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/bmg/BJNR108410013.html"
   - title: "ドイツ滞在令第41条：日本国籍者等の入国後申請"
     url: "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+  - title: "ドイツ滞在法第81条：適法な滞在中の申請と審査中の扱い"
+    url: "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
 canonical_url: "/germany/ja/living/germany-first-30-days/"
 related_articles: ["anmeldung-guide","health-insurance-guide","bank-account-germany","tax-id-steuernummer-steuerklasse","residence-permit-renewal-germany","moving-checklist-germany"]
 image_caption: "AI生成の編集イメージ。ドイツの新居で荷物を広げ新生活を始める夫婦。"
@@ -129,6 +131,8 @@ image_credit: "J-Connect"
 
 日本国籍でビザなし入国後に滞在許可を申請する場合は、[滞在令第41条](https://www.gesetze-im-internet.de/aufenthv/__41.html)の枠組みでは原則として入国後90日以内に必要な許可を申請します。これは「90日間なら自由に働ける」という制度ではありません。[在日ドイツ公館の長期滞在案内](https://japan.diplo.de/ja-ja/service/longterm-899240)で国籍・目的に応じた入口を確認し、外国籍の配偶者や子には同じ条件を自動的に当てはめないでください。
 
+日本国籍者がビザを取得せず適法に滞在している間に初めて滞在許可を申請したときは、滞在法第81条第3項により原則として決定まで滞在が適法とみなされます。ただし、この扱いだけで働けるようになるわけではなく、出国後に戻れることも保証されません。就労開始前や国外旅行前に、外国人局へ個別の許可と証明書の効力を確認してください。
+
 すでに長期滞在用の国別ビザ（D）やドイツの滞在許可がある人は、その有効期限と就労条件を確認します。予約待ちの間に期限が近づく場合は、管轄局が指定する方法で期限前に申請を届け、受領記録を残します。予約、申請、審査中の証明の違いは[滞在許可の申請・更新ガイド](/germany/ja/living/residence-permit-renewal-germany/)で確認できます。
 
 **短期滞在ビザ（C）は別の扱いです。** [滞在法第81条4項](https://www.gesetze-im-internet.de/aufenthg_2004/__81.html)の従来の許可が継続する扱いから除外されており、期限前に滞在許可を申請しただけで、ビザ満了後も滞在できるとは限りません。入国後に切替を申請できるか、出国して国外のドイツ公館でビザを取得する必要があるかを、国籍・目的に応じて管轄局と公館へ確認してください。
@@ -212,3 +216,4 @@ image_credit: "J-Connect"
 
 - [ドイツ滞在令第41条：日本国籍者等の入国後申請](https://www.gesetze-im-internet.de/aufenthv/__41.html)
 - [在日ドイツ公館：長期滞在ビザ](https://japan.diplo.de/ja-ja/service/longterm-899240)
+- [ドイツ滞在法第81条：適法な滞在中の申請と審査中の扱い](https://www.gesetze-im-internet.de/aufenthg_2004/__81.html)（2026年12月29日確認）

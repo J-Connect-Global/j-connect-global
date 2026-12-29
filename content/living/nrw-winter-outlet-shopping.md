@@ -3,11 +3,11 @@ id: "L584"
 title: "デュッセルドルフ発の冬のアウトレット3選｜年末の営業時間と交通費で選ぶ"
 slug: "nrw-winter-outlet-shopping"
 category: "暮らし・買い物"
-summary: "12月26・27日に開くのは3施設のどこか。デュッセルドルフからの冬の買い物を、日別の営業時間、WMFの新旧の特売価格、駐車代や往復の交通費で比べます。"
+summary: "12月31日の閉店時刻と1月2・3日の営業を比較。デュッセルドルフから冬のアウトレットへ行く前に、店舗の割引条件、駐車代、往復の交通費を確認できます。"
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-28"
 last_verified: "2026-12-24"
 next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/nrw-winter-outlet-shopping/"
@@ -21,6 +21,12 @@ image_caption: "オランダ・ルールモントのアウトレット入口と�
 image_credit: "© Anil Öztas"
 related_articles: ["germany-year-end-sale-shopping", "nrw-christmas-opening-hours-2026", "germany-train-travel-guide"]
 official_sources:
+  - title: "オホトルプ｜最新の冬セール告知"
+    url: "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/"
+  - title: "バート・ミュンスターアイフェル｜ウィンターツァウバーの開催日"
+    url: "https://www.cityoutletbadmuenstereifel.com/veranstaltungen/winterzauber-weihnachtsmarkt-2026/"
+  - title: "ルールモント｜1月2・3日の特別営業時間"
+    url: "https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/"
   - title: "オホトルプ｜冬セールと年末年始の営業時間"
     url: "https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachten/"
   - title: "オホトルプ｜駅からの歩き方、通常の営業時間"
@@ -69,11 +75,11 @@ official_sources:
 
 # デュッセルドルフ発の冬のアウトレット3選｜年末の営業時間と交通費で選ぶ
 
-12月27日の日曜日に、家族で冬靴を試しに行く。そんな予定なら、デュッセルドルフから向かう先はオランダのルールモントです。一方、三つの施設すべてで買い物ができる28日以降は、売り場に着くまでの時間と、何を持って帰るのかで行き先が変わります。
+大みそかはバート・ミュンスターアイフェルが14時、オホトルプが15時、ルールモントが17時に閉店します。年明けの最初の日曜、2027年1月3日に買い物をするなら、3施設のうちルールモントが9〜22時の営業を案内しています。
 
 例えば、ドイツのバート・ミュンスターアイフェルで、あるコーヒーマシンの値段を11月に調べていた人は、12月に同じ店で同じ型番を買うと33ユーロ多く払う計算です。特売の見出しの下にある、小さな日付が効いてきます。
 
-## まず結論｜12月26・27日に開くのはルールモント
+## まず結論｜大みそかは短縮、1月3日はルールモント
 
 2026年12月25日は3施設とも休業。26日はドイツの2施設が休み、27日は①が休館、②は通常の日曜休業にあたります。次の表は現地の物販店の営業時間です。飲食店や一部店舗は別の時間になることがあります。
 
@@ -87,10 +93,11 @@ official_sources:
 | 31日（木） | 10〜15時 | 10〜14時 | 9〜17時 |
 | 2027年1月1日（金） | 休業 | 年明けの営業表を確認 | 休業 |
 | 2027年1月2日（土） | 10〜21時 | 通常土曜10〜19時。個別店を確認 | 9〜22時 |
+| 2027年1月3日（日） | 日曜休業 | 日曜休業 | 9〜22時 |
 
 ②の祝日一覧は確認時点で2026年分までです。出発前に[①の年末営業](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachten/)、[②の特別営業時間](https://www.cityoutletbadmuenstereifel.com/besuch-planen/oeffnungszeiten/)、[③の日別営業時間](https://www.mcarthurglen.com/de/Outlets/nl/designer-outlet-roermond/directions/)で来店日を照合してください。
 
-12月26・27日にドイツ側が休みなら③、年明けに待てるなら1月2日の①と③を比べられます。①は冬セール期間内、③も12月26日から2027年2月14日までの新しいセール期間内です。③のクリスマスセールは12月24日で終了しました。施設の営業時間と各店舗の割引条件・対象商品は別々に確認してください。②は2027年の特別営業時間を確認できなかったため、通常の土曜時間を目安に、目当ての店舗へ確認してください。
+土曜の1月2日なら、①と③は冬セール期間内です。②は通常の土曜時間を目安に、目当ての店舗へ確認してください。③の今季のセールは2027年2月14日までで、旧クリスマスセールは12月24日で終了しました。営業時間と店舗別の割引・対象品は分けて確認しましょう。
 
 ## あなたはどのケース？｜靴、調理器具、日曜の買い物
 
@@ -113,7 +120,7 @@ official_sources:
 
 Designer Outlet OchtrupはLaurenzstraße 55, 48607 Ochtrup。[施設の交通案内](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/plane-deinen-besuch/)ではオホトルプ駅から徒歩約20分です。28〜30日は21時まで開きますが、21時発の列車で帰るなら、その20分にレジや駅での移動の余裕を足して買い物を切り上げましょう。車ならB54沿いに[無料駐車場約1,500台分](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/services/)があります。
 
-施設のクリスマス案内では、冬セールは12月10日から2027年1月9日まで。対象品のアウトレット価格からさらに最大50％引きです。12月11日の夜間営業と当日用の託児案内は終了しています。
+施設のクリスマス案内は冬セールを12月10日〜1月9日、最新の催事一覧は2026年12月28日〜2027年1月28日と案内しています。1月2日は両方の掲載期間に含まれます。1月10日以降に特定の商品を狙う場合は、最大50％の追加割引がその店・品番にも適用されるか、店舗別の案内で確認してください。
 
 ブランドごとの日付は別です。[adidasの追加割引](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/angebote/adidas_8.12.-10.01)は12月8日〜1月10日、対象品が最大30％引き。「Endpreis wie ausgezeichnet」とあれば、表示額がすでに最終価格です。
 
@@ -129,6 +136,8 @@ Designer Outlet OchtrupはLaurenzstraße 55, 48607 Ochtrup。[施設の交通案
 :::
 
 City Outlet Bad Münstereifelでは、通りを歩いて一店ずつ回ります。ケルン方面からはオイスキルヒェン（Euskirchen）経由でBad Münstereifel駅へ。[施設のアクセス案内](https://www.cityoutletbadmuenstereifel.com/besuch-planen/anfahrt/)にある約150mは駅から歩行者エリアまでの距離です。WMFの入口まで150mで着くわけではありません。
+
+旧市街のウィンターツァウバーは12月30日で終了します。31日に着くなら、物販は14時まで。買い物の後は旧市街散策を組み合わせられます。
 
 駅側からなら、先に[Jack Wolfskin（Wertherstraße 67、30番店）](https://www.cityoutletbadmuenstereifel.com/katalog/jack-wolfskin/)で上着を試し、南へ歩いて[WMF（Orchheimer Straße 16、20番店）](https://www.cityoutletbadmuenstereifel.com/katalog/wmf/)へ。台所用品を先に買うと、箱を抱えて試着室を探すことになります。鉄道で持ち帰る大きさか迷うなら、会計前に箱を見せてもらいましょう。
 
@@ -190,6 +199,9 @@ Designer Outlet RoermondはオランダのStadsweide 2, 6041 TD Roermond。[施�
 
 ## 公式情報・参考ソース
 
+- [オホトルプ｜最新の冬セール告知](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/)（2026年12月28日確認）
+- [バート・ミュンスターアイフェル｜ウィンターツァウバーの開催日](https://www.cityoutletbadmuenstereifel.com/veranstaltungen/winterzauber-weihnachtsmarkt-2026/)（2026年12月28日確認）
+- [ルールモント｜1月2・3日の特別営業時間](https://www.mcarthurglen.com/en/outlets/nl/designer-outlet-roermond/)（2026年12月28日確認）
 - [オホトルプ｜冬セールと年末年始の営業時間](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/weihnachten/)（2026年12月26日確認）
 - [オホトルプ｜駅からの歩き方、通常の営業時間](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/plane-deinen-besuch/)（2026年12月15日確認）
 - [オホトルプ｜駐車場とサービス](https://www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/services/)（2026年12月15日確認）

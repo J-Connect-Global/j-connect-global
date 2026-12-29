@@ -78,10 +78,12 @@ export function trimArticleIndentation(html) {
   return parts.join("") + html.slice(offset);
 }
 
-async function compactStagedArticles(siteDir) {
+export async function compactStagedArticles(siteDir) {
   let saved = 0, count = 0;
   for (const lang of ["ja", "en"]) {
-    for (const section of ["living", "events"]) {
+    // News and columns have one extra path level. Keep the scope explicit
+    // so unrelated pages and other nested directories are never traversed.
+    for (const section of ["living", "events", "events/news", "events/columns", "learn-german"]) {
       const dir = path.join(siteDir, "germany", lang, section);
       if (!await existsType(dir, "directory")) continue;
       for (const item of await readdir(dir, {withFileTypes: true})) {

@@ -13,6 +13,10 @@ for(const entry of await readdir(root,{recursive:true,withFileTypes:true})) {
   if(!entry.isFile())continue;
   const name=relative(root,join(entry.parentPath,entry.name)).replaceAll('\\','/');
   assert(!/^(?:admin\/|CNAME$|sitemap\.xml$)|(?:^|\/)(?:private-records.*|advertising-admin.*|\.env.*|.*\.pem)$|\.(?:mp4|webm|mov|m4v)$/i.test(name),'Unexpected preview file');
+  // A copied console directory or exported ledger may have a different prefix.
+  // Stop before upload and avoid logging paths that could identify an advertiser.
+  assert(!/(?:^|\/)(?:tools\/advertising\/|\.jconnect-advertising\/|admin\.js$|admin\.css$|metrics\.mjs$|jconnect-advertising-private-.*\.json$|\.records-[^/]+$)/i.test(name),
+    'Unexpected private advertising tool or ledger');
   files.add(name);
 }
 const read=name=>readFile(join(root,name),'utf8');
@@ -22,6 +26,9 @@ for (const name of files) {
 }
 const {config,familySlugs}=JSON.parse(await read('assets/data/advertising.json'));
 assert.equal(config.approval,null);
+for(const asset of ['assets/js/advertising.mjs','assets/js/advertising-policy.mjs','assets/css/advertising.css']) {
+  assert(files.has(asset),'Missing advertising asset: '+asset);
+}
 const headers=Object.fromEntries((await read('_headers')).trim().split('\n').slice(1).map(line=>{
   const split=line.indexOf(':');
   return [line.slice(0,split).trim().toLowerCase(),line.slice(split+1).trim()];
@@ -49,6 +56,7 @@ try {
         assert.equal((await page.goto(url.href,{waitUntil:'domcontentloaded'})).status(),200);
         await page.locator('#jc-preview-marker').waitFor({timeout:8000});
         assert.match(await page.locator('meta[name=robots]').first().getAttribute('content'),/noindex/);
+        assert.equal(await page.locator('meta[name="jc-csrf"]').count(),0);
         assert(await page.evaluate(()=>!window.JCONNECT_GA_LOADED && !window.gtag),'Analytics initialized in '+url.pathname);
         assert.equal(await page.locator('video, a[href*=".mp4"]').count(),0);
         return url;

@@ -17,7 +17,6 @@
   "手順": "When to buy each item",
   "落とし穴": "Common buying mistakes",
   "そのまま使えるドイツ語": "German phrases to use in a shop",
-  "在住者の実例": "Real-life examples from residents",
   "公式情報・参考ソース": "Official information and reference sources",
   "J-Connect AIへの質問の案内": "Guidance on asking J-Connect AI",
   "この記事で分からないことは、AIに質問": "If you don't understand something in this article, ask the AI",
@@ -131,7 +130,6 @@
   "在庫はありますか。それとも、オンラインで注文してこの店で受け取れますか。": "Is stock available? Or can we order online and collect it in-store?",
   "チャイルドシートを相談": "Consult about child seat options",
   "この乳児用チャイルドシートは、私たちの車に合いますか。車は〇〇です。": "Is this baby child seat suitable for our car? Our vehicle is [specify model].",
-  "この記事のチェックリストには、まだJ-Connect編集部や読者の実例を載せていません。実際に買ってよかった物、いらなかった物の体験を集めて、追記していきます。": "This checklist article currently does not include experiences from J-Connect editorial staff or readers. We will collect real-life feedback on products that were useful or unnecessary, and update the list accordingly.",
   "関連記事": "Related articles",
   "ドイツで妊娠・出産する日本人へ": "Pregnancy and childbirth for Japanese residents in Germany",
   "ドイツの出産当日ガイド": "Day-by-day guide for childbirth in Germany",
@@ -144,5 +142,16 @@
   "地域（例：デュッセルドルフ近郊）と時期、何を聞き、何と回答され、何日かかったかだけで十分です。いただいた体験は、個人が分からない形で記事に追加することがあります。お名前とメールアドレスは連絡にだけ使い、掲載しません。": "Please include the area, approximate date, what you asked, the answer and how long it took. We may include an anonymised account. Your name and email are used only to follow up.",
   "体験を送る": "Share your experience",
   "本記事は一般情報です。行政・税務・医療・保険などの条件は自治体、滞在資格、雇用状況、家族構成、申請時期により異なる場合があります。必ず公式窓口や専門家の最新情報を確認してください。": "This article contains general information only. Conditions relating to administration, taxation, healthcare, insurance, and other areas may vary depending on the local authority, type of residence permit, employment status, family composition, and application date. Always verify the most up-to-date information directly with official sources or qualified professionals.",
-  "道路交通規則第21条第1a項：子どもの乗車時のチャイルドシート": "Road Traffic Regulations, Section 21, Paragraph 1a: Child seat requirements when children are travelling in vehicles"
+  "道路交通規則第21条第1a項：子どもの乗車時のチャイルドシート": "Road Traffic Regulations, Section 21, Paragraph 1a: Child seat requirements when children are travelling in vehicles",
+  "買い物の組み立て方（架空例）": "Planning your purchases (illustrative example)",
+  "例えば、出産前で赤ちゃんの実際の体重や授乳方法がまだ分からない家庭なら、寝る場所と必要な移動用品を先に準備し、肌着とおむつは少量からそろえます。退院後に体格と生活動線に合うものを買い足せば、使わないサイズや用品の買いだめを避けやすくなります。これは買い物の順番を示す架空例です。": "For example, a family that does not yet know the baby’s actual birth weight or feeding routine could prepare the sleeping space and essential travel equipment first, then buy small quantities of bodysuits and nappies. After discharge, they can buy more once the baby’s size and the routines at home are clearer. This is an illustrative shopping sequence, not a reported personal experience.",
+  "商品の表示例と睡眠環境については、下記の各公式案内を参照してください。価格・店頭在庫の確認や製品の推奨は行っていません。": "For the packaging examples and sleep environment, see the official sources listed below. No prices or local stock have been verified, and the products are not recommendations.",
+  "おむつ売り場では体重表示を読む": "Reading the weight label in the nappy aisle",
+  "dmとRossmannの公式商品ページには、いずれもGröße 1 / Newborn（2〜5 kg）の表示例があります。同じサイズ番号でも製品により対応体重が異なることがあるため、袋の表記と実際の赤ちゃんの体格で選びます。出産前に大量購入せず、最初の少量で合うか確認します。": "The official dm and Rossmann product pages both show examples labelled size 1 / Newborn (2–5 kg). Weight ranges can differ between products with the same size number, so check the packaging and your baby’s actual build. Buy a small quantity first rather than stocking up before the birth.",
+  "寝る場所は飾りより安全を優先する": "Prioritise safety over decoration in the sleeping space",
+  "BIÖGの公的な案内では、乳児期は親の寝室に赤ちゃん専用の寝床を用意し、仰向けで寝かせるよう勧めています。平らで硬めのマットレス、適切なサイズのスリーパーを選び、枕・クッション・ベッド周りの柔らかい飾りは入れません。厚着や暖めすぎも避けます。小さな住まいでは、まず安全な寝床のための場所を確保し、装飾や追加の家具は後回しにできます。": "Germany’s public health institute BIÖG recommends a separate infant sleep space in the parents’ room and placing the baby on their back to sleep. Choose a flat, firm mattress and a properly sized sleeping bag; leave pillows, cushions and soft cot decorations out. Avoid overheating. In a small home, secure space for a safe bed first; decorative and extra furniture can wait.",
+  "dm：新生児おむつのサイズ表示例": "dm: example of newborn nappy size labelling",
+  "Rossmann：新生児おむつのサイズ表示例": "Rossmann: example of newborn nappy size labelling",
+  "BIÖG：赤ちゃんの安全な睡眠環境": "BIÖG: a safe sleep environment for babies",
+  "（2026年12月29日確認）": "(Checked on 29 December 2026)"
 }

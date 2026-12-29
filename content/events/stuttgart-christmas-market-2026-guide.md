@@ -6,6 +6,8 @@ category: "季節行事"
 title: "シュトゥットガルトのクリスマスマーケット完全ガイド"
 summary: "シュトゥットガルトのクリスマスマーケットを、屋根飾りの実写真と4広場の地図で紹介。2026年11月25日〜12月23日の営業時間、骨董市、子どもの乗り物と飾り付け体験、郷土料理、徒歩コース、年末年始の観覧車まで案内します。"
 official_sources:
+  - title: "VVS：大みそかのSchlossplatz駅通過・代替駅（2026年12月27日確認）"
+    url: "https://www.vvs.de/en/connections-and-mobility/current-notes/timetable-changes/detail?cHash=cc0712cfd3d1c70dab65abf3248b031a&tx_vvsems_ems%5Baction%5D=showDetail&tx_vvsems_ems%5Bcontroller%5D=Main&tx_vvsems_ems%5BemsId%5D=ems-29723"
   - title: "主催者：2026年の会期・営業時間（2026年12月6日確認）"
     url: "https://www.stuttgarter-weihnachtsmarkt.de/de/"
   - title: "主催者：2026年の会場図（2026年12月6日確認）"
@@ -50,7 +52,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-12-06"
+updated_at: "2026-12-28"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/stuttgart-christmas-market-2026-guide/"
 official_url: "https://www.stuttgarter-weihnachtsmarkt.de/"
@@ -126,11 +128,15 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 ### ① マルクト広場（Marktplatz）：屋根飾りと街のにぎわい [Google マップ](https://www.google.com/maps/search/?api=1&query=48.77516,9.17843)
 
 :::market-venue-gallery
-![マルクト広場を囲む建物、大きなクリスマスツリー、飾り付けた屋台の屋根を見渡す実写真](/assets/img/events/stuttgart-marktplatz-real-20261206.webp "① マルクト広場。広場全体に屋台が並び、屋根の上にも飾りが広がります。")
+![市庁舎から見渡したマルクト広場。飾りを載せた屋台の屋根が広場を埋める（2024年撮影）](/assets/images/events/stuttgart-marktplatz-rathaus-overlook-2024.webp "① マルクト広場。市庁舎から見下ろすと、飾りを載せた屋台の屋根が広場を埋めます（2024年撮影）。")
 ![シュトゥットガルトのマルクト広場で屋台の屋根に並ぶサンタと飾り（2019年撮影）](/assets/images/events/stuttgart-market-gallery-09.webp "シュトゥットガルトのマルクト広場で屋台の屋根に並ぶサンタと飾り（2019年撮影）")
 ![シュトゥットガルトのマルクト広場で青く光る屋台の屋根飾り（2023年撮影）](/assets/images/events/stuttgart-market-gallery-10.webp "シュトゥットガルトのマルクト広場で青く光る屋台の屋根飾り（2023年撮影）")
 ![シュトゥットガルトのマルクト広場。市庁舎の足元に並ぶ屋台と灯り（2013年撮影）](/assets/images/events/stuttgart-venue-1-marktplatz-lit-stalls-20261223.webp "シュトゥットガルトのマルクト広場。市庁舎の足元に並ぶ屋台と灯り（2013年撮影）")
 ![マルクト広場の屋台越しに見上げた市庁舎の時計塔（2013年撮影）](/assets/images/events/stuttgart-venue-1-marktplatz-town-hall-tower-20261223.webp "マルクト広場の屋台越しに見上げた市庁舎の時計塔（2013年撮影）")
+![屋台が並ぶマルクト広場への通りから見た市庁舎の時計塔。正面の窓がアドベントカレンダーに（2014年撮影）](/assets/images/events/stuttgart-marktplatz-clocktower-stalls-2014.webp "屋台が並ぶマルクト広場への通りから見た市庁舎の時計塔。正面の窓がアドベントカレンダーに（2014年撮影）")
+![マルクト広場の屋台越しに見える市庁舎。夜は窓のアドベントカレンダーとツリーに灯りがともる（2018年撮影）](/assets/images/events/stuttgart-marktplatz-advent-windows-2018.webp "マルクト広場の屋台越しに見える市庁舎。夜は窓のアドベントカレンダーとツリーに灯りがともる（2018年撮影）")
+![マルクト広場に並ぶ常緑樹や白い馬で飾った屋台の屋根。奥にシュティフト教会の塔（2008年撮影）](/assets/images/events/stuttgart-marktplatz-decorated-roofs-2008.webp "マルクト広場に並ぶ常緑樹や白い馬で飾った屋台の屋根。奥にシュティフト教会の塔（2008年撮影）")
+![マルクト広場の屋台に並ぶ木製の人形とくるみ割り人形、ツリー飾り（2014年撮影）](/assets/images/events/stuttgart-marktplatz-wooden-gifts-2014.webp "マルクト広場の屋台に並ぶ木製の人形とくるみ割り人形、ツリー飾り（2014年撮影）")
 :::
 
 **初めて・屋根飾り・食事・お土産｜滞在目安：60〜90分**
@@ -323,6 +329,14 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 | 1月3〜6日 | 終了 | 11:00–20:00。1月6日が最終日 |
 
 [大観覧車の公式時間](https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/riesenrad-auf-dem-schlossplatz)を訪問前にも確認してください。観光案内所や周囲の商店は、この表とは別の祝日営業です。
+
+### 大みそかは観覧車のあとに使う駅を決める
+
+12月31日に観覧車へ行くなら、17時までの営業時間に合わせて先に乗り、夜は別の予定へ。大みそかの21時から元日の1時ごろまでは、U5・U6・U7・U12・U15がSchlossplatz駅を通過します。この時間はCharlottenplatzかHauptbahnhofへ歩いて乗ります。午前0時以降は検索日を1月1日に切り替えてください。
+
+次のクリスマスマーケットを予定する人へ。主催者は2027年11月24日〜12月23日の開催を案内しています。このページの料金・時刻・観覧車の営業日は2026年冬の情報です。
+
+[VVSのSchlossplatz駅通過案内](https://www.vvs.de/en/connections-and-mobility/current-notes/timetable-changes/detail?cHash=cc0712cfd3d1c70dab65abf3248b031a&tx_vvsems_ems%5Baction%5D=showDetail&tx_vvsems_ems%5Bcontroller%5D=Main&tx_vvsems_ems%5BemsId%5D=ems-29723) ／ [主催者の2027年開催予定](https://www.stuttgarter-weihnachtsmarkt.de/de/)（2026年12月27日確認）
 
 ## よくある質問（FAQ）
 

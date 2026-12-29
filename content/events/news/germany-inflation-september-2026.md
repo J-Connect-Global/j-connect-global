@@ -6,7 +6,7 @@ category: "お金・税金"
 title: "ドイツの9月物価は3.3％上昇｜2023年12月以来の高さ、エネルギーが15.1％上昇"
 summary: "ドイツの2026年9月の消費者物価は前年同月比3.3％上昇し、2023年12月以来の高い伸びになりました。主な原因は暖房用灯油やガソリンなどのエネルギーで、前年比15.1％の上昇です。一方、食品は0.4％とほぼ横ばい。10月から始まった燃料税の一時的な引き下げとあわせて、家計への影響を整理します。"
 official_sources:
-  - title: "連邦統計局：2026年9月の消費者物価・確定値（10月13日）"
+  - title: "連邦統計局：2026年9月の消費者物価・確定値（10月13日公表、11月17日訂正）"
     url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html"
   - title: "連邦統計局：2026年9月の消費者物価・速報値（9月30日）"
     url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_348_611.html"
@@ -16,6 +16,8 @@ official_sources:
     url: "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-oktober-2026-2454624"
   - title: "連邦議会：燃料税の一時引き下げを可決（2026年9月25日）"
     url: "https://www.bundestag.de/dokumente/textarchiv/2026/kw39-de-versicherung-aufsicht-1216898"
+  - title: "連邦統計局：2026年11月の消費者物価・確報値（12月10日）"
+    url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
 related_articles: ["germany-january-2027-changes", "health-insurance-zusatzbeitrag-2027"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -27,7 +29,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/news/germany-inflation-september-2026/"
 official_url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html"
@@ -60,7 +62,7 @@ image_credit: "J-Connect"
 
 （出典：[連邦統計局](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html)）
 
-![2026年7月2.8％、8月2.9％、9月3.3％と物価上昇率が高まり、9月はエネルギー15.1％、食品0.4％、サービス2.7％、コア2.4％だったことを示した図](/assets/images/events/germany-inflation-september-2026-overview.svg "図解：J-Connect。連邦統計局の発表に基づく（2026年10月29日参照）。")
+![2026年7月2.8％、8月2.9％、9月3.3％と物価上昇率が高まり、9月はエネルギー15.1％、食品0.4％、サービス2.7％、コア2.4％だったことを示した図](/assets/images/events/germany-inflation-september-2026-overview.svg "図解：J-Connect。連邦統計局の2026年10月13日発表・11月17日訂正後の値に基づく。")
 
 ![ドイツのスーパーで買ったパンや野菜、乳製品などの食料品](/assets/images/events/germany-inflation-september-2026-scene-20261202.webp "AI生成の編集イメージ。ドイツのスーパーで買ったパンや野菜、乳製品などの食料品。")
 
@@ -90,7 +92,7 @@ image_credit: "J-Connect"
 
 連邦政府によると、**2026年10月1日から12月31日まで**、ガソリンと軽油のエネルギー税が1リットルあたり約14セント（14.04セント）下がります。付加価値税の分も合わせると、1リットルあたり約17セントの負担軽減になる計算です（[連邦政府：2026年10月の法改正](https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-oktober-2026-2454624)）。
 
-連邦統計局は、この引き下げは10月1日からのもので、9月の数字にはまだ表れていないとしています（[連邦統計局](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html)）。10月以降の物価の数字で、燃料の値段がどれだけ下がるかが注目されます。ただし、税金が下がった分がすぐにガソリンスタンドの価格に反映されるとは限りません。
+連邦統計局は、この引き下げは10月1日からのもので、9月の数字にはまだ表れていないとしています（[連邦統計局](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html)）。12月10日の確報では、燃料の前年比は9月の＋37.1％から10月の＋28.9％、11月の＋19.8％へ鈍化しました。前年比の比較だけで、9月から11月までの店頭価格の下落幅や減税の転嫁率を計算することはできません。原油価格や前年の比較基準も変わるためです。
 
 :::article-info
 **燃料税の一時引き下げ（2026年10〜12月）**
@@ -117,9 +119,9 @@ image_credit: "J-Connect"
 
 [連邦統計局の11月確報と過去月の比較](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html)
 
-## 参考情報（2026年10月29日参照）
+## 参考情報（9月確報は11月17日訂正、11月確報は12月10日公表）
 
-- [連邦統計局：2026年9月の消費者物価・確定値（10月13日）](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html)
+- [連邦統計局：2026年9月の消費者物価・確定値（10月13日公表、11月17日訂正）](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html)
 - [連邦統計局：2026年9月の消費者物価・速報値（9月30日）](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_348_611.html)
 - [連邦統計局：消費者物価指数](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html)
 - [連邦政府：2026年10月の法改正](https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-oktober-2026-2454624)

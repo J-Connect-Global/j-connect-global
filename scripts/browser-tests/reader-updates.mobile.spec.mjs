@@ -34,10 +34,39 @@ test('My rebinds local follows on account changes without a reload', async ({pag
   await expect(item).toHaveCount(1);
 });
 
+for (const [path,heading] of [
+  ['living/georgia-travel-guide/', /local transportation/i],
+  ['events/neuss-christmas-markets-2026-guide/', /Getting around/i],
+]) {
+  test('English public transport suggestions keep the original heading on '+path, async ({page})=>{
+    await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));
+    await openRoute(page, '/germany/en/'+path);
+    const interests=page.locator('#trip-interests');
+    await interests.locator('summary').click();
+    await interests.getByRole('button',{name:'Public transport'}).click();
+    await interests.getByRole('link',{name:heading}).click();
+    await expect(page.locator('.article-body h2:target')).toHaveText(heading);
+  });
+}
+
 for (const lang of ['ja', 'en']) {
   const base = '/germany/' + lang + '/';
   const en = lang === 'en';
   const unfollow = en ? 'Unfollow' : 'フォローを解除';
+
+  test(lang + ' · public transport finds the Bremen train home and links to the heading', async ({page})=>{
+    await page.addInitScript(()=>localStorage.setItem('jconnect_cookie_consent','denied'));
+    await openRoute(page, base+'living/bremen-weekend-trip/');
+    const interests=page.locator('#trip-interests');
+    await interests.locator('summary').click();
+    const transit=interests.getByRole('button',{name:en?'Public transport':'公共交通'});
+    await transit.click();
+    await expect(interests.getByRole('link',{name:en?/Hauptbahnhof/i:/中央駅/})).toBeVisible();
+    const result=interests.getByRole('link',{name:en?/train home/i:/帰りの列車/});
+    await expect(result).toBeVisible();
+    await result.click();
+    await expect(page.locator('.article-body h2:target')).toHaveText(en?/train home/i:/帰りの列車/);
+  });
 
   test(lang + ' · keep the family date on the device and review only changes for that visit', async ({page})=>{
     await page.clock.setFixedTime(new Date('2026-12-23T09:00:00Z'));

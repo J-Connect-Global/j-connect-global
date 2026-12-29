@@ -8,7 +8,7 @@ tags: ["ごみ分別", "デュッセルドルフ", "NRW", "リサイクル", "�
 published: true
 status: "published"
 published_at: "2026-09-28"
-updated_at: "2026-12-02"
+updated_at: "2026-12-28"
 last_verified: "2026-09-28"
 next_review: "2027-03-28"
 canonical_url: "/germany/ja/living/germany-waste-sorting-guide/"
@@ -37,6 +37,16 @@ official_sources:
     url: "https://www.awista-kommunal.de/gebuehren"
   - title: "AWISTA Kommunal：生ごみ容器の回収頻度"
     url: "https://www.awista-kommunal.de/privathaushalte/biotonne"
+  - title: "AWISTA Kommunal：2026/27年末年始の収集日変更（2026年12月16日発表）"
+    url: "https://www.awista-kommunal.de/aktuelles/weihnachten-terminverschiebung-durch-die-feiertage"
+  - title: "AWISTA Kommunal：2027年の隔週回収と暦週の変更（2026年12月14日発表）"
+    url: "https://www.awista-kommunal.de/aktuelles/besonderheit-zum-jahreswechsel-aenderung-der-kalenderwoche-bei-14-taegiger-leerung"
+  - title: "AWISTA Kommunal：2027年のクリスマスツリー回収日と出し方（2026年12月14日発表）"
+    url: "https://www.awista-kommunal.de/aktuelles/awista-kommunal-holt-weihnachtsbaeume-ab-termine-2026"
+  - title: "AWISTA Kommunal：2027年地区別クリスマスツリー回収表"
+    url: "https://www.awista-kommunal.de/weihnachtsbaum"
+  - title: "AWISTA Kommunal：2026年末と2027年1月2日の持ち込み施設営業案内"
+    url: "https://www.awista-kommunal.de/aktuelles/recyclinghoefe-zentraldeponie-hubbelrath-und-kompostierungsanlagen-sind-heiligabend-und-silvester-geschlossen"
 ---
 
 # ドイツのゴミ分別｜デュッセルドルフの捨て方・収集日・よくある間違い
@@ -114,6 +124,22 @@ official_sources:
 
 同じ市内でも回収方法が異なる地区があります。隣の建物の容器が外に出ていることだけで、自宅の予定を判断しないようにしましょう。引っ越し全体の段取りは[退去・入居のチェックリスト](/germany/ja/living/moving-checklist-germany/)にまとめています。
 
+### 2026年末・2027年の収集日｜隔週回収の奇数週・偶数週が逆になる
+
+2027年の住所別カレンダーが公開されています。2026年は第53週まであるため、第53週の次が2027年の第1週となります。AWISTAによると、隔週収集の間隔は14日のままですが、従来偶数週だった容器は2027年に奇数週へ、奇数週だった容器は偶数週へ変わります。前年のスマホの繰り返し予定をそのまま使わず、住所別カレンダーを開き直すのがおすすめです。
+
+元日（2027年1月1日・金曜）予定の一般ごみ、紙、生ごみ、資源容器の収集は1月2日（土曜）に移ります。集合住宅では管理会社が容器を出す日も確認しましょう。
+
+[隔週回収の暦週変更のお知らせ](https://www.awista-kommunal.de/aktuelles/besonderheit-zum-jahreswechsel-aenderung-der-kalenderwoche-bei-14-taegiger-leerung) · [祝日による収集日変更](https://www.awista-kommunal.de/aktuelles/weihnachten-terminverschiebung-durch-die-feiertage)
+
+### 2027年1月｜生のクリスマスツリーを捨てる日
+
+デュッセルドルフの家庭用クリスマスツリーは地区ごとに2027年1月11日〜20日の指定日に回収されます。例えばStadtmitte・Bilk・Pempelfortは11日、Oberkasselは14日、Gerresheimは18日、Flingern Nord・Südは19日です。最終的な自分の地区の日は公式の地区別一覧で確認してください。
+
+飾りをすべて外し、プラスチック袋に入れないのが出す条件です。回収できる長さは2mまでで、それ以上の木は短くします。指定日の朝6時から回収が始まるので、当日の開始時刻までに車道や歩行者の通行を妨げない見える場所に出してください。早く処分したい場合や当日に出せない場合は、公式案内から剪定枝などの受入拠点を探せます。
+
+[地区別の回収日を確認](https://www.awista-kommunal.de/weihnachtsbaum) · [ツリー回収の公式案内](https://www.awista-kommunal.de/aktuelles/awista-kommunal-holt-weihnachtsbaeume-ab-termine-2026)
+
 ## リサイクルセンターへ持ち込む方法
 
 市内には家庭ごみ向けの持ち込み施設が3か所あります。市内居住者であることを証明できる身分証明書を持参してください。
@@ -127,6 +153,10 @@ official_sources:
 3施設とも基本営業時間は月〜土曜の8:00〜18:00、最終入場は17:45です。12月24日・31日とローゼンモンタークは休業です。受付品目は施設ごとに異なり、Lohausenの有害廃棄物受付は金曜と毎月第3土曜に限られます。[市の施設案内](https://www.duesseldorf.de/umweltamt/umwelt-und-verbraucherthemen-von-a-z/abfall/recyclinghoefe/)を確認してください。
 
 Flingernで一般ごみや粗大ごみを直接持ち込む場合、2026年の料金は300リットルまで15ユーロ、500リットルまで25ユーロです。カード・現金払いが可能です。Garathでは一般ごみ・粗大ごみを受け付けていません。[料金表](https://www.awista-kommunal.de/gebuehren)と施設別受付一覧を確認してから向かいましょう。
+
+2026年12月31日は3か所とも休業、2027年1月2日（土曜）は8:00〜18:00（最終入場17:45）と案内されています。2027年の持ち込み料金は、2026年と同額だと仮定せず、出発前に当年の料金表を確認してください。
+
+[年末年始の施設営業案内](https://www.awista-kommunal.de/aktuelles/recyclinghoefe-zentraldeponie-hubbelrath-und-kompostierungsanlagen-sind-heiligabend-und-silvester-geschlossen)
 
 ## 粗大ごみの回収は事前予約
 
@@ -156,4 +186,4 @@ Flingernで一般ごみや粗大ごみを直接持ち込む場合、2026年の�
 
 ## 参照日と図の出典
 
-基本の分別案内は2026年9月28日時点、持ち込み施設・粗大ごみ・2026年料金と生ごみ回収頻度は2026年11月25日に公式情報を確認しました。図は公式写真の転載ではなく、J-Connectが説明用に作成したものです。料金・回収日・個別品目の扱いは、居住地の最新案内を優先してください。
+基本の分別案内は2026年9月28日時点、持ち込み施設・粗大ごみ・2026年料金と生ごみ回収頻度は2026年11月25日に公式情報を確認しました。2026/27年の収集日変更・クリスマスツリー回収・施設の年末年始営業は2026年12月28日に個別確認しました。図は公式写真の転載ではなく、J-Connectが説明用に作成したものです。料金・回収日・個別品目の扱いは、居住地の最新案内を優先してください。

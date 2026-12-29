@@ -104,7 +104,10 @@ for (const edition of ['ja', 'en']) {
         await expect(figure.locator('img')).toHaveCount(0);
       } else {
         await expect(figure).toHaveClass(/article-inline-figure/);
-        await expect(figure.locator('img')).toHaveAttribute('src', `/assets/img/events/stuttgart-${venue.photo}-real-20261206.webp`);
+        const leadPhoto = venue.de === 'Marktplatz'
+          ? '/assets/images/events/stuttgart-marktplatz-rathaus-overlook-2024.webp'
+          : `/assets/img/events/stuttgart-${venue.photo}-real-20261206.webp`;
+        await expect(figure.locator('img')).toHaveAttribute('src', leadPhoto);
         photoSources.push(await figure.locator('img').getAttribute('src'));
         await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
         await expect(figure.locator('figcaption')).not.toContainText(/AI生成|AI.generated/i);
@@ -113,7 +116,14 @@ for (const edition of ['ja', 'en']) {
         await expect(gallery).toHaveClass(/is-gallery-ready/);
         const photos = gallery.locator('.cologne-gallery-previews figure');
         const extraCount = await photos.count();
-        expect(extraCount).toBeGreaterThanOrEqual(venue.de === 'Schlossplatz' ? 5 : 4);
+        if (venue.de === 'Marktplatz') {
+          await expect(photos).toHaveCount(8);
+          await expect(figure.locator('figcaption')).toContainText('2024');
+          const photoPaths = await photos.locator('img').evaluateAll(images => images.map(image => image.getAttribute('src')));
+          expect(new Set([leadPhoto, ...photoPaths]).size).toBe(9);
+        } else {
+          expect(extraCount).toBeGreaterThanOrEqual(venue.de === 'Schlossplatz' ? 5 : 4);
+        }
         await expect(photos.filter({ visible: true })).toHaveCount(4);
         if (extraCount > 4) await expect(photos.nth(3).locator('[data-gallery-more]')).toHaveText(`+${extraCount - 3}`);
       }

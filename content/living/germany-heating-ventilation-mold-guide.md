@@ -7,7 +7,7 @@ summary: "ドイツの冬の暖房費と電気代を節約する方法を、室�
 status: "published"
 published: true
 published_at: "2026-11-16"
-updated_at: "2026-11-29"
+updated_at: "2026-12-29"
 last_verified: "2026-11-29"
 next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/germany-heating-ventilation-mold-guide/"
@@ -31,6 +31,14 @@ official_sources:
     url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Grundversorgung/start.html"
   - title: "連邦市民保護・災害支援庁：停電への備え"
     url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html"
+  - title: "暖房費精算規則第7条：暖房費の配分（2026年12月29日確認）"
+    url: "https://www.gesetze-im-internet.de/heizkostenv/__7.html"
+  - title: "暖房費精算規則第11条：例外（2026年12月29日確認）"
+    url: "https://www.gesetze-im-internet.de/heizkostenv/__11.html"
+  - title: "連邦リスク評価研究所：炭火グリルは屋外のみ（2026年12月29日確認）"
+    url: "https://www.bfr.bund.de/presseinformation/grillen-eine-sommerfreude-nur-fuer-den-aussenbereich/"
+  - title: "連邦保健ポータル：緊急通報と救急外来（2026年12月29日確認）"
+    url: "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/notruf-und-notaufnahme"
 ---
 
 # ドイツの冬の暖房費・電気代節約完全ガイド｜暖房の目盛り・換気・カビ対策と料金比較
@@ -162,6 +170,8 @@ official_sources:
 
 賃貸の暖房費に建物全体に関係する部分が含まれる場合、使用量を減らしても請求額は同じ割合では減りません。暖房に使ったエネルギー、電気・ガスの契約単価、固定費をそれぞれ確認してください。[共益費精算書の見方](/germany/ja/living/nebenkostenabrechnung-2025-deadline/)と[電気・ネット契約の基本](/germany/ja/living/electricity-internet-contracts-germany/)も参考になります。
 
+中央暖房の費用配分は、暖房費精算規則第7条が適用される場合、原則として50〜70%を各住戸の計測された使用量に応じて割り振り、残りを床面積等で割り振ります。建物や設備による例外もあるため、精算書に記載された配分比率を確認してください。仮に自分の年間暖房費が1,000ユーロで、うち使用量連動分が600ユーロ、床面積等の配分分が400ユーロだとします。他の条件を一定とする簡略例では、使用量連動分が10%減っても全体は約60ユーロ減る計算です。実際の建物全体の消費や料金が変わればこの金額も変わります。
+
 ## 家族で使う週次チェックリスト
 
 - [ ] 朝と夜の室温・湿度、窓の結露を確認した。
@@ -177,7 +187,7 @@ official_sources:
 - 窓を何時間も傾けたままにすると窓周辺の壁が冷えます。短時間の全開換気を基本にします。
 - 月額の見込み払いが安くても実際の年間費用が安いとは限りません。検針値と単価で比較します。
 - ガス暖房のある部屋で通気口を塞ぐと危険です。すき間対策の前に専門家へ確認してください。
-- 停電や暖房故障時に室内で炭火や屋外用グリルを使用すると中毒のおそれがあります。使用せず、管理会社や専門業者に連絡してください。
+- 停電や暖房故障時に室内やガレージで炭火・屋外用グリルを使わないでください。無臭の一酸化炭素が発生し、重い中毒や死亡につながるおそれがあります。中毒が疑われる緊急時は安全な場所から112に連絡し、暖房設備の故障は管理会社や専門業者に相談してください。
 
 ## そのまま使えるドイツ語
 
@@ -208,3 +218,7 @@ official_sources:
 - [連邦環境庁：家庭の省エネ](https://www.umweltbundesamt.de/themen/klima-energie/energiesparen/energiesparen-im-haushalt)（2026年11月29日確認）
 - [連邦ネットワーク庁：基本供給と解約](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Grundversorgung/start.html)（2026年11月29日確認）
 - [連邦市民保護・災害支援庁：停電への備え](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html)（2026年11月29日確認）
+- [暖房費精算規則第7条：暖房費の配分（2026年12月29日確認）](https://www.gesetze-im-internet.de/heizkostenv/__7.html)
+- [暖房費精算規則第11条：例外（2026年12月29日確認）](https://www.gesetze-im-internet.de/heizkostenv/__11.html)
+- [連邦リスク評価研究所：炭火グリルは屋外のみ（2026年12月29日確認）](https://www.bfr.bund.de/presseinformation/grillen-eine-sommerfreude-nur-fuer-den-aussenbereich/)
+- [連邦保健ポータル：緊急通報と救急外来（2026年12月29日確認）](https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/notruf-und-notaufnahme)

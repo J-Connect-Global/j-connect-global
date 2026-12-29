@@ -1,0 +1,152 @@
+name: Verify Munich holiday museum opening and family admission
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-munich-holiday-after-bird-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/munich-holiday-after-bird-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Verify Munich museum details in both languages
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = {'assets/data/search-index.json','assets/data/search-index-en.json','sitemap.xml'}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(p in allowed or re.fullmatch(r'germany/(ja|en)/[a-zA-Z0-9_/-]+/index\.html',p) for p in changed), changed
+          expected = json.loads("{\"germany/ja/living/munich-weekend-trip/index.html\":{\"title\":\"ミュンヘン週末旅行｜旧市街・美術館・イーザル川から選ぶ | J-Connect Germany\",\"h1\":\"ミュンヘン週末旅行｜旧市街・美術館・イーザル川から選ぶ\",\"description\":\"土曜はマリエン広場と市場から王宮へ。日曜は美術館、英国庭園、イーザル川から一つを選ぶミュンヘン1泊2日の旅。仕掛け時計の人形や美術館ごとに異なる日曜料金も紹介します。\",\"texts\":[\"記録センターは無料のスマートフォン用メディアガイドも用意しています。利用したい方はイヤホンを持参すると、展示中に周囲に配慮して聞けます。\",\"家族でアルテを選ぶなら、18歳未満は無料です。特別展の会期中の通常料金で大人2人なら24ユーロが目安で、子どもの入館料を足す必要はありません（割引資格や別途料金のある企画は購入時に確認）。\",\"では2026年12月24日が休館、25・26日は10〜19時、31日は10〜15時。2027年1月1日と6日は10〜19時です（12月29日確認）。\",\"上の2館は通常土・日曜とも10〜18時。アルテの表の料金は、12月29日に「Liaisons françaises」展の会期中の設定として確認しました。1月1日（金）は祝日開館ですが日曜料金の対象日ではないため、日曜の料金で予算を組まず、購入時に料金を確認してください。\"],\"sources\":[\"https://www.mvv-muenchen.de/fahrplanauskunft/index.html\",\"https://www.mvv-muenchen.de/fileadmin/mediapool/downloads/plaene/netzplaene/2027/2027_layout_SUR_M_5_Screen.pdf\",\"https://www.mvv-muenchen.de/tickets-abos-preise/einzelfahrkarte/\",\"https://www.mvv-muenchen.de/en/tickets-subscriptions-prices/airport-city-day-ticket\",\"https://www.mvv-muenchen.de/mvv-im-ueberblick/die-gesellschaft/presse/pressemeldung/neue-fahrpreise-im-mvv-zum-01012027\",\"https://stadt.muenchen.de/infos/neues-rathaus-rundgang\",\"https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/neues-rathaus\",\"https://www.muenchen.de/sehenswuerdigkeiten/glockenspiel\",\"https://www.muenchen.de/sehenswuerdigkeiten/top-sehenswuerdigkeiten/viktualienmarkt\",\"https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/550.pdf\",\"https://www.muenchen.de/sehenswuerdigkeiten/muenchen-einem-tag-tipps-fuer-einen-tagesausflug\",\"https://www.residenz-muenchen.de/englisch/residenc/bau.htm\",\"https://www.residenz-muenchen.de/englisch/museum/antiquar.htm\",\"https://www.residenz-muenchen.de/englisch/tourist/admiss.htm\",\"https://www.residenz-muenchen.de/englisch/tourist/opening.htm\",\"https://www.residenz-muenchen.de/englisch/tourist/mobility.htm\",\"https://www.nsdoku.de/lexikon/artikel/hofbraeuhaus-355\",\"https://www.nsdoku.de/historischer-ort/parteiviertel\",\"https://www.nsdoku.de/en/munich-and-national-socialism\",\"https://www.nsdoku.de/en/visit/general-information\",\"https://www.pinakothek.de/en/alte-pinakothek\",\"https://www.pinakothek.de/en/pinakothek-der-moderne\",\"https://www.pinakothek.de/en/visit\",\"https://www.pinakothek.de/de/ausstellung/liaisons-francaises\",\"https://www.schloesser.bayern.de/deutsch/garten/objekte/mu_engl.htm\",\"https://www.muenchen.de/sehenswuerdigkeiten/top-sehenswuerdigkeiten/chinesischer-turm\",\"https://www.muenchen.de/sehenswuerdigkeiten/tour-durch-den-englischen-garten-muenchen\",\"https://www.muenchen.de/freizeit/diverse-orte/isar\",\"https://www.wwa-m.bayern.de/projekte/isarplan/doc/isar_plan_flyer_de.pdf\",\"https://stadt.muenchen.de/infos/isar?lang=de\"]},\"germany/en/living/munich-weekend-trip/index.html\":{\"title\":\"A weekend in Munich: the old town, art museums and the Isar | J-Connect Germany\",\"h1\":\"A weekend in Munich: the old town, art museums and the Isar\",\"description\":\"Spend Saturday in Munich’s old town, then choose a gallery, the English Garden or the Isar for Sunday. Find out what the Glockenspiel figures are doing and which museums discount tickets on Sundays.\",\"texts\":[\"The Documentation Center also provides a free smartphone media guide. Bring headphones if you plan to use it, so you can listen without disturbing other visitors.\",\"For families visiting the Alte, admission is free for visitors under 18. At the listed regular exhibition-period rate, two adults would budget €24 in total without adding admission charges for children (check eligibility for reductions and any separately priced programmes when booking).\",\"lists 24 December 2026 as closed; 25 and 26 December 10:00–19:00; 31 December 10:00–15:00; and 1 and 6 January 2027 10:00–19:00 (checked 29 December).\",\"The first two galleries normally open 10:00–18:00 on Saturdays and Sundays. On 29 December the Alte listed the prices above for the Liaisons françaises exhibition period. Friday 1 January is a public holiday, so check the price when buying your ticket and budget without the Sunday discount. See the\"],\"sources\":[\"https://www.mvv-muenchen.de/fahrplanauskunft/index.html\",\"https://www.mvv-muenchen.de/fileadmin/mediapool/downloads/plaene/netzplaene/2027/2027_layout_SUR_M_5_Screen.pdf\",\"https://www.mvv-muenchen.de/tickets-abos-preise/einzelfahrkarte/\",\"https://www.mvv-muenchen.de/en/tickets-subscriptions-prices/airport-city-day-ticket\",\"https://www.mvv-muenchen.de/mvv-im-ueberblick/die-gesellschaft/presse/pressemeldung/neue-fahrpreise-im-mvv-zum-01012027\",\"https://stadt.muenchen.de/infos/neues-rathaus-rundgang\",\"https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/neues-rathaus\",\"https://www.muenchen.de/sehenswuerdigkeiten/glockenspiel\",\"https://www.muenchen.de/sehenswuerdigkeiten/top-sehenswuerdigkeiten/viktualienmarkt\",\"https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/550.pdf\",\"https://www.muenchen.de/sehenswuerdigkeiten/muenchen-einem-tag-tipps-fuer-einen-tagesausflug\",\"https://www.residenz-muenchen.de/englisch/residenc/bau.htm\",\"https://www.residenz-muenchen.de/englisch/museum/antiquar.htm\",\"https://www.residenz-muenchen.de/englisch/tourist/admiss.htm\",\"https://www.residenz-muenchen.de/englisch/tourist/opening.htm\",\"https://www.residenz-muenchen.de/englisch/tourist/mobility.htm\",\"https://www.nsdoku.de/lexikon/artikel/hofbraeuhaus-355\",\"https://www.nsdoku.de/historischer-ort/parteiviertel\",\"https://www.nsdoku.de/en/munich-and-national-socialism\",\"https://www.nsdoku.de/en/visit/general-information\",\"https://www.pinakothek.de/en/alte-pinakothek\",\"https://www.pinakothek.de/en/pinakothek-der-moderne\",\"https://www.pinakothek.de/en/visit\",\"https://www.pinakothek.de/de/ausstellung/liaisons-francaises\",\"https://www.schloesser.bayern.de/deutsch/garten/objekte/mu_engl.htm\",\"https://www.muenchen.de/sehenswuerdigkeiten/top-sehenswuerdigkeiten/chinesischer-turm\",\"https://www.muenchen.de/sehenswuerdigkeiten/tour-durch-den-englischen-garten-muenchen\",\"https://www.muenchen.de/freizeit/diverse-orte/isar\",\"https://www.wwa-m.bayern.de/projekte/isarplan/doc/isar_plan_flyer_de.pdf\",\"https://stadt.muenchen.de/infos/isar?lang=de\"]}}")
+          assert set(expected) <= set(changed), changed
+          registry=json.loads(Path('content/registry/living.json').read_text())
+          entries={x['id']:x for x in registry if x['id']=='T015'}
+          assert set(entries)=={'T015'}
+          entry=entries['T015']
+          assert (entry['published_at'],entry['last_verified'],entry['review']['next_review_due'],len(entry['official_sources']))==("2026-06-29","2026-12-15","2027-01-02",30)
+          assert entry['review']['last_reviewed_at']=="2026-12-15" and entry['updated_at']=="2026-12-29" and entry['status']=='published'
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == want['title'], path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want.get('description', field(old, r'<meta name="description" content="([^"]*)"')), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == want['h1'], path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              if want.get('extraImage'):
+                  from collections import Counter
+                  old_images, new_images = Counter(imgs(old)), Counter(imgs(page))
+                  assert not (old_images - new_images), (path, 'existing images lost')
+                  assert new_images - old_images == Counter([want['extraImage']]), (path, 'unexpected extra images')
+              else:
+                  assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, [x for x in want['texts'] if x not in text])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              if want.get('credit'):
+                  assert {want['credit']['source'],want['credit']['license']} <= links.hrefs and want['credit']['author'] in page, (path, 'photo credit missing')
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          class Body(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=False)
+                  self.depth = 0
+                  self.parts = []
+              def handle_starttag(self, tag, attrs):
+                  if self.depth:
+                      self.parts.append((tag, attrs))
+                      self.depth += int(tag == 'div')
+                  elif tag == 'div' and 'article-body' in dict(attrs).get('class', '').split():
+                      self.depth = 1
+              def handle_endtag(self, tag):
+                  if self.depth:
+                      self.parts.append(('/'+tag,))
+                      self.depth -= int(tag == 'div')
+              def handle_data(self, data):
+                  if self.depth:
+                      self.parts.append((data,))
+              def handle_entityref(self, name):
+                  if self.depth:
+                      self.parts.append(('entity', name))
+              def handle_charref(self, name):
+                  if self.depth:
+                      self.parts.append(('char', name))
+          for path in changed:
+              if path.endswith('/index.html') and path not in expected and '/events/index.html' not in path:
+                  a,b=Body(),Body()
+                  a.feed(git('show','HEAD:'+path).decode())
+                  b.feed(Path(path).read_text())
+                  assert a.parts == b.parts, (path, 'unrelated article body changed')
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

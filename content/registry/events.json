@@ -12055,7 +12055,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-22",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-22",
     "next_review": "2026-12-30",
     "canonical_url": "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/",
@@ -12110,6 +12110,14 @@
       {
         "title": "Rheinbahn：大晦日・元日のダイヤ（2026年12月27日確認）",
         "url": "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
+      },
+      {
+        "title": "ケルン市：大晦日の橋・大聖堂周辺の交通規制（2026年12月29日確認）",
+        "url": "https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester"
+      },
+      {
+        "title": "KVB：大晦日・元日の運行とドイツァー橋閉鎖時の代替路線（2026年12月29日確認）",
+        "url": "https://www.kvb.koeln/aktuelles/weihnachten.html"
       }
     ],
     "source_type": "manual",

@@ -9,10 +9,10 @@ tags: ["熱波", "夏", "住まい", "健康", "都市", "ドイツ生活"]
 status: "published"
 published: true
 published_at: "2026-06-28"
-updated_at: "2026-12-26"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 next_review: "2027-05-01"
-official_sources: [{"title":"ドイツ連邦保健ポータルの熱中症と救急対応（2026年12月26日確認）","url":"https://gesund.bund.de/hitze-und-gesundheit"},{"title":"連邦公衆衛生研究所の暑さ対策（2026年12月26日確認）","url":"https://www.klima-mensch-gesundheit.de/hitzeschutz/empfehlungen-bei-hitze/"}]
+official_sources: [{"title":"ドイツ連邦保健ポータルの熱中症と救急対応（2026年12月26日確認）","url":"https://gesund.bund.de/hitze-und-gesundheit"},{"title":"連邦公衆衛生研究所の暑さ対策（2026年12月26日確認）","url":"https://www.klima-mensch-gesundheit.de/hitzeschutz/empfehlungen-bei-hitze/"},{"title":"連邦公衆衛生研究所：熱中症の症状と応急手当","url":"https://www.klima-mensch-gesundheit.de/hitzeschutz/gesundheitsrisiken-von-hitze/"}]
 canonical_url: "/germany/ja/events/news/europe-heatwave-basic-checks/"
 source_type: "manual"
 related_articles: ["flu-covid-vaccination-2026-27", "snow-ice-clearing-duty-germany", "landlord-housing-email-phrases"]
@@ -68,6 +68,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 めまい、頭痛、吐き気、強いだるさがあれば、涼しい場所へ移動し、衣服をゆるめ、体を冷やします。本人の意識がはっきりしていて安全に飲み込める場合に限り、少しずつ水分を取ります。
 
 意識がぼんやりする、呼びかけへの反応が鈍い、けいれん、重い呼吸の異常などがある場合は、緊急番号112へ連絡してください。記事を読んで自己判断を続けず、特に子ども、高齢者、持病のある人は早めに医療へつなぎます。
+
+熱射病が疑われたら112に電話し、救急隊を待つ間も体を冷やし続けます。涼しい場所へ移し、余分な衣服を外して、冷たい水で湿らせた布を当てたり風を送ったりします。保冷剤は布で包み、直接皮膚に当てません。体温が40度に達するのを待って通報する必要はありません。
+
+意識がない人や強く混乱している人には飲み物を与えないでください。正常な呼吸があれば回復体位（横向き）にし、呼吸を確認し続けます。正常な呼吸がなければ、112の指示に従って心肺蘇生を始めます。
 
 ## ペットと車内
 

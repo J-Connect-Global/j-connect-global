@@ -7,7 +7,7 @@ content_type: "news"
 area: "ライン川流域 / ドイツ"
 event_date: "2026年8月"
 published_at: "2026-08-08"
-updated_at: "2026-08-30"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 next_review: "2027-01-09"
 summary: "ライン川カウプ観測所で2026年8月に非常に低い水位を観測。川の数字の正しい読み方と、観光船・フェリー・旅行、燃料や配送など暮らしへの影響を一般の利用者向けに整理します。"
@@ -23,7 +23,7 @@ image_credit: "AI-generated editorial image / J-Connect"
 official_sources:
   - title: "WSV PEGELONLINE：Kaub観測所"
     url: "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100"
-  - title: "WSV PEGELONLINE API：Kaubの測定値"
+  - title: "WSV PEGELONLINE API：Kaubの直近14日間の測定値"
     url: "https://www.pegelonline.wsv.de/webservices/rest-api/v2/stations/25700100/W/measurements.json?start=P14D"
   - title: "ELWIS：Kaub水位予測"
     url: "https://www.elwis.de/DE/dynamisch/Wasserstaende/Pegelvorhersage%3AKAUB"
@@ -31,6 +31,10 @@ official_sources:
     url: "https://undine.bafg.de/rhein/zustand-aktuell/rhein_nw_mon.html"
   - title: "ドイツ連邦水文学研究所：2018年低水位の記録"
     url: "https://undine.bafg.de/rhein/extremereignisse/rhein_nw2018.html"
+  - title: "WSV PEGELONLINE：過去の測定値のダウンロード方法（公式ヘルプ）"
+    url: "https://m.pegelonline.wsv.de/gast/hilfe"
+  - title: "ZDF：2026年8月5日の17cmの観測に関する翌日の報道"
+    url: "https://www.zdfheute.de/briefing/niedrigwasser-rhein-bilger-srowig-zdfheute-update-100.html"
 related_articles: ["duesseldorf-city-guide", "cologne-city-guide", "rhine-river-relax-guide"]
 ---
 
@@ -55,7 +59,9 @@ related_articles: ["duesseldorf-city-guide", "cologne-city-guide", "rhine-river-
 | 8月5日 | 17cm | 確認期間で最も低い値 |
 | 8月8日 | 24cm | 同日午後の瞬間値は27cm |
 
-数値は取得時点の公的データで、後から補正される場合があります。一日の値だけでなく、数日間の傾向と予測を一緒に見る必要があります。
+表は2026年8月8日の記事作成時に取得した未検証の測定値で、今回、過去の全測定値を改めてダウンロードして照合したものではありません。8月6日付のZDFの報道でも、5日夕方に17cmが観測されたことが確認できます。
+
+出典のAPIリンクは直近14日間を返すため、2026年8月の値を現在そのまま再現するリンクではありません。過去の値を確認する場合は、Kaub観測所の詳細ページで測定項目「Wasserstand（W）」のDownloadを選び、2026年7月25日から8月8日までの期間を指定してください。PEGELONLINEの公式ヘルプでは、ダウンロード値は未検証の生データであると説明しています。時刻は現地時間（夏はMESZ、UTC+2）を揃え、日最低値・日平均値・瞬間値を区別してください。
 
 ![ライン川沿いの町へ鉄道と徒歩で出かける旅行者](/assets/images/living/rhine-regional-train-walk-editorial-v1.webp "AI生成の編集イメージ。実際の水位、運航状況、旅行者を示すものではありません。")
 
@@ -69,7 +75,7 @@ related_articles: ["duesseldorf-city-guide", "cologne-city-guide", "rhine-river-
 
 観光船、リバークルーズ、渡し船では、区間短縮、発着場所の変更、別の船への乗り換え、バスによる代替が起こる可能性があります。川辺の遊歩道や町そのものは通常どおり楽しめる場合も多く、低水位だからライン川旅行を一律に中止する必要はありません。
 
-予約がある人は、出発前日に次の三点だけ確認すれば十分です。
+予約がある人は、出発前日と当日の朝に次の三点を確認しましょう。水位も運航判断も短時間で変わるため、前日の確認だけで出航が保証されるわけではありません。
 
 - 予約した便が運航するか
 - 発着場所と時刻が変わっていないか
@@ -100,4 +106,4 @@ SNSの写真は川の様子を知る手掛かりにはなりますが、撮影�
 
 2026年8月5日の17cmは、カウプで非常に低い水位が観測されたことを示しますが、川の深さや全船舶の停止を直接示す数字ではありません。旅行者は、予約した船の運航、発着地、代替案を確かめれば十分です。ライン川沿いの外出は、鉄道を帰路の基本にし、船を当日運航していれば楽しむ選択肢として組み合わせると柔軟に計画できます。
 
-> 本記事は2026年8月8日時点の公的水位データに基づく一般情報です。実際の航行と安全は、当日の当局・運航会社の案内を優先してください。
+> 本記事は2026年8月8日時点の公的水位データを基にした過去の事例の解説です。現在の運航状況を示すものではありません。実際の航行と安全は、当日の当局・運航会社の案内を優先してください。

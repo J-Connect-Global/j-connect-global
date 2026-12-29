@@ -17164,7 +17164,20 @@
       "modifications": "縮小・横長の余白追加・圧縮。同じCC BY-SA 3.0で掲載",
       "files": [
         "/assets/img/events/german-christmas-pyramid-erzgebirge.webp",
-        "/assets/img/events/german-christmas-pyramid-erzgebirge-480w.webp"
+        "/assets/img/events/german-christmas-pyramid-erzgebirge-480w.webp",
+        "/assets/img/events/german-christmas-pyramid-erzgebirge-768w.webp",
+        "/assets/img/events/german-christmas-pyramid-erzgebirge-og.jpg"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weihnachtspyramide_aus_Sch%C3%B6nheide_im_Erzgebirge.jpg",
+      "author": "Klaaschwotzer",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換",
+      "files": [
+        "/assets/images/events/german-christmas-pyramid-historic.webp"
       ]
     },
     {

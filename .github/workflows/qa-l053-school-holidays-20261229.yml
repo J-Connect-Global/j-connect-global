@@ -48,6 +48,7 @@ jobs:
           assert.equal(deployed,expectedSha);
           const extract=s=>new Set([...s.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(x=>x[1]));
           const localSitemap=extract(await readFile('sitemap.xml','utf8'));
+          assert.equal(JSON.parse(await readFile('content/english-edition-release.json','utf8')).enabled,true);
           const sr=await fetch(origin+'/sitemap.xml?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});assert(sr.ok);
           const liveSitemap=extract(await sr.text());
           const browser=await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
@@ -78,10 +79,10 @@ jobs:
                   const {alternates:sourceAlt,...reference}=snapshots.source,{alternates:liveAlt,...live}=snapshots.deployed;
                   assert.deepEqual(live,reference,want.path+' exact main article content');
                   assert.equal(await page.locator('html').getAttribute('lang'),want.lang);assert.equal(live.canonical,url);
-                  const ja=url.replace('/en/','/ja/'),en=url.replace('/ja/','/en/'),eligible=localSitemap.has(url);
-                  assert.equal(liveSitemap.has(ja),localSitemap.has(ja));assert.equal(liveSitemap.has(en),localSitemap.has(en));
+                  const ja=url.replace('/en/','/ja/'),en=url.replace('/ja/','/en/'),eligible=localSitemap.has(ja);
+                  assert.equal(liveSitemap.has(ja),eligible);assert.equal(liveSitemap.has(en),eligible);
                   const robots=(await page.locator('meta[name=robots]').getAttribute('content')).toLowerCase().split(/[\s,]+/);
-                  if(eligible){assert.deepEqual(liveAlt,sourceAlt);assert(liveAlt.some(([lang,href])=>lang==='ja'&&href===ja));assert(robots.includes('index')&&robots.includes('follow')&&!robots.includes('noindex'));}
+                  if(eligible){assert.deepEqual(liveAlt,[['ja',ja],['en',en],['x-default',ja]]);assert(robots.includes('index')&&robots.includes('follow')&&!robots.includes('noindex'));}
                   else {assert.deepEqual(liveAlt,sourceAlt);assert(robots.includes('noindex')&&robots.includes('follow'));}
                   const body=page.locator('.article-body');assert.equal(await body.count(),1);
                   const panel=page.locator('.official-source-section');assert.equal(await panel.count(),1);await panel.waitFor({state:'visible'});

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>London · J-Connect</name>
+    <description><![CDATA[<p>準備段階の本文番号と対応する候補地点です。These pins correspond to the numbered paragraph proposed in this draft; representative locations, not exact entrance locations or turn-by-turn directions. Actual My Maps import and publication verification pending.</p><p>Existing route-data coordinates recorded 2026-07-22; © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Other points checked 2026-12-27 against the linked coordinate sources. See the article for the actual itinerary; the museum alternatives need not all be visited.</p>]]></description>
+    <Placemark>
+      <name>① St Pancras International</name>
+      <description><![CDATA[<p>① セント・パンクラス国際駅 / St Pancras International</p><p><a href="https://j-connect-global.com/germany/ja/living/london-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/london-weekend-trip/#%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%A8%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%88">English guide</a></p><p><a href="https://mapcarta.com/London_St_Pancras_International">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>-0.1266,51.532,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Westminster area</name>
+      <description><![CDATA[<p>② ウェストミンスター周辺 / Westminster area</p><p><a href="https://j-connect-global.com/germany/ja/living/london-weekend-trip/#%E3%82%A6%E3%82%A7%E3%82%B9%E3%83%88%E3%83%9F%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%AF%E7%8E%8B%E3%81%A8%E8%AD%B0%E4%BC%9A%E3%81%AE%E7%B7%8A%E5%BC%B5%E3%82%92%E8%A6%8B%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/london-weekend-trip/#%E3%82%A6%E3%82%A7%E3%82%B9%E3%83%88%E3%83%9F%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%AF%E7%8E%8B%E3%81%A8%E8%AD%B0%E4%BC%9A%E3%81%AE%E7%B7%8A%E5%BC%B5%E3%82%92%E8%A6%8B%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/1567699">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>-0.1244812,51.499387,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ South Bank area</name>
+      <description><![CDATA[<p>③ テムズ川南岸周辺 / South Bank area</p><p><a href="https://j-connect-global.com/germany/ja/living/london-weekend-trip/#%E3%83%86%E3%83%A0%E3%82%BA%E5%B7%9D%E5%8D%97%E5%B2%B8%E3%81%AF%E7%94%A3%E6%A5%AD%E3%81%8B%E3%82%89%E5%85%AC%E5%85%B1%E6%96%87%E5%8C%96%E3%81%B8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/london-weekend-trip/#%E3%83%86%E3%83%A0%E3%82%BA%E5%B7%9D%E5%8D%97%E5%B2%B8%E3%81%AF%E7%94%A3%E6%A5%AD%E3%81%8B%E3%82%89%E5%85%AC%E5%85%B1%E6%96%87%E5%8C%96%E3%81%B8">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/1698905">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>-0.116787,51.5057791,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ British Museum</name>
+      <description><![CDATA[<p>④ 大英博物館 / British Museum</p><p><a href="https://j-connect-global.com/germany/ja/living/london-weekend-trip/#%E5%8D%9A%E7%89%A9%E9%A4%A8%E3%81%AE-%E7%84%A1%E6%96%99-%E3%81%AE%E8%83%8C%E6%99%AF%E3%82%92%E8%80%83%E3%81%88%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/london-weekend-trip/#%E5%8D%9A%E7%89%A9%E9%A4%A8%E3%81%AE-%E7%84%A1%E6%96%99-%E3%81%AE%E8%83%8C%E6%99%AF%E3%82%92%E8%80%83%E3%81%88%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/177044">Coordinate source</a> (existing route-data record 2026-07-22; not independently re-surveyed)</p>]]></description>
+      <Point><coordinates>-0.1267051,51.5193118,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Covent Garden Market area</name>
+      <description><![CDATA[<p>⑤ コヴェント・ガーデン市場周辺 / Covent Garden Market area</p><p><a href="https://j-connect-global.com/germany/ja/living/london-weekend-trip/#%E5%8A%87%E5%A0%B4%E3%81%A8%E5%B8%82%E5%A0%B4%E3%81%8C%E3%81%A4%E3%81%8F%E3%82%8B%E5%A4%A7%E8%A1%86%E6%96%87%E5%8C%96">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/london-weekend-trip/#%E5%8A%87%E5%A0%B4%E3%81%A8%E5%B8%82%E5%A0%B4%E3%81%8C%E3%81%A4%E3%81%8F%E3%82%8B%E5%A4%A7%E8%A1%86%E6%96%87%E5%8C%96">English guide</a></p><p><a href="https://mapcarta.com/25585472">Coordinate source</a> (checked 2026-12-27)</p>]]></description>
+      <Point><coordinates>-0.12281,51.51199,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -22,6 +22,7 @@ official_sources:
     url: "https://www.bonnerkinemathek.de/programm/tokyo-godfathers-2/"
   - title: "ケルン日本文化会館の催しカレンダー"
     url: "https://co.jpf.go.jp/veranstaltungen/kalender/"
+related_articles: ["duesseldorf-eyes-on-japan-2027","germany-train-travel-guide","cologne-east-asian-art-museum-2026"]
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 

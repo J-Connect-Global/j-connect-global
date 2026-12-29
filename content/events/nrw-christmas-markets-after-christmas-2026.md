@@ -31,7 +31,7 @@ official_sources:
     url: "https://www.heinzels-wintermaerchen.de/eislaufen/"
   - title: "旧市街の年末年始プログラム（2026年12月22日確認）"
     url: "https://www.heinzels-wintermaerchen.de/programm/"
-  - title: "Kö on Iceの施設別・祝日営業時間（2026年12月27日確認）"
+  - title: "Kö on Ice：滑走欄と飲食・Almの祝日営業時間（2026年12月29日確認）"
     url: "https://deg-winterwelt.de/oeffnungszeiten"
   - title: "ブルク広場の観覧車の年末年始営業時間（2026年12月27日確認）"
     url: "https://www.duesseldorf.riesenrad.info/informationen/"
@@ -87,17 +87,17 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 | --- | --- | --- |
 | 12/24（木） | 休み | 休み |
 | 12/25（金） | 13:00–19:00 | 13:00–18:00 |
-| 12/26（土） | 13:00–19:00 | 13:00–21:00 |
+| 12/26（土） | 13:00–19:00 | 13:00–18:00 |
 | 12/27（日）〜30（水） | 11:00–20:00 | 11:00–21:00 |
-| 12/31（木） | 11:00–19:00 | 11:00–19:00 |
-| 1/1（金） | 13:00–19:00 | 13:00–19:00 |
+| 12/31（木） | 11:00–19:00 | 11:00–18:00 |
+| 1/1（金） | 13:00–19:00 | 13:00–18:00 |
 | 1/2（土） | 11:00–21:00 | 11:00–21:00 |
 | 1/3（日） | 11:00–20:00 | 11:00–20:00 |
 :::
 
-観覧車は1月3日、リンクは1月10日まで。Kö on Iceは12月25日は滑走のみで、元日は滑走と飲食スタンドが営業します。Füchschen-Almは両日休業です。観覧車は天候により運行が変わる場合があります。
+観覧車は1月3日、リンクは1月10日まで。Kö on Iceは12月25日は滑走のみで、元日は滑走が13:00〜18:00、飲食スタンドが13:00〜19:00です。Füchschen-Almは両日休業。主催者ページの「Eisbahn & Eisstockschießen」（滑走・アイスストック）の欄と飲食の欄では閉場時刻が異なります。12月31日も滑走は18:00まで、飲食スタンドは19:00までです。観覧車は天候により運行が変わる場合があります。
 
-[ブルク広場の観覧車](https://www.duesseldorf.riesenrad.info/informationen/) · [Kö on Iceのリンク](https://deg-winterwelt.de/oeffnungszeiten)（12月27日確認）
+[ブルク広場の観覧車](https://www.duesseldorf.riesenrad.info/informationen/)（12月27日確認） · [Kö on Iceのリンク](https://deg-winterwelt.de/oeffnungszeiten)（12月29日、滑走欄を確認）
 
 ### デュッセルドルフの年末年始は帰りの交通も確認
 
@@ -221,7 +221,7 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 - [旧市街の年末年始プログラム（2026年12月22日確認）](https://www.heinzels-wintermaerchen.de/programm/)
 - [チョコレート博物館：大晦日・元日の営業時間と最終入館（2026年12月28日確認）](https://www.schokoladenmuseum.de/besuch-planen/)
 - [Kö on Ice：滑走料金・貸し靴と子ども料金の年齢条件（2026年12月28日確認）](https://deg-winterwelt.de/eislaufen)
-- [Kö on Iceの施設別・祝日営業時間（2026年12月27日確認）](https://deg-winterwelt.de/oeffnungszeiten)
+- [Kö on Ice：滑走欄と飲食・Almの祝日営業時間（2026年12月29日確認）](https://deg-winterwelt.de/oeffnungszeiten)
 - [ブルク広場の観覧車の年末年始営業時間（2026年12月27日確認）](https://www.duesseldorf.riesenrad.info/informationen/)
 - [ウィンター・ヴィレッジの12月26日の営業時間（2026年12月24日確認）](https://thewintervillage-dus.de/besucherinfo/)
 - [デュッセルドルフ市：12月28日の臨時交通規制（2026年12月27日確認）](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2)

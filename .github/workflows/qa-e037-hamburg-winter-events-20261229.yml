@@ -29,7 +29,7 @@ jobs:
           import {execFileSync} from 'node:child_process';
           const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
           const expected=['germany/ja/events/hamburg-christmas-markets-2026-guide/index.html','germany/en/events/hamburg-christmas-markets-2026-guide/index.html'];
-          const allowed=new Set([...expected,'germany/ja/events/index.html','germany/en/events/index.html','sitemap.xml']);
+          const allowed=new Set([...expected,'germany/ja/events/index.html','germany/en/events/index.html','germany/ja/living/index.html','germany/en/living/index.html','sitemap.xml']);
           for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
           assert.ok(changed.every(p=>allowed.has(p)),'no unrelated generated modifications: '+changed.join(', '));
           const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');

@@ -1,0 +1,40 @@
+name: QA only - regenerate C036 photo credits
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-c036-photo-credit-build-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/c036-photo-credit-build-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and report generated changes
+        run: |
+          npm run build
+          git status --short
+          git diff --stat
+          git diff --numstat
+          git diff --check
+          # Public generated text only, bounded output; no secrets or network writes.
+          git diff --binary > /tmp/c036-generated.patch
+          wc -c /tmp/c036-generated.patch
+          if [ "$(wc -c < /tmp/c036-generated.patch)" -le 100000 ]; then
+            printf 'C036_GENERATED_PATCH_START\n'
+            cat /tmp/c036-generated.patch
+            printf 'C036_GENERATED_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

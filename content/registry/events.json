@@ -1417,7 +1417,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ライン川",
@@ -1443,7 +1443,7 @@
         "url": "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100"
       },
       {
-        "title": "WSV PEGELONLINE API：Kaubの測定値",
+        "title": "WSV PEGELONLINE API：Kaubの直近14日間の測定値",
         "url": "https://www.pegelonline.wsv.de/webservices/rest-api/v2/stations/25700100/W/measurements.json?start=P14D"
       },
       {
@@ -1457,6 +1457,14 @@
       {
         "title": "ドイツ連邦水文学研究所：2018年低水位の記録",
         "url": "https://undine.bafg.de/rhein/extremereignisse/rhein_nw2018.html"
+      },
+      {
+        "title": "WSV PEGELONLINE：過去の測定値のダウンロード方法（公式ヘルプ）",
+        "url": "https://m.pegelonline.wsv.de/gast/hilfe"
+      },
+      {
+        "title": "ZDF：2026年8月5日の17cmの観測に関する翌日の報道",
+        "url": "https://www.zdfheute.de/briefing/niedrigwasser-rhein-bilger-srowig-zdfheute-update-100.html"
       }
     ],
     "disclaimer_type": "news_explainer",

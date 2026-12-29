@@ -26,6 +26,10 @@ official_sources:
     url: "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg"
   - title: "hvv：公共交通の経路・運行情報"
     url: "https://www.hvv.de/"
+  - title: "HafenCity：主催者の2026年12月30日までの会期・営業時間（12月29日確認）"
+    url: "https://www.weihnachtsmarkt-hafencity.de/"
+  - title: "ハンブルク観光局：Wandsbeker Winterzauberの年末年始の営業（2026年12月29日確認）"
+    url: "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/wandsbeker-winterzauber/"
 related_articles: ["hamburg-weekend-trip", "christmas-market-phrases", "gluehwein-christmas-market-guide", "saint-nicholas-day-germany", "berlin-christmas-markets-2026-guide", "christmas-markets-duesseldorf", "germany-train-travel-guide"]
 city: "ハンブルク"
 location: "Rathausmarkt、Jungfernstieg、Spielbudenplatz、St. Petri、Fleetinsel"
@@ -36,7 +40,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-12-06"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/hamburg-christmas-markets-2026-guide/"
 official_url: "https://www.hamburger-weihnachtsmarkt.com/"
@@ -291,6 +295,10 @@ Michaelisbrücke付近の運河沿いにある、こぢんまりした会場で�
 
 **このガイドの5会場は、12月24日以降の営業を予定していません。** ⑤は12月22日、①②③④は12月23日までです。以前の一覧にあった②の年末営業を前提に旅程を組まず、別会場の営業は[市の最新クリスマスマーケット一覧](https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg)で確認してください。
 
+年末に屋台や冬の遊びを楽しむなら、地図①〜⑤とは別会場のHafenCity（Überseeboulevard）が2026年12月30日まで通常12:00〜20:30に開きます。最新の営業時間は[HafenCityの主催者](https://www.weihnachtsmarkt-hafencity.de/)（12月29日確認）。
+
+Wandsbeker MarktplatzのWandsbeker Winterzauberは2027年1月3日まで。クリスマス後の通常営業は12:00〜21:00ですが、2026年12月31日は12:00〜14:00、2027年1月1日は14:00〜16:00の短縮営業です。スケートは会場の別料金・利用条件を確認してください。案内は[ハンブルク観光局の会期・営業案内](https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/wandsbeker-winterzauber/)（12月29日確認）。
+
 Hamburger DOMはHeiligengeistfeldの大規模な移動遊園地・冬祭りで、地図の5つのクリスマスマーケットとは別イベントです。2026年のWinterdomは11月6日〜12月6日で、12月7日以降のコースには組み込みません。[DOMの公式日程](https://www.hamburg.de/freizeit/dom)
 
 ## よくある質問
@@ -322,7 +330,7 @@ Hamburger DOMはHeiligengeistfeldの大規模な移動遊園地・冬祭りで�
 
 ### 12月24日以降も市場は開いている？
 
-⑤は12月22日まで、ほかの4会場は23日までです。年末は別催しとして案内されるWinterdeckなどの営業を確認してください。
+⑤は12月22日まで、ほかの4会場は23日までです。年末年始は上記の別会場（HafenCity・Wandsbeker Winterzauber）の会期と短縮営業を確認してください。
 
 ### 入場料はかかる？
 

@@ -1,0 +1,60 @@
+name: Verify five bilingual editorial illustration disclosures
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-ai-caption-disclosure-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/ai-caption-disclosure-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build
+      - name: Confirm only the exact 12 caption disclosures changed in generated pages
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+          expected=json.loads("{\"germany/ja/living/birth-day-germany/index.html\":[{\"src\":\"/assets/images/living/german-clinic-reception-editorial-v1.webp\",\"old\":\"連絡先・必要書類・来院方法は、出産前の相談で確認しておく\",\"new\":\"連絡先・必要書類・来院方法は、出産前の相談で確認しておく。AI生成の編集イメージ（実在の診療所・患者・職員の記録ではありません）。\"}],\"germany/en/living/birth-day-germany/index.html\":[{\"src\":\"/assets/images/living/german-clinic-reception-editorial-v1.webp\",\"old\":\"Check contact details, documents and where to go before labour starts.\",\"new\":\"Check contact details, documents and where to go before labour starts. AI-generated editorial illustration; it does not document a real clinic, patient or staff member.\"}],\"germany/ja/living/rent-apartment-germany/index.html\":[{\"src\":\"/assets/images/living/apartment-utility-setup-editorial-v1.webp\",\"old\":\"家探しでは、部屋の広さだけでなく毎月の費用と設備を見る\",\"new\":\"家探しでは、部屋の広さだけでなく毎月の費用と設備を見る。AI生成の編集イメージ（実在の物件・契約の記録ではありません）。\"},{\"src\":\"/assets/images/living/japanese-resident-paperwork-editorial-v1.webp\",\"old\":\"急がされても、物件・相手・契約を確認する前に送金しない\",\"new\":\"急がされても、物件・相手・契約を確認する前に送金しない。AI生成の編集イメージ（実在の人物・書類の記録ではありません）。\"}],\"germany/en/living/rent-apartment-germany/index.html\":[{\"src\":\"/assets/images/living/apartment-utility-setup-editorial-v1.webp\",\"old\":\"Compare the monthly outgoings and fittings as well as the size of the home.\",\"new\":\"Compare the monthly outgoings and fittings as well as the size of the home. AI-generated editorial illustration; it does not document a real property or tenancy agreement.\"},{\"src\":\"/assets/images/living/japanese-resident-paperwork-editorial-v1.webp\",\"old\":\"Verify the property, the person and the agreement before sending money, even under pressure.\",\"new\":\"Verify the property, the person and the agreement before sending money, even under pressure. AI-generated editorial illustration; it does not document real people or documents.\"}],\"germany/ja/living/bank-account-germany/index.html\":[{\"src\":\"/assets/images/living/japanese-resident-paperwork-editorial-v1.webp\",\"old\":\"口座選びでは、毎月の費用と普段の使い方を先に整理したい\",\"new\":\"口座選びでは、毎月の費用と普段の使い方を先に整理したい。AI生成の編集イメージ（実在の人物・書類の記録ではありません）。\"}],\"germany/en/living/bank-account-germany/index.html\":[{\"src\":\"/assets/images/living/japanese-resident-paperwork-editorial-v1.webp\",\"old\":\"When choosing a bank account, it is important to first assess your monthly expenses and daily usage patterns\",\"new\":\"When choosing a bank account, it is important to first assess your monthly expenses and daily usage patterns. AI-generated editorial illustration; it does not document real people or documents.\"}],\"germany/ja/living/tax-id-steuernummer-steuerklasse/index.html\":[{\"src\":\"/assets/images/living/japanese-resident-paperwork-editorial-v1.webp\",\"old\":\"税務の書類は、個人・税務署の案件・給与計算に分けて考える\",\"new\":\"税務の書類は、個人・税務署の案件・給与計算に分けて考える。AI生成の編集イメージ（実在の人物・書類の記録ではありません）。\"}],\"germany/en/living/tax-id-steuernummer-steuerklasse/index.html\":[{\"src\":\"/assets/images/living/japanese-resident-paperwork-editorial-v1.webp\",\"old\":\"Distinguish personal identification, tax office case numbers and payroll information.\",\"new\":\"Distinguish personal identification, tax office case numbers and payroll information. AI-generated editorial illustration; it does not document real people or documents.\"}],\"germany/ja/living/pregnancy-birth-germany/index.html\":[{\"src\":\"/assets/images/living/german-clinic-reception-editorial-v1.webp\",\"old\":\"妊娠が分かったら、まず婦人科と健康保険へつながる\",\"new\":\"妊娠が分かったら、まず婦人科と健康保険へつながる。AI生成の編集イメージ（実在の診療所・患者・職員の記録ではありません）。\"}],\"germany/en/living/pregnancy-birth-germany/index.html\":[{\"src\":\"/assets/images/living/german-clinic-reception-editorial-v1.webp\",\"old\":\"When you discover you are pregnant, contact a gynaecologist and check your insurance\",\"new\":\"When you discover you are pregnant, contact a gynaecologist and check your insurance. AI-generated editorial illustration; it does not document a real clinic, patient or staff member.\"}]}")
+          changed=set(git('diff','--name-only','-z').decode().strip('\0').split('\0'))
+          assert changed==set(expected), (sorted(changed-set(expected)), sorted(set(expected)-changed))
+          count=0
+          for path, targets in expected.items():
+              old=git('show','HEAD:'+path).decode()
+              new=Path(path).read_text()
+              assert '<div class="article-body">' in old or 'article-body' in old
+              for t in targets:
+                  assert t['src'] in old
+                  prior='<figcaption>'+t['old']+'</figcaption>'
+                  corrected='<figcaption>'+t['new']+'</figcaption>'
+                  assert old.count(prior)==1
+                  old=old.replace(prior,corrected)
+                  count+=1
+              assert old==new, ('unexpected non-caption change',path)
+              print('EXACT_CAPTION_PAGE',path,git('hash-object',path).decode().strip())
+          assert count==12, count
+          print('CAPTION_QA_OK',len(expected),count)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          total=sum(p.stat().st_size for p in Path('_site').rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY

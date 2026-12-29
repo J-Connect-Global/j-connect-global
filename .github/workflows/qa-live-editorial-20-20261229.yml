@@ -64,6 +64,7 @@ jobs:
                 page.on('pageerror',e=>errors.push(e.message));
                 page.on('request',req=>{const u=new URL(req.url());if(['maps.googleapis.com','maps.google.com'].includes(u.hostname)||u.hostname==='www.google.com'&&u.pathname.startsWith('/maps'))maps.push(u.href);});
                 try{
+                  console.log('CASE_START',JSON.stringify({id:want.id,lang:want.lang,width}));
                   let response;
                   for(let attempt=0;attempt<4;attempt++){response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:45000});if(![429,502,503,504].includes(response.status()))break;await new Promise(r=>setTimeout(r,5000*(attempt+1)));}
                   assert.equal(response.status(),200,want.path);
@@ -86,7 +87,14 @@ jobs:
                   const panel=page.locator('.official-source-section');assert.equal(await panel.count(),1);await panel.waitFor({state:'visible'});
                   const links=await page.evaluate(()=>[...document.querySelectorAll('a[href]')].map(a=>a.getAttribute('href')));
                   for(const href of want.sources)assert(links.includes(href),want.path+' source '+href);sources+=want.sources.length;
-                  const summary=page.locator('.article-summary,.reader-intro');assert.equal(await summary.count(),1);assert(await summary.isVisible());
+                  const summary=page.locator('.article-summary,.reader-intro');
+                  const sourceIntro=await page.evaluate(local=>{const d=new DOMParser().parseFromString(local,'text/html');const a=d.querySelectorAll('.article-summary,.reader-intro');return {count:a.length,text:(a[0]??d.querySelector('.article-body > p:first-child'))?.textContent.replace(/\s+/gu,'')??''};},local);
+                  const compactCity=['E004','E030'].includes(want.id);
+                  assert.equal(sourceIntro.count,compactCity?0:1,want.path+' pinned introduction layout');
+                  assert.equal(await summary.count(),sourceIntro.count,want.path+' live introduction layout');
+                  const visibleIntro=compactCity?body.locator(':scope > p').first():summary;
+                  assert(sourceIntro.text.length>0);assert(await visibleIntro.isVisible(),want.path+' introduction visible');
+                  assert.equal((await visibleIntro.textContent()).replace(/\s+/gu,''),sourceIntro.text,want.path+' exact introduction');
                   const mobile=page.locator('.article-mobile-toc summary');if(await mobile.isVisible())await mobile.click();
                   const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
                   if(await toc.count()){const anchor=await toc.getAttribute('href');await toc.click();assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(anchor));}

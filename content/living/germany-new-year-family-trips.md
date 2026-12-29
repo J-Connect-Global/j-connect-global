@@ -7,7 +7,7 @@ summary: "ブリュールの遊園地、ミュンスターの動物園、ハン�
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-12-28"
+updated_at: "2026-12-29"
 last_verified: "2026-12-23"
 next_review: "2026-12-30"
 canonical_url: "/germany/ja/living/germany-new-year-family-trips/"
@@ -28,7 +28,7 @@ official_sources:
     url: "https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/"
   - title: "www.phantasialand.de｜遊園地の営業カレンダー"
     url: "https://www.phantasialand.de/de/themenpark/oeffnungszeiten/"
-  - title: "www.phantasialand.de｜シャトル時刻表・臨時乗り場・駐車場"
+  - title: "www.phantasialand.de｜シャトル時刻表、無料条件、公共交通の代替経路・駐車場（2026年12月29日確認）"
     url: "https://www.phantasialand.de/de/themenpark/informationen-und-anreise/anfahrt-und-shuttlebus/"
   - title: "www.allwetterzoo.de｜動物園の家族券・駐車料金"
     url: "https://www.allwetterzoo.de/de/besuch-planen/tickets-preise/"
@@ -36,7 +36,7 @@ official_sources:
     url: "https://www.allwetterzoo.de/de/zoo-entdecken/tierwelten/merantihalle/"
   - title: "www.stadtwerke-muenster.de｜ミュンスター市バスの年末年始ダイヤ"
     url: "https://www.stadtwerke-muenster.de/hilfe/mobilitaet/unser-fahrplan-zum-jahreswechsel"
-  - title: "www.miniatur-wunderland.de｜入場枠のカレンダー"
+  - title: "www.miniatur-wunderland.de｜通常券・セット券・宿泊券の販売枠（2026年12月29日確認）"
     url: "https://www.miniatur-wunderland.de/tickets"
   - title: "www.miniatur-wunderland.de｜ミニチュア・ワンダーランドの入館料"
     url: "https://www.miniatur-wunderland.de/besuchen/planen/preise/"
@@ -60,6 +60,8 @@ official_sources:
     url: "https://www.phantasialand.de/de/silvester/kaiser-silvester/"
   - title: "www.phantasialand.de｜通常の閉園ショー時刻"
     url: "https://www.phantasialand.de/de/themenpark/faszinierende-shows/magic-symphony/"
+  - title: "アルヴェッター動物園｜車いす貸し出し・同伴者の無料入園・専用駐車場（2026年12月29日確認）"
+    url: "https://www.allwetterzoo.de/de/besuch-planen/barrierefreiheit/"
 ---
 
 # ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、日帰り・宿泊の3プラン
@@ -109,7 +111,7 @@ NRW州の学校のクリスマス休暇は2026年12月23日（水）から2027�
 
 列車を降りるのは Brühl (Rheinl) 駅。工事中の臨時乗り場は Comesstraße にあります。駅前広場を宮殿に向かって渡り、右手の舗装路を約100m進んだら右折。Max-Ernst-Allee の道幅が狭まった所を渡り、約60m直進すると、地下道の手前左側に停留所があります。園の案内では徒歩約2分。ベビーカーや荷物がある場合は乗り換えに余裕を取りましょう。
 
-冬ダイヤの最初の便は駅を10時25分に出て、路面電車の Brühl Mitte に10時30分、園に10時45分着の予定です。運賃は往復1人6ユーロで現金のみ。専用の民間シャトルなので、交通連合の乗車券では乗れません。身長1m以下の子どもは無料なので、大人2人と身長がちょうど1mの子なら計12ユーロ、1mを超えれば計18ユーロです。車ならP1（Mystery）かP2（China）が乗用車1台1日8ユーロ。予約はできません。
+冬ダイヤの最初の便は駅を10時25分に出て、路面電車の Brühl Mitte に10時30分、園に10時45分着の予定です。運賃は往復1人6ユーロで現金のみ。専用の民間シャトルなので、交通連合の乗車券では乗れません。身長1m以下の子どもは無料なので、大人2人と身長がちょうど1mの子なら計12ユーロ、1mを超えれば計18ユーロです。車ならP1（Mystery）かP2（China）が乗用車1台1日8ユーロ。予約はできません。 なお、公的な障害者証明書を提示できる全盲の方と車いす利用者も専用シャトルは無料です。鉄道以外なら18番の路面電車で Brühl Mitte に出てシャトルに乗り継ぐか、985番バスで Berggeiststraße へ向かう方法があります。985番の停留所から園までは徒歩約10分。大晦日の運行は利用日を指定して検索してください。
 
 ### 雨が降ってきたときと、18時に閉まる日の帰り方
 
@@ -165,7 +167,7 @@ Münster (Westf) Hbf から市バス14番で「Zoo/LWL-Naturkundemuseum」へ。
 
 閉園前2時間の「Abendtarif」もあります。オンラインなら大人15.90ユーロ、3〜14歳10.40ユーロで、大人2人と子ども1人は42.20ユーロ。大晦日は11時から、元日は15時から利用できます。ただし入園は閉園1時間前までで、大晦日の動物舎は12時30分に閉まります。見学時間が短くてもよい場合だけ選びましょう。
 
-3歳未満は無料。大人2人と3歳未満の子だけなら、オンラインの大人券2枚は47.80ユーロです。大人1人と3〜14歳の子2人なら小家族券37.40ユーロ＋追加子ども券13.50ユーロ＝50.90ユーロ。園内はほぼ平坦で、ベビーカーで各飼育エリアに行けます。ワゴンの持ち込み・貸し出しも可能。車いすの利用者は受付で段差の少ない経路を確認してください。
+3歳未満は無料。大人2人と3歳未満の子だけなら、オンラインの大人券2枚は47.80ユーロです。大人1人と3〜14歳の子2人なら小家族券37.40ユーロ＋追加子ども券13.50ユーロ＝50.90ユーロ。園内はほぼ平坦で、ベビーカーで各飼育エリアに行けます。ワゴンの持ち込み・貸し出しも可能。車いすの利用者は受付で段差の少ない経路を確認してください。公式のバリアフリー案内では、車いすは20ユーロの保証金で貸し出し（オンライン予約可、当日9時から受取）、障害者用駐車枠は入口約40mのP4に10台分。障害者証明書のBまたはHの印がある方は、本人が年齢に応じた入園料を払えば同伴者1人が無料です。
 
 [家族での来園案内](https://www.allwetterzoo.de/de/zoo-erleben/familienausflug-in-nrw/) · [バリアフリー案内](https://www.allwetterzoo.de/de/besuch-planen/barrierefreiheit/)
 
@@ -191,7 +193,7 @@ Münster (Westf) Hbf から市バス14番で「Zoo/LWL-Naturkundemuseum」へ。
 
 ### 営業時間と、家族全員が入れる時間枠を分けて確認
 
-ミニチュア・ワンダーランドは年中無休です。12月28日時点の公式カレンダーでは12月31日が7〜20時、1月1日が10時〜翌2日1時。予定が変わる場合もあるので、最新のカレンダーを確認してからチケット画面で家族全員が入れる枠を選びます。ネットの販売枠が埋まっていても当日並べますが、待ち時間が長くなることがあります。元日に枠が取れなければ、到着日の夕方か、帰りの列車まで余裕のある2日午前も候補です。
+ミニチュア・ワンダーランドは年中無休です。12月28日時点の公式カレンダーでは12月31日が7〜20時、1月1日が10時〜翌2日1時。予定が変わる場合もあるので、最新のカレンダーを確認してからチケット画面で家族全員が入れる枠を選びます。公式予約画面には通常券・他施設とのセット券・宿泊セット券の3つの販売枠があり、後二者には固定の入場時刻がありません。通常券が売り切れなら、他施設や宿泊を本当に利用したい場合に限って総額と残席を比較しましょう。予約せず当日並ぶこともできますが、数時間待つ場合があります。どの券種にも空きがなければ、到着日の夕方か、帰りの列車まで余裕のある2日午前も候補です。
 
 入館料は大人22ユーロ、15歳以下13ユーロ。親または祖父母と一緒の身長1m未満の子どもは無料です。ちょうど1mなら、ブリュールのシャトルは無料でも、ここでは子ども料金がかかります。大人2人と身長1mの子ども1人なら合計57ユーロです。
 
@@ -223,4 +225,4 @@ Münster (Westf) Hbf から市バス14番で「Zoo/LWL-Naturkundemuseum」へ。
 
 [NRW州の年末の買い物と交通](/germany/ja/living/nrw-christmas-opening-hours-2026/) · [ドイツの列車旅行](/germany/ja/living/germany-train-travel-guide/) · [デュッセルドルフとケルンでの年越し](/germany/ja/events/columns/germany-silvester-fireworks-rules/)
 
-主要施設の営業・料金・家族向け設備、シャトルとミュンスター市バスの年末年始案内を2026年12月23日に再確認しました。12月27日には年越しショーの時刻、元日の宿泊客限定営業、動物園の短縮営業・夕方料金・駐車場の精算方法を公式案内で追加確認しました。12月28日にはハンブルクの日別営業時間とブリュールのシャトル運賃・交通連合券の扱いを再確認しました。時刻は現地時間です。入場枠の空き、列車と宿の料金、遊園地の入園料は予約時にご確認ください。写真は過去の撮影で、冬以外の季節のものも含みます。
+主要施設の営業・料金・家族向け設備、シャトルとミュンスター市バスの年末年始案内を2026年12月23日に再確認しました。12月27日には年越しショーの時刻、元日の宿泊客限定営業、動物園の短縮営業・夕方料金・駐車場の精算方法を公式案内で追加確認しました。12月28日にはハンブルクの日別営業時間とブリュールのシャトル運賃・交通連合券の扱いを再確認しました。12月29日には主要3施設の年末年始の営業時刻と料金を再照合し、ブリュールの別交通手段・シャトルの無料条件、動物園の車いす貸し出しと同伴者の条件、ハンブルクの券種別販売枠を補足しました。時刻は現地時間です。入場枠の空き、列車と宿の料金、遊園地の入園料は予約時にご確認ください。写真は過去の撮影で、冬以外の季節のものも含みます。

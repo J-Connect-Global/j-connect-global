@@ -10,7 +10,6 @@
   "Euro 7は2026年11月29日から新しい車種の型式認証に適用｜ドイツで車を買う人向け": "Euro 7 in Germany: what the 29 November 2026 type approval rules mean for car buyers",
   "交通・車": "Transport & driving",
   "公開: 2026-11-07": "Published: 7 November 2026",
-  "最終更新: 2026-11-22": "Last updated: 22 November 2026",
   "対象地域: ドイツ全土": "Applicable region: Throughout Germany",
   "種別: J-Connectの日本語解説": "Type: J-Connect explainer",
   "画像：J-Connect編集部。自動車を題材にしたAI生成の編集イメージ。特定の車種のEuro 7適合や認証を示すものではありません。 / Credit: AI-generated editorial image / J-Connect Global": "AI-generated editorial illustration by J-Connect. It does not show that a particular model complies with Euro 7 or has received type approval. Credit: J-Connect Global.",
@@ -43,7 +42,7 @@
   "Euro 7：新型式と新車の適用日程": "Euro 7 dates for type approval and new vehicles",
   "乗用車（M1）・小型商用車（N1）": "Passenger cars (M1) and light commercial vehicles (N1)",
   "— 新しい車種の型式認証": " — Type approval of new vehicle types",
-  "— すべての新車の登録・販売": " — Registration and sale of new vehicles, subject to statutory exceptions",
+  "— 原則として新車の登録・販売": " — Registration and sale of new vehicles, subject to statutory exceptions",
   "既存車の一斉改造を求める日程ではありません。": "These dates do not require owners to retrofit existing vehicles.",
   "出典：EU規則2024/1257 第10条・第21条、ドイツ連邦環境庁": "Sources: Articles 10 and 21 of Regulation (EU) 2024/1257 and the German Environment Agency",
   "整理：J-Connect。EU規則2024/1257の適用日程を整理したオリジナル図。": "Chart by J-Connect based on the implementation dates in Regulation (EU) 2024/1257.",
@@ -79,7 +78,7 @@
   "としています。小規模生産メーカーは、EU域内で登録される年間台数など第3条第48号の条件で定義されるため、一般的な大手メーカーの量販車と同じ日程で説明しないことが重要です。この例外はメーカーの法的区分に関するもので、購入者が任意に選べる猶予ではありません。": ". The definition in Article 3(48) includes conditions based on annual EU registrations. Eligibility depends on the manufacturer's legal classification. A buyer cannot choose the later deadline.",
   "Euro 7は、車両の排出性能やバッテリー耐久性を定める技術基準です。この規則の適用開始日そのものが、既存のガソリン車・ディーゼル車の走行禁止や一斉改造を意味するわけではありません。既存車の保有者は、通常の登録・車検・保険の義務を引き続き確認してください。": "Euro 7 establishes technical requirements for emissions and battery durability. These dates impose no new general driving ban or retrofit requirement on existing petrol or diesel cars. Owners remain responsible for their usual registration, roadworthiness inspection and insurance obligations.",
   "2026年11月29日以降、販売店の新車はすべてEuro 7ですか？": "Must every new car at a dealer meet Euro 7 from 29 November 2026?",
-  "いいえ。最初の日程は新しい車種の型式認証に適用されます。M1・N1のすべての新車への適用は2027年11月29日です。": "No. The first deadline concerns type approval for new vehicle types. The general deadline for new M1 and N1 vehicles is 29 November 2027.",
+  "いいえ。最初の日程は新しい車種の型式認証に適用されます。M1・N1の新車全体に対する原則の適用日は2027年11月29日です。小規模生産メーカーには2030年7月1日という別の日程があるため、メーカーと車両固有の適合証明を確認してください。": "No. The first deadline concerns type approval for new vehicle types. The general deadline for new M1 and N1 vehicles is 29 November 2027. Small-volume manufacturers have a separate deadline of 1 July 2030, so verify the manufacturer and the particular vehicle's certificate of conformity.",
   "今乗っている車をEuro 7に改造する必要がありますか？": "Do I need to modify the car I already drive?",
   "この規則の上記日程は新しい車種の型式認証と新車の登録を対象にしています。すでに登録されている車を、Euro 7の開始だけを理由に改造・再登録する義務が新たに生じるものではありません。": "These dates apply to new type approval and new registrations. The introduction of Euro 7 alone does not require you to modify or re-register an existing vehicle.",
   "電気自動車も対象ですか？": "Does Euro 7 also cover electric vehicles?",
@@ -100,5 +99,6 @@
   "ドイツで車を登録する手順": "German car registration guide",
   "に沿って必要書類を確認し、型式認証日と初度登録日を別々に販売店へ尋ねましょう。": " and ask the seller for two distinct dates, type approval and first registration.",
   "乗用車と小型商用車（M1・N1）では、2026年11月29日は新しい型式、2027年11月29日は原則として新車全体に関わる日付です。2027年春に納車される車なら、納車月だけでEuro 7適合と判断せず、見積もりの車種・仕様に対応する排出基準を販売店に確認してください。": "For passenger cars and light vans in categories M1 and N1, 29 November 2026 applies to new types and 29 November 2027 generally applies to all new vehicles. For a delivery in spring 2027, ask which standard applies to the exact variant in your quote. The delivery month alone cannot establish Euro 7 compliance.",
-  "EU規則2024/1257の適用日": "Application dates in Regulation (EU) 2024/1257"
+  "EU規則2024/1257の適用日": "Application dates in Regulation (EU) 2024/1257",
+  "最終更新: 2026-12-29": "Last updated: 29 December 2026"
 }

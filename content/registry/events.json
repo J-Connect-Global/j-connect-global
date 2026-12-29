@@ -1230,7 +1230,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "暖房",
@@ -1262,6 +1262,10 @@
       {
         "title": "Bundesnetzagentur：エネルギー価格とAbschlag",
         "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html"
+      },
+      {
+        "title": "ドイツガス・水道技術協会（DVGW）：ガス臭がするときの安全行動",
+        "url": "https://www.dvgw.de/themen/gas/verbraucherinformationen/was-tun-bei-gasgeruch/"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -2169,7 +2173,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "2026年9月",
@@ -2193,6 +2197,14 @@
       {
         "title": "ドイツ連邦政府：2026年9月の法令・制度変更",
         "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-september-2026-2450158"
+      },
+      {
+        "title": "税務相談法第4条：給与所得者向け税務相談団体の権限",
+        "url": "https://www.gesetze-im-internet.de/stberg/__4.html"
+      },
+      {
+        "title": "ドイツ鉄道：10月15日からの全駅飲酒禁止",
+        "url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/An-allen-Bahnhoefen-gilt-ab-morgen-das-Alkoholkonsumverbot-14066490"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -2227,7 +2239,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "NRW",
@@ -2251,6 +2263,10 @@
       {
         "title": "NRW州政府：BauCode NRW・州建築法第3次改正",
         "url": "https://www.land.nrw/pressemitteilung/baucode-nrw-drittes-update-zur-landesbauordnung-macht-bauen-einfacher-schneller"
+      },
+      {
+        "title": "NRW州建築法2018（2026年9月1日施行版）：第63条の許可免除",
+        "url": "https://recht.nrw.de/lrgv/gesetz/01092026-landesbauordnung-2018-bauo-nrw-2018/"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -2852,6 +2868,14 @@
       {
         "title": "連邦の警報ポータル",
         "url": "https://warnung.bund.de/"
+      },
+      {
+        "title": "連邦市民保護・災害救援庁：Cell Broadcastの受信条件",
+        "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html"
+      },
+      {
+        "title": "連邦市民保護・災害救援庁：Cell Broadcastによる警報解除",
+        "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/Entwarnung/entwarnung.html"
       }
     ],
     "related_articles": [
@@ -2876,7 +2900,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-09-18",
-    "updated_at": "2026-09-18",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/news/germany-warning-day-2026-results/",
     "official_url": "https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-10-bundesweiter-warntag.html",
@@ -9293,7 +9317,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-07",
-    "updated_at": "2026-11-22",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "next_review": "2026-11-29",
     "tags": [

@@ -481,7 +481,11 @@
       }
     ],
     "disclaimer_type": "event",
-    "related_articles": [],
+    "related_articles": [
+      "duesseldorf-eyes-on-japan-2027",
+      "germany-train-travel-guide",
+      "cologne-east-asian-art-museum-2026"
+    ],
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
@@ -661,7 +665,10 @@
     ],
     "disclaimer_type": "event",
     "related_articles": [
-      "cologne-city-guide"
+      "cologne-city-guide",
+      "cologne-east-asian-art-museum-2026",
+      "duesseldorf-eyes-on-japan-2027",
+      "japan-day-duesseldorf"
     ],
     "review": {
       "status": "reviewed",
@@ -1775,6 +1782,9 @@
     ],
     "disclaimer_type": "news_explainer",
     "related_articles": [
+      "japanese-passport-consulate-germany",
+      "germany-train-travel-guide",
+      "germany-souvenirs-for-japan",
       "germany-inflation-july-2026"
     ],
     "review": {

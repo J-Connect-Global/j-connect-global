@@ -73,5 +73,11 @@
   "NRW州教育省の小学校の終日教育案内": "NRW primary school guidance",
   "を開き、学校に聞くことを「通常授業後の迎え」と「休暇中の預かり」の二つに分けておくと、必要な曜日を伝えやすくなります。": ", list the days you need for after-school care separately from those you need during holidays.",
   "全日保育の1日8時間には授業時間も含まれます。例えば、学校と保育が8時から16時まで続いても、保護者の帰宅が17時なら1時間の差が残ります。学校には通常授業の日、短縮授業の日、長期休暇のそれぞれで、迎えに行ける最終時刻を尋ねてください。": "The eight hours include lessons. If school and care run from 8 am to 4 pm and you get home at 5 pm, you still need an hour of cover. Ask about the latest collection time on normal school days, on short days and during holidays.",
-  "NRW州教育省の小学校全日保育案内": "Primary school care in NRW"
+  "NRW州教育省の小学校全日保育案内": "Primary school care in NRW",
+  "社会法典第8編第24条第4項と第7条第4項により、法的権利は月曜から金曜（法定祝日を除く）に1日8時間で、授業時間も含まれます。たとえば朝8時から授業が始まるなら、全体として午後4時ごろまでが一つの目安です。必要に応じた8時間を超える保育の提供も法律に規定されていますが、時間帯や利用できる施設は自治体に確認してください。": "Sections 24(4) and 7(4) of Book VIII of the Social Code provide an entitlement to eight hours each day from Monday to Friday, excluding public holidays. School lessons count towards the eight hours. If school begins at 8 am, 4 pm is an illustrative end time. The law also requires provision beyond eight hours according to need; check availability, location and hours with your municipality.",
+  "休暇中も権利の対象ですが、社会法典第8編第24条第4項は州法による閉所期間を認めています。NRWの児童・青少年援助法施行法第30条では、学校休暇中に1学年度につき合計4週間以内の閉所期間を設定できます。公共または認定民間の青少年援助機関による休暇中のプログラムも権利を満たす場合があります。年度ごとの具体的な閉所日、休暇中の預かり先、代替案は学校と自治体の青少年局（Jugendamt）に確認してください。": "The entitlement also covers school holidays, but section 24(4) allows closures under state law. Section 30 of NRW's implementing law permits up to four weeks of closure during school holidays per school year. Holiday programmes run by public or recognised independent youth welfare providers can also fulfil the entitlement. Ask the school and municipal youth welfare office (Jugendamt) about the actual closure dates, holiday care location and alternatives.",
+  "社会法典第8編第24条：全日保育の法的権利": "Social Code VIII, section 24: childcare entitlement",
+  "社会法典第8編第7条：平日の定義": "Social Code VIII, section 7: definition of working days",
+  "NRW州法：2026年7月21日改正・第30条の閉所期間": "NRW state law: amendment of 21 July 2026, section 30 on closures",
+  "最終更新: 2026-12-29": "Updated: 2026-12-29"
 }

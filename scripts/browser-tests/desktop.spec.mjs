@@ -1,4 +1,6 @@
+import { readFile } from "node:fs/promises";
 import { expect, test } from "@playwright/test";
+import { parseFrontMatter } from "../sync-content-frontmatter.mjs";
 import {
   activateDarkMode,
   activeCommunityPosts,
@@ -823,18 +825,21 @@ test("article hero frames preserve category-specific ratios and article alignmen
 });
 
 test("articles expose public dates without internal review metadata", async ({ page }) => {
+  const source = await readFile(new URL("../../content/living/hamburg-weekend-trip.md", import.meta.url), "utf8");
+  const { updated_at: updatedAt } = parseFrontMatter(source);
+  expect(updatedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   await openRoute(page, "/germany/ja/living/hamburg-weekend-trip/");
   const edition = page.locator(".article-header--standard .article-edition");
   await expect(edition).toBeVisible();
-  await expect(edition).toHaveText("最終更新 2026-12");
+  await expect(edition).toHaveText(`最終更新 ${updatedAt.slice(0, 7)}`);
   await expect(edition.locator('time')).toHaveCount(1);
-  await expect(edition.locator('time')).toHaveAttribute('datetime', '2026-12-29');
+  await expect(edition.locator('time')).toHaveAttribute('datetime', updatedAt);
   await expect(page.locator('.article-freshness')).toHaveCount(0);
   await expect(page.locator('meta[property="article:published_time"]')).toHaveAttribute('content', '2026-06-29');
-  await expect(page.locator('meta[property="article:modified_time"]')).toHaveAttribute('content', '2026-12-29');
+  await expect(page.locator('meta[property="article:modified_time"]')).toHaveAttribute('content', updatedAt);
   const schemas = await page.locator('script[type="application/ld+json"]').allTextContents();
   expect(schemas.join('')).toMatch(/"datePublished"\s*:\s*"2026-06-29"/);
-  expect(schemas.join('')).toMatch(/"dateModified"\s*:\s*"2026-12-29"/);
+  expect(schemas.join('')).toMatch(new RegExp('"dateModified"\\s*:\\s*"' + updatedAt + '"'));
   await expect(page.locator("body")).not.toContainText("最終確認");
   await expect(page.locator("body")).not.toContainText("次回確認");
   await activateDarkMode(page);

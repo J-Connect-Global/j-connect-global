@@ -14,6 +14,8 @@ official_sources:
     url: "https://presse.adac.de/meldungen/adac-se/versicherungen-finanzdienste/kfz-versicherung-die-meisten-autofahrer-haben-jetzt-ein-sonderkuendigungsrecht.html"
   - title: "Stiftung Warentest（test.de）：自動車保険の解約と乗り換え"
     url: "https://www.test.de/Kfz-Versicherung-wechseln-so-gehts-6160032-0/"
+  - title: "ドイツ保険契約法第40条：保険料値上げ時の解約"
+    url: "https://www.gesetze-im-internet.de/vvg_2008/__40.html"
 related_articles: ["winter-tires-germany-2026", "germany-autobahn-speed-limit", "germany-inflation-september-2026", "buying-registering-car-germany"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -25,7 +27,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-29"
 last_verified: "2026-10-29"
 canonical_url: "/germany/ja/events/news/car-insurance-switch-november-2026/"
 official_url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/kfzversicherung-ueberpruefen-und-mehrere-hundert-euro-sparen-11490"
@@ -78,6 +80,8 @@ ADACによると、補償の内容が変わらないのに、対人・対物の�
 - 事故を起こして、無事故の等級（Schadenfreiheitsklasse）が下がった
 - 契約よりも多く走った（走行距離の申告を変えた）
 
+2026年11月30日の通常解約期限が過ぎていても、値上げ通知を受け取った日を確認してください。保険契約法第40条では、調整条項に基づく値上げで補償が相応に増えない場合、通知到達から1か月以内に解約できます。解約の効力は最も早く値上げの適用日からです。例えば値上げが2027年1月1日からで、通知を2026年12月20日に受け取った場合、通常は2027年1月20日までの特別解約を検討できます。新しい補償の開始日と古い契約の終了日を保険会社に書面で確認し、無保険期間を作らないでください。
+
 ## 乗り換えで失敗しないための順番
 
 ADACは、**新しい保険の契約が決まってから、古い保険を解約する**ことを勧めています（[ADAC：自動車保険の乗り換え方](https://www.adac.de/produkte/versicherungen/ratgeber/kfz-versicherung-wechseln/)）。車両保険では、保険会社が契約を断ることもあるためです。
@@ -103,3 +107,4 @@ ADACは、**新しい保険の契約が決まってから、古い保険を解�
 - [Stiftung Warentest：自動車保険の解約と乗り換え](https://www.test.de/Kfz-Versicherung-wechseln-so-gehts-6160032-0/)
 
 本記事は公開情報をもとにした一般的な情報です。期限や条件は契約によって異なります。詳しくは保険証券と保険会社の案内をご確認ください。
+- [ドイツ保険契約法第40条：保険料値上げ時の解約](https://www.gesetze-im-internet.de/vvg_2008/__40.html)（2026年12月29日確認）

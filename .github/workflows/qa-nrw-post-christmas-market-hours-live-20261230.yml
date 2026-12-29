@@ -113,7 +113,7 @@ jobs:
                   const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
                   if(await toc.count()){const anchor=await toc.getAttribute('href');await toc.click();assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(anchor));}
                   await imageOk(page.locator('.article-hero-image'));
-                  await page.waitForFunction(()=>document.querySelectorAll('.guide-gallery.is-gallery-ready').length===3);
+                  await page.waitForFunction(()=>document.querySelectorAll('.article-body .article-editorial-photo-gallery.article-link-grid').length===3);
                   const staticImgs=body.locator('img:not([src*="/assets/icons/"])');
                   assert.equal(await staticImgs.count(),want.bodyImages,want.path+' exact DOM body image count');
                   const hiddenExpected=new Set(),opened=new Set();
@@ -131,7 +131,7 @@ jobs:
                     await img.waitFor({state:'visible',timeout:15000});await imageOk(img);
                   }
                   assert.equal(hiddenExpected.size,0,want.path+' exact intentional overflow count');
-                  const gallery=body.locator('.guide-gallery.is-gallery-ready');assert.equal(await gallery.count(),want.groups);
+                  const gallery=body.locator('.article-editorial-photo-gallery.article-link-grid');assert.equal(await gallery.count(),want.groups);
                   const expectedGroups=await page.evaluate(local=>[...new DOMParser().parseFromString(local,'text/html').querySelectorAll('.article-body .article-editorial-photo-gallery')].map(g=>[...g.querySelectorAll('a.article-inline-image-zoom')].map(a=>({href:a.getAttribute('href'),alt:a.querySelector('img').alt}))),local);
                   assert.deepEqual(expectedGroups.map(g=>g.length),[3,2,2]);
                   for(let i=0;i<want.groups;i++){
@@ -139,19 +139,23 @@ jobs:
                     const links=group.locator('a.article-inline-image-zoom');
                     const actualLinks=await links.evaluateAll(es=>es.map(a=>({href:a.getAttribute('href'),alt:a.querySelector('img').alt})));
                     assert.deepEqual(actualLinks,expectedGroups[i],want.path+' exact gallery photo order');
-                    const first=links.first();await first.scrollIntoViewIfNeeded();await first.click();
-                    const dialog=page.locator('#jc-article-image-dialog[open]');await dialog.waitFor();
-                    const pos=dialog.locator('.jc-article-gallery-position'),next=dialog.getByRole('button',{name:want.lang==='ja'?'次の写真':'Next photo',exact:true});
+                    // E046 has static editorial photo groups, not the data-guide-gallery runtime.
+                    // Verify each of the seven photos opens its own exact full-size lightbox.
                     for(let k=0;k<actualLinks.length;k++){
-                      if(k)await next.click();
-                      assert.equal((await pos.textContent()).trim(),(k+1)+' / '+actualLinks.length);
+                      const link=links.nth(k);await link.scrollIntoViewIfNeeded();await link.click();
+                      const dialog=page.locator('#jc-article-image-dialog[open]');await dialog.waitFor();
                       const full=dialog.locator('img');await full.waitFor({state:'visible',timeout:15000});
                       assert(await full.evaluate(async e=>{await e.decode();return e.naturalWidth>0}));
                       assert.equal(await full.getAttribute('src'),new URL(actualLinks[k].href,origin).href);
                       assert.equal(await full.getAttribute('alt'),actualLinks[k].alt);
+                      const size=dialog.getByRole('button',{name:want.lang==='ja'?'原寸表示':'Actual size',exact:true});
+                      const fit=dialog.getByRole('button',{name:want.lang==='ja'?'全体表示':'Fit to screen',exact:true});
+                      await size.click();assert.equal(await size.getAttribute('aria-pressed'),'true');
+                      await fit.click();assert.equal(await fit.getAttribute('aria-pressed'),'true');
+                      await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden'});
                       opened.add(actualLinks[k].href);galleryImages++;
                     }
-                    await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden'});groups++;
+                    groups++;
                     console.log('GALLERY_ALL_OK',JSON.stringify({lang:want.lang,width,index:i,photos:actualLinks.length}));
                   }
                   assert([...hiddenExpected].every(src=>opened.has(src)),want.path+' all overflow images displayed in gallery viewer');

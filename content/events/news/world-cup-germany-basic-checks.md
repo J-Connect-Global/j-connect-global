@@ -13,6 +13,7 @@ updated_at: "2026-12-26"
 last_verified: "2026-12-26"
 next_review: "2027-05-01"
 official_sources: [{"title":"FIFAの2026年大会日程・結果（2026年12月26日確認）","url":"https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicosa2026/articles/match-schedule-fixtures-results-teams-stadiums"},{"title":"ドイツ連邦環境省の屋外観戦に関する特例と有効期間（2026年12月26日確認）","url":"https://www.bundesumweltministerium.de/gesetz/verordnung-ueber-den-laermschutz-bei-oeffentlichen-fernsehdarbietungen-im-freien-ueber-die-fussball-weltmeisterschaft-der-maenner-2026"}]
+related_articles: ["world-cup-2026-watch-germany","germany-manners-mistakes-japanese","germany-train-travel-guide","germany-belonging-three-layers","nrw-adult-hobbies-guide"]
 canonical_url: "/germany/ja/events/news/world-cup-germany-basic-checks/"
 source_type: "manual"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"

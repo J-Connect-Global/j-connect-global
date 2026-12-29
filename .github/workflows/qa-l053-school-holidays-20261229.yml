@@ -1,0 +1,152 @@
+name: Verify L053 school holidays bilingual update on production
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-l053-school-holidays-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  article-browser:
+    if: github.head_ref == 'qa/l053-school-holidays-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify exact main, language, mobile and desktop functionality
+        env:
+          QA_SHARD: ${{ matrix.shard }}
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFile} from 'node:fs/promises';
+          import {createHash} from 'node:crypto';
+          import {chromium} from '@playwright/test';
+          const origin='https://j-connect-global.com',expectedSha='55f5ea9f99f8dbf7448e3287af3fa65fe88f3678';
+          const specs=[{"id":"L053","path":"germany/ja/living/nrw-school-holidays-2026-2027/index.html","lang":"ja","sources":["https://www.kmk.org/service/ferienregelung/ferienkalender.html","https://www.land.nrw/schulferien-nordrhein-westfalen","https://bass.schule.nrw/191.htm"],"expected":"940abfaa9ed931764420e6dd96ea965971439363","dialogues":0,"groups":0,"bodyImages":1},{"id":"L053","path":"germany/en/living/nrw-school-holidays-2026-2027/index.html","lang":"en","sources":["https://www.kmk.org/service/ferienregelung/ferienkalender.html","https://www.land.nrw/schulferien-nordrhein-westfalen","https://bass.schule.nrw/191.htm"],"expected":"f3b08008ea9acc17513a436abb9052c133592be7","dialogues":0,"groups":0,"bodyImages":1}];
+          const shard=Number(process.env.QA_SHARD),tests=specs.filter((_,i)=>i%1===shard);
+          const manifest=async()=>{const r=await fetch(origin+'/deployment-manifest.json?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});assert(r.ok);return (await r.json()).commit_sha;};
+          let deployed;
+          for(let i=0;i<240;i++){try{if(await manifest()===expectedSha){deployed=expectedSha;break;}}catch{}await new Promise(r=>setTimeout(r,4000));}
+          assert.equal(deployed,expectedSha);
+          const extract=s=>new Set([...s.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(x=>x[1]));
+          const localSitemap=extract(await readFile('sitemap.xml','utf8'));
+          const sr=await fetch(origin+'/sitemap.xml?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});assert(sr.ok);
+          const liveSitemap=extract(await sr.text());
+          const browser=await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
+          let cases=0,sources=0,groups=0,zooms=0,displayed=0,dialogues=0;const failures=[];
+          async function imageOk(img){await img.scrollIntoViewIfNeeded();assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>0&&e.alt.trim().length>0}));displayed++;}
+          try{
+            for(const want of tests){
+              const local=await readFile(want.path,'utf8');
+              assert.equal(createHash('sha1').update('blob '+Buffer.byteLength(local)+'\0').update(local).digest('hex'),want.expected);
+              const url=origin+'/'+want.path.replace(/index\.html$/,'');
+              for(const width of [390,768,1440]){
+                const page=await browser.newPage({viewport:{width,height:900}});
+                const errors=[],maps=[];
+                page.on('pageerror',e=>errors.push(e.message));
+                page.on('request',req=>{const u=new URL(req.url());if(['maps.googleapis.com','maps.google.com'].includes(u.hostname)||u.hostname==='www.google.com'&&u.pathname.startsWith('/maps'))maps.push(u.href);});
+                try{
+                  console.log('CASE_START',JSON.stringify({id:want.id,lang:want.lang,width}));
+                  let response;
+                  for(let attempt=0;attempt<4;attempt++){response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:45000});if(![429,502,503,504].includes(response.status()))break;await new Promise(r=>setTimeout(r,5000*(attempt+1)));}
+                  assert.equal(response.status(),200,want.path);
+                  const remote=await response.text();
+                  const snapshots=await page.evaluate(({local,remote})=>{
+                    const parse=s=>new DOMParser().parseFromString(s,'text/html');
+                    const snapshot=d=>{const b=d.querySelector('.article-body');assertBody(b);return {text:b.textContent.replace(/\s+/gu,''),head:[...b.querySelectorAll('h2,h3')].map(e=>e.textContent.replace(/\s+/gu,'')),links:[...b.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')),images:[...d.querySelectorAll('.article-body img,.article-hero-image')].map(e=>[e.getAttribute('src'),e.getAttribute('alt')]),title:d.title,description:d.querySelector('meta[name=description]')?.content,canonical:d.querySelector('link[rel=canonical]')?.getAttribute('href'),alternates:[...d.querySelectorAll('link[rel=alternate][hreflang]')].map(e=>[e.getAttribute('hreflang'),e.getAttribute('href')]),related:[...d.querySelectorAll('.reader-related-card')].map(a=>[a.getAttribute('href'),a.textContent.replace(/\s+/gu,' ').trim()])}};
+                    function assertBody(b){if(!b)throw Error('article missing')}
+                    return {source:snapshot(parse(local)),deployed:snapshot(parse(remote))};
+                  },{local,remote});
+                  const {alternates:sourceAlt,...reference}=snapshots.source,{alternates:liveAlt,...live}=snapshots.deployed;
+                  assert.deepEqual(live,reference,want.path+' exact main article content');
+                  assert.equal(await page.locator('html').getAttribute('lang'),want.lang);assert.equal(live.canonical,url);
+                  const ja=url.replace('/en/','/ja/'),en=url.replace('/ja/','/en/'),eligible=localSitemap.has(url);
+                  assert.equal(liveSitemap.has(ja),localSitemap.has(ja));assert.equal(liveSitemap.has(en),localSitemap.has(en));
+                  const robots=(await page.locator('meta[name=robots]').getAttribute('content')).toLowerCase().split(/[\s,]+/);
+                  if(eligible){assert.deepEqual(liveAlt,sourceAlt);assert(liveAlt.some(([lang,href])=>lang==='ja'&&href===ja));assert(robots.includes('index')&&robots.includes('follow')&&!robots.includes('noindex'));}
+                  else {assert.deepEqual(liveAlt,sourceAlt);assert(robots.includes('noindex')&&robots.includes('follow'));}
+                  const body=page.locator('.article-body');assert.equal(await body.count(),1);
+                  const panel=page.locator('.official-source-section');assert.equal(await panel.count(),1);await panel.waitFor({state:'visible'});
+                  const links=await page.evaluate(()=>[...document.querySelectorAll('a[href]')].map(a=>a.getAttribute('href')));
+                  for(const href of want.sources)assert(links.includes(href),want.path+' source '+href);sources+=want.sources.length;
+                  const summary=page.locator('.article-summary,.reader-intro');
+                  const sourceIntro=await page.evaluate(local=>{const d=new DOMParser().parseFromString(local,'text/html');const a=d.querySelectorAll('.article-summary,.reader-intro');return {count:a.length,text:(a[0]??d.querySelector('.article-body > p:first-child'))?.textContent.replace(/\s+/gu,'')??''};},local);
+                  const compactCity=['E004','E030'].includes(want.id);
+                  assert.equal(sourceIntro.count,compactCity?0:1,want.path+' pinned introduction layout');
+                  assert.equal(await summary.count(),sourceIntro.count,want.path+' live introduction layout');
+                  const visibleIntro=compactCity?body.locator(':scope > p').first():summary;
+                  assert(sourceIntro.text.length>0);assert(await visibleIntro.isVisible(),want.path+' introduction visible');
+                  assert.equal((await visibleIntro.textContent()).replace(/\s+/gu,''),sourceIntro.text,want.path+' exact introduction');
+                  const mobile=page.locator('.article-mobile-toc summary');if(await mobile.isVisible())await mobile.click();
+                  const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
+                  if(await toc.count()){const anchor=await toc.getAttribute('href');await toc.click();assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(anchor));}
+                  await imageOk(page.locator('.article-hero-image'));
+                  const staticImgs=body.locator('img:not([src*="/assets/icons/"])');
+                  assert.equal(await staticImgs.count(),want.bodyImages,want.path+' exact DOM body image count');
+                  const imageState=async img=>img.evaluate(e=>({src:e.getAttribute('src'),currentSrc:e.currentSrc,alt:e.alt,complete:e.complete,naturalWidth:e.naturalWidth,rect:{width:e.getBoundingClientRect().width,height:e.getBoundingClientRect().height},ancestors:[e,...(function*(n){while(n.parentElement){n=n.parentElement;yield n;}})(e)].slice(0,8).map(n=>({tag:n.tagName,cls:n.className,display:getComputedStyle(n).display,visibility:getComputedStyle(n).visibility,contentVisibility:getComputedStyle(n).contentVisibility,hidden:n.hidden}))}));
+                  for(let i=0;i<want.bodyImages;i++){
+                    const img=staticImgs.nth(i);
+                    console.log('IMAGE_BEFORE',JSON.stringify({lang:want.lang,width,index:i,state:await imageState(img)}));
+                    try{
+                      const figure=img.locator('xpath=ancestor::figure[1]');
+                      if(await figure.count())await figure.scrollIntoViewIfNeeded({timeout:15000});
+                      await img.waitFor({state:'visible',timeout:15000});
+                      await imageOk(img);
+                      assert(await img.isVisible(),want.path+' image must remain visible');
+                      console.log('IMAGE_OK',JSON.stringify({lang:want.lang,width,index:i,state:await imageState(img)}));
+                    }catch(e){console.log('IMAGE_FAIL',JSON.stringify({lang:want.lang,width,index:i,state:await imageState(img)}));throw e;}
+                  }
+                  const gallery=body.locator('[data-article-gallery], .article-editorial-photo-gallery');assert.equal(await gallery.count(),want.groups);
+                  for(let i=0;i<want.groups;i++){
+                    const group=gallery.nth(i);await group.scrollIntoViewIfNeeded();
+                    if(await group.getAttribute('data-article-gallery')!==null)await page.waitForFunction(e=>e.classList.contains('is-gallery-ready'),await group.elementHandle(),{timeout:20000});
+                    const imgs=group.locator('img:not([src*="/assets/icons/"])');assert(await imgs.count()>0);
+                    assert(await imgs.evaluateAll(es=>es.every(e=>e.getAttribute('src')&&e.alt.trim())));
+                    if(width===390)await imageOk(imgs.first());
+                    groups++;
+                  }
+                  const photos=body.locator('a.article-inline-image-zoom:visible');
+                  if(await photos.count()){
+                    const photo=photos.first();await photo.scrollIntoViewIfNeeded();await imageOk(photo.locator('img'));
+                    await photo.click();const dialog=page.locator('#jc-article-image-dialog[open]');await dialog.waitFor();
+                    const img=dialog.locator('img');assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>0}));zooms++;
+                    await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden'});
+                  }
+                  const detail=body.locator('details').first();
+                  if(await detail.count()){const s=detail.locator('summary');const initial=await detail.evaluate(e=>e.open);await s.scrollIntoViewIfNeeded();await s.click();assert.equal(await detail.evaluate(e=>e.open),!initial);await s.click();assert.equal(await detail.evaluate(e=>e.open),initial);}
+                  if(want.dialogues){
+                    const ds=body.locator('[data-learn-dialogue]');assert.equal(await ds.count(),want.dialogues);
+                    const first=ds.first(),tr=first.locator('[data-learn-translation]').first();
+                    const hide=first.getByRole('button',{name:want.lang==='ja'?'日本語を隠す':'Hide English',exact:true});
+                    await hide.waitFor({state:'visible'});assert(await tr.isVisible());await hide.click();assert(!(await tr.isVisible()));
+                    await first.getByRole('button',{name:want.lang==='ja'?'日本語を表示':'Show English',exact:true}).click();assert(await tr.isVisible());assert(await page.evaluate(()=>Boolean(window.JCGermanAudio)));dialogues++;
+                  }
+                  if(want.id==='S-XMAS-CITIES'&&want.lang==='en')assert((await body.innerText()).includes('Maastricht’s Vrijthof event ends on 27 December'));
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Horizontal overflow '+want.path);
+                  assert.deepEqual(errors,[]);assert.deepEqual(maps,[]);
+                  cases++;console.log('CASE_OK',JSON.stringify({id:want.id,lang:want.lang,width,groups:want.groups,sources:want.sources.length,exactSource:true}));
+                }catch(e){const detail={id:want.id,lang:want.lang,width,error:String(e),stack:e.stack};failures.push(detail);console.log('CASE_FAIL',JSON.stringify(detail));}finally{await page.close();}
+              }
+            }
+          }finally{await browser.close();}
+          assert.equal(await manifest(),expectedSha);assert.deepEqual(failures,[]);assert.equal(cases,tests.length*3);
+          console.log('LIVE_QA_OK',JSON.stringify({deployment:expectedSha,shard,cases,groups,sources,displayed,zooms,dialogues,manifestStable:true}));
+          JS

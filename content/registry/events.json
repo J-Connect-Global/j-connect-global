@@ -3587,7 +3587,7 @@
       "ドイツ生活",
       "Lüften"
     ],
-    "updated_at": "2026-10-26",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "rent-apartment-germany",
       "nebenkostenabrechnung-2025-deadline",
@@ -3623,6 +3623,10 @@
       {
         "title": "ドイツ民法典 §536c（賃借人の欠陥通知義務）",
         "url": "https://www.gesetze-im-internet.de/bgb/__536c.html"
+      },
+      {
+        "title": "連邦環境庁：カビの予防・調査・除去のガイド（2026年12月29日確認）",
+        "url": "https://www.umweltbundesamt.de/system/files/medien/4031/publikationen/240513_uba_fb_schimmelleitfaden_0.pdf#page=128"
       }
     ],
     "image": "/assets/img/events/germany-winter-mold-ventilation.webp",
@@ -6232,7 +6236,7 @@
       "冬",
       "ドイツ生活"
     ],
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "doctor-appointment-germany",
       "health-insurance-guide",
@@ -6263,6 +6267,14 @@
       {
         "title": "連邦公衆衛生研究所（infektionsschutz.de）：インフルエンザワクチンのよくある質問",
         "url": "https://www.infektionsschutz.de/impfen/fuer-erwachsene/grippe-impfung-bei-erwachsenen/fragen-und-antworten-zur-grippeimpfung/"
+      },
+      {
+        "title": "連邦合同委員会：COVID-19予防接種指針の改訂（2026年10月29日発効、12月29日確認）",
+        "url": "https://www.g-ba.de/beschluesse/8001/"
+      },
+      {
+        "title": "RKI：疫学速報28/2026の勧告原文PDF（2026年12月29日確認）",
+        "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/28_26.pdf?__blob=publicationFile#page=3"
       }
     ],
     "image": "/assets/img/events/flu-covid-vaccination-2026-27.webp",
@@ -6422,7 +6434,7 @@
       "交通",
       "ドイツ生活"
     ],
-    "updated_at": "2026-10-29",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "winter-tires-germany-2026",
       "germany-autobahn-speed-limit",
@@ -6449,6 +6461,10 @@
       {
         "title": "Stiftung Warentest（test.de）：自動車保険の解約と乗り換え",
         "url": "https://www.test.de/Kfz-Versicherung-wechseln-so-gehts-6160032-0/"
+      },
+      {
+        "title": "ドイツ保険契約法第40条：保険料値上げ時の解約",
+        "url": "https://www.gesetze-im-internet.de/vvg_2008/__40.html"
       }
     ],
     "image": "/assets/img/events/car-insurance-switch-november-2026.webp",
@@ -11112,7 +11128,7 @@
       "ドイツ文化",
       "花のある暮らし"
     ],
-    "updated_at": "2026-12-01",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "advent-wreath-calendar-origin",
       "saint-nicholas-day-germany",
@@ -11138,6 +11154,10 @@
       {
         "title": "バイエルン農業者協会：バルバラの枝（2020年12月4日掲載、2026年12月1日確認）",
         "url": "https://www.bayerischerbauernverband.de/themen/ernaehrung-verbraucher/barbarazweige-16391"
+      },
+      {
+        "title": "連邦自然保護法第39条：野生植物と枝の採取",
+        "url": "https://www.gesetze-im-internet.de/bnatschg_2009/__39.html"
       }
     ],
     "image": "/assets/img/events/barbara-branches-germany.webp",

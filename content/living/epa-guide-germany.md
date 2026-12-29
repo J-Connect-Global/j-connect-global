@@ -7,7 +7,7 @@ summary: "ドイツの電子患者記録について、医療機関の標準ア�
 status: "published"
 published: true
 published_at: "2026-10-27"
-updated_at: "2026-12-02"
+updated_at: "2026-12-29"
 last_verified: "2026-10-27"
 next_review: "2027-01-27"
 canonical_url: "/germany/ja/living/epa-guide-germany/"
@@ -23,6 +23,8 @@ official_sources:
     url: "https://gesund.bund.de/wie-verwalte-ich-meine-epa"
   - title: "連邦健康情報ポータル：電子患者記録の概要"
     url: "https://gesund.bund.de/die-elektronische-patientenakte"
+  - title: "gematik：ePAの設定・異議とアクセス管理（2026年12月29日確認）"
+    url: "https://www.gematik.de/media/gematik/Medien/ePA_fuer_alle/05_Pflege/gematik_ePA-Infopaket_Pflege_FAQ_Pflegekraefte.pdf#page=5"
 image: "/assets/img/living/epa-guide-germany-photo-20261202.webp"
 image_credit: "J-Connect"
 ---
@@ -70,7 +72,7 @@ ePAアプリでは、文書を非表示にしたり、保存されている内�
 
 ## アプリを使わない場合
 
-スマートフォンがない、本人確認の設定が難しい、アプリを使いたくない場合は、加入している健康保険者の相談窓口へ連絡してください。保険者のオンブズ窓口を通じて、医療機関のアクセスを制限する方法を相談できる場合があります。
+スマートフォンがない、本人確認の設定が難しい、アプリを使いたくない場合は、加入している健康保険者の相談窓口へ連絡してください。保険者のオンブズ窓口を通じて、医療機関のアクセスを制限する方法を相談できる場合があります。 電子処方箋データの自動保存への異議も別の操作です。これにより新たなデータの保存が止まり、すでに保存された電子処方箋由来のデータも削除されて薬の一覧がなくなると連邦健康情報ポータルは説明しています。単に特定施設に薬の一覧を非表示にする設定とは結果が違います。
 
 連邦健康情報ポータルの説明では、健康保険者やオンブズ窓口自身はePA内の診療記録を閲覧できません。管理方法を案内することと、診療記録の内容を見ることは別です。
 
@@ -88,7 +90,7 @@ ePAの設定は医療機関で必要な情報を確認できるかどうかに�
 
 ### ePAのアプリは必ず使わなければなりませんか？
 
-保険者がePAを用意する仕組みと、本人がアプリで管理することは別です。利用を拒否する手続きや、アプリなしでアクセスを管理する方法は、加入先の公式案内で確認してください。
+保険者がePAを用意する仕組みと、本人がアプリで管理することは別です。利用を拒否する手続きや、アプリなしでアクセスを管理する方法は、加入先の公式案内で確認してください。 ePA自体を作らない・使わないための異議（Widerspruch）と、特定の施設の閲覧を止めることは違います。すでにあるePA全体への異議を出すと、文書を含むePA自体が削除され、異議を撤回して新しいePAを作っても以前の文書は自動復元されません。必要な記録は削除前に保存できるか確認しましょう。
 
 ### 健康保険者は私の診療記録を読めますか？
 
@@ -108,3 +110,4 @@ ePAの設定は医療機関で必要な情報を確認できるかどうかに�
 - [連邦保健省：電子患者記録](https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle)
 - [連邦健康情報ポータル：ePAの管理とアクセス](https://gesund.bund.de/wie-verwalte-ich-meine-epa)
 - [連邦健康情報ポータル：電子患者記録の概要](https://gesund.bund.de/die-elektronische-patientenakte)
+- [gematik：ePAの設定・異議とアクセス管理（2026年12月29日確認）](https://www.gematik.de/media/gematik/Medien/ePA_fuer_alle/05_Pflege/gematik_ePA-Infopaket_Pflege_FAQ_Pflegekraefte.pdf#page=5)

@@ -1,0 +1,116 @@
+name: Verify seven bilingual arrival, family, insurance and seasonal guides
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-seven-bilingual-parity-guides-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/seven-bilingual-parity-guides-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Record regenerated public files and verify seven bilingual arrival, family, insurance and seasonal guides
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = set(json.loads("[\"germany/ja/living/germany-first-30-days/index.html\",\"germany/en/living/germany-first-30-days/index.html\",\"germany/ja/living/health-insurance-guide/index.html\",\"germany/en/living/health-insurance-guide/index.html\",\"germany/ja/living/rent-apartment-germany/index.html\",\"germany/en/living/rent-apartment-germany/index.html\",\"germany/ja/living/kita-u3-tagesmutter-guide/index.html\",\"germany/en/living/kita-u3-tagesmutter-guide/index.html\",\"germany/ja/events/news/car-insurance-switch-november-2026/index.html\",\"germany/en/events/news/car-insurance-switch-november-2026/index.html\",\"germany/ja/events/columns/barbara-branches-germany/index.html\",\"germany/en/events/columns/barbara-branches-germany/index.html\",\"germany/ja/living/germany-bread-guide/index.html\",\"germany/en/living/germany-bread-guide/index.html\",\"assets/data/search-index-en.json\",\"assets/data/search-index.json\",\"germany/ja/living/index.html\",\"germany/en/living/index.html\",\"germany/ja/events/index.html\",\"germany/en/events/index.html\",\"germany/ja/events/columns/index.html\",\"germany/en/events/columns/index.html\",\"germany/ja/events/news/index.html\",\"germany/en/events/news/index.html\",\"germany/ja/index.html\",\"germany/en/index.html\",\"sitemap.xml\"]"))
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert set(changed) <= allowed, changed
+          expected = json.loads("{\"germany/ja/living/germany-first-30-days/index.html\":{\"texts\":[\"日本国籍者がビザを取得せず適法に滞在している間に初めて滞在許可を申請したときは、滞在法第81条第3項により原則として決定まで滞在が適法とみなされます。ただし、この扱いだけで働けるようになるわけではなく、出国後に戻れることも保証されません。就労開始前や国外旅行前に、外国人局へ個別の許可と証明書の効力を確認してください。\"],\"sources\":[\"https://www.gesetze-im-internet.de/bmg/BJNR108410013.html\",\"https://www.gesetze-im-internet.de/aufenthv/__41.html\",\"https://www.gesetze-im-internet.de/aufenthg_2004/__81.html\"]},\"germany/en/living/germany-first-30-days/index.html\":{\"texts\":[\"If a Japanese national lawfully staying without a visa applies for their first residence permit before the permitted stay ends, Section 81(3) of the Residence Act generally treats their stay as lawful until the decision. This does not itself permit employment or guarantee re-entry after leaving Germany. Check the specific authorisation and the effect of any certificate with the immigration authority before starting work or travelling abroad.\"],\"sources\":[\"https://www.gesetze-im-internet.de/bmg/BJNR108410013.html\",\"https://www.gesetze-im-internet.de/aufenthv/__41.html\",\"https://www.gesetze-im-internet.de/aufenthg_2004/__81.html\"]},\"germany/ja/living/health-insurance-guide/index.html\":{\"texts\":[\"2027年の法定基準は三つを区別してください。一般の加入義務判定は年84,150ユーロ、2026年末の一定の民間保険加入者の経過措置は年80,550ユーロ、2002年末からの別の経過措置対象者は年72,900ユーロです。一方、健康保険料を計算する収入の上限は年76,500ユーロ（月6,375ユーロ）です。前者は保険を選択できるかの基準、後者は健康保険料の算定基準です。これらを混同せず、継続雇用の年収判定は勤務先と保険者に確認しましょう。\",\"子どもの家族加入には例外があります。公的保険の加入者の配偶者または登録パートナーで子どもと親族関係がある人が公的保険に加入しておらず、その人の通常の月間総収入が一般の年収基準の12分の1を超え、かつ公的保険加入者の総収入より高い場合は、子どもの無料の家族加入は認められません。家族の保険形態が異なる場合は出生前から保険者に確認してください。\"],\"sources\":[\"https://www.bundesgesundheitsministerium.de/gesetzlich-versicherte/seite\",\"https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/beitragsbemessungsgrenzen-2027-2454638\",\"https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wechsel-zwischen-gkv-und-pkv\",\"https://www.aok.de/pk/versichertenservice/ersatzbescheinigung-krankenkasse/\",\"https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle\",\"https://gesund.bund.de/wie-verwalte-ich-meine-epa\",\"https://www.gesetze-im-internet.de/sgb_5/__6.html\",\"https://www.gesetze-im-internet.de/sgb_5/__223.html\",\"https://www.gesetze-im-internet.de/sgb_5/__10.html\"]},\"germany/en/living/health-insurance-guide/index.html\":{\"texts\":[\"Distinguish the three statutory eligibility thresholds for 2027: €84,150 generally, €80,550 for certain privately insured employees covered by the end-of-2026 transitional provision, and €72,900 for the separate end-of-2002 transitional group. The ceiling for calculating statutory health insurance contributions is instead €76,500 a year (€6,375 a month). The former thresholds determine eligibility to choose coverage; the latter caps income used to calculate health insurance contributions. Check with payroll and your insurer how regular annual earnings are assessed for ongoing employment.\",\"There is an exception for children. If the statutory member’s spouse or registered partner who is related to the child is not a member of a statutory health fund, and that person’s regular monthly total income both exceeds one twelfth of the general annual earnings threshold and is higher than the statutory member’s total income, the child is excluded from free family cover. If the parents have different forms of coverage, ask the health fund before the birth.\"],\"sources\":[\"https://www.bundesgesundheitsministerium.de/gesetzlich-versicherte/seite\",\"https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/beitragsbemessungsgrenzen-2027-2454638\",\"https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wechsel-zwischen-gkv-und-pkv\",\"https://www.aok.de/pk/versichertenservice/ersatzbescheinigung-krankenkasse/\",\"https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle\",\"https://gesund.bund.de/wie-verwalte-ich-meine-epa\",\"https://www.gesetze-im-internet.de/sgb_5/__6.html\",\"https://www.gesetze-im-internet.de/sgb_5/__223.html\",\"https://www.gesetze-im-internet.de/sgb_5/__10.html\"]},\"germany/ja/living/rent-apartment-germany/index.html\":{\"texts\":[\"住宅の解約は、ドイツ民法第568条の書面形式が必要です。通常のメールやメッセージだけでは書面形式を満たしません。共同で契約した借主がいるときは、必要な全員の署名を確認し、署名した通知が家主に届いた日を記録してください。\",\"上の900ユーロの基礎家賃の例で敷金が2,700ユーロなら、3回の均等払いは900ユーロずつです。最初の900ユーロは賃貸借開始時、残る2回は次の2か月分の家賃と一緒に支払います。全額を契約署名時に求められた場合は、法定の分割払いを確認しましょう。\"],\"sources\":[\"https://www.gesetze-im-internet.de/bgb/__551.html\",\"https://www.gesetze-im-internet.de/bgb/__573c.html\",\"https://datenschutz.hessen.de/sites/datenschutz.hessen.de/files/2026-06/oh_einholung_von_selbstauskuenften_mietinteressenten_01_2026.pdf\",\"https://www.gesetze-im-internet.de/bmg/__19.html\",\"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/208/show\",\"https://www.gesetze-im-internet.de/bgb/__568.html\"]},\"germany/en/living/rent-apartment-germany/index.html\":{\"texts\":[\"Residential tenancy termination requires written form under Section 568 of the German Civil Code. Ordinary email or chat messages alone do not satisfy this requirement. If there are joint tenants, check that all necessary signatories sign the notice and record the date on which the signed notice reaches the landlord.\",\"In the earlier example with €900 basic rent and a €2,700 deposit, the three equal instalments are €900 each. The first is due at the start of the tenancy and the other two with the next two monthly rent payments. If the full cash deposit is requested when signing the contract, check your statutory right to instalments.\"],\"sources\":[\"https://www.gesetze-im-internet.de/bgb/__551.html\",\"https://www.gesetze-im-internet.de/bgb/__573c.html\",\"https://datenschutz.hessen.de/sites/datenschutz.hessen.de/files/2026-06/oh_einholung_von_selbstauskuenften_mietinteressenten_01_2026.pdf\",\"https://www.gesetze-im-internet.de/bmg/__19.html\",\"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/208/show\",\"https://www.gesetze-im-internet.de/bgb/__568.html\"]},\"germany/ja/living/kita-u3-tagesmutter-guide/index.html\":{\"texts\":[\"ドイツでは子どもが1歳になると保育を利用する権利がありますが、第一希望の園への入園を保証するものではありません。必要な時期・時間の保育を自治体に求める権利と、特定の園の空き状況を区別しましょう。この記事は、2026年10月にJ-Connect編集部のメンバーがデュッセルドルフ近郊の自治体と複数の保育施設にメールで照会した回答をもとに、NRW州で保育先を探す順番を整理します。年度途中から預けたい家庭、1歳台で預けたい家庭が、出生前後から何をすればよいかを判断できます。\",\"1歳からの保育利用権と園の空き状況は別です。第一希望の園に枠がなくても、必要な保育を求める権利がなくなるわけではありません。年度途中でも、まず青少年福祉局へ需要を伝え、保育ママなどの代替案を相談します。開始時期に間に合わない場合、書面で対応を求め、必要に応じて専門家に相談しましょう。\",\"開始6か月前まで：青少年福祉局に、開始希望日、週の時間、保育の種類を書面または電子で伝える（需要申告）。急に保育が必要になった場合は、6か月を待たず遅滞なく申告する（州保育法第5条第2項）。ポータルへの登録が需要申告を兼ねるかは自治体ごとに違うので、受付の確認メールを保存する。\",\"NRWの州保育法第5条では、通常の6か月前申告に加えて、急な需要は遅滞なく申告する規定があります。通常の期限内に需要申告し、まだ契約がない場合、原則8週間前、遅くとも6週間前までに青少年福祉局から枠の割当ての通知を受ける仕組みです。連絡がないときは、需要申告の受領記録を添えて青少年福祉局に確認しましょう。\"],\"sources\":[\"https://www.gesetze-im-internet.de/sgb_8/__24.html\",\"https://recht.nrw.de/lrgv/gesetz/01082026-gesetz-zur-fruehen-bildung-und-foerderung-von-kindern-kinderbildungsgesetz/\",\"https://www.duesseldorf.de/familie/kinderbetreuung/kita-navigator\",\"https://www.duesseldorf.de/familie/kinderbetreuung/kindertagespflege\",\"https://www.duesseldorf.de/familie/kinderbetreuung/elternbeitrag\",\"https://www.duesseldorf.de/familie/kinderbetreuung/elternbeitrag-2027\"]},\"germany/en/living/kita-u3-tagesmutter-guide/index.html\":{\"texts\":[\"In Germany, children have a legal entitlement to childcare from their first birthday, but not a guarantee of admission to their first-choice centre. Distinguish the right to childcare from the local authority at the time and for the hours needed from availability at any particular centre. In October 2026, members of the J-Connect editorial team contacted a municipality and several childcare centres near Düsseldorf by email. Based on their replies, this article outlines how to find childcare in NRW, helping families who need a place during the childcare year or for a one-year-old plan what to do before and after the birth.\",\"The childcare entitlement from age one and vacancies at individual centres are separate issues. A lack of places at your first-choice centre does not extinguish the entitlement to childcare. Even during the childcare year, notify the youth welfare office of your needs and ask about alternatives such as childminders. If the required start date cannot be met, request a written response and seek specialist advice if needed.\",\"At least six months before your start date: Notify the youth welfare office in writing or electronically of the requested start date, weekly hours and type of childcare (Bedarfsanzeige). If the need arises at short notice, report it without delay rather than waiting six months (Section 5(2) of the NRW childcare law). Whether portal registration also counts as notification varies by municipality, so save the acknowledgement email.\",\"Section 5 of NRW's childcare law provides both a usual six-month notification period and a requirement to notify short-notice needs without delay. For needs notified within the usual time limit, if a contract has not yet been concluded, the youth welfare office is to notify parents of the place allocated, generally eight weeks before and no later than six weeks before the requested date. If you have not heard back, contact the youth welfare office with proof that it received your notification.\"],\"sources\":[\"https://www.gesetze-im-internet.de/sgb_8/__24.html\",\"https://recht.nrw.de/lrgv/gesetz/01082026-gesetz-zur-fruehen-bildung-und-foerderung-von-kindern-kinderbildungsgesetz/\",\"https://www.duesseldorf.de/familie/kinderbetreuung/kita-navigator\",\"https://www.duesseldorf.de/familie/kinderbetreuung/kindertagespflege\",\"https://www.duesseldorf.de/familie/kinderbetreuung/elternbeitrag\",\"https://www.duesseldorf.de/familie/kinderbetreuung/elternbeitrag-2027\"]},\"germany/ja/events/news/car-insurance-switch-november-2026/index.html\":{\"texts\":[\"2026年11月30日の通常解約期限が過ぎていても、値上げ通知を受け取った日を確認してください。保険契約法第40条では、調整条項に基づく値上げで補償が相応に増えない場合、通知到達から1か月以内に解約できます。解約の効力は最も早く値上げの適用日からです。例えば値上げが2027年1月1日からで、通知を2026年12月20日に受け取った場合、通常は2027年1月20日までの特別解約を検討できます。新しい補償の開始日と古い契約の終了日を保険会社に書面で確認し、無保険期間を作らないでください。\"],\"sources\":[\"https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/kfzversicherung-ueberpruefen-und-mehrere-hundert-euro-sparen-11490\",\"https://www.adac.de/produkte/versicherungen/ratgeber/kfz-versicherung-wechseln/\",\"https://presse.adac.de/meldungen/adac-se/versicherungen-finanzdienste/kfz-versicherung-die-meisten-autofahrer-haben-jetzt-ein-sonderkuendigungsrecht.html\",\"https://www.test.de/Kfz-Versicherung-wechseln-so-gehts-6160032-0/\",\"https://www.gesetze-im-internet.de/vvg_2008/__40.html\"]},\"germany/en/events/news/car-insurance-switch-november-2026/index.html\":{\"texts\":[\"Even after the ordinary 30 November 2026 deadline, check when you received the premium increase notice. Under Section 40 of the Insurance Contract Act, when an adjustment clause raises the premium without a corresponding increase in cover, you may cancel within one month of receiving the notice. The cancellation cannot take effect before the increase. For example, if the increase applies from 1 January 2027 and the notice arrived on 20 December 2026, the special cancellation period would ordinarily run until 20 January 2027. Confirm the new cover's start date and the old policy's end date in writing with the insurers to avoid a gap in cover.\"],\"sources\":[\"https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/kfzversicherung-ueberpruefen-und-mehrere-hundert-euro-sparen-11490\",\"https://www.adac.de/produkte/versicherungen/ratgeber/kfz-versicherung-wechseln/\",\"https://presse.adac.de/meldungen/adac-se/versicherungen-finanzdienste/kfz-versicherung-die-meisten-autofahrer-haben-jetzt-ein-sonderkuendigungsrecht.html\",\"https://www.test.de/Kfz-Versicherung-wechseln-so-gehts-6160032-0/\",\"https://www.gesetze-im-internet.de/vvg_2008/__40.html\"]},\"germany/ja/events/columns/barbara-branches-germany/index.html\":{\"texts\":[\"公園や街路樹の枝を自由に切ってよいわけではありません。自然保護法第39条第3項は、立入禁止でない場所で野生植物の枝を個人用に少量、植物を傷めないよう採る場合の例外です。保護種や地域の規則、庭木・管理された樹木には別の制限があり得ます。迷ったときは許可を取るか、花屋で枝を購入しましょう。\"],\"sources\":[\"https://bistum-osnabrueck.de/barbarazweige/\",\"https://lwg.bayern.de/gartenakademie/gartendokumente/wochentipps/389344/index.php\",\"https://www.domradio.de/artikel/wie-man-barbarazweige-weihnachten-zum-bluehen-bringt\",\"https://www.bayerischerbauernverband.de/themen/ernaehrung-verbraucher/barbarazweige-16391\",\"https://www.gesetze-im-internet.de/bnatschg_2009/__39.html\"]},\"germany/en/events/columns/barbara-branches-germany/index.html\":{\"texts\":[\"Public parks and street trees are not free sources of cut branches. Section 39(3) of the Federal Nature Conservation Act provides a limited exception for small amounts of wild plant branches taken carefully for personal use from places where entry is allowed. Protected species, local rules, garden trees and managed trees may be subject to other restrictions. If in doubt, ask permission or buy branches from a florist.\"],\"sources\":[\"https://bistum-osnabrueck.de/barbarazweige/\",\"https://lwg.bayern.de/gartenakademie/gartendokumente/wochentipps/389344/index.php\",\"https://www.domradio.de/artikel/wie-man-barbarazweige-weihnachten-zum-bluehen-bringt\",\"https://www.bayerischerbauernverband.de/themen/ernaehrung-verbraucher/barbarazweige-16391\",\"https://www.gesetze-im-internet.de/bnatschg_2009/__39.html\"]},\"germany/ja/living/germany-bread-guide/index.html\":{\"texts\":[\"包装されていないパンも、パン屋でアレルゲン情報を確認できます。例えば小麦や牛乳、卵、ゴマを避ける必要があるときは、見た目で判断せず、店員に「Welche Allergene enthält dieses Brot?」（このパンに含まれるアレルゲンは何ですか）と尋ね、原材料と交差接触の可能性を確認します。セリアック病などで厳密な回避が必要な場合は、通常のパン屋での混入にも注意してください。\"],\"sources\":[\"https://www.deutsche-lebensmittelbuch-kommission.de/fileadmin/Dokumente/LS/leitsaetze_fuer_brot_und_kleingebaeck_barrierefrei_maerz_2026.pdf\",\"https://www.unesco.de/staette/deutsche-brotkultur/\",\"https://www.bzfe.de/kueche-und-alltag/kochen/lebensmittel-richtig-lagern\",\"https://www.zugutfuerdietonne.de/lebensmittel-az/b/brot\",\"https://baeckerei-merzenich.de/produkt/koelner-roeggelchen-3er-pack/\",\"https://celiac.org/what-is-gluten/\",\"https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/brot/brot-vom-einkauf-in-die-kueche\"]},\"germany/en/living/germany-bread-guide/index.html\":{\"texts\":[\"You can ask for allergen information even for unpackaged bread. If you need to avoid wheat, milk, eggs or sesame, do not judge by appearance; ask the staff, “Welche Allergene enthält dieses Brot?” (Which allergens does this bread contain?), and check ingredients and possible cross-contact. If strict avoidance is necessary, for example because of coeliac disease, be aware of cross-contact in ordinary bakeries.\"],\"sources\":[\"https://www.deutsche-lebensmittelbuch-kommission.de/fileadmin/Dokumente/LS/leitsaetze_fuer_brot_und_kleingebaeck_barrierefrei_maerz_2026.pdf\",\"https://www.unesco.de/staette/deutsche-brotkultur/\",\"https://www.bzfe.de/kueche-und-alltag/kochen/lebensmittel-richtig-lagern\",\"https://www.zugutfuerdietonne.de/lebensmittel-az/b/brot\",\"https://baeckerei-merzenich.de/produkt/koelner-roeggelchen-3er-pack/\",\"https://celiac.org/what-is-gluten/\",\"https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/brot/brot-vom-einkauf-in-die-kueche\"]}}")
+          assert set(expected) <= set(changed), changed
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == field(old, r'<title>(.*?)</title>'), path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want.get('description', field(old, r'<meta name="description" content="([^"]*)"')), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == field(old, r'<h1[^>]*>(.*?)</h1>'), path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              if want.get('extraImage'):
+                  from collections import Counter
+                  old_images, new_images = Counter(imgs(old)), Counter(imgs(page))
+                  assert not (old_images - new_images), (path, 'existing images lost')
+                  assert new_images - old_images == Counter([want['extraImage']]), (path, 'unexpected extra images')
+              else:
+                  assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, [x for x in want['texts'] if x not in text])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              if want.get('credit'):
+                  assert {want['credit']['source'],want['credit']['license']} <= links.hrefs and want['credit']['author'] in page, (path, 'photo credit missing')
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

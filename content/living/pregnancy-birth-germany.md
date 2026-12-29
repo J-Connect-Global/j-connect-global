@@ -8,7 +8,7 @@ summary: "ドイツで出産する日本人家庭向けに、妊娠が分かっ�
 status: "published"
 published: true
 published_at: "2026-06-12"
-updated_at: "2026-11-15"
+updated_at: "2026-12-29"
 last_verified: "2026-11-15"
 next_review: "2027-02-14"
 article_standard: "2026-11"
@@ -24,6 +24,10 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/beeg/__1.html"
   - title: "連邦共同委員会（G-BA）：予防接種指針"
     url: "https://www.g-ba.de/richtlinien/60/"
+  - title: "BIÖG：妊娠中の出血と緊急受診"
+    url: "https://www.familienplanung.de/schwangerschaft/beschwerden-und-krankheiten/schwangerschaftsbeschwerden/blutungen-und-zwischenblutungen/"
+  - title: "連邦保健ポータル：緊急通報と救急外来"
+    url: "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/notruf-und-notaufnahme"
 related_articles: ["birth-day-germany","birth-procedures-germany","elterngeld-guide-germany","stroller-buying-guide-germany","kita-u3-tagesmutter-guide","health-insurance-guide"]
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
 ---
@@ -83,7 +87,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ### 婦人科を予約する
 
-自宅の検査で妊娠が分かったら、婦人科へ連絡します。初診の時期は、最終月経、症状、既往歴によって判断されます。強い腹痛、大量の出血、失神などがある場合は、通常予約を待たず医療機関へ相談してください。
+自宅の検査で妊娠が分かったら、婦人科へ連絡します。初診の時期は、最終月経、症状、既往歴によって判断されます。妊娠中の出血は少量でも助産師または婦人科に相談してください。月経と同程度以上の出血、出血に伴う強い下腹部痛やめまいがあれば、通常予約を待たず直ちに産科のある病院で診察を受けてください。大量出血、意識消失、重い呼吸困難など命に関わる可能性がある場合は112へ通報してください。
 
 都市部では新規患者を受け付けていない診療所もあります。見つからないときは、健康保険者の検索、診療予約サービスの116117、近隣の病院を利用します。受診の基本は[病院予約ガイド](/germany/ja/living/doctor-appointment-germany/)で説明しています。
 
@@ -129,7 +133,7 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 :::article-info
 **妊娠・出産の主な流れ**
 
-医療・助産師・行政を同時に進めます。強い痛み・出血・呼吸困難などは医療機関へ相談してください。
+医療・助産師・行政を同時に進めます。強い痛みや出血は速やかに医療機関で評価を受け、意識消失・大量出血・重い呼吸困難などの緊急時は112へ。
 
 | 時期 | 確認すること |
 | --- | --- |
@@ -273,3 +277,5 @@ G-BAの予防接種指針（2026年10月29日施行版）では、新生児と�
 - [在ドイツ日本国大使館：出生届](https://www.de.emb-japan.go.jp/itpr_ja/konsular_koseki04.html)（2026年12月3日確認）
 - [BIÖG：U2健診](https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/untersuchungen-u1-bis-u9/u2-untersuchung/)：生後3〜10日（2026年11月15日確認）
 - [BIÖG：U3健診](https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/untersuchungen-u1-bis-u9/u3-untersuchung/)：生後4〜5週。多くは小児科の診療所で受ける最初の健診（2026年11月15日確認）
+- [BIÖG：妊娠中の出血と緊急受診](https://www.familienplanung.de/schwangerschaft/beschwerden-und-krankheiten/schwangerschaftsbeschwerden/blutungen-und-zwischenblutungen/)（2026年12月29日確認）
+- [連邦保健ポータル：緊急通報と救急外来](https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/notruf-und-notaufnahme)（2026年12月29日確認）

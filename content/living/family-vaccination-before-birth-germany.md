@@ -7,7 +7,7 @@ summary: "妊婦本人の百日咳接種と、同居家族・世話をする人�
 status: "published"
 published: true
 published_at: "2026-11-14"
-updated_at: "2026-11-16"
+updated_at: "2026-12-29"
 last_verified: "2026-11-16"
 next_review: "2027-02-16"
 canonical_url: "/germany/ja/living/family-vaccination-before-birth-germany/"
@@ -23,6 +23,12 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/sgb_5/__20i.html"
   - title: "ロベルト・コッホ研究所：百日咳予防接種FAQ（近い接触者・出産4週間前の目安）"
     url: "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Pertussis/FAQ-Liste_Pertussis_Impfen.html"
+  - title: "STIKO：2026年の予防接種推奨・百日咳（2026年12月29日確認）"
+    url: "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/04_26.pdf?__blob=publicationFile&v=3.#page=17"
+  - title: "RKI：妊娠中の予防接種のファクトシート（2026年12月29日確認）"
+    url: "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/Faktenblaetter-zum-Impfen/Schwangerschaft.pdf?__blob=publicationFile#page=2"
+  - title: "RKI：百日咳の医療・予防接種情報（2026年12月29日確認）"
+    url: "https://www.rki.de/DE/Aktuelles/Publikationen/RKI-Ratgeber/Ratgeber/Ratgeber_Pertussis.html?nn=16776928"
 image_caption: "AI生成の編集イメージ。診察室で予防接種を準備する医療従事者と相談する妊婦家族。"
 image: "/assets/img/living/family-vaccination-before-birth-germany-photo-20261202.webp"
 image_credit: "J-Connect"
@@ -44,7 +50,7 @@ image_credit: "J-Connect"
 
 G-BAの予防接種指針（2026年10月29日施行）で、保険の対象として書かれているもの
 
-- **1. 妊婦本人** — 百日咳：妊娠28週から、妊娠のたびに。 ／ インフルエンザ：妊娠中期から（秋冬）
+- **1. 妊婦本人** — 百日咳：妊娠28週から、妊娠のたびに（早産リスクが高い場合は妊娠中期へ前倒し）。 ／ インフルエンザ：原則妊娠中期から、基礎疾患によりリスクが高い場合は妊娠初期から
 - **2. 同居の家族・世話をする人** — 百日咳：最後の接種から10年以上たっていれば、出産の4週間前までに
 - **3. 1971年以降生まれの大人** — はしか：接種が0回・1回・分からない人は、MMRワクチンを1回
 - **4. インフルエンザ（家族）** — 新生児の家族は明記なし。保険の対象になるかは医師・保険者に確認
@@ -72,7 +78,7 @@ G-BAの予防接種指針（2026年10月29日施行）で、保険の対象と�
 2. かかりつけ医を予約する：電話、オンライン予約、診療所の受付で「妻（パートナー）が妊娠していて、百日咳の接種を受けたい」と伝える。かかりつけ医がいない場合は、新規の患者を受け付ける一般医を探す。
 3. 受診する：健康保険証と接種記録を持って行く。百日咳だけのワクチンはなく、破傷風・ジフテリアとの三種混合（Tdap）で接種するのが一般的。
 4. 記録してもらう：接種後、予防接種手帳（Impfpass）に記入してもらう。手帳がなければ、その場で作ってもらえるか聞く。
-5. 出産の4週間前までに終える：免疫がつくまでに時間がかかるため、出産予定日から逆算して予約する。
+5. 出産の4週間前を目安にする：免疫がつくまで時間がかかるため、近い接触者は出産予定日から逆算して予約する。間に合わない場合も自己判断で断念せず、できるだけ早く医師に相談しましょう。
 
 :::article-info
 **出産前の予防接種｜家族の準備**
@@ -119,7 +125,7 @@ G-BAの予防接種指針（2026年10月29日施行）で、保険の対象と�
 
 ## 家族の接種歴を確認するチェックリスト
 
-- 妊婦本人：妊娠のたびに百日咳ワクチンを接種する。STIKOは妊娠後期の早い時期を推奨し、早産の可能性が高い場合は妊娠中期への前倒しを勧めています。
+- 妊婦本人：妊娠のたびに百日咳ワクチンを接種する。STIKOは妊娠後期の早い時期を推奨し、早産の可能性が高い場合は妊娠中期への前倒しを勧めています。 前回の接種からの期間にかかわらず毎回の妊娠で推奨されます。目的の一つは母体の抗体を赤ちゃんへ移行させることです。妊娠中に接種できなかった場合は、RKIは産後早期の接種を勧めています。産後の接種は妊娠中の抗体移行に代わるものではありません。
 - 同居家族・世話をする人：過去10年に百日咳の接種を受けていない場合、できれば出産予定日の4週間前までに接種することが推奨されています。
 - 成人一般：次回の破傷風・ジフテリアの追加接種時に、百日咳を含むワクチンを使うか医師に確認します。
 - インフルエンザなど他の予防接種は、妊娠週数、季節、年齢、持病、接種歴によって推奨が異なります。
@@ -135,3 +141,6 @@ G-BAの予防接種指針（2026年10月29日施行）で、保険の対象と�
 - [G-BA 予防接種指針（2026年10月29日施行）](https://www.g-ba.de/richtlinien/60/)：百日咳（妊婦、同居の家族・世話をする人）、インフルエンザ（妊婦、持病のある人の同居家族）、はしか（1971年以降生まれの大人）（2026年11月14日確認）
 - [社会法典第5編第20i条：予防接種の給付](https://www.gesetze-im-internet.de/sgb_5/__20i.html)（2026年11月14日確認）
 - [ロベルト・コッホ研究所：百日咳の予防接種のQ&A](https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Pertussis/FAQ-Liste_Pertussis_Impfen.html)：同居の家族と世話をする人は、過去10年に接種していなければ、できれば出産の4週間前までに接種。妊婦は妊娠後期（第3三半期）のできるだけ早い時期に（2026年11月15日確認）
+- [STIKO：2026年の予防接種推奨・百日咳（2026年12月29日確認）](https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/04_26.pdf?__blob=publicationFile&v=3.#page=17)
+- [RKI：妊娠中の予防接種のファクトシート（2026年12月29日確認）](https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/Faktenblaetter-zum-Impfen/Schwangerschaft.pdf?__blob=publicationFile#page=2)
+- [RKI：百日咳の医療・予防接種情報（2026年12月29日確認）](https://www.rki.de/DE/Aktuelles/Publikationen/RKI-Ratgeber/Ratgeber/Ratgeber_Pertussis.html?nn=16776928)

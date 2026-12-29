@@ -1,6 +1,5 @@
 {
   "ドイツのチャンスカード（求職ビザ）｜6点の点数制、生活費の証明、週20時間の就労、日本で申請する流れ | J-Connect Germany": "Germany’s Opportunity Card: Eligibility, the six-point route and applying from Japan | J-Connect Germany",
-  "チャンスカードは、大学の学位や2年以上の職業資格を持つ人が、最長1年ドイツで仕事を探せる滞在許可です。ドイツ語A1または英語B2と、6点以上の点数（資格の認定、語学、職務経験、年齢など）が条件で、探している間は週20時間まで働けます。点数の計算、生活費の目安（月1,091ユーロ）、日本で申請する理由、仕事が見つかった後の切り替えを滞在法の条文に沿って整理します。": "Germany’s Opportunity Card gives eligible applicants up to a year to find qualified work. Check whether you qualify directly or need six points, how to prove you can support yourself and where to apply in Japan.",
   "ドイツのオフィス街を仕事の面接に向かって歩く求職者": "A job seeker walking through Germany's office district towards an interview",
   "チャンスカード": "Opportunity Card",
   "求職ビザ": "Job Seeker Visa",
@@ -68,7 +67,6 @@
   "整理：J-Connect。根拠：滞在法第20b条と別表。2026年11月6日確認。": "Summary: J-Connect. Source: Section 20b of the Residence Act and Annex. Date confirmed: November 6, 2026.",
   "ドイツの街で応募の準備を確認する求職者": "A job seeker preparing for job applications in a German city",
   "AI生成の編集イメージ。ドイツの街で応募の準備を確認する求職者。": "AI-generated editorial image. A job seeker preparing for job applications in a German city.",
-  "滞在法第18条第3項でいう「専門人材（Fachkraft）」に当たる人は、点数を計算しなくてもチャンスカードを申請できます。専門人材とは、次のどちらかの人です。": "If you qualify as a skilled worker (Fachkraft) under section 18(3) of the Residence Act, you can apply without calculating points. The following qualifications can establish eligibility.",
   "ドイツの職業訓練と同等と": "A German vocational qualification, or a foreign vocational qualification ",
   "認定された": "recognised as equivalent",
   "外国の職業資格を持つ人": " to German vocational training.",
@@ -116,7 +114,6 @@
   "：職務経験2点＋35歳以下2点＋ドイツ語A2で1点＝5点。あと1点足りないので、ドイツ語をB1まで上げる（2点に）、英語C1を証明する、などで6点に届きます。": ": Two points for experience, two for age and one for German A2 give five points. German B1 would raise the language score to two, or proof of English C1 could supply the extra point.",
   "38歳・大学卒・職務経験8年・ドイツ語B1の人": "A 38-year-old university graduate with 8 years of work experience and German language level B1",
   "：職務経験3点＋36〜40歳1点＋ドイツ語B1で2点＝6点。条件を満たします。": ": Three points for recent relevant experience, one for age and two for German B1 give six points.",
-  "年齢の点数は申請した時点で判断されるので、35歳や40歳の誕生日が近い人は、申請の時期に注意してください。": "Age points are assessed at the time of application, so applicants whose birthday is close to 35 or 40 should pay close attention to the timing of their application.",
   "チャンスカードは、仕事を探す間、自分のお金で暮らせることが条件です（滞在法第20a条第4項）。連邦雇用エージェンシーは、2026年の目安として": "You must show that you can support yourself while looking for work (section 20a(4)). The Federal Employment Agency’s reference amount for 2026 is ",
   "、1年分で1万3,092ユーロを示しています。証明の方法は、一般的に次のどれかです。": ", or €13,092 for a full year. Common forms of proof include the following.",
   "ドイツの銀行の": "Deposit the required funds in a ",
@@ -158,7 +155,6 @@
   "専門的な仕事が見つかったのに、ほかの就労の滞在許可の条件を満たさない場合は、チャンスカードを": "If you have a qualifying job offer and cannot obtain another employment residence title, a follow-up Opportunity Card can be issued for ",
   "最長2年延長": "up to two years",
   "できる「次のチャンスカード」の制度があります（滞在法第20a条第5項）。連邦雇用エージェンシーの同意が必要です。": " with the Federal Employment Agency’s approval (section 20a(5)).",
-  "1年たっても仕事が見つからない場合、チャンスカードは延長できません。もう一度申請するには、ドイツにいたのと同じ期間以上、国外にいる必要があります。": "If your search card expires before you find a qualifying job, the job-search period cannot be extended. Before a new search card can be issued, you must spend at least as long abroad or lawfully in Germany on a different basis as you spent on the previous search card.",
   "点数と資格を確認する": "Check your points and qualifications",
   "：学位の評価、語学の証明書、職務経験の証明（在職証明書や推薦状）をそろえます。": "Prepare documents for academic qualification assessment, proof of language proficiency, and evidence of work experience (such as employment letters or recommendation letters).",
   "生活費と保険を準備する": "Prepare living expenses and health insurance",
@@ -193,5 +189,12 @@
   "生活・手続き一覧へ戻る": "Return to the living and procedures overview",
   "本記事は一般情報です。行政・税務・医療・保険などの条件は自治体、滞在資格、雇用状況、家族構成、申請時期により異なる場合があります。必ず公式窓口や専門家の最新情報を確認してください。": "This article contains general information only. Conditions relating to administration, taxation, healthcare, and insurance may vary depending on the local authority, type of residence permit, employment status, family composition, and date of application. Always verify the most up-to-date information with official sources or qualified professionals.",
   "滞在法第18条：専門人材（Fachkraft）の定義": "Section 18 of the Residence Act: Definition of a Specialist Professional (Fachkraft)",
-  "連邦雇用エージェンシー：チャンスカード（2026年のニュースレター）": "Federal Employment Agency: Opportunity Card (2026 Newsletter)"
+  "連邦雇用エージェンシー：チャンスカード（2026年のニュースレター）": "Federal Employment Agency: Opportunity Card (2026 Newsletter)",
+  "チャンスカードは、最長1年間ドイツで求職や職業資格の認定に向けた手続きができる滞在許可です。ドイツで認められた専門人材は点数・語学試験が不要で、それ以外は原則ドイツ語A1または英語B2と6点以上が必要。平均週20時間の就労、2026年の生活費証明（月1,091ユーロ）、日本での申請と就職後の切り替えを解説します。": "Germany’s Opportunity Card permits up to one year for job searching or recognition measures. Fully recognised skilled workers do not need points or a language test; other applicants generally need German A1 or English B2 and at least six points. Learn about the average 20-hour working week, 2026 proof of funds (€1,091 per month), applying from Japan and switching after finding work.",
+  "滞在法第18条第3項でいう専門人材（Fachkraft）に当たる人は、チャンスカードの点数制やA1・B2の語学証明が不要です。ただし生活費やその他の一般的な申請条件は満たさなければなりません。専門人材とは、次のどちらかの人です。": "Skilled workers within the meaning of section 18(3) of the Residence Act do not need to use the points system or show A1/B2 language certificates for the Opportunity Card. They must still meet the financial and other general requirements. A skilled worker falls into either of the following categories.",
+  "年齢の点数は申請時点の満年齢で判断されます。35歳以下は2点、36歳から40歳までは1点、41歳以上は年齢による加点がありません。点数が変わるのは36歳・41歳の誕生日なので、時期に注意してください。": "Age points are based on age at the time of application. Applicants aged 35 or younger receive two points, those aged 36–40 receive one, and those aged 41 or older receive none for age. The thresholds are the 36th and 41st birthdays.",
+  "試用就労は1回あたり最長2週間です。専門性を要する仕事、職業訓練につながる仕事、または職業資格の認定措置につながる仕事でなければならず、自由に無期限の試用就労ができるわけではありません。": "A trial job may last at most two weeks each. It must be skilled work, aimed at vocational training or suitable for a qualification-recognition measure; it is not unrestricted trial employment.",
+  "仕事が見つからない場合、求職目的のチャンスカードをそのまま延長することは原則できません。一方、専門性を要する雇用が見つかっても他の就労目的の滞在許可の条件を満たせない場合は、連邦雇用庁の同意などの条件を満たせば、最長2年の後続チャンスカード（Folge-Chancenkarte）が認められることがあります。どちらに当たるかは期限前に外国人局へ相談してください。": "If the job search is unsuccessful, the search Opportunity Card generally cannot simply be extended. If you have found skilled employment but do not qualify for another employment residence permit, a follow-up Opportunity Card (Folge-Chancenkarte) of up to two years may be possible subject to Federal Employment Agency approval and other requirements. Consult the immigration office before the card expires.",
+  "連邦政府の専門人材ポータル：チャンスカード申請手順・2026年の資金目安（2026年12月29日確認）": "Federal skilled-worker portal: Opportunity Card steps and 2026 funds (checked 29 December 2026)",
+  "連邦経済省：専門人材移住の選択肢・後続チャンスカード（2026年12月29日確認）": "Federal economics ministry: skilled immigration routes and follow-up Opportunity Card (checked 29 December 2026)"
 }

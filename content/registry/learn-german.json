@@ -61,7 +61,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-08",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-02",
     "tags": ["病院", "小児科", "症状説明", "予約", "電話", "A1", "A2"],
     "home_visible": true,
@@ -83,6 +83,10 @@
       {
         "title": "116117：患者案内（2026年12月2日確認）",
         "url": "https://www.116117.de/de/patienten-navi.php"
+      },
+      {
+        "title": "BIÖG：子どもの症状で受診を急ぐ目安（2026年12月29日確認）",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/"
       }
     ],
     "disclaimer_type": "medical_language",

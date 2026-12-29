@@ -85,7 +85,6 @@
   "歩道を走ってもよい": "May use the pavement",
   "10歳から": "From age ten",
   "大人と同じ（車道や自転車道）": "Follow the same road and cycle-path rules as adults.",
-  "8歳になるまでの子どもに付き添う16歳以上の大人は、付き添っている間、一緒に歩道を自転車で走れます。歩道では、歩行者に十分注意し、歩く速さに合わせます。": "One suitable accompanying person aged 16 or over may cycle on the pavement alongside a child under eight. Give pedestrians priority and adjust speed to avoid endangering or obstructing them. Dismount before crossing a road from the pavement.",
   "自転車専用の道路": "Cycle streets",
   "「自転車道路（Fahrradstraße）」の標識がある道路は、自転車が優先で、自動車は補助標識で許可された場合だけ通れます。自転車が並んで走ることも認められています。": "A Fahrradstraße gives priority to bicycle traffic. Motor vehicles require permission shown on an additional sign. Cyclists may ride side by side.",
   "自転車を公道で使うには、次の装備が必要です（車両登録規則第64a条・第65条・第67条）。": "Public-road bicycles must meet the equipment requirements in sections 64a, 65 and 67 of the Road Traffic Licensing Regulations.",
@@ -192,5 +191,8 @@
   "参照日：2026年11月6日。": "Reference date: November 6, 2026.",
   "過料の金額は改正されることがあります。この記事は一般的な情報で、個別の法的助言ではありません。具体的な事故や違反の扱いは、警察や専門家に確認してください。": "Fine amounts can change. Ask the police or a qualified adviser about a specific accident or alleged offence.",
   "生活・手続き一覧へ戻る": "Return to the living and procedures overview",
-  "本記事は一般情報です。行政・税務・医療・保険などの条件は自治体、滞在資格、雇用状況、家族構成、申請時期により異なる場合があります。必ず公式窓口や専門家の最新情報を確認してください。": "This article contains general information only. Conditions relating to administration, taxation, healthcare, and insurance may vary depending on the local authority, type of residence permit, employment status, family composition, and date of application. Always verify the most up-to-date information with official sources or qualified professionals."
+  "本記事は一般情報です。行政・税務・医療・保険などの条件は自治体、滞在資格、雇用状況、家族構成、申請時期により異なる場合があります。必ず公式窓口や専門家の最新情報を確認してください。": "This article contains general information only. Conditions relating to administration, taxation, healthcare, and insurance may vary depending on the local authority, type of residence permit, employment status, family composition, and date of application. Always verify the most up-to-date information with official sources or qualified professionals.",
+  "8歳になるまでの子どもに付き添う適切な監督者（通常16歳以上）は、付き添っている間、一緒に歩道を自転車で走れます。歩行者を妨げたり危険にさらしたりせず、必要に応じて速度を合わせます。歩道を走ってきて車道を横断するときは、子どもと監督者の両方が自転車から降りなければなりません（道路交通規則第2条第5項）。": "A suitable supervising person (normally aged 16 or over) accompanying a child under eight may ride on the pavement during the accompaniment. Do not obstruct or endanger pedestrians, and adjust speed as needed. When crossing a carriageway after riding on the pavement, both the child and the supervising person must dismount (section 2(5) StVO).",
+  "自転車扱いの条件は定格連続出力が最大0.25kWで、速度が上がるにつれ補助が弱まり、25km/hに達するかペダルを止めると補助が切れることです。ペダルをこがない場合でも6km/hまでの発進・押し歩き補助は認められます。購入時はメーカーの仕様書を確認し、一般的な電動アシスト自転車と見た目が似ていても、条件から外れる車両は同じルールで走れるとは考えないでください。": "To qualify as a bicycle, the motor’s continuous rated power must be at most 0.25 kW, assistance must taper as speed increases and cease at 25 km/h or when pedalling stops. Starting or walk assistance up to 6 km/h without pedalling is allowed. Check the manufacturer’s specification before buying; a vehicle that does not meet these conditions cannot be treated as an ordinary bicycle just because it looks like one.",
+  "車両登録規則第63a条：電動アシスト自転車の定義（2026年12月29日確認）": "Road Traffic Licensing Regulations §63a: electrically assisted bicycle definition (checked 29 December 2026)"
 }

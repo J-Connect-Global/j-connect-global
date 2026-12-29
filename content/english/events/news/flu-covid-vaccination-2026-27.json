@@ -39,7 +39,6 @@
   "2026/27年の冬：誰にワクチンが勧められている？": "Winter 2026/27: Who is vaccination recommended for?",
   "STIKO（予防接種委員会）の勧告": "Germany's Standing Committee on Vaccination (STIKO)",
   "新型コロナ（2026年7月に改訂）": "COVID-19, updated July 2026",
-  "— 毎年の接種の標準：75歳以上 ／ （これまでは60歳以上） ／ 持病がある人は年齢を問わず ／ 介護施設の入居者・職員 ／ 時期：夏の終わり〜秋の初め": " — Annual routine vaccination from age 75, previously 60. Also recommended for people aged six months and over with relevant risk conditions, care home residents and staff with direct resident contact. Preferred timing: late summer or early autumn.",
   "— 60歳以上：毎年秋に ／ 妊婦（妊娠中期から） ／ 持病がある人 ／ 介護施設の入居者 ／ 医療・介護で働く人など": " — Every autumn from age 60. Other groups include pregnant women from the second trimester, people with relevant underlying conditions, care home residents and certain healthcare or care workers.",
   "出典：RKI（2026年10月29日参照）": "Source: RKI, checked 29 October 2026",
   "整理：J-Connect。RKIの資料に基づく（2026年10月29日参照）。": "Compiled by J-Connect from RKI guidance, checked on 29 October 2026.",
@@ -51,7 +50,6 @@
   "RKI：インフルエンザワクチンの勧告": "RKI: Influenza vaccination recommendations",
   "このほか、次のような人にも接種が勧められています（": "Other groups for whom flu vaccination is recommended include the following (see",
   "妊婦（妊娠中期から。持病がある場合は妊娠初期から）": "Pregnant women from the second trimester, or from the first trimester if an underlying condition raises their risk",
-  "持病がある人（年齢を問わない）": "People aged six months and over with relevant underlying health conditions",
   "介護施設の入居者": "Residents of long-term care facilities",
   "医療や介護の仕事をしている人など、感染が広がりやすい環境で働く人": "People with increased occupational exposure, including some healthcare and care workers",
   "RKIによると、コロナのワクチンはインフルエンザより早い時期（夏の終わりから秋の初め）、インフルエンザのワクチンは秋から冬にかけての接種が勧められています（": "The RKI recommends COVID-19 vaccination earlier, in late summer or early autumn, and flu vaccination during autumn or winter (see",
@@ -62,7 +60,6 @@
   "のワクチンの費用は、保険組合が負担します（": "under the applicable vaccination directive (see",
   "一方、勧告の対象ではない健康な60歳未満の人がインフルエンザのワクチンを受ける場合は、保険組合ごとの判断になります。多くの保険組合が、独自のサービスとして費用を出していますが、出さないところもあります（": "For flu vaccination in healthy people under 60 who do not meet an indication, payment depends on the fund. Many insurers cover it as an additional service, though some do not (see",
   "）。受ける前に、加入している保険組合のウェブサイトやアプリで確認しておきましょう。": "). Check your fund's website or app before your appointment.",
-  "コロナのワクチンも、75歳未満で持病などがない場合は勧告の対象外になります。費用の扱いは保険組合に確認してください。": "For people under 75 with no relevant condition or other indication, annual COVID-19 vaccination is outside the routine recommendation. Ask your insurer about coverage.",
   "ワクチンの費用は健康保険で出る？": "Will statutory insurance pay for the vaccine?",
   "公的な健康保険（GKV）の場合": "For people with statutory health insurance (GKV)",
   "— 保険組合が費用を負担 ／ （年齢・持病・妊娠などの条件）": " — Generally covered when the relevant conditions, such as age, an underlying illness or pregnancy, are met",
@@ -103,5 +100,13 @@
   "ドイツで医師の予約を取る方法｜かかりつけ医の探し方・夜間は116117・救急は112": "Making a medical appointment in Germany: finding a GP, 116117 for out-of-hours care and 112 for emergencies",
   "ドイツの健康保険の選び方｜公的と民間の違い・保険料率14.6%＋追加・加入の流れ": "Choosing health insurance in Germany: public and private cover, the 14.6% rate plus the additional contribution, and how to enrol",
   "ドイツで病気で仕事を休むときのルール｜電話での診断書は廃止の方針、子どもの看病休暇は年15日": "Sick leave in Germany: proposed changes to telephone sick notes and the annual child sickness allowance",
-  "ドイツの熱波を暮らしから考える｜住まい・体調・街の暑さ": "Coping with a heatwave in Germany: your home, your health and the city"
+  "ドイツの熱波を暮らしから考える｜住まい・体調・街の暑さ": "Coping with a heatwave in Germany: your home, your health and the city",
+  "75歳未満でも、重症化リスクの高い持病がある生後6か月以上の人、妊娠中の持病・合併症で重症化リスクが高い妊婦（妊娠中期から）、介護施設の入居者と直接接する職員、感染リスクの高い医療職やハイリスク患者の担当医療職などは接種の対象となります。接種しても十分な免疫応答が期待できない人の家族や密接な接触者（生後6か月以上）も対象です。": "Even under age 75, vaccination is recommended for people aged at least six months with conditions that increase the risk of severe illness; pregnant people with relevant underlying conditions or pregnancy complications from the second trimester; care-home residents and staff in direct contact with residents; and healthcare staff at increased occupational risk or caring for high-risk patients. Family members and close contacts aged at least six months of people unlikely to mount a protective immune response are also included.",
+  "推奨時期の夏の終わりから秋の初めを逃しても、接種対象者は流行期の途中で医師に相談してください。免疫機能が正常な対象者がその年に感染した場合、追加接種を省略できることがあります。免疫機能が弱い人は追加の接種回数や間隔が異なる場合があるため、感染日や接種記録を医師に伝えて判断を受けてください。": "If the preferred late-summer or early-autumn timing has passed, people with an indication should consult their doctor about catching up during the season. Eligible people with normal immune function who have had SARS-CoV-2 infection during the year may be able to skip that booster. People with impaired immune responses may need different dose numbers or intervals; bring infection dates and vaccine records for an individual assessment.",
+  "— 毎年の接種の標準：75歳以上 ／ （これまでは60歳以上） ／ 重症化リスクとなる持病がある生後6か月以上の人 ／ 介護施設の入居者・職員 ／ 時期：夏の終わり〜秋の初め": " — Annual routine vaccination from age 75, previously 60. Also recommended for people aged six months and over with relevant risk conditions, care-home residents and staff with direct resident contact. Preferred timing: late summer or early autumn.",
+  "持病で重症化リスクが高い生後6か月以上の人": "People aged six months and over with relevant conditions that increase health risks",
+  "公的医療保険（GKV）の標準給付は、STIKOの勧告に加えて連邦合同委員会（G-BA）の予防接種指針で決まります。今回のCOVID-19勧告を反映した指針の改訂は2026年10月29日に発効しました。接種の対象となる条件や間隔は指針と医師の判断で確認し、勧告対象外で追加の給付があるかは各保険組合へ確認しましょう。": "Standard statutory health insurance (GKV) coverage is determined by the Federal Joint Committee’s vaccination directive as well as STIKO recommendations. The amendment implementing the new COVID-19 recommendation entered into force on 29 October 2026. Check the qualifying conditions and intervals in the directive with a doctor; ask your insurer whether it offers additional coverage outside the standard indications.",
+  "75歳未満で上記のリスク条件や職業上の適応などに該当しない健康な人は、原則として毎年のCOVID-19接種勧告の対象外です。個別の適応と費用は医師・保険組合へ確認してください。": "Healthy people under 75 who have none of the relevant risk, occupational or other indications are generally outside the annual COVID-19 recommendation. Confirm individual indications and costs with your doctor and insurer.",
+  "連邦合同委員会：COVID-19予防接種指針の改訂（2026年10月29日発効、12月29日確認）": "Federal Joint Committee: revision of the COVID-19 vaccination directive (effective 29 October 2026; checked 29 December 2026)",
+  "RKI：疫学速報28/2026の勧告原文PDF（2026年12月29日確認）": "RKI: original recommendation PDF, Epidemiological Bulletin 28/2026 (checked 29 December 2026)"
 }

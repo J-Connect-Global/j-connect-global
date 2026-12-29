@@ -18,6 +18,8 @@ official_sources:
     url: "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/heizen-und-lueften-so-gehts-richtig-10426"
   - title: "ドイツ民法典 §536c（賃借人の欠陥通知義務）"
     url: "https://www.gesetze-im-internet.de/bgb/__536c.html"
+  - title: "連邦環境庁：カビの予防・調査・除去のガイド（2026年12月29日確認）"
+    url: "https://www.umweltbundesamt.de/system/files/medien/4031/publikationen/240513_uba_fb_schimmelleitfaden_0.pdf#page=128"
 related_articles: ["rent-apartment-germany", "nebenkostenabrechnung-2025-deadline", "germany-winter-time-2026", "snow-ice-clearing-duty-germany", "building-modernisation-law-germany-2026"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -29,7 +31,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-26"
-updated_at: "2026-10-26"
+updated_at: "2026-12-29"
 last_verified: "2026-10-26"
 canonical_url: "/germany/ja/events/columns/germany-winter-mold-ventilation/"
 official_url: "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur"
@@ -122,7 +124,7 @@ image_credit: "J-Connect編集部（AI生成画像）"
 - 作業着はよく洗うか、使い捨てのものを使う。
 - 胞子が舞わないよう、水を入れたスプレーで表面を少し湿らせてから作業する。
 
-市販のカビ取り剤を使う場合は、製品の表示に従い、作業中と作業後に十分換気してください。小さな子どもや体調のすぐれない家族には、作業中は別の部屋にいてもらいましょう。
+市販のカビ取り剤を使う場合は、製品表示に従い、薬剤を混ぜず、作業中と作業後に十分換気してください。連邦環境庁によれば、カビ除去で殺菌剤を使うことは一般に必須ではありません。作業前に食品、子どものおもちゃ、衣類などを別の場所に移し、胞子をほかの部屋に広げないようにします。小さな子どもや体調のすぐれない家族は作業場所から離れ、カビの範囲が小さくても健康上の懸念がある場合や原因が不明な場合は専門業者に相談してください。
 
 いちばん大切なのは、**湿気の原因を見つけて取り除くこと**です。原因がそのままだと、拭き取ってもカビは何度でも戻ってきます（UBA）。
 
@@ -137,6 +139,8 @@ image_credit: "J-Connect編集部（AI生成画像）"
 - **書面で送る**：メールや手紙で、日付・場所・広さを書く。
 - **写真を添える**：全体と近くの両方を、日付がわかる形で残す。
 - **湿度と室温の記録をつける**：換気や暖房をきちんとしていたことを示す材料になります。
+
+湿度の記録は室内の状況を説明する資料の一つであり、カビの原因や責任を単独で証明するものではありません。雨漏りや配管、冷えやすい外壁などが疑われる場合は、写真や発見日とともに管理会社へ知らせ、原因調査と対処を依頼しましょう。
 
 カビの原因が建物の欠陥なのか、住み方なのかは、大家さんと意見が分かれやすい点です。家賃の減額（[BGB §536](https://www.gesetze-im-internet.de/bgb/__536.html)）を考えるときは、自己判断で家賃を減らす前に、地域の借家人協会（Mieterverein）や弁護士に相談するのが安全です。住まいの契約まわりは「[ドイツで賃貸住宅を借りる](/germany/ja/living/rent-apartment-germany/)」も参考にしてください。
 
@@ -169,3 +173,4 @@ image_credit: "J-Connect編集部（AI生成画像）"
 - [ドイツ民法典 §536](https://www.gesetze-im-internet.de/bgb/__536.html)・[§536c](https://www.gesetze-im-internet.de/bgb/__536c.html)
 
 本記事は公開情報をもとにした一般的な生活情報です。健康上の不安がある場合は医療機関に、賃貸契約上のトラブルは借家人協会や弁護士にご相談ください。
+- [連邦環境庁：カビの予防・調査・除去のガイド（2026年12月29日確認）](https://www.umweltbundesamt.de/system/files/medien/4031/publikationen/240513_uba_fb_schimmelleitfaden_0.pdf#page=128)

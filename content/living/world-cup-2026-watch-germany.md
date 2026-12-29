@@ -33,7 +33,7 @@ official_sources:
     url: "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/brazil-paraguay-round-32-review-highlights"
   - title: "ZDF：大会放送の視聴実績（2026年7月20日発表）"
     url: "https://presseportal.zdf.de/pressemitteilung/erfolgreiche-wm-bilanz-fuer-das-zdf"
-related_articles: ["rundfunkbeitrag-guide", "germany-belonging-three-layers"]
+related_articles: ["world-cup-germany-basic-checks","rundfunkbeitrag-guide","germany-belonging-three-layers"]
 summary: "2026年ワールドカップを、ドイツの公共放送、スポーツバー、街のパブリックビューイング、日本代表をめぐる交流から振り返ります。"
 canonical_url: "/germany/ja/living/world-cup-2026-watch-germany/"
 tags: ["ワールドカップ", "サッカー", "観戦文化", "ドイツ生活", "日本代表"]

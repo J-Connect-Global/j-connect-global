@@ -8,7 +8,7 @@ summary: "日曜の午前にアーヘンに着いたら、大聖堂を見渡せ�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-28"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 next_review: "2026-12-30"
 canonical_url: "/germany/ja/living/aachen-day-trip/"
@@ -64,6 +64,8 @@ official_sources:
     url: "https://www.aachen.de/services/presse/pressemitteilungen/2026/dezember/151226-oeffnungszeiten-der-staedtischen-museen/"
   - title: "センター・シャルルマーニュ｜開館時間と入館料（2026年12月28日確認）"
     url: "https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/"
+  - title: "アーヘン大聖堂｜2027年の子ども向けツアー、対象年齢と料金（2026年12月29日確認）"
+    url: "https://www.aachenerdom.de/2026/11/26/domfuehrungen-fuer-kinder-tickets-fuer-2027-ab-sofort-freigeschaltet/"
 image_alt: "アーヘン大聖堂の外観"
 image_caption: "旧市街から見たアーヘン大聖堂｜J-Connect編集部撮影"
 image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
@@ -186,6 +188,14 @@ image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
 大人1人がツアーと宝物館の両方を選ぶと計16.50ユーロです。大聖堂のFAQには宝物館の旧料金が残っていますが、ここでは宝物館の料金表を使っています。宝物館の家族券は、17歳以下の子ども4人までと大人1人で8ユーロ、大人2人なら16ユーロです。
 
 個人の記念撮影は係員（Domschweizer）に1ユーロを支払います。フラッシュ、三脚、自撮り棒は使えません。トイレは正面入口の手前、ドームホーフにあります。車いすを利用する場合は入口の呼び鈴で係員を呼びます。電動車いすの場合はクレーマー通り側の扉（Krämertür）からの入場になるので、事前に大聖堂に経路を確認してください。
+
+### 小学生と行くなら、子ども向けツアーを選べる
+
+大聖堂には6〜12歳向けの約45分のツアーがあります。集合場所はドームホーフ（Domhof）。子ども1人につき大人1人が同行できます。オンライン手数料込みで子ども4.50ユーロ、大人8.50ユーロです。
+
+2027年は1月17日、2月14日、3月14日、4月18日、5月23日、6月20日、7月11日の各日曜に、15時と16時の回が発表されています（2026年12月29日確認）。空席が保証されているわけではありません。希望の回の空きと案内言語を予約時に確認してください。
+
+[大聖堂の2027年子ども向けツアー日程・予約](https://www.aachenerdom.de/2026/11/26/domfuehrungen-fuer-kinder-tickets-fuer-2027-ab-sofort-freigeschaltet/)
 
 ## ④ カチホーフ｜かつての宮殿の端から端を眺める [Google マップ](https://www.google.com/maps/search/?api=1&query=50.7754323%2C6.0838545)
 

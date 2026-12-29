@@ -8,7 +8,7 @@ summary: "デュッセルドルフから車・鉄道で行ける週末旅行先3
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-29"
 last_verified: "2026-12-15"
 canonical_url: "/germany/ja/living/duesseldorf-weekend-trips/"
 image: "/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp"
@@ -31,6 +31,10 @@ official_sources:
     url: "https://castle-vianden.lu/gb/besuch/"
   - title: "テイラーズ博物館｜2026年末と2027年料金（2026年12月23日確認）"
     url: "https://teylersmuseum.nl/en/plan-your-visit"
+  - title: "モンシャウ・赤い家｜開館・料金・階段（2026年12月29日確認）"
+    url: "https://rotes-haus-monschau.de/besucherinfos/"
+  - title: "モンシャウ観光局｜散策路15「Der Rote Faden」（2026年12月29日確認）"
+    url: "https://www.monschau.de/pdf/tourismus/wanderweg-nr.-15-druckdatei.pdf?cid=15v#page=2"
 ---
 
 # デュッセルドルフ発の週末旅行33選｜日帰り・1泊2日・2泊3日で巡る5か国
@@ -63,7 +67,7 @@ official_sources:
 
 ## 日帰りで行く14か所
 
-翌日に疲れを残したくない日は、行きたい施設を一つ決め、散歩は帰りの時刻に合わせて伸縮させます。ハッセルトとモンシャウはとくに車向きです。
+施設は1か所に絞り、帰りの時刻に合わせて散策。ハッセルトとモンシャウは車が便利です。
 
 ### エッセン｜ツォルフェアアイン炭鉱
 
@@ -205,7 +209,7 @@ official_sources:
 
 ### モンシャウ｜織物商の館と木組みの町
 
-ルール川の小橋から木組みの家並みへ。織物商の邸宅Rotes Hausは冬季休館。冬は川沿いと広場の街歩きにし、館内が目当てなら4月以降に。
+冬はルール川の橋からRotes Haus（赤い家）と織工の噴水へ。市の散策路15は2.3kmで坂道や自然のままの小道も通ります。短く回るなら川沿いとマルクト広場へ。濡れた石畳や凍結があれば引き返し、歩きやすい靴で訪ねましょう。
 
 :::market-venue-gallery
 ![モンシャウの川沿いの木組み家屋と赤い花](/assets/images/living/monschau-half-timbered-houses-editorial-photo.webp "モンシャウの川沿いに並ぶ木組み家屋（2025年撮影）（撮影：J-Connect編集部）")
@@ -216,9 +220,9 @@ official_sources:
 :::
 
 - **ドイツ・片道**　車 1時間15分〜1時間55分。鉄道・バス 2時間30分〜3時間30分。Aachen-Rothe Erdeから急行バスでMonschau Altstadtへ。
-- **おすすめの季節・子連れ**　春〜秋／冬は街歩き。谷底の石畳と坂上の城跡では歩きやすさが違う。乳幼児連れは川沿いに絞ると休憩場所を確保しやすい。
-- **現地予算と予約**　大人1人1日€20〜40。大人€5、18歳未満は証明書提示で無料。通常シーズンは4〜11月、入場枠は正時。10人以上は事前連絡。
-- **現地の目印**　Museum Rotes Haus、Laufenstraße 10、Monschau。[施設・観光局の公式案内](https://rotes-haus-monschau.de/besucherinfos/) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Museum%20Rotes%20Haus%E3%80%81Laufenstra%C3%9Fe%2010%E3%80%81Monschau%20%E3%83%89%E3%82%A4%E3%83%84)
+- **おすすめの季節・子連れ**　春〜秋は館内、冬は散策。Rotes Hausは入口・館内に階段があり、エレベーターはありません。介助の相談は館へ事前連絡を。ベビーカーなら川沿いを短く回り、段差や石畳で難しければ無理をしないでください。
+- **現地予算と予約**　予算€20〜40/人。4月1日〜11月30日の火〜日10〜13時・14〜17時（2026年12月29日確認）。大人€5、18歳未満は証明書で無料。館内は同時40人まで、10人以上のグループは事前登録をお願いしています。祝日の開館は公式案内で個別確認を。
+- **現地の目印**　Museum Rotes Haus、Laufenstraße 10、Monschau。[館の開館・バリア情報](https://rotes-haus-monschau.de/besucherinfos/) ／ [市の散策路15](https://www.monschau.de/pdf/tourismus/wanderweg-nr.-15-druckdatei.pdf?cid=15v#page=2) ／ [地図で位置を確認](https://www.google.com/maps/search/?api=1&query=Museum%20Rotes%20Haus%E3%80%81Laufenstra%C3%9Fe%2010%E3%80%81Monschau%20%E3%83%89%E3%82%A4%E3%83%84)
 
 ### フェンロー（Venlo）
 

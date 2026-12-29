@@ -1,0 +1,152 @@
+name: Verify five late-December travel updates (JA/EN)
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-late-december-travel-after-frankfurt-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/late-december-travel-after-frankfurt-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Verify practical updates, existing media and official links in both languages
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = {'assets/data/search-index.json','assets/data/search-index-en.json','sitemap.xml'}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(p in allowed or re.fullmatch(r'germany/(ja|en)/[a-zA-Z0-9_/-]+/index\.html',p) for p in changed), changed
+          expected = json.loads("{\"germany/en/living/duesseldorf-weekend-trips/index.html\":{\"title\":\"33 weekend trips from Düsseldorf: Day trips and one- or two-night stays in five countries | J-Connect Germany\",\"h1\":\"33 weekend trips from Düsseldorf: Day trips and one- or two-night stays in five countries\",\"description\":\"Compare 33 trips by car or train from Düsseldorf, with one-way travel times, onward connections to castles and lakes, family walking routes, local budgets and booking advice.\",\"texts\":[\"In winter, start at the bridge over the Rur and walk to Rotes Haus (the Red House) and the weavers’ fountain. The town’s 2.3 km walking route 15 includes hills and natural paths. For a shorter option, stay by the river and market square. Turn back if wet cobblestones or ice make the route difficult, and wear suitable walking shoes.\",\"Visit the museum spring to autumn and walk in winter. Rotes Haus has stairs at the entrance and between its floors, with no lift. Contact the museum in advance to discuss individual assistance. With a pushchair, keep the riverside walk short and turn back if steps or cobblestones make it difficult.\",\"Allow €20–40 per adult per day. Rotes Haus opens Tuesday to Sunday from 1 April to 30 November, 10:00–13:00 and 14:00–17:00 (checked 29 December 2026). Adults pay €5; admission is free for under-18s with proof of age. Capacity is 40 visitors at a time, and groups of ten or more are asked to register in advance. Check the museum’s official list for holiday opening.\"],\"sources\":[\"https://int.bahn.de/en\",\"https://www.ns.nl/en/journeyplanner/\",\"https://www.b-europe.com/EN\",\"https://www.mobiliteit.lu/en/\",\"https://www.sncf-connect.com/en-en/\",\"https://castle-vianden.lu/gb/besuch/\",\"https://teylersmuseum.nl/en/plan-your-visit\",\"https://rotes-haus-monschau.de/besucherinfos/\",\"https://www.monschau.de/pdf/tourismus/wanderweg-nr.-15-druckdatei.pdf?cid=15v#page=2\"]},\"germany/ja/living/brussels-weekend-trip/index.html\":{\"title\":\"ブリュッセル1泊2日｜広場、職人街、欧州都市の多層性を歩く | J-Connect Germany\",\"h1\":\"ブリュッセル1泊2日｜広場、職人街、欧州都市の多層性を歩く\",\"description\":\"ブリュッセルを、ギルドの広場、職人街、多言語社会、美術、食文化から紹介。首都の華やかさと生活の歴史を一泊二日で対比して歩きます。\",\"texts\":[\"年末年始の屋内見学（2026年12月29日確認）\",\"はグラン・プラスの市立博物館が16時閉館。館内も見たいなら先に博物館へ行き、18時に閉まる冬の催しへ向かいましょう。途中で雨が降ったら近くの王室回廊に入れます。\",\"は市立博物館が休館。中心部だけならグラン・プラスの建築と屋根付きの王室回廊へ。午後にアトミウムを訪ねるなら、De Brouckère駅から地下鉄1号線でBeekkantへ、6号線に乗り換えてHeysel／Heizel駅へ。施設は12:00〜18:00、最終入場17:30です。\",\"は、アトミウムの展望球への往復はエレベーターですが、展示ルートには階段とエスカレーターがあります。ベビーカーはチケット棟の所定の場所に預けます。オンライン券で券売所の列を省けても入場待ちは別です。年始は早めに到着し、階段が難しい方は見学範囲を施設に確認してください。\",\"市立博物館は改修準備のため2027年1月4日〜3月1日は全館休館、3月2日から地上階と一つ上の階の展示を再開予定です（2026年12月29日確認）。王室回廊や美術館への変更も検討してください。同館は入口と上階への移動に階段が必要で、エレベーターはありません。\"],\"sources\":[\"https://www.visit.brussels/en/visitors/plan-your-trip/the-sablon-and-marolles-districts-antiques-and-tradition\",\"https://www.stib-mivb.be/buy/your-bank-card-is-your-ticket\",\"https://www.brusselscitymuseum.brussels/en/your-visit/you-are/prm\",\"https://fine-arts-museum.be/en/visit/planning-my-visit/visitors-requiring-assistance\",\"https://www.visit.brussels/en/visitors/venue-details.Flea-market-on-the-Jeu-de-Balle-Square.270993\",\"https://www.brusselscitymuseum.brussels/en/\",\"https://atomium.be/atomium-opening_hours\",\"https://atomium.be/atomium-access\",\"https://atomium.be/atomium-tour_and_rules\",\"https://www.winterwonders.be/en/practical-info\"]},\"germany/ja/living/copenhagen-weekend-trip/index.html\":{\"title\":\"コペンハーゲン週末旅行｜港町の歴史と北欧デザインを巡る | J-Connect Germany\",\"h1\":\"コペンハーゲン週末旅行｜港町の歴史と北欧デザインを巡る\",\"description\":\"コペンハーゲンを、海運、王室、市民生活、デザイン、自転車都市の歴史から紹介。港と街路を歩き、北欧らしさが生まれた背景を味わう週末旅行です。\",\"texts\":[\"空港と中心部の片道は通常3ゾーン券です。2027年1月17日からは、成人の通常の片道券で空港を発着または経由すると原則20デンマーククローネの空港加算がかかります。DOTの2027年料金表では3ゾーンの基本料金は30 DKKなので、通常の成人片道なら合計50 DKKが目安です。購入時に行き先・利用日と加算込みの金額を確認してください。\",\"滞在中に何度も乗るなら、空港を含むゾーン1〜4のCity Pass Smallも比較しましょう。ゾーン4を含むCity Passは空港加算を券の価格に含み、2027年料金表で24時間100 DKK、48時間160 DKKです。空港往復と中心部の移動をすべて有効時間内に収められるかで選びます。エーレスンド海峡を越える移動などは空港加算が免除されます。子どもの割引や定期券などの免除条件は公式案内で確認してください。\"],\"sources\":[\"https://www.visitcopenhagen.com/copenhagen/areas/neighborhoods/what-to-see-and-do-in-christianshavn\",\"https://www.visitcopenhagen.com/copenhagen/planning/transportation/zones\",\"https://metroservice.dk/en/what-we-do/the-metro/\",\"https://www.tivoli.dk/en/practical-information\",\"https://designmuseum.dk/en/accessibility/\",\"https://m.dk/en/travel-with-the-metro/city-express-the-easiest-ways-to-travel/\",\"https://public.cph.dk/en/parking-transport/bus-train-metro-taxi/train\",\"https://dinoffentligetransport.dk/en/find-tickets/day-tickets/city-pass\",\"https://m.dk/da/rejs-med-metroen/billetter/\",\"https://metroselskabet.dk/en/contact-and-press/press/press-releases/surcharge-introduced-on-bus-metro-and-train-journeys-to-copenhagen-airport-from-17-january/\",\"https://dinoffentligetransport.dk/media/cs0dcfu2/dot-takstblad-2027.pdf#page=9\"]},\"germany/en/living/copenhagen-weekend-trip/index.html\":{\"title\":\"A weekend in Copenhagen: from working harbour to Danish design | J-Connect Germany\",\"h1\":\"A weekend in Copenhagen: from working harbour to Danish design\",\"description\":\"Explore Copenhagen through shipping, royal history, daily life, design and cycling. A weekend walk through the harbour and city streets reveals the history behind the Danish capital’s distinctive character.\",\"texts\":[\"A trip between the airport and the city centre normally requires a three-zone ticket. From 17 January 2027, a standard adult single ticket for a journey to, from or via the airport generally carries a DKK 20 surcharge. The 2027 DOT fare table lists a DKK 30 base price for three zones, so budget DKK 50 for a standard adult one-way ticket. Check your destination, travel date and total fare including the surcharge before buying.\",\"If you plan several trips, compare City Pass Small, covering zones 1–4 including the airport. City Pass tickets valid in zone 4 already include the airport surcharge. The 2027 fare table lists DKK 100 for 24 hours and DKK 160 for 48 hours. Choose according to whether your airport return and city trips fit within the pass’s validity. Journeys across the Øresund are among those exempt from the surcharge. Check the official conditions for child discounts and qualifying commuter passes.\"],\"sources\":[\"https://www.visitcopenhagen.com/copenhagen/areas/neighborhoods/what-to-see-and-do-in-christianshavn\",\"https://www.visitcopenhagen.com/copenhagen/planning/transportation/zones\",\"https://metroservice.dk/en/what-we-do/the-metro/\",\"https://www.tivoli.dk/en/practical-information\",\"https://designmuseum.dk/en/accessibility/\",\"https://m.dk/en/travel-with-the-metro/city-express-the-easiest-ways-to-travel/\",\"https://public.cph.dk/en/parking-transport/bus-train-metro-taxi/train\",\"https://dinoffentligetransport.dk/en/find-tickets/day-tickets/city-pass\",\"https://m.dk/da/rejs-med-metroen/billetter/\",\"https://metroselskabet.dk/en/contact-and-press/press/press-releases/surcharge-introduced-on-bus-metro-and-train-journeys-to-copenhagen-airport-from-17-january/\",\"https://dinoffentligetransport.dk/media/cs0dcfu2/dot-takstblad-2027.pdf#page=9\"]},\"germany/en/living/aachen-day-trip/index.html\":{\"title\":\"A day in Aachen: plan your old-town walk around cathedral visiting hours | J-Connect Germany\",\"h1\":\"A day in Aachen: plan your old-town walk around cathedral visiting hours\",\"description\":\"Arriving in Aachen on Sunday morning? Start with the view of the cathedral from the town hall steps. Plan around visiting hours and services, decide between the throne tour and the treasury, and find your favourite local Printen.\",\"texts\":[\"Visiting with children? Consider a dedicated cathedral tour\",\"The cathedral offers a tour of about 45 minutes for children aged six to twelve. Meet in Domhof. One adult may accompany each child. Tickets cost €4.50 per child and €8.50 per adult, including the online fee.\",\"The cathedral has announced sessions at 15:00 and 16:00 on seven Sundays in 2027: 17 January, 14 February, 14 March, 18 April, 23 May, 20 June and 11 July (checked 29 December 2026). Availability is not guaranteed; check the desired slot and tour language before booking.\"],\"sources\":[\"https://www.aachenerdom.de/oeffnungszeiten/\",\"https://www.aachenerdom.de/ort-der-besichtigung/\",\"https://www.aachenerdom.de/ort-der-besichtigung/faqs/\",\"https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/\",\"https://www.aachener-domschatz.de/ihr-besuch-bei-uns/preise/\",\"https://www.aachener-domschatz.de/\",\"https://www.aachener-domschatz.de/highlights/\",\"https://www.aachen-tourismus.de/service/faq/\",\"https://www.aseag.de/mova-app\",\"https://www.aseag.de/service/downloads/plaene\",\"https://www.aachen.de/aachen-entdecken/anreise/zu-fuss-unterwegs/\",\"https://www.aachen-tourismus.de/aachen-entdecken/details/poi/tourist-info-elisenbrunnen/\",\"https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/elisenbrunnen/\",\"https://www.aachen-tourismus.de/stadtrundgaenge/kleine-stadtfuehrung/\",\"https://www.aachenerdom.de/ort-der-geschichte/\",\"https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/\",\"https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/der-dom-in-zahlen/\",\"https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/katschhof/\",\"https://rathaus-aachen.de/wp-content/uploads/2013/08/Das-Rathaus_DE_web.pdf\",\"https://www.aachen-tourismus.de/wp-content/uploads/2024/04/Printen.pdf\",\"https://printen.de/printen-tipps/\",\"https://rathaus-aachen.de/besuch/besucherinformationen/\",\"https://rathaus-aachen.de/rundgang/kronungssaal/\",\"https://www.aachen.de/services/presse/pressemitteilungen/2026/dezember/151226-oeffnungszeiten-der-staedtischen-museen/\",\"https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/\",\"https://www.aachenerdom.de/2026/11/26/domfuehrungen-fuer-kinder-tickets-fuer-2027-ab-sofort-freigeschaltet/\"]},\"germany/ja/living/europe-christmas-cities-from-nrw/index.html\":{\"title\":\"クリスマスに訪れたいヨーロッパの街3選｜マーストリヒト・ストラスブール・ブルージュ | J-Connect Germany\",\"h1\":\"クリスマスに訪れたいヨーロッパの街3選｜マーストリヒト・ストラスブール・ブルージュ\",\"description\":\"12月25日も屋台が開く街、年始までスケートができる街は？ 2026年の開催日、点灯、料金、駅からのアクセス、子どもの休憩場所を比べ、デュッセルドルフ発の日帰りと1泊のコースを紹介します。\",\"texts\":[\"大みそかのブルージュではDe Lijnの特別夜間便が12月31日20時から1月1日7時まで無料です。宿や駐車場への経路は、実際の帰宅日と時刻で検索してください。1月2日・3日はブルージュ市内と対象の周辺自治体へ往復1ユーロの割引券があります。De Lijnのアプリまたはウェブで購入でき、ベルギーの携帯番号ならSMSでも購入できます。\",\"屋台とリンクが閉まったあと、1月30日と31日には大きな操り人形「ウミ」の無料の行列が予定されています。30日は19時にクライスポールト門（Kruispoort）を出発、19時45分ごろブルク広場（Burg）へ。31日は17時30分にザント広場（’t Zand）を出発、18時15分ごろブルク広場へ到着予定です。出発地点から歩くか、宿に近ければ広場で待つと移動を減らせます。\"],\"sources\":[\"https://www.magischmaastrichtvrijthof.nl/plan-je-bezoek\",\"https://www.maastrichtbereikbaar.nl/agenda/magisch-maastricht\",\"https://www.bahn.de/reisen/view/verbindung/duesseldorf/strassburg.shtml\",\"https://noel.strasbourg.eu/foire-aux-questions/\",\"https://www.visitbruges.be/en/winter-glow/christmas-markets\",\"https://www.visitbruges.be/en/winter-glow/mobility\",\"https://www.visitbruges.be/en/winter-glow/winter-giant\"]},\"germany/en/living/europe-christmas-cities-from-nrw/index.html\":{\"title\":\"Christmas Trips from Düsseldorf: Maastricht, Strasbourg and Bruges | J-Connect Germany\",\"h1\":\"Christmas trips from Düsseldorf: Maastricht, Strasbourg and Bruges\",\"description\":\"Find Christmas Day market stalls and New Year skating. Compare 2026 opening dates, prices, station access and places to rest with children on a day trip or overnight stay from Düsseldorf.\",\"texts\":[\"In Bruges on New Year’s Eve, De Lijn’s special night services are free from 20:00 on 31 December until 07:00 on 1 January. Check your route to your accommodation or car park using your actual date and departure time. On 2 and 3 January, the €1 return discount applies within the Bruges area and to eligible surrounding municipalities. Buy the ticket in the De Lijn app or website; text message purchase is also available with a Belgian mobile number.\",\"After the market and ice rink close, the free Umi giant puppet parades are scheduled for 30 and 31 January. On the 30th, the parade leaves Kruispoort at 19:00, reaching Burg Square at about 19:45. On the 31st it leaves ’t Zand at 17:30, with arrival at Burg Square scheduled around 18:15. Walk from the starting point, or wait at the square if that is nearer your accommodation.\"],\"sources\":[\"https://www.magischmaastrichtvrijthof.nl/plan-je-bezoek\",\"https://www.maastrichtbereikbaar.nl/agenda/magisch-maastricht\",\"https://www.bahn.de/reisen/view/verbindung/duesseldorf/strassburg.shtml\",\"https://noel.strasbourg.eu/foire-aux-questions/\",\"https://www.visitbruges.be/en/winter-glow/christmas-markets\",\"https://www.visitbruges.be/en/winter-glow/mobility\",\"https://www.visitbruges.be/en/winter-glow/winter-giant\"]},\"germany/ja/living/aachen-day-trip/index.html\":{\"title\":\"アーヘン日帰り観光｜大聖堂の見学時間から組み立てる旧市街の歩き方 | J-Connect Germany\",\"h1\":\"アーヘン日帰り観光｜大聖堂の見学時間から組み立てる旧市街の歩き方\",\"description\":\"日曜の午前にアーヘンに着いたら、大聖堂を見渡せる市庁舎の階段へ。平日と週末の見学時間、玉座を見られるツアーと宝物館の違い、名物菓子プリンテンの選び方を紹介します。\",\"texts\":[\"小学生と行くなら、子ども向けツアーを選べる\",\"大聖堂には6〜12歳向けの約45分のツアーがあります。集合場所はドームホーフ（Domhof）。子ども1人につき大人1人が同行できます。オンライン手数料込みで子ども4.50ユーロ、大人8.50ユーロです。\",\"2027年は1月17日、2月14日、3月14日、4月18日、5月23日、6月20日、7月11日の各日曜に、15時と16時の回が発表されています（2026年12月29日確認）。空席が保証されているわけではありません。希望の回の空きと案内言語を予約時に確認してください。\"],\"sources\":[\"https://www.aachenerdom.de/oeffnungszeiten/\",\"https://www.aachenerdom.de/ort-der-besichtigung/\",\"https://www.aachenerdom.de/ort-der-besichtigung/faqs/\",\"https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/\",\"https://www.aachener-domschatz.de/ihr-besuch-bei-uns/preise/\",\"https://www.aachener-domschatz.de/\",\"https://www.aachener-domschatz.de/highlights/\",\"https://www.aachen-tourismus.de/service/faq/\",\"https://www.aseag.de/mova-app\",\"https://www.aseag.de/service/downloads/plaene\",\"https://www.aachen.de/aachen-entdecken/anreise/zu-fuss-unterwegs/\",\"https://www.aachen-tourismus.de/aachen-entdecken/details/poi/tourist-info-elisenbrunnen/\",\"https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/elisenbrunnen/\",\"https://www.aachen-tourismus.de/stadtrundgaenge/kleine-stadtfuehrung/\",\"https://www.aachenerdom.de/ort-der-geschichte/\",\"https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/\",\"https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/der-dom-in-zahlen/\",\"https://www.aachen-tourismus.de/aachen-entdecken/sehenswuerdigkeiten/details/katschhof/\",\"https://rathaus-aachen.de/wp-content/uploads/2013/08/Das-Rathaus_DE_web.pdf\",\"https://www.aachen-tourismus.de/wp-content/uploads/2024/04/Printen.pdf\",\"https://printen.de/printen-tipps/\",\"https://rathaus-aachen.de/besuch/besucherinformationen/\",\"https://rathaus-aachen.de/rundgang/kronungssaal/\",\"https://www.aachen.de/services/presse/pressemitteilungen/2026/dezember/151226-oeffnungszeiten-der-staedtischen-museen/\",\"https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/\",\"https://www.aachenerdom.de/2026/11/26/domfuehrungen-fuer-kinder-tickets-fuer-2027-ab-sofort-freigeschaltet/\"]},\"germany/ja/living/duesseldorf-weekend-trips/index.html\":{\"title\":\"デュッセルドルフ発の週末旅行33選｜日帰り・1泊2日・2泊3日で巡る5か国 | J-Connect Germany\",\"h1\":\"デュッセルドルフ発の週末旅行33選｜日帰り・1泊2日・2泊3日で巡る5か国\",\"description\":\"デュッセルドルフから車・鉄道で行ける週末旅行先33か所を5か国から厳選。片道の所要時間、城や湖への最後の乗り継ぎ、子連れでの歩き方、予算、予約先を日程別に比較できます。\",\"texts\":[\"冬はルール川の橋からRotes Haus（赤い家）と織工の噴水へ。市の散策路15は2.3kmで坂道や自然のままの小道も通ります。短く回るなら川沿いとマルクト広場へ。濡れた石畳や凍結があれば引き返し、歩きやすい靴で訪ねましょう。\",\"春〜秋は館内、冬は散策。Rotes Hausは入口・館内に階段があり、エレベーターはありません。介助の相談は館へ事前連絡を。ベビーカーなら川沿いを短く回り、段差や石畳で難しければ無理をしないでください。\",\"予算€20〜40/人。4月1日〜11月30日の火〜日10〜13時・14〜17時（2026年12月29日確認）。大人€5、18歳未満は証明書で無料。館内は同時40人まで、10人以上のグループは事前登録をお願いしています。祝日の開館は公式案内で個別確認を。\"],\"sources\":[\"https://int.bahn.de/en\",\"https://www.ns.nl/en/journeyplanner/\",\"https://www.b-europe.com/EN\",\"https://www.mobiliteit.lu/en/\",\"https://www.sncf-connect.com/en-en/\",\"https://castle-vianden.lu/gb/besuch/\",\"https://teylersmuseum.nl/en/plan-your-visit\",\"https://rotes-haus-monschau.de/besucherinfos/\",\"https://www.monschau.de/pdf/tourismus/wanderweg-nr.-15-druckdatei.pdf?cid=15v#page=2\"]},\"germany/en/living/brussels-weekend-trip/index.html\":{\"title\":\"Two days in Brussels: guild houses, artists and the streets of the lower town | J-Connect Germany\",\"h1\":\"Two days in Brussels: guild houses, artists and the streets of the lower town\",\"description\":\"Discover Brussels through its guild square, artisans’ quarter, languages, art and food. Spend a weekend exploring the contrast between the grandeur of a capital and the lives of its residents.\",\"texts\":[\"Indoor visits over New Year (checked 29 December 2026)\",\"The City Museum on Grand-Place closes at 16:00. If you want to see its exhibitions, visit first, then head to Winter Wonders before it closes at 18:00. If it rains, take shelter in the nearby Royal Galleries.\",\"The City Museum is closed. If staying in the centre, combine the architecture of Grand-Place with the covered Royal Galleries. To visit the Atomium in the afternoon, take metro line 1 from De Brouckère to Beekkant, then change to line 6 for Heysel / Heizel. The Atomium opens 12:00–18:00, with last admission at 17:30.\",\"The Atomium’s panorama is reached by elevator, but the exhibition route involves stairs and escalators. Pushchairs must be left in the designated space in the ticket pavilion. An online ticket skips the ticket-office queue, not the building entrance queue. Arrive early over New Year, and if stairs are difficult, check with the venue which parts of the visit are suitable.\",\"The City Museum is due to close completely from 4 January to 1 March 2027 to prepare for restoration; it plans to reopen the ground and first floors on 2 March (checked 29 December 2026). Consider the Royal Galleries or an art museum instead. The entrance and upper floors require stairs; there is no lift.\"],\"sources\":[\"https://www.visit.brussels/en/visitors/plan-your-trip/the-sablon-and-marolles-districts-antiques-and-tradition\",\"https://www.stib-mivb.be/buy/your-bank-card-is-your-ticket\",\"https://www.brusselscitymuseum.brussels/en/your-visit/you-are/prm\",\"https://fine-arts-museum.be/en/visit/planning-my-visit/visitors-requiring-assistance\",\"https://www.visit.brussels/en/visitors/venue-details.Flea-market-on-the-Jeu-de-Balle-Square.270993\",\"https://www.brusselscitymuseum.brussels/en/\",\"https://atomium.be/atomium-opening_hours\",\"https://atomium.be/atomium-access\",\"https://atomium.be/atomium-tour_and_rules\",\"https://www.winterwonders.be/en/practical-info\"]}}")
+          assert set(expected) <= set(changed), changed
+          registry=json.loads(Path('content/registry/living.json').read_text())
+          metadata=json.loads("{\"T022\":[\"2026-11-29\",\"2026-12-15\",\"2026-12-15\",\"2027-03-01\",9,\"2026-12-29\",\"published\"],\"T013\":[\"2026-06-29\",\"2026-12-26\",\"2026-12-26\",\"2027-01-03\",10,\"2026-12-29\",\"published\"],\"T003\":[\"2026-06-27\",\"2026-12-26\",\"2026-12-26\",\"2026-12-30\",26,\"2026-12-29\",\"published\"],\"S-XMAS-CITIES\":[\"2026-11-29\",\"2026-12-26\",\"2026-12-26\",\"2026-12-30\",7,\"2026-12-29\",\"published\"],\"T017\":[\"2026-06-29\",\"2026-12-26\",\"2026-12-26\",\"2027-01-04\",11,\"2026-12-29\",\"published\"]}")
+          entries={x['id']:x for x in registry if x['id'] in metadata}
+          assert set(entries)==set(metadata)
+          for key, entry in entries.items():
+              assert [entry['published_at'],entry['last_verified'],entry['review']['last_reviewed_at'],entry['review']['next_review_due'],len(entry['official_sources']),entry['updated_at'],entry['status']]==metadata[key], key
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == want['title'], path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want.get('description', field(old, r'<meta name="description" content="([^"]*)"')), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == want['h1'], path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              if want.get('extraImage'):
+                  from collections import Counter
+                  old_images, new_images = Counter(imgs(old)), Counter(imgs(page))
+                  assert not (old_images - new_images), (path, 'existing images lost')
+                  assert new_images - old_images == Counter([want['extraImage']]), (path, 'unexpected extra images')
+              else:
+                  assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, [x for x in want['texts'] if x not in text])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              if want.get('credit'):
+                  assert {want['credit']['source'],want['credit']['license']} <= links.hrefs and want['credit']['author'] in page, (path, 'photo credit missing')
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          class Body(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=False)
+                  self.depth = 0
+                  self.parts = []
+              def handle_starttag(self, tag, attrs):
+                  if self.depth:
+                      self.parts.append((tag, attrs))
+                      self.depth += int(tag == 'div')
+                  elif tag == 'div' and 'article-body' in dict(attrs).get('class', '').split():
+                      self.depth = 1
+              def handle_endtag(self, tag):
+                  if self.depth:
+                      self.parts.append(('/'+tag,))
+                      self.depth -= int(tag == 'div')
+              def handle_data(self, data):
+                  if self.depth:
+                      self.parts.append((data,))
+              def handle_entityref(self, name):
+                  if self.depth:
+                      self.parts.append(('entity', name))
+              def handle_charref(self, name):
+                  if self.depth:
+                      self.parts.append(('char', name))
+          for path in changed:
+              if path.endswith('/index.html') and path not in expected and '/events/index.html' not in path:
+                  a,b=Body(),Body()
+                  a.feed(git('show','HEAD:'+path).decode())
+                  b.feed(Path(path).read_text())
+                  assert a.parts == b.parts, (path, 'unrelated article body changed')
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

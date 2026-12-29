@@ -24,7 +24,7 @@ official_sources:
     url: "https://www.duesseldorf.riesenrad.info/faq/"
   - title: "Kö on Ice：スケート料金・貸し靴（2026年12月6日確認）"
     url: "https://deg-winterwelt.de/eislaufen"
-  - title: "Kö on Ice：2026/27年の営業時間と例外日（2026年12月6日確認）"
+  - title: "Kö on Ice：滑走欄と飲食・Almの祝日営業時間（2026年12月29日確認）"
     url: "https://deg-winterwelt.de/oeffnungszeiten"
   - title: "Visit Düsseldorf：子ども向けプログラム・街の楽しみ方（2026年12月6日確認）"
     url: "https://www.visitduesseldorf.de/storys/2026/11/24/weihnachtsmarkt-duesseldorf-2/"
@@ -32,6 +32,8 @@ official_sources:
     url: "https://www.visitduesseldorf.de/attraktionen/postamt-604371877a"
   - title: "デュッセルドルフ市：12月の交通規制・公共交通・P+R（2026年12月6日確認）"
     url: "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2"
+  - title: "Rheinbahn：大晦日・元日のダイヤ（2026年12月29日確認）"
+    url: "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
 related_articles: ["nrw-christmas-markets-after-christmas-2026","cologne-christmas-markets-2026-guide","aachen-christmas-market-2026-guide","germany-christmas-markets-2026","christmas-market-food-guide","gluehwein-christmas-market-guide","nrw-ice-rinks-winter-2026-27","nrw-christmas-opening-hours-2026","duesseldorf-family-trip"]
 city: "デュッセルドルフ"
 location: "ライン川沿い・旧市街・ケーニヒスアレー・シャドー通り周辺"
@@ -42,7 +44,7 @@ tags: ["クリスマスマーケット", "デュッセルドルフ", "2026年12�
 published: true
 status: "published"
 source_type: "manual"
-updated_at: "2026-12-27"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/christmas-markets-duesseldorf/"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
@@ -375,16 +377,18 @@ image_credit: "Düsseldorf Tourismus"
 | --- | --- | --- | --- |
 | 12月24日 | 11:00–15:00 | 休業 | 休業 |
 | 12月25日 | 休業 | 13:00–19:00 | 13:00–18:00（スケートのみ） |
-| 12月26日 | 14時開場。②⑦は20時、③〜⑥は21時まで | 13:00–19:00 | 13:00開場（終了時刻は公式で当日確認） |
+| 12月26日 | 14時開場。②⑦は20時、③〜⑥は21時まで | 13:00–19:00 | 13:00–18:00 |
 | 12月27〜30日 | 各会場の通常営業時間 | 11:00–20:00 | 11:00–21:00 |
 | 12月31日 | 終了 | 11:00–19:00 | 11:00–18:00 |
-| 2027年1月1日 | 終了 | 13:00–19:00 | 13:00–19:00 |
+| 2027年1月1日 | 終了 | 13:00–19:00 | 13:00–18:00 |
 | 1月2日 | 終了 | 11:00–21:00 | 11:00–21:00 |
 | 1月3日 | 終了 | 11:00–20:00（最終日） | 11:00–20:00 |
 | 1月4〜10日 | 終了 | 終了 | 日〜木11:00–20:00、金・土11:00–21:00 |
 :::
 
-12月25日はKö on Iceの滑走のみ営業予定です。元日はスケートリンクと飲食スタンドが13:00–19:00、Füchschen-Almは休業です。26日の滑走終了時刻は施設の当日案内を確認してください。観覧車の運行状況と帰りの交通も確認し、[NRWのクリスマス・年末営業日ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)も参考にしてください。
+12月25日はKö on Iceの滑走のみ営業予定です。元日は滑走が13:00–18:00、飲食スタンドが13:00–19:00で、Füchschen-Almは休業です。12月31日も滑走は18:00まで、飲食は19:00まで。主催者の「Eisbahn & Eisstockschießen」（滑走・アイスストック）の欄を、飲食や山小屋の営業時間と区別して確認してください。観覧車の運行は天候で変わる場合があります。ほかの施設は[NRWのクリスマス・年末営業日ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)を参考にしてください。
+
+[Rheinbahnの年末年始ダイヤ](https://www.rheinbahn.de/fahren/verbindungen/weihnachten)で帰りの接続も確認しましょう。12月31日は土曜ダイヤが基本で、多くのバスは21:00から翌朝5:00まで大晦日ダイヤに切り替わります。1月1日は日曜ダイヤです。深夜0時以降に乗るときは、経路検索の日付を1月1日に設定してください。
 
 ## よくある質問（FAQ）
 

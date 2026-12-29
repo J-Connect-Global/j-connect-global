@@ -144,5 +144,9 @@
   "EU理事会：ローミング・通話・通信の消費者保護": "Council of the EU: consumer protection for calls, texts and data",
   "転居に関する電気通信法第60条では、契約で約束されたサービスを転居先で提供できない場合、1か月の通知期間を守って契約を解約できる規定があります。携帯の電波が弱いだけで直ちに適用されると断定せず、契約内容と転居先での提供可否を事業者に確認しましょう。": "Section 60 TKG provides a right to cancel with one month’s notice if the contractual service is not offered at the new residence. Do not assume that weak mobile reception alone automatically meets this condition; check the contracted service and its availability at the new home with the provider.",
   "電気通信法 第60条：転居": "Telecommunications Act section 60: moving home",
-  "同じ通信網を使うプランでも、データ量や速度、サポート、最低契約期間が違います。料金表を比較するときは、月額、初期費用、通話・SMS、データ量、解約条件を同じ条件にそろえましょう。": "Plans using the same network may differ in data allowance, speed, support and minimum term. When comparing offers, align monthly charges, setup fees, calling and SMS, data allowance and cancellation conditions."
+  "同じ通信網を使うプランでも、データ量や速度、サポート、最低契約期間が違います。料金表を比較するときは、月額、初期費用、通話・SMS、データ量、解約条件を同じ条件にそろえましょう。": "Plans using the same network may differ in data allowance, speed, support and minimum term. When comparing offers, align monthly charges, setup fees, calling and SMS, data allowance and cancellation conditions.",
+  "連邦ネットワーク庁：プリペイドSIM本人確認の開始日・契約者データFAQ": "Federal Network Agency: start date of prepaid SIM identity checks and subscriber data FAQ",
+  "連邦ネットワーク庁のFAQでは、本人確認義務の開始日を2017年7月1日と明記しています。SIMを購入できることと、回線が有効になって通信できることは別です。本人確認の完了と有効化の通知を確認し、旅行や引っ越しの当日に通信が必要なら、使える代替回線を用意しておきましょう。": "The Federal Network Agency's FAQ explicitly dates the identification requirement to 1 July 2017. Being able to purchase a SIM does not mean it is already activated and ready to use. Check that identity verification is complete and activation has been confirmed; if you need connectivity on the day of a trip or move, have an alternative connection available.",
+  "最終更新: 2026-12-29": "Last updated: 2026-12-29",
+  "更新: 2026-12-29": "Last updated: 2026-12-29"
 }

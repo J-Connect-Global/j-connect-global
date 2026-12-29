@@ -1,0 +1,61 @@
+name: QA only - E038 historical event wording
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-e038-historical-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/e038-historical-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify the historical record in both languages
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          import {createHash} from 'node:crypto';
+          const paths=['ja','en'].map(lang=>'germany/'+lang+'/events/duesseldorf-european-week-waste-reduction-2026/index.html');
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          assert.deepEqual([...changed].sort(),[...paths].sort(),'Generated drift outside E038');
+          const hash=v=>createHash('sha1').update('blob '+Buffer.byteLength(v)+'\0').update(v).digest('hex');
+          function body(h){const start=h.indexOf('<div class="article-body">');assert(start>=0);let depth=0;const rest=h.slice(start);for(const m of rest.matchAll(/<\/?div\b[^>]*>/gi)){depth+=m[0].startsWith('</')?-1:1;if(!depth)return rest.slice(0,m.index+m[0].length)}throw Error('missing article body')}
+          const anchors=h=>[...h.matchAll(/<a\b[^>]*href="([^"]+)"/gi)].map(m=>m[1]);
+          const tags=h=>[...h.matchAll(/<(h[123]|table|tr|img|picture|figure|svg|a|details|video|audio|iframe|li)\b/gi)].map(m=>m[1]);
+          for(const [i,path] of paths.entries()){
+            const old=execFileSync('git',['show','HEAD:'+path],{encoding:'utf8'}),now=readFileSync(path,'utf8');
+            const a=body(old),b=body(now);
+            assert.notEqual(a,b,'article body must change');
+            assert.deepEqual(anchors(b),anchors(a),'all original links unchanged');
+            assert.deepEqual(tags(b),tags(a),'article structure and images retained');
+            const required=i===0?['個別催しの実施結果や参加者数は確認していません','現在の開催案内ではありません','条件が次回も同じとは限りません','実際の開始日は確認できていません']:['We have not verified whether each activity took place','not a current events calendar','does not necessarily apply next time','we have not verified the actual date'];
+            for(const phrase of required) assert(b.includes(phrase),phrase);
+            const forbidden=i===0?['講演が行われます','リサイクルクイズが行われます','参加を予定している場合は、開催直前に','11月20〜22日に訪れる場合は']:['community centre hosted a talk','AWISTA prepared a window display','A book display on reducing, reusing and recycling ran'];
+            for(const phrase of forbidden) assert(!b.includes(phrase),phrase);
+            console.log('HISTORICAL_OK',JSON.stringify({path,old:hash(old),new:hash(now),links:anchors(b).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary > /tmp/e038-historical.patch
+          wc -c /tmp/e038-historical.patch
+          if [ "$(wc -c < /tmp/e038-historical.patch)" -le 200000 ]; then
+            printf 'E038_PATCH_START\n'
+            cat /tmp/e038-historical.patch
+            printf 'E038_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect before proceeding.'
+          fi
+      - run: npm run validate

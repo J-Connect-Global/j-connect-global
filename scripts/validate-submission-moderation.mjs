@@ -84,10 +84,11 @@ for (const legacyEndpoint of ["COMMUNITY_API_URL", "CONTENTS_API_URL", "JOBS_API
   expect(!syncWorkflow.includes(legacyEndpoint), `Production workflow still supplies legacy endpoint ${legacyEndpoint}.`);
 }
 expect(
-  syncWorkflow.includes("deployment_sha: ${{ steps.deployment-ref.outputs.commit_sha }}")
-    && syncWorkflow.includes("uses: ./.github/workflows/pages-build-deploy.yml")
-    && syncWorkflow.includes("commit_sha: ${{ needs.sync-public-data.outputs.deployment_sha }}"),
-  "Public-data sync does not delegate the exact generated-data commit to the reusable Pages workflow."
+  syncWorkflow.includes("node scripts/propose-public-data.mjs")
+    && syncWorkflow.includes("pull-requests: write")
+    && !syncWorkflow.includes("git-auto-commit-action")
+    && !syncWorkflow.includes("uses: ./.github/workflows/pages-build-deploy.yml"),
+  "Public-data sync must propose a reviewed change without directly pushing or deploying main."
 );
 expect(
   pagesWorkflow.includes("uses: ./.github/workflows/pages-build-deploy.yml")

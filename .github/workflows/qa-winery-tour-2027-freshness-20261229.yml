@@ -1,0 +1,62 @@
+name: QA only - winery tours 2027 freshness
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-winery-tour-2027-freshness-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/winery-tour-2027-freshness-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify winery tour 2027 freshness in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/events/columns/germany-winery-tours/index.html','germany/en/events/columns/germany-winery-tours/index.html'];
+          const allowed=new Set([...expected,'germany/ja/events/index.html','germany/en/events/index.html','germany/ja/events/columns/index.html','germany/en/events/columns/index.html','germany/ja/living/index.html','germany/en/living/index.html','sitemap.xml','assets/data/search-index.json','assets/data/search-index-en.json']);
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          assert.ok(changed.every(p=>allowed.has(p)),'no unrelated generated modifications: '+changed.join(', '));
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['2027年の掲載回は20€（次の掲載日：2月6日）','9月4日〜10月30日の土曜','約3時間半、1人17€','2026年12月19日の18€の回は終了しました','これは当時の運行情報です']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['next listed date: 6 February','Saturdays from 4 September to 30 October','€17 per person','The €18 tour on 19 December 2026 has ended.','That was the service notice for those dates.']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          for(const path of expected){const html=readFileSync(path,'utf8');assert.ok(html.includes('https://www.wg-mayschoss.de/weinproben/'));assert.ok(html.includes('https://shop.bassermann-jordan.de/kellerfuehrungen.html'));assert.ok(html.includes('article-body'));}
+          const registry=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='C-WINERY-TOURS');
+          assert.equal(registry.official_sources.length,37);
+          assert.equal(registry.last_verified,'2026-12-26');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-26');
+          assert.equal(registry.review.next_review_due,'2026-12-30');
+          assert.equal(registry.published_at,'2026-11-29');
+          assert.equal(registry.updated_at,'2026-12-29');
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('WINERY_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/winery.patch
+          wc -c /tmp/winery.patch
+          if [ "$(wc -c < /tmp/winery.patch)" -le 350000 ]; then
+            printf 'WINERY_PATCH_START\n'
+            cat /tmp/winery.patch
+            printf 'WINERY_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

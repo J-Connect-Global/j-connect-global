@@ -1,0 +1,152 @@
+name: Verify winter bird observation location and reporting deadline
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-winter-bird-location-after-duisburg-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.head_ref == 'qa/winter-bird-location-after-duisburg-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Verify official reporting details in both languages
+        run: |
+          python3 - <<'PY'
+          import base64, difflib, json, subprocess, re
+          from pathlib import Path
+          from html import unescape
+          from html.parser import HTMLParser
+
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+
+          allowed = {'assets/data/search-index.json','assets/data/search-index-en.json','sitemap.xml'}
+          changed = git('diff', '--name-only', '-z').decode().strip('\0').split('\0')
+          assert all(p in allowed or re.fullmatch(r'germany/(ja|en)/[a-zA-Z0-9_/-]+/index\.html',p) for p in changed), changed
+          expected = json.loads("{\"germany/ja/events/germany-winter-bird-count-2027/index.html\":{\"title\":\"ドイツの冬の野鳥観察2027｜1月8〜10日、親子で参加する全国一斉調査「Stunde der Wintervögel」 | J-Connect Germany\",\"h1\":\"ドイツの冬の野鳥観察2027｜1月8〜10日、親子で参加する全国一斉調査「Stunde der Wintervögel」\",\"description\":\"2027年1月8〜10日のドイツ全国野鳥調査。庭・ベランダ・公園で1時間、種類ごとの同時最大数を数え、観察地点に応じた主催者へ報告する方法を初心者や親子向けに解説します。\",\"texts\":[\"2026年12月29日時点で、LBVの報告フォームには2026年版の終了案内が表示されていました。1月8日以降に参加案内からフォームを開き直し、2027年版であることを確認してから提出してください。受付前なら記録を手元に残しましょう。\",\"報告先は観察地点の州で選びます。\",\"NABUの締切は1月18日です。LBVのオンライン受付は1月8日開始。郵送は1月18日まで\"],\"sources\":[\"https://aktionen.nabu.de/\",\"https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027\",\"https://www.lbv.de/mitmachen/stunde-der-wintervoegel/\",\"https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/\",\"https://aktionen.nabu.de/faq\",\"https://medienbibliothek.nabu.de/cdn/iqhVVUCQklFB/sdw2026-zaehlhilfe.pdf\",\"https://www.nabu.de/natur-erleben/natur-kennenlernen/voegel-kennenlernen\",\"https://www.lbv.de/stunde-der-wintervoegel/melden/\"]},\"germany/en/events/germany-winter-bird-count-2027/index.html\":{\"title\":\"Germany’s 2027 Winter Bird Count: A family-friendly nationwide survey on 8–10 January | J-Connect Germany\",\"h1\":\"Germany’s 2027 Winter Bird Count: A family-friendly nationwide survey on 8–10 January\",\"description\":\"Join Germany’s winter bird survey on 8–10 January 2027. Spend one hour in a garden, on a balcony or in a park, record the highest number of each species seen at once, and report to the organiser responsible for your observation location.\",\"texts\":[\"On 29 December 2026, the LBV reporting form still displayed the notice closing the 2026 count. Reopen it from the official participation guide on or after 8 January and verify that it is the 2027 form before submitting. Keep your notes if submissions are not yet open.\",\"Choose the reporting service by where you counted.\",\"The NABU deadline is 18 January. LBV opens online submissions on 8 January, accepts postal submissions until 18 January\"],\"sources\":[\"https://aktionen.nabu.de/\",\"https://nrw.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-wintervoegel-2027\",\"https://www.lbv.de/mitmachen/stunde-der-wintervoegel/\",\"https://www.naju.de/f%C3%BCr-kinder/schulstunde-der-winterv%C3%B6gel/\",\"https://aktionen.nabu.de/faq\",\"https://medienbibliothek.nabu.de/cdn/iqhVVUCQklFB/sdw2026-zaehlhilfe.pdf\",\"https://www.nabu.de/natur-erleben/natur-kennenlernen/voegel-kennenlernen\",\"https://www.lbv.de/stunde-der-wintervoegel/melden/\"]}}")
+          assert set(expected) <= set(changed), changed
+          registry=json.loads(Path('content/registry/events.json').read_text())
+          entries={x['id']:x for x in registry if x['id']=='E044'}
+          assert set(entries)=={'E044'}
+          entry=entries['E044']
+          assert (entry['published_at'],entry['last_verified'],entry['review']['next_review_due'],len(entry['official_sources']))==('2026-12-20','2026-12-20','2027-01-05',8)
+          assert entry['review']['last_reviewed_at']=='2026-12-20' and entry['updated_at']=='2026-12-29' and entry['status']=='published'
+          def field(page, pattern):
+              match = re.search(pattern, page, re.S)
+              assert match, pattern
+              return unescape(match.group(1).strip())
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.hrefs = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      value = dict(attrs).get('href')
+                      if value:
+                          self.hrefs.add(value)
+          for path, want in expected.items():
+              page = Path(path).read_text()
+              old = git('show', 'HEAD:' + path).decode()
+              assert field(page, r'<title>(.*?)</title>') == want['title'], path
+              assert field(page, r'<meta name="description" content="([^"]*)"') == want.get('description', field(old, r'<meta name="description" content="([^"]*)"')), path
+              assert field(page, r'<h1[^>]*>(.*?)</h1>') == want['h1'], path
+              for pattern in [r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang="[^"]+"[^>]*>', r'<table\b[^>]*>']:
+                  assert re.findall(pattern, page, re.S) == re.findall(pattern, old, re.S), (path,pattern)
+              def imgs(s):
+                  return re.findall(r'<img\b[^>]*\bsrc="(/assets/[^"]+)"', s)
+              if want.get('extraImage'):
+                  from collections import Counter
+                  old_images, new_images = Counter(imgs(old)), Counter(imgs(page))
+                  assert not (old_images - new_images), (path, 'existing images lost')
+                  assert new_images - old_images == Counter([want['extraImage']]), (path, 'unexpected extra images')
+              else:
+                  assert imgs(page) == imgs(old), path
+              text = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', page)))
+              assert all(x in text for x in want['texts']), (path, [x for x in want['texts'] if x not in text])
+              assert git('hash-object',path).decode().strip() != git('rev-parse', 'HEAD:' + path).decode().strip(), (path, 'article blob did not change')
+              print('ARTICLE_BLOB', path, git('hash-object', path).decode().strip())
+              links = Links()
+              links.feed(page)
+              missing = set(want['sources']) - links.hrefs
+              assert not missing, (path, sorted(missing))
+              if want.get('credit'):
+                  assert {want['credit']['source'],want['credit']['license']} <= links.hrefs and want['credit']['author'] in page, (path, 'photo credit missing')
+              print('ARTICLE_SOURCES_OK', path, len(want['sources']))
+              print('ARTICLE_TARGET_OK', path, len(page), len(want['texts']))
+          class Body(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=False)
+                  self.depth = 0
+                  self.parts = []
+              def handle_starttag(self, tag, attrs):
+                  if self.depth:
+                      self.parts.append((tag, attrs))
+                      self.depth += int(tag == 'div')
+                  elif tag == 'div' and 'article-body' in dict(attrs).get('class', '').split():
+                      self.depth = 1
+              def handle_endtag(self, tag):
+                  if self.depth:
+                      self.parts.append(('/'+tag,))
+                      self.depth -= int(tag == 'div')
+              def handle_data(self, data):
+                  if self.depth:
+                      self.parts.append((data,))
+              def handle_entityref(self, name):
+                  if self.depth:
+                      self.parts.append(('entity', name))
+              def handle_charref(self, name):
+                  if self.depth:
+                      self.parts.append(('char', name))
+          for path in changed:
+              if path.endswith('/index.html') and path not in expected and '/events/index.html' not in path:
+                  a,b=Body(),Body()
+                  a.feed(git('show','HEAD:'+path).decode())
+                  b.feed(Path(path).read_text())
+                  assert a.parts == b.parts, (path, 'unrelated article body changed')
+          for path in changed:
+              before = git('show', 'HEAD:' + path)
+              after = Path(path).read_bytes()
+              old_lines = before.decode().splitlines(keepends=True)
+              new_lines = after.decode().splitlines(keepends=True)
+              edits = [
+                  (start, end, new_lines[new_start:new_end])
+                  for tag, start, end, new_start, new_end in
+                  difflib.SequenceMatcher(None, old_lines, new_lines, autojunk=False).get_opcodes()
+                  if tag != 'equal'
+              ]
+              payload = json.dumps({
+                  'path': path,
+                  'before': git('rev-parse', 'HEAD:' + path).decode().strip(),
+                  'after': git('hash-object', path).decode().strip(),
+                  'edits': edits,
+              }, ensure_ascii=False, separators=(',', ':')).encode()
+              encoded = base64.b64encode(payload).decode()
+              print('E001_BEGIN', path)
+              for index in range(0, len(encoded), 3000):
+                  print('E001_CHUNK', encoded[index:index + 3000])
+              print('E001_END', path)
+          PY
+      - run: npm run validate
+      - name: Measure staging artifact without publishing
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          python3 - <<'PY'
+          from pathlib import Path
+          root=Path('_site')
+          total=sum(p.stat().st_size for p in root.rglob('*') if p.is_file())
+          print('STAGED_BYTES',total,'LIMIT_MARGIN',1000000000-total)
+          assert total < 1000000000, total
+          PY
+

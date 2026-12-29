@@ -1,0 +1,60 @@
+name: QA only - Berlin weekend ticket transition and holiday timetable
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-berlin-weekend-ticket-transition-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/berlin-weekend-ticket-transition-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify Berlin ticket conditions in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/living/berlin-weekend-trip/index.html','germany/en/living/berlin-weekend-trip/index.html'];
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['15歳以上','2027年6月30日','価格が変わらない要打刻券','最長6か月','環状線S41・S42は10分間隔','1月1日9時頃']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['at least 15','30 June 2027','whose price is unchanged','no more than six months','S41 and S42 ring lines run every 10 minutes','09:00 on 1 January']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='T011');
+          assert.equal(registry.official_sources.length,44);
+          assert.equal(registry.last_verified,'2026-12-15');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-15');
+          assert.equal(registry.review.next_review_due,'2027-01-02');
+          assert.equal(registry.published_at,'2026-06-29');
+          assert.equal(registry.updated_at,'2026-12-30');
+          for(const path of expected){const html=readFileSync(path,'utf8');assert.ok(html.includes('article-body'));for(const x of registry.official_sources)assert.ok(html.includes(x.url),'missing official link '+x.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('T011_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/t011.patch
+          wc -c /tmp/t011.patch
+          if [ "$(wc -c < /tmp/t011.patch)" -le 350000 ]; then
+            printf 'T011_PATCH_START\n'
+            cat /tmp/t011.patch
+            printf 'T011_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

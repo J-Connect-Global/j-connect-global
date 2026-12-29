@@ -1,0 +1,63 @@
+name: QA only - European Christmas markets holiday opening hours
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-europe-xmas-holiday-hours-20261229.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/europe-xmas-holiday-hours-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify the European holiday opening hours in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/events/europe-christmas-markets-2026/index.html','germany/en/events/europe-christmas-markets-2026/index.html'];
+          const allowed=new Set([...expected,'germany/ja/events/index.html','germany/en/events/index.html','germany/ja/index.html','germany/en/index.html','sitemap.xml','assets/data/events-index.json','assets/data/events-index-en.json','assets/data/search-index.json','assets/data/search-index-en.json']);
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          assert.ok(changed.every(p=>allowed.has(p)),'no unrelated generated modifications: '+changed.join(', '));
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['物販は少なくとも18時まで','午前1時まで','元日は休業日','12〜17時','午前3時まで','花火は23時','有効なパス']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['retail stalls stay open until at least 18:00','01:00 on 1 January','closed on New Year','12:00–17:00','03:00 on 1 January','fireworks scheduled at 23:00','valid admission ticket or pass']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='E-XMAS-EU-2026');
+          assert.equal(registry.official_sources.length,26);
+          assert.equal(registry.last_verified,'2026-12-26');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-26');
+          assert.equal(registry.review.next_review_due,'2026-12-30');
+          assert.equal(registry.published_at,'2026-12-14');
+          assert.equal(registry.updated_at,'2026-12-29');
+          assert.equal(registry.sitemap_visible,true);
+          for(const path of expected){const html=readFileSync(path,'utf8');assert.ok(html.includes('article-body'));for(const x of registry.official_sources)assert.ok(html.includes(x.url),'missing official link '+x.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('XMASEU_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/xmaseu.patch
+          wc -c /tmp/xmaseu.patch
+          if [ "$(wc -c < /tmp/xmaseu.patch)" -le 350000 ]; then
+            printf 'XMASEU_PATCH_START\n'
+            cat /tmp/xmaseu.patch
+            printf 'XMASEU_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

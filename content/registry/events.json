@@ -502,7 +502,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-28",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "熱波",
@@ -530,6 +530,10 @@
       {
         "title": "連邦公衆衛生研究所の暑さ対策（2026年12月26日確認）",
         "url": "https://www.klima-mensch-gesundheit.de/hitzeschutz/empfehlungen-bei-hitze/"
+      },
+      {
+        "title": "連邦公衆衛生研究所：熱中症の症状と応急手当",
+        "url": "https://www.klima-mensch-gesundheit.de/hitzeschutz/gesundheitsrisiken-von-hitze/"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -1311,7 +1315,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-08",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ雇用",
@@ -1339,6 +1343,18 @@
       {
         "title": "ドイツ連邦雇用庁：失業給付と求職・失業登録",
         "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：求職登録の期限と方法",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitsuchend-melden"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：失業登録の期限と本人確認",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：2026年8月の労働市場",
+        "url": "https://www.arbeitsagentur.de/presse/2026-31-arbeitsmarkt-im-august-2026"
       }
     ],
     "disclaimer_type": "news_explainer",
@@ -2324,7 +2340,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-29",
-    "updated_at": "2026-08-30",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ドイツ雇用",
@@ -2352,6 +2368,18 @@
       {
         "title": "ドイツ連邦雇用庁：求職・失業登録",
         "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：求職登録の期限と方法",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitsuchend-melden"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：失業登録の期限と本人確認",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden/wie-sie-sich-arbeitslos-melden"
+      },
+      {
+        "title": "ドイツ連邦雇用庁：2026年7月の労働市場",
+        "url": "https://www.arbeitsagentur.de/presse/2026-30-arbeitsmarkt-im-juli-2026"
       }
     ],
     "disclaimer_type": "news_explainer",

@@ -60,6 +60,12 @@ official_sources:
   - title: "Bimmelbahn：クリスマスマーケット・エクスプレス"
     url: "https://www.bimmelbahnen.de/"
     group: "travel"
+  - title: "KVB：2026/2027年大晦日・元日の運行とDeutzer Brückeの迂回（2026年12月30日確認）"
+    url: "https://www.kvb.koeln/aktuelles/weihnachten.html"
+    group: "travel"
+  - title: "ケルン市：2026/27年の大晦日・元日の花火規制（2026年12月30日確認）"
+    url: "https://www.stadt-koeln.de/artikel/65003/index.html"
+    group: "travel"
 related_articles: ["nrw-christmas-markets-after-christmas-2026","christmas-post-germany-to-japan-2026","christmas-markets-duesseldorf","aachen-christmas-market-2026-guide","gluehwein-christmas-market-guide","cologne-cathedral-632-years","nrw-christmas-opening-hours-2026","nuremberg-christkindlesmarkt-2026-guide","christmas-market-food-guide","nrw-ice-rinks-winter-2026-27"]
 city: "ケルン"
 location: "大聖堂前のロンカリ広場、ノイマルクト、旧市街ほか"
@@ -70,7 +76,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/cologne-christmas-markets-2026-guide/"
 official_url: "https://www.koelnerweihnachtsmarkt.com/de/"
@@ -82,7 +88,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 # ケルンのクリスマスマーケット完全ガイド
 
-2026年12月26日〜2027年1月3日に行くなら、③ ホイマルクトと④ 港（チョコレート博物館前）の2会場を選びましょう。1月4日〜10日は③のみです。中央駅から向かう場合も、12月23日に終了した隣のアルター・マルクトではなく、地図でHeumarktを指定してください。
+12月26日〜1月3日は③ ホイマルクトと④ 港（チョコレート博物館前）、1月4日〜10日は③のみ。中央駅からは12月23日で終了したAlter MarktではなくHeumarktへ。
 
 2026年は11月13日から各地で開幕。大聖堂前の市は11月16日〜12月23日で終了しました。
 
@@ -108,7 +114,7 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 ## どの会場に行くべき？目的別おすすめ
 
-クリスマス前のおすすめも次回の計画用に残しています。12月26日以降の訪問では③・④の会期を優先し、すでに終了した大聖堂前や天使の市場、ニコラウス村は冬の街歩きの参考としてご覧ください。
+大聖堂前・天使の市場・ニコラウス村は終了済み。クリスマス前の案内は次回の参考に。
 
 :::article-info
 - **初めて・写真重視：** ① ケルン大聖堂前。駅のすぐ近くでケルンらしい景色を楽しめます。
@@ -224,7 +230,11 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 | 家族券（大人2人・子ども2人） | 24 € |
 | 貸し靴 | 大人6.50 €、子ども5.50 € |
 
-オンライン購入には手数料がかかります。月曜日は5〜12歳の子ども料金が5 €。混雑時は事前購入を検討してください。[スケートの料金・予約](https://www.heinzels-wintermaerchen.de/eislaufen/) ／ [NRWのスケートリンク一覧](/germany/ja/events/nrw-ice-rinks-winter-2026-27/)
+オンライン購入には手数料がかかります。月曜日は5〜12歳の子ども料金が5 €。混雑時は事前購入を検討してください。
+
+12月26日以降は19:45からのGute-Nacht-Ticketが6 €（貸し靴・オンライン手数料別）。20:45閉場。
+
+[スケートの料金・予約](https://www.heinzels-wintermaerchen.de/eislaufen/) ／ [NRWのスケートリンク一覧](/germany/ja/events/nrw-ice-rinks-winter-2026-27/)
 
 ### ④ チョコレート博物館前（Schokoladenmuseum）：ライン川と大観覧車 [Google マップ](https://www.google.com/maps/search/?api=1&query=Schokoladenmuseum+K%C3%B6ln)
 
@@ -359,7 +369,7 @@ HEAVENUEの2026年開催は12月23日で終了しました。主催者は次回�
 
 ## 迷わないモデルコース6選
 
-最初の5コースはクリスマス前の会期向けです。2026年12月26日以降は、最後の「12/26以降」のコースを選んでください。2027年1月4日からは港のマーケットも終了するため、ホイマルクトを中心に計画します。
+最初の5コースはクリスマス前向け。12月26日以降は最後のコースを選び、1月4日以降はホイマルクトのみへ。
 
 :::article-info
 | 所要時間・目的 | おすすめの順番 |
@@ -388,9 +398,9 @@ HEAVENUEの2026年開催は12月23日で終了しました。主催者は次回�
 
 ### 12月26日以降のコース
 
-12月26日〜1月3日は、③ ホイマルクトで昼食やスケートを楽しんでから、④ 港へ徒歩約10〜15分。港の年末年始の営業時間は11:00〜21:00で、大晦日のみ20:00までです。1月2日（土）も閉場は21時です。③の屋台は21時まで、スケートは20時45分まで。1月4日〜10日に行くなら③を目的地にしましょう。
+12月26日〜1月3日は③で昼食・スケート後、④ 港へ徒歩10〜15分。港は11〜21時（12月31日20時まで、1月2日も21時まで）。③は屋台21時・スケート20:45終了。1月4〜10日は③のみ。
 
-年末年始の港とホイマルクトの営業時間は、2026年12月26日にそれぞれの主催者案内で再確認しました。
+港・ホイマルクトの年末年始営業時間は12月30日に主催者案内で再確認。
 
 [年末年始コースの徒歩経路を開く](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=50.9318753%2C6.9639858&origin=50.936708%2C6.9606322)
 
@@ -497,6 +507,16 @@ KVBのP+Rは、有効な乗車券で公共交通に乗り継ぐ場合、最長24
 [ケルン市のアドベント交通・駐車案内](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/adventsverkehr-2026-entspannt-die-koelner-innenstadt) ／ [港の駐車場・出口案内](https://hafen-weihnachtsmarkt.de/de/besuch)
 
 ICE・ICは地域列車と切符の条件が異なります。帰りの列車と年末年始のダイヤは出発前に確認を。 [NRWの年末営業日ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)
+
+### 大晦日の市内交通・元日の注意点
+
+12月31日のKVB市電・地下鉄は土曜ダイヤ、夜は翌2:15頃まで15分間隔、その後は朝まで30分間隔。港への133番バスは翌1:45まで15分間隔。元日は全線日曜ダイヤ。
+
+大晦日22:30〜翌1:30頃にDeutzer Brückeが閉鎖される可能性あり。その場合1・7・9番線は橋を渡らず、対岸へは3・4番線（Neumarkt、Bahnhof Deutz/Messeで乗換）。直前に運行を確認。
+
+12月31日18:00〜1月1日5:00、大聖堂周辺は花火類の携帯が禁止。旧市街の一部・対岸・中央部の橋は同時間帯にF2の携帯・点火も禁止。市の公式地図で区域を確認。
+
+[KVBの年末年始ダイヤ・迂回案内](https://www.kvb.koeln/aktuelles/weihnachten.html) ／ [ケルン市の花火規制・対象区域の地図](https://www.stadt-koeln.de/artikel/65003/index.html)（2026年12月30日確認）
 
 ## 混雑対策・防寒・子連れの実用情報
 

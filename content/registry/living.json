@@ -6016,7 +6016,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-15",
     "next_review": "2027-08-01",
     "home_visible": false,
@@ -6069,6 +6069,22 @@
       {
         "title": "在デュッセルドルフ日本国総領事館：子女教育（教科書の配付など）",
         "url": "https://www.dus.emb-japan.go.jp/itpr_ja/jkonsular_schulbuch.html"
+      },
+      {
+        "title": "NRW州学校省：中等教育Iの学校種と修了資格（PDF）",
+        "url": "https://www.schulministerium.nrw/system/files/media/document/file/Sekundarstufe_I.pdf"
+      },
+      {
+        "title": "NRW州法：中等教育I規則（APO-S I）第13条",
+        "url": "https://recht.nrw.de/lrgv/rechtsverordnung/01082026-ausbildungs-und-pruefungsordnung-sekundarstufe-i-apo-s-i/"
+      },
+      {
+        "title": "デュッセルドルフ市：小学校の全日保育・保護者向けFAQ",
+        "url": "https://www.duesseldorf.de/schulen/zentrale-themen/ganztag-in-der-schule/ganztagsangebote/"
+      },
+      {
+        "title": "NRW州学校規則：APO-S Iの施行規則13.3",
+        "url": "https://bass.schule.nrw/18583.htm"
       }
     ],
     "image_alt": "登校する子どもと見送る保護者",
@@ -11268,7 +11284,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/living/germany-year-end-sale-shopping/",
     "tags": [
@@ -11370,6 +11386,10 @@
       {
         "title": "同第11条｜値下げ前の最低価格と例外",
         "url": "https://www.gesetze-im-internet.de/pangv_2022/__11.html"
+      },
+      {
+        "title": "REWE｜デュッセルドルフ・Königsallee 60支店の特別営業時間",
+        "url": "https://www.rewe.de/marktseite/duesseldorf/1940078/rewe-markt-koenigsallee-60/"
       }
     ],
     "image_caption": "ミュンヘンのスーパーで売られていたクリスマス商品（2005年撮影）。記事の特売価格は2026年の公式情報に基づきます。",
@@ -11708,7 +11728,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/namibia-travel-guide/",
@@ -11743,11 +11763,11 @@
         "url": "https://whc.unesco.org/en/list/1430/"
       },
       {
-        "title": "NWR：セスリム（2026年12月2日確認）",
+        "title": "NWR：セスリム（料金表を2026年12月30日確認）",
         "url": "https://www.nwr.com.na/resorts/sesriem-campsite/"
       },
       {
-        "title": "NWR：オカウクエジョ（2026年12月2日確認）",
+        "title": "NWR：オカウクエジョ（料金表を2026年12月30日確認）",
         "url": "https://www.nwr.com.na/resorts/okaukuejo-resort/"
       },
       {
@@ -11761,6 +11781,14 @@
       {
         "title": "ナミビア内務・移民・安全保障省：査証制度の概要・入国地点（2025年5月28日版、2026年12月27日確認）",
         "url": "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf"
+      },
+      {
+        "title": "NWR：公園入園料・保全料とゲート案内（2026年12月30日確認）",
+        "url": "https://www.nwr.com.na/park-entrance-and-conservation-fees-2/"
+      },
+      {
+        "title": "ナミビア環境・林業・観光省：2026年4月1日適用の公園料金表（2026年12月30日確認）",
+        "url": "https://www.nwr.com.na/wp-content/uploads/2026/10/Namibia-Park-Entrance-Fees-April-2026.pdf"
       }
     ],
     "url": "/germany/ja/living/namibia-travel-guide/",

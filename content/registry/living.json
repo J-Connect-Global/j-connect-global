@@ -13040,7 +13040,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/zambia-travel-guide/",
@@ -13054,19 +13054,19 @@
     ],
     "official_sources": [
       {
-        "title": "日本外務省（2026年12月2日確認）",
+        "title": "日本外務省（2026年12月30日部分確認）",
         "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_104.html"
       },
       {
-        "title": "ドイツ外務省（2026年12月2日確認）",
+        "title": "ドイツ外務省（2026年12月30日部分確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/sambia-node/sambiasicherheit/208606"
       },
       {
-        "title": "UNESCO（2026年12月2日確認）",
+        "title": "UNESCO（2026年12月30日部分確認）",
         "url": "https://whc.unesco.org/en/list/509/"
       },
       {
-        "title": "Zambia Tourism Agency（2026年12月2日確認）",
+        "title": "Zambia Tourism Agency（2026年12月30日部分確認）",
         "url": "https://www.zambia.travel/southluangwanp.html"
       },
       {
@@ -13080,6 +13080,38 @@
       {
         "title": "料理の補足資料（非公的・優先度低）（2026年12月2日確認）",
         "url": "https://www.welcometozambia.com/local_cuisines/nshima"
+      },
+      {
+        "title": "Proflight Zambia（ムフウェ路線・2026年12月30日確認）",
+        "url": "https://proflight-zambia.com/flights/flights-to-mfuwe/"
+      },
+      {
+        "title": "Proflight Zambia（リビングストン路線・2026年12月30日確認）",
+        "url": "https://proflight-zambia.com/flights/flights-to-livingstone/"
+      },
+      {
+        "title": "Proflight Zambia（手荷物規定・2026年12月30日確認）",
+        "url": "https://proflight-zambia.com/planning/baggage/"
+      },
+      {
+        "title": "ザンベジ川管理機構（流量観測・2026年12月30日確認）",
+        "url": "https://www.zambezira.org/hydrology/river-flows"
+      },
+      {
+        "title": "ザンビア観光局（ビクトリア滝・2026年12月30日確認）",
+        "url": "https://www.zambia.travel/victoriafalls.html"
+      },
+      {
+        "title": "ザンビア入管（KAZA UNIVISA・2026年12月30日確認）",
+        "url": "https://www.zambiaimmigration.gov.zm/kaza-univisa/"
+      },
+      {
+        "title": "在ジンバブエ日本大使館（査証・2026年12月30日確認）",
+        "url": "https://www.zw.emb-japan.go.jp/itpr_ja/visa.html"
+      },
+      {
+        "title": "日本外務省（地域別危険情報・2026年12月30日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T042.html"
       }
     ],
     "url": "/germany/ja/living/zambia-travel-guide/",

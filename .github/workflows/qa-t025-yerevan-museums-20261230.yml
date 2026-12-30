@@ -1,4 +1,4 @@
-name: QA only - Armenia, Kenya and Cologne post-Christmas updates
+name: QA only - Armenia, Kenya, Cologne and Türkiye updates
 on:
   pull_request:
     types: [opened, synchronize]
@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci --ignore-scripts
-      - name: Build and verify bilingual T025, T026 and E021
+      - name: Build and verify bilingual T025, T026, E021 and T027
         run: |
           npm run build || { node scripts/build-english.mjs --missing; exit 1; }
           node --input-type=module <<'JS'
@@ -66,6 +66,17 @@ jobs:
           assert.equal(cr.review.next_review_due,'2026-12-30');
           assert.equal(cr.review.last_reviewed_at,'2026-12-26');
           for(const p of cp){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of cr.official_sources.slice(-3))assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
+          const tp=['germany/ja/living/turkey-travel-guide/index.html','germany/en/living/turkey-travel-guide/index.html'];
+          for(const p of tp) assert.ok(changed.includes(p),'changed generated article '+p);
+          const tja=readFileSync(tp[0],'utf8'),ten=readFileSync(tp[1],'utf8');
+          for(const f of ['180€','222€','窓口16:15','窓口17:30','10日以上']) assert.ok(tja.includes(f),'missing Türkiye JA '+f);
+          for(const f of ['€180','€222','ticket office closes 16:15','ticket office closes 17:30','ten days or more']) assert.ok(ten.includes(f),'missing Türkiye EN '+f);
+          const tr=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='T027');
+          assert.equal(tr.official_sources.length,20);
+          assert.equal(tr.last_verified,'2026-12-02');
+          assert.equal(tr.review.last_reviewed_at,'2026-12-02');
+          assert.equal(tr.updated_at,'2026-12-30');
+          for(const p of tp){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of tr.official_sources.slice(-7))assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
           for(const path of changed) {
             const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
             const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();

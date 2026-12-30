@@ -12704,7 +12704,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/uae-travel-guide/",
@@ -12718,11 +12718,11 @@
     ],
     "official_sources": [
       {
-        "title": "日本外務省危険情報（2026年12月2日確認）",
+        "title": "日本外務省危険情報（2026年12月30日再確認）",
         "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T066.html"
       },
       {
-        "title": "ドイツ外務省（2026年12月2日確認）",
+        "title": "ドイツ外務省（2026年12月30日再確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/vereinigtearabischeemirate-node/vereinigtearabischeemiratesicherheit-202332"
       },
       {
@@ -12752,6 +12752,38 @@
       {
         "title": "独UAE関係（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/vereinigtearabischeemirate-node/bilaterale-beziehungen/202320"
+      },
+      {
+        "title": "ドバイ交通局：アブラの運賃（2026年12月30日確認）",
+        "url": "https://www.rta.ae/wps/portal/rta/ae/public-transport/marine/about-marine"
+      },
+      {
+        "title": "ドバイ交通局：CR1時刻・運賃（2026年12月30日確認）",
+        "url": "https://www.rta.ae/wps/portal/rta/ae/home/promotion/new-marine-routes-abra"
+      },
+      {
+        "title": "ドバイ交通局：アブラ時刻表（2026年12月30日確認）",
+        "url": "https://rta.ae/wps/portal/rta/ae/public-transport/timetable?lang=en"
+      },
+      {
+        "title": "ドバイ観光局：アル・シンダガ博物館（2026年12月24日確認、現行料金未確認）",
+        "url": "https://www.visitdubai.com/en/articles/dubais-top-11-cultural-locations"
+      },
+      {
+        "title": "シェイク・ザイード・グランド・モスク：公式FAQ（2026年12月30日確認）",
+        "url": "https://www.szgmc.gov.ae/en/worshippers/en-v-faqs"
+      },
+      {
+        "title": "シェイク・ザイード・グランド・モスク：予約案内（2026年12月30日閲覧、フォームエラー）",
+        "url": "https://www.szgmc.gov.ae/en/individual-booking"
+      },
+      {
+        "title": "ルーヴル・アブダビ：料金・展示室時間（2026年12月30日確認）",
+        "url": "https://www.louvreabudhabi.ae/en/visit-us"
+      },
+      {
+        "title": "UNESCO：アル・アインの文化遺産（2026年12月30日確認）",
+        "url": "https://whc.unesco.org/en/list/1343"
       }
     ],
     "url": "/germany/ja/living/uae-travel-guide/",

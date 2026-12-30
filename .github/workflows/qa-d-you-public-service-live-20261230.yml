@@ -101,7 +101,7 @@ jobs:
                   const panel=page.locator('.official-source-section');assert.equal(await panel.count(),1);await panel.waitFor({state:'visible'});
                   const links=await page.evaluate(()=>[...document.querySelectorAll('a[href]')].map(a=>a.getAttribute('href')));
                   for(const href of want.sources)assert(links.includes(href),want.path+' source '+href);sources+=want.sources.length;
-                  for(const u of want.newSources){const a=body.locator('a[href="'+u+'"]').first();assert.equal(await a.count(),1);await a.scrollIntoViewIfNeeded();assert(await a.isVisible());}
+                  for(const u of want.newSources){const a=panel.locator('a[href="'+u+'"]').first();assert.equal(await a.count(),1);await a.scrollIntoViewIfNeeded();assert(await a.isVisible());}
                   const headings=body.locator('h2 a.article-heading-map,h3 a.article-heading-map');
                   const expectedHeadingMaps=await page.evaluate(local=>[...new DOMParser().parseFromString(local,'text/html').querySelectorAll('.article-body h2 a.article-heading-map,.article-body h3 a.article-heading-map')].map(a=>[a.getAttribute('href'),a.getAttribute('aria-label'),a.getAttribute('aria-describedby')]),local);
                   assert.equal(expectedHeadingMaps.length,want.headingMaps);assert.deepEqual(await headings.evaluateAll(es=>es.map(a=>[a.getAttribute('href'),a.getAttribute('aria-label'),a.getAttribute('aria-describedby')])),expectedHeadingMaps);

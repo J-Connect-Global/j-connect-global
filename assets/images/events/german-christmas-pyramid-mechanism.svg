@@ -46,7 +46,7 @@
   </g>
   <!-- Direct labels and leaders -->
   <g fill="#974713" font-size="34">
-    <text x="24" y="287">暖気が</text><text x="24" y="326">上昇</text>
+    <text x="24" y="275">暖気が</text><text x="24" y="326">上昇</text>
   </g>
   <g stroke="#203a40" stroke-width="3.5" fill="none" stroke-linecap="round">
     <path d="M516 212 H493"/>
@@ -54,10 +54,10 @@
     <path d="M505 470 L485 456"/>
     <path d="M215 603 L159 580"/>
   </g>
-  <text x="517" y="158">斜めの</text><text x="517" y="198">羽根</text>
-  <text x="515" y="278">中心</text><text x="515" y="317">軸</text>
-  <text x="523" y="421">円盤が</text><text x="523" y="460">回る</text>
+  <text x="517" y="145">斜めの</text><text x="517" y="198">羽根</text>
+  <text x="515" y="265">中心</text><text x="515" y="317">軸</text>
+  <text x="523" y="408">円盤が</text><text x="523" y="460">回る</text>
   <text x="216" y="613">ろうそく</text>
-  <text x="691" y="613" font-size="29" text-anchor="end" fill="#58686a">模式図</text>
+  <text x="691" y="613" font-size="31" text-anchor="end" fill="#58686a">模式図</text>
 </g>
 </svg>

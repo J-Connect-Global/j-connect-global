@@ -1,0 +1,108 @@
+name: Verify four city galleries, ten explainers and bilingual home links
+on:
+  pull_request:
+    paths: ['.github/workflows/qa-public-review26.yml']
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    if: github.head_ref == 'editorial/public-review26'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - name: Check production HTML, images, navigation and responsive layout
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import {chromium} from '@playwright/test';
+          import assert from 'node:assert/strict';
+          const origin='https://j-connect-global.com';
+          const expected='e8173c4e04a485053c80c24a1a223318a3f1d18c';
+          const manifest=await (await fetch(origin+'/deployment-manifest.json?check='+expected)).json();
+          console.log('Production',manifest.commit_sha,expected);
+          const items=JSON.parse(fs.readFileSync('content/registry/events.json')).filter(i=>/^N0(5[1-9]|60)$/.test(i.id));
+          assert.equal(items.length,10);
+          const credits=JSON.parse(fs.readFileSync('content/article-photo-credits.json')).images.filter(i=>!i.archived).flatMap(i=>i.files);
+          const browser=await chromium.launch({channel:'chrome'});
+          const page=await browser.newPage();
+          await page.route('**/*',route=>new URL(route.request().url()).origin===origin?route.continue():route.abort());
+          const errors=[];
+          const check=(v,s)=>{if(!v)errors.push(s)};
+          const visit=async path=>{
+            const res=await page.goto(origin+path,{waitUntil:'domcontentloaded'});
+            assert.equal(res.status(),200,path);
+          };
+          const sitemap=await (await fetch(origin+'/sitemap.xml')).text();
+          for(const lang of ['ja','en']){
+            const base='/germany/'+lang+'/';
+            const url=i=>i.url.replace('/ja/','/'+lang+'/');
+            await visit(base);
+            const top=await page.locator('.home-news-item').evaluateAll(a=>a.map(e=>e.getAttribute('href')));
+            console.log('Home',lang,top);
+            check(items.slice(0,3).every(i=>top.includes(url(i))),lang+' home');
+            for(const [topic,want] of [['politics',5],['economy',3]]){
+              await visit(base+'events/?news_category='+topic+'#news');
+              await page.waitForTimeout(600);
+              const active=await page.locator('[data-news-card]:visible .news-card-link').evaluateAll(a=>a.map(e=>e.getAttribute('href')));
+              const n=items.filter(i=>active.includes(url(i))).length;
+              console.log(lang,topic,active.length,n);
+              check(n===want,lang+topic);
+            }
+            const ny={id:'E-NY-DE-27',url:'/germany/ja/events/germany-new-year-2026-27/'};
+            for(const item of [ny]){
+              const path=url(item);
+              await visit(path);
+              check(sitemap.includes(path),path+' sitemap');
+              check((await page.locator('h1').count())===1,path+' heading');
+              const body=page.locator('.article-body').first();
+              const isNY=item===ny;
+              if(!isNY)check((await page.locator('.official-source-section a').count())>=item.official_sources.length,path+' sources');
+              check((await body.locator('a[href*="/maps/d/"]').count())===0,path+' check My Maps classification');
+              const diagrams=body.locator('img[src*="/year-end-26/"]');
+              check((await diagrams.count())===(isNY?4:1),path+' diagram');
+              if(isNY){
+                const counts=await body.locator('.article-editorial-photo-gallery').evaluateAll(gs=>gs.map(g=>g.querySelectorAll('figure:has(.article-photo-credit) img').length));
+                console.log('Gallery credits',lang,counts);
+                check(counts.join(',')==='4,4,4,4',path+' gallery');
+                check((await body.locator('a.article-heading-map[href*="google.com/maps/search"]').count())===8,path+' 8 pins');
+              }
+              const stats=await body.evaluate((el,{lang,credits})=>{
+                const cnt=q=>el.querySelectorAll(q).length, copy=el.cloneNode(true);
+                copy.querySelectorAll('style,script,svg,template,noscript').forEach(e=>e.remove());
+                const t=copy.textContent,links=[...el.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')).filter(x=>x&&!x.startsWith('#')),images=[...el.querySelectorAll('img')].filter(e=>!e.closest('a.article-heading-map'));
+                const urls=new Set(images.map(e=>e.getAttribute('src'))),g=cnt('.article-editorial-photo-gallery'),photos=[...urls].filter(u=>credits.includes(u)).length;
+                const meta=q=>document.querySelector(q),ld=[...document.querySelectorAll('script[type="application/ld+json"]')].map(x=>x.textContent).join(' ');
+                return [t.replace(/\s/g,'').length,lang==='en'?t.match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu)?.length:null,cnt('h2'),cnt('h3'),cnt('table'),cnt('tr'),urls.size,urls.size,photos,g,cnt('.article-editorial-photo-gallery img'),cnt('figure'),cnt('svg'),cnt('details'),cnt('video'),cnt('audio'),cnt('iframe'),new Set(links.filter(l=>l.startsWith('/'))).size,new Set(links.filter(l=>l.startsWith('http'))).size,images.filter(i=>!i.alt.trim()).length,links.some(l=>l.includes('google.com/maps'))?'Yes':'No',ld.includes('FAQPage')?'Yes':'No',ld.includes('Article')?'Yes':'No',document.querySelectorAll('link[hreflang]:not([hreflang="x-default"])').length,document.title.length,meta('meta[name=description]').content.length,cnt('li'),meta('.article-hero-image')?'Yes':'No',0,g?'Yes':'No',photos]
+              },{lang,credits});
+              console.log('PUBLICSTATS='+JSON.stringify([item.id,lang,stats]));
+              check(stats[4]>=1,path+' table');
+              check(stats[17]>=2,path+' internal links');
+              check(stats[19]===0,path+' alt');
+              const media=page.locator('.article-hero-image,.article-inline-image-zoom img');
+              check(await media.count()>=2,path+' media');
+              for(const width of [390,768,1440]){
+                await page.setViewportSize({width,height:900});
+                for(const theme of ['light','dark']){
+                  const overflow=await page.evaluate(async theme=>{
+                    document.documentElement.dataset.theme=theme;
+                    await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+                    return document.documentElement.scrollWidth-innerWidth;
+                  },theme);
+                  check(overflow<=1,path+' overflow '+width+' '+theme+' '+overflow);
+                }
+                check(await media.evaluateAll(async imgs=>(await Promise.all(imgs.map(async img=>{img.loading='eager';try{await img.decode();return img.naturalWidth>0}catch{return false}}))).every(Boolean)),path+' image '+width);
+              }
+              console.log('Checked',lang,item.id,await page.title());
+            }
+          }
+          await browser.close();
+          console.log('Findings',errors);
+          assert.deepEqual(errors,[]);
+          JS

@@ -16,7 +16,7 @@
   <text x="244" y="333" font-size="34" text-anchor="middle">Schematic</text>
   <text x="244" y="389" font-size="40" font-weight="700" text-anchor="middle" fill="#9d342b">M+S alone: no</text>
   <text x="504" y="148" font-size="43" font-weight="700">Tread depth</text>
-  <text x="504" y="209" font-size="40" font-weight="600">Legal min.</text>
+  <text x="504" y="209" font-size="40" font-weight="600">Law min.</text>
   <text x="912" y="209" text-anchor="end" font-size="44" font-weight="700">1.6 mm</text>
   <rect x="504" y="226" width="408" height="25" rx="6" fill="#e4eaf0"/>
   <rect x="504" y="226" width="163.2" height="25" rx="6" fill="#184c82"/>

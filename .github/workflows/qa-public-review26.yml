@@ -24,7 +24,7 @@ jobs:
           import {chromium} from '@playwright/test';
           import assert from 'node:assert/strict';
           const origin='https://j-connect-global.com';
-          const expected='e8173c4e04a485053c80c24a1a223318a3f1d18c';
+          const expected='18720c783169edebce8bae690911f45d7739a82e';
           const manifest=await (await fetch(origin+'/deployment-manifest.json?check='+expected)).json();
           console.log('Production',manifest.commit_sha,expected);
           const items=JSON.parse(fs.readFileSync('content/registry/events.json')).filter(i=>/^N0(5[1-9]|60)$/.test(i.id));
@@ -56,7 +56,7 @@ jobs:
               check(n===want,lang+topic);
             }
             const ny={id:'E-NY-DE-27',url:'/germany/ja/events/germany-new-year-2026-27/'};
-            for(const item of [ny]){
+            for(const item of [ny,...items]){
               const path=url(item);
               await visit(path);
               check(sitemap.includes(path),path+' sitemap');

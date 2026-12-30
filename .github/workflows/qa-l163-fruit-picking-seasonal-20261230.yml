@@ -1,0 +1,60 @@
+name: QA only - L163 fruit-picking seasonal update
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-l163-fruit-picking-seasonal-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/l163-fruit-picking-seasonal-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify bilingual L163
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const paths=['germany/ja/living/nrw-fruit-picking-guide/index.html','germany/en/living/nrw-fruit-picking-guide/index.html'];
+          for(const p of paths) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(paths[0],'utf8'),en=readFileSync(paths[1],'utf8');
+          for(const f of ['いちごは5月ごろ、ブルーベリーは6月ごろ','具体的な初日・営業時間・料金は未発表','12月27〜30日','14歳以上・最低1kg','2026年の最低量は1人1kg','BonnstraßeとAachener Straße','2026年8月29日と12月19日']) assert.ok(ja.includes(f),'missing JA '+f);
+          for(const f of ['strawberries to start around May and blueberries around June','exact dates, hours and prices have not been announced','27 to 30 December','minimum age of 14','2026 minimum: 1 kg per person','junction of Bonnstraße and Aachener Straße','29 August and 19 December 2026']) assert.ok(en.includes(f),'missing EN '+f);
+          const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='L163');
+          assert.equal(registry.official_sources.length,20);
+          assert.equal(registry.last_verified,'2026-12-26');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-26');
+          assert.equal(registry.review.next_review_due,'2026-12-31');
+          assert.equal(registry.published_at,'2026-11-29');
+          assert.equal(registry.updated_at,'2026-12-30');
+          for(const p of paths){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of registry.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('L163_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/l163.patch
+          wc -c /tmp/l163.patch
+          if [ "$(wc -c < /tmp/l163.patch)" -le 300000 ]; then
+            printf 'L163_PATCH_START\n'
+            cat /tmp/l163.patch
+            printf 'L163_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

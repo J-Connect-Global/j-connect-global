@@ -1,0 +1,3 @@
+# Bilingual review · N051–N060 · 2026-12-30
+
+Ten reader-first openings, a comparison table and a labelled editorial SVG in each language. Data and examples are distinguished. The waste charge applies to a container before allocation. Fuel prices use different base months. Exhibition hours and the NRW franchise have separate conditions. Lunar diameters use inverse distance. Earnings growth uses same-quarter CPI. City deficits are annual, investment covers two years. Producer prices measure domestic sales. Grant filing precedes an award. Core borrowing is included in the wider total. Each source and review date is recorded on the article.

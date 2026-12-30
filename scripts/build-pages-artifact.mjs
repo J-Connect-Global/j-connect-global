@@ -46,19 +46,39 @@ async function removeHiddenEntries(directory) {
 // break (including between inline links), and never reserialize the document.
 const containers = new Set("body header nav main article section aside footer div ul ol li dl form fieldset details figure table thead tbody tfoot tr".split(" "));
 const sensitive = new Set("pre code textarea script style template noscript xmp listing plaintext iframe title".split(" "));
-export function trimArticleIndentation(html) {
+// Also compact the exact stock markup whose whitespace cannot be content:
+// head metadata, picture's source/img wrappers, and common reader/header
+// controls. Keep arbitrary inline prose, custom controls and quote lines out.
+const headerMarkupClasses = new Map([
+  ["a", new Set(["brand"])],
+  ["label", new Set(["search-box"])],
+  ["span", new Set(["theme-toggle-track", "theme-toggle-icon", "search-icon", "search-btn-icon"])],
+  ["summary", new Set(["header-category-trigger"])],
+  ["button", new Set(["search-btn", "theme-toggle"])],
+]);
+function isSharedMarkupContainer(node, insideHeader) {
+  if (node.tagName === "head" || node.tagName === "picture") return true;
+  const classes = new Set((node.attrs.find(a => a.name === "class")?.value || "").split(/\s+/));
+  if (node.tagName === "a" && node.attrs.some(a => a.name === "data-reader-card") &&
+      (classes.has("reader-footer-card") || classes.has("reader-related-card"))) return true;
+  const allowed = insideHeader && headerMarkupClasses.get(node.tagName);
+  return Boolean(allowed && [...allowed].some(token => classes.has(token)));
+}
+export function trimArticleIndentation(html, {compactSharedMarkup = true} = {}) {
   const ranges = [];
-  function visit(node) {
+  function visit(node, insideHeader = false) {
     if (node.tagName && (node.namespaceURI !== "http://www.w3.org/1999/xhtml" ||
         sensitive.has(node.tagName) || node.attrs.some(a => a.name === "contenteditable" ||
           (a.name === "style" && /white-space/i.test(a.value))))) return;
+    const header = insideHeader || node.tagName === "header";
     for (const child of node.childNodes || []) {
       if (child.nodeName !== "#text") {
-        visit(child);
+        visit(child, header);
         continue;
       }
       const loc = child.sourceCodeLocation;
-      if (!loc || !containers.has(node.tagName)) continue;
+      if (!loc || (!containers.has(node.tagName) &&
+          !(compactSharedMarkup && node.tagName && isSharedMarkupContainer(node, header)))) continue;
       const {startOffset: start, endOffset: end} = loc;
       if (html[start - 1] !== ">" || html[end] !== "<") continue;
       const raw = html.slice(start, end);

@@ -29,6 +29,26 @@ const compact = '<article>\n<div>👪</div>\r\n<a href="/ja/">日本語</a>\n<a 
 assert.equal(trimArticleIndentation(article), compact);
 assert.equal(trimArticleIndentation(compact), compact);
 assert.equal(Buffer.byteLength(article) - Buffer.byteLength(compact), 13);
+// Only the common wrappers are eligible; ordinary inline content and editable
+// or preformatted subtrees keep the original indentation.
+const sharedMarkup = '<!doctype html><html><head>\n    <meta charset="utf-8">\n    <title>Title</title>\n    </head><body>' +
+  '<header><a class="brand">\n    <img alt="Brand">\n    <span>Site</span>\n    </a>' +
+  '<label class="search-box">\n    <span>Search</span>\n    <input>\n    </label></header>' +
+  '<main><a class="reader-related-card" data-reader-card>\n    <div>Card</div>\n    <div>Text</div>\n    </a>' +
+  '<picture>\n    <source media="(max-width: 600px)">\n    <img alt="Picture">\n    </picture>' +
+  '<a class="reader-related-card">\n    <span>Preserve</span>\n    </a>' +
+  '<p><span>\n    <b>Inline</b>\n    <i>Prose</i>\n    </span></p>' +
+  '<div style="white-space: pre"><a data-reader-card class="reader-footer-card">\n    <div>Exact</div>\n    </a></div>' +
+  '<label class="search-box">\n    <span>Custom</span>\n    </label></main></body></html>';
+const sharedExpected = sharedMarkup
+  .replace('<head>\n    ', '<head>\n').replace('charset="utf-8">\n    ', 'charset="utf-8">\n').replace('</title>\n    ', '</title>\n')
+  .replace('<a class="brand">\n    ', '<a class="brand">\n').replace('alt="Brand">\n    ', 'alt="Brand">\n').replace('<span>Site</span>\n    ', '<span>Site</span>\n')
+  .replace('<label class="search-box">\n    ', '<label class="search-box">\n').replace('<span>Search</span>\n    ', '<span>Search</span>\n').replace('<input>\n    ', '<input>\n')
+  .replace('data-reader-card>\n    ', 'data-reader-card>\n').replace('<div>Card</div>\n    ', '<div>Card</div>\n').replace('<div>Text</div>\n    ', '<div>Text</div>\n')
+  .replace('<picture>\n    ', '<picture>\n').replace('media="(max-width: 600px)">\n    ', 'media="(max-width: 600px)">\n').replace('alt="Picture">\n    ', 'alt="Picture">\n');
+assert.equal(trimArticleIndentation(sharedMarkup, {compactSharedMarkup: false}), sharedMarkup);
+assert.equal(trimArticleIndentation(sharedMarkup), sharedExpected);
+assert.equal(trimArticleIndentation(sharedExpected), sharedExpected);
 console.log("Staged article whitespace tests passed.");
 
 const expectedSha = "a".repeat(40);

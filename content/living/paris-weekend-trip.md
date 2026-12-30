@@ -8,7 +8,7 @@ summary: "パリを、セーヌ川、王権、革命、都市改造、多様な�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-27"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 next_review: "2027-01-03"
 canonical_url: "/germany/ja/living/paris-weekend-trip/"
@@ -28,6 +28,18 @@ official_sources:
     url: "https://www.musee-orsay.fr/en/articles/accessibility-services-296252"
   - title: "Musée d’Orsay - Visit"
     url: "https://www.musee-orsay.fr/en/visit"
+  - title: "Louvre - Opening hours, admission and EEA eligibility (checked 2026-12-29)"
+    url: "https://www.louvre.fr/en/visit/hours-admission"
+  - title: "Louvre - Reservations required 19 December 2026–4 January 2027 (checked 2026-12-29)"
+    url: "https://www.louvre.fr/en/reservations-required-from-19-december-2026-to-4-january-2027"
+  - title: "Musée d’Orsay - Christmas programme and New Year’s Day opening (checked 2026-12-29)"
+    url: "https://www.musee-orsay.fr/en/program/whats-on/tours-and-workshops/holidays-orsay-museum-christmas-2026"
+  - title: "Musée d’Orsay - Admission rates and reception renovations (checked 2026-12-29)"
+    url: "https://www.musee-orsay.fr/en/Visit/rates"
+  - title: "Île-de-France Mobilités - 2026 transport fares (checked 2026-12-29)"
+    url: "https://www.iledefrance-mobilites.fr/en/tarifs-titre-de-transport-en-commun-2026"
+  - title: "Île-de-France Mobilités - 2027 transport fares from 1 January (checked 2026-12-29)"
+    url: "https://www.iledefrance-mobilites.fr/en/tarifs-titres-de-transport-en-commun"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。"
 ---
 
@@ -37,9 +49,9 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ## 位置関係と基本ルート
 
-ルーヴル美術館は2026年12月31日は17時閉館です。2027年1月4日までは一部の会員などを除き日時予約が必要です。大みそかに午後の枠を取ったら、優先したい作品を一つ決め、セーヌ川の散歩は見学後に回しましょう。
+2026年12月31日のルーヴル美術館は17時閉館（最終入場16時）。2027年1月1日は休館です。12月19日〜1月4日の開館日は一部の会員・障害のある来館者などの例外を除き、日時予約が必要です。元日はオルセー美術館が開館すると公式の年末年始プログラムで案内されているので、川沿いの散歩と組み合わせる代替案にできます。希望時間の空きと当日の開館条件を確認してください。
 
-[ルーヴルの予約条件と例外](https://www.louvre.fr/en/reservations-required-from-19-december-2026-to-4-january-2027) · [開館時間と入館案内](https://www.louvre.fr/en/visit)
+[ルーヴルの予約条件と例外](https://www.louvre.fr/en/reservations-required-from-19-december-2026-to-4-january-2027) · [開館時間と入館案内](https://www.louvre.fr/en/visit) · [オルセーの年末年始プログラム](https://www.musee-orsay.fr/en/program/whats-on/tours-and-workshops/holidays-orsay-museum-christmas-2026)
 
 ![Gare du Nord、Montmartre、Le Marais、Louvre、Seine川、Eiffel Towerの位置関係を示す観光案内図](/assets/images/living/paris-weekend-trip-guide-map-v2.webp "パリ中心部のエリア・公共交通ルート概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。")
 
@@ -55,6 +67,12 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 | 2日目・午後 | マレまたはモンマルトル | **地区も一つだけ** | カフェと一つの広場で終える |
 
 予約を先に取るのは二日目の美術館だけで十分です。ルーヴルは古代から十九世紀前半までの大きな流れと宮殿建築を見たい人向き、オルセーは印象派、都市改造、鉄道時代を一つの建物で結びたい人向きです。公式サイトでは、日時指定の要否だけでなく、当日の入口、工事、手荷物条件も確認します。
+
+ルーヴルの一般入館料はEEA（欧州経済領域）の国籍・居住条件を満たす人が€22、それ以外が€32です。日本国籍でもドイツの有効な滞在許可証や3か月を超える査証で居住条件を証明できる場合は、EEA料金の対象になり得ます。18歳未満や一定の26歳未満の来館者などには無料条件もありますが、証明書と予約要否を確認してください。
+
+オルセーの一般料金は公式オンライン購入€16、現地購入€14。通常は月曜が休館で、ルーヴルは火曜が休館です。オルセーでは2026年3月10日から2028年夏まで受付エリアの改修が予定されているので、待ち時間や入口の変更を考慮し、公式の来館条件を確認しましょう。
+
+[ルーヴルの開館・入館料とEEA条件](https://www.louvre.fr/en/visit/hours-admission) · [オルセーの公式料金・来館条件](https://www.musee-orsay.fr/en/Visit/rates)
 
 ## セーヌ川は都市の背骨
 
@@ -107,6 +125,10 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ## 交通・予約で必要なこと
 
 ドイツから国際列車で向かう場合は、[鉄道旅行ガイドの国境を越える列車の確認方法](/germany/ja/living/germany-train-travel-guide/#切符は-乗る列車-と-自由度-で選ぶ)で、指定列車、発着駅、払い戻し条件を確認します。空港向け乗車券と市内交通券は同じではないため、到着地から宿までの経路を公式検索へ入力します。
+
+2026年12月31日までと2027年1月1日以降では、交通運賃が変わります。大人の普通運賃（1回）は地下鉄・列車・RERが€2.55から€2.60、バス・トラムが€2.05から€2.10、空港向け専用券が€14.00から€14.90になります。たとえば2027年に市内で地下鉄などの普通券を4回使うと€10.40（空港移動やカード購入費等は別）。乗車区間と乗換条件を確認し、使う券だけを購入すると予算を立てやすくなります。
+
+[2026年の公式運賃表](https://www.iledefrance-mobilites.fr/en/tarifs-titre-de-transport-en-commun-2026) · [2027年1月1日からの公式運賃表](https://www.iledefrance-mobilites.fr/en/tarifs-titres-de-transport-en-commun)
 
 **確認手順**：美術館を一館だけ選び、公式サイトで日時指定、休館日、入口、手荷物条件を確認します。人気施設の非公式転売券や、必要以上の周遊商品を急いで買わないでください。
 

@@ -83,18 +83,14 @@
   "assets/images/events/alaaf-helau-region-map.svg": {
     "アラーフとヘラウの地域の概略図": "Where carnivalgoers say Alaaf or Helau",
     "ケルンとその周りの「アラーフ」の地域を、デュッセルドルフや下ライン地方、ルール地方などの「ヘラウ」の地域が取り囲んでいる様子を示した概略図": "The Alaaf area around Cologne is surrounded by Helau areas including Düsseldorf, the Lower Rhine and parts of the Ruhr.",
-    "掛け声の地図：「アラーフ」と「ヘラウ」": "Carnival calls: Alaaf and Helau",
-    "ケルン周辺のアラーフを、ヘラウの地域が囲む（概略）": "Helau regions surround Cologne’s Alaaf area",
+    "掛け声の地域（概略）": "Carnival calls by region",
     "ヘラウ（Helau）": "Helau",
-    "デュッセルドルフ・下ライン": "Düsseldorf and Lower Rhine",
-    "ヘラウ": "Helau",
+    "デュッセルドルフ": "Düsseldorf",
+    "下ライン地方": "Lower Rhine",
     "ルール地方など": "Ruhr and elsewhere",
     "アラーフ（Alaaf）": "Alaaf",
     "ケルンとその周り": "Cologne area",
-    "デュッセルドルフ": "Düsseldorf",
-    "ケルン": "Cologne",
-    "ライン川": "Rhine",
-    "LVR地域研究所の解説をもとにした概略図です。正確な境界や地図上の位置を示すものではありません。": "Schematic based on the LVR Institute for Regional Studies. Locations and boundaries are approximate."
+    "正確な境界・位置ではありません": "Not exact boundaries or locations"
   },
   "assets/images/events/altersvorsorgedepot-subsidy.svg": {
     "老後資金口座の補助": "Retirement account subsidy",

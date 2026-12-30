@@ -11,7 +11,7 @@ last_verified: "2026-12-26"
 tags: ["健康保険","保険証","A1"]
 canonical_url: "/germany/ja/learn-german/health-insurance-phrases/"
 image_caption: "AI生成の編集イメージ。健康保険の手続きについて相談窓口の職員と会話する人。"
-updated_at: "2026-12-26"
+updated_at: "2026-12-29"
 image: "/assets/img/learn-german/health-insurance-phrases.webp"
 image_alt: "健康保険の手続きについて相談窓口の職員と会話する人"
 image_credit: "J-Connect"
@@ -187,6 +187,12 @@ image_credit: "J-Connect"
 | die Kostenerstattung | 払い戻し |
 | die Rechnung | 請求書 |
 | der Bescheid | 決定通知などの書面 |
+
+## 書面の「受領」「不足」「決定」を読み分ける
+
+次の架空の書面を読んでみましょう。「Ihr Antrag ist eingegangen. Bitte reichen Sie die fehlenden Unterlagen nach.」とあったら、加入や払い戻しが決定したのではなく、申請が届き、不足書類の追加提出を求められている段階です。
+
+返事では「Welche Unterlagen fehlen genau? Bis wann muss ich sie nachreichen?（具体的に何の書類が不足していますか。いつまでに追加提出すればよいですか）」と、書類名と期限を分けて尋ねましょう。実際の提出方法は保険者に確認し、保険番号や診療情報は練習に使わないでください。
 
 ## 関連記事
 

@@ -125,6 +125,12 @@ export async function rehearseWorkersFree({root,site,index,videos,before,after,p
     }
     const unknown=await get('/assets/audio/de/00000000000000000000000000000000.mp3');
     assert.equal(unknown.status,404);await unknown.body?.cancel();
+    // Preserve intentionally retired audio URLs; do not republish obsolete content.
+    for (const id of ["0a7af503136a4cef25200c17a6328d0b","0cc1c582baac34e93a7775a8bfe78bfc","561c89cacf0332e1a83f989ba77f3628","833d6a3c7a0f7789d0ae2972e8560ce5","c39e3bb0037f52a781a89e4355a6cbed","c8a4b8ef2e405362db071bc5e08edf93"]) for (const method of ['GET','HEAD']) {
+      const retired=await get('/assets/audio/de/'+id+'.mp3',{method});
+      assert.equal(retired.status,404,'Retired recording '+id); await retired.body?.cancel();
+    }
+    console.log('Retired audio HTTP 404 checks: 12/12');
     const [pack]=index[sampleAudio[1]];
     await identical('/assets/audio/de/'+pack,'assets/audio/de/'+pack,/octet-stream/);
     console.log('Workers actual stored media HTTP',media.length,'assets,',tests,'cases; new packed audio stays static.');

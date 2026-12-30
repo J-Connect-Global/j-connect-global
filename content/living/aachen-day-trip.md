@@ -8,9 +8,9 @@ summary: "日曜の午前にアーヘンに着いたら、大聖堂を見渡せ�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-28"
-last_verified: "2026-12-26"
-next_review: "2026-12-30"
+updated_at: "2026-12-30"
+last_verified: "2026-12-30"
+next_review: "2027-01-05"
 canonical_url: "/germany/ja/living/aachen-day-trip/"
 related_articles: ["cologne-city-guide", "germany-therme-spa-guide", "aachen-christmas-market-2026-guide", "germany-train-travel-guide"]
 official_sources:
@@ -30,8 +30,8 @@ official_sources:
     url: "https://www.aachener-domschatz.de/highlights/"
   - title: "アーヘン観光局｜中央駅のロッカー（2026年12月15日確認）"
     url: "https://www.aachen-tourismus.de/service/faq/"
-  - title: "ASEAG｜市内の移動を調べるmovAアプリ（2026年12月15日確認）"
-    url: "https://www.aseag.de/mova-app"
+  - title: "ASEAG｜市内交通の経路検索・movAixアプリ（2026年12月30日確認）"
+    url: "https://www.aseag.de/movaix"
   - title: "ASEAG｜バスの経路と停留所（2026年12月15日確認）"
     url: "https://www.aseag.de/service/downloads/plaene"
   - title: "アーヘン市｜歩行者案内とカール大帝の印章（2026年12月15日確認）"
@@ -64,6 +64,14 @@ official_sources:
     url: "https://www.aachen.de/services/presse/pressemitteilungen/2026/dezember/151226-oeffnungszeiten-der-staedtischen-museen/"
   - title: "センター・シャルルマーニュ｜開館時間と入館料（2026年12月28日確認）"
     url: "https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/"
+  - title: "アーヘン大聖堂｜2027年の子ども向けツアー、対象年齢と料金（2026年12月29日確認）"
+    url: "https://www.aachenerdom.de/2026/11/26/domfuehrungen-fuer-kinder-tickets-fuer-2027-ab-sofort-freigeschaltet/"
+  - title: "ASEAG｜大みそか・元日の特別バスダイヤ（2026年12月30日確認）"
+    url: "https://www.aseag.de/aktuelles/detail/so-fahren-die-busse-an-weihnachten-und-silvester"
+  - title: "アーヘン大聖堂｜英語公式案内・特別日程と閉館15分前の最終入場（2026年12月30日確認）"
+    url: "https://www.aachenerdom.de/en/"
+  - title: "アーヘン市｜市庁舎の全館休館日・見学制限（2026年12月30日確認）"
+    url: "https://www.aachen.de/in-aachen-leben/politik-und-verwaltung/aachener-rathaus/?sds=1"
 image_alt: "アーヘン大聖堂の外観"
 image_caption: "旧市街から見たアーヘン大聖堂｜J-Connect編集部撮影"
 image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
@@ -100,7 +108,9 @@ image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
 | 日曜・祝日 | 13:00–17:30 |
 :::
 
-2026年12月31日（木）は大聖堂の観光見学が16:30まで。2027年1月1日（金）は13:00〜16:30です。両日とも最終入場は16:15。元日の午前に着くなら、②エリーゼンブルンネンと④カチホーフの屋外を先に歩き、13時以降に③大聖堂へ。宝物館と大聖堂案内所は12月24〜26日・31日と元日は休館です。12月26日に大聖堂の公式案内で再確認しました。出発前に礼拝による変更も確認してください。
+2026年12月31日（木）は大聖堂の観光見学が16:30まで。2027年1月1日（金）は13:00〜16:30です。大聖堂の英語公式案内は閉館15分前を最終入場としているため、両日とも16:15までが目安です。市の公式案内では⑤市庁舎は両日とも全館休館。元日の午前に着くなら、②エリーゼンブルンネンと④カチホーフの屋外を歩くか、下記の博物館を先に見て、13時以降に③大聖堂へ。宝物館と大聖堂案内所は12月24〜26日・31日と元日は休館です（12月30日再確認）。出発前に礼拝による変更も確認してください。
+
+[大聖堂公式英語案内（最終入場）](https://www.aachenerdom.de/en/) ／ [市庁舎の全館休館日（市公式）](https://www.aachen.de/in-aachen-leben/politik-und-verwaltung/aachener-rathaus/?sds=1)
 
 2027年の元日に雨が降ったら、④カチホーフ西側の市立博物館「センター・シャルルマーニュ」へ。10:00〜18:00で入館無料です。午前に博物館、13時以降に③大聖堂を回れます。12月31日は博物館が休館です。
 
@@ -187,6 +197,14 @@ image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
 
 個人の記念撮影は係員（Domschweizer）に1ユーロを支払います。フラッシュ、三脚、自撮り棒は使えません。トイレは正面入口の手前、ドームホーフにあります。車いすを利用する場合は入口の呼び鈴で係員を呼びます。電動車いすの場合はクレーマー通り側の扉（Krämertür）からの入場になるので、事前に大聖堂に経路を確認してください。
 
+### 小学生と行くなら、子ども向けツアーを選べる
+
+大聖堂には6〜12歳向けの約45分のツアーがあります。集合場所はドームホーフ（Domhof）。子ども1人につき大人1人が同行できます。オンライン手数料込みで子ども4.50ユーロ、大人8.50ユーロです。
+
+2027年は1月17日、2月14日、3月14日、4月18日、5月23日、6月20日、7月11日の各日曜に、15時と16時の回が発表されています（2026年12月29日確認）。空席が保証されているわけではありません。希望の回の空きと案内言語を予約時に確認してください。
+
+[大聖堂の2027年子ども向けツアー日程・予約](https://www.aachenerdom.de/2026/11/26/domfuehrungen-fuer-kinder-tickets-fuer-2027-ab-sofort-freigeschaltet/)
+
 ## ④ カチホーフ｜かつての宮殿の端から端を眺める [Google マップ](https://www.google.com/maps/search/?api=1&query=50.7754323%2C6.0838545)
 
 :::photo-gallery
@@ -234,13 +252,17 @@ image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
 
 ## 出発前と当日朝の確認｜ツアーの集合場所と宝物館の入口
 
-**確認手順**　玉座を見るなら、ツアーの開始1か月前から12時間前までに公式サイトで空席と言語を確認します。残席分の当日券販売と集合場所はヨハネ・パウロ2世通り（Johannes-Paul-II.-Straße）の大聖堂案内所（Dominformation）。②の街の観光案内所とは場所が違います。
+**確認手順**　玉座を見るなら、大聖堂の公式予約では原則として開始1か月前から12時間前までに空席と言語を確認します。ただし観光局のFAQには週末のツアーは金曜14時までに予約する案内もあるため、土日に訪問するなら金曜14時より前に予約画面で空席を確認すると安心です。残席分の当日券販売と集合場所はヨハネ・パウロ2世通り（Johannes-Paul-II.-Straße）の大聖堂案内所（Dominformation）。②の街の観光案内所とは場所が違います。②の案内所は12月31日10:00〜15:00、元日休館です（12月30日確認）。
 
 **確認手順**　宝物館の券も大聖堂案内所で購入します。オンライン販売はありません。向かいのゴシック様式の門「小さな竜の穴」（Kleines Drachenloch）が宝物館の入口です。月曜は10〜14時、火〜日曜は4〜12月が10〜18時、1〜3月は10〜17時。月曜に午後から着くなら、まず宝物館の閉館に間に合うか確認しましょう。
 
-2026年12月24〜26日・31日と2027年1月1日は、宝物館と大聖堂案内所が休みです。元日は大聖堂だけなら13:00〜16:30に観光見学できます（最終入場16:15、礼拝による変更あり）。
+2026年12月24〜26日・31日と2027年1月1日は、宝物館と大聖堂案内所が休みです。元日は大聖堂だけなら13:00〜16:30に観光見学できます（閉館15分前の16:15までを目安に、礼拝による変更あり）。
 
-当日の朝は列車の到着時刻と大聖堂の特別日程を照らし合わせます。歩く距離を短くしたいときは、地元の交通事業者ASEAGのアプリ movA に Aachen Hbf と Elisenbrunnen を入れ、往復それぞれのバス停と発車時刻を確認しましょう。
+当日の朝は列車の到着時刻と大聖堂の特別日程を照らし合わせます。歩く距離を短くしたいときは、地元の交通事業者ASEAGのアプリ movAix に Aachen Hbf と Elisenbrunnen を入れ、往復それぞれのバス停と発車時刻を確認しましょう。
+
+2026年12月31日の市内バスは原則として土曜ダイヤです。23時以降は発車時刻が変わり、年越しの0時ごろから約30分間は運行を休止するため、夜遅い列車への乗り継ぎは余裕を持って計画してください。2027年1月1日のバスは9時ごろから運行を始め、その後は日曜ダイヤになります。元日の朝に中央駅へ着く方は、バスの出発時刻を確認するか、徒歩で旧市街に向かいましょう。市内バスと帰りの列車は別々に確認してください（ASEAG公式、12月30日確認）。
+
+[ASEAGの年末年始バス案内](https://www.aseag.de/aktuelles/detail/so-fahren-die-busse-an-weihnachten-und-silvester)
 
 列車の運行情報は[鉄道旅行ガイド](/germany/ja/living/germany-train-travel-guide/#公式アプリを-切符売り場-だけにしない)、駅で乗り場や遅延について尋ねるときは[旅行で使うドイツ語](/germany/ja/learn-german/travel-german-phrases/#駅でホーム-乗換-遅延を確認する)を参考にしてください。
 

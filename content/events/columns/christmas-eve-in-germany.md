@@ -37,11 +37,14 @@ official_sources:
     url: "https://www.kirchenrecht-ekir.de/document/2956"
   - title: "Visit Düsseldorf：市中心部の特別営業時間（2026年12月24日確認）"
     url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf/faq"
+meta_title: "ドイツのクリスマスイブの過ごし方｜贈り物を開ける時間と招待のマナー"
 ---
 
 # ドイツのクリスマスイブの過ごし方｜贈り物を開ける時間、礼拝、招かれたときのドイツ語
 
 ドイツで「クリスマスにうちにおいで」と誘われたら、まず日付と集まる場所を聞いてみてください。Heiligabend（ハイリヒアーベント）は12月24日のクリスマスイブ。この日の夕方に家族が集まり、ツリーの下で贈り物を開ける家庭があります。翌25日・26日もお祝いの日です。3日間のうち誰といつ会い、何を食べるかは家庭によって違います。
+
+招待状に「zur Bescherung」とあれば、贈り物を開ける時間に招かれています。食事の前か後かは家庭によるので、到着時刻は「Wann soll ich da sein?」と聞くと自然です。
 
 ## ドイツのクリスマスは、24日の夕方から
 

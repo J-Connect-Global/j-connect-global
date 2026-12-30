@@ -15,6 +15,7 @@ related_articles: ["telephone-phrases", "appointment-phrase", "pharmacy-prescrip
 image: "/assets/img/learn-german/shopping-phrases.webp"
 image_alt: "スーパーのレジでカード払いをする女性と買い物袋"
 image_caption: "AI生成の編集イメージ。実在の人物・施設・出来事を記録したものではありません。"
+meta_title: "ドイツ語で買い物｜レジの質問と答え方・返品や配送のフレーズ"
 ---
 
 # ドイツ語の買い物フレーズ｜スーパー・レジ・返品・配送の例文と日本語訳
@@ -22,6 +23,8 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 レジで「Bon dazu?」と聞こえたら、レシートが欲しいときは「Ja, bitte.」、不要なら「Nein, danke.」。袋を頼むときは「Eine Tüte, bitte.」です。
 
 最初の5分は、下の10文から「商品を探す」「支払う」「困ったとき」の一言を選び、声に出してみましょう。次にレジの会話で、店員の質問だけを聞いて答える練習ができます。
+
+レジで「Bon dazu?」と聞かれたら、レシートが必要かという意味です。欲しければ「Ja, bitte.」、不要なら「Nein, danke.」。あとから頼むなら「Kann ich bitte noch den Bon haben?」と言えます。
 
 ## まず覚える10文
 

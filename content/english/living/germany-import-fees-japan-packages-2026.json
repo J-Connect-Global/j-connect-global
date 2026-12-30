@@ -132,5 +132,7 @@
   "EU委任規則2026/2152：取扱手数料の金額": "EU Delegated Regulation 2026/2152: Amount of handling fees",
   "ドイツ税関：郵便・通販荷物と贈り物の案内": "German Customs Authority: Guide on postal and e-commerce parcels and gifts",
   "配達時に請求を受けたら、注文画面の支払い明細と配送会社の請求書を並べてみましょう。関税（Zoll）、輸入消費税（Einfuhrumsatzsteuer）、事業者の立替手数料（Auslagepauschale）を別々に確認します。合計額が似ていても、同じ項目を二度払ったかどうかは内訳を比べないと分かりません。": "If payment is requested on delivery, compare the checkout receipt with the carrier’s invoice. Check customs duty (Zoll), import VAT (Einfuhrumsatzsteuer) and any carrier disbursement charge (Auslagepauschale) separately. Similar totals alone cannot show whether you paid the same charge twice.",
-  "欧州委員会の関税・取扱手数料の説明": "European Commission guidance on duty and handling fees"
+  "欧州委員会の関税・取扱手数料の説明": "European Commission guidance on duty and handling fees",
+  "日本からドイツへの荷物｜関税・輸入消費税・配送会社の手数料の見分け方 | J-Connect Germany": "Parcels from Japan to Germany: customs duty, import VAT and fees | J-Connect Germany",
+  "内訳がなく合計額だけが表示されていたら、配送会社に「Können Sie mir bitte eine Aufschlüsselung der Kosten schicken?」（費用の内訳を送っていただけますか）と依頼できます。問い合わせには追跡番号を添えます。": "If the notice shows only a total, quote the tracking number and ask the carrier “Können Sie mir bitte eine Aufschlüsselung der Kosten schicken?” This asks for an itemised breakdown you can compare with the order receipt."
 }

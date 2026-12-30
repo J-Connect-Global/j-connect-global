@@ -33,8 +33,14 @@
     "図解：J-Connect  |  根拠：連邦両親手当・育児休業法第2条  |  加算・出産手当との調整は含まない概算  |  2026-11-06": "J-Connect · BEEG § 2 · Estimates exclude supplements and offsets for maternity pay · 6 November 2026"
   },
   "assets/images/living/seo/minijob-limit-formula.svg": {
-    "ミニジョブ上限の計算式": "How the minijob earnings limit is calculated",
-    "最低賃金14.60ユーロと法定計算式から、月633ユーロの上限を導く図。": "The statutory formula applied to the €14.60 minimum hourly wage gives a monthly limit of €633."
+    "2027年のミニジョブ月額上限": "2027 minijob earnings limit",
+    "2027年の最低賃金14.60ユーロに130を掛け3で割ると632.66…ユーロ。1ユーロ単位に切り上げて月633ユーロ。": "Multiply the 2027 minimum wage of 14.60 euros by 130 and divide by 3 to obtain 632.66… euros. Round up to the next whole euro: 633 euros per month.",
+    "最低賃金に法定式を適用": "Apply the statutory formula",
+    "14.60 € × 130 ÷ 3": "€14.60 × 130 ÷ 3",
+    "632.66… €": "€632.66…",
+    "1ユーロ単位に切り上げ": "Round up to a whole euro",
+    "月 633 €": "€633 / month",
+    "出典：社会法典第4編第8条・本文の公式情報": "Source: SGB IV § 8 and official information in this guide"
   },
   "assets/images/living/seo/permanent-residence-routes.svg": {
     "永住許可までの5つのルートを比べた図。一般は5年・年金60か月・B1、専門人材は3年・36か月・B1、EUブルーカードは27か月でA1または21か月でB1、ドイツ人の配偶者は3年・B1": "Five settlement permit routes in Germany. The general route normally requires five years, 60 months of pension contributions and B1 German. For skilled workers the standard figures are three years, 36 months and B1. EU Blue Card holders may qualify after 27 months with A1 or 21 months with B1. Spouses of German citizens usually need three years and B1.",
@@ -88,14 +94,13 @@
   },
   "assets/images/living/winter-tires-marking-depth-2026.svg": {
     "タイヤの表示と溝を確認": "Checking tyre markings and tread",
-    "法律上の最低基準と安全上の推奨値は異なります": "Legal minimums and safety recommendations differ.",
+    "Alpineマークは雪山と雪の結晶。M+Sのみでは冬季用タイヤの表示要件を満たさない。棒の長さは法定最低1.6mmと安全推奨4mmの比率。2026年10月20日確認。詳細と例外は記事本文・公式情報を参照。": "The Alpine symbol shows a mountain and snowflake. M+S alone does not meet the winter tyre marking requirement. The bars compare the legal minimum of 1.6 mm with the safety recommendation of 4 mm. Checked 20 October 2026. See the article and official guidance for details and exceptions.",
     "Alpineマーク": "Alpine symbol",
-    "雪山＋雪の結晶": "Mountain and snowflake",
-    "M+Sだけは不可": "M+S alone is insufficient",
+    "M+Sのみは不可": "M+S alone: no",
     "溝の深さ": "Tread depth",
-    "法定最低 1.6mm": "Legal minimum: 1.6 mm",
-    "推奨 4mm以上": "Recommended: 4 mm or more",
-    "J-Connect Germany · 2026年10月20日確認 · 詳細と例外は記事本文・公式情報を参照": "J-Connect Germany · Checked 20 October 2026 · See the article and official guidance for details and exceptions."
+    "法定最低": "Law min.",
+    "推奨": "Advised",
+    "模式図": "Schematic"
   },
   "assets/images/living/berlin-weekend-route.svg": {
     "ベルリン週末旅行のMitte中心ルート図": "A weekend walk through central Berlin",

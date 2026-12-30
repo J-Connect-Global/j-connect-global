@@ -50,11 +50,11 @@
   "旅行の予約や勤務先への休暇申請を確定する前に、学校から配布された年間予定表、学校公式サイト、自治体からの連絡を確認してください。学校行事や教職員研修日なども、州共通カレンダーには掲載されない場合があります。": "Before confirming travel or annual leave, check the calendar sent by your school, its website and any notices from the municipality. School events and staff training days may also be missing from the statewide calendar.",
   "州共通の日程だけでは、休校日が確定しない": "Two calendars for school closures",
   "州共通カレンダー": "Statewide calendar",
-  "— 秋・年末年始・春・夏の ／ 基本となる休暇期間 ／ 公式カレンダーで確認": "— Autumn, Christmas, Easter and summer breaks / statewide dates / consult the official calendar",
+  "— 秋・年末年始・春・夏の基本休暇は公式カレンダーで確認する。": "— Check the official calendar for the dates of autumn, Christmas, Easter and summer breaks.",
   "学校ごとの移動休日": "Additional days chosen by each school",
-  "— NRWのカレンダーでは3日 ／ 具体的な日付は学校ごとに確認 ／ 学校の年間予定表を確認": "— Three days under the NRW calendar / dates set locally / check your school’s annual schedule",
+  "— NRWでは3日の移動休日がある。具体的な日付は学校の年間予定表で確認する。": "— NRW provides three additional days off. Check your school’s annual calendar for the actual dates.",
   "旅行・勤務先への休暇申請は、学校からの案内を確認してから": "Check the school’s own notice before booking travel or requesting leave",
-  "J-Connect制作のオリジナル図｜公式カレンダー確認日：2026年10月26日": "Original graphic by J-Connect. Official calendar checked 26 October 2026.",
+  "J-Connect編集部による整理｜公式カレンダー確認日：2026年10月26日": "Summary by the J-Connect editorial team. Official calendar checked 26 October 2026.",
   "州共通カレンダーに加えて、学校から配布される年間予定表も確認してください。": "Use the annual calendar issued by your school alongside the statewide calendar.",
   "保育施設（Kita）の休園日は、学校休暇と同じとは限りません。学校が休みでも保育施設が通常どおり開いている場合があり、反対に、施設が夏季などに独自の休園期間を設けることもあります。": "Childcare centres (Kitas) do not necessarily follow school holidays. A centre may operate as usual while schools are closed, or set its own closure period in summer or at another time.",
   "仕事の休暇や代替保育を決める前に、学校と保育施設の年間予定を別々に確認しましょう。NRWで保育先を探している場合は、": "Check school and childcare dates separately before arranging time off or alternative care. For help finding childcare in NRW, see our ",
@@ -103,5 +103,7 @@
   "土日休みの家庭では、2027年の春休み中の平日10日のうち、3月26日と29日は法定祝日です。残る8平日は、勤務や学童保育（OGS）の予定を確認してください。5月18日も学校は休みですが、法定祝日ではありません。": "For families with weekends off, two of the ten weekdays in the 2027 Easter school break are public holidays: 26 and 29 March. Check work and after-school care (OGS) arrangements for the other eight weekdays. Schools are also closed on 18 May, which is a regular workday.",
   "登校再開日は通常の月〜金の授業を想定した目安です。": "The return dates assume a standard Monday-to-Friday school timetable.",
   "2026/27年度と2027/28年度には、各学校が決める移動休日が3日あります。うち少なくとも1日はカーニバルなど地域の伝統行事に合わせる日です。学校の年間予定表で実際の日付を確認してください。": "Each school sets three movable holidays in 2026/27 and again in 2027/28. At least one is for a local tradition, which may be Carnival. Check the school calendar for its actual dates.",
-  "最終更新: 2026-12-27": "Last updated: 2026-12-27"
+  "最終更新: 2026-12-27": "Last updated: 2026-12-27",
+  "NRWの学校休暇2026/27年度｜春休み・夏休み・冬休みの日程 | J-Connect Germany": "NRW school holidays 2026/27: Easter, summer and Christmas dates | J-Connect Germany",
+  "学校の年間予定表で「bewegliche Ferientage」を探し、州の一覧に載っていない休校日を家族のカレンダーに追加します。学童を利用する家庭は、同じ日付をOGSの予定表でも確認しましょう。": "Look for bewegliche Ferientage on the school calendar and add these local days off to the statewide dates. If your child attends afternoon care, compare those dates with the OGS calendar too."
 }

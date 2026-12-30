@@ -1,0 +1,7 @@
+# Hamburg New Year visitor planning: partial source review (2026-12-30)
+
+IDs: S-NEW-YEAR-FAMILY and T010. No full source-review date, reviewer or due date changed.
+
+- [Miniatur Wunderland waiting-time guidance](https://www.miniatur-wunderland.de/besuchen/planen/wartezeiten/), directly opened 30 December, states that demand exceeds available tickets during school holidays and warns against spontaneous visits; the forecast above 120 minutes may significantly exceed two hours. The exact date-specific display is not available in the directly retrieved calendar or waiting-time page. Older indexed opening hours are not sufficient to verify the individual 31 December–3 January hours. Align T010 with the family guide and retain the current uncertainty. No present ticket availability asserted.
+- [International Maritime Museum price and information page](https://imm-hamburg.de/preise-infos/), directly opened 30 December: confirms closure 31 December, opening 1 January 10:00–18:00, museum address, adult and two family prices, under-six free admission, adult accompaniment for under-16s, nine decks, recommended 2–3 hours, two lifts and accessible toilet. Use as genuinely actionable indoor alternative; admission availability not checked.
+- Both articles' dates, claims and source references are deliberately limited to the direct evidence above. No new photos or external map IDs; existing galleries unchanged.

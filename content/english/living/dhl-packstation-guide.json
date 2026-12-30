@@ -181,5 +181,7 @@
   "自宅に届かずロッカーへ移された対象の荷物は、DHLに保管期限の2日前まで、元の配達先への再配達を1回申し込めます。DHLによると通常は申込から2営業日以内です。通知上の期限が1月1日なら、12月30日までが申込の目安です。": "For an eligible parcel moved to a locker after a failed home delivery, DHL accepts one redelivery request to the original address up to two days before the collection deadline. DHL says redelivery normally takes place within two working days of the request. If your notification shows 1 January as the deadline, use 30 December as the last day to request redelivery.",
   "最初からロッカーを指定した荷物、配達前に自分で転送した荷物、小型小包（Päckchen）、書状・商品郵便、一部の国際便は再配達の対象外です。対象かどうかはDHLの通知と申込画面で確認してください。保管期限と再配達条件は2026年12月26日に確認しました。": "Redelivery excludes parcels initially addressed to a locker, parcels you redirected before delivery, small packets (Päckchen), letters, merchandise mail and some international shipments. Check your DHL notification and the request form for eligibility. Collection deadlines and redelivery conditions were checked on 26 December 2026.",
   "DHLの再配達対象・申し込み": "DHL redelivery eligibility and request form",
-  "DHL：再配達の条件・申し込み": "DHL: Redelivery conditions and request form"
+  "DHL：再配達の条件・申し込み": "DHL: Redelivery conditions and request form",
+  "DHL Packstationの受け取り方｜不在票・受取コードと画面のない端末 | J-Connect Germany": "DHL Packstation pickup: notification cards, codes and app-only lockers | J-Connect Germany",
+  "荷物を取りに出る前に、通知のPackstation番号と地図の番号を照合します。いつも使う端末と配達先が違うことがあるためです。不在票が入っていた場合は、その票も持参しましょう。": "Match the Packstation number in the delivery notice with the one on the map before leaving home. A redirected parcel may be at a different locker from your usual one. If the driver left a notification card, take it with you."
 }

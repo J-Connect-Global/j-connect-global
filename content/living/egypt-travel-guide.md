@@ -9,7 +9,7 @@ summary: "カイロ・ギザ、ルクソール、アスワンの違いからエ�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/egypt-travel-guide/"
@@ -46,6 +46,20 @@ official_sources:
     url: "https://www.experienceegypt.eg/en/UsefulInfo"
   - title: "DAI：エレファンティネ調査（2026年12月2日確認）"
     url: "https://www.dainst.org/forschung/projekte/elephantine/5234"
+  - title: "エジプト観光・考古省：ギザ地区の入場券と対象外施設（2026年12月30日確認）"
+    url: "https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau/"
+  - title: "EgyMonuments：ギザ地区の公式料金・最終入場（2026年12月30日確認）"
+    url: "https://egymonuments.com/en/locations/details/Pyramids"
+  - title: "エジプト観光・考古省：クフ王の大ピラミッド内部券（2026年12月30日確認）"
+    url: "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/"
+  - title: "EgyMonuments：カルナック神殿の公式料金・最終入場（2026年12月30日確認）"
+    url: "https://egymonuments.com/details/KarnakTemple"
+  - title: "EgyMonuments：王家の谷の公式料金・最終入場（2026年12月30日確認）"
+    url: "https://egymonuments.com/locations/details/ValleyOfKings"
+  - title: "EgyMonuments：公式購入窓口・払い戻し・決済（2026年12月30日確認）"
+    url: "https://egymonuments.com/fAQ"
+  - title: "大エジプト博物館：公式予約・開催時間・入場条件（2026年12月30日確認）"
+    url: "https://tickets.gem.eg/"
 ---
 
 # ドイツから行くエジプト旅行完全ガイド｜カイロ・ルクソール・アスワンの選び方と準備
@@ -100,6 +114,8 @@ Lufthansaの公式案内では、フランクフルト（FRA）〜カイロ（CA
 カイロには複数の博物館があります。エジプト文明博物館（NMEC）は先史時代から現代までの文明の連続性を扱い、王家のミイラ展示も特徴です。古代遺跡だけでは分かりにくい生活や信仰の背景を学ぶ場所として、テーマを決めて見学すると理解が深まります。[NMECの位置](https://www.google.com/maps/search/?api=1&query=National+Museum+of+Egyptian+Civilization)
 
 古いガイド本に載る展示品が今も同じ館にあるとは限りません。大エジプト博物館、タハリール広場のエジプト考古学博物館、NMECは別施設なので、予約する館名と場所を照合してください。撮影禁止の展示室やフラッシュ・三脚の制限にも注意し、案内表示と職員の指示に従いましょう。
+
+大エジプト博物館（GEM）の通常入場にはツタンカーメン展示室、主展示室、クフ王の船の博物館などが含まれます。展示室は通常9:00〜18:00（水・土は21:00まで）、最終入場は閉館1時間前。日時・券種を選んで公式予約画面で当日の料金を確認してください。通常券は指定日時のみ有効で、原則払い戻し・再入場不可です。
 
 ![ピラミッドの表面を構成する大きな石材](/assets/images/living/egypt-editorial-014.webp "ピラミッドの表面を構成する大きな石材（2026年撮影）（撮影：J-Connect編集部）")
 
@@ -165,6 +181,22 @@ Lufthansaの公式案内では、フランクフルト（FRA）〜カイロ（CA
 
 遺跡の一般入場と追加見学、ガイド、送迎、船や車の貸切がそれぞれ別料金になることがあります。「ツアー代に何が含まれるか」を項目で確認する方が、安いという表示だけで選ぶより比較しやすくなります。
 
+### 遺跡の入場料金を旅程で比較する
+
+2026年12月30日に公式案内で確認した、外国籍の成人向け通常券の例です。現地通貨のEGP（エジプト・ポンド）で比較し、旅行日の金額・営業を改めて確認してください。
+
+| 施設 | 成人1人 | 時間・条件 | 注意点 |
+| --- | ---: | --- | --- |
+| ギザ地区（一般入場） | 700 EGP | 通常7:00、最終入場16:00 | クフ王・カフラー王・メンカウラー王のピラミッド内部などは別券 |
+| クフ王の大ピラミッド内部 | 1,000 EGP | 地区入場券も必要 | 狭い通路の追加見学。希望日の公開を確認 |
+| エジプト文明博物館（NMEC） | 550 EGP | 日中9:00〜17:00、窓口16:00まで | 夜間営業は曜日・当日の案内を確認 |
+| カルナック神殿 | 600 EGP | 6:00、最終入場16:00 | 東岸の見学日 |
+| 王家の谷 | 750 EGP | 6:00、冬季の最終入場16:00 | 公開中の王墓・追加券の対象を確認 |
+
+例えばギザ地区・NMEC・カルナック神殿・王家の谷を成人2人で巡る場合、上の通常入場料は合計5,200 EGP。2人とも大ピラミッド内部を追加すると7,200 EGPです。GEM、追加王墓、その他の遺跡、ガイド・移動費は含みません。GEMの通常入場料は予約日と券種で公式予約画面を確認し、展示と追加ショーの料金を混同しないでください。
+
+遺跡公式予約EgyMonumentsのFAQでは、オンラインと現地券売所等でVisa・Mastercardを利用可能と案内し、購入済みの券は払い戻し・取消・紛失時の再発行不可としています。ギザはラマダン中の最終入場15:30、王家の谷は夏季17:00、冬季・ラマダン中16:00と案内されています。早めの到着を計画してください。
+
 ## 入国・安全情報｜古い査証料金を使わない
 
 日本の一般旅券で観光する場合は査証が必要です。エジプト政府のeVisa公式FAQには日本が申請対象として掲載され、2026年12月2日時点で観光の単次eVisaは30米ドル、複数回は65米ドル、旅券は到着時から6か月以上有効であることが案内されています。eVisaの印刷、旅程、宿泊先の資料も準備します。到着査証は別の取得方法なので、eVisaの料金をそのまま当てはめないでください。
@@ -179,7 +211,7 @@ Lufthansaの公式案内では、フランクフルト（FRA）〜カイロ（CA
 
 ## 公式情報・参考ソース
 
-以下はいずれも2026年12月2日確認。
+初回確認は2026年12月2日。下記の料金・見学条件の追加資料とNMECの通常料金は2026年12月30日に部分確認しました。
 
 - [日本外務省：エジプト危険情報（2026年9月11日更新）](https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T082.html)
 - [日本外務省：エジプト安全対策基礎データ](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_094.html)
@@ -195,6 +227,14 @@ Lufthansaの公式案内では、フランクフルト（FRA）〜カイロ（CA
 - [Experience Egypt：文化と食](https://www.experienceegypt.eg/en/home/culture)
 - [Experience Egypt：旅行準備・気候](https://www.experienceegypt.eg/en/UsefulInfo)
 - [DAI：エレファンティネ調査](https://www.dainst.org/forschung/projekte/elephantine/5234)
+
+- [エジプト観光・考古省：ギザ地区の入場券と対象外施設（2026年12月30日確認）](https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau/)
+- [EgyMonuments：ギザ地区の公式料金・最終入場（2026年12月30日確認）](https://egymonuments.com/en/locations/details/Pyramids)
+- [エジプト観光・考古省：クフ王の大ピラミッド内部券（2026年12月30日確認）](https://egymonuments.gov.eg/en/monuments/the-great-pyramid/)
+- [EgyMonuments：カルナック神殿の公式料金・最終入場（2026年12月30日確認）](https://egymonuments.com/details/KarnakTemple)
+- [EgyMonuments：王家の谷の公式料金・最終入場（2026年12月30日確認）](https://egymonuments.com/locations/details/ValleyOfKings)
+- [EgyMonuments：公式購入窓口・払い戻し・決済（2026年12月30日確認）](https://egymonuments.com/fAQ)
+- [大エジプト博物館：公式予約・開催時間・入場条件（2026年12月30日確認）](https://tickets.gem.eg/)
 
 ## まとめ
 

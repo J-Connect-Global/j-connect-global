@@ -14,6 +14,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   dry-run:
+    if: github.event.repository.private == false
     # Public Linux standard runner, no secrets, external deployment or artifact upload.
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -47,3 +48,5 @@ jobs:
       - run: npx --no-install playwright install --with-deps webkit
       - name: Test full candidate using local Workers Static Assets
         run: node scripts/prepare-workers-free.mjs
+
+# Updated full candidate baseline: 5a8ed106141dd89dd8a021562222089b1eeedf5e; no remote deployment.

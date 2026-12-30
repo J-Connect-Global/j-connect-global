@@ -12,9 +12,9 @@ tags: ["クリスマスマーケット","ケルン","デュッセルドルフ","
 status: "published"
 published: true
 published_at: "2026-12-22"
-updated_at: "2026-12-29"
-last_verified: "2026-12-22"
-next_review: "2026-12-30"
+updated_at: "2026-12-30"
+last_verified: "2026-12-30"
+next_review: "2027-01-03"
 canonical_url: "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/"
 official_url: "https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/"
 related_articles: ["cologne-christmas-markets-2026-guide","christmas-markets-duesseldorf","germany-silvester-fireworks-rules","nrw-christmas-opening-hours-2026"]
@@ -25,7 +25,7 @@ official_sources:
     url: "https://hafen-weihnachtsmarkt.de/de/besuch"
   - title: "デュッセルドルフ観光局の年末営業案内（2026年12月23日確認）"
     url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
-  - title: "ケルン大聖堂前の開催期間（2026年12月22日確認）"
+  - title: "ケルン大聖堂前の主催者：2027年版に切替済み（2026年12月30日確認）"
     url: "https://www.koelnerweihnachtsmarkt.com/de/"
   - title: "ホイマルクトの滑走時間・料金（2026年12月23日確認）"
     url: "https://www.heinzels-wintermaerchen.de/eislaufen/"
@@ -33,9 +33,9 @@ official_sources:
     url: "https://www.heinzels-wintermaerchen.de/programm/"
   - title: "Kö on Ice：滑走欄と飲食・Almの祝日営業時間（2026年12月29日確認）"
     url: "https://deg-winterwelt.de/oeffnungszeiten"
-  - title: "ブルク広場の観覧車の年末年始営業時間（2026年12月27日確認）"
+  - title: "ブルク広場の観覧車の年末年始営業時間・料金（2026年12月30日確認）"
     url: "https://www.duesseldorf.riesenrad.info/informationen/"
-  - title: "ウィンター・ヴィレッジの12月26日の営業時間（2026年12月24日確認）"
+  - title: "ウィンター・ヴィレッジの12月26日・27〜30日の営業時間（2026年12月29日確認）"
     url: "https://thewintervillage-dus.de/besucherinfo/"
   - title: "デュッセルドルフ市：12月28日の臨時交通規制（2026年12月27日確認）"
     url: "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2"
@@ -45,10 +45,20 @@ official_sources:
     url: "https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester"
   - title: "KVB：大晦日・元日の運行とドイツァー橋閉鎖時の代替路線（2026年12月29日確認）"
     url: "https://www.kvb.koeln/aktuelles/weihnachten.html"
-  - title: "チョコレート博物館：大晦日・元日の営業時間と最終入館（2026年12月28日確認）"
+  - title: "チョコレート博物館：年末年始・1月4日の開館と月曜休館期間（2026年12月29日確認）"
     url: "https://www.schokoladenmuseum.de/besuch-planen/"
   - title: "Kö on Ice：滑走料金・貸し靴と子ども料金の年齢条件（2026年12月28日確認）"
     url: "https://deg-winterwelt.de/eislaufen"
+  - title: "ケルン市ポータル：ロンカリ広場の2026年会期（2026年12月30日確認）"
+    url: "https://www.koeln.de/weihnachten/weihnachtsmaerkte-koeln/weihnachtsmarkt-am-koelner-dom/"
+  - title: "Im Lichte des Doms主催者：別会場の2027年1月6日までの会期と通常営業時間（2026年12月29日確認）"
+    url: "https://imlichtedesdoms.de/"
+  - title: "ケルン観光局：クーリエンハウスの個別日程（2026年12月29日確認）"
+    url: "https://willkommen.koelntourismus.de/veranstaltungen/weihnachtmarkt-am-kurienhaus"
+  - title: "デュッセルドルフ市：2026/27年の旧市街の花火規制（2026年12月30日確認）"
+    url: "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt"
+  - title: "ケルン市：2026/27年の大聖堂周辺・旧市街の花火規制（2026年12月30日確認）"
+    url: "https://www.stadt-koeln.de/artikel/65003/index.html"
 source_type: "manual"
 image: "/assets/images/events/cologne-heumarkt-real-20261205.webp"
 image_alt: "ケルン旧市街の屋台の間を縫うホイマルクトのスケートリンク"
@@ -58,9 +68,11 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 # クリスマス後も開くマーケット2026｜ケルン・デュッセルドルフの12月24日〜1月10日早見表
 
-クリスマスが終わってからケルンへ行くなら、待ち合わせ場所は大聖堂前よりホイマルクトがおすすめです。大聖堂前の市は12月23日で終了しますが、旧市街のリンクの周りでは、年が明けて1月10日まで屋台の灯りがともります。日本から家族が来る日がもう決まっている方は、下の表からその日の行き先を選んでください。
+クリスマスが終わってからケルンへ行くなら、屋台と滑走を一緒に楽しめるホイマルクトが待ち合わせに便利です。大聖堂前のロンカリ広場（Roncalliplatz）の大きな市場は12月23日で終了しましたが、旧市街のホイマルクトでは年明けの1月10日まで屋台が営業します。大聖堂近くの別会場も含め、訪問日から行き先を選んでください。
 
-## 年末年始に開く市場はどこ？ 元日はケルンの2会場へ
+主催者の大聖堂前市場のサイトは2027年版に切り替わっています。2026年のロンカリ広場の開催期間（11月16日〜12月23日）はケルン市ポータルで確認しました（12月30日確認）。1月6日までのAm Hofの別会場と混同しないようにしましょう。
+
+## 年末年始に開く市場はどこ？ 主要3会場の比較
 
 比較するのはデュッセルドルフ中心部、ケルン旧市街のホイマルクト（Heumarkt）、ケルンのチョコレート博物館前に立つ港の市（Hafen-Weihnachtsmarkt）の3つ。時刻はすべてドイツ現地時間です。
 
@@ -76,7 +88,13 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 | 1/4（月）〜10（日） | 会期終了 | 11:00–21:00 | 会期終了 |
 :::
 
-デュッセルドルフでは店ごとに22時まで延長できる日もあります。全員で食事をするなら表の時間内に。この表はマーケットの屋台の営業時間です。
+デュッセルドルフでは店ごとに22時まで延長できる日もあります。たとえばウィンター・ヴィレッジの主催者は12月27〜30日を11:00〜22:00と案内しています。全員で食事をするなら表の時間内を目安に。この表はマーケットの屋台の営業時間です。
+
+### 大聖堂の近くにもう一つ：1月6日までの小さな市場
+
+ロンカリ広場の市とは別に、Am Hof 23のクーリエンハウス前では、木製の歴史的な建設クレーンの模型を目印にした「Im Lichte des Doms」が開催されています。主催者は2027年1月6日まで、通常は月〜木11:00〜23:00、金〜日10:00〜23:00と案内。飲食中心の小規模会場です。大晦日は観光局の個別日程が10時開場で、主催者の通常の木曜11時開場とは異なるため、12月31日・1月1日の営業時間は出発前に主催者へ確認してください。大晦日の大聖堂周辺は18時ごろから交通規制があります。
+
+[Im Lichte des Domsの公式案内](https://imlichtedesdoms.de/) · [ケルン観光局のクーリエンハウス日程](https://willkommen.koelntourismus.de/veranstaltungen/weihnachtmarkt-am-kurienhaus)
 
 ### デュッセルドルフの観覧車とスケートは別の営業時間
 
@@ -93,9 +111,14 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 | 1/1（金） | 13:00–19:00 | 13:00–18:00 |
 | 1/2（土） | 11:00–21:00 | 11:00–21:00 |
 | 1/3（日） | 11:00–20:00 | 11:00–20:00 |
+| 1/4（月）〜7（木） | 会期終了 | 11:00–20:00 |
+| 1/8（金）〜9（土） | 会期終了 | 11:00–21:00 |
+| 1/10（日） | 会期終了 | 11:00–20:00 |
 :::
 
 観覧車は1月3日、リンクは1月10日まで。Kö on Iceは12月25日は滑走のみで、元日は滑走が13:00〜18:00、飲食スタンドが13:00〜19:00です。Füchschen-Almは両日休業。主催者ページの「Eisbahn & Eisstockschießen」（滑走・アイスストック）の欄と飲食の欄では閉場時刻が異なります。12月31日も滑走は18:00まで、飲食スタンドは19:00までです。観覧車は天候により運行が変わる場合があります。
+
+ブルク広場の観覧車は1人9ユーロ、身長140cm未満の子どもは6ユーロ、3歳以下は無料です（12月30日確認）。例えば大人2人と4歳以上・身長140cm未満の子ども2人なら30ユーロ。家族全員の身長・年齢と天候を確認してから、1月3日までの訪問日を選んでください。
 
 [ブルク広場の観覧車](https://www.duesseldorf.riesenrad.info/informationen/)（12月27日確認） · [Kö on Iceのリンク](https://deg-winterwelt.de/oeffnungszeiten)（12月29日、滑走欄を確認）
 
@@ -172,11 +195,17 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 [旧市街から港までの徒歩ルート](https://www.google.com/maps/dir/?api=1&origin=Heumarkt%2C%20K%C3%B6ln&destination=Schokoladenmuseum%20K%C3%B6ln&travelmode=walking)
 
+31日に出かけるなら、交通規制に加えて花火の規制区域にも注意してください。デュッセルドルフの旧市街の指定区域では、12月31日20:00〜1月1日6:00にカテゴリーF2の花火の携帯・点火が禁止されます。市の案内と現地の標識を確認し、混雑を避けて帰路を確保しましょう。
+
+ケルンでは12月31日18:00〜1月1日5:00、大聖堂周辺は花火類の携帯が禁止され、旧市街の一部・Deutz側のライン川沿い・中心部の橋ではF2の携帯・点火も禁止です。さらに31日と元日の終日、左岸の環状道路Ringe内（道路を含む）では破裂音のみのF2花火の点火が禁止されています。対象区域は市の公式地図で確認してください。
+
+[デュッセルドルフ市の花火規制](https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt) · [ケルン市の花火規制と地図](https://www.stadt-koeln.de/artikel/65003/index.html)
+
 [大晦日の夜の過ごし方と花火のルール](/germany/ja/events/columns/germany-silvester-fireworks-rules/)
 
 ### 雨や強風なら、港では屋内から回る
 
-港の市場とは別に、チョコレート博物館は元日10〜18時、大晦日10〜16時で、最終入館は閉館の1時間前です。大晦日に両方を訪ねる場合は、16時に港へ着く上のプランを前倒しし、博物館を先に15時までに（展示をゆっくり見るならさらに早く）訪れてから市場へ向かいましょう。港の屋台は1月3日で終了し、博物館は1〜3月の月曜日が原則休館なので、1月4日（月）以降は個別の開館日を確認して計画してください。
+港の市場とは別に、チョコレート博物館は元日10〜18時、大晦日10〜16時で、最終入館は閉館の1時間前です。大晦日に両方を訪ねる場合は、16時に港へ着く上のプランを前倒しし、博物館を先に15時までに（展示をゆっくり見るならさらに早く）訪れてから市場へ向かいましょう。港の屋台は1月3日で終了しますが、博物館の公式開館表では1月4日（月）は10〜18時（最終入館17時）。2027年の月曜休館は1月11日〜3月15日と明記されています（12月29日確認）。
 
 [チョコレート博物館の開館時間と入館案内](https://www.schokoladenmuseum.de/besuch-planen/)
 
@@ -199,7 +228,7 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 親の片方だけ滑るなら、ミニグループ券（大人1人＋子ども2人）€18と3人分の貸し靴€17.50、合計€35.50が目安です。滑らない家族と屋台で合流するなら、全員分の入場券を買う前に組み合わせを決めましょう。飲食代・オンライン手数料は含めていません。
 
-1月4日以降に出かけるなら、港へ移動する時間をスケートに回せます。4日は月曜日で、5〜12歳の子どもは入場5ユーロの子どもデー。誰が実際に滑るかを決めてから、家族券と個別券を比べてください。
+1月4日以降に出かけるなら、港へ移動する時間をスケートに回せます。4日は月曜日で、5〜12歳の子どもは入場5ユーロの子どもデー。大人2人（各9.50ユーロ）と8歳・11歳の子ども2人（各5ユーロ）の個別券は計29ユーロ、家族券は24ユーロ。全員の貸し靴24ユーロを加えると53ユーロと48ユーロで、家族券なら5ユーロ節約できます。オンライン手数料・飲食代は別です（12月30日確認）。
 
 ### 8歳と11歳で比べると、デュッセルドルフの子ども料金は8歳だけ
 
@@ -216,13 +245,18 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 - [旧市街の会期・休業日と最寄り駅（2026年12月23日確認）](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/)
 - [港の特別営業時間とアクセス（2026年12月23日確認）](https://hafen-weihnachtsmarkt.de/de/besuch)
 - [デュッセルドルフ観光局の年末営業案内（2026年12月23日確認）](https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf)
-- [ケルン大聖堂前の開催期間（2026年12月22日確認）](https://www.koelnerweihnachtsmarkt.com/de/)
+- [ケルン大聖堂前の主催者：2027年版に切替済み（2026年12月30日確認）](https://www.koelnerweihnachtsmarkt.com/de/)
 - [ホイマルクトの滑走時間・料金（2026年12月23日確認）](https://www.heinzels-wintermaerchen.de/eislaufen/)
 - [旧市街の年末年始プログラム（2026年12月22日確認）](https://www.heinzels-wintermaerchen.de/programm/)
-- [チョコレート博物館：大晦日・元日の営業時間と最終入館（2026年12月28日確認）](https://www.schokoladenmuseum.de/besuch-planen/)
+- [チョコレート博物館：年末年始・1月4日の開館と月曜休館期間（2026年12月29日確認）](https://www.schokoladenmuseum.de/besuch-planen/)
 - [Kö on Ice：滑走料金・貸し靴と子ども料金の年齢条件（2026年12月28日確認）](https://deg-winterwelt.de/eislaufen)
 - [Kö on Ice：滑走欄と飲食・Almの祝日営業時間（2026年12月29日確認）](https://deg-winterwelt.de/oeffnungszeiten)
-- [ブルク広場の観覧車の年末年始営業時間（2026年12月27日確認）](https://www.duesseldorf.riesenrad.info/informationen/)
-- [ウィンター・ヴィレッジの12月26日の営業時間（2026年12月24日確認）](https://thewintervillage-dus.de/besucherinfo/)
+- [ブルク広場の観覧車の年末年始営業時間・料金（2026年12月30日確認）](https://www.duesseldorf.riesenrad.info/informationen/)
+- [ウィンター・ヴィレッジの12月26日・27〜30日の営業時間（2026年12月29日確認）](https://thewintervillage-dus.de/besucherinfo/)
 - [デュッセルドルフ市：12月28日の臨時交通規制（2026年12月27日確認）](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2)
 - [Rheinbahn：大晦日・元日のダイヤ（2026年12月27日確認）](https://www.rheinbahn.de/fahren/verbindungen/weihnachten)
+- [ケルン市ポータル：ロンカリ広場の2026年会期（2026年12月30日確認）](https://www.koeln.de/weihnachten/weihnachtsmaerkte-koeln/weihnachtsmarkt-am-koelner-dom/)
+- [Im Lichte des Doms主催者：別会場の2027年1月6日までの会期と通常営業時間（2026年12月29日確認）](https://imlichtedesdoms.de/)
+- [ケルン観光局：クーリエンハウスの個別日程（2026年12月29日確認）](https://willkommen.koelntourismus.de/veranstaltungen/weihnachtmarkt-am-kurienhaus)
+- [デュッセルドルフ市：2026/27年の旧市街の花火規制（2026年12月30日確認）](https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt)
+- [ケルン市：2026/27年の大聖堂周辺・旧市街の花火規制（2026年12月30日確認）](https://www.stadt-koeln.de/artikel/65003/index.html)

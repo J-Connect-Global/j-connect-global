@@ -55,6 +55,7 @@ official_sources:
     url: "https://dip.bundestag.de/vorgang/verordnung-%C3%BCber-ma%C3%9Fgebende-rechengr%C3%B6%C3%9Fen-der-sozialversicherung-f%C3%BCr-2027-sozialversicherungsrechengr%C3%B6%C3%9Fen-verordnung-2027/340097"
 
 image_url: "/assets/img/events/germany-january-2027-changes-cover-v2.webp"
+meta_title: "ドイツで2027年1月に変わること｜最低賃金・交通費・社会保険・児童手当"
 ---
 
 # 【2027年1月から】ドイツで何が変わる？ 最低賃金・ドイツチケット・社会保険・児童手当まとめ
@@ -62,6 +63,8 @@ image_url: "/assets/img/events/germany-january-2027-changes-cover-v2.webp"
 年末が近づくと、ドイツでは「来年から何が変わるか」というニュースが増えます。この記事では、2027年1月1日前後に変わる制度のうち、ドイツで働く・暮らす日本人に関係が深いものを整理しました。
 
 ただし、すでに決まっているものと、まだ政府案・法案の段階のものが混ざっています。本記事では、各項目の決定状況と確認日を区別して記載します。
+
+家計への影響を確認するなら、12月と1月の給与明細、交通定期券の契約画面、児童手当の通知を手元にそろえます。給与から引かれる項目と、口座から別に支払う項目を分けて比べると二重計上を防げます。
 
 ## まず結論：決定済み／未確定の早見表
 

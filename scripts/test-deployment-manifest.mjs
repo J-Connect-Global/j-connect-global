@@ -2,8 +2,15 @@ import assert from "node:assert/strict";
 import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
-import { compactStagedArticles, trimArticleIndentation, writeDeploymentManifest } from "./build-pages-artifact.mjs";
+import { compactSvgPaths, compactStagedArticles, trimArticleIndentation, writeDeploymentManifest } from "./build-pages-artifact.mjs";
 import { verifyDeploymentSha } from "./verify-deployment-sha.mjs";
+
+const diagram = '<path\n d="m 1,2 l -3.4 5e-2 Z"\n id="path10" />';
+const reduced = '<path d="m1,2l-3.4 5e-2Z" id="path10"/>';
+assert.equal(compactSvgPaths(diagram), reduced);
+assert.equal(compactSvgPaths(reduced), reduced);
+const untouched = '<title>m 1 Z</title><path d="M 1 2" fill="red" id="path4"/>';
+assert.equal(compactSvgPaths(untouched), untouched);
 
 // Protect text content, script data, attributes, and preformatted or editable
 // subtrees while exercising the same staged transformation as production.
@@ -37,6 +44,9 @@ const builtAt = new Date("2026-07-23T10:00:00.000Z");
 const tempDir = await mkdtemp(path.join(os.tmpdir(), "jconnect-deployment-"));
 try {
   const cases = [
+    ["ja/events", article, compact],
+    ["en/events", article, compact],
+    ["ja/living", article, null],
     ["ja/events/news/story", article, compact],
     ["en/events/columns/story", article, compact],
     ["en/events/news/not-an-article", "<main>\n   <p>List</p></main>", null],

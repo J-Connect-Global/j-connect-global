@@ -14,7 +14,7 @@ official_sources:
     url: "https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Update-Fahrplan-2027-14109180"
   - title: "Deutsche Bahn：ハノーファー―ベルリンの迂回・所要時間（2026年12月10日確認）"
     url: "https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065470"
-  - title: "Deutsche Bahn：家族券の商品案内・近郊鉄道を含めた場合の料金（2026年12月12日確認）"
+  - title: "Deutsche Bahn：家族券の料金、販売枠、購入期限と取消条件（2026年12月29日確認）"
     url: "https://www.bahn.de/angebot/kinder/familienticket"
 related_articles: ["germany-train-travel-guide","deutschlandticket-2027-price-consent","cologne-antwerp-direct-ice-2026","deutsche-bahn-delays-why"]
 city: "ドイツ全土"
@@ -27,7 +27,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-19"
-updated_at: "2026-12-12"
+updated_at: "2026-12-29"
 last_verified: "2026-12-12"
 canonical_url: "/germany/ja/events/news/db-2027-timetable-family-ticket/"
 official_url: "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065322"
@@ -40,7 +40,7 @@ image_credit: "AI-generated editorial image / J-Connect"
 
 # DBの2027年ダイヤが予約開始｜家族券99.99ユーロとNRW―ベルリン工事の注意点
 
-Deutsche Bahn（DB）は2027年ダイヤの予約を10月14日に始めました。新ダイヤは2026年12月13日からです。新しい接続だけでなく、家族向けの往復券と、NRWからベルリン方面の工事による所要時間増を一緒に確認しておくと、冬以降の旅行計画を立てやすくなります。
+Deutsche Bahn（DB）は2027年ダイヤの予約を2026年10月14日に始め、同年12月13日に新ダイヤへの切替日を迎えました。「2027年」はダイヤの呼び名で、2027年1月1日から始まるという意味ではありません。ノルトライン＝ヴェストファーレン州（NRW、ケルンやデュッセルドルフのある州）からベルリンへの移動では、家族券の料金と工事による所要時間増を別々に確認しましょう。
 
 ## 今回の実用ポイント
 
@@ -58,7 +58,7 @@ Deutsche Bahn（DB）は2027年ダイヤの予約を10月14日に始めました
 
 ![ケルンの駅を通るICE車両の資料写真](/assets/img/events/cologne-antwerp-direct-ice-2026.webp "2015年撮影。2027年ダイヤの新列車や使用車両を示すものではありません。")
 
-新しい家族券（DB Familienticket）は、最大5人が2等車で利用できる商品です。DBの商品案内では6〜14歳の子どもが少なくとも1人、15歳以上は最大2人という構成を示しています。6歳未満の子どもだけが同行する場合の適用は断定せず、購入画面で確認してください。大人だけのグループには使えません。座席予約も含まれ、10月26日から購入、11月1日から旅行できます。DBは恒常的な商品として導入すると発表しています。[DBの人数・年齢条件](https://www.bahn.de/info/neue-angebote)
+新しい家族券（DB Familienticket）は、ドイツ国内の長距離移動で最大5人が2等車を利用できる商品です。公式案内では、大人2人と子ども3人まで、または大人1人と子ども4人までで、15歳以上は大人に数えます。長距離商品の説明では6〜14歳の子どもを対象としているため、6歳未満の子どもだけが同行する場合は購入画面で適用を確認してください。0〜5歳の子どもも検索時に入力すると、座席予約の対象を確認できます。大人だけのグループには使えず、同行者同士の親族関係は必要ありません。座席予約込みで、2026年10月26日発売・11月1日利用開始です。DBは恒常的な商品として導入すると発表しています。[DBの人数・年齢条件](https://www.bahn.de/info/neue-angebote)
 
 長距離のみの往復99.99ユーロを人数で割ると、条件を満たす家族5人なら約20ユーロ、大人1人と子ども1人の2人なら約50ユーロです。通常の早割で子どもが無料同行できる条件や、BahnCard割引などと比べ、検索結果の総額で判断してください。商品名だけで常に最安とは限りません。
 
@@ -66,11 +66,15 @@ Deutsche Bahn（DB）は2027年ダイヤの予約を10月14日に始めました
 
 また、対象列車、変更・取消条件、希望列車の座席がまとまって取れるかは、実際の購入画面で確認します。往路と復路を同じ旅行として使えるかも、支払い前に見ておきたい点です。
 
+家族券は販売枠が限られ、混雑する列車では購入できない場合があります。DBの案内では旅行開始日の2日前まで購入でき、公式サイト、DB Navigator、有人窓口で取り扱っています。取消は最初の有効日の前日まで、10ユーロの手数料を差し引いたバウチャーでの払い戻しです。年末年始は候補の列車で早めに空席と合計金額を確認し、条件に合わない場合は通常の乗車券や別の発時刻も比較しましょう。
+
+[DB公式｜家族券の販売枠・購入期限・取消条件（2026年12月29日確認）](https://www.bahn.de/angebot/kinder/familienticket)
+
 ## 通勤・通学向けの長距離定期も値下げ
 
 DBは、定期契約ではない長距離の月間券と学生向け月間券を10月21日から25％値下げするとしています。ICEやICを特定区間で繰り返し使う人には、単発券やDeutschlandticketとは別の比較候補になります。
 
-Deutschlandticketは主に地域交通向けで、通常のICE・ICは対象外です。毎日の移動に長距離列車が含まれる場合は、どの区間にどの券が必要かを分けて考えます。
+ドイツの鉄道を初めて利用するなら、ICE・IC・ECなどの長距離列車と、RE・RB・S-Bahnなどの地域列車を区別しましょう。Deutschlandticketは地域交通向けで、通常の長距離列車には使えません（一部区間の例外は時刻検索で確認）。すでに地域交通の有効な券がある場合は、同行者全員の利用区間を確認したうえで、長距離のみの家族券と地域鉄道込みの商品を比較できます。
 
 ## NRW―ベルリンは迂回継続、ブラウンシュヴァイク停車が増加
 
@@ -81,6 +85,8 @@ Deutschlandticketは主に地域交通向けで、通常のICE・ICは対象外�
 ハンブルク―NRW間では、工事に伴い新ダイヤ期間を通じてICE Sprinterが3往復から2往復に減り、一部の発車時刻も変わります。
 
 [DBの12月6日追加発表](https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Update-Fahrplan-2027-14109180)（2026年12月10日確認）。列車ごとの時刻・経路は[DB Navigator・公式検索](https://www.bahn.de/)で確認してください。
+
+帰りの接続も、予定日と目的駅を入れて[ドイツ鉄道のアプリ・乗換案内](/germany/ja/living/germany-train-travel-guide/#公式アプリを-切符売り場-だけにしない)で確認できます。地域列車の区間に既存の定期券を使うなら、購入前に利用区間と[Deutschlandticketの2027年切替条件](/germany/ja/events/news/deutschlandticket-2027-price-consent/)をそれぞれ確認してください。
 
 ## 国際列車は一日320本超へ
 

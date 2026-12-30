@@ -12,6 +12,6 @@
   <ellipse cx="600" cy="474" rx="310" ry="129" fill="#f7d9cf" stroke="#ae4a3d" stroke-width="6" stroke-dasharray="16 10"/>
   <text x="600" y="462" font-size="68" font-weight="700" fill="#892f28">アラーフ（Alaaf）</text>
   <text x="600" y="529" font-size="56" font-weight="600" fill="#692a22">ケルンとその周り</text>
-  <text x="600" y="656" font-size="54" fill="#405a71">位置・境界は概略です</text>
+  <text x="600" y="656" font-size="54" fill="#405a71">正確な境界・位置ではありません</text>
 </g>
 </svg>

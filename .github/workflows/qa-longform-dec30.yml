@@ -1,0 +1,42 @@
+name: Check bilingual longform and measure article bodies
+on:
+  pull_request:
+    paths: ['.github/workflows/qa-longform-dec30.yml','content/**']
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.head_ref == 'editorial/longform-6000-dec30'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Measure both editions
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import {chromium} from '@playwright/test';
+          const browser=await chromium.launch({channel:'chrome'});
+          const page=await browser.newPage({javaScriptEnabled:false});
+          await page.route('**/*',r=>r.abort());
+          for(const row of JSON.parse(fs.readFileSync('content/registry/events.json')).filter(i=>/^N0(5[1-9]|60)$/.test(i.id)||i.id==='E-NY-DE-27')){
+            for(const lang of ['ja','en']){
+              const file=row.url.replace('/ja/','/'+lang+'/').slice(1)+'index.html';
+              await page.setContent(fs.readFileSync(file,'utf8'));
+              console.log('BODY',row.id,lang,await page.locator('.article-body').first().evaluate(el=>{el.querySelectorAll('script,style,svg,template,noscript').forEach(e=>e.remove());return el.textContent.replace(/\s/g,'').length}));
+            }
+          }
+          await browser.close();
+          JS
+      - name: Generated public diff
+        run: |
+          git diff --stat
+          git diff -U1 -- germany assets/data assets/js sitemap.xml | gzip -9 | base64 -w 5000 | sed 's/^/PUBLICDIFF:/'
+      - run: npm run validate

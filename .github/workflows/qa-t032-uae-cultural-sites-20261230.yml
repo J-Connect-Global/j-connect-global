@@ -1,0 +1,58 @@
+name: QA only - UAE cultural sites and advisory framing
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-t032-uae-cultural-sites-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/t032-uae-cultural-sites-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify bilingual T032
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const paths=['germany/ja/living/uae-travel-guide/index.html','germany/en/living/uae-travel-guide/index.html'];
+          for(const p of paths) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(paths[0],'utf8'),en=readFileSync(paths[1],'utf8');
+          for(const f of ['AED 10','AED 70','AED 160','2026年12月30日','レベル2','予約フォームがエラー','現行料金は未確認','鉄器時代']) assert.ok(ja.includes(f),'missing JA '+f);
+          for(const f of ['AED 10','AED 70','AED 160','30 December 2026','Level 2','booking form displayed an error','current prices remain unverified','Iron Age','non-essential travel']) assert.ok(en.includes(f),'missing EN '+f);
+          const r=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='T032');
+          assert.equal(r.official_sources.length,17);
+          assert.equal(r.last_verified,'2026-12-02');
+          assert.equal(r.review.last_reviewed_at,'2026-12-02');
+          assert.equal(r.review.next_review_due,'2027-01-02');
+          assert.equal(r.published_at,'2026-12-02');
+          assert.equal(r.updated_at,'2026-12-30');
+          for(const p of paths){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of r.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('TRAVEL_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/travel.patch
+          wc -c /tmp/travel.patch
+          if [ "$(wc -c < /tmp/travel.patch)" -le 600000 ]; then
+            printf 'TRAVEL_PATCH_START\n'
+            cat /tmp/travel.patch
+            printf 'TRAVEL_PATCH_END\n'
+          fi
+      - run: npm run validate

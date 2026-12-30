@@ -9,7 +9,7 @@ summary: "UAEのドバイとアブダビを歴史・建築・食文化から知�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/uae-travel-guide/"
@@ -18,9 +18,9 @@ image_alt: "ヤシの間にそびえるブルジュ・ハリファ"
 image_caption: "ドバイのブルジュ・ハリファ（2025年撮影）｜J-Connect編集部撮影"
 related_articles: ["jordan-travel-guide", "egypt-travel-guide", "duesseldorf-weekend-trips"]
 official_sources:
-  - title: "日本外務省危険情報（2026年12月2日確認）"
+  - title: "日本外務省危険情報（2026年12月30日再確認）"
     url: "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T066.html"
-  - title: "ドイツ外務省（2026年12月2日確認）"
+  - title: "ドイツ外務省（2026年12月30日再確認）"
     url: "https://www.auswaertiges-amt.de/de/service/laender/vereinigtearabischeemirate-node/vereinigtearabischeemiratesicherheit-202332"
   - title: "日本外務省査証発表（2026年12月2日確認）"
     url: "https://www.mofa.go.jp/press/release/pressite_000001_01332.html"
@@ -36,10 +36,26 @@ official_sources:
     url: "https://visitabudhabi.ae/en/things-to-do/itineraries/5-day-itinerary-abu-dhabi"
   - title: "独UAE関係（2026年12月2日確認）"
     url: "https://www.auswaertiges-amt.de/de/service/laender/vereinigtearabischeemirate-node/bilaterale-beziehungen/202320"
+  - title: "ドバイ交通局：アブラの運賃（2026年12月30日確認）"
+    url: "https://www.rta.ae/wps/portal/rta/ae/public-transport/marine/about-marine"
+  - title: "ドバイ交通局：CR1時刻・運賃（2026年12月30日確認）"
+    url: "https://www.rta.ae/wps/portal/rta/ae/home/promotion/new-marine-routes-abra"
+  - title: "ドバイ交通局：アブラ時刻表（2026年12月30日確認）"
+    url: "https://rta.ae/wps/portal/rta/ae/public-transport/timetable?lang=en"
+  - title: "ドバイ観光局：アル・シンダガ博物館（2026年12月24日確認、現行料金未確認）"
+    url: "https://www.visitdubai.com/en/articles/dubais-top-11-cultural-locations"
+  - title: "シェイク・ザイード・グランド・モスク：公式FAQ（2026年12月30日確認）"
+    url: "https://www.szgmc.gov.ae/en/worshippers/en-v-faqs"
+  - title: "シェイク・ザイード・グランド・モスク：予約案内（2026年12月30日閲覧、フォームエラー）"
+    url: "https://www.szgmc.gov.ae/en/individual-booking"
+  - title: "ルーヴル・アブダビ：料金・展示室時間（2026年12月30日確認）"
+    url: "https://www.louvreabudhabi.ae/en/visit-us"
+  - title: "UNESCO：アル・アインの文化遺産（2026年12月30日確認）"
+    url: "https://whc.unesco.org/en/list/1343"
 ---
 
 # UAE文化ガイド｜ドバイ旧市街・アブダビ・砂漠の暮らしを写真で知る
-UAEには、高層建築だけでなく、交易の町、風を取り込む建築、オアシス、食卓の文化があります。2026年12月2日の確認時点では、日本外務省は全土をレベル2（不要不急の渡航は止めてください）とし、ドイツ外務省も不要不急の旅行を控えるよう案内しています。本記事は渡航を勧める旅行商品案内ではなく、過去の写真と公式資料で文化を理解し、安全状況が改善した将来の検討にも使える資料です。
+UAEには、高層建築だけでなく、交易の町、風を取り込む建築、オアシス、食卓の文化があります。2026年12月30日の再確認でも、日本外務省は全土をレベル2（不要不急の渡航を中止するよう勧告）とし、ドイツ外務省も不要不急の旅行を控えるよう案内しています。本記事は渡航を勧める旅行商品案内ではなく、過去の写真と公式資料で文化を理解し、安全状況が改善した将来の検討にも使える資料です。
 
 
 ## 位置関係と基本ルート
@@ -84,9 +100,9 @@ UAEは七つの首長国からなり、ドバイは国名ではありません�
 
 ### 将来の半日案｜クリークを渡るか、展示を見るか
 
-旧市街の街並みを見たいなら、アル・ファヒディの路地を歩き、Bur Dubai Abra Stationから水上交通CR1で対岸のDeira Old Souqへ。伝統型アブラは片道1人AED 1なので、大人2人が1回渡る運賃はAED 2です。CR1は時刻表にオンデマンドと記載されています。待ち時間を見込み、帰りは往路と同じ船着場を使うか、先に別の帰路を決めておきます。
+安全情報が改善した将来の比較では、アル・ファヒディの路地と、Bur Dubai Abra Station〜Deira Old Souq間を結ぶCR1を一つの組み合わせとして考えられます。ドバイ交通局の2026年12月30日再確認では、伝統型アブラは1人1回AED 1（現金払い）、大人2人の片道はAED 2。CR1はオンデマンド、案内上の運行時間は6:00〜24:00です。実際の運行は当日の公式時刻表で確認が必要です。
 
-展示が目的なら、川を渡る前にアル・シンダガ博物館を主目的に。香りの展示では、香油や香水が暮らしのどんな場面で使われるかに注目できます。公表案内は10〜20時、最終入場19時、大人AED 50。大人2人で入館した場合はAED 100で、船や地下鉄の運賃は別です。ここでは渡航を検討できる状況になった場合の比較として、12月24日に交通と入館案内を確認しました。
+文化を知る資料としてアル・シンダガ博物館の香りの展示では、香油や香水が暮らしのどんな場面で使われたかに注目できます。2026年12月24日の入館案内では10:00〜20:00、最終入場19:00、大人AED 50（2人でAED 100）でしたが、12月30日は公式販売ページの最新料金を取得できませんでした。従来の料金・時間は過去の案内であり、現行の確定条件ではありません。
 
 [ドバイ交通局の船の路線と運賃](https://www.rta.ae/wps/portal/rta/ae/public-transport/marine/about-marine) ／ [観光局の展示・料金案内](https://www.visitdubai.com/en/articles/dubais-top-11-cultural-locations)
 
@@ -96,9 +112,19 @@ UAEは七つの首長国からなり、ドバイは国名ではありません�
 
 ルーヴル・アブダビやカスル・アル・ワタンは、現代の文化施設と国家の歴史表現を知る対象です。建物の外観だけでなく、展示がどんな時代や地域を結びつけているかに注目すると、異なる文明の交流を考えられます。[ルーヴル・アブダビ](https://www.google.com/maps/search/?api=1&query=Louvre+Abu+Dhabi)・[カスル・アル・ワタン](https://www.google.com/maps/search/?api=1&query=Qasr+Al+Watan)
 
+### アブダビの文化施設を資料で比較する
+
+モスクの公式FAQでは、国外からの一般見学者AED 10、Emirates ID保有者AED 5、旅行事業者経由AED 8、礼拝者の直接入場は無料と区別されています。見学受付は土〜木9:00〜20:30、金曜9:00〜11:30と14:30〜20:30。案内される無料の文化ツアーは約30〜45分ですが、一般見学の入場料とは別の扱いです。2026年12月30日にFAQを確認した時点では予約フォームがエラーを表示しており、実際の入場枠は確認できていません。勧告解除後に検討する際は礼拝と見学を区別し、最新案内と服装規定を確認してください。
+
+ルーヴル・アブダビの公式案内は18歳以上AED 70、18歳未満無料とし、展示室は月〜木10:00〜18:30、金〜日10:00〜20:30、最終入場は各閉館30分前と記載しています。ドームの開場時間は展示室とは別です。館内で作品を入れ替える際、一部展示室が閉まることがあります（2026年12月30日確認）。
+
+将来の資料比較として、国外からの一般見学者の大人2人がモスクとルーヴルに1回ずつ入ると仮定すると、掲載料金での計算は2×（10＋70）＝AED 160です。移動費や別の展示・サービスは含みません。これは現時点の予約案内ではなく、勧告解除後も料金と条件を再確認する必要があります。
+
 ## アル・アインと砂漠｜水と暮らしの関係
 
 アル・アインのオアシスやアル・ジャヒリ砦は、海沿いの大都市とは異なる内陸の文化を知る場所です。乾燥地の風景を見るときは、緑が維持される仕組みや集落と水の位置関係にも注目できます。[アル・アイン・オアシス](https://www.google.com/maps/search/?api=1&query=Al+Ain+Oasis)
+
+アル・アインの文化遺産は2011年登録の複数地点からなるUNESCO世界遺産です。ハフィートやヒリの考古遺跡、土を用いた建築、オアシスが、水を確保して定住してきた歴史を示します。ヒリでは鉄器時代にさかのぼるアフラージュ灌漑の例が確認されていますが、現存する水路すべてが同時代のものではありません。文化を読み解くときは木陰だけでなく、井戸、水路、農地、住居の関係を見ると、水資源の管理が暮らしをどう支えたかが分かります。
 
 ![飛行機の窓から見渡す赤みがかった砂漠](/assets/images/living/uae-editorial-203.webp "機窓から見渡す広大な砂漠（撮影：J-Connect編集部）")
 
@@ -134,7 +160,7 @@ UAEを経由する他国旅行でも、空港から出るか、別切り券か�
 
 ## 公式情報・確認日
 
-以下は2026年12月2日確認。査証免除発表は日本外務省の英語版本文でも確認。
+初回資料は2026年12月2日確認。日独外務省の渡航勧告、ドバイ交通局のアブラ案内、アブダビのモスク・美術館、UNESCOの文化遺産情報は2026年12月30日に部分再確認しました。アル・シンダガ博物館の入館案内は12月24日の確認を保持し、現行料金は未確認。査証免除発表は初回の日本外務省英語版本文でも確認しており、今回の全項目再審査は行っていません。
 - [日本外務省危険情報](https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T066.html)
 - [ドイツ外務省](https://www.auswaertiges-amt.de/de/service/laender/vereinigtearabischeemirate-node/vereinigtearabischeemiratesicherheit-202332)
 - [日本外務省査証発表](https://www.mofa.go.jp/press/release/pressite_000001_01332.html)
@@ -144,6 +170,15 @@ UAEを経由する他国旅行でも、空港から出るか、別切り券か�
 - [アブダビ観光局](https://visitabudhabi.ae/en/things-to-do/itineraries/one-day-abu-dhabi-landmark-architecture-tour)
 - [アル・アインを含む公式紹介](https://visitabudhabi.ae/en/things-to-do/itineraries/5-day-itinerary-abu-dhabi)
 - [独UAE関係](https://www.auswaertiges-amt.de/de/service/laender/vereinigtearabischeemirate-node/bilaterale-beziehungen/202320)
+
+- [ドバイ交通局の船の路線と運賃](https://www.rta.ae/wps/portal/rta/ae/public-transport/marine/about-marine)
+- [ドバイ交通局：CR1運行時間と料金](https://www.rta.ae/wps/portal/rta/ae/home/promotion/new-marine-routes-abra)
+- [ドバイ交通局：アブラ時刻表](https://rta.ae/wps/portal/rta/ae/public-transport/timetable?lang=en)
+- [観光局の展示・料金案内](https://www.visitdubai.com/en/articles/dubais-top-11-cultural-locations)
+- [モスク公式FAQ](https://www.szgmc.gov.ae/en/worshippers/en-v-faqs)
+- [モスク予約案内](https://www.szgmc.gov.ae/en/individual-booking)
+- [ルーヴル・アブダビ公式案内](https://www.louvreabudhabi.ae/en/visit-us)
+- [UNESCOアル・アイン文化遺産](https://whc.unesco.org/en/list/1343)
 
 ## まとめ
 

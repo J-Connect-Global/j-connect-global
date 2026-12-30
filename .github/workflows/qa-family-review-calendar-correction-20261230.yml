@@ -1,0 +1,63 @@
+name: QA only - Family guide calendar verification correction
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-family-review-calendar-correction-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/family-review-calendar-correction-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify partial family calendar correction
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/living/germany-new-year-family-trips/index.html','germany/en/living/germany-new-year-family-trips/index.html'];
+          for(const p of expected) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['日別営業時間は未確認','日別営業時間・入場枠の空きは未確認','日別営業時間は12月30日時点','全体の原典確認日・レビュー期限は据え置き']) assert.ok(ja.includes(fragment),'missing JA '+fragment);
+          for(const fragment of ['Daily hours not verified','Daily hours and timed-ticket availability not verified','remain unverified','overall source-review date and deadline are unchanged']) assert.ok(en.includes(fragment),'missing EN '+fragment);
+          for(const fragment of ['2・3日が7時〜翌1時','7〜20時（公式掲載内容を12月30日に再確認）']) assert.ok(!ja.includes(fragment),'unverified hour '+fragment);
+          assert.ok(!en.includes('7 am to 1 am the following day on 2 and 3 January'));
+          const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='S-NEW-YEAR-FAMILY');
+          assert.equal(registry.official_sources.length,26);
+          assert.equal(registry.last_verified,'2026-12-23');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-23');
+          assert.equal(registry.review.next_review_due,'2026-12-30');
+          assert.equal(registry.published_at,'2026-11-29');
+          assert.equal(registry.updated_at,'2026-12-30');
+          assert.equal(registry.review.reviewed_by,'J-Connect編集部');
+          for(const p of expected){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of registry.official_sources)assert.ok(html.includes(s.url),'missing official link '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('FAMILY_REPAIR_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/family-repair.patch
+          wc -c /tmp/family-repair.patch
+          if [ "$(wc -c < /tmp/family-repair.patch)" -le 350000 ]; then
+            printf 'FAMILY_REPAIR_PATCH_START\n'
+            cat /tmp/family-repair.patch
+            printf 'FAMILY_REPAIR_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

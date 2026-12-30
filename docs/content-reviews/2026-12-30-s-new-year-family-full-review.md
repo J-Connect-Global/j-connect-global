@@ -1,6 +1,6 @@
-# S-NEW-YEAR-FAMILY: 2026-12-30 bilingual source review
+# S-NEW-YEAR-FAMILY: 2026-12-30 bilingual partial source review
 
-Reviewed 30 December 2026, Berlin date. Next review 3 January 2027. Published and updated dates unchanged. No live reservation, hotel, fare or price availability was assumed.
+Partial source review on 30 December 2026, Berlin date. Overall last_verified and last_reviewed_at remain 23 December 2026; next review due remains 30 December 2026. Published and updated dates unchanged. The individual Hamburg daily hours and current ticket availability could not be directly confirmed; no indexed snippet is treated as primary verification.
 
 ## Official sources
 1. [bass.schule.nrw｜NRW州学校省の休暇日程](https://bass.schule.nrw/191.htm)
@@ -28,10 +28,10 @@ Reviewed 30 December 2026, Berlin date. Next review 3 January 2027. Published an
 23. [ミニチュア・ワンダーランド｜ベビーカー・荷物預け・見学所要時間の公式FAQ（2026年12月30日確認）](https://www.miniatur-wunderland.de/service/kontakt/kontaktformular-allgemeine-anfrage/)
 24. [ミニチュア・ワンダーランド｜車いすリフトの寸法・重量制限と別入口の案内（2026年12月30日確認）](https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/barrierefreiheit)
 25. [ファンタジアラント｜Maus au Chocolatの利用条件（2026年12月30日確認）](https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/maus-au-chocolat/)
-26. [ミニチュア・ワンダーランド｜英語日別営業カレンダー（2026年12月30日公式掲載記録確認）](https://www.miniatur-wunderland.com/visiting/plan-your-visit/opening-hours/)
+26. [ミニチュア・ワンダーランド｜英語日別営業カレンダー（個別時刻未確認）](https://www.miniatur-wunderland.com/visiting/plan-your-visit/opening-hours/)
 
 - NRW school holidays 23 December–6 January; Phantasialand Wintertraum until 24 January, 31 December 11–18, 1 January closed to general admission, 12–13 January closed. Hotel-program opening and 17:45 show are hotel-program notices, distinct from ordinary 19:50 show. Dated shuttle timetable, cash fare, height and accessibility concessions, route alternatives, ticket and stroller requirements checked. The attraction-specific Maus au Chocolat rules prohibit under 0.90 m and require accompaniment from 0.90 to 1.20 m.
 - Allwetterzoo: holiday hours and cutoffs, Meranti hall, 2,500 m² and animals, family/late-entry tariffs, licence-plate parking payment, city bus holiday schedule, line 14 and accessibility. P4 has ten accessible spaces about 40 m from the entrance; wheelchair deposit and B/H companion rules match. General city timetable is not a promise of a particular line 14 departure.
 - Hamburg: admission prices and height threshold, family facilities, stroller cloakroom and duration, three ticket allocations, accessibility, airport and model descriptions. Airport narrative describes 45 self-moving aircraft; fact box lists 52 aircraft total. We attribute the former count, not aircraft types or total models. Visitor parking 44 places, €2/h max €20/day; alternate heights 1.95 m and 2.1 m. Alternative garage fees and availability not verified. Staff operate entrance lift; solo visitors call the posted number. Rear entrance requires arrangement.
-- Dynamic calendar: direct rendered booking availability unavailable. Official indexed German booking snapshot from 29 December and English calendar retrieved 30 December confirm 31 December 7–20, 1 January 10–01, 2 January 7–01; German calendar also includes 3 January 7–01. Published hours, not present slot availability, explicitly caveated in both languages.
+- Dynamic calendar: directly opened official German and English calendar pages on 30 December, but the individual date entries for 31 December to 3 January could not be directly extracted/verified. Search-indexed snippets are not primary verification. Both language tables and article paragraphs mark hours and ticket availability as unverified. Removed numeric opening-hour assertions from the current guidance; retained official calendar link. Overall status/date/expiry unchanged.
 - Itineraries, weather fallback and calculated admission examples are editorial advice, not guaranteed schedules. Historical photos/captions unchanged; no scoring changes. Japanese and English changes aligned.

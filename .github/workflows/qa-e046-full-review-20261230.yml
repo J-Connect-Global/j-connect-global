@@ -1,0 +1,61 @@
+name: QA only - E046 winter markets full source review
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-e046-full-review-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/e046-full-review-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify E046 bilingual sources and prices
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/events/nrw-christmas-markets-after-christmas-2026/index.html','germany/en/events/nrw-christmas-markets-after-christmas-2026/index.html'];
+          for(const p of expected) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['2027年版に切り替わっています','身長140cm未満','30ユーロ','53ユーロと48ユーロ']) assert.ok(ja.includes(fragment),'missing JA '+fragment);
+          for(const fragment of ['switched to the 2027 edition','under 140 cm tall','cost €30','€53 and €48']) assert.ok(en.includes(fragment),'missing EN '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='E046');
+          assert.equal(registry.official_sources.length,20);
+          assert.equal(registry.last_verified,'2026-12-30');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-30');
+          assert.equal(registry.review.next_review_due,'2027-01-03');
+          assert.equal(registry.published_at,'2026-12-22');
+          assert.equal(registry.updated_at,'2026-12-30');
+          assert.ok(registry.review.reviewed_by.includes('公式20出典'));
+          for(const p of expected){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of registry.official_sources)assert.ok(html.includes(s.url),'missing official link '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('E046_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/e046.patch
+          wc -c /tmp/e046.patch
+          if [ "$(wc -c < /tmp/e046.patch)" -le 350000 ]; then
+            printf 'E046_PATCH_START\n'
+            cat /tmp/e046.patch
+            printf 'E046_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

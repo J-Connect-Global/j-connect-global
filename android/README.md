@@ -1,0 +1,23 @@
+# J-Connect Germany Android候補（TWA）
+
+既存の日英PWAをブラウザーのTrusted Web Activityから利用する候補。WebViewや独自ログイン、権限追加、データ移行は行わない。現行のサイトとPWA配布は維持。日本語トップを開き、既存のサイト言語切替で英語版も利用できる。ブラウザー実装によっては通常Custom Tabへフォールバックする。
+
+- Android 7.0 (API 24) 以降を候補とする。
+- 仮の本番package: `com.jconnectglobal.germany`。公開前に既存配布・登録との重複がないことを確認する。QAは `com.jconnectglobal.germany.qa`。
+- Gradle 8.13、JDK17、SDK36、Build Tools36.0.0、公式Android Browser Helper 2.8.0。CIは公開repoの無料標準runnerでビルド・lint・QA署名検証・未署名APK/AABのみ保存。リリース署名や配布は行わない。
+- `android/` はサイト配備の既存allowlist外。実Web、広告承認、DNS、Cloudflareの変更なし。
+
+## 無料配布の順序
+
+1. 正規CIとAndroid候補CIの合格、APK/AABのpackage・version・ハッシュを照合。実機でもQAの起動、戻る、言語、同意、My、音声・動画、外部リンク、更新を確認（エミュレーターは実機と区別）。
+2. **既存Androidリリース鍵がある場合は必ず継続使用。** 初回の場合だけ、オーナーのWindowsでAndroid用鍵を作成し、安全なバックアップを持つ。広告承認用Ed25519鍵は絶対に流用しない。鍵・パスワードをGit、チャット、CIログへ貼らない。
+3. オーナー側のAndroid SDKで `sign-release.ps1` を使用して未署名APKのCI SHA-256・証明書SHA-256を照合して署名する。パスワードは端末の入力時のみ。出力の `assetlinks.candidate.json` は公開証明書フィンガープリントのみ。候補のJSONを現在のサイトに勝手に置かない。
+4. 新規の正式な `/.well-known/assetlinks.json` 配信は現行配備処理の隠しファイル除去・allowlistを検証した別PRで行う。正規CI・本番SHA・HTTPS JSON・同一署名の実機TWA確認後にのみ、対応する署名済みAPKとSHA-256を提供。テストキーのAPKは本番配布禁止。
+5. Google Play新規登録やDeveloper Consoleの有料登録、本人確認や規約同意の代行は禁止。既存の無料PWAが即利用可能で、APK直接配布は地域・端末の開発者確認要件と安全性を確認できた場合のみ。公開配布条件を満たせなければPWAを維持する。無償でも利用者に端末の保護機能の無効化を求めない。
+
+公式参照:
+- https://developer.android.com/develop/ui/views/layout/webapps/trusted-web-activities
+- https://github.com/GoogleChrome/android-browser-helper
+- https://developer.android.com/studio/publish/app-signing
+- https://support.google.com/googleplay/android-developer/answer/6112435
+- https://support.google.com/android-developer-console/answer/16604405

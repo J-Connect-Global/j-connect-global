@@ -652,7 +652,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-26",
     "tags": [
       "アーヘン",
@@ -707,8 +707,8 @@
         "url": "https://www.aachen-tourismus.de/service/faq/"
       },
       {
-        "title": "ASEAG｜市内の移動を調べるmovAアプリ（2026年12月15日確認）",
-        "url": "https://www.aseag.de/mova-app"
+        "title": "ASEAG｜市内交通の経路検索・movAixアプリ（2026年12月30日確認）",
+        "url": "https://www.aseag.de/movaix"
       },
       {
         "title": "ASEAG｜バスの経路と停留所（2026年12月15日確認）",
@@ -777,6 +777,10 @@
       {
         "title": "アーヘン大聖堂｜2027年の子ども向けツアー、対象年齢と料金（2026年12月29日確認）",
         "url": "https://www.aachenerdom.de/2026/11/26/domfuehrungen-fuer-kinder-tickets-fuer-2027-ab-sofort-freigeschaltet/"
+      },
+      {
+        "title": "ASEAG｜大みそか・元日の特別バスダイヤ（2026年12月30日確認）",
+        "url": "https://www.aseag.de/aktuelles/detail/so-fahren-die-busse-an-weihnachten-und-silvester"
       }
     ],
     "disclaimer_type": "tourism",

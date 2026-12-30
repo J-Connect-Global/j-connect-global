@@ -1,0 +1,115 @@
+name: Public DNS TLS read-only migration QA (NO DEPLOY)
+on:
+  push:
+    branches: [qa/954-public-dns-tls-20261230]
+    paths: [.github/workflows/qa-954-public-dns-tls.yml]
+permissions: {}
+jobs:
+  public-check:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Compare public DNS, HTTPS, manifest and bilingual routes without credentials
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures, json, re, ssl, urllib.request, urllib.parse, urllib.error
+          from html.parser import HTMLParser
+          from datetime import datetime, timezone
+          D = "j-connect-global.com"
+          expected_sha = "c957a70a4db39dd3b529f3064b5b4fd99c65daa6"
+          endpoints = {"google": "https://dns.google/resolve", "cloudflare": "https://cloudflare-dns.com/dns-query"}
+          names = {
+              ("NS", D): 2, ("A", D): 4, ("CNAME", "www."+D): 1,
+              ("CNAME", "send.auth."+D): 1, ("CNAME", "rsend.auth."+D): 1,
+              ("MX", D): 3, ("TXT", D): 3, ("TXT", "zmail._domainkey."+D): 1,
+              ("TXT", "resend._domainkey.auth."+D): 1, ("TXT", "_acme-challenge."+D): 2
+          }
+          types = {"NS":2, "A":1, "CNAME":5, "MX":15, "TXT":16}
+          hdr = {"User-Agent":"J-Connect public migration verification", "Accept":"application/dns-json", "Cache-Control":"no-cache"}
+          def normalize(kind, v):
+              if kind == "TXT":
+                  return re.sub(r'"\s*"', '', v.strip('"')).strip()
+              return v.strip().rstrip(".").lower()
+          def query(provider, key):
+              kind, name = key
+              url = endpoints[provider]+"?"+urllib.parse.urlencode({"name":name,"type":kind})
+              req = urllib.request.Request(url, headers=hdr)
+              with urllib.request.urlopen(req,timeout=12) as res:
+                  data = json.load(res)
+              if data.get("Status") != 0:
+                  raise RuntimeError("DNS status "+str(data.get("Status")))
+              return sorted(normalize(kind,a["data"]) for a in data.get("Answer",[]) if a.get("type")==types[kind])
+          print("UTC",datetime.now(timezone.utc).isoformat())
+          failures = []
+          dns = {}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              futures = {pool.submit(query,p,k):(p,k) for p in endpoints for k in names}
+              for f in concurrent.futures.as_completed(futures):
+                  p,k=futures[f]
+                  try: dns[p,k]=f.result()
+                  except Exception as e: failures.append(f"DNS {p} {k}: {type(e).__name__}")
+          total=0
+          known = {
+              ("NS",D):sorted(["celine.ns.cloudflare.com","george.ns.cloudflare.com"]),
+              ("A",D):sorted(["185.199.108.153","185.199.109.153","185.199.110.153","185.199.111.153"]),
+              ("CNAME","www."+D):["j-connect-global.github.io"],
+              ("CNAME","send.auth."+D):["send.forge.rmta.net"],
+              ("CNAME","rsend.auth."+D):["rsend-euw1.forge.rmta.net"],
+              ("MX",D):sorted(["10 mx.zoho.eu","20 mx2.zoho.eu","50 mx3.zoho.eu"])
+          }
+          for k,n in names.items():
+              g,c=dns.get(("google",k),[]),dns.get(("cloudflare",k),[])
+              ok=len(g)==len(c)==n and g==c and (k not in known or g==known[k])
+              if k==("TXT",D):
+                  ok=ok and all(any(x.startswith(prefix) for x in g) for prefix in ("v=spf1 include:zohomail.eu","google-site-verification=","zoho-verification="))
+              if k==("TXT","zmail._domainkey."+D):
+                  ok=ok and any("v=DKIM1" in x and "p=" in x for x in g)
+              if k==("TXT","resend._domainkey.auth."+D):
+                  ok=ok and any("p=" in x for x in g)
+              print("DNS",k[0],k[1],"counts",len(g),len(c),"match",ok)
+              if ok and k[0]!="NS": total+=n
+              if not ok: failures.append("DNS mismatch "+str(k))
+          print("PUBLIC_RECORD_MATCH_COUNT",total,"/17 (TXT values not logged; matched across resolvers)")
+          class Meta(HTMLParser):
+              def __init__(self): super().__init__(); self.canonical=None; self.lang=None
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=="html": self.lang=a.get("lang")
+                  if tag=="link" and a.get("rel")=="canonical": self.canonical=a.get("href")
+          def get(url):
+              req=urllib.request.Request(url,headers={"User-Agent":"J-Connect public migration verification","Cache-Control":"no-cache"})
+              with urllib.request.urlopen(req,timeout=15,context=ssl.create_default_context()) as res:
+                  return res.status,res.geturl(),res.read(4_000_000)
+          def page(lang):
+              url="https://"+D+"/germany/"+lang+"/"
+              status,final,body=get(url)
+              p=Meta();p.feed(body.decode("utf-8"))
+              ok=status==200 and final==url and p.canonical==url and p.lang and p.lang.startswith(lang)
+              print("HTTPS canonical",lang,status,final,"match",bool(ok))
+              if not ok: failures.append("HTTPS canonical "+lang)
+          for lang in ("ja","en"):
+              try: page(lang)
+              except Exception as e: failures.append("HTTPS "+lang+" "+type(e).__name__)
+          try:
+              status,final,body=get("https://www."+D+"/germany/ja/")
+              print("WWW HTTPS",status,final)
+              if status!=200 or not final.startswith("https://"): failures.append("WWW HTTPS")
+          except Exception as e: failures.append("WWW HTTPS "+type(e).__name__)
+          try:
+              status,final,body=get("https://"+D+"/deployment-manifest.json?deployment_check=qa954-20261230")
+              m=json.loads(body); sha=m.get("commit_sha","")
+              print("PRODUCTION_MANIFEST",sha,"built",m.get("built_at"),"equals prior main",sha==expected_sha)
+              if status!=200 or not re.fullmatch(r"[a-f0-9]{40}",sha): failures.append("manifest invalid")
+          except Exception as e: failures.append("manifest "+type(e).__name__)
+          try:
+              get("https://"+D+"/germany/ja/qa-954-nonexistent-20261230/")
+              failures.append("missing URL not 404")
+          except urllib.error.HTTPError as e:
+              print("UNKNOWN_URL_HTTP",e.code)
+              if e.code!=404: failures.append("missing URL status "+str(e.code))
+          except Exception as e: failures.append("missing URL "+type(e).__name__)
+          print("FAILURES",json.dumps(failures))
+          if failures: raise SystemExit(1)
+          PY

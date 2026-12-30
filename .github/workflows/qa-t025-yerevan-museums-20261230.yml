@@ -1,4 +1,4 @@
-name: QA only - Yerevan museum visit
+name: QA only - Armenia and Kenya travel updates
 on:
   pull_request:
     types: [opened, synchronize]
@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci --ignore-scripts
-      - name: Build and verify bilingual T025
+      - name: Build and verify bilingual T025 and T026
         run: |
           npm run build || { node scripts/build-english.mjs --missing; exit 1; }
           node --input-type=module <<'JS'
@@ -41,18 +41,31 @@ jobs:
           assert.equal(registry.published_at,'2026-12-02');
           assert.equal(registry.updated_at,'2026-12-30');
           for(const p of paths){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of registry.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
+          const kp=['germany/ja/living/kenya-travel-guide/index.html','germany/en/living/kenya-travel-guide/index.html'];
+          for(const p of kp) assert.ok(changed.includes(p),'changed generated article '+p);
+          const kja=readFileSync(kp[0],'utf8'),ken=readFileSync(kp[1],'utf8');
+          for(const f of ['公園入園料を具体的に比較する','360 USD','520 USD','1,500 KES','12時間券','6:00〜18:00','現金不可']) assert.ok(kja.includes(f),'missing Kenya JA '+f);
+          for(const f of ['USD 360','USD 520','KES 1,500','12-hour ticket','06:00 to 18:00','Cash payments are not accepted']) assert.ok(ken.includes(f),'missing Kenya EN '+f);
+          const kr=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='T026');
+          assert.equal(kr.official_sources.length,19);
+          assert.equal(kr.last_verified,'2026-12-02');
+          assert.equal(kr.review.last_reviewed_at,'2026-12-02');
+          assert.equal(kr.review.next_review_due,'2027-01-02');
+          assert.equal(kr.published_at,'2026-12-02');
+          assert.equal(kr.updated_at,'2026-12-30');
+          for(const p of kp){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of kr.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
           for(const path of changed) {
             const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
             const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
-            console.log('T025_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+            console.log('TRAVEL_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
           }
           JS
           git diff --check
-          git diff --binary --unified=0 > /tmp/t025.patch
-          wc -c /tmp/t025.patch
-          if [ "$(wc -c < /tmp/t025.patch)" -le 300000 ]; then
-            printf 'T025_PATCH_START\n'
-            cat /tmp/t025.patch
-            printf 'T025_PATCH_END\n'
+          git diff --binary --unified=0 > /tmp/travel.patch
+          wc -c /tmp/travel.patch
+          if [ "$(wc -c < /tmp/travel.patch)" -le 300000 ]; then
+            printf 'TRAVEL_PATCH_START\n'
+            cat /tmp/travel.patch
+            printf 'TRAVEL_PATCH_END\n'
           fi
       - run: npm run validate

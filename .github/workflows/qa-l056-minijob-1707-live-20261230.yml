@@ -76,7 +76,22 @@ jobs:
                   console.log('DIAGRAM_DIM',JSON.stringify({id:spec.id,width,...dim}));
                   assert(dim.width>0&&dim.height>0&&dim.natural>0&&dim.naturalHeight>0&&dim.alt.trim().length>0&&!dim.fallback,spec.id+' diagram visible and decoded');
                   assert.equal(new URL(dim.currentSrc).pathname,'/'+spec.asset,spec.id+' actual image resource');
-                  assert.equal(dim.zoom,'/'+spec.asset,spec.id+' exact full-size accessible link');assert.equal(dim.zoomTarget,'_blank');
+                  assert.equal(dim.zoom,'/'+spec.asset,spec.id+' exact full-size accessible link');
+                  const trigger=diagram.locator('..');
+                  await trigger.click();
+                  const dialog=page.locator('#jc-article-image-dialog[open]');
+                  await dialog.waitFor({state:'visible',timeout:10000});
+                  const full=dialog.locator('.jc-article-lightbox-canvas img');
+                  await full.waitFor({state:'visible',timeout:10000});
+                  assert(await full.evaluate(async(e,asset)=>{await e.decode();return e.naturalWidth===1200&&e.naturalHeight===675&&new URL(e.currentSrc).pathname==='/'+asset;},spec.asset),spec.id+' exact decoded lightbox image');
+                  const actualButton=dialog.getByRole('button',{name:spec.lang==='ja'?'原寸表示':'Actual size',exact:true});
+                  await actualButton.click();
+                  assert.equal(await actualButton.getAttribute('aria-pressed'),'true');
+                  assert(await full.evaluate(e=>e.getBoundingClientRect().width>=1199),spec.id+' actual-size image width');
+                  await dialog.getByRole('button',{name:spec.lang==='ja'?'画像を閉じる':'Close image',exact:true}).click();
+                  await dialog.waitFor({state:'hidden'});
+                  assert(await trigger.evaluate(e=>document.activeElement===e),spec.id+' focus restored');
+                  console.log('ZOOM_OK',JSON.stringify({id:spec.id,width}));
                   const svgPage=await browser.newPage({viewport:{width:1200,height:675}});
                   try{
                     const sr=await svgPage.goto(origin+'/'+spec.asset+'?qa='+Date.now(),{waitUntil:'load'});assert(sr?.ok());

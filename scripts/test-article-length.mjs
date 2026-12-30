@@ -1,0 +1,12 @@
+import assert from "node:assert/strict";
+import { bodyLength, checkPair } from "./article-length.mjs";
+
+const page = text => '<header>Outside</header><div class="article-body content">' + text +
+  ' <svg><text>label</text></svg><script>hidden</script><span hidden>more</span></div>';
+const pair = (ja, en) => lang => lang === "ja" ? page("字".repeat(ja)) : page("x".repeat(en));
+assert.equal(bodyLength(page("日　A &amp;\n😊")), 4);
+assert.deepEqual(checkPair("new", pair(6000, 6000)), []);
+assert.match(checkPair("new", pair(5999, 9000))[0], /ja: 5999/);
+assert.match(checkPair("new", pair(9000, 5999))[0], /en: 5999/);
+assert.equal(checkPair("old", pair(5999, 5999), ["ja"]).length, 1);
+assert.equal(checkPair("missing", lang => lang === "ja" ? null : "<main></main>").length, 2);

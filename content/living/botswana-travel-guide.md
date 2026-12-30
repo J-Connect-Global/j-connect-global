@@ -9,7 +9,7 @@ summary: "ボツワナのオカバンゴとチョベを比較。ドイツから�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/botswana-travel-guide/"
@@ -18,17 +18,17 @@ image_alt: "水辺に集まって水を飲むゾウの群れ"
 image_caption: "水辺に集まるゾウの群れ｜J-Connect編集部撮影"
 related_articles: ["namibia-travel-guide", "south-africa-travel-guide", "zambia-travel-guide", "duesseldorf-weekend-trips"]
 official_sources:
-  - title: "ボツワナ観光局：気候（2026年12月2日確認）"
+  - title: "ボツワナ観光局：気候（2026年12月30日確認）"
     url: "https://www.botswanatourism.co.bw/index.php/climate"
-  - title: "日本外務省（査証・旅券・家族旅行）（2026年12月2日確認）"
+  - title: "日本外務省（査証・旅券・家族旅行）（2026年12月30日確認）"
     url: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_296.html"
-  - title: "ドイツ外務省（安全）（2026年12月2日確認）"
+  - title: "ドイツ外務省（安全）（2026年12月30日確認）"
     url: "https://www.auswaertiges-amt.de/de/service/laender/botsuana-node/botsuanasicherheit-219522"
-  - title: "UNESCO（オカバンゴ）（2026年12月2日確認）"
+  - title: "UNESCO（オカバンゴ）（2026年12月30日確認）"
     url: "https://whc.unesco.org/en/list/1432/"
-  - title: "UNESCO（ツォディロ）（2026年12月2日確認）"
+  - title: "UNESCO（ツォディロ）（2026年12月30日確認）"
     url: "https://whc.unesco.org/en/list/1021/"
-  - title: "ボツワナ観光局（チョベ）（2026年12月2日確認）"
+  - title: "ボツワナ観光局（チョベ）（2026年12月30日確認）"
     url: "https://www.botswanatourism.co.bw/index.php/explore/chobe"
   - title: "ボツワナ政府DailyNews（食文化、2023年記事の料理説明のみ使用）（2026年12月2日確認）"
     url: "https://dailynews.gov.bw/news-detail/74029"
@@ -38,6 +38,12 @@ official_sources:
     url: "https://www.lufthansa.com/lhg/de/de/o-d/cy-cy/frankfurt-johannesburg"
   - title: "Ethiopian Airlines（就航地一覧）（2026年12月2日確認）"
     url: "https://corporate.ethiopianairlines.com/AboutEthiopian/Destinations"
+  - title: "Mack Air・手荷物規約（2026年12月30日確認）"
+    url: "https://mackair.co.bw/terms-and-conditions/"
+  - title: "ボツワナ観光局・セルフドライブとキャンプ（2026年12月30日確認）"
+    url: "https://botswanatourism.co.bw/travel-info/self-drive-camping"
+  - title: "日本外務省・国別危険情報（2026年12月30日確認）"
+    url: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_296.html"
 ---
 
 # ボツワナ旅行ガイド｜オカバンゴとチョベ、ドイツから組み立てる水辺のサファリ
@@ -78,6 +84,8 @@ official_sources:
 
 小型機でロッジへ入る場合は、重量だけでなくバッグの形・大きさも確認します。欧州発国際線の受託手荷物許容量をそのまま当てはめず、荷物預かりの可否と、航空便が遅れた際の対応もロッジに尋ねておきます。
 
+例として、2026年12月30日に確認したMack Airのボツワナ向け手荷物規約では、機内持込を含めて合計20 kg、機内持込は1個5 kgまで、預けるソフトバッグは幅30 cm・高さ35 cm・長さ70 cmまでです。車輪や硬い枠は不可。国際線で23 kgのスーツケースを預けられる場合でも、そのまま小型機に載せられるとは限りません。これは同社の規約例であり、実際の区間と運航会社、追加費用を予約先に確認してください。
+
 ## オカバンゴ・デルタ｜海へ注がない水の風景
 
 [オカバンゴ・デルタを地図で見る](https://www.google.com/maps/search/?api=1&query=Okavango+Delta+Botswana)
@@ -110,6 +118,8 @@ official_sources:
 
 カサネ到着が午後なら、出発時刻に間に合う場合に限り川のクルーズを当日に、車での観察は翌朝に置くと、二つの体験を別の時間帯にできます。到着が遅い場合は翌朝の一枠に絞りましょう。予約前には、空港送迎、船着場への移動、国立公園の入場料がそれぞれ見積もりに含まれるかを確認します。
 
+ボツワナ観光局は保護区内のキャンプ場には柵がない場合が多いことを案内しています。指定された場所だけで宿泊し、ガイドなしで野生動物のいる場所を歩いたり、オカバンゴの水路や水たまりで泳いだりしないでください。子どもは常に大人が見守り、旅行初心者は自力運転より現地の有資格ガイド・送迎付き行程を検討します。
+
 [観光局のチョベの体験案内](https://www.botswanatourism.co.bw/index.php/explore/chobe)
 
 ![水面から顔を出すカバ](/assets/images/living/botswana-editorial-023.webp "水中で過ごすカバ（撮影：J-Connect編集部）")
@@ -125,6 +135,8 @@ official_sources:
 [ツォディロを地図で見る](https://www.google.com/maps/search/?api=1&query=Tsodilo+Hills+Botswana)
 
 ツォディロの岩絵群は、人間の長い営みと環境との関係を伝える世界遺産です。地域の人々にとっては祖先や信仰とも結び付く場所であり、単なる撮影スポットとして扱わない配慮が大切です。解説を聞けるガイドを手配し、岩面に触れない、道を外れない、文化的な説明を勝手に脚色しないという姿勢で訪れます。
+
+UNESCOの記載では、約10 km²に4,500点を超える岩絵が残り、考古学的記録は少なくとも100,000年にわたる人の活動と環境変化を伝えています。岩絵そのものをすべて10万年前の作品とする意味ではありません。絵と考古学的記録を区別しながら、地域の人々が大切にする場所として学びます。
 
 ![青空の下に枝を広げる大きなバオバブ](/assets/images/living/botswana-editorial-013.webp "バオバブの大木（撮影：J-Connect編集部）")
 
@@ -142,15 +154,21 @@ official_sources:
 
 費用は「一泊いくら」だけでは比較できません。食事、車のサファリ、ボート、入域料、小型機、空港送迎が含まれるかを横並びにします。例えば**1人の仮予算**を国際・地域便1,200€、滞在パッケージ5泊×350€、移動・保険等350€と置くと3,300€です。これは相場表示ではなく見積もり比較のための計算例。高級キャンプ、個別送迎、繁忙期では大幅に増えます。
 
-日本外務省は、日本国籍者の査証免除と入国時の旅券残存6か月以上を案内しています。未成年者は旅券以外の書類も必要となり得るため、出生証明や同行しない親の同意書などを国籍・同行者ごとに確認してください。黄熱の証明要件は出発国だけでなく乗継・周遊歴で変わります。ドイツ在住であっても、日本旅券にドイツ国籍者向けの条件を適用しないよう注意します。
+入園料については2026年に改定の議論があり、今回の確認では現在適用される正式な料金表を直接取得できませんでした。古い入園料や改定案を確定価格として使わず、見積もりの日付、対象の公園・保護区、人数と日数、車両・船・宿泊料、税金の内外を運営事業者に書面で確認します。
+
+日本外務省の安全対策基礎データを2026年12月30日に再確認しました。日本国籍者に査証は求められず、入国時点で旅券の残存有効期間6か月以上が必要とされています。出国用の予約済み航空券の提示を求められる場合があり、滞在許可なしの滞在は最初の入国から1年間で累計90日までとの案内です。黄熱の証明要件は出発国だけでなく乗継・周遊歴で変わるため、旅行医学の専門家と大使館に確認してください。日本旅券にドイツ国籍者向けの条件を適用しないようにします。
+
+家族旅行では、同じ外務省資料がすべての未成年者に英文の出生証明書を求めると案内し、片親のみ同行する場合は同行しない親の同意を示す宣誓供述書も必要としています。親権・単独渡航・第三者同行では追加書類が異なります。予約前に該当する条件と英文書類の作成・認証方法を大使館へ確認します。
 
 都市部の強盗・車上荒らしにも注意が必要です。夜の徒歩移動を避け、到着便に合わせた送迎を予約し、車外から見える場所に荷物を残さないこと。医療搬送を含む旅行保険と、活動内容の補償を確認してから予約を固めます。
+
+2026年12月30日の日本外務省の国別危険情報ページには個別の危険情報や感染症危険情報は掲載されていませんでしたが、安全を保証するものではありません。ドイツ外務省はカサネとマウンの医療提供が限られることを指摘し、医療搬送保険と事前の旅行医学相談を案内しています。チョベとオカバンゴでは地域・季節によって感染リスクが異なるため、実際の訪問先を専門家に伝えてください。
 
 ## 公式情報・確認日
 
 - [ボツワナ観光局：気候](https://www.botswanatourism.co.bw/index.php/climate)
 
-2026年12月2日確認。乗継便の運航日と接続は、出発日を指定して航空会社で確認してください。
+2026年12月30日に気候・入国・安全・世界遺産・チョベの案内と追加資料を部分再確認しました。その他の資料は2026年12月2日の確認記録です。乗継便の運航日と接続は、出発日を指定して航空会社で確認してください。
 
 - [日本外務省（査証・旅券・家族旅行）](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_296.html)
 - [ドイツ外務省（安全）](https://www.auswaertiges-amt.de/de/service/laender/botsuana-node/botsuanasicherheit-219522)
@@ -161,6 +179,9 @@ official_sources:
 - [ドイツ外務省（二国間関係）](https://www.auswaertiges-amt.de/de/service/laender/botsuana-node/bilateral-219510)
 - [Lufthansa（南部アフリカへの接続起点）](https://www.lufthansa.com/lhg/de/de/o-d/cy-cy/frankfurt-johannesburg)
 - [Ethiopian Airlines（就航地一覧）](https://corporate.ethiopianairlines.com/AboutEthiopian/Destinations)
+- [Mack Air・手荷物規約](https://mackair.co.bw/terms-and-conditions/)
+- [ボツワナ観光局・セルフドライブとキャンプ](https://botswanatourism.co.bw/travel-info/self-drive-camping)
+- [日本外務省・国別危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_296.html)
 
 ## まとめ
 

@@ -44,6 +44,10 @@ official_sources:
     url: "https://www.bvg.de/de/verbindungen/linienuebersicht/m45"
   - title: "ベルリン交通情報センター（VIZ）：2026〜27年末年始のS-Bahn・BVG特別ダイヤ（2026年12月28日確認）"
     url: "https://viz.berlin.de/aktuelle-meldungen/fahrplan-weihnachten/"
+  - title: "ベルリン交通情報センター（VIZ）：大晦日の駅・道路閉鎖（2026年12月30日確認）"
+    url: "https://viz.berlin.de/aktuelle-meldungen/sperrungen-zur-silvesterfeier-am-brandenburger-tor/"
+  - title: "ベルリン警察：2026/27年末年始の花火規制（2026年12月30日確認）"
+    url: "https://www.berlin.de/polizei/aufgaben/praevention/artikel.1375537.php"
 related_articles: ["berlin-weekend-trip", "christmas-market-phrases", "dresden-striezelmarkt-2026-guide", "berlin-wall-history", "gluehwein-christmas-market-guide", "christmas-market-food-guide"]
 city: "ベルリン"
 location: "ジャンダルメンマルクト、シャルロッテンブルク宮殿前、赤の市庁舎前、記念教会前、クルトゥーアブラウエライ"
@@ -54,7 +58,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/berlin-christmas-markets-2026-guide/"
 official_url: "https://www.visitberlin.de/de/weihnachtsmaerkte-berlin"
@@ -70,7 +74,7 @@ image_credit: "Leonhard Lenz"
 
 ベルリンのクリスマスマーケットは、宮殿のライトアップ、白い工芸テント、観覧車、北欧の中庭と、会場ごとに楽しみ方が変わります。初めてなら中心部の①ジャンダルメンマルクトと③赤の市庁舎前、宮殿観光なら西側の②と④、北欧の食なら⑤ルチア市を選ぶと計画しやすくなります。5会場は市内に離れているため、公共交通を使って1日に1〜2会場をゆっくり回るのがおすすめです。
 
-会期・通常時間・例外日・下記の明記料金は、2026年12月6日に主催者などの原典を確認しました。12月28日には①③④の年末年始の営業、①の年越し催しの予約・持込条件とベルリン市の交通案内を追加確認しました。滞在時間と予算は旅行計画用の編集部目安です。
+会期・通常時間・例外日・下記の明記料金は、2026年12月6日に主催者などの原典を確認しました。12月28日には①③④の年末年始の営業、①の年越し催しの予約・持込条件とベルリン市の交通案内を追加確認しました。12月30日には大晦日の駅閉鎖と花火規制を追加確認しました。滞在時間と予算は旅行計画用の編集部目安です。
 
 ## 2026年の開催日程・営業時間・入場料
 
@@ -307,6 +311,8 @@ image_credit: "Leonhard Lenz"
 中心部の①と③はU2・U5で、西側の②と④はU2やバスM45・M49で組み合わせます。宮殿前や中心部へ車で行く場合は、市内P+Rや駐車場の利用条件を確認し、年末の時刻変更はBVGで確認してください。
 
 12月31日のBVGは土曜ダイヤが基本で、U2・U4・U5・U6・U8・U9などは増便が案内されています。S-BahnのS3・S5・S7・S9などは元日まで終夜運転で、おおむね20分間隔、環状線S41・S42は10分間隔です。元日は9時ごろからS-Bahn全線が日曜ダイヤに戻ります。宿泊先へ帰る路線と乗換時刻を、日付をまたいで検索しましょう。
+
+年越しの移動は終夜運転だけでなく、駅の閉鎖にも注意してください。ベルリン交通情報センター（VIZ）は12月31日にブランデンブルク門駅が16時ごろ、Bundestag駅とUnter den Linden駅が19時ごろ閉鎖予定と案内しています。①の帰路を検索するときは、これらの駅を前提にせず、VIZとBVG・S-Bahnの当日案内を確認してください。ベルリン警察は同日18時〜1月1日6時にAlexanderplatzなど3地区でF2〜F4の花火の持込・使用を禁止します。規制区域と屋台の営業時間は別です。混雑・交通規制のある都心では早めの出発を優先しましょう。
 
 [年末年始の公式交通案内](https://viz.berlin.de/aktuelle-meldungen/fahrplan-weihnachten/)
 

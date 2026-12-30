@@ -9,7 +9,7 @@ summary: "ジンバブエ側のビクトリアの滝、歴史遺産とサファ�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/zimbabwe-travel-guide/"
@@ -34,6 +34,22 @@ official_sources:
     url: "https://www.auswaertiges-amt.de/de/service/laender/simbabwe-node/bilateral-208938"
   - title: "Ethiopian Airlines（2026年12月2日確認）"
     url: "https://corporate.ethiopianairlines.com/AboutEthiopian/Destinations"
+  - title: "在ジンバブエ日本大使館（査証・2026年12月30日確認）"
+    url: "https://www.zw.emb-japan.go.jp/itpr_ja/visa.html"
+  - title: "ザンビア入管（KAZA UNIVISA・2026年12月30日確認）"
+    url: "https://www.zambiaimmigration.gov.zm/kaza-univisa/"
+  - title: "日本外務省（危険情報・2026年12月30日確認）"
+    url: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_106.html"
+  - title: "ZimParks（ビクトリア滝・2026年12月30日確認）"
+    url: "https://www.zimparks.org.zw/victoria-falls-national-park/"
+  - title: "ZimParks（ワンゲ・2026年12月30日確認）"
+    url: "https://www.zimparks.org.zw/hwange-national-park/"
+  - title: "ZimParks（マナ・プールズ・2026年12月30日確認）"
+    url: "https://www.zimparks.org.zw/mana-pools-national-park/"
+  - title: "NMMZ（マシンゴ・2026年12月30日確認）"
+    url: "https://www.nmmz.co.zw/southern-region-masvingo/"
+  - title: "ザンベジ川管理機構（流量観測・2026年12月30日確認）"
+    url: "https://www.zambezira.org/hydrology/river-flows"
 ---
 
 # ジンバブエ旅行ガイド｜ビクトリア滝、石造遺跡、ザンベジの自然を選ぶ旅
@@ -81,6 +97,8 @@ official_sources:
 
 両国側を巡る場合は、橋を渡ること自体が出入国を伴う可能性があるため、取得する査証の入国回数と、戻る国の条件を確認しましょう。展望地点ごとに濡れ方や足元が異なります。カメラの防水、転びにくい靴、体調に合わせた散策を優先します。
 
+公園管理機関ZimParksの案内では、滝は約1,708 mにわたり落差は最大108 m。ザンベジ川管理機構の滝付近Nana's Farm観測点では2026年12月28日に492 m³/sの流量を記録しました。観測日の値であり旅行日の眺望や水上活動の安全性を保証しないため、遊歩道の開通状況や当日の活動条件は現地で確認します。
+
 ![滝の水煙の中で峡谷にかかる虹](/assets/images/living/zimbabwe-editorial-014.webp "ビクトリアの滝の水煙と虹（撮影：J-Connect編集部）")
 
 ![露出した岩壁を何本もの水流が流れ落ちる滝](/assets/images/living/zimbabwe-editorial-027.webp "ビクトリアの滝の岩壁と水流（撮影：J-Connect編集部）")
@@ -99,7 +117,7 @@ official_sources:
 
 ### マシンゴから半日｜石壁を先に見るか、丘に登るか
 
-遺跡はマシンゴから約30km。送迎を手配するなら、中心部での乗車場所と遺跡入口での帰りの集合時刻を一緒に決めておきます。坂を控えたい人は、低地にあるグレート・エンクロージャーと、館内で見られる石彫や出土品を先に。入口からの路面や段差、展示室の開館は、出発前に管理機関へ確認します。
+管理機関NMMZの案内では遺跡はマシンゴの南東27 kmです。送迎を手配するなら、中心部での乗車場所と遺跡入口での帰りの集合時刻を一緒に決めておきます。坂を控えたい人は、低地にあるグレート・エンクロージャーと、館内で見られる石彫や出土品を先に。入口からの路面や段差、展示室の開館は、出発前に管理機関へ確認します。
 
 丘を歩ける同行者が多ければ、ヒル・コンプレックスも候補です。管理機関の解説では丘は周囲より約80m高く、石壁に自然の岩を取り込んだ造りが見られます。低地では、接着材を使わない石積みと壁の曲線を観察すると、同じ遺跡でも地形に合わせた造りの違いが分かります。時間が足りなければ、丘への往復を次の機会に回すと帰りの集合に余裕を持てます。
 
@@ -113,6 +131,8 @@ official_sources:
 
 この地域を滝旅行の短い追加訪問として組み込むより、季節に合ったアクセスと数泊の滞在を独立して検討した方が予定を立てやすくなります。水上活動、徒歩観察、車のサファリの実施条件は異なります。
 
+ZimParksの案内ではマナ・プールズの名前はショナ語の「4」に由来し、川の氾濫原にある四つの池を指します。遠隔地のため、宿に車両の要件、送迎の集合場所、雨天時の到着可否、実施可能な活動を一括で確認し、別の拠点で代替できる日程を用意します。
+
 ## 食文化とドイツとのつながり
 
 食卓を知る入り口は、穀物の主食サザ（sadza）とおかずの組み合わせです。肉や野菜、魚などを添える料理を通して、地域の材料や食べ方を知ることができます。料理名が同じでも調理法や具材は店ごとに違うので、ナッツ等のアレルギーは料理名だけで判断しないようにします。
@@ -124,6 +144,8 @@ official_sources:
 ## 7日間の西部モデルと費用
 
 現地1〜3日目をビクトリアフォールズ、4〜6日目をワンゲ方面の予約済み滞在、7日目を空港へ戻る移動に充てる案です。帰国便への接続次第では前後泊を足します。夜間の長距離道路移動を前提にすると、遅れを取り戻す余裕がなくなります。
+
+ワンゲは宿泊するキャンプによって入口が異なります。ZimParksのMain Campへの公式経路では、ビクトリアフォールズからブルワヨ方面へ172 km、分岐からさらに23 kmです。約195 kmは経路距離の目安で走行時間ではありません。送迎先がMain Campか別のキャンプか、日没までに到着できるかを旅程ごとに確認します。
 
 **1人分の仮計算**として、航空券1,100€、町のホテル3泊×90€、サファリ3泊×300€、送迎・食事・入場等330€なら2,600€です。予約相場を保証する数字ではありません。現地通貨・米ドルのどちらで請求されるか、カード手数料、釣り銭、取消条件まで見積書で確認します。過去の通貨情報だけを見て現金を大量に用意するのは避け、宿泊施設の最新支払案内に従います。
 
@@ -137,15 +159,19 @@ official_sources:
 
 ## 査証・安全・季節で見落としたくないこと
 
-日本外務省の案内では、日本旅券所持者は空港・国境で査証を取得できます。2026年6月時点の掲載額は一次30米ドル、二次45米ドルです。ザンビア等へ出て戻る計画は一次査証では足りない場合があります。共通査証を利用したい場合も、対象国籍・発給地点・当日の取扱いを再確認してください。
+在ジンバブエ日本大使館の2026年11月5日付案内では、日本旅券の観光査証は30日間で、空港・国境で取得する方法と事前のオンライン申請があります。料金は一次30 USD、二次45 USD、数次55 USD（入管事務所でのみ取得）です。帰路の航空券や滞在資金も確認される場合があります。査証の種類と許可された滞在期間を入国時に確認してください。
+
+滝の両国側を訪問するなら、ザンビア入管のKAZA UNIVISAも比較できます。対象国籍（日本を含む）には50 USDで、両国で最大30日間（12か月内）、カズングラ経由のボツワナ日帰り訪問も対象と案内されています。ジンバブエに1回だけ再入国する旅では二次査証のほうが安い場合があるため、各国の入国条件と発給地点・当日の取扱いを照合します。
 
 都市部では強盗や車上荒らしの危険があり、政治的な集会やデモにも近づかないようにします。公共施設や制服の係官などを撮影する前にルールを確認し、撮影可否を勝手に判断しないこと。夜間の徒歩移動や長距離運転を避け、医療搬送とサファリ活動を補償する保険を選びます。
+
+日本外務省の危険情報ページ（2024年12月18日付）は、2026年12月30日の確認時点でジンバブエ全土をレベル1（十分注意）としています。これは安全の保証ではありません。出発前に最新の対象地域と発表日を見直しましょう。
 
 滝の水量を重視する月と、野生動物を観察しやすい乾季は必ずしも一致しません。雨季にキャンプや道路が利用できるかを確認し、暑い時期は観光を朝夕に分けるなど、日程に休息を入れます。
 
 ## 公式情報・確認日
 
-2026年12月2日確認。最新の公園料・宿泊相場・実旅行日の航空便は未確認。
+全体確認は2026年12月2日。2026年12月30日に査証・越境、危険情報、滝の流量、遺跡と国立公園のアクセス・見学案内を部分再確認しました。最新の公園料・宿泊相場・実旅行日の航空便と空席は未確認です。
 
 - [日本外務省](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_106.html)
 - [ドイツ外務省](https://www.auswaertiges-amt.de/de/reiseundsicherheit/simbabwesicherheit-208948)
@@ -155,6 +181,15 @@ official_sources:
 - [ジンバブエ観光省（食文化）](https://tourismzim.gov.zw/)
 - [ドイツ外務省（二国間関係）](https://www.auswaertiges-amt.de/de/service/laender/simbabwe-node/bilateral-208938)
 - [Ethiopian Airlines](https://corporate.ethiopianairlines.com/AboutEthiopian/Destinations)
+
+- [在ジンバブエ日本大使館（査証）](https://www.zw.emb-japan.go.jp/itpr_ja/visa.html)
+- [ザンビア入管（KAZA UNIVISA）](https://www.zambiaimmigration.gov.zm/kaza-univisa/)
+- [日本外務省（危険情報）](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_106.html)
+- [ZimParks（ビクトリア滝）](https://www.zimparks.org.zw/victoria-falls-national-park/)
+- [ZimParks（ワンゲ）](https://www.zimparks.org.zw/hwange-national-park/)
+- [ZimParks（マナ・プールズ）](https://www.zimparks.org.zw/mana-pools-national-park/)
+- [NMMZ（マシンゴ）](https://www.nmmz.co.zw/southern-region-masvingo/)
+- [ザンベジ川管理機構（流量観測）](https://www.zambezira.org/hydrology/river-flows)
 
 ## まとめ
 

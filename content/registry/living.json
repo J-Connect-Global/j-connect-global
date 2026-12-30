@@ -13157,7 +13157,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/zimbabwe-travel-guide/",
@@ -13201,6 +13201,38 @@
       {
         "title": "Ethiopian Airlines（2026年12月2日確認）",
         "url": "https://corporate.ethiopianairlines.com/AboutEthiopian/Destinations"
+      },
+      {
+        "title": "在ジンバブエ日本大使館（査証・2026年12月30日確認）",
+        "url": "https://www.zw.emb-japan.go.jp/itpr_ja/visa.html"
+      },
+      {
+        "title": "ザンビア入管（KAZA UNIVISA・2026年12月30日確認）",
+        "url": "https://www.zambiaimmigration.gov.zm/kaza-univisa/"
+      },
+      {
+        "title": "日本外務省（危険情報・2026年12月30日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_106.html"
+      },
+      {
+        "title": "ZimParks（ビクトリア滝・2026年12月30日確認）",
+        "url": "https://www.zimparks.org.zw/victoria-falls-national-park/"
+      },
+      {
+        "title": "ZimParks（ワンゲ・2026年12月30日確認）",
+        "url": "https://www.zimparks.org.zw/hwange-national-park/"
+      },
+      {
+        "title": "ZimParks（マナ・プールズ・2026年12月30日確認）",
+        "url": "https://www.zimparks.org.zw/mana-pools-national-park/"
+      },
+      {
+        "title": "NMMZ（マシンゴ・2026年12月30日確認）",
+        "url": "https://www.nmmz.co.zw/southern-region-masvingo/"
+      },
+      {
+        "title": "ザンベジ川管理機構（流量観測・2026年12月30日確認）",
+        "url": "https://www.zambezira.org/hydrology/river-flows"
       }
     ],
     "url": "/germany/ja/living/zimbabwe-travel-guide/",

@@ -1,0 +1,6 @@
+# T036 — Zimbabwe travel planning partial recheck (30 December 2026)
+
+- Japan’s embassy in Zimbabwe, dated 5 November 2026: Japanese tourist visa 30 days, airport or border issuance / advance online application; USD 30 single, USD 45 double, USD 55 multiple (only immigration offices), return ticket and funds. Zambia immigration KAZA guidance: USD 50, eligible Japanese nationality, 30 days across Zambia and Zimbabwe in 12 months, Botswana daytrip through Kazungula. Compare border crossings, not a blanket recommendation.
+- MOFA danger information checked 30 December shows 18 December 2024 advisory, Level 1 throughout Zimbabwe. Not a guarantee of safe travel.
+- ZimParks directly describes Victoria Falls at 1,708 m wide and 108 m high, Main Camp route of 172 + 23 km from Victoria Falls and the four pools in Mana Pools. NMMZ gives 27 km southeast of Masvingo for Great Zimbabwe; corrected rounded distance. ZRA's Nana's Farm reading 492 m³/s on 28 December 2026 (dated observation, not forecast).
+- No current park fee, hotel price, flight availability, road time or guaranteed activity safety asserted. Prior whole-review date, reviewer and deadline retained; selective updated_at and new sources only.

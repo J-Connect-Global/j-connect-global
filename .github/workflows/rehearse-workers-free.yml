@@ -1,0 +1,49 @@
+name: Workers Static Assets Free local rehearsal (NO DEPLOY)
+on:
+  push:
+    branches: [ops/954-workers-free-qa-20261230]
+    paths:
+      - 'scripts/prepare-workers-free.mjs'
+      - 'scripts/rehearse-workers-free.mjs'
+      - 'scripts/workers-range.mjs'
+      - '.github/workflows/rehearse-workers-free.yml'
+permissions:
+  contents: read
+concurrency:
+  group: workers-free-rehearsal-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  dry-run:
+    # Public Linux standard runner, no secrets, external deployment or artifact upload.
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: node --check scripts/workers-range.mjs && node --check scripts/rehearse-workers-free.mjs && node --check scripts/prepare-workers-free.mjs
+      - run: npm run build
+      - name: Read existing recordings without generation
+        uses: actions/checkout@v4
+        with:
+          ref: 6daf68436ed7d51b70e9126032159c8c0ff4d64d
+          path: .cached-audio
+          persist-credentials: false
+      - name: Verify and stage existing media (no remote speech request)
+        env:
+          GERMAN_AUDIO_ENDPOINT: https://script.google.com/macros/s/disabled-dry-run/exec
+        run: |
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg; fi
+          git fetch --no-tags --depth=1 origin ba0b8f29abed1f0bd99ff508779990b1c3704270
+          git -C .cached-audio rev-parse HEAD
+          python3 scripts/german-audio.py publish --store .cached-audio --allow-missing-required
+          for film in assets/video/*.mp4; do ffmpeg -nostdin -v error -xerror -i "$film" -f null -; done
+      - run: node scripts/build-pages-artifact.mjs --site-dir _site --commit-sha "${{ github.sha }}"
+      - run: npx --no-install playwright install chromium --only-shell
+      - run: npx --no-install playwright install --with-deps webkit
+      - name: Test full candidate using local Workers Static Assets
+        run: node scripts/prepare-workers-free.mjs

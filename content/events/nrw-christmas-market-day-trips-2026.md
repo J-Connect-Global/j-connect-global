@@ -44,6 +44,10 @@ official_sources:
     url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
   - title: "マーストリヒト観光局：開催終了の確認"
     url: "https://www.visitmaastricht.com/en/agenda/1586559747/christmas-market-2"
+  - title: "クリスマスの町ファルケンブルフ：洞窟の所要時間とバリアフリーFAQ"
+    url: "https://www.kerststadvalkenburg.nl/faq/faq-kerstgrotten/"
+  - title: "クリスマスの町ファルケンブルフ：パレード観覧エリアと公式会場図"
+    url: "https://www.kerststadvalkenburg.nl/te-doen/christmas-parade/jouw-bezoek-aan-de-kerstparade/"
 related_articles: ["aachen-christmas-market-2026-guide", "cologne-christmas-markets-2026-guide", "christmas-markets-duesseldorf", "nrw-ice-rinks-winter-2026-27", "nrw-christmas-opening-hours-2026", "frankfurt-christmas-market-2026-guide"]
 city: "NRW・オランダ南部"
 location: "デュッセルドルフ中心部、ケルン港、モンシャウ、ミュンスター、メローデ城、ファルケンブルフ、マーストリヒト"
@@ -54,7 +58,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-12-29"
+updated_at: "2026-12-30"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/nrw-christmas-market-day-trips-2026/"
 official_url: ""
@@ -200,9 +204,13 @@ NRW州北部のミュンスターは、旧市街の中に性格の違う6つの�
 
 料金はオンライン購入の場合で、別に手数料がかかります。ヘメーンテ洞窟は窓口で買うと大人1ユーロ、子ども0.50ユーロ高くなります。どちらも車いすで入ることができ、犬は入れません。公式サイトはオンラインでの事前購入を勧めています。[ヘメーンテ洞窟](https://www.kerststadvalkenburg.nl/te-doen/kerstmarkt-gemeentegrot/)、[フルウェーレン洞窟](https://www.kerststadvalkenburg.nl/te-doen/kerstmarkt-fluweelengrot/)
 
+洞窟の入場時刻を予約する際は、1会場につき約1〜1.5時間を見込んでください。2会場を回る家族は、移動・トイレ・休憩の時間も加えて予約枠を選ぶと安心です。車いすで入れるのは上記2つのクリスマスマーケットで、別の洞窟アトラクションであるMergelRijkとWinter Wonderlandは車いす・歩行車に対応していません。MergelRijkはベビーカーで入場できます。個別の設備や配慮が必要なら主催者へ問い合わせてください（2026年12月30日確認）。[洞窟の公式FAQ](https://www.kerststadvalkenburg.nl/faq/faq-kerstgrotten/)
+
 夜には、光で飾った山車とダンサーが旧市街を進む「クリスマスパレード」もあります。2026年の土曜開催は11月14日・21日・28日、12月12日・19日、水曜開催は12月9日・16日・23日・30日です。主催者の11月25日確認時点の案内では、土曜日は19時30分、水曜日は19時に開始します。12月5日と26日はありません。BerkelstraatとGrotestraat Centrumでは事前予約した飲食店のテラスからのみ観覧できるため、予約なしの場合は指定観覧エリアを利用してください。[パレードの案内](https://www.kerststadvalkenburg.nl/te-doen/christmas-parade/)
 
-公式サイトによると、ファルケンブルフの駅は町の中心から歩ける距離にあり、アーヘン中央駅からヘールレン経由の地域列車でつながっています。週末は特に混むため、主催者はできるだけ平日に、公共交通で来るよう呼びかけています。[アクセス案内](https://www.kerststadvalkenburg.nl/bereikbaarheid/)。**交通情報（2026年11月25日確認）：11月28〜30日と12月5・6日は工事に伴い、ファルケンブルフ、ヘールレン、シッタルト間で代行バスが運行される予定です。** 所要時間に余裕を持ち、出発前に公式交通案内で最新の運行状況を確認してください。
+12月30日の最終パレードは19時開始予定です。テラスを予約していない家族は、Dr. Erensstraat、Theodoor Dorrenplein、Gosewijnstraat、Walramplein、Berkelpoortの無料観覧エリアへ。Berkelstraat・Grotestraat Centrumに加えMuntstraatの一部にも予約者限定区間があります。通行規制の前に観覧場所を決め、公式会場図で歩行経路と通過時刻を確認しておきましょう（2026年12月30日確認）。[観覧エリア・公式会場図](https://www.kerststadvalkenburg.nl/te-doen/christmas-parade/jouw-bezoek-aan-de-kerstparade/)
+
+公式サイトによると、ファルケンブルフの駅は町の中心から歩ける距離にあり、アーヘン中央駅からヘールレン経由の地域列車でつながっています。週末は特に混むため、主催者はできるだけ平日に、公共交通で来るよう呼びかけています。[アクセス案内](https://www.kerststadvalkenburg.nl/bereikbaarheid/)。**交通情報（過去の工事予定）：2026年11月28〜30日と12月5・6日には、工事に伴うファルケンブルフ、ヘールレン、シッタルト間の代行バスが案内されていました。これらの日付は終了しています。** 所要時間に余裕を持ち、出発前に公式交通案内で最新の運行状況を確認してください。
 
 ## マーストリヒト（オランダ）｜聖セルファース聖堂の前で、スケートと観覧車
 

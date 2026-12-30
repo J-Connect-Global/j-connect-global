@@ -1,0 +1,82 @@
+name: QA only - PR 1747 bilingual live
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-1747-l590-bilingual-live-20261231.yml'
+permissions:
+  contents: read
+jobs:
+  live:
+    if: github.head_ref == 'qa/1747-l590-bilingual-live-20261231'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify deployed bilingual pages and diagrams
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFile} from 'node:fs/promises';
+          import {createHash} from 'node:crypto';
+          import {chromium} from '@playwright/test';
+          const origin='https://j-connect-global.com', expected='4d0101f2b7e97d74a1488557b77cf5d24de05d47';
+          const specs=[{"id":"L590:en","path":"germany/en/living/christmas-tree-disposal-nrw/index.html","sha":"ba8edd9ac157c9dab43401ba7f56ca641d8c156a","lang":"en","asset":null},{"id":"L590:ja","path":"germany/ja/living/christmas-tree-disposal-nrw/index.html","sha":"984ed388038063332c6a097567ba2e7ff791b291","lang":"ja","asset":null}];
+          const manifest=async()=>{const r=await fetch(origin+'/deployment-manifest.json?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});assert(r.ok);return (await r.json()).commit_sha;};
+          let deployed=false;for(let i=0;i<90;i++){try{if(await manifest()===expected){deployed=true;break;}}catch{}await new Promise(r=>setTimeout(r,4000));}assert(deployed,'expected deployment unavailable');
+          const shaBlob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+          const browser=await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
+          let cases=0, svgChecks=0,zoomChecks=0,imageChecks=0;
+          try{
+           for(const spec of specs){
+            const local=await readFile(spec.path);assert.equal(shaBlob(local),spec.sha,spec.id+' local blob');
+            let info;
+            if(spec.asset){
+             const a=await readFile(spec.asset);assert.equal(shaBlob(a),spec.assetSha,spec.id+' local SVG');
+             const res=await fetch(origin+'/'+spec.asset+'?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});assert(res.ok);assert.equal(shaBlob(Buffer.from(await res.arrayBuffer())),spec.assetSha,spec.id+' served SVG');
+             const svg=await browser.newPage({viewport:{width:1440,height:1000}});
+             try{const rr=await svg.goto(origin+'/'+spec.asset+'?qa='+Date.now(),{waitUntil:'load'});assert(rr?.ok());await svg.evaluate(()=>document.fonts.ready);
+              info=await svg.evaluate(()=>{const box=document.documentElement.viewBox.baseVal;const texts=[...document.querySelectorAll('svg text')].map(e=>{const b=e.getBBox();return {text:e.textContent.trim(),x:b.x,y:b.y,w:b.width,h:b.height,fs:parseFloat(getComputedStyle(e).fontSize)}});return {box:{x:box.x,y:box.y,w:box.width,h:box.height},texts,desc:document.querySelector('desc')?.textContent};});
+              assert(info.box.w>0&&info.box.h>0&&info.texts.length>0,spec.id+' SVG text/viewBox');
+              const outside=info.texts.filter(t=>t.x<info.box.x-1||t.y<info.box.y-1||t.x+t.w>info.box.x+info.box.w+1||t.y+t.h>info.box.y+info.box.h+1);
+              const overlaps=[];for(let i=0;i<info.texts.length;i++)for(let j=i+1;j<info.texts.length;j++){const a=info.texts[i],b=info.texts[j];if(a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y)overlaps.push([a.text,b.text]);}
+              console.log('SVG_GEOMETRY',JSON.stringify({id:spec.id,view:info.box,outside,overlaps,desc:!!info.desc}));assert.equal(outside.length,0,spec.id+' SVG labels outside viewBox');assert.equal(overlaps.length,0,spec.id+' SVG labels overlap');assert(info.desc,spec.id+' SVG desc');
+             }finally{await svg.close();}
+            }
+            const url=origin+'/'+spec.path.replace(/index\.html$/,'');
+            for(const width of [390,768,1440]){
+             const page=await browser.newPage({viewport:{width,height:900}});
+             try{
+              let r;for(let t=0;t<4;t++){r=await page.goto(url+'?qa='+Date.now(),{waitUntil:'domcontentloaded',timeout:45000});if(r&&r.ok())break;await new Promise(f=>setTimeout(f,4000));}assert(r&&r.ok(),spec.id+' HTTP');assert.equal(await page.locator('html').getAttribute('lang'),spec.lang);
+              const responseText=await r.text();
+              const actual=await page.evaluate(({local,responseText})=>{const p=new DOMParser(),dom=p.parseFromString(local,'text/html'),served=p.parseFromString(responseText,'text/html');const snap=d=>{const b=d.querySelector('.article-body');return {body:b.textContent.replace(/\s+/gu,''),headings:[...b.querySelectorAll('h2,h3')].map(e=>e.textContent.trim()),alt:[...b.querySelectorAll('img')].map(e=>[e.getAttribute('src'),e.getAttribute('alt')]),links:[...b.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')),title:d.title,desc:d.querySelector('meta[name=description]')?.content,canonical:d.querySelector('link[rel=canonical]')?.href};};return {live:snap(document),served:snap(served),expected:snap(dom)};},{local:local.toString('utf8'),responseText});
+              assert.deepEqual(actual.served,actual.expected,spec.id+' served body/headings/links/meta');assert.deepEqual(actual.live.alt,actual.expected.alt,spec.id+' live images');assert.equal(actual.live.title,actual.expected.title);assert.equal(actual.live.desc,actual.expected.desc);
+              for(const img of await page.locator('.article-body img').all()){if(!await img.isVisible())continue;await img.scrollIntoViewIfNeeded();assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>0&&e.alt.trim().length>0&&!e.classList.contains('is-fallback-image')}),spec.id+' image');imageChecks++;}
+              assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),spec.id+' overflow');
+              if(spec.asset){
+               const diagram=page.locator('.article-body img[src="/'+spec.asset+'"]');assert.equal(await diagram.count(),1);await diagram.scrollIntoViewIfNeeded();const dim=await diagram.evaluate(async e=>{await e.decode();const r=e.getBoundingClientRect();return {w:r.width,h:r.height,nw:e.naturalWidth,nh:e.naturalHeight,src:e.currentSrc,zoom:e.closest('a')?.getAttribute('href')};});assert(dim.w>0&&dim.h>0&&dim.nw>0);assert.equal(new URL(dim.src).pathname,'/'+spec.asset);assert.equal(dim.zoom,'/'+spec.asset);
+               console.log('SVG_RENDER',JSON.stringify({id:spec.id,width,dim,fontPx:info.texts.map(t=>[t.text,Number((t.fs*dim.w/info.box.w).toFixed(2))])}));if(width===390)assert(Math.min(...info.texts.map(t=>t.fs*dim.w/info.box.w))>=12,spec.id+' 390px minimum label size');svgChecks++;
+               const trigger=diagram.locator('..');await trigger.click();const dialog=page.locator('#jc-article-image-dialog[open]');await dialog.waitFor({state:'visible',timeout:10000});const full=dialog.locator('.jc-article-lightbox-canvas img');await full.waitFor({state:'visible',timeout:10000});assert(await full.evaluate(async(e,asset)=>{await e.decode();return e.naturalWidth>0&&new URL(e.currentSrc).pathname==='/'+asset;},spec.asset));
+               const btn=dialog.getByRole('button',{name:spec.lang==='ja'?'原寸表示':'Actual size',exact:true});await btn.click();assert.equal(await btn.getAttribute('aria-pressed'),'true');assert(await full.evaluate(e=>e.getBoundingClientRect().width>=e.naturalWidth-1));
+               await dialog.getByRole('button',{name:spec.lang==='ja'?'画像を閉じる':'Close image',exact:true}).click();await dialog.waitFor({state:'hidden'});assert(await trigger.evaluate(e=>document.activeElement===e));zoomChecks++;
+              }
+              cases++;console.log('LIVE_OK',JSON.stringify({id:spec.id,width,sha:spec.sha}));
+             }finally{await page.close();}
+            }
+           }
+          }finally{await browser.close();}
+          assert.equal(await manifest(),expected);assert.equal(cases,6);assert.equal(svgChecks,0);assert.equal(zoomChecks,0);assert(imageChecks>=18);console.log('LIVE_QA_OK',JSON.stringify({commit:expected,cases,svgChecks,zoomChecks,imageChecks,manifestStable:true}));
+          JS

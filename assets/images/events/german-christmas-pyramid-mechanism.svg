@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="650" viewBox="0 0 720 650" role="img" aria-labelledby="t d">
+<title id="t">ろうそくで回る仕組み</title>
+<desc id="d">ろうそくで温められた空気が上昇し、斜めの羽根を押す。回転が中心軸を通って下の円盤に伝わり、人形が回る。模式図。</desc>
+<rect width="720" height="650" rx="22" fill="#faf6ec"/>
+<g font-family="system-ui, sans-serif" fill="#203a40" font-size="35" font-weight="650">
+  <text x="28" y="57" font-size="38" font-weight="750">ろうそくで回る仕組み</text>
+  <!-- Air rising from the two candles towards the rotor -->
+  <g fill="none" stroke="#bd6228" stroke-width="9" stroke-linecap="round">
+    <path d="M143 488 C143 442 172 408 182 358 S174 258 228 215"/>
+    <path d="M571 488 C505 470 488 443 488 390 S484 262 492 219"/>
+  </g>
+  <g fill="#bd6228">
+    <path d="M230 207 L206 218 L225 234 Z"/>
+    <path d="M485 207 L490 235 L510 220 Z"/>
+  </g>
+  <!-- Shaft, oblique rotor blades, and figures on a rotating disc -->
+  <path d="M360 190 V472" stroke="#69462e" stroke-width="16" stroke-linecap="round"/>
+  <ellipse cx="360" cy="200" rx="36" ry="20" fill="#c58a49" stroke="#69462e" stroke-width="4"/>
+  <g fill="#e0b578" stroke="#69462e" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M349 193 L204 184 L225 154 L360 180 Z"/>
+    <path d="M373 194 L491 156 L511 184 L376 207 Z"/>
+    <path d="M355 208 L277 257 L247 236 L337 201 Z"/>
+    <path d="M372 208 L450 254 L472 232 L384 197 Z"/>
+  </g>
+  <ellipse cx="360" cy="202" rx="18" ry="11" fill="#8b5d35"/>
+  <path d="M275 144 C309 112 405 107 453 139" fill="none" stroke="#147475" stroke-width="8" stroke-linecap="round"/>
+  <path d="M464 145 L432 141 L449 117 Z" fill="#147475"/>
+  <ellipse cx="360" cy="441" rx="165" ry="40" fill="#b77a46" stroke="#69462e" stroke-width="4"/>
+  <ellipse cx="360" cy="430" rx="165" ry="36" fill="#e4bf85" stroke="#69462e" stroke-width="4"/>
+  <g fill="#6c8b7b" stroke="#334b45" stroke-width="3">
+    <path d="M248 421 L257 377 Q270 366 283 377 L293 421 Z"/>
+    <circle cx="270" cy="361" r="14" fill="#d5a978" stroke="#69462e"/>
+    <path d="M425 421 L433 377 Q446 366 459 377 L470 421 Z" fill="#a45e49"/>
+    <circle cx="446" cy="361" r="14" fill="#d5a978" stroke="#69462e"/>
+  </g>
+  <path d="M263 481 Q360 519 455 481" fill="none" stroke="#147475" stroke-width="8" stroke-linecap="round"/>
+  <path d="M466 474 L441 476 L454 499 Z" fill="#147475"/>
+  <!-- Candles are heat sources, not a construction guide -->
+  <g fill="#fffdf5" stroke="#a37c50" stroke-width="3.5">
+    <rect x="124" y="526" width="38" height="70" rx="4"/>
+    <rect x="552" y="526" width="38" height="70" rx="4"/>
+  </g>
+  <g fill="#e79a3b" stroke="#b55b25" stroke-width="2.5">
+    <path d="M143 521 C122 510 133 493 146 475 C147 490 164 510 143 521 Z"/>
+    <path d="M571 521 C550 510 561 493 574 475 C575 490 592 510 571 521 Z"/>
+  </g>
+  <!-- Direct labels and leaders -->
+  <g fill="#974713" font-size="34">
+    <text x="24" y="287">暖気が</text><text x="24" y="326">上昇</text>
+  </g>
+  <g stroke="#203a40" stroke-width="3.5" fill="none" stroke-linecap="round">
+    <path d="M516 212 H493"/>
+    <path d="M505 321 H376"/>
+    <path d="M505 470 L485 456"/>
+    <path d="M215 603 L159 580"/>
+  </g>
+  <text x="517" y="158">斜めの</text><text x="517" y="198">羽根</text>
+  <text x="515" y="278">中心</text><text x="515" y="317">軸</text>
+  <text x="523" y="421">円盤が</text><text x="523" y="460">回る</text>
+  <text x="216" y="613">ろうそく</text>
+  <text x="691" y="613" font-size="29" text-anchor="end" fill="#58686a">模式図</text>
+</g>
+</svg>

@@ -3451,6 +3451,34 @@
       {
         "title": "連邦議会資料管理システム：社会保険計算値令2027（BR-Drs 576/26）",
         "url": "https://dip.bundestag.de/vorgang/verordnung-%C3%BCber-ma%C3%9Fgebende-rechengr%C3%B6%C3%9Fen-der-sozialversicherung-f%C3%BCr-2027-sozialversicherungsrechengr%C3%B6%C3%9Fen-verordnung-2027/340097"
+      },
+      {
+        "title": "連邦官報：社会保険計算値令2027（BGBl. 2026 I Nr. 387、12月18日）",
+        "url": "https://recht.bund.de/bgbl/1/2026/387/VO.html"
+      },
+      {
+        "title": "連邦参議院資料727/26：介護再編法採択文、第47号b",
+        "url": "https://dserver.bundestag.de/brd/2026/0727-26.pdf#page=37"
+      },
+      {
+        "title": "連邦保健省：介護再編法FAQと算定上限の説明",
+        "url": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog"
+      },
+      {
+        "title": "連邦官報公布一覧（2026年12月30日、BGBl. 2026 I Nr. 438掲載）",
+        "url": "https://recht.bund.de/"
+      },
+      {
+        "title": "連邦労働社会省：2027年1月の最低賃金・ミニジョブ上限（12月29日）",
+        "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html"
+      },
+      {
+        "title": "ドイツ鉄道：2027年1月のDeutschlandticket変更FAQ",
+        "url": "https://www.bahn.de/faq/deutschlandticket-aenderungen"
+      },
+      {
+        "title": "連邦政府：2027年所得税改革の12月18日案内（議会審議中）",
+        "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/einkommensteuerreform-2027-2451192"
       }
     ],
     "related_articles": [
@@ -3481,7 +3509,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-21",
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-11-29",
     "canonical_url": "/germany/ja/events/news/germany-january-2027-changes/",
     "official_url": "",
@@ -6120,7 +6148,7 @@
     },
     "title": "ドイツの介護保険改革｜連邦参議院の手続き終了、保険料の加算と介護等級1の経過措置",
     "category": "医療・健康",
-    "summary": "公的介護保険改革は2026年12月18日に連邦参議院での手続きが終了しました。採択文では子どものいない加入者の加算が2027年1月から0.9パーセントポイントとなり、介護等級1の経過措置や代替介護の等級別上限も定められています。公布は2026年12月28日時点で未確認です。",
+    "summary": "公的介護保険改革は2026年12月18日に連邦参議院での手続きが終了しました。採択文では子どものいない加入者の加算が2027年1月から0.9パーセントポイントとなり、介護等級1の経過措置や代替介護の等級別上限も定められています。2026年12月30日の連邦官報一覧に掲載を確認しましたが、公布後の最終条文PDFは未照合です。",
     "published_at": "2026-10-29",
     "last_verified": "2026-12-28",
     "tags": [
@@ -6188,6 +6216,10 @@
       {
         "title": "連邦保健省：2027年の介護制度の変更点（2026年12月22日発表、12月30日確認）",
         "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
+      },
+      {
+        "title": "連邦官報公布一覧：介護再編法（2026年12月30日、BGBl. 2026 I Nr. 438掲載）",
+        "url": "https://recht.bund.de/"
       }
     ],
     "image": "/assets/img/events/pflegeversicherung-reform-2027.webp",

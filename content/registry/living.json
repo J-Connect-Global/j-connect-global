@@ -6007,7 +6007,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-15",
     "next_review": "2027-08-01",
     "home_visible": false,
@@ -6060,6 +6060,22 @@
       {
         "title": "在デュッセルドルフ日本国総領事館：子女教育（教科書の配付など）",
         "url": "https://www.dus.emb-japan.go.jp/itpr_ja/jkonsular_schulbuch.html"
+      },
+      {
+        "title": "NRW州学校省：中等教育Iの学校種と修了資格（PDF）",
+        "url": "https://www.schulministerium.nrw/system/files/media/document/file/Sekundarstufe_I.pdf"
+      },
+      {
+        "title": "NRW州法：中等教育I規則（APO-S I）第13条",
+        "url": "https://recht.nrw.de/lrgv/rechtsverordnung/01082026-ausbildungs-und-pruefungsordnung-sekundarstufe-i-apo-s-i/"
+      },
+      {
+        "title": "デュッセルドルフ市：小学校の全日保育・保護者向けFAQ",
+        "url": "https://www.duesseldorf.de/schulen/zentrale-themen/ganztag-in-der-schule/ganztagsangebote/"
+      },
+      {
+        "title": "NRW州学校規則：APO-S Iの施行規則13.3",
+        "url": "https://bass.schule.nrw/18583.htm"
       }
     ],
     "image_alt": "登校する子どもと見送る保護者",

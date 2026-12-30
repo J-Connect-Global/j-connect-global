@@ -1,0 +1,60 @@
+name: QA only - School choice and care
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-l064-school-choice-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/l064-school-choice-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify bilingual L064
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const paths=['germany/ja/living/schools-germany-japanese-families/index.html','germany/en/living/schools-germany-japanese-families/index.html'];
+          for(const p of paths) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(paths[0],'utf8'),en=readFileSync(paths[1],'utf8');
+          for(const f of ['14時・15時・16時','6週間','2027年8月1日','8年生終了まで','Versetzungskonferenz','特定の希望校への入学が保証されるわけではありません']) assert.ok(ja.includes(f),'missing JA '+f);
+          for(const f of ['14:00, 15:00 or 16:00','six weeks','1 August 2027','end of year 8','Versetzungskonferenz','does not guarantee admission']) assert.ok(en.includes(f),'missing EN '+f);
+          const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='L064');
+          assert.equal(registry.official_sources.length,10);
+          assert.equal(registry.last_verified,'2026-12-15');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-15');
+          assert.equal(registry.review.next_review_due,'2027-08-01');
+          assert.equal(registry.published_at,'2026-10-29');
+          assert.equal(registry.updated_at,'2026-12-30');
+          for(const p of paths){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of registry.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('L064_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/l064.patch
+          wc -c /tmp/l064.patch
+          if [ "$(wc -c < /tmp/l064.patch)" -le 300000 ]; then
+            printf 'L064_PATCH_START\n'
+            cat /tmp/l064.patch
+            printf 'L064_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

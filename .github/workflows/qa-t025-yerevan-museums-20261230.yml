@@ -1,0 +1,58 @@
+name: QA only - Yerevan museum visit
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-t025-yerevan-museums-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/t025-yerevan-museums-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify bilingual T025
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const paths=['germany/ja/living/armenia-travel-guide/index.html','germany/en/living/armenia-travel-guide/index.html'];
+          for(const p of paths) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(paths[0],'utf8'),en=readFileSync(paths[1],'utf8');
+          for(const f of ['月曜休館','2,500 AMD','10,000 AMD','閉館45分前','180日以内','払い戻し不可','アルメニア語版']) assert.ok(ja.includes(f),'missing JA '+f);
+          for(const f of ['Mondays','2,500 AMD','AMD 10,000','45 minutes','180 days','non-refundable','Armenian-language']) assert.ok(en.includes(f),'missing EN '+f);
+          const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='T025');
+          assert.equal(registry.official_sources.length,13);
+          assert.equal(registry.last_verified,'2026-12-02');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-02');
+          assert.equal(registry.review.next_review_due,'2027-01-02');
+          assert.equal(registry.published_at,'2026-12-02');
+          assert.equal(registry.updated_at,'2026-12-30');
+          for(const p of paths){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of registry.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('T025_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/t025.patch
+          wc -c /tmp/t025.patch
+          if [ "$(wc -c < /tmp/t025.patch)" -le 300000 ]; then
+            printf 'T025_PATCH_START\n'
+            cat /tmp/t025.patch
+            printf 'T025_PATCH_END\n'
+          fi
+      - run: npm run validate

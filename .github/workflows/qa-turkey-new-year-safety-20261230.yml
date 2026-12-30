@@ -1,0 +1,61 @@
+name: QA only - Turkey New Year safety advisory
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-turkey-new-year-safety-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/turkey-new-year-safety-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify Turkey New Year safety advisory in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/living/turkey-travel-guide/index.html','germany/en/living/turkey-travel-guide/index.html'];
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['年末年始の注意喚起も確認してください','交通規制や公共交通の運行変更が生じる可能性','集会や混雑を避けて無理のない経路']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['New Year advisory issued by the Japanese Consulate-General','road restrictions and disruptions to public transport','avoid gatherings and crowds']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='T027');
+          assert.equal(registry.official_sources.length,13);
+          assert.equal(registry.last_verified,'2026-12-02');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-02');
+          assert.equal(registry.review.next_review_due,'2027-01-02');
+          assert.equal(registry.published_at,'2026-12-02');
+          assert.equal(registry.updated_at,'2026-12-30');
+          assert.ok(registry.official_sources.some(x=>x.url==="https://www.istanbul.tr.emb-japan.go.jp/itpr_ja/11_000001_01927.html"));
+          for(const path of expected){const html=readFileSync(path,'utf8');assert.ok(html.includes('article-body'));for(const x of registry.official_sources)assert.ok(html.includes(x.url),'missing official link '+x.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('T027_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/t027.patch
+          wc -c /tmp/t027.patch
+          if [ "$(wc -c < /tmp/t027.patch)" -le 350000 ]; then
+            printf 'T027_PATCH_START\n'
+            cat /tmp/t027.patch
+            printf 'T027_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

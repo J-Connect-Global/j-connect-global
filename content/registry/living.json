@@ -13278,7 +13278,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/lesotho-travel-guide/",
@@ -13292,7 +13292,7 @@
     ],
     "official_sources": [
       {
-        "title": "日本外務省（2026年12月2日確認）",
+        "title": "日本外務省（2026年12月30日部分確認）",
         "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_130.html"
       },
       {
@@ -13326,6 +13326,34 @@
       {
         "title": "ドイツ外務省（二国間関係）（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/lesotho-node/bilateral-226964"
+      },
+      {
+        "title": "Airlink（2026年12月時刻表・2026年12月30日確認）",
+        "url": "https://www.flyairlink.com/sites/default/files/files/FlightScheduleDecember2026.pdf"
+      },
+      {
+        "title": "南アフリカ国境管理局（国境施設一覧・2026年12月30日確認）",
+        "url": "https://www.bma.gov.za/wp-content/uploads/2025/02/South-African-Ports-of-Entry-21-1.pdf"
+      },
+      {
+        "title": "タバ・ボシウ文化村（問い合わせ・2026年12月30日確認）",
+        "url": "https://www.thevillage.co.ls/contact"
+      },
+      {
+        "title": "タバ・ボシウ文化村（博物館・2026年12月30日確認）",
+        "url": "https://www.thevillage.co.ls/facilities/museum"
+      },
+      {
+        "title": "レソト観光開発公社（マレツニャネ滝・2026年12月30日確認）",
+        "url": "https://www.visitlesotho.org.ls/place-to-visit/maletsunyane-falls"
+      },
+      {
+        "title": "LHDA（カッツェ・ダム見学・2026年12月30日確認）",
+        "url": "https://www.lhda.org.ls/home/tourism"
+      },
+      {
+        "title": "日本外務省（危険情報・2026年12月30日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_130.html"
       }
     ],
     "url": "/germany/ja/living/lesotho-travel-guide/",

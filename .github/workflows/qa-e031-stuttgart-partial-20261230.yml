@@ -31,12 +31,12 @@ jobs:
           const expected=['germany/ja/events/stuttgart-christmas-market-2026-guide/index.html','germany/en/events/stuttgart-christmas-market-2026-guide/index.html'];
           for(const p of expected) assert.ok(changed.includes(p),'changed generated article '+p);
           const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
-          for(const fragment of ['12月16日の表彰','Marion Kopp','Thomas Schiedel','Adelmann','蒸気機関車には特別賞','元日1:30〜4:00','蚤の市の販売品目に飲食物は含まれない','2026-12-30確認']) assert.ok(ja.includes(fragment),'missing JA '+fragment);
-          for(const fragment of ['16 December 2026 awards','Marion Kopp','Thomas Schiedel','Adelmann','special prize','01:30 and 04:00','Food and drinks are not permitted','checked 30 December 2026']) assert.ok(en.includes(fragment),'missing EN '+fragment);
+          for(const fragment of ['12月16日の表彰','Marion Kopp','Thomas Schiedel','Adelmann','蒸気機関車には特別賞','元日1:30〜4:00','蚤の市の販売品目に飲食物は含まれない','2026-12-30確認','氷上ではなくローラースケート','元日と1月5日は休業','滑らない付き添いは4.50 €']) assert.ok(ja.includes(fragment),'missing JA '+fragment);
+          for(const fragment of ['16 December 2026 awards','Marion Kopp','Thomas Schiedel','Adelmann','special prize','01:30 and 04:00','Food and drinks are not permitted','checked 30 December 2026','roller-skating rink, not an ice rink','closed on New Year’s Day and 5 January','non-skating companion pays €4.50']) assert.ok(en.includes(fragment),'missing EN '+fragment);
           assert.ok(!ja.includes('表彰は12月16日の予定'));
           assert.ok(!en.includes('award presentation is scheduled for 16 December'));
           const registry=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='E031');
-          assert.equal(registry.official_sources.length,20);
+          assert.equal(registry.official_sources.length,22);
           assert.equal(registry.last_verified,'2026-12-26');
           assert.equal(registry.review.last_reviewed_at,'2026-12-26');
           assert.equal(registry.review.next_review_due,'2026-12-30');

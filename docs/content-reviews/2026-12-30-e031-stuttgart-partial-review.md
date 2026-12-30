@@ -11,3 +11,8 @@ Partial review: keep last_verified and last_reviewed_at 2026-12-26 and next_revi
 - [Organiser homepage](https://www.stuttgarter-weihnachtsmarkt.de/de/): 2027 market 24 November–23 December, published 2026 regular hours. 2027 hours and prices not assumed.
 
 The SSB shortcut linked by VVS did not return usable text; no extra exact departures claimed beyond the VVS notice.
+
+## Further checks (same date)
+All 20 existing registered source URLs were reopened directly, including the 2026 venue plan, flyer, press highlights, dietary list, and organiser's programme, stall directory, historical background, access, service and accessibility information. The old regional tourist listing no longer presents the 2026 general admission detail; no comprehensive new verification date is claimed. Historical information and prior verification dates are retained, not treated as the 2027 programme.
+- [Wintertraum operator](https://www.wintertraum-stuttgart.de/) and [pricing and holiday hours](https://www.wintertraum-stuttgart.de/infos-preise/): separate 18 Nov 2026–6 Jan 2027 event; roller-skating, not ice; dates and weather caveat, adult/child/rental rates, accompanied under-six condition and ID deposit. Homepage advises last admission 30 minutes before closure. No live availability claimed.
+- [Tourist information](https://www.stuttgart-tourist.de/a-tourist-information-i-punkt-stuttgart): exact special closures 1 and 5 Jan, 31 Dec 10–13 and 6 Jan 11–16, new regular hours explicitly listed for January 2027. Do not use 2026 market hours in January.

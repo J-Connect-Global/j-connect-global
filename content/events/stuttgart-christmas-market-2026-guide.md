@@ -36,7 +36,7 @@ official_sources:
     url: "https://www.stuttgarter-weihnachtsmarkt.de/en/general/history"
   - title: "主催者：市場案内所（2026年12月6日確認）"
     url: "https://www.stuttgarter-weihnachtsmarkt.de/en/service"
-  - title: "観光局：観光案内所の場所・2026年特別時間（2026年12月6日確認）"
+  - title: "観光局：案内所の場所・年末年始特別時間・2027年1月の通常時間（2026年12月30日確認）"
     url: "https://www.stuttgart-tourist.de/a-tourist-information-i-punkt-stuttgart"
   - title: "シュトゥットガルト市：2026年の交通規制・P+R（2026年12月6日確認）"
     url: "https://www.stuttgart.de/service/aktuelle-meldungen/2026/november/verkehrshinweise-zum-stuttgarter-weihnachtsmarkt"
@@ -46,6 +46,10 @@ official_sources:
     url: "https://www.flohmarkt-karlsplatz.de/service/aktuell/"
   - title: "Märkte Stuttgart：カール広場の蚤の市の通常営業時間・販売品目（2026年12月30日確認）"
     url: "https://www.flohmarkt-karlsplatz.de/haendler/information/"
+  - title: "Wintertraum Stuttgart：2026/27年会期・ローラースケート（2026年12月30日確認）"
+    url: "https://www.wintertraum-stuttgart.de/"
+  - title: "Wintertraum Stuttgart：年末年始営業時間・入場料・貸靴・子どもの利用条件（2026年12月30日確認）"
+    url: "https://www.wintertraum-stuttgart.de/infos-preise/"
 related_articles: ["christmas-market-phrases", "christmas-market-food-guide", "gluehwein-christmas-market-guide", "frankfurt-christmas-market-2026-guide", "dresden-striezelmarkt-2026-guide", "nuremberg-christkindlesmarkt-2026-guide", "germany-train-travel-guide"]
 city: "シュトゥットガルト"
 location: "マルクト広場、シラー広場、シュロス広場、カール広場"
@@ -337,6 +341,14 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 ### 大みそかは観覧車のあとに使う駅を決める
 
 12月31日に観覧車へ行くなら、17時までの営業時間に合わせて先に乗り、夜は別の予定へ。大みそかの21時から元日の1時ごろまでは、U5・U6・U7・U12・U15がSchlossplatz駅を通過します。この時間はCharlottenplatzかHauptbahnhofへ歩いて乗ります。VVSは元日1:30〜4:00にCharlottenplatzから複数路線の臨時便も案内しています。利用する路線・発車時刻は当日の経路検索で確認し、午前0時以降は検索日を1月1日に切り替えてください。
+
+### 年末年始に残る別の遊び・観光案内所
+
+観覧車以外にも、シュロス広場の別催事「Wintertraum」は2027年1月6日まで営業予定です。2026/27年は氷上ではなくローラースケートのリンク。12月30日と1月2〜5日は11:00〜21:00、12月31日は11:00〜15:00、元日と1月6日は11:00〜18:00と運営者が案内しています。天候により変わるため直前に[Wintertraumの公式営業案内・料金](https://www.wintertraum-stuttgart.de/infos-preise/)を確認しましょう。運営者はリンクの入場締切を閉館30分前と案内しています。
+
+ローラースケートの入場料は大人8.50 €、6〜12歳4 €、大人＋子どもの組合せ12 €。滑らない付き添いは4.50 €、貸靴は1人6.50 €で、借りる際は身分証の預託が必要です。6歳未満は無料ですが、付き添いが必要で、自分で安全に滑れることが条件です。防具を用意し、混雑を避けて午前中などに利用するとよいでしょう。
+
+観光案内所i-Punkt（Marktstraße 2）は12月31日10:00〜13:00、元日と1月5日は休業、1月6日は11:00〜16:00です。2027年1月から通常時間も月〜水10:00〜18:00、木〜土10:00〜20:00、日・祝日11:00〜16:00に変わるため、[観光局の営業時間](https://www.stuttgart-tourist.de/a-tourist-information-i-punkt-stuttgart)を確認してから向かいましょう。
 
 次のクリスマスマーケットを予定する人へ。主催者は2027年11月24日〜12月23日の開催を案内しています。このページの料金・時刻・観覧車の営業日は2026年冬の情報です。
 

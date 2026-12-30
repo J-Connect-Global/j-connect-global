@@ -55,6 +55,24 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
   'neuss-christmas-markets-2026-guide'
 ]);
 const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
+  ['germany-new-year-2026-27', new Map([
+    [
+      "デュッセルドルフ｜ライン川の両岸から街の花火を見る",
+      "デュッセルドルフ-旧市街で乾杯する前に-帰りの一本を選ぶ"
+    ],
+    [
+      "ケルン｜大聖堂を背景に見るならドイツ地区の上段へ",
+      "ケルン-ホーエンツォレルン橋を歩いて渡るなら18時前に"
+    ],
+    [
+      "ベルリン｜ブランデンブルク門の公式花火は西側の会場から",
+      "ベルリン-夜はチケット-元日の昼は予約なしで門へ"
+    ],
+    [
+      "ハンブルク｜エルベ川の北岸で港の花火と汽笛を楽しむ",
+      "ハンブルク-港で汽笛を聞いたら-帰りは地下鉄へ"
+    ]
+  ])],
   [COLOGNE_MARKET_GUIDE, new Map([
     ['⑨ HEAVENUE（Friesenplatz）：ピンクの照明とドラァグショー', ['9-追加会場-heavenue', '地図外の追加スポット-heavenue']],
     ['2026年の開催日程・営業時間早見表', '12月24日以降-年末年始に開いている会場'],
@@ -1183,6 +1201,7 @@ function markdownToHtml(markdown, context) {
         ? ' class="official-source-section"'
         : '';
       if (level === 3 && raceHeadingIds?.has(headingId)) classAttribute = ' class="race-heading"';
+      if (level === 2 && context.item.slug === 'germany-new-year-2026-27' && headingText.includes('｜')) classAttribute = ' class="venue-heading"';
       if (level === 3 && context.item.slug === 'nrw-carnival-2027' && headingText.includes('｜')) classAttribute = ' class="venue-heading"';
       const numberedVenue = context.item.slug === COLOGNE_MARKET_GUIDE ? /^[①-⑨]\s/ : /^[①-⑧]\s/;
       if ((level === 2 || level === 3) && COMPACT_CHRISTMAS_GUIDES.has(context.item.slug) && numberedVenue.test(headingText)) classAttribute = ' class="venue-heading"';

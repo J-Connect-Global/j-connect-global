@@ -1,0 +1,23 @@
+name: Check bilingual passport search titles
+on:
+  pull_request:
+    paths: ['.github/workflows/qa-l092-search.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm run build
+      - run: |
+          grep -F 'ドイツで日本のパスポートを更新するには｜必要書類・オンライン申請・管轄の領事館' germany/ja/living/japanese-passport-consulate-germany/index.html >/dev/null
+          grep -F 'Renewing a Japanese passport in Germany: documents, online applications and consular offices' germany/en/living/japanese-passport-consulate-germany/index.html >/dev/null
+          git diff --stat
+      - run: npm run validate

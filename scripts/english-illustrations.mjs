@@ -17,6 +17,18 @@ for (const [original, english] of rasterImages) {
   }
 }
 const englishRasterImages = new Set(rasterImages.values());
+// Reviewed vector replacements for text-bearing editorial rasters. Source and
+// target use the same intrinsic dimensions so single-candidate pictures remain
+// stable; the Japanese originals are deliberately left untouched.
+const vectorImages = new Map(Object.entries(JSON.parse(fs.readFileSync(
+  path.join(root, 'content/english-ui/raster-to-vector-illustrations.json'), 'utf8'))));
+const vectorPath = /^\/assets\/images\/en\/[a-z0-9._/-]+\.svg$/i;
+for (const [original, english] of vectorImages) {
+  if (!rasterPath.test(original) || typeof english !== 'string' ||
+      !vectorPath.test(english) || rasterImages.has(original)) {
+    throw new Error('Invalid vector illustration replacement: ' + original);
+  }
+}
 const catalogueDir = path.join(root, 'content/english-ui');
 const diagramByUrl = new Map();
 for (const filename of fs.readdirSync(catalogueDir).filter(name => /^illustration-labels-\d+\.json$/.test(name))) {
@@ -42,7 +54,7 @@ export function englishIllustrationUrl(value) {
   const prefix = 'https://j-connect-global.com';
   const relative = value.startsWith(prefix + '/') ? value.slice(prefix.length) : value;
   const pathname = relative.split(/[?#]/, 1)[0];
-  const raster = rasterImages.get(pathname);
+  const raster = rasterImages.get(pathname) || vectorImages.get(pathname);
   if (raster) return (relative === value ? '' : prefix) + raster + relative.slice(pathname.length);
   return sources.has(pathname) ? value.replace(/\/assets\/(images|img)\//, '/assets/$1/en/') : value;
 }
@@ -139,10 +151,16 @@ export function buildEnglishIllustrations() {
 export function checkEnglishIllustrations(siteDir) {
   const found = new Set();
   const foundRaster = new Set();
+  const untranslatedVectorOriginals = new Set();
   function collect(value) {
     const prefix = 'https://j-connect-global.com';
     const relative = value.startsWith(prefix + '/') ? value.slice(prefix.length) : value;
     const url = relative.split(/[?#]/, 1)[0];
+    // Detect future responsive raster derivatives too rather than silently
+    // showing a Japanese text-bearing image on small screens.
+    if (vectorImages.has(url) || vectorImages.has(url.replace(/-(?:480|768)w\.webp$/i, '.webp'))) {
+      untranslatedVectorOriginals.add(url);
+    }
     if (/^\/assets\/(?:images|img)\/[^\s]+\.svg$/.test(url)) found.add(url);
     else if (rasterImages.has(url) || englishRasterImages.has(url)) foundRaster.add(url);
     return value;
@@ -171,6 +189,8 @@ export function checkEnglishIllustrations(siteDir) {
   }
   console.log(`English SVG illustration coverage: ${found.size - untranslated.length}/${found.size}`);
   if (untranslated.length) throw new Error('Untranslated illustrations:\n' + untranslated.sort().join('\n'));
+  if (untranslatedVectorOriginals.size) throw new Error('Untranslated vector-replacement sources:\n' +
+    [...untranslatedVectorOriginals].sort().join('\n'));
   const untranslatedRaster = [...foundRaster].filter(url => rasterImages.has(url));
   if (untranslatedRaster.length) throw new Error('Untranslated raster illustrations:\n' + untranslatedRaster.sort().join('\n'));
   for (const url of foundRaster) {

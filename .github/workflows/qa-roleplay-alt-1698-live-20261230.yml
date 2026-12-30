@@ -52,12 +52,15 @@ jobs:
                   let r;for(let t=0;t<4;t++){r=await page.goto(url+'?qa='+Date.now(),{waitUntil:'domcontentloaded',timeout:45000});if(r&&r.ok())break;await new Promise(f=>setTimeout(f,4000));}
                   assert(r&&r.ok(),spec.id+' HTTP');
                   assert.equal(await page.locator('html').getAttribute('lang'),spec.lang);
-                  const actual=await page.evaluate(local=>{
-                    const dom=new DOMParser().parseFromString(local,'text/html');
+                  const responseText=await r.text();
+                  const actual=await page.evaluate(({local,responseText})=>{
+                    const parser=new DOMParser();const dom=parser.parseFromString(local,'text/html'), served=parser.parseFromString(responseText,'text/html');
                     const snap=d=>{const b=d.querySelector('.article-body');return {body:b.textContent.replace(/\s+/gu,''),alt:[...b.querySelectorAll('img')].map(e=>[e.getAttribute('src'),e.getAttribute('alt')]),title:d.title,desc:d.querySelector('meta[name=description]')?.content};};
-                    return {live:snap(document),expected:snap(dom)};
-                  },local.toString('utf8'));
-                  assert.deepEqual(actual.live,actual.expected,spec.id+' body/alt/meta match');
+                    return {live:snap(document),served:snap(served),expected:snap(dom)};
+                  },{local:local.toString('utf8'),responseText});
+                  assert.deepEqual(actual.served,actual.expected,spec.id+' served body/alt/meta match');
+                  assert.deepEqual(actual.live.alt,actual.expected.alt,spec.id+' rendered image alt match');
+                  assert.equal(actual.live.title,actual.expected.title);assert.equal(actual.live.desc,actual.expected.desc);
                   if(spec.alts){for(const alt of new Set(spec.alts)){const num=spec.alts.filter(x=>x===alt).length;assert.equal(actual.live.alt.filter(x=>x[1]===alt).length,num,spec.id+' alt count');}if(width===390)changes+=spec.alts.length;}
                   const images=page.locator('.article-body img');
                   for(const img of await images.all()){

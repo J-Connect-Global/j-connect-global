@@ -1,0 +1,58 @@
+name: QA only - anonymized Stuttgart market results
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-e031-stuttgart-anonymized-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/e031-stuttgart-anonymized-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Regenerate and validate anonymized award descriptions
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const paths=['germany/ja/events/stuttgart-christmas-market-2026-guide/index.html','germany/en/events/stuttgart-christmas-market-2026-guide/index.html'];
+          for(const path of paths) assert.ok(changed.includes(path));
+          const ja=readFileSync(paths[0],'utf8'),en=readFileSync(paths[1],'utf8');
+          for(const frag of ['①マルクト広場の飲食屋台が1位','2位は③シュロス広場の飲食屋台','3位は②シラー広場の木工屋台','蒸気機関車には特別賞','2025年の最優秀屋台の実写真','元日と1月5日は休業','滑らない付き添いは4.50 €']) assert.ok(ja.includes(frag),'missing JA '+frag);
+          for(const frag of ['a food stall at ① Marktplatz took first prize','a food stall at ③ Schlossplatz','a woodworking stall at ② Schillerplatz','special prize','roof of the 2025 first-prize stall','closed on New Year’s Day and 5 January','non-skating companion pays €4.50']) assert.ok(en.includes(frag),'missing EN '+frag);
+          const registry=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='E031');
+          assert.equal(registry.official_sources.length,22);
+          assert.equal(registry.last_verified,'2026-12-26');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-26');
+          assert.equal(registry.review.next_review_due,'2026-12-30');
+          for(const p of paths){const html=readFileSync(p,'utf8');for(const s of registry.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing source '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('E031_ANON_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/e031-anon.patch
+          wc -c /tmp/e031-anon.patch
+          if [ "$(wc -c < /tmp/e031-anon.patch)" -le 300000 ]; then
+            printf 'E031_ANON_PATCH_START\n'
+            cat /tmp/e031-anon.patch
+            printf 'E031_ANON_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

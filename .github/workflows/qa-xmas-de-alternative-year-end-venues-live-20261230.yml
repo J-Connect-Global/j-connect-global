@@ -120,6 +120,16 @@ jobs:
                   for(let i=0;i<want.bodyImages;i++){
                     const img=staticImgs.nth(i);
                     if(!(await img.isVisible())){
+                      const diagnostics=await img.evaluate(e=>({src:e.getAttribute('src'),alt:e.alt,chain:[e,...(function*(n){while(n.parentElement){n=n.parentElement;yield n;}})(e)].map(n=>({tag:n.tagName,id:n.id,cls:n.className,style:getComputedStyle(n).display,visibility:getComputedStyle(n).visibility,cv:getComputedStyle(n).contentVisibility,rect:[n.getBoundingClientRect().width,n.getBoundingClientRect().height],hidden:n.hidden,open:n.open})).slice(0,12)}));
+                      console.log('HIDDEN_DIAGNOSTIC',JSON.stringify({width,lang:want.lang,...diagnostics}));
+                      // A lazy off-screen image can have no layout box before its visible ancestor is scrolled.
+                      const ancestor=img.locator('xpath=ancestor::figure[1]');
+                      if(await ancestor.count()&&await ancestor.isVisible()){
+                        await ancestor.scrollIntoViewIfNeeded();
+                        await img.waitFor({state:'visible',timeout:3000}).catch(()=>{});
+                      }
+                    }
+                    if(!(await img.isVisible())){
                       assert(await img.evaluate(e=>Boolean(e.closest('.guide-gallery.is-gallery-ready figure[data-gallery-overflow]'))),want.path+' unexpected hidden image');
                       hiddenExpected.add(await img.getAttribute('src'));
                       overflowImages++;

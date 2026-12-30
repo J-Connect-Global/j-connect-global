@@ -31,8 +31,8 @@ jobs:
           const expected=['germany/ja/living/nrw-christmas-opening-hours-2026/index.html','germany/en/living/nrw-christmas-opening-hours-2026/index.html'];
           for(const p of expected) assert.ok(changed.includes(p),'changed generated article '+p);
           const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
-          for(const fragment of ['指定された国際空港','LadenöffnungsVO §2','U79はデュイスブルクまで30分間隔','0211 17168780','不足薬を卸業者から']) assert.ok(ja.includes(fragment),'missing JA '+fragment);
-          for(const fragment of ['designated international airports','U79 to Duisburg every 30 minutes','0211 17168780','order missing medicines from its wholesaler']) assert.ok(en.includes(fragment),'missing EN '+fragment);
+          for(const fragment of ['指定された国際空港','LadenöffnungsVO §2','U79はデュイスブルクまで30分間隔','店舗の連絡先','不足薬を卸業者から']) assert.ok(ja.includes(fragment),'missing JA '+fragment);
+          for(const fragment of ['designated international airports','U79 to Duisburg every 30 minutes','contact details listed on both official pages','order missing medicines from its wholesaler']) assert.ok(en.includes(fragment),'missing EN '+fragment);
           const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='L057');
           assert.equal(registry.official_sources.length,12);
           assert.equal(registry.last_verified,'2026-12-30');

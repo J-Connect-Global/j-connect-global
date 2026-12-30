@@ -369,5 +369,7 @@
   "水曜日11時です。": "Wednesday at 11 am.",
   "ご対応ありがとうございます。": "Thank you for your help.",
   "が使えます。子どもが自分で症状を説明できない場合も、いつからどのような様子かを分かる範囲で伝えます。 赤ちゃんは年齢を月だけでなく週でも伝えられます。例えば「Mein Kind ist [Zahl] Wochen alt. Es hat Fieber und trinkt schlecht.」（生後［数］週です。熱があり、飲みが悪いです。）と伝えます。医師に相談する際は測った体温、いつ測ったか、飲んだ量や普段との違いも伝えましょう。生後3か月未満の赤ちゃんの発熱や咳は通常の予約を待たず医療者に相談するべき症状です。反応がない、重い呼吸困難など生命に関わる場合は112へ。": ". If your child cannot describe their symptoms, say when they started and what you have noticed. You can state a young baby's age in weeks rather than only months. For example: “Mein Kind ist [Zahl] Wochen alt. Es hat Fieber und trinkt schlecht.” (My child is [number] weeks old. They have a fever and are not feeding well.) Tell the medical professional the measured temperature, when you measured it, feeding amounts and changes from usual. A baby younger than three months who has a fever or cough needs medical advice without waiting for a routine appointment. For a life-threatening emergency, such as unresponsiveness or serious breathing difficulty, call 112.",
-  "BIÖG：子どもの症状で受診を急ぐ目安（2026年12月29日確認）": "Federal Institute of Public Health: when a child requires prompt medical assessment (checked 29 December 2026)"
+  "BIÖG：子どもの症状で受診を急ぐ目安（2026年12月29日確認）": "Federal Institute of Public Health: when a child requires prompt medical assessment (checked 29 December 2026)",
+  "症状を伝えるときの三つの手掛かりを示す図：症状と場所、開始時期、その後の変化": "Three clues for describing symptoms: symptom and location, onset, and how it has changed",
+  "診断名を推測する図ではありません。表の例文から、自分が感じている症状、始まった時期、変化に合う表現を選んで練習しましょう。": "This is not a diagnostic chart. Use the examples in the table to practise describing what you feel, when it began and how it has changed."
 }

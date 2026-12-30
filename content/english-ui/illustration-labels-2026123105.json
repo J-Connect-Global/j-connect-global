@@ -1,0 +1,23 @@
+{
+  "assets/images/learn-german/hospital-symptom-communication.svg": {
+    "症状を伝える3つの手掛かり": "Describe symptoms: 3 clues",
+    "痛む場所や症状、いつ始まったか、その後の変化を順に伝える会話練習用の模式図。": "A practice diagram distinguishing what and where, when it started, and how it has changed.",
+    "何が・どこが": "What and where",
+    "症状・痛む場所": "Symptom or location",
+    "いつから": "When",
+    "始まった時期": "When it began",
+    "その後の変化": "How it changed",
+    "強くなったか等": "Has it got worse?"
+  },
+  "assets/images/events/christmas-food/pfand-mug-example.svg": {
+    "カップ保証金の計算例": "How the mug deposit works",
+    "飲み物5ユーロと保証金4ユーロを払うと9ユーロ。指定場所でカップを返すと保証金4ユーロが戻り、実質飲食代は5ユーロ。": "A hypothetical €5 drink plus €4 deposit means paying €9. Return the mug at the designated place to receive €4 back, leaving a €5 drink cost.",
+    "注文時に払う": "Pay when ordering",
+    "飲み物": "Drink",
+    "保証金": "Deposit",
+    "合計": "Total",
+    "カップを返却": "Return the mug",
+    "保証金が戻る": "Deposit refunded",
+    "実質の飲食代": "Net drink cost"
+  }
+}

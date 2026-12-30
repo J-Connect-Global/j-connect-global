@@ -14,7 +14,7 @@ official_sources:
     url: "https://www.christkindlesmarkt.de/"
   - title: "子どもの市：2026年の通常・年末営業時間（2026年12月6日確認）"
     url: "https://www.christkindlesmarkt.de/fuer-kinder/kinderweihnacht/offnungszeiten-nurnberger-kinderweihnacht-1.8331273"
-  - title: "ニュルンベルク市：姉妹都市の市・2026年プログラム（2026年12月6日確認）"
+  - title: "ニュルンベルク市：姉妹都市の市・2027年会期（2026年12月30日確認）"
     url: "https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html"
   - title: "観光局：姉妹都市の市の営業時間（2026年12月6日確認）"
     url: "https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/markt-der-partnerstaedte/"
@@ -38,18 +38,20 @@ official_sources:
     url: "https://www.nuernberg.de/imperia/md/zentral/dokumente/amtsblatt/2026_26_amtsblatt.pdf#page=12"
   - title: "ニュルンベルク市広報：2027年開幕の口上・開催概要（2026年12月28日確認）"
     url: "https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/ckm_2027_ausblick.pdf"
+  - title: "VAG：2026年大晦日〜2027年1月3日の特別ダイヤ・券の有効期間（2026年12月30日確認）"
+    url: "https://www.vag.de/ueber-uns/presse/aktuelle-pressemeldungen/detail/mit-der-vag-gut-ins-neue-jahr-1"
 related_articles: ["christmas-market-phrases", "christmas-market-food-guide", "gluehwein-christmas-market-guide", "germany-train-travel-guide", "cologne-christmas-markets-2026-guide", "aachen-christmas-market-2026-guide", "munich-weekend-trip"]
 city: "ニュルンベルク"
 location: "中央広場（Hauptmarkt）、Hans-Sachs-Platz、Rathausplatz、St. Sebald、Fleischbrücke周辺"
 event_date: "2026-11-27〜2026-12-24"
-next_review: "2026-12-30"
+next_review: "2027-01-02"
 tags: ["クリスマスマーケット", "ニュルンベルク", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-28"
-last_verified: "2026-12-26"
+updated_at: "2026-12-30"
+last_verified: "2026-12-30"
 canonical_url: "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/"
 official_url: "https://www.christkindlesmarkt.de/"
 image: "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206.webp"
@@ -60,13 +62,13 @@ image_credit: "© Florian Trykowski"
 
 # ニュルンベルクのクリスマスマーケット完全ガイド
 
-中央広場の市は12月24日で終了しました。子ども連れで12月26〜30日に行くなら、11時から20時までの子どもの市（Kinderweihnacht）が目的地です。地図で中央広場と子どもの市を区別しておくと、現地で迷わず向かえます。
+中央広場の市は12月24日で終了。子どもの市は12月30日11〜20時が最終日です。31日は⑤のフォイヤーツァンゲンボウレが18時から、1月2〜9日はヤコプ広場のWinterDorfへ。別会場の営業日を確認してから出発しましょう。
 
 赤と白の屋根の間にレープクーヘンの香りが漂う、ニュルンベルクのクリスマスマーケット（クリストキンドレスマルクト）。2026年の中央広場の市は11月27日〜12月24日ですが、周囲の子どもの市や飲み物会場は、それぞれ違う日程で続きます。初めての旧市街散策から子連れの週末旅行まで、5つの立ち寄り先の魅力、名物、歩き方と12月後半の営業をまとめました。
 
 ## 2026年の開催日程・営業時間
 
-**開催情報は2026年12月6日に確認。** ①がメインのクリストキンドレスマルクト、②〜④が周辺の市、⑤が独立した飲み物中心の冬イベントです。すべてが同じ条件で営業するわけではありません。
+**開催情報は2026年12月30日に再確認。** ①がメインのクリストキンドレスマルクト、②〜④が周辺の市、⑤が独立した飲み物中心の冬イベントです。すべてが同じ条件で営業するわけではありません。
 
 :::market-schedule
 | 番号 | 通常営業時間 | 入場・料金 |
@@ -81,7 +83,7 @@ image_credit: "© Florian Trykowski"
 
 出典：[①主催者](https://www.christkindlesmarkt.de/)、[②公式営業時間](https://www.christkindlesmarkt.de/fuer-kinder/kinderweihnacht/offnungszeiten-nurnberger-kinderweihnacht-1.8331273)、[③観光局](https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/markt-der-partnerstaedte/)、[④観光局](https://tourismus.nuernberg.de/erleben/christkindlesmarkt/location/original-regional/)、[⑤主催者](https://www.nuernberger-feuerzangenbowle.de/)。
 
-開幕日の11月27日は①②とも22:00まで営業しました。現在の訪問には上表の通常時間と12月後半の例外を参照してください。
+開幕日の11月27日は①②とも22:00まで営業しました。上表はシーズン中の通常時間の記録です。12月30日以降に訪問する場合は、下の年末年始の表を優先してください。
 
 **料金・予約：** 公式の一般来場案内に入場チケット・入場予約の案内はありません。飲食・買い物・乗り物・工作・屋内公演などには、利用内容に応じて料金がかかります。工作や特別プログラムの参加方法は各案内で確認してください。2026年の統一料金として確認できないものは、現地の表示を優先します。
 
@@ -255,7 +257,7 @@ image_credit: "© Florian Trykowski"
 
 **カップのデポジット（Pfand）：** 飲み物代とは別に預り金が必要な場合があります。返却できる場所と金額は購入した屋台で確認し、カップを記念に持ち帰る場合はその分を費用に含めます。全会場共通の2026年の金額としては案内していません。カードの可否も屋台ごとに確認し、少額の現金を用意すると支払いを選びやすくなります。
 
-**専用コイン（Christkindlesmarkt-Taler）：** [市の2026年案内](https://www.nuernberg.de/internet/marktamt/christkindlesmarkt.html)では、額面€5のコイン10枚を€45で販売。①②③④で使えますが、⑤は利用可能な会場の一覧に含まれていません。販売はルートヴィヒ広場のWöhrl店頭で在庫限りです。入場券ではなく任意の支払手段なので、€50分を使う予定がある場合に検討しましょう。
+**専用コイン（Christkindlesmarkt-Taler）：** [市の2026年案内](https://www.nuernberg.de/internet/marktamt/christkindlesmarkt.html)では、額面€5のコイン10枚を€45で販売し、①②③④で利用できると案内しました。⑤は利用可能会場の一覧にありません。12月30日にはほとんどの掲載会場が終了済みなので、今から新しく買う前に利用可能な屋台を確認してください。2027年への繰越・払戻しの可否は市の案内で確認し、保証されていると考えないでください。
 
 | 屋台で使うドイツ語 | 日本語 |
 | --- | --- |
@@ -291,6 +293,12 @@ image_credit: "© Florian Trykowski"
 | 車 | 周辺のP+Rから公共交通へ | アドベントの週末は旧市街周辺の混雑と満車を見込む |
 
 **ベビーカー・車いすでは、Lorenzkirche駅からの経路に注意。** 工事により、駅のエレベーターだけでは地上まで上がれません。Galeria店内のエレベーターを利用できるのは月〜土9:30〜20:00と案内されています。その時間外などは、地上へのエレベーターがある中央駅やWeißer Turm駅からの徒歩経路を検討してください。通路の閉鎖・変更は[公式の公共交通案内](https://www.christkindlesmarkt.de/ihr-besuch/anreise/mit-dem-opnv-vor-ort-unterwegs-1.2231233)と[市の最新案内](https://www.nuernberg.de/internet/stadtportal/christkindlesmarkt.html)を出発前に確認しましょう。
+
+### 大晦日から1月3日の地下鉄・夜間バス
+
+VAGの12月28日付発表によると、12月31日の日中は土曜ダイヤ、15:30頃から地下鉄は終夜10分間隔。中央駅発のNightLinerは30分間隔で、ニュルンベルク郡内は60分間隔、N61もRöthenbachまで延長して30分間隔です。1月1日は日祝ダイヤ。1月2日から3日にかけての夜までNightLinerが運行し、大晦日以降の夜は通常の60分間隔に戻ります。
+
+12月31日のTagesTicket／TagesTicket Plusは翌1月1日のNightLiner運行終了まで有効。1月2日（土）購入の同券は1月3日（日）も利用できます。帰りの最終便だけでなく、乗換先の運行と利用区間も確認しましょう。[VAGの年越し公式発表](https://www.vag.de/ueber-uns/presse/aktuelle-pressemeldungen/detail/mit-der-vag-gut-ins-neue-jahr-1)。
 
 車の置き場所は[VAGのP+R案内](https://www.vag.de/mit-uns-unterwegs/park-ride)で駐車場と接続路線を確認できます。**関連記事：[ドイツの鉄道旅行ガイド](/germany/ja/living/germany-train-travel-guide/)**。
 
@@ -330,7 +338,7 @@ image_credit: "© Florian Trykowski"
 
 2027年の①中央広場は11月26日（金）〜12月24日（金）の予定で、開幕の口上は11月26日17:30です。市の2026年12月16日付公報は、開幕日10:00〜22:00（17:25〜18:00は販売中断）、通常日10:00〜21:00、12月24日は10:00〜14:00としています。一方、市の報道資料では11月26日〜12月23日の営業時間を10:00〜21:00と案内しています。開幕日に夜まで滞在する場合は、21時以降の営業を当日の公式案内で再確認してください。
 
-開幕の口上が目的なら、混雑を見込んで早めに広場へ。屋台をゆっくり回りたい人や小さな子ども連れなら、翌日以降の昼間を選ぶのも一案です。宿泊や列車を早めに手配する場合も、変更可能な条件を選び、②〜⑤の2027年の会期・営業時間はそれぞれの発表を待って確認しましょう。上記は①の予定であり、周辺会場にそのまま当てはまりません。
+③姉妹都市の市も、市が2027年11月26日〜12月23日と発表しています。2027年の②④⑤の会期・各会場の詳細営業時間は発表を待ちましょう。開幕の口上が目的なら早めに広場へ。混雑を避けるなら翌日以降の昼間も候補です。宿泊・列車を手配する場合は変更可能な条件も比較してください。
 
 [市公報（2027年の営業条件）](https://www.nuernberg.de/imperia/md/zentral/dokumente/amtsblatt/2026_26_amtsblatt.pdf#page=12) ／ [市の2027年開催案内（開幕口上）](https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/ckm_2027_ausblick.pdf)（2026年12月28日確認）
 
@@ -338,7 +346,7 @@ image_credit: "© Florian Trykowski"
 
 ![2023年の市場への道に飾られた金色のラウシュゴルトエンゲル](/assets/img/events/nuremberg-christkindlesmarkt-2026-guide.webp "市場への道を飾るラウシュゴルトエンゲル。2023年撮影。")
 
-「クリストキント」は直訳すると「幼子キリスト」。ニュルンベルクでは、金色の衣装と冠をまとった使者が、開幕の口上や子どもたちとの交流を担います。2026年の開幕口上は**11月27日17:30に行われ、すでに終了しています**。今から訪れる人は、②での来場時間や①の音楽プログラムを旅に組み込むと、この伝統に触れられます。[公式サイト](https://www.christkindlesmarkt.de/)には今年の口上の映像も公開されています。
+「クリストキント」は直訳すると「幼子キリスト」。ニュルンベルクでは、金色の衣装と冠をまとった使者が、開幕の口上や子どもたちとの交流を担います。2026年の開幕口上は**11月27日17:30に行われ、すでに終了しています**。2026年の②での定例来場と①の音楽プログラムも終了しました。次のシーズンは新しい公式プログラムを確認してください。[公式サイト](https://www.christkindlesmarkt.de/)には今年の口上の映像も公開されています。
 
 この市の最古の記録は、長く1628年と紹介されていました。しかし、市立公文書館とゲルマン国立博物館が木箱の銘と記された人物の生没年を調べ直し、**現存する最古の記録は1678年**と確認しました。これは創設年を確定したという意味ではありません。公式では**2028年に350周年**を迎えると説明しており、古い「400周年」の情報と混同しないようにしましょう。[公式の調査解説](https://www.christkindlesmarkt.de/der-markt/geschichte-des-marktes/neue-erkenntnisse-zur-geschichte-des-nurnberger-christkindlesmarkts-1.14862745)。
 

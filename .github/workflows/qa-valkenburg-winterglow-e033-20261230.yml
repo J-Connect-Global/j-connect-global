@@ -1,0 +1,57 @@
+name: QA only - E033 Valkenburg WinterGlow after cave markets close
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-valkenburg-winterglow-e033-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/valkenburg-winterglow-e033-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and inspect exact bilingual output
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const paths=['ja','en'].map(l=>'germany/'+l+'/events/nrw-christmas-market-day-trips-2026/index.html');
+          for(const p of paths) assert.ok(changed.includes(p),'missing generated change '+p);
+          const ja=readFileSync(paths[0],'utf8'),en=readFileSync(paths[1],'utf8');
+          for(const f of ['地上の市WinterGlow','元日の別時刻は掲載なし','MergelRijk','61.50ユーロ','最終入場15時']) assert.ok(ja.includes(f),'missing JA '+f);
+          for(const f of ['outdoor WinterGlow','no separate New Year','MergelRijk','€61.50','last admission 15:00']) assert.ok(en.includes(f),'missing EN '+f);
+          const registry=JSON.parse(readFileSync('content/registry/events.json','utf8'));
+          const r=registry.find(x=>x.id==='E033');
+          assert.equal(r.status,'published'); assert.equal(r.official_sources.length,24); assert.equal(r.last_verified,'2026-12-26'); assert.equal(r.review.last_reviewed_at,'2026-12-26'); assert.equal(r.review.next_review_due,'2026-12-30'); assert.equal(r.published_at,'2026-11-01'); assert.equal(r.updated_at,'2026-12-30');
+          for(const html of [ja,en]){assert.ok(html.includes('article-body'));for(const src of r.official_sources)assert.ok(html.includes(src.url.replaceAll('&','&amp;'))||html.includes(src.url),'missing source '+src.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('WINTERGLOW_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/winterglow.patch
+          wc -c /tmp/winterglow.patch
+          if [ "$(wc -c < /tmp/winterglow.patch)" -le 300000 ]; then
+            printf 'WINTERGLOW_PATCH_START\n'
+            cat /tmp/winterglow.patch
+            printf 'WINTERGLOW_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+            exit 1
+          fi
+      - run: npm run validate

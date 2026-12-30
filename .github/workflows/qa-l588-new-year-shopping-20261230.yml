@@ -1,0 +1,60 @@
+name: QA only - L588 New Year shopping update
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-l588-new-year-shopping-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/l588-new-year-shopping-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify bilingual L588
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const paths=['germany/ja/living/germany-year-end-sale-shopping/index.html','germany/en/living/germany-year-end-sale-shopping/index.html'];
+          for(const p of paths) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(paths[0],'utf8'),en=readFileSync(paths[1],'utf8');
+          for(const f of ['12月28日〜1月3日','1月2日（土）','Delverdeのパスタ500g','直前30日間の最安値の表示は1.89ユーロ','0.65ユーロになるわけではありません','1月3日（日）','Königsallee 60店は7〜16時']) assert.ok(ja.includes(f),'missing JA '+f);
+          for(const f of ['28 December to 3 January','Saturday 2 January','500 g pack of Delverde pasta','stated lowest price of €1.89','not an immediate reduction to €0.65','3 January (Sun)','Königsallee 60 opens from 7 am to 4 pm']) assert.ok(en.includes(f),'missing EN '+f);
+          const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='L588');
+          assert.equal(registry.official_sources.length,18);
+          assert.equal(registry.last_verified,'2026-12-26');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-26');
+          assert.equal(registry.review.next_review_due,'2027-01-02');
+          assert.equal(registry.published_at,'2026-11-29');
+          assert.equal(registry.updated_at,'2026-12-30');
+          for(const p of paths){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of registry.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('L588_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/l588.patch
+          wc -c /tmp/l588.patch
+          if [ "$(wc -c < /tmp/l588.patch)" -le 300000 ]; then
+            printf 'L588_PATCH_START\n'
+            cat /tmp/l588.patch
+            printf 'L588_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

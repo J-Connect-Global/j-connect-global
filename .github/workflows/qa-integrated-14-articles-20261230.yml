@@ -1,0 +1,55 @@
+name: QA only - Integrated 14 article regeneration
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-integrated-14-articles-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/integrated-14-articles-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify 28 bilingual article pages
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const paths=["germany/ja/events/news/duesseldorf-asia-pop-new-year-2027/index.html","germany/en/events/news/duesseldorf-asia-pop-new-year-2027/index.html","germany/ja/events/news/duesseldorf-double-budget-2027-2028/index.html","germany/en/events/news/duesseldorf-double-budget-2027-2028/index.html","germany/ja/events/news/duesseldorf-energy-grants-february-2027/index.html","germany/en/events/news/duesseldorf-energy-grants-february-2027/index.html","germany/ja/events/news/duesseldorf-waste-fees-2027/index.html","germany/en/events/news/duesseldorf-waste-fees-2027/index.html","germany/ja/events/news/full-moon-january-july-2027/index.html","germany/en/events/news/full-moon-january-july-2027/index.html","germany/ja/events/news/germany-federal-budget-2027-vote/index.html","germany/en/events/news/germany-federal-budget-2027-vote/index.html","germany/ja/events/news/germany-inflation-november-2026/index.html","germany/en/events/news/germany-inflation-november-2026/index.html","germany/ja/events/news/germany-producer-prices-november-2026/index.html","germany/en/events/news/germany-producer-prices-november-2026/index.html","germany/ja/events/news/germany-real-wages-q3-2026/index.html","germany/en/events/news/germany-real-wages-q3-2026/index.html","germany/ja/events/news/nrw-election-april-2027/index.html","germany/en/events/news/nrw-election-april-2027/index.html","germany/ja/events/columns/german-christmas-supermarket-sweets/index.html","germany/en/events/columns/german-christmas-supermarket-sweets/index.html","germany/ja/living/germany-year-end-sale-shopping/index.html","germany/en/living/germany-year-end-sale-shopping/index.html","germany/ja/living/namibia-travel-guide/index.html","germany/en/living/namibia-travel-guide/index.html","germany/ja/living/schools-germany-japanese-families/index.html","germany/en/living/schools-germany-japanese-families/index.html"];
+          assert.equal(paths.length,28);
+          for(const p of paths){
+            assert.ok(changed.includes(p),'changed generated article '+p);
+            const html=readFileSync(p,'utf8');
+            assert.ok(html.includes('article-body'),'article body '+p);
+            console.log('INTEGRATED_ARTICLE '+p);
+          }
+          for(const path of changed){
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('INTEGRATED_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/integrated.patch
+          wc -c /tmp/integrated.patch
+          if [ "$(wc -c < /tmp/integrated.patch)" -le 950000 ]; then
+            printf 'INTEGRATED_PATCH_START\n'
+            cat /tmp/integrated.patch
+            printf 'INTEGRATED_PATCH_END\n'
+          else
+            echo 'Patch exceeds cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

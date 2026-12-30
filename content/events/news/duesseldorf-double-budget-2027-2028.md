@@ -34,6 +34,8 @@ image_credit: "J-Connect"
 
 デュッセルドルフ市議会は12月17日、2027年と2028年の予算をまとめて可決しました。両年とも赤字を見込む一方、市長は学校に2億2,200万ユーロを投じると説明しました。通学先の改修時期を知りたい保護者には、次に確認すべき資料があります。
 
+個別の学校の計画を探す前に、[デュッセルドルフ市の二か年予算の議決概要](https://www2.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/rat-der-stadt-duesseldorf-beschliesst-doppelhaushalt-2027-2028-und-erteilt-konsolidierungsauftrag-an-die-verwaltung)で市全体の支出と学校投資を区別してください。学校名や工事の時期は、その後に個別の議決・学校の案内で確認する項目です。
+
 ## 議会で分かれた賛否
 
 地元紙Ddorf-Aktuellによると、キリスト教民主同盟と緑の党が賛成し、野党の反対を上回りました。市議会は行政に財政立て直しも要請しました。二年分を同時に扱う予算はドイツ語でDoppelhaushaltと呼ばれます。
@@ -55,5 +57,7 @@ image_credit: "J-Connect"
 ## 仮校舎への移動を予定に入れる前に
 
 工事開始（Baubeginn）と利用開始（Inbetriebnahme）は別の日付です。例えば入学予定の校舎で工事が始まっても、その学年がどこで授業を受けるかは学校の案内で確認します。予算の年度だけで通学経路を変更するのは早計です。
+
+入学先や通学ルートの検討を始める家庭は、[ドイツの学校選びガイド](/germany/ja/living/schools-germany-japanese-families/)で候補の学校種・通学条件を整理し、校舎の工事については学校からの具体的な案内と分けて記録しましょう。
 
 文・資料確認　J-Connect編集部

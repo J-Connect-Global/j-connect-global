@@ -1,0 +1,36 @@
+{
+  "assets/images/learn-german/kita-school-inquiry-phrases-decision-flow.svg": {
+    "最初の問い合わせ：用件を選ぶ": "First enquiry: choose your purpose",
+    "保育枠・学校入学・転入の3つの用件別に、初回に伝える情報とドイツ語の質問例を示す。正式申込みは自治体・施設に確認する。": "Three cards show information to give and German questions for childcare, school enrolment and school transfer. Check formal application steps with the municipality or institution.",
+    "伝える情報と尋ねる一文": "What to mention and what to ask",
+    "保育先を探す": "Find childcare",
+    "希望開始月・年齢": "Start month and age",
+    "学校への入学": "Enrol in school",
+    "居住地域・入学予定年度": "Residential area and school year",
+    "学校の転入": "Transfer schools",
+    "転居予定・学年": "Planned move and year group"
+  },
+  "assets/images/learn-german/travel-german-phrases-decision-flow.svg": {
+    "旅先で困ったときの一文": "What to say when travelling",
+    "列車運休、ホテルの荷物預け、ツアーの空き、返答が聞き取れないときのドイツ語質問を示す。": "Four situations pair train cancellation, luggage storage, tour availability and an unclear reply with German questions.",
+    "状況に応じて質問を選ぶ": "Choose a question for your situation",
+    "駅：列車が運休": "Station: train cancelled",
+    "代わりの経路を確認": "Ask for an alternative route",
+    "ホテル：荷物を預ける": "Hotel: leave luggage",
+    "預けられるか確認": "Ask if you can leave luggage",
+    "観光：ツアーに参加": "Sightseeing: join a tour",
+    "今日の空きを確認": "Ask about today's availability",
+    "返答が聞き取れない": "Reply unclear",
+    "書いてもらう": "Ask for a written reply"
+  },
+  "assets/images/learn-german/work-email-phrases-decision-flow.svg": {
+    "資料依頼メールの組み立て": "Build a document request email",
+    "本文の資料依頼文例を、件名、宛名、背景、依頼、結びの5つの役割に分け、原文とともに示す。": "The article's sample document request is split into five parts: subject, greeting, context, request and closing, with its German wording.",
+    "件名から署名までの役割": "Each part, from subject to signature",
+    "件名：何の資料か": "Subject: which documents",
+    "宛名：相手を呼ぶ": "Greeting: address the recipient",
+    "背景：なぜ必要か": "Context: why you need them",
+    "依頼：期限・形式まで明示": "Request: deadline and format",
+    "結び：お礼・挨拶・署名": "Closing: thanks and signature"
+  }
+}

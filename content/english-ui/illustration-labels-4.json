@@ -54,20 +54,16 @@
     "8.4〜14°dH": "8.4–14°dH"
   },
   "assets/images/events/weckmann-rhineland.svg": {
-    "ラインラントのヴェックマン": "The Rhineland Weckmann",
-    "ヴェックマンはレーズンの目と陶器のパイプが付いた人の形の甘いパンで、地域によってシュトゥーテンケールなどと呼ばれ、もとは司教ニコラウスの姿を表し、今は聖マルティン祭にも欠かせないことを示した図": "The Weckmann is a sweet figure-shaped bun with raisin eyes and a clay pipe. Also called Stutenkerl in some regions, it originally represented St Nicholas and is now part of St Martin’s celebrations.",
-    "ラインラントのパン「ヴェックマン」": "The Rhineland’s Weckmann bun",
-    "人の形をした甘いパン。もとは司教ニコラウスの姿": "A sweet figure-shaped bun that originally depicted Bishop Nicholas",
+    "ラインラントのヴェックマン": "The Rhineland’s Weckmann",
+    "レーズンの目と陶器のパイプを付けた人形パン。地域によってシュトゥーテンケールと呼ばれ、もとは司教ニコラウスを表し、今は聖マルティン祭にも親しまれる。": "A figure-shaped sweet bun with raisin eyes and a clay pipe. Known as Stutenkerl in some regions, it originally depicted Bishop Nicholas and is now also associated with St Martin’s Day.",
+    "レーズンの目": "Raisin eyes",
     "陶器のパイプ": "Clay pipe",
-    "作り方": "How it is made",
-    "小麦粉の生地を人の形に。レーズンの目": "Wheat dough shaped into a figure, with raisin eyes",
-    "呼び名": "Names",
-    "ヴェックマン、シュトゥーテンケール（ルール・下ライン）など": "Weckmann; Stutenkerl in the Ruhr and Lower Rhine",
-    "もとの意味": "Early meaning",
-    "司教ニコラウスの姿。昔はニコラウスの日に": "Bishop Nicholas, once associated with his feast day",
-    "今": "Today",
-    "11月11日の聖マルティン祭にも欠かせない": "Also a fixture of St Martin’s Day on 11 November",
-    "出典：LVR（ラインラント地域連合）、LVR地域研究所（2026年10月29日参照）": "Sources: Landschaftsverband Rheinland and its Institute for Regional Studies (accessed 29 October 2026)."
+    "地域の別名": "Regional name",
+    "シュトゥーテンケール": "Stutenkerl",
+    "もとの姿": "Originally",
+    "司教ニコラウス": "Bishop Nicholas",
+    "現在は": "Also today",
+    "聖マルティン祭にも": "St Martin’s Day"
   },
   "assets/images/events/winter-humidity-temperature-guide.svg": {
     "冬の湿度と室温：温湿度計で管理する5つの目安": "Winter humidity and temperature: five guidelines",

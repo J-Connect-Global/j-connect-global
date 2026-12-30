@@ -120,10 +120,14 @@ jobs:
                   for(let i=0;i<want.bodyImages;i++){
                     const img=staticImgs.nth(i);
                     if(!(await img.isVisible())){
-                      assert(await img.evaluate(e=>Boolean(e.closest('.guide-gallery.is-gallery-ready figure[data-gallery-overflow]'))),want.path+' unexpected hidden image');
-                      hiddenExpected.add(await img.getAttribute('src'));
-                      overflowImages++;
-                      continue;
+                      if(await img.evaluate(e=>Boolean(e.closest('.guide-gallery.is-gallery-ready figure[data-gallery-overflow]')))){
+                        hiddenExpected.add(await img.getAttribute('src'));
+                        overflowImages++;
+                        continue;
+                      }
+                      // A lazy SVG may initially have a zero box with width:auto. Scroll the existing
+                      // figure first; still require every non-overflow image to become visible and decode.
+                      console.log('IMAGE_INITIAL_HIDDEN',JSON.stringify(await img.evaluate(e=>({src:e.getAttribute('src'),currentSrc:e.currentSrc,complete:e.complete,naturalWidth:e.naturalWidth,rect:e.getBoundingClientRect().toJSON(),display:getComputedStyle(e).display,visibility:getComputedStyle(e).visibility,loading:e.loading,figureRect:e.closest('figure')?.getBoundingClientRect().toJSON()}))));
                     }
                     const figure=img.locator('xpath=ancestor::figure[1]');
                     if(await figure.count() && await figure.evaluate(e=>{const r=e.getBoundingClientRect();return getComputedStyle(e).display!=='contents' && r.width>0 && r.height>0;}))await figure.scrollIntoViewIfNeeded({timeout:15000});

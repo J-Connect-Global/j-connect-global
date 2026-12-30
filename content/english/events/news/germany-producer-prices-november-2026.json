@@ -63,11 +63,13 @@
   "400ユーロ": "€400",
   "408ユーロ": "€408",
   "増えたのは8ユーロ。材料単体では20％でも、費用全体に占める割合が1割なら、製造費用は2％増えます。さらにメーカーがその8ユーロを利益の中で吸収するか、次の契約更新で販売先に負担を求めるかで、価格に表れる時期も幅も変わります。": "The increase is €8. A 20% rise in an input accounting for one tenth of the cost lifts total costs by 2%. The producer could absorb the €8 in its margin or seek higher prices at contract renewal. Both timing and size can vary.",
+  "為替や輸入品の価格が気になる場合には、もう一つ別の統計が役立ちます。完成した冷蔵庫を外国の工場から輸入する場合、ドイツ国内の工場が受け取る価格の調査では、その冷蔵庫の取引を直接追えません。国境を越えて入ってくる品物の価格は、輸入物価の統計で調べます。": "For imported products a different series is useful. If a finished refrigerator comes from a factory abroad, a survey of German producers’ selling prices cannot directly capture that transaction. Import prices track goods entering the country.",
   "家計の物価上昇率と差があるときの読み方": "Why household inflation differs",
   "11月に家庭が買う商品やサービス全体の消費者物価は、前年同月より2.6％上がりました。ここには家賃や理美容など、工業製品の出荷価格に含まれない支出も入ります。生産者物価との差の5.9ポイントを、これから家庭に届く値上げとして足すことはできません。": "Consumer prices rose 2.6% over the same year. They include rent and haircuts, for example, which fall outside industrial producer prices. The 5.9 percentage point gap is not a backlog of increases waiting to reach households.",
   "生産者物価の10月から11月への動きはプラス0.4％でした。1年間の変化を示す8.5％を毎月の上昇ペースと読み違えると、急いで買う理由を過大に見積もってしまいます。": "Producer prices rose 0.4% from October to November. Reading the annual 8.5% as a monthly pace could create a misleading sense of urgency.",
   "冷蔵庫の候補が決まっているなら、同じ型番で本体価格、配送、設置、古い機器の引き取りを含めた総額を並べてみましょう。見積もりの有効期限を示す「gültig bis」と納期も控えれば、今の条件をいつまで確保できるかを具体的に判断できます。": "For a particular model, compare the total including delivery, installation and removal of the old appliance. Record the quote expiry date, marked gültig bis, and delivery time to see how long the offer actually holds.",
   "消費者物価と自分の家計を比べる": "Comparing inflation with household bills",
+  "輸入物価から見る11月の動き": "November import prices",
   "文・資料確認 J-Connect編集部": "Written and verified by J-Connect editors",
-  "取材資料・関連リンク": "Sources and further reading"
+  "連邦統計局で工業製品の価格の内訳を見る": "Explore industrial price figures by category"
 }

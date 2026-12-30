@@ -38,7 +38,7 @@
   "ドイツの11月の物価は前年より2.6％上昇 燃料費が家計を圧迫": "German inflation at 2.6% in November as fuel costs squeeze households",
   "ドイツの11月の物価は前年より2.6％上昇　燃料費が家計を圧迫 | J-Connect Germany": "German inflation at 2.6% in November as fuel costs squeeze households | J-Connect Germany",
   "ドイツの11月の物価は前年より2.6％上昇 燃料費が家計を圧迫 | J-Connect Germany": "German inflation at 2.6% in November as fuel costs squeeze households | J-Connect Germany",
-  "ガソリンなどの自動車燃料は前年比19.8％高。一方で10月より値下がりした理由を、給油代の例で読み解きます。": "Motor fuels cost 19.8% more than a year ago, even after a drop since October. What this means at the pump.",
+  "ガソリンなどの自動車燃料は前年比19.8％高。前月比では値下がりしたのに、前年より負担が重い理由を給油代で読み解きます。": "Motor fuels cost 19.8% more than a year ago, even after a drop since October. What this means at the pump.",
   "11月にガソリンスタンドの前を通って「先月より安くなった」と感じた人も、家計簿を開いて「去年よりずいぶん高い」と感じた人も、ドイツの物価統計とつじつまが合います。値札が同じでも、いつと比べるかで見えてくる景色が変わるからです。": "If fuel looked cheaper on the forecourt in November but your annual budget showed a steep rise, both impressions fit the German data. The difference is the date you compare it with.",
   "連邦統計局の確報によると、2026年11月の消費者物価は前年同月より2.6％高く、前月からは0.5％下がりました。とりわけ動きが大きかったのがガソリンや軽油などの自動車燃料です。前年同月より19.8％高い一方で、10月に比べると6.0％安くなりました。": "Final figures from Destatis show consumer prices in November 2026 up 2.6% from a year earlier and down 0.5% since October. Motor fuels such as petrol and diesel saw a particularly sharp swing, rising 19.8% over a year but falling 6.0% over a month.",
   "一度の給油に置き換えると、どう見える？": "What that means for a tank of fuel",
@@ -62,10 +62,12 @@
   "車通勤の家庭と電車通勤の家庭を比べる": "Two commuting budgets",
   "前年の月の燃料代が200ユーロだった家庭で給油量を変えなければ、19.8％の上昇で月39.60ユーロの負担増です。週末しか運転せず月50ユーロだった家庭なら9.90ユーロ増。値上がり率は同じでも、ほかの買い物に回せるお金の差は約30ユーロになります。": "At unchanged fuel volumes, a family spending €200 a month would pay €39.60 more. Weekend drivers spending €50 would pay €9.90 more. Identical price changes leave a gap of nearly €30 in money available for other purchases.",
   "一方、通勤の中心が電車で車を持たない家庭は、給油代の影響を直接受けません。その家庭にとっては定期券や家賃、電気料金の変化の方が大きな関心事でしょう。全体の2.6％は家庭ごとの支出の増え方を上限まで示す数字でも、最低限の値上がり幅でもありません。": "A rail commuter without a car has no direct fuel bill. Pass prices, rent and electricity may matter more. The national rate sets neither a floor nor a ceiling for one family’s costs.",
+  "物価上昇率が下がったというニュースを見たときにも、比べる時期に注意が必要です。仮に100ユーロだった買い物が1年目に5％、その翌年に2％値上がりすると、支払額は105ユーロ、107.10ユーロと増えます。上昇率が5％から2％に落ち着いても、一度上がった価格がもとに戻るわけではありません。": "The same distinction matters when inflation slows. A €100 basket rising 5% in year one and 2% in year two costs €105 and then €107.10. Slower inflation still leaves the basket above its earlier price.",
   "家計簿では支出の増加を二つに分ける": "Separate the price paid from how much you bought",
   "給油のレシートが残っていれば、同じ油種の1リットルあたりの金額と、月に何リットル入れたかをそれぞれ比べてみてください。今月の支払いが大きくても、年末の長距離移動が増えた影響かもしれません。": "Compare the price per litre for the same grade and the total litres bought each month. A longer holiday trip alone can make a month look expensive.",
   "電気や暖房は、口座の引き落とし額から一歩さかのぼります。毎月の前払い額、実際に使った量、契約の単価、前年分の追加精算を分けます。節約のために使用量を減らした効果も、これなら値上がりに隠れません。": "For heating and electricity, separate monthly advances, metered use, the contractual rate and any prior-year settlement. Lower consumption can otherwise disappear behind a tariff increase.",
   "暖房費の請求書で見るべき三つの数字": "Three figures to check on a heating bill",
+  "給与の伸びと物価を比べる": "Compare earnings growth and inflation",
   "文・資料確認 J-Connect編集部": "Written and verified by J-Connect editors",
-  "取材資料・関連リンク": "Sources and further reading"
+  "連邦統計局の11月の品目別データを見る": "Explore November figures by product"
 }

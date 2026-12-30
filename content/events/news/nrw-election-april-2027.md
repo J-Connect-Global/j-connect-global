@@ -69,6 +69,8 @@ image_credit: "J-Connect"
 | 第2票（Zweitstimme） | 政党の州名簿を選ぶ |
 :::
 
+[州内務省で投票資格の条件を確認する](https://www.im.nrw/landtagswahl-2027)
+
 ある候補者の地元での活動を評価しつつ、州全体の教育政策では別の政党の公約に共感する場合もあるでしょう。候補者の経歴と政党の政策集を別々に読んでみると、二つの欄がある意味がつかめます。
 
 ## 春に引っ越す家庭が準備しておくこと
@@ -78,13 +80,5 @@ image_credit: "J-Connect"
 [連邦議会、州議会、市議会の役割を比べる](/germany/ja/living/germany-political-system-guide/)
 
 [転居後の住民登録に必要な書類](/germany/ja/living/anmeldung-guide/)
-
-## 取材資料・関連リンク
-
-[NRW州内務省・選挙日と有権者の要件（2026年12月30日確認）](https://www.im.nrw/landtagswahl-2027)
-
-[州内務省・投票方法（2026年12月30日確認）](https://www.im.nrw/allgemeine-informationen)
-
-[州議会の役割（2026年12月30日確認）](https://www.landtag.nrw.de/home/der-landtag/funktionen-und-aufgaben.html)
 
 文・資料確認　J-Connect編集部

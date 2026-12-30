@@ -62,6 +62,8 @@ image_credit: "AI-generated editorial image / J-Connect"
 | 床面積の割合が15％の場合 | 約3.76ユーロ |
 :::
 
+[市の料金表で容器別の年額を確認する](https://www.duesseldorf.de/umweltamt/aktuell/detailseite/newsdetail/aenderungen-von-gebuehren-in-2027-1)
+
 住戸の面積が60平方メートル、配分対象が合計400平方メートルなら、面積の割合は15％です。この場合も、まず建物が本当に面積で配分しているかを見てください。4世帯が入居していれば必ず4等分、とは限りません。
 
 ## 年明けに精算書が届いたら、最初に見るのは日付
@@ -81,11 +83,5 @@ image_credit: "AI-generated editorial image / J-Connect"
 [ごみの分別と収集日を調べる](/germany/ja/living/germany-waste-sorting-guide/)
 
 [共益費精算書を項目別に読む](/germany/ja/living/nebenkostenabrechnung-2025-deadline/)
-
-## 取材資料・関連リンク
-
-[市環境局の料金表（2026年12月30日確認）](https://www.duesseldorf.de/umweltamt/aktuell/detailseite/newsdetail/aenderungen-von-gebuehren-in-2027-1)
-
-[運営費令第2条（2026年12月30日確認）](https://www.gesetze-im-internet.de/betrkv/__2.html)
 
 文・資料確認　J-Connect編集部

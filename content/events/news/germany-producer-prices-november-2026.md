@@ -62,7 +62,11 @@ image_credit: "AI-generated editorial image / J-Connect"
 | 製造費用の合計 | 400ユーロ | 408ユーロ |
 :::
 
+[連邦統計局で工業製品の価格の内訳を見る](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html)
+
 増えたのは8ユーロ。材料単体では20％でも、費用全体に占める割合が1割なら、製造費用は2％増えます。さらにメーカーがその8ユーロを利益の中で吸収するか、次の契約更新で販売先に負担を求めるかで、価格に表れる時期も幅も変わります。
+
+為替や輸入品の価格が気になる場合には、もう一つ別の統計が役立ちます。完成した冷蔵庫を外国の工場から輸入する場合、ドイツ国内の工場が受け取る価格の調査では、その冷蔵庫の取引を直接追えません。国境を越えて入ってくる品物の価格は、輸入物価の統計で調べます。
 
 ## 家計の物価上昇率と差があるときの読み方
 
@@ -74,10 +78,6 @@ image_credit: "AI-generated editorial image / J-Connect"
 
 [消費者物価と自分の家計を比べる](/germany/ja/events/news/germany-inflation-november-2026/)
 
-## 取材資料・関連リンク
-
-[連邦統計局・工業製品生産者物価（2026年12月30日確認）](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html)
-
-[連邦統計局・消費者物価（2026年12月30日確認）](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html)
+[輸入物価から見る11月の動き](/germany/ja/events/news/germany-import-prices-november-2026/)
 
 文・資料確認　J-Connect編集部

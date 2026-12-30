@@ -60,6 +60,8 @@ image_credit: "J-Connect"
 | 写真 | 人物と背景のどちらが撮影地を感じさせるか |
 :::
 
+[主催者の作品紹介を見る](https://www.nrw-forum.de/ausstellungen/asia-pop)
+
 ## 元日に出かけるなら、午後からの開館に合わせて
 
 12月31日は休館。1月1日の開館は13時から18時までです。通常の開館時刻の11時に着くと、屋外で2時間待つことになります。休日の短い外出なら、昼食を済ませてから中央駅を出るくらいがちょうどよさそうです。
@@ -79,13 +81,5 @@ image_credit: "J-Connect"
 [旧市街やライン川まで足を延ばす半日コース](/germany/ja/living/duesseldorf-city-guide/)
 
 [日本映画を楽しむ別の機会「Eyes on Japan」](/germany/ja/events/duesseldorf-eyes-on-japan-2027/)
-
-## 取材資料・関連リンク
-
-[展覧会の作品紹介（2026年12月30日確認）](https://www.nrw-forum.de/ausstellungen/asia-pop)
-
-[開館日と入場料（2026年12月30日確認）](https://www.nrw-forum.de/besuchen)
-
-[会場への行き方（2026年12月30日確認）](https://www.nrw-forum.de/besuchen/anfahrt)
 
 文・資料確認　J-Connect編集部

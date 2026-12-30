@@ -65,11 +65,12 @@
   "月ほど遠いものでは、見かけの幅の比は距離の比を逆にして求められます。7月の40万6,200を1月の35万7,600で割ると約1.136。7月に100ピクセルの幅で写るなら、1月は約114ピクセルです。約14％というのは横幅の差で、写真の中で円が占める面積は約1.29倍になります。": "At lunar distances we can reverse the ratio of distances to estimate apparent widths. Dividing 406,200 by 357,600 gives about 1.136. A disc 100 pixels wide in July should span about 114 in January. The 14% refers to width. The area ratio is about 1.29.",
   "屋根のそばで大きく感じた月も同じ理由？": "What about the huge Moon near the rooftops?",
   "月が昇った直後と、空高く来た数時間後にも撮ってみてください。肉眼での印象が大きく変わっても、同じ倍率で撮った月の横幅はほとんど変わりません。地平線近くで大きく感じる現象は「月の錯視」と呼ばれ、NASAもその原因が完全には解明されていないと説明しています。": "Try photographing the Moon near the horizon and again high in the sky hours later. Even if it looks strikingly different, its width at a fixed scale barely changes. NASA describes this Moon illusion as a perceptual effect whose cause is still not fully understood.",
+  "もう一つ、写真で月を大きく見せる方法があります。塔のすぐ近くから撮ると、塔が画面の大半を占めます。遠くまで下がると、塔は小さくなりますが、何十万キロも離れた月の見かけの大きさは、数百メートル移動してもほぼ変わりません。そこから望遠レンズで両方を拡大すると、塔に比べて月が大きく写ります。街の写真を楽しむときは面白い効果ですが、今回の測定では背景の建物を物差しにしないのがコツです。": "A photographer can also change the Moon’s size relative to a tower. Walk several hundred metres away and the tower shrinks, while the much more distant Moon barely changes. Magnify both with a telephoto lens and the Moon looks immense beside the tower. It makes a striking cityscape, but a building is a poor ruler for this experiment.",
   "半年後も比較できる写真を残すには": "Making a comparison that survives six months",
   "まず、月の輪郭が白くにじまないよう、画面の月をタップして明るさを少し下げます。三脚か安定した台を使い、タイマーで撮ると、シャッターを押すときの揺れも減らせます。薄雲にかかった一枚だけで測らず、輪郭のはっきりした数枚を保存します。": "Tap the Moon and reduce exposure until its edge stops glowing. Rest the phone on a tripod or a steady surface and use the timer. Save several sharp frames in case thin cloud obscures the edge in one of them.",
   "写真と一緒に残したいのは、日時、端末、使ったレンズ、ズーム倍率、元画像の縦横の画素数です。スマホが暗さに応じてカメラを自動で切り替える場合は、撮影情報の焦点距離も見ておきます。": "Record date, time, device, lens, zoom and original pixel dimensions. Check the focal length in the photo details too, since some phones switch cameras in low light.",
   "夏になったら元画像を同じ表示倍率で開き、月の左端から右端までを測ります。月だけを切り抜いてそれぞれ画面いっぱいに拡大すると差が消えます。1月が曇りなら2月と7月でも約12％の差。予備日を今からカレンダーに入れておけば、冬の空が一度曇っても実験を続けられます。": "In summer open the originals at the same scale and measure from left edge to right. Cropping each disc to fill the screen erases the difference. If January is cloudy, February versus July still gives about 12%. Save the backup dates now.",
   "ドイツの夏時間と冬時間の切り替え": "Clock changes in Germany",
   "文・資料確認 J-Connect編集部": "Written and verified by J-Connect editors",
-  "取材資料・関連リンク": "Sources and further reading"
+  "ハンブルク・プラネタリウムの2027年天文暦を開く（PDF）": "Open the Hamburg Planetarium calendar for 2027 (PDF)"
 }

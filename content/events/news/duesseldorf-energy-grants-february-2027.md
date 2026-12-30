@@ -68,7 +68,11 @@ image_credit: "AI-generated editorial image / J-Connect"
 | 交付決定通知（Bewilligungsbescheid） | 認められた範囲と条件 | 実施期限と支払いに必要な証明 |
 :::
 
+[市の受付再開の案内を見る](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/klimafreundliches-wohnen-und-arbeiten-in-duesseldorf)
+
 仮に見積もりが6,000ユーロで、自己資金で出せるのが5,000ユーロなら、交付されなかった場合に1,000ユーロ足りません。これは資金繰りの例で、市の助成額を示すものではありません。全額を負担できない場合は、交付通知を待てるよう見積もりの有効期限を相談するのが現実的です。
+
+契約書に署名する前に、工事の内容と予定日を添えて市に尋ねるなら、「Gilt die verbindliche Beauftragung schon als Maßnahmenbeginn?」で「正式に発注した時点で事業を始めた扱いになりますか」と確認できます。発注日と実際に職人が現場に来る日は違うので、両方の日付を伝えると質問が明確になります。
 
 ## 市の予算と、申請済みの案件の扱い
 
@@ -78,12 +82,6 @@ image_credit: "AI-generated editorial image / J-Connect"
 
 [市議会の予算議決から公示までの流れ](/germany/ja/events/news/duesseldorf-double-budget-2027-2028/)
 
-## 取材資料・関連リンク
-
-[市環境局・助成要綱の改定（2026年12月30日確認）](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/klimafreundliches-wohnen-und-arbeiten-in-duesseldorf)
-
-[市予算の議決（2026年12月30日確認）](https://www2.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/rat-der-stadt-duesseldorf-beschliesst-doppelhaushalt-2027-2028-und-erteilt-konsolidierungsauftrag-an-die-verwaltung)
-
-[市の新要綱・家庭用エネルギー管理システム（PDF）（2026年12月30日確認）](https://www2.duesseldorf.de/fileadmin/Amt19/umweltamt/foerderundberatungsprogramme/klimafreundlichwohnen/pdf/Richtlinien/Richtlinie_2027_vom_17_12_2026.pdf#page=20)
+[暖房費の請求書と使用量の見方](/germany/ja/events/news/germany-heating-costs-renters-2027-outlook/)
 
 文・資料確認　J-Connect編集部

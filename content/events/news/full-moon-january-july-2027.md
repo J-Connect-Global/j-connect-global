@@ -57,6 +57,8 @@ image_credit: "J-Connect"
 | 8月17日 | 40万5,100km | 100.3 |
 :::
 
+[ハンブルク・プラネタリウムの2027年天文暦を開く（PDF）](https://www.planetarium-hamburg.de/de/presse/aktuelle-pressemitteilungen/highlights-des-sternenhimmels-im-juni-2?file=files%2Fusr%2Fmodule%2Fnews%2Fsternenhimmel%2F2026%2F12%2FPM_261214_Highlights_des_Himmelsjahrs_2027.pdf#page=1)
+
 腕を伸ばして硬貨を持ち、少しずつ目に近づけると、硬貨に隠れる景色の範囲が広がります。月も同じで、実物の直径が一定なら、遠くにあるほど空の中で占める角度が小さくなります。この角度を視直径といいます。
 
 ![7月の月の横幅を100とすると1月は約114になる二つの円](/assets/images/events/year-end-26/n055.svg "ハンブルク・プラネタリウムの距離から編集部が計算。円の直径の比を示しています。")
@@ -67,6 +69,8 @@ image_credit: "J-Connect"
 
 月が昇った直後と、空高く来た数時間後にも撮ってみてください。肉眼での印象が大きく変わっても、同じ倍率で撮った月の横幅はほとんど変わりません。地平線近くで大きく感じる現象は「月の錯視」と呼ばれ、NASAもその原因が完全には解明されていないと説明しています。
 
+もう一つ、写真で月を大きく見せる方法があります。塔のすぐ近くから撮ると、塔が画面の大半を占めます。遠くまで下がると、塔は小さくなりますが、何十万キロも離れた月の見かけの大きさは、数百メートル移動してもほぼ変わりません。そこから望遠レンズで両方を拡大すると、塔に比べて月が大きく写ります。街の写真を楽しむときは面白い効果ですが、今回の測定では背景の建物を物差しにしないのがコツです。
+
 ## 半年後も比較できる写真を残すには
 
 まず、月の輪郭が白くにじまないよう、画面の月をタップして明るさを少し下げます。三脚か安定した台を使い、タイマーで撮ると、シャッターを押すときの揺れも減らせます。薄雲にかかった一枚だけで測らず、輪郭のはっきりした数枚を保存します。
@@ -76,11 +80,5 @@ image_credit: "J-Connect"
 夏になったら元画像を同じ表示倍率で開き、月の左端から右端までを測ります。月だけを切り抜いてそれぞれ画面いっぱいに拡大すると差が消えます。1月が曇りなら2月と7月でも約12％の差。予備日を今からカレンダーに入れておけば、冬の空が一度曇っても実験を続けられます。
 
 [ドイツの夏時間と冬時間の切り替え](/germany/ja/events/columns/germany-winter-time-2026/)
-
-## 取材資料・関連リンク
-
-[ハンブルク・プラネタリウムの2027年天文暦（PDF）（2026年12月30日確認）](https://www.planetarium-hamburg.de/de/presse/aktuelle-pressemitteilungen/highlights-des-sternenhimmels-im-juni-2?file=files%2Fusr%2Fmodule%2Fnews%2Fsternenhimmel%2F2026%2F12%2FPM_261214_Highlights_des_Himmelsjahrs_2027.pdf#page=1)
-
-[NASAによる月の錯視の解説（2026年12月30日確認）](https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/)
 
 文・資料確認　J-Connect編集部

@@ -52,6 +52,8 @@ ZDFの解説によると、一般会計の3分の1を超えるのが労働・社
 | 税金と税に準じる収入 | 3,873億6,000万ユーロ | 3,912億6,000万ユーロ |
 :::
 
+[連邦議会で予算額と採決結果を見る](https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-dritte-lesung-1232350)
+
 ## 100ユーロ使うとすると、税金でどこまで賄えるか
 
 議会の資料で税金と税に準じる収入を見てみると、前年からの増加は39億ユーロです。支出の増加額の314億ユーロに比べて小さく、税収などの伸びだけでは、新たに必要になる費用を賄えません。
@@ -78,10 +80,6 @@ ZDFは、インフラ・気候中立のための基金や連邦軍の特別基�
 
 [ドイツの政治の仕組みと連邦議会の役割](/germany/ja/living/germany-political-system-guide/)
 
-## 取材資料・関連リンク
-
-[連邦議会の採決記録（2026年12月30日確認）](https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-dritte-lesung-1232350)
-
-[ZDFの財源解説（2026年12月30日確認）](https://www.zdfheute.de/politik/deutschland/haushalt-2027-beschlossen-abstimmung-bundestag-100.html)
+[市の予算は何に使われる？ デュッセルドルフの例](/germany/ja/events/news/duesseldorf-double-budget-2027-2028/)
 
 文・資料確認　J-Connect編集部

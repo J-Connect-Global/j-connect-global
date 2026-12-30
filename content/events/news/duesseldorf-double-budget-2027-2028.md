@@ -51,6 +51,8 @@ image_credit: "J-Connect"
 | 予算上の赤字 | 約2億8,900万ユーロ | 約3億6,900万ユーロ |
 :::
 
+[市の議決概要と投資計画を見る](https://www2.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/rat-der-stadt-duesseldorf-beschliesst-doppelhaushalt-2027-2028-und-erteilt-konsolidierungsauftrag-an-die-verwaltung)
+
 ## 赤字が出る年に、なぜ建物にお金を使えるのか
 
 ここで混同しやすいのが、学校に投じるお金と、年間の収支に表れる費用です。例えば冬に教室を暖める燃料は、その冬に使い切ります。一方、今年完成した校舎は、来年も、その先に入学する子どもたちも使います。
@@ -65,6 +67,8 @@ image_credit: "J-Connect"
 
 市の発表では、議決の次に州の地方行政機関であるデュッセルドルフ行政管区庁の認可が必要です。予算の公示までは暫定予算のルールが適用され、法律上支払いが必要なものや、欠かせない仕事を続けるために延期できない支出などに絞られます。
 
+この区別は、建物の改修に市の助成を利用する人にも関係します。例えば省エネ助成では、申請を受け付けるという案内が出ても、市は交付決定と支払いに予算の認可と公示という条件を付けています。議決、申請、入金がそれぞれ別の日になる身近な例です。
+
 ## 通学先の工事予定を知るには
 
 学校への2億2,200万ユーロは市全体の2年分です。学校数で等分しても、特定の学校にいくら配分されるかは分かりません。学校名と一緒に、増築ならErweiterung、改修ならSanierungという言葉で市の議案を探すと、個別の計画を追いやすくなります。
@@ -73,10 +77,6 @@ image_credit: "J-Connect"
 
 [ドイツの学校選びと通学条件](/germany/ja/living/schools-germany-japanese-families/)
 
-## 取材資料・関連リンク
-
-[市の議決概要（2026年12月30日確認）](https://www2.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/rat-der-stadt-duesseldorf-beschliesst-doppelhaushalt-2027-2028-und-erteilt-konsolidierungsauftrag-an-die-verwaltung)
-
-[Ddorf-Aktuellの議会取材（2026年12月30日確認）](https://www.ddorf-aktuell.de/2026/12/17/duesseldorf-stadtrat-beschliesst-doppelhaushalt-2027-2028/)
+[住宅の省エネ助成の申請と支払い](/germany/ja/events/news/duesseldorf-energy-grants-february-2027/)
 
 文・資料確認　J-Connect編集部

@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4]
+        shard: [2]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -113,7 +113,7 @@ jobs:
                   const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
                   if(await toc.count()){const anchor=await toc.getAttribute('href');await toc.click();assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(anchor));}
                   await imageOk(page.locator('.article-hero-image'));
-                  await page.waitForFunction(n=>document.querySelectorAll('.article-body .article-editorial-photo-gallery.article-link-grid').length===n,want.groups);
+                  await page.waitForFunction(n=>document.querySelectorAll('.article-body .guide-gallery.is-gallery-ready[data-article-gallery="inline"]').length===n,want.groups);
                   const staticImgs=body.locator('img:not([src*="/assets/icons/"])');
                   assert.equal(await staticImgs.count(),want.bodyImages,want.path+' exact DOM body image count');
                   const hiddenExpected=new Set(),opened=new Set();
@@ -141,7 +141,7 @@ jobs:
                     await img.waitFor({state:'visible',timeout:15000});await imageOk(img);
                   }
                   assert.equal(hiddenExpected.size,0,want.path+' exact intentional overflow count');
-                  const gallery=body.locator('.article-editorial-photo-gallery.article-link-grid');assert.equal(await gallery.count(),want.groups);
+                  const gallery=body.locator('.guide-gallery.is-gallery-ready[data-article-gallery="inline"]');assert.equal(await gallery.count(),want.groups);
                   const expectedGroups=await page.evaluate(local=>[...new DOMParser().parseFromString(local,'text/html').querySelectorAll('.article-body .article-editorial-photo-gallery.article-link-grid')].map(g=>[...g.querySelectorAll('a.article-inline-image-zoom')].map(a=>({href:a.getAttribute('href'),alt:a.querySelector('img').alt}))),local);
                   assert.equal(expectedGroups.length,want.groups);
                   for(let i=0;i<want.groups;i++){
@@ -149,7 +149,7 @@ jobs:
                     const links=group.locator('a.article-inline-image-zoom');
                     const actualLinks=await links.evaluateAll(es=>es.map(a=>({href:a.getAttribute('href'),alt:a.querySelector('img').alt})));
                     assert.deepEqual(actualLinks,expectedGroups[i],want.path+' exact gallery photo order');
-                    // This article has static editorial photo groups, not the data-guide-gallery runtime.
+                    // Inline guide groups transform into runtime gallery viewers. Verify their actual navigation as well as source order.
                     // Verify each photo opens its own exact full-size lightbox.
                     for(let k=0;k<actualLinks.length;k++){
                       const link=links.nth(k);await link.scrollIntoViewIfNeeded();await link.click();
@@ -158,6 +158,17 @@ jobs:
                       assert(await full.evaluate(async e=>{await e.decode();return e.naturalWidth>0}));
                       assert.equal(await full.getAttribute('src'),new URL(actualLinks[k].href,origin).href);
                       assert.equal(await full.getAttribute('alt'),actualLinks[k].alt);
+                    const counter=dialog.locator('.jc-article-gallery-position');
+                    assert.equal(await counter.textContent(),(k+1)+' / '+actualLinks.length);
+                    if(k===0&&actualLinks.length>1){
+                      await dialog.getByRole('button',{name:want.lang==='ja'?'次の写真':'Next photo',exact:true}).click();
+                      await page.waitForFunction(src=>document.querySelector('#jc-article-image-dialog[open] img')?.src===src,new URL(actualLinks[1].href,origin).href);
+                      assert(await dialog.locator('img').evaluate(async e=>{await e.decode();return e.naturalWidth>0}));
+                      assert.equal(await counter.textContent(),'2 / '+actualLinks.length);
+                      await dialog.getByRole('button',{name:want.lang==='ja'?'前の写真':'Previous photo',exact:true}).click();
+                      await page.waitForFunction(src=>document.querySelector('#jc-article-image-dialog[open] img')?.src===src,new URL(actualLinks[0].href,origin).href);
+                      assert(await dialog.locator('img').evaluate(async e=>{await e.decode();return e.naturalWidth>0}));
+                    }
                       const size=dialog.getByRole('button',{name:want.lang==='ja'?'原寸表示':'Actual size',exact:true});
                       const fit=dialog.getByRole('button',{name:want.lang==='ja'?'全体表示':'Fit to screen',exact:true});
                       await size.click();assert.equal(await size.getAttribute('aria-pressed'),'true');

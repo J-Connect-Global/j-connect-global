@@ -9,17 +9,58 @@
   // Browser-local opt-out; preserve the existing consent.
   const url = new URL(location.href);
   const choice = url.searchParams.get("jc_analytics");
-  let analyticsOptOut = choice === "off";
-  try {
-    if (choice === "off") localStorage.setItem(OWNER_OPTOUT_KEY, "true");
-    if (choice === "on") localStorage.removeItem(OWNER_OPTOUT_KEY);
-    analyticsOptOut = localStorage.getItem(OWNER_OPTOUT_KEY) === "true";
-    if (choice === "off" || choice === "on") {
-      url.searchParams.delete("jc_analytics");
-      history.replaceState(history.state, "", url);
-    }
-  } catch (_) {}
-  if (analyticsOptOut) window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+  const cookieFlag = OWNER_OPTOUT_KEY + "=true";
+  let analyticsOptOut = false;
+
+  function excluded() {
+    try {
+      if (localStorage.getItem(OWNER_OPTOUT_KEY) === "true") return true;
+    } catch (_) {}
+    try {
+      return document.cookie.split(";").some(pair => pair.trim() === cookieFlag);
+    } catch (_) { return false; }
+  }
+
+  function persistExclusion(enabled) {
+    try {
+      if (!enabled) localStorage.removeItem(OWNER_OPTOUT_KEY);
+      else if (localStorage.getItem(OWNER_OPTOUT_KEY) !== "true") {
+        localStorage.setItem(OWNER_OPTOUT_KEY, "true");
+      }
+    } catch (_) {}
+    try {
+      const secure = location.protocol === "https:" ? "; Secure" : "";
+      document.cookie = cookieFlag + "; Path=/; SameSite=Lax; Max-Age=" + (enabled ? 31536000 : 0) + secure;
+    } catch (_) {}
+  }
+
+  function disableAnalytics() {
+    analyticsOptOut = true;
+    window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+    window.JCONNECT_GA_LOADED = false;
+  }
+
+  if (choice === "on") persistExclusion(false);
+  if (choice === "off" || excluded()) {
+    disableAnalytics();
+    // Upgrade old preferences and repair either missing copy before consent runs.
+    persistExclusion(true);
+  }
+  if (choice === "off" || choice === "on") {
+    url.searchParams.delete("jc_analytics");
+    try { history.replaceState(history.state, "", url); } catch (_) {}
+  }
+
+  // Stop active tabs and pages restored from the back/forward cache.
+  // Re-enabling requires a fresh page so it always goes through consent.
+  function syncExclusion() {
+    if (!analyticsOptOut && excluded()) disableAnalytics();
+  }
+  window.addEventListener("storage", event => {
+    if (event.key === OWNER_OPTOUT_KEY && event.newValue === "true") disableAnalytics();
+  });
+  window.addEventListener("pageshow", syncExclusion);
+  document.addEventListener("visibilitychange", syncExclusion);
   const isJa = location.pathname === "/germany/ja" || location.pathname.startsWith("/germany/ja/");
 
   const isEditorialPage = () => /^\/germany\/(?:ja|en)\/(?:living|events)(?:\/|$)/.test(location.pathname)
@@ -41,6 +82,7 @@
 
   // GA4: 同意後のみ
   function loadGA() {
+    syncExclusion();
     if (analyticsOptOut) return;
     if (!isJa && !isEditorialPage()) return;
     if (/^\/germany\/(?:ja|en)\/my(?:\/|$)/.test(location.pathname)) return;

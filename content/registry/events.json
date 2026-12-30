@@ -99,7 +99,7 @@
     "status": "published",
     "published_at": "2026-06-12",
     "updated_at": "2026-12-30",
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-30",
     "tags": [
       "クリスマスマーケット",
       "デュッセルドルフ",
@@ -151,7 +151,7 @@
         "url": "https://www.duesseldorf.riesenrad.info/faq/"
       },
       {
-        "title": "Kö on Ice：スケート料金・貸し靴（2026年12月6日確認）",
+        "title": "Kö on Ice：スケート料金・貸し靴（2026年12月30日確認）",
         "url": "https://deg-winterwelt.de/eislaufen"
       },
       {
@@ -171,7 +171,7 @@
         "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2"
       },
       {
-        "title": "Rheinbahn：大晦日・元日のダイヤ（2026年12月29日確認）",
+        "title": "Rheinbahn：大晦日・元日のダイヤ（2026年12月30日確認）",
         "url": "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
       },
       {
@@ -193,12 +193,12 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
-      "last_reviewed_at": "2026-12-26",
-      "next_review_due": "2026-12-30"
+      "reviewed_by": "J-Connect編集部（AIによる公式15出典再確認：最終日営業時間、家族滑走料金、年末年始交通）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-03"
     },
     "content_type": "event",
-    "next_review": "2026-12-23",
+    "next_review": "2027-01-03",
     "source_type": "manual",
     "image": "/assets/img/events/duesseldorf-christmas-markets-real-20261206.webp",
     "image_alt": "デュッセルドルフのフリンガー通りに立つクリスマスピラミッドと夕暮れの屋台",
@@ -4790,7 +4790,7 @@
       "デュッセルドルフ発",
       "ワイン祭り"
     ],
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "related_articles": [
       "german-wine-regions-guide",
       "germany-supermarket-wine",
@@ -4950,6 +4950,10 @@
       {
         "title": "RMVの鉄道時刻表G10｜ヴィースバーデン中央駅とエルトヴィレの土曜の接続（PDF）（2026年12月15日確認）",
         "url": "https://www.rmv.de/c/fileadmin/import/timetable/RMV_Linienfahrplan_G_10_ab_13.12.26_bis_11.12.27.pdf"
+      },
+      {
+        "title": "エーバーバッハ修道院｜年末年始の見学・ワインバー・レストラン・ホテルの特別営業（2026年12月30日確認）",
+        "url": "https://kloster-eberbach.de/de/presse-und-oeffentlichkeitsarbeit/aktuelle-meldungen/geaenderte-oeffnungszeiten"
       }
     ],
     "image": "/assets/img/events/germany-winery-tours.webp",
@@ -8552,7 +8556,7 @@
       "アドベント",
       "冬"
     ],
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "related_articles": [
       "christmas-market-phrases",
       "christmas-market-food-guide",
@@ -8569,11 +8573,11 @@
     "official_url": "https://www.stuttgarter-weihnachtsmarkt.de/",
     "official_sources": [
       {
-        "title": "VVS：大みそかのSchlossplatz駅通過・代替駅（2026年12月27日確認）",
+        "title": "VVS：大みそかのSchlossplatz駅通過・代替駅・元日臨時便（2026年12月30日確認）",
         "url": "https://www.vvs.de/en/connections-and-mobility/current-notes/timetable-changes/detail?cHash=cc0712cfd3d1c70dab65abf3248b031a&tx_vvsems_ems%5Baction%5D=showDetail&tx_vvsems_ems%5Bcontroller%5D=Main&tx_vvsems_ems%5BemsId%5D=ems-29723"
       },
       {
-        "title": "主催者：2026年の会期・営業時間（2026年12月6日確認）",
+        "title": "主催者：2026年の通常営業時間・2027年の開催日程（2026年12月30日確認）",
         "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/"
       },
       {
@@ -8589,7 +8593,7 @@
         "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/budenzauber/"
       },
       {
-        "title": "主催者：いちばん美しい屋台の投票（2026年12月6日確認）",
+        "title": "主催者：2026年の屋台コンテスト受賞結果・写真（2026年12月30日確認）",
         "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/schoenster-stand"
       },
       {
@@ -8617,7 +8621,7 @@
         "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/konzerte/innenhof-des-alten-schlosses"
       },
       {
-        "title": "主催者：大観覧車の2026/27年日程・料金（2026年12月6日確認）",
+        "title": "主催者：大観覧車の2026/27年日程・年末年始特別時間・料金（2026年12月30日確認）",
         "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/riesenrad-auf-dem-schlossplatz"
       },
       {
@@ -8629,7 +8633,7 @@
         "url": "https://www.stuttgarter-weihnachtsmarkt.de/en/service"
       },
       {
-        "title": "観光局：観光案内所の場所・2026年特別時間（2026年12月6日確認）",
+        "title": "観光局：案内所の場所・年末年始特別時間・2027年1月の通常時間（2026年12月30日確認）",
         "url": "https://www.stuttgart-tourist.de/a-tourist-information-i-punkt-stuttgart"
       },
       {
@@ -8639,6 +8643,22 @@
       {
         "title": "主催者：段差・バリアフリートイレ（2026年12月6日確認）",
         "url": "https://www.stuttgarter-weihnachtsmarkt.de/de/service/infos-fuer-menschen-mit-behinderung"
+      },
+      {
+        "title": "Märkte Stuttgart：カール広場の蚤の市1月2日再開（2026年12月30日確認）",
+        "url": "https://www.flohmarkt-karlsplatz.de/service/aktuell/"
+      },
+      {
+        "title": "Märkte Stuttgart：カール広場の蚤の市の通常営業時間・販売品目（2026年12月30日確認）",
+        "url": "https://www.flohmarkt-karlsplatz.de/haendler/information/"
+      },
+      {
+        "title": "Wintertraum Stuttgart：2026/27年会期・ローラースケート（2026年12月30日確認）",
+        "url": "https://www.wintertraum-stuttgart.de/"
+      },
+      {
+        "title": "Wintertraum Stuttgart：年末年始営業時間・入場料・貸靴・子どもの利用条件（2026年12月30日確認）",
+        "url": "https://www.wintertraum-stuttgart.de/infos-preise/"
       }
     ],
     "image": "/assets/img/events/stuttgart-rooftops-real-20261206.webp",

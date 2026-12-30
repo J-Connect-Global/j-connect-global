@@ -88,14 +88,13 @@
   },
   "assets/images/living/winter-tires-marking-depth-2026.svg": {
     "タイヤの表示と溝を確認": "Checking tyre markings and tread",
-    "法律上の最低基準と安全上の推奨値は異なります": "Legal minimums and safety recommendations differ.",
+    "Alpineマークは雪山と雪の結晶。M+Sのみでは冬季用タイヤの表示要件を満たさない。棒の長さは法定最低1.6mmと安全推奨4mmの比率。2026年10月20日確認。詳細と例外は記事本文・公式情報を参照。": "The Alpine symbol shows a mountain and snowflake. M+S alone does not meet the winter tyre marking requirement. The bars compare the legal minimum of 1.6 mm with the safety recommendation of 4 mm. Checked 20 October 2026. See the article and official guidance for details and exceptions.",
     "Alpineマーク": "Alpine symbol",
-    "雪山＋雪の結晶": "Mountain and snowflake",
-    "M+Sだけは不可": "M+S alone is insufficient",
+    "M+Sのみは不可": "M+S alone: no",
     "溝の深さ": "Tread depth",
-    "法定最低 1.6mm": "Legal minimum: 1.6 mm",
-    "推奨 4mm以上": "Recommended: 4 mm or more",
-    "J-Connect Germany · 2026年10月20日確認 · 詳細と例外は記事本文・公式情報を参照": "J-Connect Germany · Checked 20 October 2026 · See the article and official guidance for details and exceptions."
+    "法定最低": "Legal min.",
+    "推奨": "Recommended",
+    "模式図": "Schematic"
   },
   "assets/images/living/berlin-weekend-route.svg": {
     "ベルリン週末旅行のMitte中心ルート図": "A weekend walk through central Berlin",

@@ -199,5 +199,7 @@
   "ドイツ国籍の取得（Einbürgerung）と日本国籍｜5年の条件、B1・帰化テスト、日本国籍を失う仕組み、子どもの二重国籍": "German naturalisation and Japanese nationality — Residence requirements, B1 German, the citizenship test and the implications for adults and children",
   "ドイツで日本のパスポートを更新する｜オンライン申請、2026年7月からの手数料引き下げと5年旅券の廃止、大使館・総領事館の管轄と証明書": "Renewing a Japanese passport in Germany — Online applications, the July 2026 changes to fees and passport types, and consular jurisdictions",
   "ドイツのBundID登録｜電子滞在許可証・6桁PIN・NFC | J-Connect Germany": "BundID registration in Germany with eAT and PIN | J-Connect Germany",
-  "非EU居住者が電子滞在許可証（eAT）でBundIDを登録する方法。6桁PIN、NFC、本人確認レベル、PINを忘れた場合の確認先を解説します。": "Register for BundID with an electronic residence permit (eAT): six-digit PIN, NFC, verification levels and what to do if your PIN is locked or forgotten."
+  "非EU居住者が電子滞在許可証（eAT）でBundIDを登録する方法。6桁PIN、NFC、本人確認レベル、PINを忘れた場合の確認先を解説します。": "Register for BundID with an electronic residence permit (eAT): six-digit PIN, NFC, verification levels and what to do if your PIN is locked or forgotten.",
+  "BundIDの登録方法｜電子滞在許可証・PINと読み取りの準備 | J-Connect Germany": "How to register for BundID with an eAT, PIN and AusweisApp | J-Connect Germany",
+  "カードの読み取りで止まったら、BundIDの入力画面に戻る前に、AusweisAppの「Gerät und Ausweis prüfen」で端末とカードの組み合わせを確認します。ログイン用パスワードとカードのPINは別々に管理しましょう。": "If the card scan stalls, use the device and ID check in AusweisApp before starting the BundID form again. Keep your BundID password separate from the PIN for the electronic residence card."
 }

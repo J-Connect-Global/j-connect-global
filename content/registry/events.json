@@ -204,7 +204,8 @@
     "image_alt": "デュッセルドルフのフリンガー通りに立つクリスマスピラミッドと夕暮れの屋台",
     "image_caption": "フリンガー通りのクリスマスピラミッド。観光局の公式写真（撮影年不明）。",
     "image_credit": "Düsseldorf Tourismus",
-    "image_url": "/assets/img/events/duesseldorf-christmas-markets-real-20261206.webp"
+    "image_url": "/assets/img/events/duesseldorf-christmas-markets-real-20261206.webp",
+    "meta_title": "デュッセルドルフのクリスマスマーケット2026｜会場地図・最終日と営業時間"
   },
   {
     "id": "E005",
@@ -3502,7 +3503,8 @@
     "image_alt": "ドイツの冬の街で路面電車に乗る家族（AI生成イメージ）",
     "image_caption": "画像：J-Connect編集部。2027年の暮らしに関わる制度変更を題材にしたAI生成の編集イメージ。実際の交通機関や制度を示すものではありません。",
     "image_credit": "AI-generated editorial image / J-Connect Global",
-    "image_url": "/assets/img/events/germany-january-2027-changes-cover-v2.webp"
+    "image_url": "/assets/img/events/germany-january-2027-changes-cover-v2.webp",
+    "meta_title": "ドイツで2027年1月に変わること｜最低賃金・交通費・社会保険・児童手当"
   },
   {
     "slug": "europe-protests-mofa-october-2026",
@@ -3848,7 +3850,7 @@
     "image_alt": "日曜の朝、店が閉まったドイツの旧市街の通り",
     "image_caption": "AI生成の編集イメージ。日曜の朝、店が閉まったドイツの旧市街の通り。",
     "image_credit": "J-Connect",
-    "meta_title": "ドイツの日曜日｜開いている店・スーパーの閉店と例外"
+    "meta_title": "ドイツの日曜日に開いている店は？駅のスーパー・パン屋と特別営業日"
   },
   {
     "slug": "germany-autobahn-speed-limit",
@@ -4220,7 +4222,7 @@
     "image_alt": "透明な飲料水をコップに注ぐキッチンの水栓",
     "image_caption": "AI生成の編集イメージ。透明な飲料水をコップに注ぐキッチンの水栓。",
     "image_credit": "J-Connect",
-    "meta_title": "ドイツの水道水は飲める？｜硬水・鉛管・安全の確認"
+    "meta_title": "ドイツの水道水は飲める？硬度の調べ方と古い建物の配管の確認先"
   },
   {
     "slug": "germany-public-holidays-by-state",
@@ -4637,7 +4639,7 @@
     "image_alt": "ドイツの鉄道駅で運行状況を確認しながら待つ旅行者",
     "image_caption": "AI生成の編集イメージ。ドイツの鉄道駅で運行状況を確認しながら待つ旅行者。",
     "image_credit": "J-Connect",
-    "meta_title": "ドイツ鉄道の遅延｜理由・定時率・補償請求"
+    "meta_title": "ドイツ鉄道の遅延で乗り継げないとき｜記録する情報と補償の確認"
   },
   {
     "slug": "german-wine-regions-guide",
@@ -4754,7 +4756,7 @@
     "image_alt": "ブレムの集落の横でモーゼル川が大きく曲がり、斜面のブドウ畑が紅葉する風景",
     "image_caption": "⑥ モーゼル。ブレムで川が大きく折り返すところを、ブドウ畑の斜面から望む（2015年10月撮影）。",
     "image_credit": "Kiefer. / Wikimedia Commons / CC BY 2.0",
-    "meta_title": "ドイツワイン13産地｜リースリング・甘口辛口とラベルの読み方"
+    "meta_title": "ドイツワイン13産地とラベルの読み方｜リースリングと辛口の選び方"
   },
   {
     "slug": "germany-winery-tours",
@@ -5048,7 +5050,8 @@
     "image": "/assets/img/events/germany-kleingarten-schrebergarten.webp",
     "image_alt": "花や野菜が育つドイツのクラインガルテンと小さな庭の小屋",
     "image_caption": "AI生成の編集イメージ。花や野菜が育つドイツのクラインガルテンと小さな庭の小屋。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツの小さな貸し庭クラインガルテンとは？借り方と費用の内訳"
   },
   {
     "slug": "germany-silvester-fireworks-rules",
@@ -5196,7 +5199,8 @@
     "image_alt": "川沿いのヨーロッパの街の夜空を彩る大晦日の花火のイメージ",
     "next_review": "2027-01-02",
     "image_caption": "AI生成の編集イメージ。川沿いのヨーロッパの街の夜空を彩る大晦日の花火のイメージ。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "デュッセルドルフとケルンの年越し2026–27｜花火規制の地図とイベント"
   },
   {
     "slug": "gluehwein-christmas-market-guide",
@@ -5276,7 +5280,8 @@
     "image": "/assets/img/events/gluehwein-christmas-market-guide.webp",
     "image_alt": "2015年撮影のオスナブリュックのクリスマスマーケットのグリューワインの実写真",
     "image_caption": "2015年にオスナブリュックのクリスマスマーケットで撮影されたグリューワイン。一般的な飲み方の参考写真です。",
-    "image_credit": "Wikimedia Commons / Basotxerri / CC BY-SA 4.0"
+    "image_credit": "Wikimedia Commons / Basotxerri / CC BY-SA 4.0",
+    "meta_title": "グリューワインとは？屋台での注文方法とボトルの原材料の調べ方"
   },
   {
     "slug": "saint-nicholas-day-germany",
@@ -5356,7 +5361,8 @@
       }
     ],
     "image": "/assets/img/events/saint-nicholas-day-germany.webp",
-    "image_alt": "玄関の子ども用ブーツに、みかんと金紙のチョコレートが入っている様子"
+    "image_alt": "玄関の子ども用ブーツに、みかんと金紙のチョコレートが入っている様子",
+    "meta_title": "ドイツのニコラウスの日は12月6日｜前夜に靴を磨く理由"
   },
   {
     "slug": "cologne-cathedral-632-years",
@@ -5450,7 +5456,7 @@
     "image_alt": "ケルン旧市街の建物の間から見える大聖堂の尖塔",
     "image_caption": "旧市街から見上げたケルン大聖堂（2025年撮影）。",
     "image_credit": "J-Connect",
-    "meta_title": "ケルン大聖堂の歴史｜632年の建設と見学・南塔の登り方"
+    "meta_title": "ケルン大聖堂の歴史｜着工から完成まで632年かかった理由"
   },
   {
     "slug": "ruhr-coal-mining-history",
@@ -5663,7 +5669,7 @@
     "image_alt": "冬の住宅街で金色の王冠をかぶり星を持って家々を訪ねる子どもたち",
     "image_caption": "AI生成の編集イメージ。冬の住宅街で金色の王冠をかぶり星を持って家々を訪ねる子どもたち。",
     "image_credit": "J-Connect",
-    "meta_title": "ドイツの三賢王の日｜20*C+M+B+27の意味・祝福の受け方"
+    "meta_title": "ドイツの三王来朝と星の歌い手｜玄関の20*C+M+B+27の意味"
   },
   {
     "slug": "berlin-wall-history",
@@ -5768,7 +5774,7 @@
     "image_alt": "ベルナウアー通りの保存区間に残る二つの壁と監視塔",
     "image_caption": "ベルナウアー通りの国境施設跡（2016年撮影）",
     "image_credit": "Wikimedia Commons / Domaine public / CC0 1.0",
-    "meta_title": "ベルリンの壁はどこにあった？｜地図・見学場所・崩壊の歴史"
+    "meta_title": "ベルリンの壁はどこにあった？地図で見る建設・崩壊と今も残る場所"
   },
   {
     "slug": "german-school-grades-1-to-6",
@@ -6815,7 +6821,8 @@
     "area": "NRW",
     "next_review": "2027-02-18",
     "image_caption": "AI生成の編集イメージ。雪の積もったドイツの住宅前の歩道を除雪する住民。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツの雪かきは誰の担当？歩道の除雪と当番表の確認方法"
   },
   {
     "slug": "online-shopping-returns-germany",
@@ -8533,7 +8540,8 @@
     "next_review": "2026-12-23",
     "source_type": "manual",
     "image_caption": "木組みの街並みとツリー、回転木馬の灯りが広がるレーマーベルク広場（2022年撮影）。",
-    "image_credit": "#visitfrankfurt, Holger Ullmann"
+    "image_credit": "#visitfrankfurt, Holger Ullmann",
+    "meta_title": "フランクフルトのクリスマスマーケット2026｜開催期間・旧市街の地図と徒歩ルート"
   },
   {
     "slug": "stuttgart-christmas-market-2026-guide",
@@ -9207,7 +9215,8 @@
     "next_review": "2026-12-12",
     "source_type": "manual",
     "image_caption": "新市庁舎の前に広がるマリエン広場の夜景（2024年撮影）。",
-    "image_credit": "Tanja Wolff（CC BY-SA 4.0）"
+    "image_credit": "Tanja Wolff（CC BY-SA 4.0）",
+    "meta_title": "ミュンヘンのクリスマスマーケット2026｜マリエン広場の会期と会場地図"
   },
   {
     "slug": "berlin-christmas-markets-2026-guide",
@@ -9452,7 +9461,8 @@
     "next_review": "2026-12-07",
     "source_type": "manual",
     "image_caption": "市庁舎と市場の入口を彩る冬の灯り（2024年撮影）。",
-    "image_credit": "Frank Rietsch / Pexels License"
+    "image_credit": "Frank Rietsch / Pexels License",
+    "meta_title": "ハンブルクのクリスマスマーケット2026｜5会場の日程・市庁舎と水辺の歩き方"
   },
   {
     "id": "N039",
@@ -10169,7 +10179,8 @@
       }
     ],
     "image": "/assets/img/events/german-stollen-guide.webp",
-    "image_alt": "粉砂糖をまとったレーズン入りシュトレンと薄切りの断面を描いたAI生成イメージ"
+    "image_alt": "粉砂糖をまとったレーズン入りシュトレンと薄切りの断面を描いたAI生成イメージ",
+    "meta_title": "ドイツのシュトレンの選び方｜マジパン入りの見分け方と切り方"
   },
   {
     "slug": "germany-brewery-tours-altbier-koelsch",
@@ -11063,7 +11074,8 @@
       }
     ],
     "image": "/assets/img/events/christmas-market-food-guide.webp",
-    "image_alt": "エアフルトのクリスマスマーケットの鉄板で、きつね色に揚がるライベクーヘン"
+    "image_alt": "エアフルトのクリスマスマーケットの鉄板で、きつね色に揚がるライベクーヘン",
+    "meta_title": "ドイツのクリスマスマーケットで何を食べる？屋台の料理・お菓子と注文例"
   },
   {
     "id": "C-XMAS-DINNER",
@@ -11224,7 +11236,8 @@
       }
     ],
     "image": "/assets/img/events/christmas-eve-in-germany.webp",
-    "image_alt": "ツリーの前で赤いリボンをかけた贈り物を手にする様子"
+    "image_alt": "ツリーの前で赤いリボンをかけた贈り物を手にする様子",
+    "meta_title": "ドイツのクリスマスイブの過ごし方｜贈り物を開ける時間と招待のマナー"
   },
   {
     "id": "C-XMAS-COMPARE",
@@ -11310,7 +11323,8 @@
     ],
     "image": "/assets/img/events/german-japanese-christmas-traditions.webp",
     "image_alt": "いちごと火を灯したろうそくを飾った日本のクリスマスケーキ",
-    "next_review": "2027-11-15"
+    "next_review": "2027-11-15",
+    "meta_title": "ドイツと日本のクリスマスの違い｜12月24日から26日の食事と贈り物"
   },
   {
     "id": "E043",
@@ -11558,7 +11572,8 @@
     "image": "/assets/img/events/german-christmas-pyramid-erzgebirge.webp",
     "image_alt": "木製の羽根車とキリスト降誕の人形を備えた家庭用クリスマスピラミッド",
     "image_caption": "2010年11月撮影のザクセンの家庭用木製ピラミッド。縮小・横長の余白追加・圧縮。",
-    "image_credit": "Wikimedia Commons / Richard Huber / CC BY-SA 3.0"
+    "image_credit": "Wikimedia Commons / Richard Huber / CC BY-SA 3.0",
+    "meta_title": "ドイツのクリスマスピラミッドが回る仕組み｜木の人形とろうそくの役割"
   },
   {
     "slug": "facharzt-termingarantie-germany-2027",

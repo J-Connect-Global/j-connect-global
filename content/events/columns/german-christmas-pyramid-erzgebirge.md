@@ -37,6 +37,7 @@ image: "/assets/img/events/german-christmas-pyramid-erzgebirge.webp"
 image_alt: "木製の羽根車とキリスト降誕の人形を備えた家庭用クリスマスピラミッド"
 image_caption: "2010年11月撮影のザクセンの家庭用木製ピラミッド。縮小・横長の余白追加・圧縮。"
 image_credit: "Wikimedia Commons / Richard Huber / CC BY-SA 3.0"
+meta_title: "ドイツのクリスマスピラミッドが回る仕組み｜木の人形とろうそくの役割"
 ---
 
 # ドイツのクリスマスピラミッドとは？｜ろうそくで回る木の飾りとエルツ山地の伝統
@@ -44,6 +45,8 @@ image_credit: "Wikimedia Commons / Richard Huber / CC BY-SA 3.0"
 クリスマスマーケットを歩いていると、屋台の屋根よりも高い木の塔の上で、大きな羽根がゆっくり回っていることがあります。近くの木工品店には、その塔を小さくしたような飾りも並んでいます。これがクリスマスピラミッド（Weihnachtspyramide）です。小さな家庭用のものには、電池もコンセントも使わず、ろうそくの熱で動く仕組みがあります。
 
 カバー写真：[Wikimedia Commons / Richard Huber（2010年11月撮影）](https://commons.wikimedia.org/wiki/File:Moderne_Weihnachtspyramide_mit_Krippe.jpg)。[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。縮小・横長の余白追加・圧縮後も同ライセンスです。
+
+飾りを見るときは、上の羽根から中央の軸をたどり、人形を載せた台まで目を移してみてください。ろうそくで暖められた空気が上昇して羽根を回し、その回転が軸を通じて台に伝わります。
 
 ## まず結論：ピラミッドは何のための飾り？
 

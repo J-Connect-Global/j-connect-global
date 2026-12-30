@@ -1,0 +1,61 @@
+name: QA only - N029 promulgation index and care cap
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-n029-promulgation-index-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/n029-promulgation-index-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify bilingual N029
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const paths=['germany/ja/events/news/pflegeversicherung-reform-2027/index.html','germany/en/events/news/pflegeversicherung-reform-2027/index.html'];
+          for(const p of paths) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(paths[0],'utf8'),en=readFileSync(paths[1],'utf8');
+          for(const f of ['12月30日','6,375ユーロ','76,500ユーロ','727/26','Nr. 438','最終条文PDFは取得できていません']) assert.ok(ja.includes(f),'missing JA '+f);
+          for(const f of ['30 December','6,375','76,500','727/26','No. 438','final promulgated PDF could not be retrieved']) assert.ok(en.includes(f),'missing EN '+f);
+          const r=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='N029');
+          assert.equal(r.official_sources.length,12);
+          assert.equal(r.last_verified,'2026-12-28');
+          assert.equal(r.review.last_reviewed_at,'2026-12-28');
+          assert.equal(r.review.next_review_due,'2026-12-30');
+          assert.equal(r.published_at,'2026-10-29');
+          assert.equal(r.updated_at,'2026-12-30');
+          assert.equal(r.review.status,'reviewed');
+          assert.ok(!ja.includes('公布は2026年12月28日時点で未確認です'));
+          assert.ok(!en.includes('had not confirmed promulgation in the Federal Law Gazette as of 28 December 2026'));
+          for(const p of paths){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of r.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('TRAVEL_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/travel.patch
+          wc -c /tmp/travel.patch
+          if [ "$(wc -c < /tmp/travel.patch)" -le 600000 ]; then
+            printf 'TRAVEL_PATCH_START\n'
+            cat /tmp/travel.patch
+            printf 'TRAVEL_PATCH_END\n'
+          fi
+      - run: npm run validate

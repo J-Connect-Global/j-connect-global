@@ -17,7 +17,7 @@ image: "/assets/img/living/germany-heating-ventilation-mold-guide.webp"
 image_alt: "冬のドイツの住まいでラジエーターの温度を調整する手元"
 image_caption: "AI生成の編集イメージ。実在の人物、施設、店舗の記録ではありません。"
 image_credit: "AI-generated editorial image / J-Connect Global"
-related_articles: ["electricity-internet-contracts-germany", "nebenkostenabrechnung-2025-deadline", "rent-apartment-germany", "nrw-christmas-opening-hours-2026"]
+related_articles: ["germany-heating-costs-renters-2027-outlook", "electricity-internet-contracts-germany", "nebenkostenabrechnung-2025-deadline", "rent-apartment-germany", "nrw-christmas-opening-hours-2026"]
 official_sources:
   - title: "連邦環境庁：正しい暖房と換気"
     url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel"

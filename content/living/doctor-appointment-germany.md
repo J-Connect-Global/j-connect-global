@@ -13,7 +13,7 @@ last_verified: "2026-12-26"
 next_review: "2027-01-26"
 canonical_url: "/germany/ja/living/doctor-appointment-germany/"
 image_alt: "ドイツの診療所で受付に健康保険証を提示する日本人の患者"
-related_articles: ["health-insurance-guide", "pregnancy-birth-germany", "germany-first-30-days", "epa-guide-germany", "japanese-speaking-doctors-germany", "dentist-germany-guide", "christmas-holiday-medical-care-germany"]
+related_articles: ["pharmacy-prescription-phrases", "health-insurance-guide", "pregnancy-birth-germany", "germany-first-30-days", "epa-guide-germany", "japanese-speaking-doctors-germany", "dentist-germany-guide", "christmas-holiday-medical-care-germany"]
 official_sources:
   - title: "連邦保健省の健康情報：医師の選び方と予約"
     url: "https://gesund.bund.de/en/arztwahl-und-terminsuche"

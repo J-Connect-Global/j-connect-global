@@ -14,7 +14,7 @@ updated_at: "2026-12-23"
 last_verified: "2026-12-15"
 next_review: "2027-03-10"
 canonical_url: "/germany/ja/living/duesseldorf-city-guide/"
-related_articles: ["duesseldorf-family-trip", "cologne-city-guide", "rhine-river-relax-guide", "rhine-low-water-august-2026"]
+related_articles: ["duesseldorf-weekend-trips", "duesseldorf-family-trip", "cologne-city-guide", "rhine-river-relax-guide", "rhine-low-water-august-2026"]
 official_sources:
   - title: "DB｜デュッセルドルフ中央駅の出口案内（PDF）"
     url: "https://www.bahnhof.de/downloads/station-plans/1401.pdf"

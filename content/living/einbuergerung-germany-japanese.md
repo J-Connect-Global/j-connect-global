@@ -16,7 +16,7 @@ image: "/assets/img/living/einbuergerung-germany-japanese.webp"
 image_alt: "ドイツ国旗のある街の広場で書類を持つ人"
 image_caption: "AI生成の編集イメージ。ドイツ国旗のある街の広場で書類を持つ人。"
 image_credit: "J-Connect"
-related_articles: ["permanent-residence-germany", "residence-permit-renewal-germany", "birth-procedures-germany", "returning-to-japan-checklist"]
+related_articles: ["birth-registration-foreign-spouse-germany", "permanent-residence-germany", "residence-permit-renewal-germany", "birth-procedures-germany", "returning-to-japan-checklist"]
 official_sources:
   - title: "ドイツ国籍法第10条：帰化の条件（5年、B1、帰化テスト）"
     url: "https://www.gesetze-im-internet.de/stag/__10.html"

@@ -13,7 +13,7 @@ last_verified: "2026-12-15"
 canonical_url: "/germany/ja/living/duesseldorf-weekend-trips/"
 image: "/assets/images/living/strasbourg-petite-france-canal-editorial-photo.webp"
 image_alt: "ストラスブールのプティット・フランス地区を流れる川と木組み家屋"
-related_articles: ["germany-train-travel-guide", "aachen-day-trip", "nrw-nature-relax-guide", "brussels-weekend-trip", "strasbourg-weekend-trip"]
+related_articles: ["duesseldorf-city-guide", "germany-train-travel-guide", "aachen-day-trip", "nrw-nature-relax-guide", "brussels-weekend-trip", "strasbourg-weekend-trip"]
 image_caption: "プティット・フランス地区の川と伝統的な木組み家屋（2026年撮影）｜J-Connect編集部撮影"
 next_review: "2027-03-01"
 official_sources:

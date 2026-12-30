@@ -46,7 +46,7 @@ meta_title: "クリスマスマーケットのドイツ語｜注文・Pfand返�
 
 **注文前に** Ohne Schuss でも元のワインにはアルコールが含まれます。ノンアルコールなら alkoholfrei と確認を。
 
-練習では、友人役と屋台役を交代して「Für mich einen Kinderpunsch, bitte. Ist das Pfand schon im Preis enthalten?（子ども用パンチを1杯お願いします。表示価格にデポジットは含まれていますか）」と二文で頼んでみましょう。返却時には「Wo kann ich die Tasse zurückgeben?」と質問できれば、注文から返却まで一人で練習できます。
+屋台役と交代で「Ist das Pfand schon im Preis enthalten?（表示価格にデポジットは含まれていますか）」と練習しましょう。
 
 ## 会場に着いたら：案内板・営業時間・列
 

@@ -12,7 +12,7 @@ updated_at: "2026-12-27"
 last_verified: "2026-11-29"
 next_review: "2027-03-01"
 canonical_url: "/germany/ja/living/nrw-family-day-trips/"
-related_articles: ["duesseldorf-family-trip", "cologne-family-trip", "nrw-nature-relax-guide", "germany-train-travel-guide", "nrw-school-holidays-2026-2027"]
+related_articles: ["germany-hands-on-experiences", "duesseldorf-family-trip", "cologne-family-trip", "nrw-nature-relax-guide", "germany-train-travel-guide", "nrw-school-holidays-2026-2027"]
 image: "/assets/images/events/nrw-family-weekends-wild-01.webp"
 image_alt: "グラーフェンベルク野生動物公園の森で休むダマジカの群れ"
 image_caption: "デュッセルドルフ市内で無料の森歩きと動物観察を楽しめるグラーフェンベルク野生動物公園。"

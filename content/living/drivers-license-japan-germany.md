@@ -16,7 +16,7 @@ image: "/assets/img/living/drivers-license-japan-germany.webp"
 image_alt: "ドイツの街に停めた車内で車の鍵と運転免許証を確認する手元"
 image_caption: "AI生成の編集イメージ。ドイツの街に停めた車内で車の鍵と運転免許証を確認する手元。"
 image_credit: "J-Connect"
-related_articles: ["buying-registering-car-germany", "winter-tires-germany-2026", "returning-to-japan-checklist"]
+related_articles: ["germany-digital-driving-licence-december-2026", "buying-registering-car-germany", "winter-tires-germany-2026", "returning-to-japan-checklist"]
 official_sources:
   - title: "運転免許規則 別表11（試験を免除する国の一覧）"
     url: "https://www.gesetze-im-internet.de/fev_2010/anlage_11.html"

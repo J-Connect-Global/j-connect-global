@@ -16,7 +16,7 @@ image: "/assets/img/living/chancenkarte-germany-japanese.webp"
 image_alt: "ドイツのオフィス街を仕事の面接に向かって歩く求職者"
 image_caption: "AI生成の編集イメージ。ドイツのオフィス街を仕事の面接に向かって歩く求職者。"
 image_credit: "J-Connect"
-related_articles: ["germany-visa-types-japanese", "eu-blue-card-germany", "working-holiday-germany", "residence-permit-renewal-germany", "health-insurance-guide"]
+related_articles: ["job-seeker-german-route", "germany-visa-types-japanese", "eu-blue-card-germany", "working-holiday-germany", "residence-permit-renewal-germany", "health-insurance-guide"]
 official_sources:
   - title: "滞在法第20a条：チャンスカード"
     url: "https://www.gesetze-im-internet.de/aufenthg_2004/__20a.html"

@@ -1,0 +1,83 @@
+name: Verify published news pages and categories
+on:
+  pull_request:
+    paths: ['.github/workflows/qa-news-20261230.yml']
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    if: github.head_ref == 'qa/news-live-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - name: Check production HTML, images, navigation and responsive layout
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import {chromium} from '@playwright/test';
+          import assert from 'node:assert/strict';
+          const origin='https://j-connect-global.com';
+          const expected='b40bb854700dfb86ebbdc682be538a07e9f27675';
+          const manifest=await (await fetch(origin+'/deployment-manifest.json?check='+expected)).json();
+          console.log('Production',manifest.commit_sha);
+          const items=JSON.parse(fs.readFileSync('content/registry/events.json')).filter(i=>/^N0(5[1-9]|60)$/.test(i.id));
+          assert.equal(items.length,10);
+          const browser=await chromium.launch({channel:'chrome'});
+          const page=await browser.newPage();
+          await page.route('**/*',route=>new URL(route.request().url()).origin===origin?route.continue():route.abort());
+          const errors=[];
+          const check=(v,s)=>{if(!v)errors.push(s)};
+          const visit=async path=>{
+            const res=await page.goto(origin+path,{waitUntil:'domcontentloaded'});
+            assert.equal(res.status(),200,path);
+          };
+          const sitemap=await (await fetch(origin+'/sitemap.xml')).text();
+          for(const lang of ['ja','en']){
+            const base='/germany/'+lang+'/';
+            const url=i=>i.url.replace('/ja/','/'+lang+'/');
+            await visit(base);
+            const top=await page.locator('.home-news-item').evaluateAll(a=>a.map(e=>e.getAttribute('href')));
+            console.log('Home',lang,top);
+            check(items.slice(0,3).every(i=>top.includes(url(i))),lang+' home');
+            for(const [topic,want] of [['politics',5],['economy',3]]){
+              await visit(base+'events/?news_category='+topic+'#news');
+              await page.waitForTimeout(600);
+              const active=await page.locator('[data-news-card]:visible .news-card-link').evaluateAll(a=>a.map(e=>e.getAttribute('href')));
+              const n=items.filter(i=>active.includes(url(i))).length;
+              console.log(lang,topic,active.length,n);
+              check(n===want,lang+topic);
+            }
+            for(const item of items){
+              const path=url(item);
+              await visit(path);
+              check(sitemap.includes(path),path+' sitemap');
+              check((await page.locator('h1').count())===1,path+' heading');
+              check((await page.locator('.official-source-section a').count())>=item.official_sources.length,path+' sources');
+              const media=page.locator('.article-hero-image,.article-inline-image-zoom img');
+              check(await media.count()>=2,path+' media');
+              for(const width of [390,768,1440]){
+                await page.setViewportSize({width,height:900});
+                for(const theme of ['light','dark']){
+                  const overflow=await page.evaluate(async theme=>{
+                    document.documentElement.dataset.theme=theme;
+                    await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+                    return document.documentElement.scrollWidth-innerWidth;
+                  },theme);
+                  check(overflow<=1,path+' overflow '+width+' '+theme+' '+overflow);
+                }
+                check(await media.evaluateAll(async imgs=>(await Promise.all(imgs.map(async img=>{img.loading='eager';try{await img.decode();return img.naturalWidth>0}catch{return false}}))).every(Boolean)),path+' image '+width);
+              }
+              console.log('Checked',lang,item.id,await page.title());
+            }
+          }
+          await browser.close();
+          console.log('Findings',errors);
+          assert.deepEqual(errors,[]);
+          JS

@@ -8,7 +8,7 @@ summary: "1日目は内アルスター湖から市庁舎、倉庫街、エルプ
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-29"
+updated_at: "2026-12-30"
 last_verified: "2026-12-15"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/hamburg-weekend-trip/"
@@ -74,6 +74,10 @@ official_sources:
     url: "https://imm-hamburg.de/faq/"
   - title: "hvv｜2026年大晦日・元日の地下鉄・港湾フェリー特別ダイヤ（2026年12月29日確認）"
     url: "https://www.hvv.de/resource/blob/188114/3154e7bf93723c7bb884876afc5b51ab/PM261217_Sonderfahrplan.pdf#page=2"
+  - title: "ミニチュア・ワンダーランド｜日別営業カレンダー（個別時刻未確認）"
+    url: "https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/"
+  - title: "ミニチュア・ワンダーランド｜休暇中の混雑予測と事前予約推奨（2026年12月30日確認）"
+    url: "https://www.miniatur-wunderland.de/besuchen/planen/wartezeiten/"
 
 image: "/assets/img/living/hamburg-weekend-trip.webp"
 image_alt: "ハンブルクの赤れんがの倉庫の間を流れる運河に夕日が映る"
@@ -162,7 +166,7 @@ image_credit: "Tony Webster / Wikimedia Commons / CC BY 2.0"
 
 大人5.50ユーロ。通常は毎日10〜17時で、3〜10月の土・日曜と祝日は18時まで。12月24日は休館、12月25日と1月1日は正午に開きます。地下鉄U3のバウムヴァル（Baumwall）駅から徒歩約5分です。
 
-同じ倉庫街で子どもと模型を楽しむなら、ミニチュア・ワンダーランド（Kehrwieder 2、D棟）へ。2026年12月31日は7〜20時、2027年1月1日は10時〜翌1時。年末年始は待ち時間が長くなりやすいので、先に入場枠を確保すると次の見学を組みやすくなります。[ミニチュア館の営業日・予約（2026年12月27日確認）](https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/)
+同じ倉庫街で子どもと模型を楽しむなら、ミニチュア・ワンダーランド（Kehrwieder 2、D棟）へ。年中無休ですが、2026年12月31日と2027年1月1日の日別営業時間は12月30日時点で公式カレンダーから直接確認できず、未確認です。休暇中は予約なしの来場を控えるよう施設が案内しており、混雑予測が120分超なら2時間以上待つこともあります。家族全員の入場枠を予約してから前後の予定を決めましょう。[ミニチュア館の日別営業カレンダー（個別時刻未確認）](https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/) · [混雑予測と予約推奨](https://www.miniatur-wunderland.de/besuchen/planen/wartezeiten/)
 
 通常券は大人€22、16歳未満€13。保護者同伴で身長1m未満の子どもは無料です。[入館料（2026年12月27日確認）](https://www.miniatur-wunderland.com/visiting/plan-your-visit/admission-fees)
 

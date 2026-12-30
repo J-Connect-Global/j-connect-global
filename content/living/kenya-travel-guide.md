@@ -9,7 +9,7 @@ summary: "ケニアのサファリを公園選びから計画。ドイツ発の�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/kenya-travel-guide/"
@@ -46,6 +46,16 @@ official_sources:
     url: "https://www.ke.emb-japan.go.jp/itpr_ja/11_000001_01738.html"
   - title: "ラムサール条約：ナイバシャ湖の登録資料（2026年12月27日確認）"
     url: "https://rsis.ramsar.org/RISapp/files/RISrep/KE724RISformer_EN.pdf"
+  - title: "ケニア野生生物公社（KWS）：2025年10月の保全料金表・車両料金（PDF、2026年12月30日確認）"
+    url: "https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf"
+  - title: "KWS：アンボセリ国立公園の料金（公式検索本文、2026年12月30日確認）"
+    url: "https://kws.go.ke/park/amboseli-national-park/"
+  - title: "KWS：ナクル湖国立公園の料金（公式検索本文、2026年12月30日確認）"
+    url: "https://kws.go.ke/park/lake-nakuru-national-park/"
+  - title: "KWS：ナイロビ国立公園の料金（公式検索本文、2026年12月30日確認）"
+    url: "https://kws.go.ke/park/nairobi-national-park/"
+  - title: "マラ保全協会：マラ・トライアングルの入園券・支払い条件（2026年12月30日確認）"
+    url: "https://www.maratriangle.org/conservation-fees-1"
 ---
 
 # ドイツから行くケニア旅行ガイド｜サファリの選び方・日数・eTAと保険
@@ -160,6 +170,20 @@ official_sources:
 
 豪華ロッジと混乗キャンプでは費用構造が大きく違います。削るなら安全装備や運転手の休息ではなく、移動先の数や宿のグレードから調整しましょう。通貨はケニア・シリング（KES）。米ドル表示のツアーも、実際の決済通貨とカード手数料を確認します。
 
+### 公園入園料を具体的に比較する
+
+ケニア野生生物公社（KWS）の2025年10月適用の保全料金表と、各国立公園の公式検索本文を2026年12月30日に照合しました。日本旅券で短期旅行する非居住者（Non-resident）の大人の料金を、見積もりの確認用に整理します。ドイツの在留許可があってもケニアの居住者料金を使えるわけではありません。
+
+| 公園（KWS） | 大人1人の入園料 | 大人2人の1回分 |
+| --- | ---: | ---: |
+| アンボセリ国立公園 | 90 USD | 180 USD |
+| ナクル湖国立公園 | 90 USD | 180 USD |
+| ナイロビ国立公園 | 80 USD | 160 USD |
+
+たとえば大人2人がアンボセリとナクル湖をそれぞれ1回訪れるなら、通常の入園料だけで360 USDです。ナイロビ国立公園も1回加えると520 USD。車両、運転手・ガイド、宿泊、特別な体験は別に見積もります。KWSの車両料金も座席数別に設定されており、6〜12席の車両は同料金表で1日1,500 KESです。人数分の入園料と車両1台分の料金を区別し、すでにサファリ代に含まれる分は加算し直さないようにします。
+
+マサイマラのマラ・トライアングルは別の運営者・料金体系です。運営者の案内では、12時間券の有効時間は当日の6:00〜18:00で、遅く入園しても翌日まで持ち越せません。支払いは現金不可とされています。保護区内外のどこに泊まるか、入園日・出園日・支払い場所・通行するゲートを旅行会社に確認しましょう。2027年の旅行に上表をそのまま適用できる保証はないため、いずれも旅行日で公式料金と券の有効時間を再確認してください。
+
 ## 季節・食事・文化
 
 動物観察は乾季を軸に検討されることが多いものの、降雨や草の状態で動物の移動は変わります。大移動だけを旅行の成功条件にせず、希望する公園の季節と宿の営業状況を確認してください。高地の朝夕の冷えに備える上着と、日中の日差しを遮る服の両方が役立ちます。
@@ -192,7 +216,7 @@ official_sources:
 
 ## 公式情報・確認日
 
-一般の旅行情報は2026年12月2日に確認。12月27日には日本外務省の危険情報と在ケニア日本大使館の移動時の安全対策、出入国時の健康申告、入国保険の案内を追加確認しました。医療措置、入国要件、道路事情は旅行直前にも再確認してください。
+一般の旅行情報は2026年12月2日に確認。12月27日には日本外務省の危険情報と在ケニア日本大使館の移動時の安全対策、出入国時の健康申告、入国保険の案内を追加確認しました。12月30日には公園料金とマラ・トライアングルの券の条件を個別確認しました。医療措置、入国要件、道路事情は旅行直前にも再確認してください。
 
 - [日本外務省：危険情報](https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2025T046.html)
 - [ドイツ外務省：安全・健康・入国情報](https://www.auswaertiges-amt.de/de/service/laender/kenia-node/keniasicherheit-208058)
@@ -205,6 +229,12 @@ official_sources:
 - [ケニア観光局：サファリ地域](https://app.magicalkenya.com/)
 - [Kibabii大学：ケニアの食事（公式検索本文で確認）](https://kibu.ac.ke/global/meals/)
 - [ドイツ外務省：ケニアとの関係](https://www.auswaertiges-amt.de/de/service/laender/kenia-node/bilateral-208048)
+
+- [ケニア野生生物公社（KWS）：2025年10月の保全料金表・車両料金（PDF、2026年12月30日確認）](https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf)
+- [KWS：アンボセリ国立公園の料金（公式検索本文、2026年12月30日確認）](https://kws.go.ke/park/amboseli-national-park/)
+- [KWS：ナクル湖国立公園の料金（公式検索本文、2026年12月30日確認）](https://kws.go.ke/park/lake-nakuru-national-park/)
+- [KWS：ナイロビ国立公園の料金（公式検索本文、2026年12月30日確認）](https://kws.go.ke/park/nairobi-national-park/)
+- [マラ保全協会：マラ・トライアングルの入園券・支払い条件（2026年12月30日確認）](https://www.maratriangle.org/conservation-fees-1)
 
 ## まとめ
 

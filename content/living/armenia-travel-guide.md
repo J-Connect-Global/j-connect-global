@@ -9,7 +9,7 @@ summary: "エレバンを拠点にアルメニアの修道院、湖、食文化�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/armenia-travel-guide/"
@@ -36,6 +36,14 @@ official_sources:
     url: "https://armenia.travel/things-to-do/armenian-cuisine/"
   - title: "ドイツ外務省：二国間関係（2026年12月2日確認）"
     url: "https://www.auswaertiges-amt.de/de/service/laender/armenien-node/201878-201878"
+  - title: "アルメニア歴史博物館：常設展の開館時間・料金（2026年12月30日確認）"
+    url: "https://historymuseum.am/en/hours-and-admission/"
+  - title: "アルメニア歴史博物館：電子入場券の利用条件（2026年12月30日確認）"
+    url: "https://historymuseum.am/en/buy-tickets-without-guide/"
+  - title: "アルメニア国立美術館：開館時間・料金（2026年12月30日確認）"
+    url: "https://www.gallery.am/en/visit"
+  - title: "アルメニア国立美術館：アルメニア語版の開館時間（2026年12月30日確認）"
+    url: "https://www.gallery.am/hy/visit"
 ---
 
 # ドイツから行くアルメニア旅行ガイド｜エレバン・修道院・湖と食文化
@@ -91,6 +99,19 @@ NRW在住ならDUSだけに絞らずCGN、FRAなども比較し、航空券と�
 [共和国広場](https://www.google.com/maps/search/?api=1&query=Republic+Square+Yerevan)・[カスケード](https://www.google.com/maps/search/?api=1&query=Cascade+Yerevan)
 
 ![赤や青の照明を受ける夜の噴水](/assets/images/living/armenia-editorial-066.webp "赤や青の照明を受ける夜の噴水。アルメニアで撮影（撮影：J-Connect編集部）")
+
+### 共和国広場周辺の屋内見学を選ぶ
+
+共和国広場のアルメニア歴史博物館（History Museum of Armenia）と、アラム通り1番地の国立美術館（National Gallery of Armenia）は、歴史資料と絵画で異なる視点を得られる別の施設です。どちらも通常は月曜休館。2日目が月曜日なら、屋外の街歩きを先にし、開館日に見学を振り替えると計画しやすくなります。
+
+| 施設 | 通常の開館時間（現地時刻） | 大人1人の通常料金 |
+| --- | --- | --- |
+| アルメニア歴史博物館（常設展） | 火〜土11:00〜18:00、日11:00〜17:00。最終入場は閉館45分前 | 2,500 AMD |
+| アルメニア国立美術館 | 火〜土11:00〜18:00、日11:00〜17:00。券売窓口は閉館45分前まで | 2,500 AMD |
+
+2026年12月30日に各館の公式案内を確認。歴史博物館では祝日・記念日は休館、祝日前日は1時間早く閉まります。国立美術館の日曜の開始時刻はアルメニア語版の案内で確認しました。年末年始や特別展は旅行日ごとの最新告知を確認してください。
+
+大人2人が両館の通常展示を見学する想定なら入場料は合計10,000 AMD（2,500 AMD×2人×2館）。特別展やガイドは別に予算を取ります。歴史博物館のガイドなし電子券は購入から180日以内に利用でき、払い戻し不可です。割引条件は旅行者全員に共通ではないので、購入前に適用資格を確認してください。
 
 ## ガルニとゲガルド｜異なる建築文化を見比べる
 
@@ -190,7 +211,7 @@ NRW在住ならDUSだけに絞らずCGN、FRAなども比較し、航空券と�
 
 ## 公式情報・確認日
 
-入国条件・日本外務省の危険区分・ドイツ大使館の帰路書類案内は2026年12月23日に再確認しました。その他の資料は2026年12月2日確認です。安全勧告と国境運用は出発直前にも確認してください。
+入国条件・日本外務省の危険区分・ドイツ大使館の帰路書類案内は2026年12月23日に再確認しました。その他の資料は2026年12月2日確認です。博物館・美術館の利用案内は2026年12月30日に個別確認しました。安全勧告と国境運用は出発直前にも確認してください。
 
 - [アルメニア外務省：年間の査証免除日数](https://www.mfa.am/en/visafreelist)
 - [日本外務省：入国条件](https://www.anzen.mofa.go.jp/m/mbimmigration_199.html)
@@ -202,6 +223,11 @@ NRW在住ならDUSだけに絞らずCGN、FRAなども比較し、航空券と�
 - [UNESCO：ゲガルド修道院](https://whc.unesco.org/en/list/960/)
 - [アルメニア観光局：食文化](https://armenia.travel/things-to-do/armenian-cuisine/)
 - [ドイツ外務省：二国間関係](https://www.auswaertiges-amt.de/de/service/laender/armenien-node/201878-201878)
+
+- [アルメニア歴史博物館：常設展の開館時間・料金（2026年12月30日確認）](https://historymuseum.am/en/hours-and-admission/)
+- [アルメニア歴史博物館：電子入場券の利用条件（2026年12月30日確認）](https://historymuseum.am/en/buy-tickets-without-guide/)
+- [アルメニア国立美術館：開館時間・料金（2026年12月30日確認）](https://www.gallery.am/en/visit)
+- [アルメニア国立美術館：アルメニア語版の開館時間（2026年12月30日確認）](https://www.gallery.am/hy/visit)
 
 ## まとめ
 

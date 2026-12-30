@@ -11834,7 +11834,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/armenia-travel-guide/",
@@ -11883,6 +11883,22 @@
       {
         "title": "ドイツ外務省：二国間関係（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/armenien-node/201878-201878"
+      },
+      {
+        "title": "アルメニア歴史博物館：常設展の開館時間・料金（2026年12月30日確認）",
+        "url": "https://historymuseum.am/en/hours-and-admission/"
+      },
+      {
+        "title": "アルメニア歴史博物館：電子入場券の利用条件（2026年12月30日確認）",
+        "url": "https://historymuseum.am/en/buy-tickets-without-guide/"
+      },
+      {
+        "title": "アルメニア国立美術館：開館時間・料金（2026年12月30日確認）",
+        "url": "https://www.gallery.am/en/visit"
+      },
+      {
+        "title": "アルメニア国立美術館：アルメニア語版の開館時間（2026年12月30日確認）",
+        "url": "https://www.gallery.am/hy/visit"
       }
     ],
     "url": "/germany/ja/living/armenia-travel-guide/",
@@ -11928,7 +11944,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/kenya-travel-guide/",
@@ -11997,6 +12013,26 @@
       {
         "title": "ラムサール条約：ナイバシャ湖の登録資料（2026年12月27日確認）",
         "url": "https://rsis.ramsar.org/RISapp/files/RISrep/KE724RISformer_EN.pdf"
+      },
+      {
+        "title": "ケニア野生生物公社（KWS）：2025年10月の保全料金表・車両料金（PDF、2026年12月30日確認）",
+        "url": "https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf"
+      },
+      {
+        "title": "KWS：アンボセリ国立公園の料金（公式検索本文、2026年12月30日確認）",
+        "url": "https://kws.go.ke/park/amboseli-national-park/"
+      },
+      {
+        "title": "KWS：ナクル湖国立公園の料金（公式検索本文、2026年12月30日確認）",
+        "url": "https://kws.go.ke/park/lake-nakuru-national-park/"
+      },
+      {
+        "title": "KWS：ナイロビ国立公園の料金（公式検索本文、2026年12月30日確認）",
+        "url": "https://kws.go.ke/park/nairobi-national-park/"
+      },
+      {
+        "title": "マラ保全協会：マラ・トライアングルの入園券・支払い条件（2026年12月30日確認）",
+        "url": "https://www.maratriangle.org/conservation-fees-1"
       }
     ],
     "url": "/germany/ja/living/kenya-travel-guide/",
@@ -12107,6 +12143,34 @@
       {
         "title": "在イスタンブール日本国総領事館：年末年始の注意喚起（2026年12月28日発表、12月30日確認）",
         "url": "https://www.istanbul.tr.emb-japan.go.jp/itpr_ja/11_000001_01927.html"
+      },
+      {
+        "title": "トルコ文化観光省：ギョレメ遺跡の営業時間（2026年12月30日確認）",
+        "url": "https://muze.gov.tr/muze-detay?DistId=GRM&sectionId=GRM01"
+      },
+      {
+        "title": "トルコ文化観光省：ギョレメ・暗闇の教会の料金表（PDF、2026年12月30日確認）",
+        "url": "https://muze.gov.tr/document/bakanlik_yonergesi_tr.pdf#page=38"
+      },
+      {
+        "title": "トルコ文化観光省：エフェソス遺跡の料金・営業時間（2026年12月30日確認）",
+        "url": "https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS01&lang=en"
+      },
+      {
+        "title": "トルコ文化観光省：エフェソス体験博物館の入場条件（2026年12月30日確認）",
+        "url": "https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS03&lang=en"
+      },
+      {
+        "title": "トルコ文化観光省：エフェソス斜面住居の別料金・営業時間（2026年12月30日確認）",
+        "url": "https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS02&lang=en"
+      },
+      {
+        "title": "トルコ文化観光省：ヒエラポリス・パムッカレの料金・営業時間（2026年12月30日確認）",
+        "url": "https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=en"
+      },
+      {
+        "title": "トルコ文化観光省：パムッカレの入口別閉鎖時刻（トルコ語、2026年12月30日確認）",
+        "url": "https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=tr"
       }
     ],
     "url": "/germany/ja/living/turkey-travel-guide/",

@@ -1,0 +1,61 @@
+name: QA only - WINERY Winery Eberbach holiday hours
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-winery-eberbach-holiday-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/winery-eberbach-holiday-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify WINERY bilingual holiday hours
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/events/columns/germany-winery-tours/index.html','germany/en/events/columns/germany-winery-tours/index.html'];
+          for(const p of expected) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['2027年1月3日まで毎日10〜18時','最終入場17時半','1月7日まで休業','1月10日まで休業']) assert.ok(ja.includes(fragment),'missing JA '+fragment);
+          for(const fragment of ['through 3 January 2027','last admission at 5:30 pm','through 7 January','through 10 January']) assert.ok(en.includes(fragment),'missing EN '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='C-WINERY-TOURS');
+          assert.equal(registry.official_sources.length,38);
+          assert.equal(registry.last_verified,'2026-12-26');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-26');
+          assert.equal(registry.review.next_review_due,'2026-12-30');
+          assert.equal(registry.published_at,'2026-11-29');
+          assert.equal(registry.updated_at,'2026-12-30');
+          assert.ok(registry.review.reviewed_by.includes('醸造組合の蔵見学'));
+          for(const p of expected){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of registry.official_sources)assert.ok(html.includes(s.url),'missing official link '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('WINERY_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/winery.patch
+          wc -c /tmp/winery.patch
+          if [ "$(wc -c < /tmp/winery.patch)" -le 350000 ]; then
+            printf 'WINERY_PATCH_START\n'
+            cat /tmp/winery.patch
+            printf 'WINERY_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

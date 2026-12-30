@@ -1,0 +1,6 @@
+# T038 — Iran cultural guide partial recheck (30 December 2026)
+
+- MOFA page retains 16 January 2026 Level 4 nationwide evacuation / do-not-travel notice; advice for those already present is to ensure safety and leave if safe to do so. German AA page dated 30 December 2026 retains travel warning, German nationals' departure advice, arbitrary detention risk and extremely limited consular support. No travel or evacuation routes, prices, tickets or entry advice added.
+- UNESCO checked: Persepolis terrace began about 518 BCE under Darius I; Isfahan square early 17th century, with historic four-side composition; Yazd earthen architecture and qanat system; separate Persian Qanat 2016 inscription contains 11 component sites; 2016 flatbread joint inscription names five countries.
+- Klassik Stiftung Weimar catalogue identifies 12 books, first publication 1819 and poems by Marianne von Willemer. Berlin Museum of Islamic Art Crossroads Iran digital archive lists more than 12,000 objects and approximately 300 locations, historic rather than current conditions.
+- Whole-review date, reviewer, deadline and photographs unchanged. Partial source checks only; no current physical site access asserted. Map and navigation structures untouched (separate #1409 draft KML work).

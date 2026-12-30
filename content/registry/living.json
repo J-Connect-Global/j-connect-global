@@ -13399,7 +13399,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/iran-culture-guide/",
@@ -13413,27 +13413,27 @@
     ],
     "official_sources": [
       {
-        "title": "日本外務省（全土レベル4）（2026年12月24日確認）",
+        "title": "日本外務省（全土レベル4）（2026年12月30日確認）",
         "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_046.html"
       },
       {
-        "title": "ドイツ外務省（2026年12月2日確認）",
+        "title": "ドイツ外務省（渡航警告・2026年12月30日確認）",
         "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/iransicherheit-202396"
       },
       {
-        "title": "UNESCO（ペルセポリス）（2026年12月2日確認）",
+        "title": "UNESCO（ペルセポリス）（2026年12月30日部分確認）",
         "url": "https://whc.unesco.org/en/list/114/"
       },
       {
-        "title": "UNESCO（イスファハン）（2026年12月2日確認）",
+        "title": "UNESCO（イスファハン）（2026年12月30日部分確認）",
         "url": "https://whc.unesco.org/en/list/115/"
       },
       {
-        "title": "UNESCO（ヤズド）（2026年12月2日確認）",
+        "title": "UNESCO（ヤズド）（2026年12月30日部分確認）",
         "url": "https://whc.unesco.org/en/list/1544/"
       },
       {
-        "title": "UNESCO（薄焼きパン文化）（2026年12月2日確認）",
+        "title": "UNESCO（薄焼きパン文化）（2026年12月30日部分確認）",
         "url": "https://ich.unesco.org/en/RL/flatbread-making-and-sharing-culture-lavash-katyrma-jupka-yufka-01181"
       },
       {
@@ -13443,6 +13443,18 @@
       {
         "title": "Encyclopaedia Iranica：ハーフェズの墓（2026年12月27日確認）",
         "url": "https://www.iranicaonline.org/articles/hafez-xiii/"
+      },
+      {
+        "title": "UNESCO（ペルシアのカナート・2026年12月30日確認）",
+        "url": "https://whc.unesco.org/en/list/1506/"
+      },
+      {
+        "title": "ワイマール古典財団（西東詩集作品解説・2026年12月30日確認）",
+        "url": "https://goethe.klassik-stiftung.de/de/objekt/gnd/4125009-6/"
+      },
+      {
+        "title": "ベルリン国立博物館（Crossroads Iran・2026年12月30日確認）",
+        "url": "https://islamic-art.smb.museum/story/crossroads-iran"
       }
     ],
     "url": "/germany/ja/living/iran-culture-guide/",

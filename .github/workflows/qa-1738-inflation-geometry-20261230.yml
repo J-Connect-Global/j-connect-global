@@ -1,0 +1,88 @@
+name: QA only - PR 1738 SVG legibility
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths: ['.github/workflows/qa-1738-inflation-geometry-20261230.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.head_ref == 'qa/1738-inflation-geometry-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Geometry, labels and intrinsic dimensions
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { chromium } from '@playwright/test';
+          const specs=[{"id":"N026:ja","svg":"assets/images/events/germany-inflation-september-2026-overview.svg","html":"germany/ja/events/news/germany-inflation-september-2026/index.html"},{"id":"N026:en","svg":"assets/images/en/events/germany-inflation-september-2026-overview.svg","html":"germany/en/events/news/germany-inflation-september-2026/index.html"},{"id":"N036:ja","svg":"assets/images/events/germany-inflation-october-2026-trend.svg","html":"germany/ja/events/news/germany-inflation-october-2026/index.html"},{"id":"N036:en","svg":"assets/images/en/events/germany-inflation-october-2026-trend.svg","html":"germany/en/events/news/germany-inflation-october-2026/index.html"}];
+          const browser=await chromium.launch({...(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{}),headless:true});
+          let cases=0;
+          const failures=[];
+          try {
+            for(const spec of specs){
+              const svg=await readFile(spec.svg,'utf8'),html=await readFile(spec.html,'utf8');
+              const page=await browser.newPage({viewport:{width:390,height:900}});
+              try {
+                await page.setContent('<html><body style="margin:0">'+svg+'</body></html>');
+                await page.evaluate(()=>document.fonts.ready);
+                const result=await page.evaluate(()=>{
+                  const svg=document.querySelector('svg');
+                  const v=svg.viewBox.baseVal;
+                  const txt=[...svg.querySelectorAll('text')].map(e=>{
+                    const b=e.getBBox();
+                    return {label:e.textContent,x:b.x,y:b.y,w:b.width,h:b.height,fs:parseFloat(getComputedStyle(e).fontSize),ax:parseFloat(e.getAttribute('x')),ay:parseFloat(e.getAttribute('y'))};
+                  });
+                  const outside=txt.filter(t=>t.x<v.x||t.y<v.y||t.x+t.w>v.x+v.width||t.y+t.h>v.y+v.height);
+                  const overlaps=[];
+                  for(let i=0;i<txt.length;i++)for(let j=i+1;j<txt.length;j++){const a=txt[i],b=txt[j];if(a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y)overlaps.push([a.label,b.label]);}
+                  const chart=svg.querySelector('path[d^="M286 128"]');
+                  const barLabelOverflow=chart?txt.filter(t=>t.ax===21&&t.x+t.w>286):[];
+                  const steps=txt.filter(t=>t.ax===141&&t.x+t.w>812);
+                  const minPx=Math.min(...txt.map(t=>t.fs))*355.96/v.width;
+                  const bars=[...svg.querySelectorAll('rect')].map(e=>({x:Number(e.getAttribute('x')),y:Number(e.getAttribute('y')),w:Number(e.getAttribute('width')),h:Number(e.getAttribute('height')),fill:e.getAttribute('fill')}));
+                  let scaleWidths=v.height===1190?bars.filter(b=>b.x===246&&b.h===29&&b.fill!=='#e2e8ef').map(b=>b.w):bars.filter(b=>b.x===47&&b.h===13&&b.fill!=='#e2e8ef').map(b=>b.w);
+                  const headlineHeights=bars.filter(b=>b.w===106).map(b=>b.h);
+                  return {w:v.width,h:v.height,desc:svg.querySelector('desc')?.textContent,title:svg.querySelector('title')?.textContent,role:svg.getAttribute('role'),ariaLabel:svg.getAttribute('aria-labelledby'),labels:txt.length,minPx,outside,overlaps,barLabelOverflow,steps,scaleWidths,headlineHeights};
+                });
+                console.log('GEOMETRY',JSON.stringify({id:spec.id,...result}));
+                try {
+                  assert(result.desc&&result.title&&result.role==='img'&&!!result.ariaLabel);
+                  assert(result.minPx>=12, 'smallest label below 12 actual CSS px at 390 viewport');
+                  assert.equal(result.outside.length,0,'outside viewBox');
+                  assert.equal(result.overlaps.length,0,'text overlap');
+                  assert.equal(result.barLabelOverflow.length,0,'chart label encroaches chart');
+                  assert.equal(result.steps.length,0,'step label encroaches right edge');
+                  const near=(a,b)=>Math.abs(a-b)<0.0001;
+                  const values=spec.id.startsWith('N026')?[15.1,3.8,2.7,2.4,0.4]:[2.8,2.4,8.3,2.9,2.4,10.5,3.3,2.4,15.1,2.8,2.1,12.7];
+                  const full=spec.id.startsWith('N026')?650:380;
+                  assert.equal(result.scaleWidths.length,values.length);assert(result.scaleWidths.every((w,i)=>near(w,values[i]/16*full)),'shared 0–16% bar scale');
+                  if(spec.id.startsWith('N026'))assert(result.headlineHeights.length===3&&result.headlineHeights.every((h,i)=>near(h,[2.8,2.9,3.3][i]*48)),'headline y-axis proportions');
+                  const img=html.split('<img').map(s=>s.split('>')[0]).filter(s=>s.includes('src="/'+spec.svg+'"'));
+                  assert.equal(img.length,1);
+                  assert(img[0].includes('width="'+result.w+'"')&&img[0].includes('height="'+result.h+'"'),'HTML intrinsic dimensions');
+                  cases++;
+                } catch(error){failures.push({id:spec.id,msg:String(error)});}
+              } finally{await page.close();}
+            }
+          } finally{await browser.close();}
+          console.log('GEOMETRY_RESULT',JSON.stringify({cases,failures}));
+          assert.equal(failures.length,0);
+          assert.equal(cases,4);
+          JS

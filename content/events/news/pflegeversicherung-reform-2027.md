@@ -26,6 +26,8 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/sgb_11/__58.html"
   - title: "連邦保健省：介護再編法のFAQ（2026年12月28日確認）"
     url: "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog"
+  - title: "連邦保健省：2027年の介護制度の変更点（2026年12月22日発表、12月30日確認）"
+    url: "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege"
 related_articles: ["health-insurance-guide","health-insurance-zusatzbeitrag-2027","germany-january-2027-changes"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -37,7 +39,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-28"
 canonical_url: "/germany/ja/events/news/pflegeversicherung-reform-2027/"
 official_url: "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524"
@@ -87,9 +89,11 @@ SGB XI第55条第3項では、対象となる加入者に23歳の誕生月が終
 
 家族などの介護者が一時的に介護できないときの代替介護給付（Verhinderungspflege）は、採択文の第39b条に残りました。ただし、在宅介護の等級2〜5を対象とする年間最大3,539ユーロのつなぎ介護給付（Überbrückungsbetrag）のうち、代替介護に使える年間上限は等級2が1,100ユーロ、等級3が1,650ユーロ、等級4が2,375ユーロ、等級5が3,000ユーロです（第39条）。これらは年間総額への上乗せではありません。
 
+さらに採択文の第37条第3項では、初めて介護等級を認定された等級1の人は最初の3か月に追加の相談を2回まで利用でき、介護手当（Pflegegeld）を受ける等級2・3の人も同じ期間に訪問またはビデオで追加相談を2回まで利用できる規定です。この経過的な相談規定は2028年6月30日までとされています。第40条第1項の改正では、使い捨ての介護補助用品に関する給付対象を25歳未満の要介護者に限定する内容です。採択文と連邦保健省の12月22日発表を照合しましたが、公布と施行の確認は引き続き必要です。出典：[連邦保健省：2027年の介護制度の変更点](https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege)
+
 代替介護は原則として暦年で最長8週間。採択文では事前申請は必須ではありませんが、費用を証明し、利用した年の翌年末までに償還請求する必要があります。近親者や同居者が代替介護をする場合には別の上限規定もあるため、利用する前に介護保険金庫に対象費用と必要書類を確認しておきましょう。
 
-2026年12月28日更新。採択文の第39条・第39b条、第45b条、第55c条・第59b条、第144条第8項と、連邦保健省のFAQ、現行の保険料規定を照合しました。公布後の最終条文を引き続き確認します。これは編集部による公的資料の確認であり、個別の給付・保険料の判断は介護保険金庫にご相談ください。
+2026年12月28日の確認では、採択文の第39条・第39b条、第45b条、第55c条・第59b条、第144条第8項と、連邦保健省のFAQ、現行の保険料規定を照合しました。12月30日は追加相談と使い捨て用品の採択文を部分確認しました。公布後の最終条文を引き続き確認します。これは編集部による公的資料の確認であり、個別の給付・保険料の判断は介護保険金庫にご相談ください。
 
 ## 公式資料
 
@@ -103,5 +107,6 @@ SGB XI第55条第3項では、対象となる加入者に23歳の誕生月が終
 - [介護保険料率調整令PBAV 2025第1条（2026年12月27日確認）](https://www.gesetze-im-internet.de/pbav_2025/__1.html)
 - [社会法典第11編第58条：保険料負担（2026年12月27日確認）](https://www.gesetze-im-internet.de/sgb_11/__58.html)
 - [連邦保健省：介護再編法のFAQ（2026年12月28日確認）](https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog)
+- [連邦保健省：2027年の介護制度の変更点（2026年12月22日発表、12月30日確認）](https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege)
 
 保険者に問い合わせる前に、[ドイツの医療保険の仕組み](/germany/ja/living/health-insurance-guide/)で加入先の名称を確認し、質問を「今の給付」と「改正後に変わる可能性がある点」に分けて書き出しましょう。

@@ -652,7 +652,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-26",
     "tags": [
       "アーヘン",
@@ -707,8 +707,8 @@
         "url": "https://www.aachen-tourismus.de/service/faq/"
       },
       {
-        "title": "ASEAG｜市内の移動を調べるmovAアプリ（2026年12月15日確認）",
-        "url": "https://www.aseag.de/mova-app"
+        "title": "ASEAG｜市内交通の経路検索・movAixアプリ（2026年12月30日確認）",
+        "url": "https://www.aseag.de/movaix"
       },
       {
         "title": "ASEAG｜バスの経路と停留所（2026年12月15日確認）",
@@ -777,6 +777,10 @@
       {
         "title": "アーヘン大聖堂｜2027年の子ども向けツアー、対象年齢と料金（2026年12月29日確認）",
         "url": "https://www.aachenerdom.de/2026/11/26/domfuehrungen-fuer-kinder-tickets-fuer-2027-ab-sofort-freigeschaltet/"
+      },
+      {
+        "title": "ASEAG｜大みそか・元日の特別バスダイヤ（2026年12月30日確認）",
+        "url": "https://www.aseag.de/aktuelles/detail/so-fahren-die-busse-an-weihnachten-und-silvester"
       }
     ],
     "disclaimer_type": "tourism",
@@ -8596,7 +8600,7 @@
       "2027年",
       "プライバシー"
     ],
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "related_articles": [
       "germany-january-2027-changes"
     ],
@@ -8636,6 +8640,10 @@
       {
         "title": "連邦議会資料21/9739：対応端末とeATによる本人確認（2026年12月7・8日答弁、12月27日確認）",
         "url": "https://dserver.bundestag.de/btd/21/097/2109739.pdf#page=103"
+      },
+      {
+        "title": "連邦デジタル・国家近代化省：行政サービスでのEUDI Wallet受け入れ（2026年12月進捗報告、12月30日確認）",
+        "url": "https://bmds.bund.de/themen/staatsmodernisierung/modernisierungsagenda-foederal/modernisierungsagenda-foederal-auf-einen-blick"
       }
     ],
     "image": "/assets/img/living/d-you-eudi-wallet-germany-2027.webp",
@@ -11938,7 +11946,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/turkey-travel-guide/",
@@ -11999,6 +12007,10 @@
       {
         "title": "ドイツ外務省：1961年労働者受入協定（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/aussenpolitik/anwerbeabkommen-2493338"
+      },
+      {
+        "title": "在イスタンブール日本国総領事館：年末年始の注意喚起（2026年12月28日発表、12月30日確認）",
+        "url": "https://www.istanbul.tr.emb-japan.go.jp/itpr_ja/11_000001_01927.html"
       }
     ],
     "url": "/germany/ja/living/turkey-travel-guide/",

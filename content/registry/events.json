@@ -7628,7 +7628,7 @@
         "url": "https://www.christkindlesmarkt.de/fuer-kinder/kinderweihnacht/offnungszeiten-nurnberger-kinderweihnacht-1.8331273"
       },
       {
-        "title": "ニュルンベルク市：姉妹都市の市・2026年プログラム（2026年12月6日確認）",
+        "title": "ニュルンベルク市：姉妹都市の市・2027年会期（2026年12月30日確認）",
         "url": "https://www.nuernberg.de/internet/international/markt_der_partnerstaedte.html"
       },
       {
@@ -7674,6 +7674,10 @@
       {
         "title": "ニュルンベルク市広報：2027年開幕の口上・開催概要（2026年12月28日確認）",
         "url": "https://www.nuernberg.de/imperia/md/kommunikation_stadtmarketing/dokumente/internet/ckm/ckm_2027_ausblick.pdf"
+      },
+      {
+        "title": "VAG：2026年大晦日〜2027年1月3日の特別ダイヤ・券の有効期間（2026年12月30日確認）",
+        "url": "https://www.vag.de/ueber-uns/presse/aktuelle-pressemeldungen/detail/mit-der-vag-gut-ins-neue-jahr-1"
       }
     ],
     "related_articles": [
@@ -7688,7 +7692,7 @@
     "city": "ニュルンベルク",
     "location": "中央広場（Hauptmarkt）、Hans-Sachs-Platz、Rathausplatz、St. Sebald、Fleischbrücke周辺",
     "event_date": "2026-11-27〜2026-12-24",
-    "next_review": "2026-12-23",
+    "next_review": "2027-01-02",
     "tags": [
       "クリスマスマーケット",
       "ニュルンベルク",
@@ -7700,8 +7704,8 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-28",
-    "last_verified": "2026-12-26",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
     "canonical_url": "/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/",
     "official_url": "https://www.christkindlesmarkt.de/",
     "image": "/assets/img/events/nuremberg-christkindlesmarkt-real-20261206.webp",
@@ -7719,9 +7723,9 @@
     "disclaimer_type": "event",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
-      "last_reviewed_at": "2026-12-26",
-      "next_review_due": "2026-12-30"
+      "reviewed_by": "J-Connect AI editorial review: rechecked five venue schedules, WinterDorf, 2027 city notices, visitor access and year-end VAG transport",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-02"
     }
   },
   {

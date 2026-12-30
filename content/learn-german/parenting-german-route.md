@@ -34,6 +34,8 @@ image_credit: "J-Connect"
 | 電話を聞き返す | 聞き取れなかった部分をもう一度言ってもらう。 | [電話のドイツ語](/germany/ja/learn-german/telephone-phrases/) |
 :::
 
+園の連絡を読んだら紙やメモに「いつ」「持ち物」「返信の要否」の三つを抜き出してみましょう。返信が必要なら、まず「Vielen Dank für die Information.」に続けて、自分の子どもに関係する日付や質問を一つだけ書く練習をすると、実際の連絡に移しやすくなります。
+
 ## 園を見つけたら、空きと申込方法を分けて聞く
 
 [連邦家庭ポータルの保育先検索案内](https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung/wie-finde-ich-einen-kita-platz--155596)

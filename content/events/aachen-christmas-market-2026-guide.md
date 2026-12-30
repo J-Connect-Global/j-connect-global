@@ -92,6 +92,7 @@ image: "/assets/img/events/aachen-katschhof-market-2026-hero.webp"
 image_alt: "2026年11月30日、アーヘンのカッチュホーフ。大聖堂を背景に屋台と来場者が広場に集まります。"
 image_caption: "2026年11月30日、アーヘンのカッチュホーフ。大聖堂を背景に屋台と来場者が広場に集まります。"
 image_credit: "Corradox"
+meta_title: "アーヘンのクリスマスマーケット2026｜会場・終了日と旧市街散策"
 ---
 
 # アーヘンのクリスマスマーケット完全ガイド
@@ -116,6 +117,8 @@ image_credit: "Corradox"
 [主催者の最新営業時間](https://aachenweihnachtsmarkt.de/) ／ [観光局：入場・会場案内](https://www.aachen-tourismus.de/aachen-entdecken/details/event/aachener-weihnachtsmarkt/) ／ [来場・支払いFAQ](https://www.aachen-tourismus.de/service/faq/)
 
 **12月24日以降は、このマーケットは開催されません。** クリスマス当日や年末に訪れる場合は、後半の施設休館日も確認してください。
+
+クリスマス市の期間後に訪れるなら、市庁舎と大聖堂の周囲を歩く旧市街観光として予定を組むと楽しめます。屋台を目当てにする場合は、次の開催日が主催者から発表されているかを確認しましょう。
 
 ## どの会場に行くべき？目的別おすすめ
 

@@ -200,7 +200,8 @@
       "de": "Ich möchte meinen Wohnsitz anmelden.",
       "ja": "住所を登録したいです。"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。",
+    "meta_title": "住民登録Anmeldungで使うドイツ語｜予約・窓口・不足書類の会話例"
   },
   {
     "id": "G005",
@@ -483,7 +484,8 @@
     "image_caption": "AI生成の編集イメージ。ドイツの保育施設で保育者と会話する日本人の親子。",
     "image_credit": "J-Connect",
     "image": "/assets/img/learn-german/parenting-phrases.webp",
-    "image_alt": "ドイツの保育施設で保育者と会話する日本人の親子"
+    "image_alt": "ドイツの保育施設で保育者と会話する日本人の親子",
+    "meta_title": "子育て・育児で使うドイツ語｜Kita欠席・送迎・小児科の実践例文"
   },
   {
     "id": "G011",
@@ -1028,7 +1030,8 @@
     "image_caption": "AI生成の編集イメージ。明るい自宅の学習机でヘッドフォンを使ってドイツ語を学ぶ人。",
     "image_credit": "J-Connect",
     "image": "/assets/img/learn-german/dw-nicos-weg-guide.webp",
-    "image_alt": "明るい自宅の学習机でヘッドフォンを使ってドイツ語を学ぶ人"
+    "image_alt": "明るい自宅の学習机でヘッドフォンを使ってドイツ語を学ぶ人",
+    "meta_title": "DWのNicos Wegで学ぶドイツ語｜無料オンライン教材の使い方"
   },
   {
     "id": "G022",
@@ -1083,7 +1086,8 @@
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-06-26"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。",
+    "meta_title": "Duolingoでドイツ語を学ぶ方法｜できることと会話学習との組み合わせ"
   },
   {
     "id": "G023",
@@ -1501,7 +1505,8 @@
       "ja": "契約開始日を書面で確認してください。"
     },
     "image_alt": "新居の電気メーター番号とインターネット契約書を見ながらカスタマーサービスへ電話する様子",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。",
+    "meta_title": "電気・ネット契約のドイツ語｜開通日・引っ越し・障害・解約のメール例"
   },
   {
     "id": "G030",
@@ -1614,7 +1619,8 @@
       "de": "Ich hätte gern einen Kaffee, bitte.",
       "ja": "コーヒーを1杯お願いします。"
     },
-    "image_url": "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp"
+    "image_url": "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp",
+    "meta_title": "カフェ・レストランで使うドイツ語｜注文・持ち帰り・別会計を聞く例文"
   },
   {
     "id": "G032",
@@ -1677,6 +1683,7 @@
     "home_phrase": {
       "de": "Einen Glühwein, bitte.",
       "ja": "グリューワインを1杯お願いします。"
-    }
+    },
+    "meta_title": "クリスマスマーケットのドイツ語｜注文・Pfand返却・聞き返しの実践フレーズ"
   }
 ]

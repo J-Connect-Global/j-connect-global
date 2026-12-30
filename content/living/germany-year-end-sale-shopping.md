@@ -7,7 +7,7 @@ summary: "REWEの広告で合計4.63ユーロの3品をかごに入れると、�
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-12-26"
+updated_at: "2026-12-30"
 last_verified: "2026-12-26"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/germany-year-end-sale-shopping/"
@@ -55,6 +55,8 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/pangv_2022/__7.html"
   - title: "同第11条｜値下げ前の最低価格と例外"
     url: "https://www.gesetze-im-internet.de/pangv_2022/__11.html"
+  - title: "REWE｜デュッセルドルフ・Königsallee 60支店の特別営業時間"
+    url: "https://www.rewe.de/marktseite/duesseldorf/1940078/rewe-markt-koenigsallee-60/"
 ---
 
 # ドイツの年末セール2026｜スーパーの特売日・値札・アプリ割引の読み方
@@ -120,7 +122,9 @@ official_sources:
 
 ## クリスマスから年明けまで｜NRWで買い物に行く日
 
-支店の案内では、12月26日（土）はクリスマスの祝日で休業、27日（日）は通常の日曜休業です。Oberbilker AlleeのREWEで次に買い物できるのは28日（月）7時から。支店ページに残っている「26日まで」の特売は、その後の買い物の計算に使わないようにしましょう。
+Oberbilker AlleeのREWEは12月26日（土）の祝日と27日（日）に休業し、28日（月）7時に営業を再開しました。12月30日に支店ページを確認すると、週のチラシ期間は12月28日〜1月3日ですが、掲載された特売の有効期限は1月2日（土）と明記されています。元日と3日（日）は休業なので、チラシの日付だけで買い物に行ける日を判断しないようにしましょう。
+
+同じ12月30日の掲載例では、Delverdeのパスタ500gが0.75ユーロ（1kg当たり1.50ユーロ）、直前30日間の最安値の表示は1.89ユーロ、REWE Bonusは0.10ユーロです。対象品を買って会員証を読み取っても、貯めた残高を使わなければパスタ代は0.75ユーロ。0.10ユーロは後の買い物に回るため、レジで0.65ユーロになるわけではありません。掲載期間が過ぎたら、この金額を現在の価格として使わず、改めて店の広告を確認してください。
 
 | 日付 | REWE・Oberbilker Allee 55 | 買っておくものの例 |
 | --- | --- | --- |
@@ -130,12 +134,14 @@ official_sources:
 | 28日（月）〜30日（水） | 通常は7〜22時 | 年越し用の食材と元日の朝食 |
 | 31日（木） | 7〜18時 | 買い忘れを早めに補う |
 | 2027年1月1日（金） | 休業 | 2日以降の開店時間を確認 |
+| 1月2日（土） | 通常は7〜22時 | 翌日の日曜分も必要量だけ買う |
+| 1月3日（日） | 休業 | 4日以降の特売を確認 |
 
 NRWでは平日に当たるクリスマスイブの一般小売店の営業は原則14時まで。大みそかは同じチェーンでも支店を確認しましょう。ALDI SÜDはNRWでは23・24日とも原則7時開店、24日は14時、31日は16時閉店と発表しています。商業施設内の店や大みそかの一部国境付近の店では異なる場合があります。
 
 遠出をする日は[NRWのクリスマス休暇中の営業案内](/germany/ja/living/nrw-christmas-opening-hours-2026/)と[冬のアウトレット3施設の営業日](/germany/ja/living/nrw-winter-outlet-shopping/)も確認できます。
 
-12月31日はデュッセルドルフ市内でも、REWEのKönigsallee 60店は7〜16時、Oberbilker Allee 55店は7〜18時です。たとえば17時に買い足すなら後者です。元日は両店とも休業。出発前に店舗の住所と「Sonderöffnung」（特別営業時間）を照らし合わせましょう。
+12月30日に両支店の公式ページを確認しました。31日はデュッセルドルフ市内でも、REWEのKönigsallee 60店は7〜16時、Oberbilker Allee 55店は7〜18時です。たとえば17時に買い足すなら後者です。元日は両店とも休業、1月2日（土）は通常の7〜22時の案内です。出発前には店舗の住所と「Sonderöffnung」（特別営業時間）を照らし合わせてください。
 
 [REWE Königsallee 60店の特別営業時間](https://www.rewe.de/marktseite/duesseldorf/1940078/rewe-markt-koenigsallee-60/)
 
@@ -182,3 +188,4 @@ NRWでは平日に当たるクリスマスイブの一般小売店の営業は�
 - [同第5条｜基準単位と固形量](https://www.gesetze-im-internet.de/pangv_2022/__5.html)（2026年12月15日確認）
 - [同第7条｜デポジットの別表示](https://www.gesetze-im-internet.de/pangv_2022/__7.html)（2026年12月15日確認）
 - [同第11条｜値下げ前の最低価格と例外](https://www.gesetze-im-internet.de/pangv_2022/__11.html)（2026年12月15日確認）
+- [REWE｜デュッセルドルフ・Königsallee 60支店の特別営業時間](https://www.rewe.de/marktseite/duesseldorf/1940078/rewe-markt-koenigsallee-60/)（2026年12月30日確認）

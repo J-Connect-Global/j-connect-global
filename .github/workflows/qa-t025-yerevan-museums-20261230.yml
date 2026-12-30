@@ -1,4 +1,4 @@
-name: QA only - Armenia and Kenya travel updates
+name: QA only - Armenia, Kenya and Cologne post-Christmas updates
 on:
   pull_request:
     types: [opened, synchronize]
@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci --ignore-scripts
-      - name: Build and verify bilingual T025 and T026
+      - name: Build and verify bilingual T025, T026 and E021
         run: |
           npm run build || { node scripts/build-english.mjs --missing; exit 1; }
           node --input-type=module <<'JS'
@@ -54,6 +54,18 @@ jobs:
           assert.equal(kr.published_at,'2026-12-02');
           assert.equal(kr.updated_at,'2026-12-30');
           for(const p of kp){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of kr.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
+          const cp=['germany/ja/events/cologne-christmas-markets-2026-guide/index.html','germany/en/events/cologne-christmas-markets-2026-guide/index.html'];
+          for(const p of cp) assert.ok(changed.includes(p),'changed generated article '+p);
+          const cja=readFileSync(cp[0],'utf8'),cen=readFileSync(cp[1],'utf8');
+          for(const f of ['特集外の年始の選択肢','2027年11月15日','1月6日','Am Hof 23','Schoko-Express','€3.50']) assert.ok(cja.includes(f),'missing Cologne JA '+f);
+          for(const f of ['Another option for New Year','15 November to 23 December 2027','6 January','Am Hof 23','Schoko-Express','€3.50']) assert.ok(cen.includes(f),'missing Cologne EN '+f);
+          const cr=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='E021');
+          assert.equal(cr.official_sources.length,23);
+          assert.equal(cr.last_verified,'2026-12-26');
+          assert.equal(cr.next_review,'2026-12-23');
+          assert.equal(cr.review.next_review_due,'2026-12-30');
+          assert.equal(cr.review.last_reviewed_at,'2026-12-26');
+          for(const p of cp){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of cr.official_sources.slice(-3))assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
           for(const path of changed) {
             const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
             const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
@@ -63,7 +75,7 @@ jobs:
           git diff --check
           git diff --binary --unified=0 > /tmp/travel.patch
           wc -c /tmp/travel.patch
-          if [ "$(wc -c < /tmp/travel.patch)" -le 300000 ]; then
+          if [ "$(wc -c < /tmp/travel.patch)" -le 600000 ]; then
             printf 'TRAVEL_PATCH_START\n'
             cat /tmp/travel.patch
             printf 'TRAVEL_PATCH_END\n'

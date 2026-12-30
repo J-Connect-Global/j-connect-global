@@ -66,6 +66,15 @@ official_sources:
   - title: "ケルン市：2026/27年の大晦日・元日の花火規制（2026年12月30日確認）"
     url: "https://www.stadt-koeln.de/artikel/65003/index.html"
     group: "travel"
+  - title: "クリーエンハウス前：主催者公式日程・営業時間（2026年12月30日確認）"
+    url: "https://imlichtedesdoms.de/"
+    group: "markets"
+  - title: "ケルン観光局：クリーエンハウス前の会場情報・入場条件"
+    url: "https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/weihnachtmarkt-am-kurienhaus"
+    group: "markets"
+  - title: "Bimmelbahn：Schoko-Express運行・料金（2026年12月30日確認）"
+    url: "https://bimmelbahnen.com/schoko-express/"
+    group: "travel"
 related_articles: ["nrw-christmas-markets-after-christmas-2026","christmas-post-germany-to-japan-2026","christmas-markets-duesseldorf","aachen-christmas-market-2026-guide","gluehwein-christmas-market-guide","cologne-cathedral-632-years","nrw-christmas-opening-hours-2026","nuremberg-christkindlesmarkt-2026-guide","christmas-market-food-guide","nrw-ice-rinks-winter-2026-27"]
 city: "ケルン"
 location: "大聖堂前のロンカリ広場、ノイマルクト、旧市街ほか"
@@ -88,15 +97,19 @@ image_credit: "KölnTourismus GmbH, Dieter Jacobi"
 
 # ケルンのクリスマスマーケット完全ガイド
 
-12月26日〜1月3日は③ ホイマルクトと④ 港（チョコレート博物館前）、1月4日〜10日は③のみ。中央駅からは12月23日で終了したAlter MarktではなくHeumarktへ。
+この特集の9会場では12月26日〜1月3日は③ ホイマルクトと④ 港（チョコレート博物館前）、1月4日〜10日は③のみ。中央駅からは12月23日で終了したAlter MarktではなくHeumarktへ。特集外のクリーエンハウス前も1月6日まで営業します。
 
-2026年は11月13日から各地で開幕。大聖堂前の市は11月16日〜12月23日で終了しました。
+2026年は11月13日から各地で開幕。大聖堂前の市は11月16日〜12月23日で終了しました。同会場の次回開催は主催者発表で2027年11月15日〜12月23日（11月21日休業）。2026年の日程表とは分けて確認してください。
 
 **2026年12月4日：主催者・観光局の公式案内を確認。** 当日の臨時休業や特別プログラムも公式サイトでご確認ください。
 
 ## 2026年の開催日程・営業時間早見表
 
 港は2027年1月3日、ホイマルクトは1月10日まで。両会場とも12月24・25日は休業し、26日に再開します。
+
+特集外の年始の選択肢： 大聖堂近くのクリーエンハウス前（Im Lichte des Doms、Am Hof 23）は2026年11月23日〜2027年1月6日。主催者の通常営業時間は月〜木11〜23時、金〜日10〜23時。観光局の個別案内と営業時間が異なる場合があるため、年末年始は当日の主催者案内を確認してください。入場無料。
+
+[クリーエンハウス前の主催者公式案内](https://imlichtedesdoms.de/) ／ [ケルン観光局の会場情報](https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/weihnachtmarkt-am-kurienhaus)
 
 :::cologne-market-schedule
 | 会場 | 開催期間 | 通常営業時間・例外 | 地図 |
@@ -369,7 +382,7 @@ HEAVENUEの2026年開催は12月23日で終了しました。主催者は次回�
 
 ## 迷わないモデルコース6選
 
-最初の5コースはクリスマス前向け。12月26日以降は最後のコースを選び、1月4日以降はホイマルクトのみへ。
+最初の5コースはクリスマス前向け。12月26日以降は最後のコースを選び、1月4日以降は特集9会場のうちホイマルクトへ。1月6日まではクリーエンハウス前への寄り道もできます。
 
 :::article-info
 | 所要時間・目的 | おすすめの順番 |
@@ -398,7 +411,7 @@ HEAVENUEの2026年開催は12月23日で終了しました。主催者は次回�
 
 ### 12月26日以降のコース
 
-12月26日〜1月3日は③で昼食・スケート後、④ 港へ徒歩10〜15分。港は11〜21時（12月31日20時まで、1月2日も21時まで）。③は屋台21時・スケート20:45終了。1月4〜10日は③のみ。
+12月26日〜1月3日は③で昼食・スケート後、④ 港へ徒歩10〜15分。港は11〜21時（12月31日20時まで、1月2日も21時まで）。③は屋台21時・スケート20:45終了。特集9会場のうち1月4〜10日は③のみ。
 
 港・ホイマルクトの年末年始営業時間は12月30日に主催者案内で再確認。
 
@@ -472,9 +485,9 @@ Wo ist die Toilette? | トイレはどこですか？ | baf64737e32d626643635bbb
 
 **旧市街 → 港・西側の会場**
 
-港へはHeumarktから川沿いを歩くか、133番バスでSchokoladenmuseumへ。西側の会場へはStadtbahnが便利です。
+港へはHeumarktから川沿いを歩くか、133番バスでSchokoladenmuseumへ。クリスマスマーケット・エクスプレスは終了し、12月25日からは大聖堂〜チョコレート博物館の観光列車Schoko-Expressが再開。片道約20〜25分、成人€7・12歳以下€3.50（通常片道料金）。KVBとは別の乗車券で、当日の運行は主催者の案内で確認してください。西側の会場へはStadtbahnが便利です。
 
-[KVBで乗り換えを調べる](https://www.kvb.koeln/) [市場を結ぶ周遊列車](https://bimmelbahnen.com/weihnachtsmarkt-express/)
+[KVBで乗り換えを調べる](https://www.kvb.koeln/) [Schoko-Expressの時刻・料金](https://bimmelbahnen.com/schoko-express/)
 ---
 ### 車・駐車場
 
@@ -546,7 +559,7 @@ ICE・ICは地域列車と切符の条件が異なります。帰りの列車と
 
 ### 1日で何会場回れる？
 
-クリスマス前の会期なら徒歩中心で3〜4会場が目安です。12月26日〜1月3日はホイマルクトと港の2会場、1月4日〜10日はホイマルクトだけを予定しましょう。
+クリスマス前の会期なら徒歩中心で3〜4会場が目安です。特集の9会場では12月26日〜1月3日はホイマルクトと港の2会場、1月4日〜10日はホイマルクトを予定しましょう。1月6日までは別のクリーエンハウス前の市も選べます。
 
 ### 12月24・25日に営業している？
 
@@ -554,7 +567,7 @@ ICE・ICは地域列車と切符の条件が異なります。帰りの列車と
 
 ### 年始に訪れるなら何日まで？
 
-港は1月3日、Heumarktは1月10日までです。
+港は1月3日、Heumarktは1月10日までです。特集外のクリーエンハウス前は1月6日まで。
 
 ### 現金は必要？
 

@@ -5,13 +5,13 @@
 <g font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif" text-anchor="middle">
   <text x="600" y="75" font-size="56" font-weight="700" fill="#153452">Carnival calls by region</text>
   <rect x="45" y="110" width="1110" height="500" rx="96" fill="#dfe9f7" stroke="#497ca5" stroke-width="5"/>
-  <text x="600" y="200" font-size="76" font-weight="700" fill="#153e64">Helau</text>
-  <text x="310" y="265" font-size="48" font-weight="600" fill="#244661">Düsseldorf</text>
-  <text x="310" y="320" font-size="48" font-weight="600" fill="#244661">Lower Rhine</text>
-  <text x="875" y="282" font-size="48" font-weight="600" fill="#244661">Ruhr and elsewhere</text>
+  <text x="600" y="190" font-size="76" font-weight="700" fill="#153e64">Helau</text>
+  <text x="310" y="265" font-size="56" font-weight="600" fill="#244661">Düsseldorf</text>
+  <text x="310" y="320" font-size="56" font-weight="600" fill="#244661">Lower Rhine</text>
+  <text x="875" y="282" font-size="56" font-weight="600" fill="#244661">Ruhr and beyond</text>
   <ellipse cx="600" cy="474" rx="310" ry="129" fill="#f7d9cf" stroke="#ae4a3d" stroke-width="6" stroke-dasharray="16 10"/>
   <text x="600" y="462" font-size="68" font-weight="700" fill="#892f28">Alaaf</text>
-  <text x="600" y="529" font-size="50" font-weight="600" fill="#692a22">Cologne area</text>
-  <text x="600" y="656" font-size="42" fill="#405a71">Not exact boundaries or locations</text>
+  <text x="600" y="529" font-size="56" font-weight="600" fill="#692a22">Cologne area</text>
+  <text x="600" y="656" font-size="54" fill="#405a71">Approximate areas, not boundaries</text>
 </g>
 </svg>

@@ -15,7 +15,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
-updated_at: "2026-12-29"
+updated_at: "2026-12-30"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/germany-christmas-markets-2026/"
 image: "/assets/img/events/germany-christmas-markets-heidelberg-press.webp"
@@ -49,8 +49,8 @@ official_sources:
   - title: "ハンブルク（2026年12月14日確認）"
     url: "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
     group: "east"
-  - title: "ベルリン（2026年12月14日確認）"
-    url: "https://www.weihnachtsmarkt-berlin.de/kontakt/"
+  - title: "ベルリン主催者｜営業時間・通常入場のFAQ（2026年12月30日確認）"
+    url: "https://www.weihnachtsmarkt-berlin.de/faq/"
     group: "east"
   - title: "ローテンブルク（2026年12月14日確認）"
     url: "https://www.rothenburg-tourismus.de/reiterlesmarkt"
@@ -76,10 +76,10 @@ official_sources:
   - title: "ラヴェンナ渓谷の販売状況（2026年12月14日確認）"
     url: "https://www.hochschwarzwald.de/weihnachtsmarkt-ravennaschlucht/tickets"
     group: "reference"
-  - title: "ケルン・ホイマルクトのアイススケート"
+  - title: "ケルン・ホイマルクトのアイススケート（2026年12月30日確認）"
     url: "https://www.heinzels-wintermaerchen.de/eislaufen/"
     group: "reference"
-  - title: "ハイデルベルク・カールス広場のアイスリンク"
+  - title: "ハイデルベルク・カールス広場のアイスリンク（2026年12月30日確認）"
     url: "https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-eisbahn"
     group: "reference"
   - title: "ドレスデン市｜シュトリーツェルマルクトの由来"
@@ -117,6 +117,9 @@ official_sources:
     group: "reference"
   - title: "ハンブルク観光局｜Wandsbeker Winterzauberの短縮営業（2026年12月29日確認）"
     url: "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/wandsbeker-winterzauber/"
+    group: "reference"
+  - title: "ベルリン主催者｜大晦日20時以降の特別入場券（2026年12月30日確認）"
+    url: "https://www.weihnachtsmarkt-berlin.de/silvester/"
     group: "reference"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachten-in-duesseldorf"
 ---
@@ -207,7 +210,9 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 
 ケルン・ホイマルクトの屋台市は1月10日まで毎日11〜21時。チョコレート博物館隣の港の市場は、主催者の12月29日確認時点の案内では12月26〜30日と1月1〜3日が11〜21時、12月31日は11〜20時です。NRW観光局の掲載時間は大晦日・元日・1月2日について主催者の案内と異なるため、主催者の短い方の営業時間を目安にし、出発前に確認してください。スケートや観覧車などの時間は個別に確認してください。
 
-ベルリンのジャンダルメンマルクトは12月31日に11〜24時で終了します。通常入場は2ユーロ、12歳未満は無料。大みそかは平日昼の無料入場の対象外です。深夜まで滞在する場合は、別の年越し催事や帰りの交通も確認しましょう。
+ベルリンのジャンダルメンマルクトは12月31日に11〜24時で終了します。通常の昼間入場は2ユーロ、12歳未満は無料ですが、大みそかは平日昼の無料入場の対象外です。主催者の年越し案内（12月30日確認）では20時からの特別催事は10ユーロ、2ユーロの日券は20時で無効になります。子どもの特別催事への入場条件や帰りの交通は出発前に確認してください。
+
+年末年始にスケートをするなら、ハイデルベルク・カールス広場のリンクは1月6日まで。12月31日は10時〜翌1時、1月1日は12〜22時です。滑走1回分の料金は大人7ユーロ、子ども5ユーロ、貸靴は5ユーロ。特別営業時間の滑走枠は事前に確認しましょう。ケルン・ホイマルクトのリンクも1月10日までで、12月26日以降は11〜20時45分です。屋台市の営業時間とは異なります。
 
 ### 代表会場終了後に寄れる別会場
 
@@ -220,7 +225,7 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 
 上記は2026/27年冬の年末年始の案内です。翌年も同じ日程とは限りません。
 
-[デュッセルドルフ観光局｜営業時間](https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf) · [ホイマルクトの公式営業時間](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/) · [ケルン港の市場主催者｜特別営業時間](https://hafen-weihnachtsmarkt.de/de/besuch) · [NRW観光局｜ケルン港の年末年始市場](https://www.nrw-tourismus.de/events/koelner-hafen-weihnachtsmarkt) · [ベルリンの主催者案内](https://www.weihnachtsmarkt-berlin.de/kontakt/)
+[デュッセルドルフ観光局｜営業時間](https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf) · [ホイマルクトの公式営業時間](https://www.heinzels-wintermaerchen.de/zeiten-anfahrt/) · [ケルン港の市場主催者｜特別営業時間](https://hafen-weihnachtsmarkt.de/de/besuch) · [NRW観光局｜ケルン港の年末年始市場](https://www.nrw-tourismus.de/events/koelner-hafen-weihnachtsmarkt) · [ベルリンの通常入場FAQ](https://www.weihnachtsmarkt-berlin.de/faq/) · [ベルリンの年越し特別入場券](https://www.weihnachtsmarkt-berlin.de/silvester/) · [ケルンのスケート](https://www.heinzels-wintermaerchen.de/eislaufen/) · [ハイデルベルクのスケート](https://www.heidelberg-marketing.de/veranstaltungen/heidelberger-eisbahn)
 
 - [クリスマスイブの礼拝・贈り物・招待への準備を知る](/germany/ja/events/columns/christmas-eve-in-germany/)
 

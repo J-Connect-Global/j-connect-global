@@ -12,7 +12,7 @@ tags: ["クリスマスマーケット","ケルン","デュッセルドルフ","
 status: "published"
 published: true
 published_at: "2026-12-22"
-updated_at: "2026-12-29"
+updated_at: "2026-12-30"
 last_verified: "2026-12-22"
 next_review: "2026-12-30"
 canonical_url: "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/"
@@ -55,6 +55,10 @@ official_sources:
     url: "https://imlichtedesdoms.de/"
   - title: "ケルン観光局：クーリエンハウスの個別日程（2026年12月29日確認）"
     url: "https://willkommen.koelntourismus.de/veranstaltungen/weihnachtmarkt-am-kurienhaus"
+  - title: "デュッセルドルフ市：2026/27年の旧市街の花火規制（2026年12月30日確認）"
+    url: "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt"
+  - title: "ケルン市：2026/27年の大聖堂周辺・旧市街の花火規制（2026年12月30日確認）"
+    url: "https://www.stadt-koeln.de/artikel/65003/index.html"
 source_type: "manual"
 image: "/assets/images/events/cologne-heumarkt-real-20261205.webp"
 image_alt: "ケルン旧市街の屋台の間を縫うホイマルクトのスケートリンク"
@@ -187,6 +191,12 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 
 [旧市街から港までの徒歩ルート](https://www.google.com/maps/dir/?api=1&origin=Heumarkt%2C%20K%C3%B6ln&destination=Schokoladenmuseum%20K%C3%B6ln&travelmode=walking)
 
+31日に出かけるなら、交通規制に加えて花火の規制区域にも注意してください。デュッセルドルフの旧市街の指定区域では、12月31日20:00〜1月1日6:00にカテゴリーF2の花火の携帯・点火が禁止されます。市の案内と現地の標識を確認し、混雑を避けて帰路を確保しましょう。
+
+ケルンでは12月31日18:00〜1月1日5:00、大聖堂周辺は花火類の携帯が禁止され、旧市街の一部・Deutz側のライン川沿い・中心部の橋ではF2の携帯・点火も禁止です。さらに31日と元日の終日、左岸の環状道路Ringe内（道路を含む）では破裂音のみのF2花火の点火が禁止されています。対象区域は市の公式地図で確認してください。
+
+[デュッセルドルフ市の花火規制](https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt) · [ケルン市の花火規制と地図](https://www.stadt-koeln.de/artikel/65003/index.html)
+
 [大晦日の夜の過ごし方と花火のルール](/germany/ja/events/columns/germany-silvester-fireworks-rules/)
 
 ### 雨や強風なら、港では屋内から回る
@@ -244,3 +254,5 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 - [ケルン市ポータル：ロンカリ広場の2026年会期（2026年12月29日確認）](https://www.koeln.de/weihnachten/weihnachtsmaerkte-koeln/weihnachtsmarkt-am-koelner-dom/)
 - [Im Lichte des Doms主催者：別会場の2027年1月6日までの会期と通常営業時間（2026年12月29日確認）](https://imlichtedesdoms.de/)
 - [ケルン観光局：クーリエンハウスの個別日程（2026年12月29日確認）](https://willkommen.koelntourismus.de/veranstaltungen/weihnachtmarkt-am-kurienhaus)
+- [デュッセルドルフ市：2026/27年の旧市街の花火規制（2026年12月30日確認）](https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt)
+- [ケルン市：2026/27年の大聖堂周辺・旧市街の花火規制（2026年12月30日確認）](https://www.stadt-koeln.de/artikel/65003/index.html)

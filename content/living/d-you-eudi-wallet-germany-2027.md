@@ -7,7 +7,7 @@ summary: "ドイツのデジタル身分証ウォレット「d-you」は2027年1
 status: "published"
 published: true
 published_at: "2026-11-07"
-updated_at: "2026-12-29"
+updated_at: "2026-12-30"
 last_verified: "2026-11-05"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/d-you-eudi-wallet-germany-2027/"
@@ -34,6 +34,8 @@ official_sources:
     url: "https://d-you.gov.de/faq"
   - title: "連邦議会資料21/9739：対応端末とeATによる本人確認（2026年12月7・8日答弁、12月27日確認）"
     url: "https://dserver.bundestag.de/btd/21/097/2109739.pdf#page=103"
+  - title: "連邦デジタル・国家近代化省：行政サービスでのEUDI Wallet受け入れ（2026年12月進捗報告、12月30日確認）"
+    url: "https://bmds.bund.de/themen/staatsmodernisierung/modernisierungsagenda-foederal/modernisierungsagenda-foederal-auf-einen-blick"
 image_caption: "AI生成の編集イメージ。サービス窓口でスマートフォンのデジタル身分証を提示する人。"
 image_credit: "J-Connect"
 ---
@@ -96,6 +98,8 @@ EUDI Wallet（European Digital Identity Wallet）は、スマートフォン上�
 連邦政府は、開始時点で約40の民間・研究・行政機関のパートナーが参加し、年齢確認、法的効力のある契約、銀行口座開設などの用途を想定していると説明しています。
 
 一方、連邦議会の専門家公聴会では、初期版はEU規則が求める全機能を最初から備えるわけではないとの説明がありました。特に、サービスごとに異なる仮名を使って本人の追跡を抑える機能について、個人情報保護上の課題が指摘されています。連邦議会の決議も、この機能が開始時点で利用できない場合には、できるだけ早く追加するよう政府に求めています。
+
+連邦デジタル・国家近代化省の12月進捗報告は、2027年1月2日から本人確認・認証を必要とするオンライン行政手続きで、行政機関がEUDI Walletを本人確認手段として受け入れる義務があると説明しています。一方、ウォレットを通じた証明書の発行や受領まで義務付けられるわけではありません。ログインできることと、必要書類をデジタルで提出できることは別です。開始後は自分が使う行政サービスのログイン画面と必要書類を確認し、初期版で対応できない手続きでは既存の本人確認方法を利用してください（同省12月進捗報告、12月30日確認）。
 
 したがって、「2027年1月からすべての行政・民間手続きがスマートフォンだけで完了する」と考えるのは早すぎます。どのサービスが開始日に対応するか、どの証明書を追加できるかを個別に確認してください。
 
@@ -194,3 +198,4 @@ EUの枠組みは、利用者が共有する情報を選び、必要以上の個
 - [d-you公式：初期設定・対応端末・電子滞在許可証（2026年12月27日確認）](https://d-you.gov.de/erste-schritte)
 - [d-you公式：FAQ（2026年12月29日確認）](https://d-you.gov.de/faq)
 - [連邦議会資料21/9739：対応端末とeATによる本人確認（2026年12月7・8日答弁、12月27日確認）](https://dserver.bundestag.de/btd/21/097/2109739.pdf#page=103)
+- [連邦デジタル・国家近代化省：行政サービスでのEUDI Wallet受け入れ（2026年12月進捗報告、12月30日確認）](https://bmds.bund.de/themen/staatsmodernisierung/modernisierungsagenda-foederal/modernisierungsagenda-foederal-auf-einen-blick)

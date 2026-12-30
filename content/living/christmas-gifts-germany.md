@@ -53,6 +53,7 @@ official_sources:
     url: "https://www.thalia.de/shop/home/filialen/showDetails/5192/"
   - title: "Löwensenf Senfladen"
     url: "https://www.loewensenf.de/de/loewenwelt/duesseldorfer-senfladen"
+meta_title: "ドイツで選ぶクリスマスプレゼント15選｜予算5・10・25ユーロ別"
 ---
 
 # ドイツで買いたいクリスマスプレゼント15選｜5・10・25ユーロで選ぶ手土産と家族への贈り物
@@ -62,6 +63,8 @@ official_sources:
 [ニーダーエッガーの容量と表示価格](https://shop.niederegger.de/de/Marzipan-Klassiker-Vollmilch/140153)
 
 職場のプレゼント交換で上限が5ユーロなら、8個入りのマジパンチョコが4.70ユーロ。10ユーロ以内で家族に贈るなら、食後すぐ遊べるサイコロゲームが9.49ユーロです。贈る相手と渡す日を決めたら、次の表から商品名を開くと、売り場で見分けるための実物写真と仕様を確認できます。
+
+予算25ユーロで職場の5人に同じ品を配るなら、1人5ユーロの欄から選べます。包みやカードも一緒に買うなら、その分を先に取り分けてから人数で割りましょう。
 
 ## まず結論
 

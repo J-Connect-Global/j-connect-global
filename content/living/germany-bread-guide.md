@@ -33,11 +33,14 @@ official_sources:
   - title: "連邦栄養センター：パンの購入・表示・保存"
     url: "https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/brot/brot-vom-einkauf-in-die-kueche"
 image_url: "/assets/img/living/germany-bread-guide-cover-v2.webp"
+meta_title: "ドイツのパン図鑑12選｜ライ麦パン・全粒粉パンの見分け方と注文例"
 ---
 
 # ドイツのパン図鑑｜定番12タイプの味・見分け方・楽しみ方
 
 パン屋の棚に並ぶ、つやのある小さなパン、粉をまとった丸いパン、ずっしり黒い四角いパン。ドイツで暮らし始めた人や旅先でパン屋に立ち寄る人に向けて、よく出会う12タイプを、写真・味・食感・食べ合わせから紹介します。名前を全部覚えなくても、穀物と切り口に目を向ければ、朝食に食べたい一つや、今夜のチーズに合わせたい一切れが選びやすくなります。
+
+パンの名前でRoggenはライ麦、Weizenは小麦、Vollkornは全粒粉を指します。Roggenvollkornbrotなら「ライ麦の全粒粉パン」。薄く切ってほしいときは「Bitte dünn schneiden.」と頼めます。
 
 ## 棚を読む鍵は、穀物・挽き方・焼き方
 

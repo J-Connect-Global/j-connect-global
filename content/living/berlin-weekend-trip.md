@@ -8,7 +8,7 @@ summary: "ベルリン中央駅から国会議事堂、ブランデンブルク�
 status: "published"
 published: true
 published_at: "2026-06-29"
-updated_at: "2026-12-24"
+updated_at: "2026-12-30"
 last_verified: "2026-12-15"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/berlin-weekend-trip/"
@@ -94,6 +94,14 @@ official_sources:
     url: "https://www.humboldtforum.org/en/visit/"
   - title: "フンボルト・フォーラム｜屋上券の料金・積雪時の案内（2026年12月27日確認）"
     url: "https://www.humboldtforum.org/de/programm/dauerangebot/must-see/dachterrasse-34092/"
+  - title: "VBB｜2027年1月1日からの運賃表（PDF）（2026年12月30日確認）"
+    url: "https://www.vbb.de/fileadmin/user_upload/VBB/Dokumente/Tickets-Abonnements/preise-2027.pdf"
+  - title: "VBB｜24時間券の有効期間・同伴年齢（2026年12月30日確認）"
+    url: "https://www.vbb.de/tickets/tagestickets/24-stunden-karte/"
+  - title: "BVG｜旧運賃券の有効期間・交換条件（2026年12月30日確認）"
+    url: "https://www.bvg.de/de/abos-und-tickets/tarifaenderungen"
+  - title: "ベルリン州交通情報センター｜年末年始のSバーン時刻表（2026年12月30日確認）"
+    url: "https://viz.berlin.de/aktuelle-meldungen/fahrplan-weihnachten/"
 
 image: "/assets/img/living/berlin-weekend-trip.webp"
 image_alt: "共和国広場から国会議事堂の石の正面とガラスのドームを望む"
@@ -310,7 +318,11 @@ image_credit: "Jörg Braukmann / Wikimedia Commons / CC BY-SA 4.0"
 
 [VBBの2027年運賃表（PDF）](https://www.vbb.de/fileadmin/user_upload/VBB/Dokumente/Tickets-Abonnements/preise-2027.pdf)（12月24日確認）
 
-大人用の24時間券は6〜14歳の子どもを3人まで同伴できます。ベルリン・ブランデンブルク空港（BER）はC区域。ここに挙げた券で市内と空港の間を移動するなら、ABCを選びます。出発当日はBVGの「Traffic News」で路線とエレベーター、Sバーンの運行情報は同ページからS-Bahn Berlinに進んで確認します。
+ベルリンAB・ABCの通常料金の24時間券は、券の本人が15歳以上なら6〜14歳の子どもを3人まで同伴できます。有効期間は打刻または券面の開始時刻から24時間です。ベルリン・ブランデンブルク空港（BER）はC区域。ここに挙げた券で市内と空港の間を移動するなら、ABCを選びます。出発当日はBVGの「Traffic News」で路線とエレベーター、Sバーンの運行情報は同ページからS-Bahn Berlinに進んで確認します。
+
+2026年の運賃で買った未使用の要打刻券は、値上げされた券でも2027年6月30日まで利用または交換できます。価格が変わらない要打刻券は引き続き有効です。紙の券は購入先の交通事業者へ。アプリで事前購入したデジタル券は原則払い戻し・差額変更不可で、運賃改定後の有効期間も最長6か月です。券の種類ごとの条件は[BVGの運賃改定案内](https://www.bvg.de/de/abos-und-tickets/tarifaenderungen)で確認してください。
+
+大晦日のSバーンは12月31日21時頃まで土曜ダイヤ。S3・S9などは元日にかけておおむね20分間隔、環状線S41・S42は10分間隔です。1月1日9時頃からは日曜ダイヤに切り替わります。出発前に[ベルリン州の祝日ダイヤ案内](https://viz.berlin.de/aktuelle-meldungen/fahrplan-weihnachten/)で自分の路線の例外を確認してください。
 
 列車の運行情報は[鉄道旅行ガイド](/germany/ja/living/germany-train-travel-guide/#公式アプリを-切符売り場-だけにしない)、駅で乗り場や遅延について尋ねるときは[旅行で使うドイツ語](/germany/ja/learn-german/travel-german-phrases/#駅でホーム-乗換-遅延を確認する)を参考にしてください。
 

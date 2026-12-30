@@ -53,6 +53,7 @@ official_sources:
     url: "https://carolus-thermen.de/oeffnungszeiten/"
   - title: "Palais Thermal｜2026/27年冬休みの日別営業・水着必須日（2026年12月28日確認）"
     url: "https://www.palais-thermal.de/sonderoeffnungszeiten"
+meta_title: "ドイツの温泉6選｜水着のルールと家族向けチケットの見方"
 ---
 
 # ドイツの温泉・テルメ6選｜水着で入れる浴場、男女共用サウナ、子連れの選び方
@@ -60,6 +61,8 @@ official_sources:
 「夫婦で一緒に温泉に入りたい。二人とも水着のままで」。デュッセルドルフからなら、ケルンまで足を延ばして温浴だけの券を買えば、この希望がかないます。もっと近い湖畔のvabaliでは、サウナを使わなくても、プールに入るときには水着を脱ぎます。
 
 行き先を決める鍵は、誰と、何曜日に、どの浴槽まで一緒に行きたいか。例えば2歳と7歳のきょうだいがオイスキルヒェンのヤシの下で一緒に泳げる日は、上の子の年齢で決まります。
+
+料金表のThermeとSaunaに別々の金額がある場合は、どちらのエリアを使うか先に決めます。水着のまま入れる場所を尋ねるには「In welchen Bereichen trägt man Badekleidung?」が便利です。
 
 ## まず結論｜水着・子どもの年齢で選ぶ6施設
 

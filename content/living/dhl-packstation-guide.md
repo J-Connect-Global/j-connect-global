@@ -30,6 +30,7 @@ official_sources:
     url: "https://www.dhl.de/de/privatkunden/hilfe-kundenservice/packstation/abholcode.html"
   - title: "DHL：ロッカー・アプリの不具合"
     url: "https://www.dhl.de/de/privatkunden/hilfe-kundenservice/packstation/probleme-loesungen.html"
+meta_title: "DHL Packstationの受け取り方｜不在票・受取コードと画面のない端末"
 ---
 
 # ドイツのDHL Packstationの使い方｜不在票と受取コード、画面なしの操作
@@ -37,6 +38,8 @@ official_sources:
 不在票を手に黄色いロッカーの前に着いたのに、コードを読み取る画面がない。そんなときはスマートフォンでPost & DHL Appを開きます。不在で移された荷物なら、DHLの会員登録をしなくても、通知票のコードとアプリで受け取れます。
 
 PackstationはDHLの宅配ロッカーです。どのコードを用意するかは荷物の届き方で、どこで操作するかは機械の種類で決まります。まず配達通知の保管先と番号を確認しましょう。
+
+荷物を取りに出る前に、通知のPackstation番号と地図の番号を照合します。いつも使う端末と配達先が違うことがあるためです。不在票が入っていた場合は、その票も持参しましょう。
 
 ## 使うコードはどれ？ 受け取り方は3通り
 

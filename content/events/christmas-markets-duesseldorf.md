@@ -22,9 +22,9 @@ official_sources:
     url: "https://www.duesseldorf.riesenrad.info/informationen/"
   - title: "Wheel of Vision：所要時間・ベビーカー・車椅子（2026年12月6日確認）"
     url: "https://www.duesseldorf.riesenrad.info/faq/"
-  - title: "Kö on Ice：スケート料金・貸し靴（2026年12月6日確認）"
+  - title: "Kö on Ice：スケート料金・貸し靴（2026年12月30日確認）"
     url: "https://deg-winterwelt.de/eislaufen"
-  - title: "Kö on Ice：2026/27年の営業時間と例外日（2026年12月6日確認）"
+  - title: "Kö on Ice：滑走欄と飲食・Almの祝日営業時間（2026年12月29日確認）"
     url: "https://deg-winterwelt.de/oeffnungszeiten"
   - title: "Visit Düsseldorf：子ども向けプログラム・街の楽しみ方（2026年12月6日確認）"
     url: "https://www.visitduesseldorf.de/storys/2026/11/24/weihnachtsmarkt-duesseldorf-2/"
@@ -32,33 +32,40 @@ official_sources:
     url: "https://www.visitduesseldorf.de/attraktionen/postamt-604371877a"
   - title: "デュッセルドルフ市：12月の交通規制・公共交通・P+R（2026年12月6日確認）"
     url: "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2"
+  - title: "Rheinbahn：大晦日・元日のダイヤ（2026年12月30日確認）"
+    url: "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
+  - title: "デュッセルドルフ市：2026/27年の大晦日・元日の旧市街花火規制（2026年12月30日確認）"
+    url: "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt"
 related_articles: ["nrw-christmas-markets-after-christmas-2026","cologne-christmas-markets-2026-guide","aachen-christmas-market-2026-guide","germany-christmas-markets-2026","christmas-market-food-guide","gluehwein-christmas-market-guide","nrw-ice-rinks-winter-2026-27","nrw-christmas-opening-hours-2026","duesseldorf-family-trip"]
 city: "デュッセルドルフ"
 location: "ライン川沿い・旧市街・ケーニヒスアレー・シャドー通り周辺"
 event_date: "2026-11-19〜2026-12-30"
-next_review: "2026-12-30"
+next_review: "2027-01-03"
 published_at: "2026-06-12"
 tags: ["クリスマスマーケット", "デュッセルドルフ", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
-updated_at: "2026-12-27"
-last_verified: "2026-12-26"
+updated_at: "2026-12-30"
+last_verified: "2026-12-30"
 canonical_url: "/germany/ja/events/christmas-markets-duesseldorf/"
 official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnachtsmarkt-duesseldorf"
 image: "/assets/img/events/duesseldorf-christmas-markets-real-20261206.webp"
 image_alt: "デュッセルドルフのフリンガー通りに立つクリスマスピラミッドと夕暮れの屋台"
 image_caption: "フリンガー通りのクリスマスピラミッド。観光局の公式写真（撮影年不明）。"
 image_credit: "Düsseldorf Tourismus"
+meta_title: "デュッセルドルフのクリスマスマーケット2026｜会場地図・最終日と営業時間"
 ---
 
 # デュッセルドルフのクリスマスマーケット完全ガイド
 
-6つのマーケットの最終日は12月30日です。31日以降は、観覧車やスケートリンクの営業日を見て屋台も開いていると思い込まないようにしましょう。買い物が目的なら30日まで、年明けに滑りたい人はKö on Iceの時間表を確認してください。
+6つのマーケットの最終日は12月30日（水）です。通常時間に従えば、③〜⑥は20時、②は21時、⑦は22時まで。出店者ごとの終了時刻は当日の案内を確認してください。31日以降は、観覧車やスケートリンクの営業日を見て屋台も開いていると思い込まないようにしましょう。年明けに滑りたい人はKö on Iceの時間表を確認してください。
 
 デュッセルドルフのクリスマスマーケットは、ライン川沿いから旧市街、買い物街まで、6つのマーケットを徒歩で巡れる冬の催しです。2026年は11月19日〜12月30日に開催され、マーケットの散策は無料。初めてなら旧市街と川沿い、子ども連れならメルヘンマーケットとケーボーゲンを軸に、地図・実写真・モデルコースから行き先を選べます。
 
-**2026年12月6日：主催者・観光局の公式案内を確認。** 会場ごとの営業時間と、観覧車・スケートの営業日を分けて紹介します。
+**2026年12月30日：主催者・観光局・市・交通事業者の公式案内を再確認。** 会場ごとの営業時間と、観覧車・スケートの営業日を分けて紹介します。
+
+旧市街では市庁舎前の広場、買い物の途中ならケーニヒスアレーを地図の目印にすると、待ち合わせがしやすくなります。グループには会場名と一緒に集合する側の通りも伝えておきましょう。
 
 ## 2026年の開催日程・営業時間早見表
 
@@ -335,7 +342,7 @@ image_credit: "Düsseldorf Tourismus"
 | 貸し靴 | 6 € |
 | ヘルメット | 希望者に無料貸出し、在庫限り |
 
-大人が貸し靴を利用する場合は合計15 €、11歳未満は合計12 €です。隣接するフュックスヒェン・アルムでは食事や飲み物を楽しめますが、観光局は暖房がないと案内しているため、休憩中も暖かい服装を。グループ向けのアイスシュトックはスケートとは別の予約・料金です。
+大人が貸し靴を利用する場合は合計15 €、11歳未満は合計12 €です。大人2人と8歳の子ども1人が全員滑って貸し靴を利用する場合、入場と貸し靴で合計42 €（15＋15＋12 €）。交通費・飲食費は別です。ヘルメットは希望者向けの無料貸出しですが、在庫がある場合に限ります。隣接するフュックスヒェン・アルムでは食事や飲み物を楽しめますが、観光局は暖房がないと案内しているため、休憩中も暖かい服装を。グループ向けのアイスシュトックはスケートとは別の予約・料金です。
 
 [スケート料金・貸し靴](https://deg-winterwelt.de/eislaufen) ／ [祝日を含む営業時間](https://deg-winterwelt.de/oeffnungszeiten) ／ [NRWのスケートリンク一覧](/germany/ja/events/nrw-ice-rinks-winter-2026-27/)
 
@@ -345,13 +352,13 @@ image_credit: "Düsseldorf Tourismus"
 
 車なら、市内中心部に入る前にパーク・アンド・ライドも検討しましょう。市は西側のHaus MeerやHeerdter Krankenhaus、南側のSüdparkなどから公共交通へ乗り換える方法を案内しています。利用日・駐車条件と乗車券を確認し、駐車場だけを目的地に設定しないことが大切です。
 
-12月12日・19日・28日には、ケーニヒスアレー周辺などで交通規制が予定されています。中心部の駐車場を使う場合は、[市の最新アクセス案内](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2)と[駐車場の空き状況](https://vtmanager.duesseldorf.de/info/?parkquartier#main)を出発前に確認してください。帰りの経路は行き先の会場に合わせて選び、必ずしも出発駅まで歩いて戻る必要はありません。
+12月12日・19日・28日向けの中心部の交通規制案内は、年末年始の規制とは別です。中心部の駐車場を使う場合は、[市の最新アクセス案内](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2)と[駐車場の空き状況](https://vtmanager.duesseldorf.de/info/?parkquartier#main)を出発前に確認してください。帰りの経路は行き先の会場に合わせて選び、必ずしも出発駅まで歩いて戻る必要はありません。
 
-### 12月28日に西側から来るなら、中心部の手前で乗り換える
+### ライン川西側から来るなら、中心部の手前で乗り換える
 
-市は12月28日、ケーニヒスアレー北側などでおおむね11〜19時に車の通行を規制します。ライン川の西側から車で来るなら、市が案内するHaus Meer（メーアブッシュ）のP+RでU70・U76に乗り換え、Heinrich-Heine-Alleeへ。オペラ座側へ回る路線バスなど、当日の変更は下の案内で確認できます。
+12月28日向けの市の交通規制案内は過去の日付のものです。年末年始の来訪にも、ライン川西側のHaus Meer（メーアブッシュ）で公共交通に乗り換える選択肢があります。U70・U76の運行時刻と帰りの接続は来訪日のRheinbahn経路検索で確認してください。
 
-[市の規制とP+Rの案内](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2) ／ [12月28日の停留所と年末年始の交通](/germany/ja/events/nrw-christmas-markets-after-christmas-2026/)（2026年12月27日確認）
+[市の規制とP+Rの案内](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2) ／ [会期終了後と年末年始の交通](/germany/ja/events/nrw-christmas-markets-after-christmas-2026/)（2026年12月27日確認）
 
 ## 混雑・防寒・子ども連れの実用情報
 
@@ -375,16 +382,22 @@ image_credit: "Düsseldorf Tourismus"
 | --- | --- | --- | --- |
 | 12月24日 | 11:00–15:00 | 休業 | 休業 |
 | 12月25日 | 休業 | 13:00–19:00 | 13:00–18:00（スケートのみ） |
-| 12月26日 | 14時開場。②⑦は20時、③〜⑥は21時まで | 13:00–19:00 | 13:00開場（終了時刻は公式で当日確認） |
+| 12月26日 | 14時開場。②⑦は20時、③〜⑥は21時まで | 13:00–19:00 | 13:00–18:00 |
 | 12月27〜30日 | 各会場の通常営業時間 | 11:00–20:00 | 11:00–21:00 |
 | 12月31日 | 終了 | 11:00–19:00 | 11:00–18:00 |
-| 2027年1月1日 | 終了 | 13:00–19:00 | 13:00–19:00 |
+| 2027年1月1日 | 終了 | 13:00–19:00 | 13:00–18:00 |
 | 1月2日 | 終了 | 11:00–21:00 | 11:00–21:00 |
 | 1月3日 | 終了 | 11:00–20:00（最終日） | 11:00–20:00 |
 | 1月4〜10日 | 終了 | 終了 | 日〜木11:00–20:00、金・土11:00–21:00 |
 :::
 
-12月25日はKö on Iceの滑走のみ営業予定です。元日はスケートリンクと飲食スタンドが13:00–19:00、Füchschen-Almは休業です。26日の滑走終了時刻は施設の当日案内を確認してください。観覧車の運行状況と帰りの交通も確認し、[NRWのクリスマス・年末営業日ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)も参考にしてください。
+12月25日はKö on Iceの滑走のみ営業予定です。元日は滑走が13:00–18:00、飲食スタンドが13:00–19:00で、Füchschen-Almは休業です。12月31日も滑走は18:00まで、飲食は19:00まで。主催者の「Eisbahn & Eisstockschießen」（滑走・アイスストック）の欄を、飲食や山小屋の営業時間と区別して確認してください。観覧車の運行は天候で変わる場合があります。ほかの施設は[NRWのクリスマス・年末営業日ガイド](/germany/ja/living/nrw-christmas-opening-hours-2026/)を参考にしてください。
+
+[Rheinbahnの年末年始ダイヤ](https://www.rheinbahn.de/fahren/verbindungen/weihnachten)で帰りの接続も確認しましょう。12月31日は土曜ダイヤが基本で、多くのバスは21:00から翌朝5:00まで大晦日ダイヤに切り替わります。夜間運行のNachtExpressではU76がクレーフェルトのRheinstraßeまで延長され、U79はデュイスブルク方面へ30分間隔で運行します。1月1日は日曜ダイヤです。深夜0時以降に乗るときは、経路検索の日付を1月1日に設定してください。
+
+**大晦日の旧市街では花火の持込みにも注意。** 市の12月21日付の案内では、12月31日20:00から2027年1月1日6:00まで、指定区域の公共道路・広場でカテゴリーF2の花火の携帯・点火が禁止されます。観覧車は19時に営業終了予定なので、その後も旧市街に滞在する場合は現地の標識と市の案内を確認してください。
+
+[市の花火規制・対象区域の案内](https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt)
 
 ## よくある質問（FAQ）
 
@@ -441,4 +454,4 @@ image_credit: "Düsseldorf Tourismus"
 ### 次に行きたい街・関連記事
 NRWで別の景色も楽しむなら、[ケルンのクリスマスマーケット](/germany/ja/events/cologne-christmas-markets-2026-guide/)や[アーヘンのクリスマスマーケット](/germany/ja/events/aachen-christmas-market-2026-guide/)へ。各都市の日程を比較するなら[ドイツのクリスマスマーケット一覧](/germany/ja/events/germany-christmas-markets-2026/)、家族で街歩きを続けるなら[デュッセルドルフの子連れガイド](/germany/ja/living/duesseldorf-family-trip/)をご覧ください。
 
-公式情報は2026年12月6日に確認しました。日程・料金・当日の運行条件は、下記の主催者・観光局の最新案内を優先してください。
+公式15出典を2026年12月30日に再確認しました。日程・料金・当日の運行条件は、下記の主催者・観光局・交通事業者の最新案内を優先してください。

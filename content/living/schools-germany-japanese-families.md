@@ -7,7 +7,7 @@ summary: "ドイツの公立の学校は、小学校（Grundschule）が4年間�
 status: "published"
 published: true
 published_at: "2026-10-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-30"
 last_verified: "2026-12-15"
 next_review: "2027-08-01"
 canonical_url: "/germany/ja/living/schools-germany-japanese-families/"
@@ -30,6 +30,14 @@ official_sources:
     url: "https://www.joes.or.jp/zaigai/detail"
   - title: "在デュッセルドルフ日本国総領事館：子女教育（教科書の配付など）"
     url: "https://www.dus.emb-japan.go.jp/itpr_ja/jkonsular_schulbuch.html"
+  - title: "NRW州学校省：中等教育Iの学校種と修了資格（PDF）"
+    url: "https://www.schulministerium.nrw/system/files/media/document/file/Sekundarstufe_I.pdf"
+  - title: "NRW州法：中等教育I規則（APO-S I）第13条"
+    url: "https://recht.nrw.de/lrgv/rechtsverordnung/01082026-ausbildungs-und-pruefungsordnung-sekundarstufe-i-apo-s-i/"
+  - title: "デュッセルドルフ市：小学校の全日保育・保護者向けFAQ"
+    url: "https://www.duesseldorf.de/schulen/zentrale-themen/ganztag-in-der-schule/ganztagsangebote/"
+  - title: "NRW州学校規則：APO-S Iの施行規則13.3"
+    url: "https://bass.schule.nrw/18583.htm"
 ---
 
 # ドイツで子どもの学校をどう選ぶ？｜現地校のしくみ、日本人学校・補習授業校、インターナショナルスクール
@@ -97,11 +105,19 @@ NRW州の小学校は1年生から4年生までです。小学校の申し込み
 - 午後預かり・全日制（OGS/Ganztag）の申込みが学校申込みと別か
 - 給食、教材、遠足、通学定期など授業料以外の費用
 
+### デュッセルドルフの例：授業終了後と長期休暇の預かり
+
+デュッセルドルフ市の市立小学校などでは2026/27年度から、14時・15時・16時までの3つの保育モデルを選べます。利用申込みは在籍校で行い、契約は1学校年度です。学校ごとに給食やお迎えの時刻、活動内容が異なるため、見学では保育の担当者にも確認しましょう。
+
+同市は学校での休暇中の保育を1学校年度に6週間用意し、どのモデルでも16時まで利用できると案内しています。さらに必要な期間は早めに申し出て、他校や市の休暇プログラム（Düsselferien）の空きも確認します。2027年8月1日から14時・15時モデルの保育料は無料になる予定ですが、給食などの費用は別途確認してください。これはデュッセルドルフ市の条件で、NRW州の全自治体に共通するものではありません。
+
+[デュッセルドルフ市：小学校の全日保育・保護者向けFAQ](https://www.duesseldorf.de/schulen/zentrale-themen/ganztag-in-der-schule/ganztagsangebote/)（2026年12月30日、デュッセルドルフ市の案内を確認）。州全体の制度は[NRWの小学校全日保育ガイド](/germany/ja/events/news/ganztag-primary-school-nrw-2026/)を参照してください。
+
 ### 5年生から、学校の種類が分かれる
 
 5年生から10年生までの学校には、ハウプトシューレ（Hauptschule）、レアルシューレ（Realschule）、ギムナジウム（Gymnasium）、総合制学校（Gesamtschule）、中等学校（Sekundarschule）があります（[NRW州学校省：学校の種類](https://www.schulministerium.nrw/schule-bildung/schulorganisation/schulformen)）。ギムナジウムと総合制学校には通常、校内に大学入学資格（アビトゥーア）までの課程があります。ほかの学校種からも、必要な修了資格を得てギムナジウム上級段階やBerufskollegへ進めるため、**5年生の学校種だけで大学進学の可能性が固定されるわけではありません**（[NRW州学校省：中等教育Iの案内](https://www.schulministerium.nrw/system/files/media/document/file/Sekundarstufe_I.pdf)）。
 
-4年生の前期の成績表といっしょに、小学校は進む学校の推薦を出します。ただし、推薦に従う義務はなく、親が学校を選んで申し込みます。受け入れは、その学校の空きの範囲で決まります（[NRW州学校省：進学](https://www.schulministerium.nrw/grundschulempfehlung-und-uebergang-die-weiterfuehrenden-schulen)）。学校の種類は、9年生の始まりまでなら、親の申し出で変えられます。
+4年生の前期の成績表といっしょに、小学校は進む学校の推薦を出します。ただし、推薦に従う義務はなく、親が学校を選んで申し込みます。受け入れは、その学校の空きの範囲で決まります（[NRW州学校省：進学](https://www.schulministerium.nrw/grundschulempfehlung-und-uebergang-die-weiterfuehrenden-schulen)）。NRWでは、中等教育の7年生以降、原則として保護者が申請して学校種・教育課程を変更します。8年生終了までに翌学校年度からの変更を申請できますが、申請だけで移れるわけではありません。通常は現在の学校の進級会議（Versetzungskonferenz）が希望課程への適性と移行先の学年を判断します（[NRW州法：中等教育I規則（APO-S I）第13条](https://recht.nrw.de/lrgv/rechtsverordnung/01082026-ausbildungs-und-pruefungsordnung-sekundarstufe-i-apo-s-i/)、2026年12月30日確認）。総合制学校や一部の中等学校への変更には適性判定を要しない例外もあります。また、適性が認められても特定の希望校への入学が保証されるわけではありません。現籍校と希望校に相談してください（[NRW州学校規則：APO-S Iの施行規則13.3](https://bass.schule.nrw/18583.htm)、2026年12月30日確認）。
 
 :::article-info
 **NRWの現地校のしくみ**
@@ -163,7 +179,7 @@ NRW州の小学校は1年生から4年生までです。小学校の申し込み
 
 小さな子どもの保育は「[ドイツのKita・U3申込み](/germany/ja/living/kita-u3-tagesmutter-guide/)」で紹介しています。
 
-## 参考情報（2026年12月15日参照）
+## 参考情報（2026年12月15日・追加項目は12月30日参照）
 
 - [NRW州学校省：学校の種類](https://www.schulministerium.nrw/schule-bildung/schulorganisation/schulformen)
 - [NRW州学校省：小学校の推薦と、上の学校への進学](https://www.schulministerium.nrw/grundschulempfehlung-und-uebergang-die-weiterfuehrenden-schulen)
@@ -172,3 +188,6 @@ NRW州の小学校は1年生から4年生までです。小学校の申し込み
 - [NRW州学校省：中等教育Iの学校種と修了資格（PDF）](https://www.schulministerium.nrw/system/files/media/document/file/Sekundarstufe_I.pdf)
 - [海外子女教育振興財団：在外教育施設とは](https://www.joes.or.jp/zaigai/detail)
 - [在デュッセルドルフ日本国総領事館：子女教育](https://www.dus.emb-japan.go.jp/itpr_ja/jkonsular_schulbuch.html)
+- [NRW州法：中等教育I規則（APO-S I）第13条](https://recht.nrw.de/lrgv/rechtsverordnung/01082026-ausbildungs-und-pruefungsordnung-sekundarstufe-i-apo-s-i/)
+- [デュッセルドルフ市：小学校の全日保育・保護者向けFAQ](https://www.duesseldorf.de/schulen/zentrale-themen/ganztag-in-der-schule/ganztagsangebote/)
+- [NRW州学校規則：APO-S Iの施行規則13.3](https://bass.schule.nrw/18583.htm)

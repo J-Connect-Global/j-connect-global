@@ -9,7 +9,7 @@ summary: "ザンビアのリビングストンとビクトリアの滝、サフ�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/zambia-travel-guide/"
@@ -18,13 +18,13 @@ image_alt: "深い峡谷の崖から流れ落ちる滝"
 image_caption: "ビクトリアの滝の峡谷と水流｜J-Connect編集部撮影"
 related_articles: ["botswana-travel-guide", "zimbabwe-travel-guide", "duesseldorf-weekend-trips"]
 official_sources:
-  - title: "日本外務省（2026年12月2日確認）"
+  - title: "日本外務省（2026年12月30日部分確認）"
     url: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_104.html"
-  - title: "ドイツ外務省（2026年12月2日確認）"
+  - title: "ドイツ外務省（2026年12月30日部分確認）"
     url: "https://www.auswaertiges-amt.de/de/service/laender/sambia-node/sambiasicherheit/208606"
-  - title: "UNESCO（2026年12月2日確認）"
+  - title: "UNESCO（2026年12月30日部分確認）"
     url: "https://whc.unesco.org/en/list/509/"
-  - title: "Zambia Tourism Agency（2026年12月2日確認）"
+  - title: "Zambia Tourism Agency（2026年12月30日部分確認）"
     url: "https://www.zambia.travel/southluangwanp.html"
   - title: "Ethiopian Airlines（2026年12月2日確認）"
     url: "https://www.ethiopianairlines.com/en-de/flights-from-frankfurt-to-lusaka"
@@ -32,6 +32,22 @@ official_sources:
     url: "https://www.auswaertiges-amt.de/de/service/laender/sambia-node/bilateral-208596"
   - title: "料理の補足資料（非公的・優先度低）（2026年12月2日確認）"
     url: "https://www.welcometozambia.com/local_cuisines/nshima"
+  - title: "Proflight Zambia（ムフウェ路線・2026年12月30日確認）"
+    url: "https://proflight-zambia.com/flights/flights-to-mfuwe/"
+  - title: "Proflight Zambia（リビングストン路線・2026年12月30日確認）"
+    url: "https://proflight-zambia.com/flights/flights-to-livingstone/"
+  - title: "Proflight Zambia（手荷物規定・2026年12月30日確認）"
+    url: "https://proflight-zambia.com/planning/baggage/"
+  - title: "ザンベジ川管理機構（流量観測・2026年12月30日確認）"
+    url: "https://www.zambezira.org/hydrology/river-flows"
+  - title: "ザンビア観光局（ビクトリア滝・2026年12月30日確認）"
+    url: "https://www.zambia.travel/victoriafalls.html"
+  - title: "ザンビア入管（KAZA UNIVISA・2026年12月30日確認）"
+    url: "https://www.zambiaimmigration.gov.zm/kaza-univisa/"
+  - title: "在ジンバブエ日本大使館（査証・2026年12月30日確認）"
+    url: "https://www.zw.emb-japan.go.jp/itpr_ja/visa.html"
+  - title: "日本外務省（地域別危険情報・2026年12月30日確認）"
+    url: "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T042.html"
 ---
 
 # ザンビア旅行ガイド｜ビクトリア滝と南ルアングワ、ドイツからの旅の選び方
@@ -76,11 +92,17 @@ official_sources:
 
 滝だけが目的なら、ルサカに着いた後の長距離移動が必要かを考え、リビングストン空港までの航空券と総額を比較します。国内線を別購入する場合、国際線遅延時の扱いは通し券と異なり得ます。キャンプの迎えが来る空港を予約書面で照合し、到着空港名を口頭だけで伝えないようにします。
 
+Proflight Zambiaはルサカ（LUN）〜ムフウェ（MFU）とルサカ〜リビングストン（LVI）の便を案内しています。ムフウェからリビングストンへ向かう場合はルサカ乗継の案内を確認し、直行便を前提に旅程を組まないでください。掲載時刻表は旅行日で再検索し、接続が合わなければルサカで一泊します。
+
+同社の国内線の受託手荷物は通常23 kg（縦・横・高さの合計157 cm以内）、機内持込みは5 kg（30 × 25 × 15 cm以内）です。Proflightの国際線を同じ航空券に含む場合は受託30 kgの条件が案内されています。大型撮影機材は航空券の条件と超過手荷物の取扱いを出発前に確認してください。
+
 ## ビクトリア滝｜水量で変わる見どころ
 
 [モシ・オ・トゥニャ／ビクトリア滝](https://www.google.com/maps/search/?api=1&query=Mosi+oa+Tunya+Victoria+Falls+Zambia)
 
 ザンベジ川が玄武岩の峡谷へ落ちる景観は、ザンビアとジンバブエにまたがる世界遺産です。ザンビア側の滞在拠点はリビングストン。滝を「一年中同じ水量の景色」と考えず、水量が多い時期の水しぶきと、水量が減る時期の地形の見え方の違いを理解すると期待を調整できます。
+
+UNESCOの説明では滝の幅は約1,708 mです。ザンベジ川管理機構（ZRA）の2026年12月の観測例では、滝付近のNana's Farmの流量は15日の397 m³/sから28日の492 m³/sへ増加しました。特定の観測日の値で、旅行日の水量や遊泳・ボートの安全を保証するものではありません。
 
 水量が多い日の散策にはカメラ・携帯電話の防水と滑りにくい靴を用意します。滝の縁や川への立入りは、写真に写っている人がいるから安全と判断しないこと。遊泳や急流を使う体験は、当日の実施許可、保険の対象、事業者の判断を必ず確認します。
 
@@ -106,6 +128,8 @@ official_sources:
 
 ルアングワ川とその周辺は、多様な野生動物を支える環境です。観光局はムフウェ空港からのアクセスを案内しています。乾季は水辺が観察のポイントになりますが、特定の動物との遭遇を保証するものではありません。
 
+観光局の案内では南ルアングワ国立公園の面積は約9,050 km²で、400種を超える鳥が記録されています。ムフウェからの送迎先と所要時間は宿ごとに違うため、予約時に空港送迎、雨季の道路状況、観察活動の催行条件を一緒に確認しましょう。
+
 車でのサファリと徒歩の活動は別物です。ウォーキングを希望する場合は、ガイド体制、年齢・健康条件、靴や衣服の指定を事前に確認し、個人で公園内を歩かないでください。双眼鏡を用意すると遠くの動物を追い過ぎず、周囲の植物や鳥にも目を向けられます。
 
 ## ローワー・ザンベジ｜川沿いの滞在という選択
@@ -128,6 +152,8 @@ official_sources:
 
 野生動物の観察と滝の水量では、適期の考え方が異なります。公園の雨季営業・道路条件は宿に照会し、航空券だけを先に確定しない方が計画しやすくなります。
 
+最新の公園入域料は未確認です。宿の見積書で入場料が宿泊・活動代に含まれるか、訪問日数に応じた課金か、車両代・越境送迎・税金が別かを確認し、実際の旅行日と人数を記した総額で比較してください。
+
 ![庭に並ぶ三角屋根の木造コテージ](/assets/images/living/zambia-editorial-115.webp "庭に並ぶ木造の建物（撮影：J-Connect編集部）")
 
 ## 食文化・歴史・ドイツとの関係
@@ -142,9 +168,13 @@ official_sources:
 
 日本外務省の2026年7月更新情報では、日本旅券は査証免除で、短期滞在は90日の許可と案内されています。ただし実際の入国時に記された許可日数を必ず確認します。ドイツ外務省のドイツ国籍者向け案内は、初回30日と延長手続を説明しており、日本人向け説明と混ぜないでください。入国印の記録漏れにも注意が必要です。
 
+ジンバブエにも足を延ばす場合、ザンビア入管のKAZA UNIVISAの案内は、対象国籍（日本を含む）に50 USD、ザンビア・ジンバブエ両国で最大30日（12か月内）とし、カズングラ経由のボツワナ日帰り訪問も対象としています。発給地点・当日の発給可否を事前確認してください。一方、在ジンバブエ日本大使館の2026年11月5日案内では日本旅券の観光査証は1回30 USD、2回45 USDです。ザンビアだけなら査証免除のためKAZAは不要で、ジンバブエ訪問時も越境回数に応じて比較します。
+
 ドイツ外務省はエボラ予防に関する入国時の健康申告も案内しています。健康手続は変更されるため、出発直前に当局と航空会社で再確認します。黄熱流行国からの入国や乗継歴によって接種証明が必要となることがあり、ドイツ発というだけでは判断できません。
 
 コンゴ民主共和国との国境地域などは注意事項が異なります。滝・公園へのルートと危険情報を地図で照合し、都市部の夜間徒歩移動や非公式な両替を避けます。マラリア対策は旅行先と期間を伝えて渡航医療で相談し、海外搬送を含む保険を確認してください。
+
+日本外務省の2026年4月15日付危険情報では、コンゴ民主共和国・アンゴラとの国境地帯（ンドラ市を除く）はレベル2、その他の地域はレベル1です。入国条件とは別に、出発前に危険情報の対象地域と更新日を確認してください。
 
 ## 写真で見る風景と暮らし
 
@@ -154,7 +184,7 @@ official_sources:
 
 ## 公式情報・確認日
 
-2026年12月2日確認。最新公園料金、国内線接続便、宿泊の実売価格は未確認。
+全体確認は2026年12月2日。2026年12月30日に国内線の経路・手荷物、滝の流量観測、入国・越境条件、危険情報を部分再確認しました。実際の旅行日の便・空席、最新公園料金、宿泊の実売価格は未確認です。
 
 - [日本外務省](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_104.html)
 - [ドイツ外務省](https://www.auswaertiges-amt.de/de/service/laender/sambia-node/sambiasicherheit/208606)

@@ -6,9 +6,9 @@ category: "季節行事"
 title: "シュトゥットガルトのクリスマスマーケット完全ガイド"
 summary: "シュトゥットガルトのクリスマスマーケットを、屋根飾りの実写真と4広場の地図で紹介。2026年11月25日〜12月23日の営業時間、骨董市、子どもの乗り物と飾り付け体験、郷土料理、徒歩コース、年末年始の観覧車まで案内します。"
 official_sources:
-  - title: "VVS：大みそかのSchlossplatz駅通過・代替駅（2026年12月27日確認）"
+  - title: "VVS：大みそかのSchlossplatz駅通過・代替駅・元日臨時便（2026年12月30日確認）"
     url: "https://www.vvs.de/en/connections-and-mobility/current-notes/timetable-changes/detail?cHash=cc0712cfd3d1c70dab65abf3248b031a&tx_vvsems_ems%5Baction%5D=showDetail&tx_vvsems_ems%5Bcontroller%5D=Main&tx_vvsems_ems%5BemsId%5D=ems-29723"
-  - title: "主催者：2026年の会期・営業時間（2026年12月6日確認）"
+  - title: "主催者：2026年の通常営業時間・2027年の開催日程（2026年12月30日確認）"
     url: "https://www.stuttgarter-weihnachtsmarkt.de/de/"
   - title: "主催者：2026年の会場図（2026年12月6日確認）"
     url: "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Weihnachtsmarktplan2026_DE.pdf"
@@ -16,7 +16,7 @@ official_sources:
     url: "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/2026/Flyer/WM_26_Flyer.pdf"
   - title: "主催者：屋台の屋根飾り（2026年12月6日確認）"
     url: "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/budenzauber/"
-  - title: "主催者：いちばん美しい屋台の投票（2026年12月6日確認）"
+  - title: "主催者：2026年の屋台コンテスト受賞結果・写真（2026年12月30日確認）"
     url: "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/schoenster-stand"
   - title: "Märkte Stuttgart：2026年の骨董・工芸市（2026年12月6日確認）"
     url: "https://www.maerkte-stuttgart.de/antik-und-kunsthandwerkermarkt/"
@@ -30,18 +30,26 @@ official_sources:
     url: "https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/Beschicker/Liste_Vegan-vegetarisch.pdf"
   - title: "主催者：旧宮殿中庭の日別コンサート（2026年12月6日確認）"
     url: "https://www.stuttgarter-weihnachtsmarkt.de/de/konzerte/innenhof-des-alten-schlosses"
-  - title: "主催者：大観覧車の2026/27年日程・料金（2026年12月6日確認）"
+  - title: "主催者：大観覧車の2026/27年日程・年末年始特別時間・料金（2026年12月30日確認）"
     url: "https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/riesenrad-auf-dem-schlossplatz"
   - title: "主催者：市の歴史（2026年12月6日確認）"
     url: "https://www.stuttgarter-weihnachtsmarkt.de/en/general/history"
   - title: "主催者：市場案内所（2026年12月6日確認）"
     url: "https://www.stuttgarter-weihnachtsmarkt.de/en/service"
-  - title: "観光局：観光案内所の場所・2026年特別時間（2026年12月6日確認）"
+  - title: "観光局：案内所の場所・年末年始特別時間・2027年1月の通常時間（2026年12月30日確認）"
     url: "https://www.stuttgart-tourist.de/a-tourist-information-i-punkt-stuttgart"
   - title: "シュトゥットガルト市：2026年の交通規制・P+R（2026年12月6日確認）"
     url: "https://www.stuttgart.de/service/aktuelle-meldungen/2026/november/verkehrshinweise-zum-stuttgarter-weihnachtsmarkt"
   - title: "主催者：段差・バリアフリートイレ（2026年12月6日確認）"
     url: "https://www.stuttgarter-weihnachtsmarkt.de/de/service/infos-fuer-menschen-mit-behinderung"
+  - title: "Märkte Stuttgart：カール広場の蚤の市1月2日再開（2026年12月30日確認）"
+    url: "https://www.flohmarkt-karlsplatz.de/service/aktuell/"
+  - title: "Märkte Stuttgart：カール広場の蚤の市の通常営業時間・販売品目（2026年12月30日確認）"
+    url: "https://www.flohmarkt-karlsplatz.de/haendler/information/"
+  - title: "Wintertraum Stuttgart：2026/27年会期・ローラースケート（2026年12月30日確認）"
+    url: "https://www.wintertraum-stuttgart.de/"
+  - title: "Wintertraum Stuttgart：年末年始営業時間・入場料・貸靴・子どもの利用条件（2026年12月30日確認）"
+    url: "https://www.wintertraum-stuttgart.de/infos-preise/"
 related_articles: ["christmas-market-phrases", "christmas-market-food-guide", "gluehwein-christmas-market-guide", "frankfurt-christmas-market-2026-guide", "dresden-striezelmarkt-2026-guide", "nuremberg-christkindlesmarkt-2026-guide", "germany-train-travel-guide"]
 city: "シュトゥットガルト"
 location: "マルクト広場、シラー広場、シュロス広場、カール広場"
@@ -52,7 +60,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/stuttgart-christmas-market-2026-guide/"
 official_url: "https://www.stuttgarter-weihnachtsmarkt.de/"
@@ -184,7 +192,7 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 
 旧宮殿の東側にある広場では、約10棟の屋台に古書、時計、ジュエリー、磁器などが集まります。大きな市場の食べ歩きに、品物を一つずつ眺める時間を加えたい人に向いています。年代や状態、持ち帰りの梱包は、気になる品を見つけた店で確認しましょう。
 
-2026年の骨董・工芸市は**11月25日〜12月23日、日〜木11:00〜21:00、金・土11:00〜22:00**で終了しました。カール広場を年始に訪れるなら、別の催しである通年の蚤の市が2027年1月2日（土）に再開予定です。通常は土曜8:00〜16:00。昼前に品物を見てから、旧宮殿側へ歩くと無理なく回れます。[主催者の品目紹介](https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/antik-und-kunsthandwerkermarkt) ／ [運営者の2026年日程](https://www.maerkte-stuttgart.de/antik-und-kunsthandwerkermarkt/) ／ [土曜市の再開案内（2026-12-26確認）](https://www.flohmarkt-karlsplatz.de/service/aktuell/)
+2026年の骨董・工芸市は**11月25日〜12月23日、日〜木11:00〜21:00、金・土11:00〜22:00**で終了しました。カール広場を年始に訪れるなら、別の催しである通年の蚤の市が2027年1月2日（土）に再開予定です。通常は土曜8:00〜16:00（祝日などを除く）。蚤の市の販売品目に飲食物は含まれないため、昼食は広場の外で予定してください。昼前に品物を見てから、旧宮殿側へ歩くと無理なく回れます。[主催者の品目紹介](https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/antik-und-kunsthandwerkermarkt) ／ [運営者の2026年日程](https://www.maerkte-stuttgart.de/antik-und-kunsthandwerkermarkt/) ／ [土曜市の再開案内（2026-12-30確認）](https://www.flohmarkt-karlsplatz.de/service/aktuell/) ／ [通常の営業時間・取扱品目](https://www.flohmarkt-karlsplatz.de/haendler/information/)
 
 ## 初めて・短時間・子ども連れのモデルコース
 
@@ -307,9 +315,9 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 
 この市で見上げたいのは、看板だけでなく屋根の上につくられた冬景色です。雪の村、そり、人形、手彫りのキリスト降誕の場面など、出店者が一軒ずつ工夫を凝らしています。約250の屋台が集まる市場を急いで一周するより、気になる屋根をいくつか選び、明るいうちの細工と夕暮れの灯りを見比べる楽しみ方ができます。[屋根飾りの公式紹介](https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/budenzauber/)
 
-![モミの枝と木製の星で屋根を飾った、2025年の最優秀屋台Koppの実写真](/assets/img/events/stuttgart-roof-award-real-20261206.webp "2025年に表彰されたKoppの屋台。屋根全体を使った飾り付けにも注目。")
+![モミの枝と木製の星で屋根を飾った、2025年の最優秀屋台の実写真](/assets/img/events/stuttgart-roof-award-real-20261206.webp "2025年に最優秀賞を受けた屋台。屋根全体を使った飾り付けにも注目。")
 
-毎年の「いちばん美しい屋台」選びも、この市らしい楽しみです。**2026年の来場者投票は12月11日12時まで、表彰は12月16日の予定**。写真は前年の受賞例です。気に入った屋台を見つけたら[公式投票案内](https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/schoenster-stand)へ。結果を訪問前に知りたい場合も同じ公式ページで確認してください。
+毎年の「いちばん美しい屋台」選びも、この市らしい楽しみです。**2026年12月16日の表彰では、①マルクト広場の飲食屋台が1位**。2位は③シュロス広場の飲食屋台、3位は②シラー広場の木工屋台で、③の蒸気機関車には特別賞も贈られました。写真は2025年の受賞例です。2026年の各屋台の飾りは[主催者の受賞結果・写真](https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/schoenster-stand)で確認できます（2026年12月30日確認）。
 
 市場が文書に初めて登場するのは1692年です。さらに古い背景として、1507年にはヴュルテンベルク公ウルリヒが街に年市の屋台使用料を徴収する権利を与えた記録があります。1507年を現在のクリスマスマーケットの正確な創設年と断定せず、長い年市の伝統が今の贈り物や手仕事の市につながる、と捉えると広場の風景も違って見えます。[主催者の歴史解説](https://www.stuttgarter-weihnachtsmarkt.de/en/general/history)
 
@@ -332,7 +340,15 @@ image_credit: "in.Stuttgart / Thomas Niedermüller"
 
 ### 大みそかは観覧車のあとに使う駅を決める
 
-12月31日に観覧車へ行くなら、17時までの営業時間に合わせて先に乗り、夜は別の予定へ。大みそかの21時から元日の1時ごろまでは、U5・U6・U7・U12・U15がSchlossplatz駅を通過します。この時間はCharlottenplatzかHauptbahnhofへ歩いて乗ります。午前0時以降は検索日を1月1日に切り替えてください。
+12月31日に観覧車へ行くなら、17時までの営業時間に合わせて先に乗り、夜は別の予定へ。大みそかの21時から元日の1時ごろまでは、U5・U6・U7・U12・U15がSchlossplatz駅を通過します。この時間はCharlottenplatzかHauptbahnhofへ歩いて乗ります。VVSは元日1:30〜4:00にCharlottenplatzから複数路線の臨時便も案内しています。利用する路線・発車時刻は当日の経路検索で確認し、午前0時以降は検索日を1月1日に切り替えてください。
+
+### 年末年始に残る別の遊び・観光案内所
+
+観覧車以外にも、シュロス広場の別催事「Wintertraum」は2027年1月6日まで営業予定です。2026/27年は氷上ではなくローラースケートのリンク。12月30日と1月2〜5日は11:00〜21:00、12月31日は11:00〜15:00、元日と1月6日は11:00〜18:00と運営者が案内しています。天候により変わるため直前に[Wintertraumの公式営業案内・料金](https://www.wintertraum-stuttgart.de/infos-preise/)を確認しましょう。運営者はリンクの入場締切を閉館30分前と案内しています。
+
+ローラースケートの入場料は大人8.50 €、6〜12歳4 €、大人＋子どもの組合せ12 €。滑らない付き添いは4.50 €、貸靴は1人6.50 €で、借りる際は身分証の預託が必要です。6歳未満は無料ですが、付き添いが必要で、自分で安全に滑れることが条件です。防具を用意し、混雑を避けて午前中などに利用するとよいでしょう。
+
+観光案内所i-Punkt（Marktstraße 2）は12月31日10:00〜13:00、元日と1月5日は休業、1月6日は11:00〜16:00です。2027年1月から通常時間も月〜水10:00〜18:00、木〜土10:00〜20:00、日・祝日11:00〜16:00に変わるため、[観光局の営業時間](https://www.stuttgart-tourist.de/a-tourist-information-i-punkt-stuttgart)を確認してから向かいましょう。
 
 次のクリスマスマーケットを予定する人へ。主催者は2027年11月24日〜12月23日の開催を案内しています。このページの料金・時刻・観覧車の営業日は2026年冬の情報です。
 

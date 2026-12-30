@@ -9,7 +9,7 @@ summary: "ドイツから行くトルコ旅行をイスタンブール、カッ�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/turkey-travel-guide/"
@@ -42,11 +42,29 @@ official_sources:
     url: "https://visit.istanbul/en/istanbul-card"
   - title: "ドイツ外務省：1961年労働者受入協定（2026年12月2日確認）"
     url: "https://www.auswaertiges-amt.de/de/aussenpolitik/anwerbeabkommen-2493338"
+  - title: "在イスタンブール日本国総領事館：年末年始の注意喚起（2026年12月28日発表、12月30日確認）"
+    url: "https://www.istanbul.tr.emb-japan.go.jp/itpr_ja/11_000001_01927.html"
+  - title: "トルコ文化観光省：ギョレメ遺跡の営業時間（2026年12月30日確認）"
+    url: "https://muze.gov.tr/muze-detay?DistId=GRM&sectionId=GRM01"
+  - title: "トルコ文化観光省：ギョレメ・暗闇の教会の料金表（PDF、2026年12月30日確認）"
+    url: "https://muze.gov.tr/document/bakanlik_yonergesi_tr.pdf#page=38"
+  - title: "トルコ文化観光省：エフェソス遺跡の料金・営業時間（2026年12月30日確認）"
+    url: "https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS01&lang=en"
+  - title: "トルコ文化観光省：エフェソス体験博物館の入場条件（2026年12月30日確認）"
+    url: "https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS03&lang=en"
+  - title: "トルコ文化観光省：エフェソス斜面住居の別料金・営業時間（2026年12月30日確認）"
+    url: "https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS02&lang=en"
+  - title: "トルコ文化観光省：ヒエラポリス・パムッカレの料金・営業時間（2026年12月30日確認）"
+    url: "https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=en"
+  - title: "トルコ文化観光省：パムッカレの入口別閉鎖時刻（トルコ語、2026年12月30日確認）"
+    url: "https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=tr"
 ---
 
 # ドイツから行くトルコ旅行完全ガイド｜イスタンブール・カッパドキア・エーゲ海の遺跡を選ぶ
 
 海峡を渡る船、モスクのドーム、奇岩の谷、古代都市の石柱。トルコは地域ごとの距離と見どころの違いを理解すると、ドイツからの短い休暇でも目的を絞りやすい旅先です。初回の4〜5日はイスタンブール、7〜8日ならカッパドキアとの2拠点、遺跡巡りも加えるなら10日以上を目安に考えましょう。以下の旅程は安全情報の勧告対象地域を避けて実施できる場合の編集部案です。
+
+2026年末から2027年初めにイスタンブールを訪れる場合は、12月28日に在イスタンブール日本国総領事館が発表した年末年始の注意喚起も確認してください。元日には市内で集会の呼びかけがあり、周辺で交通規制や公共交通の運行変更が生じる可能性があります。移動直前に現地当局・交通機関の案内を確認し、集会や混雑を避けて無理のない経路に変更しましょう。同館の年末年始閉館中（12月29日〜1月3日）の緊急連絡先は公式案内に掲載されています。
 
 掲載写真は編集部が過去に撮影した記録です。施設・道路・景観の現況とは異なる場合があります。
 
@@ -164,6 +182,20 @@ Turkish Airlinesの公式ドイツ語ページでは、デュッセルドルフ�
 
 物価や為替が動くため、「トルコだから安い」という先入観より、ホテルと入場券を希望日で確認する方が実用的です。気球など高額な体験は総予算とは別に比較してください。
 
+### 遺跡の入場料と窓口時刻を比較する
+
+トルコ文化観光省の施設案内・料金表で2026年12月30日に確認した外国人向けの通常入場料金です。施設の営業時間とチケット窓口の終了時刻は異なります。
+
+| 施設 | 成人1人 | 開館・窓口終了 |
+| --- | ---: | --- |
+| ギョレメ野外博物館 | 20€ | 8:00〜17:00、窓口16:15 |
+| エフェソス遺跡 | 40€（体験博物館を含む） | 8:00〜18:00、窓口17:30 |
+| ヒエラポリス・パムッカレ | 30€ | 8:00〜18:00、窓口・歩行者入口17:00 |
+
+3か所すべてを見学する場合、成人2人の通常入場料は合計180€です。暗闇の教会（ギョレメ）は1人6€、エフェソスの斜面住居は1人15€の別券が必要なので、両方追加すると2人で222€になります。これは10日以上の遺跡を含む旅の入場料目安で、7〜8日モデルの必須費用ではありません。移動費、他施設、気球、割引やパスの料金は含みません。
+
+斜面住居は9:00〜17:00、窓口は16:30までなので遺跡の閉場時刻まで入れるわけではありません。パムッカレの古代プールは最新の施設案内では開放されていますが、入浴料金・条件は別途現地の案内で確認してください。季節・臨時変更があるため、予約前と訪問日に公式案内を再確認しましょう。
+
 ## 7〜8日のモデルコース
 
 1〜3日目をイスタンブールに置き、旧市街、海峡、アジア側に分けます。4日目をカッパドキアへの移動、5〜6日目を景観と岩窟建築に充て、7日目に国際線出発地へ戻ります。8日目の帰国まで余裕を持たせれば、国内便の遅延が旅全体へ波及しにくくなります。これは編集部の行程案で、交通の実ダイヤに合わせて組み直してください。
@@ -182,7 +214,7 @@ Turkish Airlinesの公式ドイツ語ページでは、デュッセルドルフ�
 
 ## 公式情報・参考ソース
 
-以下はいずれも2026年12月2日確認。
+以下の定期参照資料は2026年12月2日確認。年末年始の総領事館の注意喚起と遺跡の料金・営業時間は12月30日に部分確認。
 
 - [日本外務省：トルコ安全対策基礎データ](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_052.html)
 - [日本外務省：トルコ危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_052.html)
@@ -196,6 +228,15 @@ Turkish Airlinesの公式ドイツ語ページでは、デュッセルドルフ�
 - [GoTürkiye：カッパドキアの秋](https://goturkiye.com/branding/press-releases/autumn-brings-out-the-best-of-cappadocia)
 - [Visit Istanbul：イスタンブールカード](https://visit.istanbul/en/istanbul-card)
 - [ドイツ外務省：1961年労働者受入協定](https://www.auswaertiges-amt.de/de/aussenpolitik/anwerbeabkommen-2493338)
+- [在イスタンブール日本国総領事館：年末年始の注意喚起（2026年12月28日発表、12月30日確認）](https://www.istanbul.tr.emb-japan.go.jp/itpr_ja/11_000001_01927.html)
+
+- [トルコ文化観光省：ギョレメ遺跡の営業時間（2026年12月30日確認）](https://muze.gov.tr/muze-detay?DistId=GRM&sectionId=GRM01)
+- [トルコ文化観光省：ギョレメ・暗闇の教会の料金表（PDF、2026年12月30日確認）](https://muze.gov.tr/document/bakanlik_yonergesi_tr.pdf#page=38)
+- [トルコ文化観光省：エフェソス遺跡の料金・営業時間（2026年12月30日確認）](https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS01&lang=en)
+- [トルコ文化観光省：エフェソス体験博物館の入場条件（2026年12月30日確認）](https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS03&lang=en)
+- [トルコ文化観光省：エフェソス斜面住居の別料金・営業時間（2026年12月30日確認）](https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS02&lang=en)
+- [トルコ文化観光省：ヒエラポリス・パムッカレの料金・営業時間（2026年12月30日確認）](https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=en)
+- [トルコ文化観光省：パムッカレの入口別閉鎖時刻（トルコ語、2026年12月30日確認）](https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=tr)
 
 ## まとめ
 

@@ -16,14 +16,14 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-30"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/columns/germany-winery-tours/"
 official_url: "https://www.deutscheweine.de/regionen"
 official_sources:
   - title: "ドイツ鉄道｜旅行日を指定して往復の列車を検索（2026年12月15日確認）"
     url: "https://www.bahn.de/"
-  - title: "マイショス＝アルテナール醸造組合｜集合場所、2027年の料金と時刻、予約試飲（2026年12月15日確認）"
+  - title: "マイショス＝アルテナール醸造組合｜集合場所、2027年の料金・時刻、畑のガイドツアーと予約試飲（2026年12月29日確認）"
     url: "https://www.wg-mayschoss.de/weinproben/"
   - title: "醸造組合の直売所案内｜マイショス店の番地と年末年始の休み（2026年12月15日確認）"
     url: "https://www.wg-mayschoss.de/UEber-uns/Unsere-Vinotheken/"
@@ -65,11 +65,11 @@ official_sources:
     url: "https://www.rlp-tourismus.com/de/touren/deutsche-weinstrasse-touristikrout/tour.html"
   - title: "ダイデスハイム市｜鉄道と駅の設備（2026年12月15日確認）"
     url: "https://www.deidesheim.de/service/anreise-mobilitaet-vor-ort.html"
-  - title: "バッサーマン＝ヨルダン｜地下蔵見学の開催日と予約（2026年12月15日確認）"
+  - title: "バッサーマン＝ヨルダン｜2027年の地下蔵見学日程と予約（2026年12月29日確認）"
     url: "https://shop.bassermann-jordan.de/kellerfuehrungen.html"
   - title: "バッサーマン＝ヨルダン｜2026年12月19日の料金と試飲内容（2026年12月15日確認）"
     url: "https://shop.bassermann-jordan.de/kf12262-offentliche-kellerfuhrung-19-dezember-2026-11-uhr.html"
-  - title: "バッサーマン＝ヨルダン｜2027年2月6日の料金と試飲内容（2026年12月15日確認）"
+  - title: "バッサーマン＝ヨルダン｜2027年2月6日の料金と試飲内容（2026年12月29日確認）"
     url: "https://shop.bassermann-jordan.de/kf0227-offentliche-kellerfuhrung-06-februar-2027-11-uhr.html"
   - title: "バッサーマン＝ヨルダン｜醸造所の所在地と連絡先（2026年12月15日確認）"
     url: "https://www.bassermann-jordan.de/impressum"
@@ -95,6 +95,8 @@ official_sources:
     url: "https://kloster-eberbach.de/de/vor-ort/klosterrundgang"
   - title: "RMVの鉄道時刻表G10｜ヴィースバーデン中央駅とエルトヴィレの土曜の接続（PDF）（2026年12月15日確認）"
     url: "https://www.rmv.de/c/fileadmin/import/timetable/RMV_Linienfahrplan_G_10_ab_13.12.26_bis_11.12.27.pdf"
+  - title: "エーバーバッハ修道院｜年末年始の見学・ワインバー・レストラン・ホテルの特別営業（2026年12月30日確認）"
+    url: "https://kloster-eberbach.de/de/presse-und-oeffentlichkeitsarbeit/aktuelle-meldungen/geaenderte-oeffnungszeiten"
 
 image: "/assets/img/events/germany-winery-tours.webp"
 image_alt: "トラーベン＝トラーバッハで大きく蛇行するモーゼル川と、両岸の町並みや斜面の畑"
@@ -120,10 +122,10 @@ image_credit: "Carsten Steger / Wikimedia Commons / CC BY-SA 4.0"
 | 1 アール／マイショス | 醸造組合の木樽蔵を約1時間見学。ワイン1杯付き | 2026年は6€、2027年1月1日から7€ | 定例回は予約不要。集合は直売所 |
 | 2 モーゼル／トラーベン＝トラーバッハ | エミル・フランツの試飲 | 8€ | ドイツ語。日時は事前に相談。英語なら同じ町のミュレンへ |
 | 3 ラインガウ／エルトヴィレ | シュタインベルクのセラーを75分見学。ワイン2種とゼクト1種 | 大人28€、10〜15歳14€、10歳未満無料 | ドイツ語の公開回。全体で8人以上なら催行。お酒を飲まない人の選択肢あり |
-| 4 プファルツ／ダイデスハイム | バッサーマン＝ヨルダンの地下蔵とワイン3種 | 2026年12月19日は18€、2027年の掲載回は20€ | 公式ショップで開催日を選んで予約 |
+| 4 プファルツ／ダイデスハイム | バッサーマン＝ヨルダンの地下蔵とワイン3種 | 2027年の掲載回は20€（次の掲載日：2月6日） | 公式ショップで開催日を選んで予約 |
 :::
 
-2026年12月15日確認。交通費・宿泊費は別です。地図の番号はそれぞれ別の旅先で、③はセラーの駐車場を示します。畑での収穫に参加するには、試飲とは別に申し込みが必要です。
+表は2026年12月15日の確認が基準で、①の2027年の料金・時間と④の掲載日程は12月29日に再確認しました。交通費・宿泊費は別です。地図の番号はそれぞれ別の旅先で、③はセラーの駐車場を示します。畑での収穫に参加するには、試飲とは別に申し込みが必要です。
 
 ![アール、モーゼル、ラインガウ、プファルツにある4つの見学・試飲の集合場所](/assets/images/events/germany-winery-tours-guide-map-v2.webp "①〜④は別々の旅先です。線は巡回ルートではありません。編集部作成の概略図。地点データ © OpenStreetMap contributors。")
 
@@ -177,11 +179,13 @@ image_credit: "Carsten Steger / Wikimedia Commons / CC BY-SA 4.0"
 
 もう少し時間をかけられるなら、予約制の「4er Weinprobe」は約1時間半〜2時間。マイショス会場では水とパンが付き、地下蔵と小さなワイン博物館も見学できます。15人までは1組195€。6人なら1人32.50€、10人なら19.50€、15人なら13€です。16〜29人は1人13€、30人以上は12€。希望日、人数、会場名Mayschoßを添えて申し込みます。
 
+少人数で畑と蔵を一緒に見たい場合は、定例の「Unterwegs im Saffenburger Ländchen」が別の選択肢です。2027年は5月の毎週土曜と9月4日〜10月30日の土曜に案内されています。マイショスの直売所に集合し、畑をガイドと歩いてザッフェンブルクの敷地でワイン3種を試し、最後に歴史ある地下蔵も短く見学します。約3時間半、1人17€（Gästekarte所持者は15€）で、事前予約は不要です。開始時刻や当日の実施は出発前に主催者へ確認してください。畑のガイドツアーは収穫体験とは別です。
+
 ### 14時の見学から帰りの列車を選ぶ
 
 日帰りなら昼食のあとに14時の見学を入れ、15時ごろの終了を見込んでマイショス駅へ戻ります。帰りにレマーゲン方面のAhrweiler Marktで途中下車し、旧市街を歩くのも一案です。その場合は途中下車する駅から先の接続も調べ、時間が短ければそのまま帰ります。
 
-2026年12月13〜20日は工事のため、レマーゲン〜アールブリュック間のRB30は両方向とも運休です。交通情報サイトmobil.nrwは代わりにRB32を案内しています。観光局の年末までの工事案内だけで運行区間を判断せず、年明けの旅は改めて乗車日で検索しましょう。
+2026年12月13〜20日の工事期間は、レマーゲン〜アールブリュック間でRB30が両方向とも運休し、mobil.nrwが代わりにRB32を案内していました。これは当時の運行情報です。年明けの旅は改めて乗車日で検索し、RB30・RB32の最新の行き先と乗り換えを確認しましょう。
 
 [mobil.nrwの運行情報](https://www.mobil.nrw/spnv-meldungen.html) ・ [RB32の路線案内](https://www.mittelrheinbahn.de/de/ahrtalbahn-rb32/ahrtal)
 
@@ -267,6 +271,8 @@ Rissbacherstraße 1のUlrich Langguthでは、築100年を超える蔵も訪ね�
 
 初日はデュッセルドルフからヴィースバーデンに移動し、駅の近くに1泊。翌朝はヴィースバーデン中央駅からRB10に乗り、エルトヴィレ駅（Eltville Bahnhof）で172番バスに乗り換えてHattenheim Kloster Eberbachへ。通常の土・日曜なら、修道院は4〜10月が9〜19時、11〜3月が10〜18時です。年末年始の特別開館と臨時の変更は別に確認してください。
 
+年末年始に限っては、修道院の特別案内により2027年1月3日まで毎日10〜18時（最終入場17時半）。ワインバーは12月31日が10〜14時、元日が13〜17時です。レストランKlosterschänkeは12月31日から1月7日まで休業し、修道院のホテルも1月10日まで休業します。修道院を見学できても昼食や宿泊ができるとは限らないので、ヴィースバーデンでの宿泊や昼食の手配を先に済ませましょう。セラー見学の開催枠は別途予約画面で確認してください。
+
 下の表は、仮に14時開始のセラー見学が取れた場合の土曜の組み方です。バスは2026年12月13日〜2027年12月11日の通常ダイヤ。セラーの開催日は先に予約画面で確認し、実際の開始時刻に合わせて便を選び直します。
 
 :::article-info
@@ -284,7 +290,7 @@ Rissbacherstraße 1のUlrich Langguthでは、築100年を超える蔵も訪ね�
 
 15時15分の終了から15時41分の発車までは26分。歩くのに約15分かかれば、残るのは約11分です。売店に寄るなら、最初から次の便を選んでおくと慌てずに済みます。
 
-[バス停と施設の地図](https://kloster-eberbach.de/de/anfahrt) ・ [172番バスの往復時刻表（PDF）](https://www.rmv.de/c/fileadmin/import/timetable/RTV_Linienfahrplan_Linie_172_gueltig_ab_13.12.2026_1.pdf) ・ [RB10の時刻表（PDF）](https://www.rmv.de/c/fileadmin/import/timetable/RMV_Linienfahrplan_G_10_ab_13.12.26_bis_11.12.27.pdf) ・ [RMVの最新運行案内](https://www.rmv.de/c/de/start/rtv/mobilitaet-vor-ort/fahrplaene-linien-und-netze)
+[バス停と施設の地図](https://kloster-eberbach.de/de/anfahrt) ・ [172番バスの往復時刻表（PDF）](https://www.rmv.de/c/fileadmin/import/timetable/RTV_Linienfahrplan_Linie_172_gueltig_ab_13.12.2026_1.pdf) ・ [RB10の時刻表（PDF）](https://www.rmv.de/c/fileadmin/import/timetable/RMV_Linienfahrplan_G_10_ab_13.12.26_bis_11.12.27.pdf) ・ [RMVの最新運行案内](https://www.rmv.de/c/de/start/rtv/mobilitaet-vor-ort/fahrplaene-linien-und-netze) ・ [修道院の年末年始の特別営業](https://kloster-eberbach.de/de/presse-und-oeffentlichkeitsarbeit/aktuelle-meldungen/geaenderte-oeffnungszeiten)
 
 ### 8月の初日はヴィースバーデンの広場へ
 
@@ -307,7 +313,7 @@ Rissbacherstraße 1のUlrich Langguthでは、築100年を超える蔵も訪ね�
 
 ### バッサーマン＝ヨルダン｜地下のアーチを見上げる
 
-地図の④はKirchgasse 10, 67146 Deidesheim。約300年の歴史を持つアーチ天井の地下蔵を訪ねる「Öffentliche Kellerführung」は、ワイン3種の試飲付きです。2026年12月19日（土）は11時から1人18€。次に公式ショップに並ぶのは2027年2月6日（土）11時の回で、1人20€に変わります。2人ならそれぞれ36€、40€です。
+地図の④はKirchgasse 10, 67146 Deidesheim。約300年の歴史を持つアーチ天井の地下蔵を訪ねる「Öffentliche Kellerführung」は、ワイン3種の試飲付きです。2026年12月19日の18€の回は終了しました。12月29日に公式ショップで確認した次の掲載回は2027年2月6日（土）11時で、1人20€、2人なら40€です。空席は予約時に確認してください。
 
 2027年は2月から12月まで各月の第1土曜11時の回が掲載されています。日付を選び、人数分の券と受け取り方法を確認してください。町に着いてから探すのが難しいのは、どの扉が見学の受付かという点です。敷地内の集合位置、案内言語、終了時刻は出発前に確認し、帰りのDeidesheim発の列車を決めましょう。
 

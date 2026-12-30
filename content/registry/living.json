@@ -170,7 +170,8 @@
       }
     ],
     "image": "/assets/img/living/germany-waste-sorting-guide.webp",
-    "image_alt": "青い資源容器へ段ボールを入れる住民"
+    "image_alt": "青い資源容器へ段ボールを入れる住民",
+    "meta_title": "デュッセルドルフのごみ分別｜容器の見分け方と収集日の調べ方"
   },
   {
     "id": "L043",
@@ -227,7 +228,7 @@
     "image_alt": "Pfandautomatと書かれた返却機の丸い投入口と発券ボタン",
     "image_credit": "Donald Trung / Wikimedia Commons / CC BY-SA 4.0",
     "image_caption": "ニーダーザクセン州レーアのLidlで2018年4月に撮影。店舗によって機種が異なります。",
-    "meta_title": "ドイツのPfand｜ボトル返却・返金券・返せる店"
+    "meta_title": "ドイツのPfand返却方法｜機械が受け付けないときと返金の手順"
   },
   {
     "id": "L041",
@@ -312,7 +313,8 @@
     "hero_image": "/assets/img/living/germany-bread-guide-cover-v2.webp",
     "image_alt": "焼きたてのドイツパン、プレッツェル、ライ麦パン、種入りの小型パンが並ぶ明るいパン店（AI生成イメージ）",
     "image_url": "/assets/img/living/germany-bread-guide-cover-v2.webp",
-    "image_caption": "画像：J-Connect編集部。パンの種類や魅力を表現したAI生成の編集イメージ。実際の店舗・商品を撮影したものではありません。"
+    "image_caption": "画像：J-Connect編集部。パンの種類や魅力を表現したAI生成の編集イメージ。実際の店舗・商品を撮影したものではありません。",
+    "meta_title": "ドイツのパン図鑑12選｜ライ麦パン・全粒粉パンの見分け方と注文例"
   },
   {
     "id": "L140",
@@ -652,8 +654,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-28",
-    "last_verified": "2026-12-26",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
     "tags": [
       "アーヘン",
       "日帰り旅行",
@@ -707,8 +709,8 @@
         "url": "https://www.aachen-tourismus.de/service/faq/"
       },
       {
-        "title": "ASEAG｜市内の移動を調べるmovAアプリ（2026年12月15日確認）",
-        "url": "https://www.aseag.de/mova-app"
+        "title": "ASEAG｜市内交通の経路検索・movAixアプリ（2026年12月30日確認）",
+        "url": "https://www.aseag.de/movaix"
       },
       {
         "title": "ASEAG｜バスの経路と停留所（2026年12月15日確認）",
@@ -773,14 +775,30 @@
       {
         "title": "センター・シャルルマーニュ｜開館時間と入館料（2026年12月28日確認）",
         "url": "https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/"
+      },
+      {
+        "title": "アーヘン大聖堂｜2027年の子ども向けツアー、対象年齢と料金（2026年12月29日確認）",
+        "url": "https://www.aachenerdom.de/2026/11/26/domfuehrungen-fuer-kinder-tickets-fuer-2027-ab-sofort-freigeschaltet/"
+      },
+      {
+        "title": "ASEAG｜大みそか・元日の特別バスダイヤ（2026年12月30日確認）",
+        "url": "https://www.aseag.de/aktuelles/detail/so-fahren-die-busse-an-weihnachten-und-silvester"
+      },
+      {
+        "title": "アーヘン大聖堂｜英語公式案内・特別日程と閉館15分前の最終入場（2026年12月30日確認）",
+        "url": "https://www.aachenerdom.de/en/"
+      },
+      {
+        "title": "アーヘン市｜市庁舎の全館休館日・見学制限（2026年12月30日確認）",
+        "url": "https://www.aachen.de/in-aachen-leben/politik-und-verwaltung/aachener-rathaus/?sds=1"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（大聖堂の見学時間と最終入場）",
-      "last_reviewed_at": "2026-12-26",
-      "next_review_due": "2026-12-30"
+      "reviewed_by": "J-Connect編集部（AI一次資料照合：公式27出典、公式英語で最終入場、市庁舎年末年始休館、予約条件・料金・交通を日英再確認）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-05"
     },
     "image_alt": "アーヘン大聖堂の外観",
     "image_caption": "旧市街から見たアーヘン大聖堂｜J-Connect編集部撮影",
@@ -910,7 +928,8 @@
     ],
     "image_url": "/assets/img/living/germany-therme-spa-guide.webp",
     "image_alt": "高い柱に囲まれたアーヘンの温浴プールと雲を映す天井",
-    "hero_image": "/assets/img/living/germany-therme-spa-guide.webp"
+    "hero_image": "/assets/img/living/germany-therme-spa-guide.webp",
+    "meta_title": "ドイツの温泉6選｜水着のルールと家族向けチケットの見方"
   },
   {
     "id": "T004",
@@ -1423,7 +1442,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "子連れ",
@@ -1511,6 +1530,14 @@
       {
         "title": "ケルン交通局｜大みそか・元日の運行ダイヤ（2026年12月28日確認）",
         "url": "https://www.kvb.koeln/aktuelles/weihnachten.html"
+      },
+      {
+        "title": "ケルン動物園｜12月31日の窓口団体料金と年末年始の営業（2026年12月29日確認）",
+        "url": "https://koelnerzoo.de/aktuellartical/zoo-du-froehliche/"
+      },
+      {
+        "title": "ケルン動物園｜China Lightsの開催日・夜間入場券（2026年12月29日確認）",
+        "url": "https://shop.koelnerzoo.de/en/article/165"
       }
     ],
     "disclaimer_type": "tourism",
@@ -1648,7 +1675,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-15",
     "tags": [
       "ハンブルク",
@@ -1775,6 +1802,26 @@
       {
         "title": "ハンブルク市｜パーク・フィクションの住民参加と公園の設計（2026年12月15日確認）",
         "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/hamburgs-gruen/parkanlagen/park-fiction-278948"
+      },
+      {
+        "title": "国際海事博物館｜12月31日・1月1日の開館、料金、アクセス（2026年12月29日確認）",
+        "url": "https://imm-hamburg.de/preise-infos/"
+      },
+      {
+        "title": "国際海事博物館｜家族向け案内、見学時間とバリアフリー（2026年12月29日確認）",
+        "url": "https://imm-hamburg.de/faq/"
+      },
+      {
+        "title": "hvv｜2026年大晦日・元日の地下鉄・港湾フェリー特別ダイヤ（2026年12月29日確認）",
+        "url": "https://www.hvv.de/resource/blob/188114/3154e7bf93723c7bb884876afc5b51ab/PM261217_Sonderfahrplan.pdf#page=2"
+      },
+      {
+        "title": "ミニチュア・ワンダーランド｜日別営業カレンダー（個別時刻未確認）",
+        "url": "https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/"
+      },
+      {
+        "title": "ミニチュア・ワンダーランド｜休暇中の混雑予測と事前予約推奨（2026年12月30日確認）",
+        "url": "https://www.miniatur-wunderland.de/besuchen/planen/wartezeiten/"
       }
     ],
     "disclaimer_type": "tourism",
@@ -1811,7 +1858,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-15",
     "tags": [
       "ベルリン",
@@ -1991,6 +2038,22 @@
       {
         "title": "フンボルト・フォーラム｜屋上券の料金・積雪時の案内（2026年12月27日確認）",
         "url": "https://www.humboldtforum.org/de/programm/dauerangebot/must-see/dachterrasse-34092/"
+      },
+      {
+        "title": "VBB｜2027年1月1日からの運賃表（PDF）（2026年12月30日確認）",
+        "url": "https://www.vbb.de/fileadmin/user_upload/VBB/Dokumente/Tickets-Abonnements/preise-2027.pdf"
+      },
+      {
+        "title": "VBB｜24時間券の有効期間・同伴年齢（2026年12月30日確認）",
+        "url": "https://www.vbb.de/tickets/tagestickets/24-stunden-karte/"
+      },
+      {
+        "title": "BVG｜旧運賃券の有効期間・交換条件（2026年12月30日確認）",
+        "url": "https://www.bvg.de/de/abos-und-tickets/tarifaenderungen"
+      },
+      {
+        "title": "ベルリン州交通情報センター｜年末年始のSバーン時刻表（2026年12月30日確認）",
+        "url": "https://viz.berlin.de/aktuelle-meldungen/fahrplan-weihnachten/"
       }
     ],
     "disclaimer_type": "tourism",
@@ -2198,7 +2261,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "ブリュッセル",
@@ -2237,6 +2300,26 @@
       {
         "title": "ブリュッセル観光局：ジュ・ド・バル広場の古物市（2026年12月27日確認）",
         "url": "https://www.visit.brussels/en/visitors/venue-details.Flea-market-on-the-Jeu-de-Balle-Square.270993"
+      },
+      {
+        "title": "ブリュッセル市立博物館：大晦日・元日と改修休館（2026年12月29日確認）",
+        "url": "https://www.brusselscitymuseum.brussels/en/"
+      },
+      {
+        "title": "アトミウム公式：祝日の開館・最終入場（2026年12月29日確認）",
+        "url": "https://atomium.be/atomium-opening_hours"
+      },
+      {
+        "title": "アトミウム公式：地下鉄でのアクセス（2026年12月29日確認）",
+        "url": "https://atomium.be/atomium-access"
+      },
+      {
+        "title": "アトミウム公式：見学ルート・ベビーカー・入場待ち（2026年12月29日確認）",
+        "url": "https://atomium.be/atomium-tour_and_rules"
+      },
+      {
+        "title": "Winter Wonders公式：会期・営業時間（2026年12月29日確認）",
+        "url": "https://www.winterwonders.be/en/practical-info"
       }
     ],
     "disclaimer_type": "tourism",
@@ -2270,7 +2353,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "パリ",
@@ -2317,6 +2400,30 @@
       {
         "title": "Musée d’Orsay - Visit",
         "url": "https://www.musee-orsay.fr/en/visit"
+      },
+      {
+        "title": "Louvre - Opening hours, admission and EEA eligibility (checked 2026-12-29)",
+        "url": "https://www.louvre.fr/en/visit/hours-admission"
+      },
+      {
+        "title": "Louvre - Reservations required 19 December 2026–4 January 2027 (checked 2026-12-29)",
+        "url": "https://www.louvre.fr/en/reservations-required-from-19-december-2026-to-4-january-2027"
+      },
+      {
+        "title": "Musée d’Orsay - Christmas programme and New Year’s Day opening (checked 2026-12-29)",
+        "url": "https://www.musee-orsay.fr/en/program/whats-on/tours-and-workshops/holidays-orsay-museum-christmas-2026"
+      },
+      {
+        "title": "Musée d’Orsay - Admission rates and reception renovations (checked 2026-12-29)",
+        "url": "https://www.musee-orsay.fr/en/Visit/rates"
+      },
+      {
+        "title": "Île-de-France Mobilités - 2026 transport fares (checked 2026-12-29)",
+        "url": "https://www.iledefrance-mobilites.fr/en/tarifs-titre-de-transport-en-commun-2026"
+      },
+      {
+        "title": "Île-de-France Mobilités - 2027 transport fares from 1 January (checked 2026-12-29)",
+        "url": "https://www.iledefrance-mobilites.fr/en/tarifs-titres-de-transport-en-commun"
       }
     ],
     "disclaimer_type": "tourism",
@@ -2350,7 +2457,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-15",
     "tags": [
       "ミュンヘン",
@@ -2601,7 +2708,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-26",
     "tags": [
       "コペンハーゲン",
@@ -2640,6 +2747,30 @@
       {
         "title": "Designmuseum Danmark - Accessibility",
         "url": "https://designmuseum.dk/en/accessibility/"
+      },
+      {
+        "title": "地下鉄M2：空港から中心部への行き方（2026年12月29日確認）",
+        "url": "https://m.dk/en/travel-with-the-metro/city-express-the-easiest-ways-to-travel/"
+      },
+      {
+        "title": "コペンハーゲン空港：鉄道の乗り場（2026年12月29日確認）",
+        "url": "https://public.cph.dk/en/parking-transport/bus-train-metro-taxi/train"
+      },
+      {
+        "title": "DOT：City Pass Smallの対象ゾーン（2026年12月29日確認）",
+        "url": "https://dinoffentligetransport.dk/en/find-tickets/day-tickets/city-pass"
+      },
+      {
+        "title": "メトロ：空港加算と切符（デンマーク語）（2026年12月29日確認）",
+        "url": "https://m.dk/da/rejs-med-metroen/billetter/"
+      },
+      {
+        "title": "メトロ運営会社：空港加算の適用・City Passの扱い（2026年12月29日確認）",
+        "url": "https://metroselskabet.dk/en/contact-and-press/press/press-releases/surcharge-introduced-on-bus-metro-and-train-journeys-to-copenhagen-airport-from-17-january/"
+      },
+      {
+        "title": "DOT：2027年料金表、3ゾーン券とCity Pass Small（2026年12月29日確認）",
+        "url": "https://dinoffentligetransport.dk/media/cs0dcfu2/dot-takstblad-2027.pdf#page=9"
       }
     ],
     "disclaimer_type": "tourism",
@@ -3073,7 +3204,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "last_verified": "2026-12-15",
     "tags": [
       "デュッセルドルフ",
@@ -3123,6 +3254,14 @@
       {
         "title": "テイラーズ博物館｜2026年末と2027年料金（2026年12月23日確認）",
         "url": "https://teylersmuseum.nl/en/plan-your-visit"
+      },
+      {
+        "title": "モンシャウ・赤い家｜開館・料金・階段（2026年12月29日確認）",
+        "url": "https://rotes-haus-monschau.de/besucherinfos/"
+      },
+      {
+        "title": "モンシャウ観光局｜散策路15「Der Rote Faden」（2026年12月29日確認）",
+        "url": "https://www.monschau.de/pdf/tourismus/wanderweg-nr.-15-druckdatei.pdf?cid=15v#page=2"
       }
     ],
     "disclaimer_type": "tourism",
@@ -4021,6 +4160,7 @@
     "sitemap_visible": false,
     "canonical_url": "/germany/ja/living/world-cup-2026-watch-germany/",
     "related_articles": [
+      "world-cup-germany-basic-checks",
       "rundfunkbeitrag-guide",
       "germany-belonging-three-layers"
     ],
@@ -4225,7 +4365,8 @@
       "next_review_due": "2027-02-28"
     },
     "image_alt": "スーツケースを持ち長距離列車の横に立つ旅行者",
-    "image": "/assets/img/living/germany-train-travel-guide.webp"
+    "image": "/assets/img/living/germany-train-travel-guide.webp",
+    "meta_title": "ドイツ鉄道DBの切符の買い方｜ICEの予約・乗り換え・遅延時の対応"
   },
   {
     "id": "L037",
@@ -4792,7 +4933,8 @@
     "image": "/assets/img/living/dhl-packstation-guide.webp",
     "image_alt": "駅前の自転車置き場の隣に並ぶ黄色いDHLのロッカー",
     "image_credit": "Molgreen / Wikimedia Commons / CC BY-SA 4.0",
-    "image_caption": "ドイツ東部シュトラウスベルクのPackstation 211。2024年3月撮影。"
+    "image_caption": "ドイツ東部シュトラウスベルクのPackstation 211。2024年3月撮影。",
+    "meta_title": "DHL Packstationの受け取り方｜不在票・受取コードと画面のない端末"
   },
   {
     "id": "L048",
@@ -5099,7 +5241,8 @@
         "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/einkommensteuerreform-2027-2451192"
       }
     ],
-    "image": "/assets/img/living/kindergeld-auszahlungstermine-2027-photo-20261202.webp"
+    "image": "/assets/img/living/kindergeld-auszahlungstermine-2027-photo-20261202.webp",
+    "meta_title": "ドイツの児童手当2027年支給日｜Kindergeld番号の末尾で探す方法"
   },
   {
     "id": "L052",
@@ -5222,7 +5365,8 @@
         "title": "NRW州学校省：学校休暇規則（BASS）",
         "url": "https://bass.schule.nrw/191.htm"
       }
-    ]
+    ],
+    "meta_title": "NRWの学校休暇2026/27年度｜春休み・夏休み・冬休みの日程"
   },
   {
     "id": "L054",
@@ -5292,7 +5436,7 @@
       }
     ],
     "image": "/assets/img/living/nrw-public-holidays-2027-photo-20261202.webp",
-    "meta_title": "NRWの祝日2027年｜法定祝日11日・連休・ブリッジデー"
+    "meta_title": "NRW州の祝日2027年カレンダー｜有休1日で4連休になる日は？"
   },
   {
     "id": "L055",
@@ -5456,7 +5600,8 @@
     "image_alt": "ドイツのカフェでショーケースにパンを並べるスタッフ",
     "image_caption": "AI生成の編集イメージ。ドイツのカフェでショーケースにパンを並べるスタッフ。",
     "image_credit": "J-Connect",
-    "image": "/assets/img/living/minijob-grenze-2027.webp"
+    "image": "/assets/img/living/minijob-grenze-2027.webp",
+    "meta_title": "ドイツのミニジョブ2027｜時給と月の勤務時間から収入を計算する方法"
   },
   {
     "id": "L057",
@@ -5469,8 +5614,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-28",
-    "updated_at": "2026-12-28",
-    "last_verified": "2026-12-15",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
     "next_review": "2026-12-15",
     "home_visible": true,
     "home_order": 110,
@@ -5481,9 +5626,9 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AIによる原典照合）2026-11-29：掲載した数値・利用条件を記載の公的情報で照合。計算例は仮定。",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2027-01-02"
+      "reviewed_by": "J-Connect編集部（公式12出典、店舗営業時間法・施行規則・年末年始の営業案内を照合）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-04"
     },
     "tags": [
       "クリスマス",
@@ -5545,13 +5690,18 @@
       {
         "title": "デュッセルドルフ市：12月24日〜1月1日の市役所・公共施設の運用",
         "url": "https://www.duesseldorf.de/umweltamt/aktuell/detailseite/newsdetail/zwischen-weihnachten-und-neujahr-ist-die-stadtverwaltung-eingeschraenkt-im-dienst-15"
+      },
+      {
+        "title": "NRW州：店舗営業時間施行規則（LadenöffnungsVO §2、祝日の国際空港販売対象）",
+        "url": "https://recht.nrw.de/lrgv/rechtsverordnung/24072020-verordnung-zur-durchfuehrung-des-gesetzes-zur-regelung-der/"
       }
     ],
     "image_url": "/assets/img/living/nrw-christmas-opening-hours-2026.webp",
     "image_alt": "クリスマス休暇前に家族で食品やプレゼントを準備する食卓",
     "image_caption": "AI生成の編集イメージ。実在の人物、施設、店舗の記録ではありません。",
     "image_credit": "AI-generated editorial image / J-Connect Global",
-    "image": "/assets/img/living/nrw-christmas-opening-hours-2026.webp"
+    "image": "/assets/img/living/nrw-christmas-opening-hours-2026.webp",
+    "meta_title": "NRWのクリスマス2026｜スーパーの休業日と薬局・交通の確認方法"
   },
   {
     "id": "L060",
@@ -5866,7 +6016,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-15",
     "next_review": "2027-08-01",
     "home_visible": false,
@@ -5919,6 +6069,22 @@
       {
         "title": "在デュッセルドルフ日本国総領事館：子女教育（教科書の配付など）",
         "url": "https://www.dus.emb-japan.go.jp/itpr_ja/jkonsular_schulbuch.html"
+      },
+      {
+        "title": "NRW州学校省：中等教育Iの学校種と修了資格（PDF）",
+        "url": "https://www.schulministerium.nrw/system/files/media/document/file/Sekundarstufe_I.pdf"
+      },
+      {
+        "title": "NRW州法：中等教育I規則（APO-S I）第13条",
+        "url": "https://recht.nrw.de/lrgv/rechtsverordnung/01082026-ausbildungs-und-pruefungsordnung-sekundarstufe-i-apo-s-i/"
+      },
+      {
+        "title": "デュッセルドルフ市：小学校の全日保育・保護者向けFAQ",
+        "url": "https://www.duesseldorf.de/schulen/zentrale-themen/ganztag-in-der-schule/ganztagsangebote/"
+      },
+      {
+        "title": "NRW州学校規則：APO-S Iの施行規則13.3",
+        "url": "https://bass.schule.nrw/18583.htm"
       }
     ],
     "image_alt": "登校する子どもと見送る保護者",
@@ -8364,7 +8530,7 @@
     "image_alt": "領事館を訪れる準備としてパスポートと封筒を持つ旅行者",
     "image_caption": "AI生成の編集イメージ。領事館を訪れる準備としてパスポートと封筒を持つ旅行者。",
     "image_credit": "J-Connect",
-    "meta_title": "ドイツで日本のパスポート更新｜申請方法・領事館"
+    "meta_title": "ドイツで日本のパスポートを更新するには？管轄の領事館とオンライン申請"
   },
   {
     "id": "L093",
@@ -8443,7 +8609,8 @@
     "image": "/assets/img/living/germany-import-fees-japan-packages-2026.webp",
     "image_alt": "ドイツの自宅玄関で国際小包を受け取る人",
     "image_caption": "AI生成の編集イメージ。ドイツの自宅玄関で国際小包を受け取る人。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "日本からドイツへの荷物｜関税・輸入消費税・配送会社の手数料の見分け方"
   },
   {
     "id": "L094",
@@ -8479,7 +8646,7 @@
       "2027年",
       "プライバシー"
     ],
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "related_articles": [
       "germany-january-2027-changes"
     ],
@@ -8519,6 +8686,10 @@
       {
         "title": "連邦議会資料21/9739：対応端末とeATによる本人確認（2026年12月7・8日答弁、12月27日確認）",
         "url": "https://dserver.bundestag.de/btd/21/097/2109739.pdf#page=103"
+      },
+      {
+        "title": "連邦デジタル・国家近代化省：行政サービスでのEUDI Wallet受け入れ（2026年12月進捗報告、12月30日確認）",
+        "url": "https://bmds.bund.de/themen/staatsmodernisierung/modernisierungsagenda-foederal/modernisierungsagenda-foederal-auf-einen-blick"
       }
     ],
     "image": "/assets/img/living/d-you-eudi-wallet-germany-2027.webp",
@@ -9727,7 +9898,7 @@
     "image_url": "/assets/img/living/bundid-eat-registration-germany.webp",
     "image_caption": "AI生成の編集イメージ。実際の身分証や行政ポータル画面を撮影したものではありません。",
     "image_credit": "J-Connect編集部（AI生成画像）",
-    "meta_title": "ドイツのBundID登録｜電子滞在許可証・6桁PIN・NFC"
+    "meta_title": "BundIDの登録方法｜電子滞在許可証・PINと読み取りの準備"
   },
   {
     "id": "L126",
@@ -9909,7 +10080,7 @@
       "デュッセルドルフ",
       "NRW"
     ],
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-30",
     "related_articles": [
       "duesseldorf-family-trip",
       "nrw-nature-relax-guide",
@@ -9972,6 +10143,30 @@
       {
         "title": "エアクラート自然保護センター｜駐車場と公共交通",
         "url": "https://www.naturschutzzentrum-bruchhausen.de/kontakt/"
+      },
+      {
+        "title": "Gut Clarenhof｜2026年12月27〜30日の冬市営業時間（12月30日確認）",
+        "url": "https://gut-clarenhof.de/weihnachten/"
+      },
+      {
+        "title": "Dahmen｜2027年の収穫時期見込み",
+        "url": "https://www.erdbeerhof-dahmen.de/"
+      },
+      {
+        "title": "Brachter Hof｜収穫終了と作物別の条件",
+        "url": "https://www.brachterhof.de/"
+      },
+      {
+        "title": "Brachter Hof｜2026年5月21日の開始告知",
+        "url": "https://www.brachterhof.de/2026/05/21/erdbeeren-saison-ist-gestartet/"
+      },
+      {
+        "title": "Weeger｜2026年の摘み取り終了案内",
+        "url": "https://www.hofladen-weeger.de/verkauf/selbstpflucken/"
+      },
+      {
+        "title": "Rhein-Erft Tourismus｜Gut Clarenhof所在地",
+        "url": "https://www.rhein-erft-tourismus.de/direktvermarkter/hofladen-gut-clarenhof-b91309f742"
       }
     ],
     "image": "/assets/img/living/nrw-fruit-picking-guide.webp",
@@ -10065,17 +10260,17 @@
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（主催者の会期と残高払い戻し案内）",
-      "last_reviewed_at": "2026-12-26",
-      "next_review_due": "2026-12-30"
+      "reviewed_by": "J-Connect編集部（3都市の主催者・自治体・観光局・交通案内を再照合）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-03"
     },
     "published": true,
     "title": "クリスマスに訪れたいヨーロッパの街3選｜マーストリヒト・ストラスブール・ブルージュ",
     "category": "季節・文化",
-    "summary": "12月25日も屋台が開く街、年始までスケートができる街は？ 2026年の開催日、点灯、料金、駅からのアクセス、子どもの休憩場所を比べ、デュッセルドルフ発の日帰りと1泊のコースを紹介します。",
+    "summary": "年末年始に屋台とスケートを楽しめるブルージュ、屋台終了後も点灯とリンクが続くストラスブール、マーストリヒトの残高払い戻し期限。2026年冬の3都市の会期・料金・アクセスを日程別に比較します。",
     "status": "published",
     "published_at": "2026-11-29",
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-30",
     "canonical_url": "/germany/ja/living/europe-christmas-cities-from-nrw/",
     "tags": [
       "クリスマス",
@@ -10083,7 +10278,7 @@
       "子連れ",
       "NRW発"
     ],
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-30",
     "related_articles": [
       "strasbourg-weekend-trip",
       "brussels-weekend-trip",
@@ -10110,6 +10305,30 @@
       {
         "title": "www.visitbruges.be｜市観光局のマーケット案内",
         "url": "https://www.visitbruges.be/en/winter-glow/christmas-markets"
+      },
+      {
+        "title": "Visit Bruges｜大みそかの夜間交通と1月2・3日の割引券（2026年12月29日確認）",
+        "url": "https://www.visitbruges.be/en/winter-glow/mobility"
+      },
+      {
+        "title": "Visit Bruges｜1月30・31日のウミの行列（2026年12月29日確認）",
+        "url": "https://www.visitbruges.be/en/winter-glow/winter-giant"
+      },
+      {
+        "title": "Strasbourg｜大ツリー・街路照明・市庁舎演出の案内（2026年12月30日確認）",
+        "url": "https://noel.strasbourg.eu/fr/bienvenue-dans-la-feerie"
+      },
+      {
+        "title": "Strasbourg｜ロアン宮スケートリンクの営業・料金・手袋（2026年12月30日確認）",
+        "url": "https://noel.strasbourg.eu/w/la-patinoire"
+      },
+      {
+        "title": "Visit Bruges｜IJsgloedスケートリンクの営業・料金（2026年12月30日確認）",
+        "url": "https://www.visitbruges.be/en/winter-glow/ice-rink"
+      },
+      {
+        "title": "Magisch Maastricht｜会場設備FAQ（2026年12月30日確認）",
+        "url": "https://www.magischmaastrichtvrijthof.nl/veelgestelde-vragen"
       }
     ],
     "image": "/assets/img/living/europe-christmas-cities-from-nrw.webp",
@@ -10146,7 +10365,7 @@
       "NRW",
       "冬景色"
     ],
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "related_articles": [
       "nrw-nature-relax-guide",
       "rhine-river-relax-guide",
@@ -10181,6 +10400,10 @@
       {
         "title": "ヴィンターベルク観光局｜カーラー・アステンのライブカメラ",
         "url": "https://www.winterberg.de/service-kontakt/wetter-webcams/"
+      },
+      {
+        "title": "デュイスブルク北景観公園｜路面・車いす対応駐車区画・設備（2026年12月29日確認）",
+        "url": "https://www.landschaftspark.de/besucherinformationen/barrierfreiheit/"
       }
     ],
     "image": "/assets/img/living/nrw-winter-scenic-day-trips.webp",
@@ -10219,7 +10442,7 @@
       "冬休み",
       "元日"
     ],
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "related_articles": [
       "hamburg-weekend-trip",
       "cologne-family-trip",
@@ -10248,7 +10471,7 @@
         "url": "https://www.phantasialand.de/de/themenpark/oeffnungszeiten/"
       },
       {
-        "title": "www.phantasialand.de｜シャトル時刻表・臨時乗り場・駐車場",
+        "title": "www.phantasialand.de｜シャトル時刻表、無料条件、公共交通の代替経路・駐車場（2026年12月29日確認）",
         "url": "https://www.phantasialand.de/de/themenpark/informationen-und-anreise/anfahrt-und-shuttlebus/"
       },
       {
@@ -10264,7 +10487,7 @@
         "url": "https://www.stadtwerke-muenster.de/hilfe/mobilitaet/unser-fahrplan-zum-jahreswechsel"
       },
       {
-        "title": "www.miniatur-wunderland.de｜入場枠のカレンダー",
+        "title": "www.miniatur-wunderland.de｜通常券・セット券・宿泊券の販売枠（2026年12月29日確認）",
         "url": "https://www.miniatur-wunderland.de/tickets"
       },
       {
@@ -10310,6 +10533,34 @@
       {
         "title": "www.phantasialand.de｜通常の閉園ショー時刻",
         "url": "https://www.phantasialand.de/de/themenpark/faszinierende-shows/magic-symphony/"
+      },
+      {
+        "title": "アルヴェッター動物園｜車いす貸し出し・同伴者の無料入園・専用駐車場（2026年12月29日確認）",
+        "url": "https://www.allwetterzoo.de/de/besuch-planen/barrierefreiheit/"
+      },
+      {
+        "title": "ミニチュア・ワンダーランド｜ベビーカー・荷物預け・見学所要時間の公式FAQ（2026年12月30日確認）",
+        "url": "https://www.miniatur-wunderland.de/service/kontakt/kontaktformular-allgemeine-anfrage/"
+      },
+      {
+        "title": "ミニチュア・ワンダーランド｜車いすリフトの寸法・重量制限と別入口の案内（2026年12月30日確認）",
+        "url": "https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/barrierefreiheit"
+      },
+      {
+        "title": "ファンタジアラント｜Maus au Chocolatの利用条件（2026年12月30日確認）",
+        "url": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/maus-au-chocolat/"
+      },
+      {
+        "title": "ミニチュア・ワンダーランド｜英語日別営業カレンダー（個別時刻未確認）",
+        "url": "https://www.miniatur-wunderland.com/visiting/plan-your-visit/opening-hours/"
+      },
+      {
+        "title": "ミニチュア・ワンダーランド｜休暇中の混雑予測と事前予約推奨（2026年12月30日確認）",
+        "url": "https://www.miniatur-wunderland.de/besuchen/planen/wartezeiten/"
+      },
+      {
+        "title": "国際海事博物館｜元日の開館・家族料金・バリアフリー（2026年12月30日確認）",
+        "url": "https://imm-hamburg.de/preise-infos/"
       }
     ],
     "image": "/assets/img/living/germany-new-year-family-trips.webp",
@@ -10433,7 +10684,8 @@
       "reviewed_by": "J-Connect編集部（ニーダーエッガーの容量と表示価格）",
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-09"
-    }
+    },
+    "meta_title": "ドイツで選ぶクリスマスプレゼント15選｜予算5・10・25ユーロ別"
   },
   {
     "id": "L583",
@@ -11032,7 +11284,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/living/germany-year-end-sale-shopping/",
     "tags": [
@@ -11134,6 +11386,10 @@
       {
         "title": "同第11条｜値下げ前の最低価格と例外",
         "url": "https://www.gesetze-im-internet.de/pangv_2022/__11.html"
+      },
+      {
+        "title": "REWE｜デュッセルドルフ・Königsallee 60支店の特別営業時間",
+        "url": "https://www.rewe.de/marktseite/duesseldorf/1940078/rewe-markt-koenigsallee-60/"
       }
     ],
     "image_caption": "ミュンヘンのスーパーで売られていたクリスマス商品（2005年撮影）。記事の特売価格は2026年の公式情報に基づきます。",
@@ -11321,7 +11577,8 @@
         "title": "連邦保健省の健康情報：電子処方箋",
         "url": "https://gesund.bund.de/das-e-rezept"
       }
-    ]
+    ],
+    "meta_title": "ドイツの祝日に急病になったら｜112・116117と当番薬局の探し方"
   },
   {
     "id": "T023",
@@ -11471,7 +11728,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/namibia-travel-guide/",
@@ -11506,11 +11763,11 @@
         "url": "https://whc.unesco.org/en/list/1430/"
       },
       {
-        "title": "NWR：セスリム（2026年12月2日確認）",
+        "title": "NWR：セスリム（料金表を2026年12月30日確認）",
         "url": "https://www.nwr.com.na/resorts/sesriem-campsite/"
       },
       {
-        "title": "NWR：オカウクエジョ（2026年12月2日確認）",
+        "title": "NWR：オカウクエジョ（料金表を2026年12月30日確認）",
         "url": "https://www.nwr.com.na/resorts/okaukuejo-resort/"
       },
       {
@@ -11524,6 +11781,14 @@
       {
         "title": "ナミビア内務・移民・安全保障省：査証制度の概要・入国地点（2025年5月28日版、2026年12月27日確認）",
         "url": "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf"
+      },
+      {
+        "title": "NWR：公園入園料・保全料とゲート案内（2026年12月30日確認）",
+        "url": "https://www.nwr.com.na/park-entrance-and-conservation-fees-2/"
+      },
+      {
+        "title": "ナミビア環境・林業・観光省：2026年4月1日適用の公園料金表（2026年12月30日確認）",
+        "url": "https://www.nwr.com.na/wp-content/uploads/2026/10/Namibia-Park-Entrance-Fees-April-2026.pdf"
       }
     ],
     "url": "/germany/ja/living/namibia-travel-guide/",
@@ -11569,7 +11834,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/armenia-travel-guide/",
@@ -11618,6 +11883,22 @@
       {
         "title": "ドイツ外務省：二国間関係（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/armenien-node/201878-201878"
+      },
+      {
+        "title": "アルメニア歴史博物館：常設展の開館時間・料金（2026年12月30日確認）",
+        "url": "https://historymuseum.am/en/hours-and-admission/"
+      },
+      {
+        "title": "アルメニア歴史博物館：電子入場券の利用条件（2026年12月30日確認）",
+        "url": "https://historymuseum.am/en/buy-tickets-without-guide/"
+      },
+      {
+        "title": "アルメニア国立美術館：開館時間・料金（2026年12月30日確認）",
+        "url": "https://www.gallery.am/en/visit"
+      },
+      {
+        "title": "アルメニア国立美術館：アルメニア語版の開館時間（2026年12月30日確認）",
+        "url": "https://www.gallery.am/hy/visit"
       }
     ],
     "url": "/germany/ja/living/armenia-travel-guide/",
@@ -11663,7 +11944,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/kenya-travel-guide/",
@@ -11732,6 +12013,26 @@
       {
         "title": "ラムサール条約：ナイバシャ湖の登録資料（2026年12月27日確認）",
         "url": "https://rsis.ramsar.org/RISapp/files/RISrep/KE724RISformer_EN.pdf"
+      },
+      {
+        "title": "ケニア野生生物公社（KWS）：2025年10月の保全料金表・車両料金（PDF、2026年12月30日確認）",
+        "url": "https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf"
+      },
+      {
+        "title": "KWS：アンボセリ国立公園の料金（公式検索本文、2026年12月30日確認）",
+        "url": "https://kws.go.ke/park/amboseli-national-park/"
+      },
+      {
+        "title": "KWS：ナクル湖国立公園の料金（公式検索本文、2026年12月30日確認）",
+        "url": "https://kws.go.ke/park/lake-nakuru-national-park/"
+      },
+      {
+        "title": "KWS：ナイロビ国立公園の料金（公式検索本文、2026年12月30日確認）",
+        "url": "https://kws.go.ke/park/nairobi-national-park/"
+      },
+      {
+        "title": "マラ保全協会：マラ・トライアングルの入園券・支払い条件（2026年12月30日確認）",
+        "url": "https://www.maratriangle.org/conservation-fees-1"
       }
     ],
     "url": "/germany/ja/living/kenya-travel-guide/",
@@ -11777,7 +12078,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/turkey-travel-guide/",
@@ -11838,6 +12139,38 @@
       {
         "title": "ドイツ外務省：1961年労働者受入協定（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/aussenpolitik/anwerbeabkommen-2493338"
+      },
+      {
+        "title": "在イスタンブール日本国総領事館：年末年始の注意喚起（2026年12月28日発表、12月30日確認）",
+        "url": "https://www.istanbul.tr.emb-japan.go.jp/itpr_ja/11_000001_01927.html"
+      },
+      {
+        "title": "トルコ文化観光省：ギョレメ遺跡の営業時間（2026年12月30日確認）",
+        "url": "https://muze.gov.tr/muze-detay?DistId=GRM&sectionId=GRM01"
+      },
+      {
+        "title": "トルコ文化観光省：ギョレメ・暗闇の教会の料金表（PDF、2026年12月30日確認）",
+        "url": "https://muze.gov.tr/document/bakanlik_yonergesi_tr.pdf#page=38"
+      },
+      {
+        "title": "トルコ文化観光省：エフェソス遺跡の料金・営業時間（2026年12月30日確認）",
+        "url": "https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS01&lang=en"
+      },
+      {
+        "title": "トルコ文化観光省：エフェソス体験博物館の入場条件（2026年12月30日確認）",
+        "url": "https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS03&lang=en"
+      },
+      {
+        "title": "トルコ文化観光省：エフェソス斜面住居の別料金・営業時間（2026年12月30日確認）",
+        "url": "https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS02&lang=en"
+      },
+      {
+        "title": "トルコ文化観光省：ヒエラポリス・パムッカレの料金・営業時間（2026年12月30日確認）",
+        "url": "https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=en"
+      },
+      {
+        "title": "トルコ文化観光省：パムッカレの入口別閉鎖時刻（トルコ語、2026年12月30日確認）",
+        "url": "https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=tr"
       }
     ],
     "url": "/germany/ja/living/turkey-travel-guide/",
@@ -11884,7 +12217,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/egypt-travel-guide/",
@@ -11952,6 +12285,34 @@
       {
         "title": "DAI：エレファンティネ調査（2026年12月2日確認）",
         "url": "https://www.dainst.org/forschung/projekte/elephantine/5234"
+      },
+      {
+        "title": "エジプト観光・考古省：ギザ地区の入場券と対象外施設（2026年12月30日確認）",
+        "url": "https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau/"
+      },
+      {
+        "title": "EgyMonuments：ギザ地区の公式料金・最終入場（2026年12月30日確認）",
+        "url": "https://egymonuments.com/en/locations/details/Pyramids"
+      },
+      {
+        "title": "エジプト観光・考古省：クフ王の大ピラミッド内部券（2026年12月30日確認）",
+        "url": "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/"
+      },
+      {
+        "title": "EgyMonuments：カルナック神殿の公式料金・最終入場（2026年12月30日確認）",
+        "url": "https://egymonuments.com/details/KarnakTemple"
+      },
+      {
+        "title": "EgyMonuments：王家の谷の公式料金・最終入場（2026年12月30日確認）",
+        "url": "https://egymonuments.com/locations/details/ValleyOfKings"
+      },
+      {
+        "title": "EgyMonuments：公式購入窓口・払い戻し・決済（2026年12月30日確認）",
+        "url": "https://egymonuments.com/fAQ"
+      },
+      {
+        "title": "大エジプト博物館：公式予約・開催時間・入場条件（2026年12月30日確認）",
+        "url": "https://tickets.gem.eg/"
       }
     ],
     "url": "/germany/ja/living/egypt-travel-guide/",
@@ -11997,7 +12358,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/south-africa-travel-guide/",
@@ -12056,6 +12417,34 @@
       {
         "title": "独南ア関係（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/suedafrika-node/bilateral-208386"
+      },
+      {
+        "title": "テーブルマウンテン・ロープウェー：2026年7月〜2027年6月の料金（2026年12月30日確認）",
+        "url": "https://www.tablemountain.net/plan-your-visit/ticket-prices/"
+      },
+      {
+        "title": "テーブルマウンテン・ロープウェー：年末年始の事前購入・運行時間（2026年12月30日確認）",
+        "url": "https://www.tablemountain.net/our-blog/visiting-table-mountain-this-festive-season-book-your-cableway-tickets-online"
+      },
+      {
+        "title": "SANParks：ケープ・ポイントとボルダーズの2026–27年入園料（2026年12月30日確認）",
+        "url": "https://www.sanparks.org/parks/table-mountain/rates-entry-fees"
+      },
+      {
+        "title": "SANParks：ケープ半島の入園券条件（2026年12月30日確認）",
+        "url": "https://www.sanparks.org/tickets/faq.php"
+      },
+      {
+        "title": "ロベン島博物館：一般ツアー料金・出航時間（2026年12月30日確認）",
+        "url": "https://www.robben-island.org.za/tour-types/"
+      },
+      {
+        "title": "SANParks：クルーガー国立公園2026–27年入園料（2026年12月30日確認）",
+        "url": "https://www.sanparks.org/parks/kruger/rates-entry-fees"
+      },
+      {
+        "title": "SANParks：クルーガー日帰り予約・ゲート時刻（2026年12月30日確認）",
+        "url": "https://www.sanparks.org/parks/kruger/what-to-do/day-visits"
       }
     ],
     "url": "/germany/ja/living/south-africa-travel-guide/",
@@ -12101,7 +12490,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/tanzania-travel-guide/",
@@ -12145,6 +12534,26 @@
       {
         "title": "独タンザニア関係（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/tansania-node/bilateral/208668"
+      },
+      {
+        "title": "TANAPA：一般料金ページ（旧年度表示・2026年12月30日閲覧）",
+        "url": "https://tanzaniaparks.go.tz/tourism/visitor-information/tariff"
+      },
+      {
+        "title": "TANAPA：料金区分・予約規約（2026年12月30日確認）",
+        "url": "https://www.tanzaniaparks.go.tz/terms-and-conditions"
+      },
+      {
+        "title": "NCAA：公式サイト・予約窓口（2026年12月30日確認）",
+        "url": "https://www.ncaa.go.tz/"
+      },
+      {
+        "title": "Azam Marine：運航区間（2026年12月30日確認）",
+        "url": "https://azammarine.com/"
+      },
+      {
+        "title": "Azam Marine：運賃・手荷物・支払条件（2026年12月30日確認）",
+        "url": "https://azammarine.com/rates/"
       }
     ],
     "url": "/germany/ja/living/tanzania-travel-guide/",
@@ -12190,7 +12599,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/morocco-travel-guide/",
@@ -12234,6 +12643,22 @@
       {
         "title": "独モロッコ関係（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/bilaterale-beziehungen/224064"
+      },
+      {
+        "title": "モロッコ文化省：バイア宮殿の料金・開館（2026年12月30日確認）",
+        "url": "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia"
+      },
+      {
+        "title": "マジョレル庭園：一般料金・案内（2026年12月30日確認）",
+        "url": "https://www.jardinmajorelle.com/en/thegarden/"
+      },
+      {
+        "title": "マジョレル庭園：公式トップ・予約案内（2026年12月30日確認）",
+        "url": "https://www.jardinmajorelle.com/en/"
+      },
+      {
+        "title": "モロッコ国立博物館財団：アル・バタ博物館（2026年12月30日確認）",
+        "url": "https://www.fnm.ma/museums/44"
       }
     ],
     "url": "/germany/ja/living/morocco-travel-guide/",
@@ -12279,7 +12704,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/uae-travel-guide/",
@@ -12293,11 +12718,11 @@
     ],
     "official_sources": [
       {
-        "title": "日本外務省危険情報（2026年12月2日確認）",
+        "title": "日本外務省危険情報（2026年12月30日再確認）",
         "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T066.html"
       },
       {
-        "title": "ドイツ外務省（2026年12月2日確認）",
+        "title": "ドイツ外務省（2026年12月30日再確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/vereinigtearabischeemirate-node/vereinigtearabischeemiratesicherheit-202332"
       },
       {
@@ -12327,6 +12752,38 @@
       {
         "title": "独UAE関係（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/vereinigtearabischeemirate-node/bilaterale-beziehungen/202320"
+      },
+      {
+        "title": "ドバイ交通局：アブラの運賃（2026年12月30日確認）",
+        "url": "https://www.rta.ae/wps/portal/rta/ae/public-transport/marine/about-marine"
+      },
+      {
+        "title": "ドバイ交通局：CR1時刻・運賃（2026年12月30日確認）",
+        "url": "https://www.rta.ae/wps/portal/rta/ae/home/promotion/new-marine-routes-abra"
+      },
+      {
+        "title": "ドバイ交通局：アブラ時刻表（2026年12月30日確認）",
+        "url": "https://rta.ae/wps/portal/rta/ae/public-transport/timetable?lang=en"
+      },
+      {
+        "title": "ドバイ観光局：アル・シンダガ博物館（2026年12月24日確認、現行料金未確認）",
+        "url": "https://www.visitdubai.com/en/articles/dubais-top-11-cultural-locations"
+      },
+      {
+        "title": "シェイク・ザイード・グランド・モスク：公式FAQ（2026年12月30日確認）",
+        "url": "https://www.szgmc.gov.ae/en/worshippers/en-v-faqs"
+      },
+      {
+        "title": "シェイク・ザイード・グランド・モスク：予約案内（2026年12月30日閲覧、フォームエラー）",
+        "url": "https://www.szgmc.gov.ae/en/individual-booking"
+      },
+      {
+        "title": "ルーヴル・アブダビ：料金・展示室時間（2026年12月30日確認）",
+        "url": "https://www.louvreabudhabi.ae/en/visit-us"
+      },
+      {
+        "title": "UNESCO：アル・アインの文化遺産（2026年12月30日確認）",
+        "url": "https://whc.unesco.org/en/list/1343"
       }
     ],
     "url": "/germany/ja/living/uae-travel-guide/",
@@ -12372,7 +12829,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/jordan-travel-guide/",
@@ -12386,15 +12843,15 @@
     ],
     "official_sources": [
       {
-        "title": "日本外務省危険情報（2026年12月2日確認）",
+        "title": "日本外務省危険情報（2026年12月30日確認）",
         "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T073.html"
       },
       {
-        "title": "日本外務省入国（2026年12月2日確認）",
+        "title": "日本外務省入国（2026年12月30日確認）",
         "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_054.html"
       },
       {
-        "title": "ドイツ外務省（2026年12月2日確認）",
+        "title": "ドイツ外務省（2026年12月30日確認）",
         "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/jordaniensicherheit-218008"
       },
       {
@@ -12402,11 +12859,11 @@
         "url": "https://www.fra-airport.com/de/departures/RJ126-flight-status"
       },
       {
-        "title": "UNESCOペトラ（2026年12月2日確認）",
+        "title": "UNESCOペトラ（2026年12月30日確認）",
         "url": "https://whc.unesco.org/en/list/326/"
       },
       {
-        "title": "UNESCOワディラム（2026年12月2日確認）",
+        "title": "UNESCOワディラム（2026年12月30日確認）",
         "url": "https://whc.unesco.org/en/list/1377/"
       },
       {
@@ -12416,6 +12873,18 @@
       {
         "title": "独ヨルダン関係（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/bilaterale-beziehungen-218014"
+      },
+      {
+        "title": "ペトラ開発観光地域庁・公式入場券規約（2026年12月30日確認）",
+        "url": "https://petrapass.pdtra.gov.jo/"
+      },
+      {
+        "title": "Jordan Pass公式料金（2026年12月30日確認）",
+        "url": "https://jordanpass.jo/contents/Prices.aspx"
+      },
+      {
+        "title": "Jordan Pass公式FAQ（2026年12月30日確認）",
+        "url": "https://www.jordanpass.jo/Contents/FAQs.aspx"
       }
     ],
     "url": "/germany/ja/living/jordan-travel-guide/",
@@ -12461,7 +12930,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/botswana-travel-guide/",
@@ -12476,27 +12945,27 @@
     ],
     "official_sources": [
       {
-        "title": "ボツワナ観光局：気候（2026年12月2日確認）",
+        "title": "ボツワナ観光局：気候（2026年12月30日確認）",
         "url": "https://www.botswanatourism.co.bw/index.php/climate"
       },
       {
-        "title": "日本外務省（査証・旅券・家族旅行）（2026年12月2日確認）",
+        "title": "日本外務省（査証・旅券・家族旅行）（2026年12月30日確認）",
         "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_296.html"
       },
       {
-        "title": "ドイツ外務省（安全）（2026年12月2日確認）",
+        "title": "ドイツ外務省（安全）（2026年12月30日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/botsuana-node/botsuanasicherheit-219522"
       },
       {
-        "title": "UNESCO（オカバンゴ）（2026年12月2日確認）",
+        "title": "UNESCO（オカバンゴ）（2026年12月30日確認）",
         "url": "https://whc.unesco.org/en/list/1432/"
       },
       {
-        "title": "UNESCO（ツォディロ）（2026年12月2日確認）",
+        "title": "UNESCO（ツォディロ）（2026年12月30日確認）",
         "url": "https://whc.unesco.org/en/list/1021/"
       },
       {
-        "title": "ボツワナ観光局（チョベ）（2026年12月2日確認）",
+        "title": "ボツワナ観光局（チョベ）（2026年12月30日確認）",
         "url": "https://www.botswanatourism.co.bw/index.php/explore/chobe"
       },
       {
@@ -12514,6 +12983,18 @@
       {
         "title": "Ethiopian Airlines（就航地一覧）（2026年12月2日確認）",
         "url": "https://corporate.ethiopianairlines.com/AboutEthiopian/Destinations"
+      },
+      {
+        "title": "Mack Air・手荷物規約（2026年12月30日確認）",
+        "url": "https://mackair.co.bw/terms-and-conditions/"
+      },
+      {
+        "title": "ボツワナ観光局・セルフドライブとキャンプ（2026年12月30日確認）",
+        "url": "https://botswanatourism.co.bw/travel-info/self-drive-camping"
+      },
+      {
+        "title": "日本外務省・国別危険情報（2026年12月30日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_296.html"
       }
     ],
     "url": "/germany/ja/living/botswana-travel-guide/",
@@ -12559,7 +13040,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/zambia-travel-guide/",
@@ -12573,19 +13054,19 @@
     ],
     "official_sources": [
       {
-        "title": "日本外務省（2026年12月2日確認）",
+        "title": "日本外務省（2026年12月30日部分確認）",
         "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_104.html"
       },
       {
-        "title": "ドイツ外務省（2026年12月2日確認）",
+        "title": "ドイツ外務省（2026年12月30日部分確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/sambia-node/sambiasicherheit/208606"
       },
       {
-        "title": "UNESCO（2026年12月2日確認）",
+        "title": "UNESCO（2026年12月30日部分確認）",
         "url": "https://whc.unesco.org/en/list/509/"
       },
       {
-        "title": "Zambia Tourism Agency（2026年12月2日確認）",
+        "title": "Zambia Tourism Agency（2026年12月30日部分確認）",
         "url": "https://www.zambia.travel/southluangwanp.html"
       },
       {
@@ -12599,6 +13080,38 @@
       {
         "title": "料理の補足資料（非公的・優先度低）（2026年12月2日確認）",
         "url": "https://www.welcometozambia.com/local_cuisines/nshima"
+      },
+      {
+        "title": "Proflight Zambia（ムフウェ路線・2026年12月30日確認）",
+        "url": "https://proflight-zambia.com/flights/flights-to-mfuwe/"
+      },
+      {
+        "title": "Proflight Zambia（リビングストン路線・2026年12月30日確認）",
+        "url": "https://proflight-zambia.com/flights/flights-to-livingstone/"
+      },
+      {
+        "title": "Proflight Zambia（手荷物規定・2026年12月30日確認）",
+        "url": "https://proflight-zambia.com/planning/baggage/"
+      },
+      {
+        "title": "ザンベジ川管理機構（流量観測・2026年12月30日確認）",
+        "url": "https://www.zambezira.org/hydrology/river-flows"
+      },
+      {
+        "title": "ザンビア観光局（ビクトリア滝・2026年12月30日確認）",
+        "url": "https://www.zambia.travel/victoriafalls.html"
+      },
+      {
+        "title": "ザンビア入管（KAZA UNIVISA・2026年12月30日確認）",
+        "url": "https://www.zambiaimmigration.gov.zm/kaza-univisa/"
+      },
+      {
+        "title": "在ジンバブエ日本大使館（査証・2026年12月30日確認）",
+        "url": "https://www.zw.emb-japan.go.jp/itpr_ja/visa.html"
+      },
+      {
+        "title": "日本外務省（地域別危険情報・2026年12月30日確認）",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T042.html"
       }
     ],
     "url": "/germany/ja/living/zambia-travel-guide/",
@@ -12995,7 +13508,8 @@
       }
     ],
     "image_caption": "AI生成の編集イメージ。冬の住宅街でクリスマスツリーを回収場所に運ぶ住民。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "NRWのクリスマスツリー回収2027｜デュッセルドルフ・ケルン・ボンの調べ方"
   },
   {
     "id": "L591",

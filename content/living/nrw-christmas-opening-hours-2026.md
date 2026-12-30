@@ -7,9 +7,9 @@ summary: "2026年12月24日〜2027年1月3日のNRWの店舗営業日と、年�
 status: "published"
 published: true
 published_at: "2026-10-28"
-updated_at: "2026-12-28"
-last_verified: "2026-12-15"
-next_review: "2027-01-02"
+updated_at: "2026-12-30"
+last_verified: "2026-12-30"
+next_review: "2027-01-04"
 canonical_url: "/germany/ja/living/nrw-christmas-opening-hours-2026/"
 article_standard: "2026-11"
 tags: ["クリスマス", "NRW", "営業時間", "買い物", "休暇", "年末年始", "子育て"]
@@ -41,19 +41,24 @@ official_sources:
     url: "https://www.dus.com/de-de/shoppen-und-genie%C3%9Fen/shops/rewe-city"
   - title: "デュッセルドルフ市：12月24日〜1月1日の市役所・公共施設の運用"
     url: "https://www.duesseldorf.de/umweltamt/aktuell/detailseite/newsdetail/zwischen-weihnachten-und-neujahr-ist-die-stadtverwaltung-eingeschraenkt-im-dienst-15"
+  - title: "NRW州：店舗営業時間施行規則（LadenöffnungsVO §2、祝日の国際空港販売対象）"
+    url: "https://recht.nrw.de/lrgv/rechtsverordnung/24072020-verordnung-zur-durchfuehrung-des-gesetzes-zur-regelung-der/"
+meta_title: "NRWのクリスマス2026｜スーパーの休業日と薬局・交通の確認方法"
 ---
 
 # ドイツのクリスマス休暇前の準備チェックリスト2026｜NRWのスーパー・薬局・営業時間
 
 2026年のクリスマスは、ドイツのNRW州で12月25日（金）から27日（日）まで一般の店舗が原則休業する3日間にあたります。子どものいる家庭や旅行する人は、買い物だけでなく薬・保育、交通、留守宅の準備も前もって進めると安心です。家族で分担できるチェックリストと営業日の確認方法をまとめました。
 
+年末年始にも使えるのが、店舗ページの「Sonderöffnungszeiten」という項目です。通常の曜日別営業時間とは別に、12月24日と31日の案内がそれぞれ出ていないか確認してください。
+
 ## まず結論
 
 12月27日から読む方へ：28〜30日の営業日に必要な食品や普段の消耗品を買い足し、1月1日の祝日に備えましょう。NRWの12月31日（木）は法定祝日ではなく、12月24日のような一律14時の上限はありません。ただし、店舗が独自に早く閉めることがあります。1月2日（土）は通常営業が基本で、3日（日）は原則休業です。支店公式ページの対象日と閉店時刻を確認して、買い物の予定を決めてください。
 
-薬局の当番を調べるときは、アポネットの詳細検索（Erweiterte Suche）で郵便番号・日付を指定します。検索距離は直線距離で、当番も急に変わる場合があります。必要な薬の在庫と移動経路を出発前に確認しましょう。
+薬局の当番を調べるときは、アポネットの詳細検索（Erweiterte Suche）で郵便番号・日付を指定します。検索距離は直線距離で、当番も急に変わる場合があります。当番時は通常営業時のように不足薬を卸業者から追加注文できない場合があるので、必要な薬の在庫と移動経路を出発前に確認しましょう。
 
-年越しの公共交通：ラインバーンの公式案内では、12月31日は土曜ダイヤが基本で、夜21時から翌朝5時まで多くのバス路線で特別ダイヤを運行する予定です。1月1日は日曜ダイヤに切り替わります。12月28〜30日も学校休暇中のため、利用する路線の時刻を確認してください。行きと帰りの検索日が変わることに注意し、出発直前にもう一度調べましょう。
+年越しの公共交通：ラインバーンの公式案内では、12月31日は土曜ダイヤが基本で、夜21時から翌朝5時まで多くのバス路線で特別ダイヤを運行する予定です。夜間のNachtExpressではU76がKrefeld, Rheinstraßeまで延長され、U79はデュイスブルクまで30分間隔で運行する案内です。1月1日は日曜ダイヤに切り替わります。12月28〜30日も学校休暇中のため、利用する路線の時刻を確認してください。行きと帰りの検索日が変わることに注意し、出発直前にもう一度調べましょう。
 
 **12月23日〜1月3日：NRWのスーパーはいつ開く？**
 
@@ -72,11 +77,11 @@ official_sources:
 | 1月2日（土） | 通常営業が基本 | 日曜の分も必要なものを買う |
 | 1月3日（日） | 日曜・原則休業 | 例外店舗・当番薬局を確認 |
 
-対象はNRW州です。他州へ出かける場合は目的地の州法・店舗の公式サイトも確認してください。駅・空港やガソリンスタンド等に例外営業がある場合も、通常のスーパーと品ぞろえや営業時間は異なります。NRW州法では駅・空港の店舗も24日は原則17時までで、日曜・祝日は主に旅行用品として認められた品目が対象です。「駅なら通常のスーパーと同じ物を終日買える」とは考えず、店舗ごとの案内を確認してください。
+対象はNRW州です。他州へ出かける場合は目的地の州法・店舗の公式サイトも確認してください。駅・空港やガソリンスタンド等に例外営業がある場合も、通常のスーパーと品ぞろえや営業時間は異なります。NRW州の店舗営業時間法第9条では駅・空港の店舗も12月24日は原則17時までで、日曜・祝日の旅行用品販売には例外があります。指定された国際空港ではさらに日用品や贈答品の販売も認められます。州の施行規則（LadenöffnungsVO §2）はデュッセルドルフ、ケルン／ボン、ミュンスター／オスナブリュックを指定しています。「駅なら通常のスーパーと同じ物を終日買える」とは考えず、店舗ごとの案内を確認してください。
 
 ### デュッセルドルフで年越し・元日に買い足しが必要になったら
 
-一般のスーパーは元日休業が基本ですが、空港など例外営業の候補もあります。デュッセルドルフ空港のREWE Cityは到着階の一般区域にあり、飛行機に乗らなくてもアクセスできる店舗です。12月28日に空港と支店の公式案内を照合したところ、12月31日は双方とも5:00〜22:00でした。1月1日は空港の特別時間表が6:00〜22:00、REWE支店の案内が5:00〜24:00と異なります。元日に利用するなら共通する6:00〜22:00を目安にし、それ以外の時間は店舗に直接確認しましょう。在庫や道路・電車の運行状況は別途確認が必要です。
+一般のスーパーは元日休業が基本ですが、空港など例外営業の候補もあります。デュッセルドルフ空港のREWE Cityは到着階の一般区域にあり、飛行機に乗らなくてもアクセスできる店舗です。12月30日に空港と支店の公式案内を再照合したところ、12月31日は双方とも5:00〜22:00でした。1月1日は空港の特別時間表が6:00〜22:00、REWE支店の案内が5:00〜24:00と異なります。元日に利用するなら共通する6:00〜22:00を目安にし、それ以外の時間に行く必要がある場合は、両公式ページに掲載されている店舗の連絡先で直接確認しましょう。在庫や道路・電車の運行状況は別途確認が必要です。
 
 空港への移動に時間・運賃や駐車費用がかかることもあるので、近所の支店で12月30日までに揃える方が便利な場合も多いです。デュッセルドルフ市内の大晦日の支店別例は[年末セールと営業時間ガイド](/germany/ja/living/germany-year-end-sale-shopping/)を参考にしてください。
 
@@ -180,15 +185,17 @@ official_sources:
 
 ## 公式情報・参考ソース
 
-- [NRW州：店舗営業時間法（LÖG NRW）](https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/)（2026年12月27日確認）
-- [NRW州：日曜・祝日法](https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/)（2026年12月27日確認）
-- [NRW州教育省：学校休暇](https://bass.schule.nrw/191.htm)（2026年12月27日確認）
-- [アポネット：薬局の緊急当番検索](https://www.aponet.de/notdienstsuche)（2026年12月27日確認）
-- [ラインバーン：運行案内](https://www.rheinbahn.de/)（2026年11月29日確認）
-- [ドイツ鉄道：公式アプリ](https://int.bahn.de/en/booking-information/db-navigator)（2026年11月29日確認）
+- [NRW州：店舗営業時間法（LÖG NRW）](https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw/)（2026年12月30日確認）
+- [NRW州：日曜・祝日法](https://recht.nrw.de/lrgv/gesetz/01012000-bekanntmachung-der-neufassung-des-gesetzes-ueber-die-sonn-und-feiertage/)（2026年12月30日確認）
+- [NRW州教育省：学校休暇](https://bass.schule.nrw/191.htm)（2026年12月30日確認）
+- [アポネット：薬局の緊急当番検索](https://www.aponet.de/notdienstsuche)（2026年12月30日確認）
+- [ラインバーン：運行案内](https://www.rheinbahn.de/)（2026年12月30日確認）
+- [ドイツ鉄道：公式アプリ](https://int.bahn.de/en/booking-information/db-navigator)（2026年12月30日確認）
 
-- [ラインバーン：クリスマス・大晦日・元日の特別ダイヤ](https://www.rheinbahn.de/fahren/verbindungen/weihnachten)（2026年12月27日確認）
-- [デュッセルドルフ空港：年末年始の店舗別特別営業時間](https://www.dus.com/de-de/shoppen-und-genie%C3%9Fen/%C3%B6ffnungszeiten-an-den-feiertagen)（2026年12月28日確認）
-- [REWE：デュッセルドルフ空港店の特別営業時間](https://www.rewe.de/marktseite/duesseldorf/1940223/rewe-markt-zentralgebaeude-terminal-ring-1/)（2026年12月28日確認）
-- [デュッセルドルフ空港：REWE Cityの所在地・店舗情報](https://www.dus.com/de-de/shoppen-und-genie%C3%9Fen/shops/rewe-city)（2026年12月28日確認）
-- [デュッセルドルフ市：12月24日〜1月1日の市役所・公共施設の運用](https://www.duesseldorf.de/umweltamt/aktuell/detailseite/newsdetail/zwischen-weihnachten-und-neujahr-ist-die-stadtverwaltung-eingeschraenkt-im-dienst-15)（2026年12月28日確認）
+- [ラインバーン：クリスマス・大晦日・元日の特別ダイヤ](https://www.rheinbahn.de/fahren/verbindungen/weihnachten)（2026年12月30日確認）
+- [デュッセルドルフ空港：年末年始の店舗別特別営業時間](https://www.dus.com/de-de/shoppen-und-genie%C3%9Fen/%C3%B6ffnungszeiten-an-den-feiertagen)（2026年12月30日確認）
+- [REWE：デュッセルドルフ空港店の特別営業時間](https://www.rewe.de/marktseite/duesseldorf/1940223/rewe-markt-zentralgebaeude-terminal-ring-1/)（2026年12月30日確認）
+- [デュッセルドルフ空港：REWE Cityの所在地・店舗情報](https://www.dus.com/de-de/shoppen-und-genie%C3%9Fen/shops/rewe-city)（2026年12月30日確認）
+- [デュッセルドルフ市：12月24日〜1月1日の市役所・公共施設の運用](https://www.duesseldorf.de/umweltamt/aktuell/detailseite/newsdetail/zwischen-weihnachten-und-neujahr-ist-die-stadtverwaltung-eingeschraenkt-im-dienst-15)（2026年12月30日確認）
+
+- [NRW州：店舗営業時間施行規則（LadenöffnungsVO §2、祝日の国際空港販売対象）](https://recht.nrw.de/lrgv/rechtsverordnung/24072020-verordnung-zur-durchfuehrung-des-gesetzes-zur-regelung-der/)（2026年12月30日確認）

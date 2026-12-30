@@ -48,6 +48,10 @@ official_sources:
     url: "https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester"
   - title: "KVB｜大晦日のシェア車両の貸出・返却制限（12月28日確認）"
     url: "https://www.kvb.koeln/unternehmen/presse/pressemitteilungen.html?view=1903"
+  - title: "ケルン警察｜12月29日発表の大晦日の混雑・集会案内"
+    url: "https://embed.presseportal.de/de/12415/article/6418013"
+  - title: "ケルン市｜12月9日付大聖堂周辺の携帯禁止時間の変更・工事案内"
+    url: "https://www.stadt-koeln.de/mediaasset/content/bekanntmachungen/2026/2026.12.09_0230-01_av_erweiterung_mitfuehrverbot_pyrotechnik_uhrzeit-domumgebung.pdf"
 related_articles: ["germany-events-2027", "germany-public-holidays-by-state", "nrw-christmas-opening-hours-2026", "germany-new-year-family-trips", "christmas-new-year-greetings"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -59,7 +63,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/columns/germany-silvester-fireworks-rules/"
 official_url: "https://www.duesseldorf.de/stadtrecht/3/32/2023"
@@ -67,6 +71,7 @@ image: "/assets/img/events/germany-silvester-fireworks-rules-photo-20261202.webp
 image_alt: "川沿いのヨーロッパの街の夜空を彩る大晦日の花火のイメージ"
 image_caption: "AI生成の編集イメージ。川沿いのヨーロッパの街の夜空を彩る大晦日の花火のイメージ。"
 image_credit: "J-Connect"
+meta_title: "デュッセルドルフとケルンの年越し2026–27｜花火規制の地図とイベント"
 ---
 
 # ドイツの年越し2026–27｜デュッセルドルフ・ケルンの大晦日イベント、花火規制とSilvesterの過ごし方
@@ -76,6 +81,8 @@ image_credit: "J-Connect"
 両市には花火を持ち込めない区域があります。ケルンの大聖堂周辺は種類を問わず携帯禁止で、デュッセルドルフ旧市街の指定区域はF2が対象です。出発前に公式の区域図と時間を確認してください。
 
 ドイツで12月31日を指す言葉が **Silvester（ジルヴェスター／大晦日）**、1月1日は **Neujahr（元日）**。街に繰り出すほか、家でチーズを焼きながら食卓を囲み、短い喜劇を見て年を越す楽しみ方もあります。
+
+年越しの集合場所を決めるときは、市の案内でMitführverbot（持ち込み禁止）とAbbrennverbot（打ち上げ禁止）を区別し、対象区域と開始時刻を一緒に確認してください。
 
 ## 外で過ごすなら｜2026年12月31日のイベント早見表
 
@@ -155,6 +162,8 @@ image_credit: "J-Connect"
 ケルン：KVBの路面電車は夕方の15分間隔を翌2時15分ごろまで延長し、その後は夜間30分間隔の予定です。KVBによると、ドイツァー橋（Deutzer Brücke）の路面電車は22時30分〜翌1時30分に運行が分断される可能性があり、対象は1・7・9番です。ライン川を渡る際は運行案内を確認し、3・4番（Neumarkt／Bf Deutz/Messeで乗り換え）も候補にしてください。 バス132・133番は翌1時45分まで15分間隔、その後は132番のみ30分間隔です。
 
 市の規制案内によると、ホーエンツォレルン橋は31日18時から歩行者・自転車の通行が両方向とも禁止されます。ドイツァー橋は20時ごろからHeumarkt方面の自動車通行が止まり、混雑次第で歩行者・自転車と橋の南側も規制されます。車・徒歩・路面電車では規制時間が異なります。シェア自転車や電動キックボードなども大聖堂・旧市街、Deutzの川辺、対象の橋周辺で貸出・返却が制限されます。移動の直前に公式の規制地図と乗換案内を確認してください。
+
+12月29日のケルン警察の発表では、大晦日夕方の市内で届出のあった集会も予定されており、中心部の混雑が見込まれています。警察は集会に関する妨害の計画を把握していないと説明しています。また、市によると大聖堂広場北側は工事で通り抜けできません。駅や会場へ向かう際は現地の誘導に従い、混雑状況に応じてゆとりのある経路・到着時刻を選んでください。
 
 [Rheinbahn｜年末年始の運行情報](https://www.rheinbahn.de/fahren/verbindungen/weihnachten) · [KVB｜年末年始の運行情報](https://www.kvb.koeln/aktuelles/weihnachten.html) · [ケルン市の通行規制地図](https://www.stadt-koeln.de/verkehrssicherheit/sperrungen-silvester) · [KVBのシェア車両制限](https://www.kvb.koeln/unternehmen/presse/pressemitteilungen.html?view=1903)
 

@@ -42,7 +42,7 @@ official_sources:
     url: "https://www.dvb.de/de-de/meta/aktuelle-meldungen/adventsverkehr-2026"
   - title: "シュタルホーフ：12月27〜30日のラウネヒテ演目（2026年12月27日確認）"
     url: "https://www.mittelalter-weihnacht.de/mittelater-weihnacht/programm/rauhnaechte"
-  - title: "VVO・DVB：大晦日の路面電車迂回・年越し運行（2026年12月28日確認）"
+  - title: "VVO・DVB：大晦日の特別ダイヤ・路面電車迂回・年越し運行（2026年12月30日確認）"
     url: "https://www.vvo-online.de/de/fahrplan/fahrplanaenderungen?id=25263"
 related_articles: ["german-stollen-guide", "german-christmas-pyramid-erzgebirge", "christmas-market-phrases", "germany-bread-guide", "gluehwein-christmas-market-guide", "germany-train-travel-guide", "germany-christmas-markets-2026", "nuremberg-christkindlesmarkt-2026-guide"]
 city: "ドレスデン"
@@ -54,7 +54,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/dresden-striezelmarkt-2026-guide/"
 official_url: "https://striezelmarkt.dresden.de/de/"
@@ -386,7 +386,7 @@ Dresden Hbfから北へ歩いて入り、そのまま①へ向かいやすい位
 
 ③のクリスマス後はラウネヒテです。12月31日の④は終了時刻が特別なため、訪問前に当日の開始・プログラムも主催者で確認してください。年末の交通は市場の営業時間に合わせて動くとは限らないので、帰路を先に調べておきましょう。[②の日別時間](https://www.weihnachtsmarkt-dresden-neumarkt.de/advent-auf-dem-neumarkt) ／ [③の別期間プログラム](https://www.mittelalter-weihnacht.de/oeffnungszeiten) ／ [④の年越し営業](https://augustusmarkt.de/de/der-markt.html)
 
-大晦日の②・④からの帰りは、アウグストゥス橋（Augustusbrücke）と劇場広場（Theaterplatz）の路面電車規制に注意してください。12月31日22時30分〜翌2時30分に3・4・7・9番が迂回し、橋のたもとのNeustädter Markt (Augustusbrücke)とTheaterplatzの停留所は利用できません。年越しの23時45分〜翌0時15分ごろには運行休止も予定されており、年明けにPostplatzで各路線が接続する最初の時刻は2時45分です。時刻表検索には迂回がまだ反映されていない場合があるため、運行変更ページも確認してください。④に滞在する場合は、Dresden-Neustadt駅側への帰り方を先に調べ、②と④を結ぶ橋では路面電車と徒歩の通行規制を混同しないようにしましょう。 [VVOの大晦日・年末年始の運行変更](https://www.vvo-online.de/de/fahrplan/fahrplanaenderungen?id=25263)
+大晦日の②・④からの帰りは、アウグストゥス橋（Augustusbrücke）と劇場広場（Theaterplatz）の路面電車規制に注意してください。12月31日は21時ごろまで土曜ダイヤが基本ですが、3・4・7・9・11番のトラムと62番のバスは15分間隔です。22時30分ごろから翌2時ごろは多くのトラム・バスが30分間隔となり、トラム3・7・9・12番は15分間隔です。70・78番のバスは23時ごろまでなので、利用予定なら市場の閉場時刻まで待たずに帰路を確認しましょう。12月31日22時30分〜翌2時30分に3・4・7・9番が迂回し、橋のたもとのNeustädter Markt (Augustusbrücke)とTheaterplatzの停留所は利用できません。年越しの23時45分〜翌0時15分ごろには運行休止も予定されており、年明けにPostplatzで各路線が接続する最初の時刻は2時45分です。時刻表検索には迂回がまだ反映されていない場合があるため、運行変更ページも確認してください。④に滞在する場合は、Dresden-Neustadt駅側への帰り方を先に調べ、②と④を結ぶ橋では路面電車と徒歩の通行規制を混同しないようにしましょう。 [VVOの大晦日・年末年始の運行変更](https://www.vvo-online.de/de/fahrplan/fahrplanaenderungen?id=25263)
 
 12月27〜30日の主催者発表では、毎日16時から幻灯のグリム童話と宮殿外壁の照明、16時30分から悪魔に扮した出演者が中庭を巡る演目が予定されています。18時・20時15分には音楽演目もあります。短い家族旅行なら②で早めに食事を済ませ、③の童話までを目標にすると回りやすくなります。1月の演目は同じと決めつけず、当日のプログラムを確認してください。
 
@@ -437,4 +437,4 @@ Dresden Hbfから北へ歩いて入り、そのまま①へ向かいやすい位
 ### 次の旅・関連記事
 関連記事：[ドイツのクリスマスマーケット日程一覧](/germany/ja/events/germany-christmas-markets-2026/) ／ [ニュルンベルクのクリスマスマーケット](/germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/) ／ [シュトゥットガルトのクリスマスマーケット](/germany/ja/events/stuttgart-christmas-market-2026-guide/) ／ [フランクフルトのクリスマスマーケット](/germany/ja/events/frankfurt-christmas-market-2026-guide/)
 
-開催情報・料金・プログラムは2026年12月6日に確認した範囲を基にしています。12月27日には②・③・④の年末年始の日程、③の入場料と12月27〜30日の演目を追加確認しました。12月28日には大晦日のドレスデン市内の路面電車迂回と深夜運行を追加確認しました。臨時変更や当日の空き状況は、下記の市・主催者の案内を優先してください。
+開催情報・料金・プログラムは2026年12月6日に確認した範囲を基にしています。12月27日には②・③・④の年末年始の日程、③の入場料と12月27〜30日の演目を追加確認しました。12月28日には大晦日のドレスデン市内の路面電車迂回と深夜運行を追加確認しました。12月30日には大晦日の時間帯別の運転間隔と一部バスの終了時刻を追加確認しました。臨時変更や当日の空き状況は、下記の市・主催者の案内を優先してください。

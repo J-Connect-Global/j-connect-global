@@ -104,6 +104,7 @@ official_sources:
   - title: "t-onlineのデュッセルドルフ取材（2026年12月14日確認）"
     url: "https://duesseldorf.t-online.de/region/duesseldorf/id_101537052/weihnachtsmarkt-in-duesseldorf-gluehwein-fuenf-euro-doch-es-gibt-ausnahmen.html"
     group: "prices"
+meta_title: "ドイツのクリスマスマーケットで何を食べる？屋台の料理・お菓子と注文例"
 ---
 
 # ドイツのクリスマスマーケット屋台グルメ図鑑｜食べ物・お菓子・グリューワイン
@@ -113,6 +114,8 @@ official_sources:
 写真の下に、各地で見かける定番、アドベントから冬にかけて目立つもの、地域や特定の会場の名物の目安を添えています。小規模な市場も含め、出店とメニューは会場・年・日によって変わります。訪問前に、主催者サイトのAussteller（出店一覧）かMarktplan（会場図）を確認してください。
 
 写真には料理や飲み物の見た目が分かる参考写真も使っています。AI生成の参考画像は各画像に表示しています。掲載された器、盛り付け、マグのデザインは屋台によって異なります。
+
+温かいものを二人で分けるなら、じゃがいもを焼いたReibekuchenの屋台で「Wie viele sind in einer Portion?」と聞くと、1皿に何枚入るか分かります。添えるりんごソースはApfelmusです。
 
 ## 肉・魚の屋台料理
 

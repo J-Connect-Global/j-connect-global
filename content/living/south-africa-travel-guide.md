@@ -9,7 +9,7 @@ summary: "南アフリカのケープタウン、ケープ半島、サファリ�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/south-africa-travel-guide/"
@@ -40,6 +40,20 @@ official_sources:
     url: "https://whc.unesco.org/en/list/916/"
   - title: "独南ア関係（2026年12月2日確認）"
     url: "https://www.auswaertiges-amt.de/de/service/laender/suedafrika-node/bilateral-208386"
+  - title: "テーブルマウンテン・ロープウェー：2026年7月〜2027年6月の料金（2026年12月30日確認）"
+    url: "https://www.tablemountain.net/plan-your-visit/ticket-prices/"
+  - title: "テーブルマウンテン・ロープウェー：年末年始の事前購入・運行時間（2026年12月30日確認）"
+    url: "https://www.tablemountain.net/our-blog/visiting-table-mountain-this-festive-season-book-your-cableway-tickets-online"
+  - title: "SANParks：ケープ・ポイントとボルダーズの2026–27年入園料（2026年12月30日確認）"
+    url: "https://www.sanparks.org/parks/table-mountain/rates-entry-fees"
+  - title: "SANParks：ケープ半島の入園券条件（2026年12月30日確認）"
+    url: "https://www.sanparks.org/tickets/faq.php"
+  - title: "ロベン島博物館：一般ツアー料金・出航時間（2026年12月30日確認）"
+    url: "https://www.robben-island.org.za/tour-types/"
+  - title: "SANParks：クルーガー国立公園2026–27年入園料（2026年12月30日確認）"
+    url: "https://www.sanparks.org/parks/kruger/rates-entry-fees"
+  - title: "SANParks：クルーガー日帰り予約・ゲート時刻（2026年12月30日確認）"
+    url: "https://www.sanparks.org/parks/kruger/what-to-do/day-visits"
 ---
 
 # ドイツからの南アフリカ旅行ガイド｜ケープタウン・ガーデンルート・サファリの選び方
@@ -81,6 +95,23 @@ official_sources:
 
 ロベン島は、政治犯の収容施設などを通じて、人種隔離政策と民主化の歴史を学ぶ場所です。美しい港の風景と同じ旅の中で、社会の背景を理解する時間を設けると南アフリカの見え方が変わります。訪問可否・船便・見学条件は運営者の当日案内を確認してください。[ロベン島](https://www.google.com/maps/search/?api=1&query=Robben+Island)
 
+### 2026年12月30日に部分確認したケープタウン周辺の料金
+
+外国籍の成人旅行者向けの通常料金を南アフリカ・ランド（ZAR）で比較します。ケーブルカー料金は2026年7月1日〜2027年6月30日、SANParksの料金は2026年11月1日〜2027年10月31日の公表額です。ロベン島は確認時点の一般ツアー料金です。
+
+| 見学先 | 成人1人 | 予約・別料金の注意 |
+| --- | --- | --- |
+| テーブルマウンテンのロープウェー往復（オンライン） | 475 ZAR | 天候で運休するため事前に運行確認 |
+| ケープ・ポイント | 592 ZAR | 灯台方面のケーブル式登山鉄道は別料金 |
+| ボルダーズ | 282 ZAR | ビーチへの入場を含む |
+| ロベン島一般ツアー | 600 ZAR | 船便を含め約3.5時間、天候・需要次第 |
+
+成人2人でこの4施設を各1回利用する場合は合計3,898 ZARです。送迎、飲食、追加の乗り物などは含みません。
+
+ロープウェー運営者の年末年始案内では2026年12月15日から通常券とFast Track券は下駅に着く前に公式オンライン経路で購入する必要があります。2027年1月31日までの延長運行は天候が許せば上り始発7:30、上り最終20:00、下り最終21:00です。未使用券の有効期間は7日間と案内されていますが、旅行日とその券種の条件、運休時の手続きを予約画面で確認してください。
+
+ロベン島の一般ツアーはV&Aウォーターフロントのネルソン・マンデラ・ゲートウェイから出航します。9月1日〜4月30日の繁忙期には9:00、11:00、13:00、15:00が案内されていますが、旅行日の空席と運航を確認し、山の見学と無理に同じ日に詰め込まないようにしましょう。ケープ・ポイントとボルダーズの入園券は各1回入場用で、オンライン購入でも混雑時の入場が保証されるわけではありません。
+
 ![低い草むらから顔を出す2羽のペンギン](/assets/images/living/south-africa-editorial-003.webp "南アフリカで撮影したペンギン（2013年撮影）（撮影：J-Connect編集部）")
 
 ![岬の展望地点から見下ろす海岸と白波](/assets/images/living/south-africa-editorial-008.webp "ケープ半島の海岸風景（2013年撮影）（撮影：J-Connect編集部）")
@@ -110,6 +141,10 @@ official_sources:
 クルーガー国立公園を中心にする場合は、到着日から遠距離を走らず、入園地点と宿泊キャンプを先に選びます。国立公園内の滞在と私営保護区のロッジでは、料金に含まれる食事・車・ガイドが違います。「1泊料金」だけで比較せず、観察ドライブと送迎を含む総額を確認しましょう。[クルーガー国立公園](https://www.google.com/maps/search/?api=1&query=Kruger+National+Park)
 
 SANParksは4〜9月を乾季として案内し、植生が薄くなり水場に動物が集まりやすいと説明しています。朝晩は冷えるため、南半球の冬のサファリには防寒着も必要です。ケープの夏の海岸旅行と、内陸の冬の動物観察では季節の選び方が異なります。
+
+2026年11月1日〜2027年10月31日のクルーガー国立公園の外国籍成人向け自然保護入園料は1人1日692 ZAR（12歳以上）、2〜11歳は345 ZARです。成人2人が3日分の入園料を支払う例では4,152 ZARとなり、宿泊、予約料、ガイド付きドライブ、食事は別です。宿泊・アクティビティ予約には1%の地域社会基金が加算されます。
+
+日帰り訪問は人数上限があり、入園料とは別に事前予約を受け付けています。SANParksのゲート案内では12〜1月の外部入園ゲートは5:30開門、全ゲート18:30閉門、6〜7月は外部入園ゲート6:00開門、全ゲート17:30閉門です。出発前に選んだゲートの時刻、当日の案内、入園書類を確認し、閉門前に余裕を持って戻れるルートを決めてください。
 
 ## 食文化とドイツとのつながり
 
@@ -150,7 +185,7 @@ SANParksは4〜9月を乾季として案内し、植生が薄くなり水場に�
 
 ## 公式情報・確認日
 
-以下は2026年12月2日確認。
+初回資料は2026年12月2日確認。料金・予約条件とゲート時刻は2026年12月30日に部分確認しました。
 - [日本外務省](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_122.html)
 - [ドイツ外務省](https://www.auswaertiges-amt.de/de/reiseundsicherheit/suedafrikasicherheit-208400)
 - [Lufthansa CPT](https://www.lufthansa.com/lhg/de/de/o-d/cy-cy/frankfurt-kapstadt)
@@ -162,6 +197,13 @@ SANParksは4〜9月を乾季として案内し、植生が薄くなり水場に�
 - [食文化](https://www.southafrica.net/gl/en/travel/article/iconic-south-african-foods-taste-all-the-flavours-of-the-rainbow-nation)
 - [UNESCO](https://whc.unesco.org/en/list/916/)
 - [独南ア関係](https://www.auswaertiges-amt.de/de/service/laender/suedafrika-node/bilateral-208386)
+- [テーブルマウンテン・ロープウェー：2026年7月〜2027年6月の料金](https://www.tablemountain.net/plan-your-visit/ticket-prices/)
+- [テーブルマウンテン・ロープウェー：年末年始の事前購入・運行時間](https://www.tablemountain.net/our-blog/visiting-table-mountain-this-festive-season-book-your-cableway-tickets-online)
+- [SANParks：ケープ・ポイントとボルダーズの2026–27年入園料](https://www.sanparks.org/parks/table-mountain/rates-entry-fees)
+- [SANParks：ケープ半島の入園券条件](https://www.sanparks.org/tickets/faq.php)
+- [ロベン島博物館：一般ツアー料金・出航時間](https://www.robben-island.org.za/tour-types/)
+- [SANParks：クルーガー国立公園2026–27年入園料](https://www.sanparks.org/parks/kruger/rates-entry-fees)
+- [SANParks：クルーガー日帰り予約・ゲート時刻](https://www.sanparks.org/parks/kruger/what-to-do/day-visits)
 
 ## まとめ
 

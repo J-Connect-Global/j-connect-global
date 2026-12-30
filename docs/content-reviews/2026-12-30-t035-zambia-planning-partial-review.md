@@ -1,0 +1,7 @@
+# T035 — Zambia travel planning partial recheck (30 December 2026)
+
+- Direct checks: Proflight pages list Lusaka–Mfuwe and Lusaka–Livingstone; Mfuwe–Livingstone is via Lusaka. Domestic baggage 23 kg, total dimensions 157 cm; 5 kg cabin, 30 × 25 × 15 cm. 30 kg checked under same-ticket Proflight international conditions. No booked departure or actual availability confirmed.
+- UNESCO describes a 1,708 m wide waterfall; Zambia Tourism Agency describes seasonal flows and South Luangwa's 9,050 km² and 400+ bird species. ZRA dynamic flow page reports 397 m³/s on 15 December and 492 m³/s on 28 December 2026 at Nana's Farm; explicitly dated, not a forecast.
+- MOFA basic entry page (3 July 2026), regional advisory (15 April 2026) and German AA direct checks. Japanese passport visa-exempt short stay 90 days; German initial 30-day guidance separate; entry stamp controls. MOFA regional levels described, no guarantee of safe travel. German AA health declaration advice remains subject to change.
+- Zambia immigration KAZA UNIVISA direct: USD 50, up to 30 days in 12 months, eligible Japanese nationality, Botswana daytrip via Kazungula. Japan embassy Zimbabwe visa page dated 5 November 2026: ordinary one-entry USD 30, double-entry USD 45. Not automatically cheaper for Japanese passports; verify border issuance.
+- Current official park tariffs not verified; sample 2025 rates deliberately omitted. No hotel prices or flight seats asserted. Whole-review date, deadline and underlying score unchanged; only updated_at and selective source checks updated.

@@ -123,9 +123,13 @@ export async function compactStagedArticles(siteDir) {
     for (const section of ["living", "events", "events/news", "events/columns", "learn-german"]) {
       const dir = path.join(siteDir, "germany", lang, section);
       if (!await existsType(dir, "directory")) continue;
-      for (const item of await readdir(dir, {withFileTypes: true})) {
-        if (!item.isDirectory() || !await existsType(path.join(dir, item.name, "index.html"), "file")) continue;
-        const file = path.join(dir, item.name, "index.html");
+      const files = (await readdir(dir, {withFileTypes: true}))
+        .filter(item => item.isDirectory())
+        .map(item => path.join(dir, item.name, "index.html"));
+      // The bilingual news hub also carries every published story card.
+      if (section === "events") files.push(path.join(dir, "index.html"));
+      for (const file of files) {
+        if (!await existsType(file, "file")) continue;
         const html = await readFile(file, "utf8");
         if (!html.includes("<article") || html.includes("\uFFFD")) continue;
         const compact = trimArticleIndentation(html);

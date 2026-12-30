@@ -330,6 +330,13 @@ function render(source, catalog, missing, home, publicRecord = false, fragment =
       node.value = (summary && cardCatalog?.[node.value]) || copy(node.value);
     }
     const isSwitch = attr('data-edition') !== undefined;
+    if (attr('data-events-card') && attr('data-search')) {
+      // Preserve the original summary before translating the card's visible text.
+      const summary = node.childNodes.find(child => child.tagName === 'p');
+      const search = attr('data-search');
+      const japaneseSummary = summary?.childNodes.map(child => child.value || '').join('');
+      if (japaneseSummary) search.value = japaneseSummary + ' ' + search.value;
+    }
     if (attr('data-learn-article-card') || attr('data-learn-route-card') || attr('data-resource-article-card')) {
       const english = [];
       for (const name of ['data-title', 'data-summary', 'data-category']) {

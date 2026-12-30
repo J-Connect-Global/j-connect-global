@@ -43,6 +43,7 @@ official_sources:
     url: "https://int.bahn.de/en/faq/was-mache-ich-wenn-mein-zug-ausfaellt-oder-eine-erhebliche-verspartung-am-zielbahnhof-zu-erwarten-ist-en"
 image: "/assets/img/living/germany-train-travel-guide.webp"
 image_caption: "AI生成の編集イメージ。実在の人物・施設・出来事を記録したものではありません。"
+meta_title: "ドイツ鉄道DBの切符の買い方｜ICEの予約・乗り換え・遅延時の対応"
 ---
 
 # ドイツの電車の乗り方｜列車の違い・切符・乗り換え・遅延
@@ -56,6 +57,8 @@ image_caption: "AI生成の編集イメージ。実在の人物・施設・出�
 | 早割（Sparpreis・Super Sparpreis） | 長距離は券面の指定列車。通しで買った区間のRE・RBなどは列車指定なし | 乗り継ぎ区間も切符に含まれるか |
 | 普通運賃（Flexpreis） | 購入した経路と有効日の範囲で選択。IC・EC用の切符だけでICEには乗れない | 経路と列車種別が合うか |
 | 地域交通の定期券（Deutschlandticket） | 原則としてRE・RB・Sバーンなど。ICEは対象外 | 別に買うICEまで十分な乗換時間があるか |
+
+DBの英語画面でケルン中央駅を探すときは「Köln Hbf」と入力します。予約前に経路を開き、各区間の列車名と乗り換え時間を確認しましょう。座席だけを予約する場合は、乗車券も手元にあるか確かめてください。
 
 ## 鉄道から見えるドイツの暮らし
 

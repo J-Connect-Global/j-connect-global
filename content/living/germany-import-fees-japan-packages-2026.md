@@ -34,6 +34,7 @@ official_sources:
     url: "https://www.zoll.de/SharedDocs/Downloads/DE/Publikation/Broschuere/Reise-Post/faltblatt_zoll_post_internethandel.pdf?__blob=publicationFile&v=4"
 image_caption: "AI生成の編集イメージ。ドイツの自宅玄関で国際小包を受け取る人。"
 image_credit: "J-Connect"
+meta_title: "日本からドイツへの荷物｜関税・輸入消費税・配送会社の手数料の見分け方"
 ---
 
 # 日本からドイツに届く荷物の関税は？2026年11月の2ユーロ手数料と3ユーロ定額関税
@@ -56,6 +57,8 @@ image_credit: "J-Connect"
 
 整理：J-Connect作成。EU理事会とEU規則に基づく独自整理。2026年11月5日確認。
 :::
+
+内訳がなく合計額だけが表示されていたら、配送会社に「Können Sie mir bitte eine Aufschlüsselung der Kosten schicken?」（費用の内訳を送っていただけますか）と依頼できます。問い合わせには追跡番号を添えます。
 
 ## この記事でわかること
 

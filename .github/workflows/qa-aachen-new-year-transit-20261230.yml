@@ -1,0 +1,63 @@
+name: QA only - Aachen New Year transit and journey planner
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-aachen-new-year-transit-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/aachen-new-year-transit-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify Aachen New Year transit and journey planner in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/living/aachen-day-trip/index.html','germany/en/living/aachen-day-trip/index.html'];
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['市内バスは原則として土曜ダイヤ','23時以降は発車時刻が変わり','9時ごろから運行を始め','movAix']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['city buses generally follow the Saturday timetable','Departure times change from 23:00','buses start running around 09:00','movAix']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='T003');
+          assert.equal(registry.official_sources.length,27);
+          assert.equal(registry.last_verified,'2026-12-26');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-26');
+          assert.equal(registry.review.next_review_due,'2026-12-30');
+          assert.equal(registry.published_at,'2026-06-27');
+          assert.equal(registry.updated_at,'2026-12-30');
+          assert.ok(registry.official_sources.some(x=>x.url==='https://www.aseag.de/movaix'));
+          assert.ok(registry.official_sources.some(x=>x.url==='https://www.aseag.de/aktuelles/detail/so-fahren-die-busse-an-weihnachten-und-silvester'));
+          assert.ok(!registry.official_sources.some(x=>x.url==='https://www.aseag.de/mova-app'));
+          for(const path of expected){const html=readFileSync(path,'utf8');assert.ok(html.includes('article-body'));for(const x of registry.official_sources)assert.ok(html.includes(x.url),'missing official link '+x.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('T003_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/t003.patch
+          wc -c /tmp/t003.patch
+          if [ "$(wc -c < /tmp/t003.patch)" -le 350000 ]; then
+            printf 'T003_PATCH_START\n'
+            cat /tmp/t003.patch
+            printf 'T003_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

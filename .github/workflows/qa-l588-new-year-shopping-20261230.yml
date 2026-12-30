@@ -1,4 +1,4 @@
-name: QA only - L588 New Year shopping update
+name: QA only - year-end shopping and sweets
 on:
   pull_request:
     types: [opened, synchronize]
@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci --ignore-scripts
-      - name: Build and verify bilingual L588
+      - name: Build and verify bilingual L588 and C-XMAS-SWEETS
         run: |
           npm run build || { node scripts/build-english.mjs --missing; exit 1; }
           node --input-type=module <<'JS'
@@ -41,6 +41,18 @@ jobs:
           assert.equal(registry.published_at,'2026-11-29');
           assert.equal(registry.updated_at,'2026-12-30');
           for(const p of paths){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of registry.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
+          const sp=['germany/ja/events/columns/german-christmas-supermarket-sweets/index.html','germany/en/events/columns/german-christmas-supermarket-sweets/index.html'];
+          const sj=readFileSync(sp[0],'utf8'),se=readFileSync(sp[1],'utf8');
+          for(const f of ['2026年12月30日確認','いずれもオンライン配送不可','アーモンドとアンズの種の核の両方','年末セールの現行価格としては扱いません']) assert.ok(sj.includes(f),'missing sweets JA '+f);
+          for(const f of ['Checked 30 December 2026','unavailable for online delivery','almonds as well as apricot kernels','not confirmed current year-end sale prices']) assert.ok(se.includes(f),'missing sweets EN '+f);
+          for(const p of sp) assert.ok(changed.includes(p),'changed generated sweets '+p);
+          const sr=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='C-XMAS-SWEETS');
+          assert.equal(sr.official_sources.length,13);
+          assert.equal(sr.last_verified,'2026-12-26');
+          assert.equal(sr.review.last_reviewed_at,'2026-12-26');
+          assert.equal(sr.review.next_review_due,'2027-01-02');
+          assert.equal(sr.updated_at,'2026-12-30');
+          for(const p of sp){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of sr.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
           for(const path of changed) {
             const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
             const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();

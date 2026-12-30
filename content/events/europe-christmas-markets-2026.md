@@ -15,7 +15,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-12-14"
-updated_at: "2026-12-29"
+updated_at: "2026-12-30"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/europe-christmas-markets-2026/"
 image: "/assets/img/living/europe-christmas-cities-from-nrw.webp"
@@ -23,7 +23,7 @@ image_alt: "ブルージュの歴史的な建物に囲まれたクリスマス�
 image_caption: "ブルージュの歴史的な建物に囲まれたクリスマスマーケット（2017年）"
 official_url: "https://noel.strasbourg.eu/en/homepage"
 official_sources:
-  - title: "パリ（2026年12月14日確認）"
+  - title: "パリ観光局｜チュイルリー庭園の会期・営業時間（2026年12月30日確認）"
     url: "https://parisjetaime.com/evenement/la-magie-de-noel-aux-tuileries-e2680"
   - title: "ストラスブール（2026年12月14日確認）"
     url: "https://noel.strasbourg.eu/en/frequently-asked-questions"
@@ -33,15 +33,15 @@ official_sources:
     url: "https://noel-colmar.com/en/colmar-the-magic-of-christmas/practical"
   - title: "ザルツブルク（2026年12月14日確認）"
     url: "https://www.salzburg.info/de/salzburg/advent-stille-nacht/salzburger-christkindlmarkt"
-  - title: "ウィーン（2026年12月14日確認）"
+  - title: "ウィーン主催者｜市場・リンクの会期と休業日（2026年12月30日確認）"
     url: "https://www.christkindlmarkt.at/en/your-visit/"
   - title: "プラハ（2026年12月14日確認）"
     url: "https://prague.eu/en/christmas-markets"
-  - title: "チェスキー・クルムロフ（2026年12月14日確認）"
+  - title: "チェスキー・クルムロフ観光局｜年末年始の市場と催し（2026年12月30日確認）"
     url: "https://www.ckrumlov.info/en/events-18086-christmas-market-2026/"
-  - title: "ファルケンブルフ（2026年12月14日確認）"
+  - title: "ファルケンブルフ市営洞窟主催者｜最終日と最終入場（2026年12月30日確認）"
     url: "https://www.kerstmarktgemeentegrot.nl/en/information/information/"
-  - title: "マーストリヒト（2026年12月14日確認）"
+  - title: "マーストリヒト主催者｜Cashcardの返金期限（2026年12月30日確認）"
     url: "https://www.magischmaastrichtvrijthof.nl/plan-je-bezoek"
   - title: "アントワープ（2026年12月14日確認）"
     url: "https://www.winterinantwerpen.be/en/frequently-asked-questions"
@@ -75,13 +75,17 @@ official_sources:
     url: "https://www.winterinantwerpen.be/en/openinghours-wia"
   - title: "チボリ公園｜大みそかの花火と入場券（2026年12月29日確認）"
     url: "https://www.tivoli.dk/en/the-gardens/fireworks"
+  - title: "パリ・チュイルリー庭園主催者｜通常営業時間・大晦日の確認事項（2026年12月30日確認）"
+    url: "https://www.magiedenoelparis.com/"
 ---
 
 # ヨーロッパのクリスマスマーケット2026｜20都市の地図と開催日程
 
-12月28〜30日にNRWから日帰りするなら、マーストリヒトのフライトホフ広場はすでに会期後です。ファルケンブルフの市営洞窟（Gemeentegrot）は30日が最終日です。洞窟は複数あるため、予約画面の名前と入口を照合し、空き枠を確認してから電車を選んでください。
+12月28〜30日にNRWから日帰りするなら、マーストリヒトのフライトホフ広場はすでに会期後です。ファルケンブルフの市営洞窟（Gemeentegrot）は30日が最終日（11〜18時、最終入場17時15分）。洞窟は複数あるため、予約画面の名前と入口を照合し、空き枠を確認してから電車を選んでください。
 
-[市営洞窟の会期と入場案内](https://www.kerstmarktgemeentegrot.nl/en/information/information/)
+すでにマーストリヒトを訪れ、Magische Cashcardに未使用クレジットが残っている場合は、主催者の案内で2027年1月7日まで返金申請ができます。2026年版は1クレジット3.50ユーロで、返金事務手数料は1クレジットです。
+
+[市営洞窟の会期と入場案内](https://www.kerstmarktgemeentegrot.nl/en/information/information/) · [マーストリヒト主催者｜Cashcard返金](https://www.magischmaastrichtvrijthof.nl/plan-je-bezoek)
 
 会期中のNRWから日帰りならファルケンブルフの洞窟か、マーストリヒトのフライトホフ広場。1泊ならストラスブール、ブルージュ、ブリュッセルも候補です。年明けに屋台を楽しみたいならプラハ旧市街やコペンハーゲンのチボリなど、1月まで会期のある会場から選べます。
 
@@ -148,11 +152,19 @@ official_sources:
 
 ブダペストの聖イシュトヴァーン大聖堂前の市は12月31日11時から翌1月1日の午前3時まで、1月1日は11〜18時で最終日を迎えます。コペンハーゲンのチボリ公園の冬イベントは1月3日までで、12月31日の花火は23時に予定されています。園内で見るには入場券または有効なパスが必要で、天候や安全上の理由により中止される場合があります。
 
+フランスのパリ・チュイルリー庭園は1月3日まで。観光局は通常11〜23時45分と掲載していますが、主催者は通常11〜23時30分とし、12月31日の特別営業時間は未確定と案内しています（12月30日確認）。通常の日は主催者の短い方を目安にし、大みそかは直前に確認してください。会場への入場は無料、乗り物の券は現地購入です。
+
+ウィーン市庁舎前の市場は12月26日で終了しましたが、同会場のクリスマス・アイスリンクは1月6日まで通常10〜22時で、12月31日は休業です。別シーズンのViennese Ice Dreamは1月22日〜3月7日。屋台市とリンクの会期を取り違えないようにしましょう。
+
+チェスキー・クルムロフのSvornosti広場・Široká通りの市は1月3日までで、通常は月〜木11〜18時、金〜日10〜19時。12月31日の年越し音楽イベントは21時〜翌1時ですが、この催しの時刻は屋台の延長営業を示すものではありません。
+
 上記は2026/27年冬の公式案内です。ほかの年の訪問には開催日と営業時間を改めて確認しましょう。
 
 [ブリュッセル・Winter Wonders公式案内](https://www.winterwonders.be/en/practical-info) · [ブルージュ・観光局の営業時間](https://www.visitbruges.be/en/winter-glow/christmas-markets) · [プラハ観光局｜旧市街広場の営業時間](https://prague.eu/cs/akce/vanocni-trhy-staromestske-namesti) · [プラハ観光局｜大みそかのプログラム](https://prague.eu/en/akce/new-years-eve-at-old-town-square-2)
 
 [ザルツブルク市場主催者｜特別営業時間](https://christkindlmarkt.co.at/en/christmas-market-2/opening-hours-2/) · [アントワープ市｜特別営業時間](https://www.winterinantwerpen.be/en/openinghours-wia) · [ブダペスト・Advent Bazilika｜営業時間](https://adventbazilika.hu/en/contact) · [チボリ公園｜冬イベント](https://www.tivoli.dk/en/opening-hours-and-seasons/christmas-in-tivoli) · [チボリ公園｜年越し花火](https://www.tivoli.dk/en/the-gardens/fireworks)
+
+[パリ・主催者｜営業時間](https://www.magiedenoelparis.com/) · [パリ観光局｜会期・営業時間](https://parisjetaime.com/evenement/la-magie-de-noel-aux-tuileries-e2680) · [ウィーン主催者｜市場とリンクの営業日](https://www.christkindlmarkt.at/en/your-visit/) · [チェスキー・クルムロフ観光局｜市場と年越し催事](https://www.ckrumlov.info/en/events-18086-christmas-market-2026/)
 
 [NRW発・マーストリヒト、ストラスブール、ブルージュの実用ガイド](/germany/ja/living/europe-christmas-cities-from-nrw/)
 

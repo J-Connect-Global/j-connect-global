@@ -22,6 +22,10 @@ official_sources:
     url: "https://recht.bund.de/bgbl/1/2026/156/regelungstext.pdf?__blob=publicationFile"
   - title: "連邦財務省：契約前の確認チェックリスト（2026年11月）"
     url: "https://www.bundesfinanzministerium.de/neue-altersvorsorge/private-altersvorsorge/checklist/Checkliste_PAV.pdf?__blob=publicationFile&v=5"
+  - title: "ハンブルク消費者センター：無料オンライン講座・公的標準口座の開始見通し（2026年12月15日発表）"
+    url: "https://www.vzhh.de/presse/kostenfreie-online-vortraege-altersvorsorgedepot"
+  - title: "消費者センター全国版：無料オンライン講座の日程・申込（2026年12月30日確認）"
+    url: "https://www.verbraucherzentrale.de/riesterreform-und-altersvorsorgedepot-was-bedeutet-das-fuer-mich-124026"
 related_articles: ["germany-january-2027-changes", "germany-inflation-september-2026", "health-insurance-zusatzbeitrag-2027", "wohngeld-reform-2027", "tax-refund-2022-deadline-december-2026"]
 city: "ドイツ全土"
 area: "ドイツ全土"
@@ -33,7 +37,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-29"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-27"
 canonical_url: "/germany/ja/events/news/altersvorsorgedepot-2027/"
 official_url: "https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072"
@@ -121,6 +125,10 @@ image_credit: "J-Connect"
 
 消費者センターは、新しい老後資金口座にはチャンスがある一方で、費用の高い商品を売り込まれるおそれもあると注意を呼びかけています。標準商品の細かい内容は、まだ政令で決める段階だとしています（[消費者センター](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/altersvorsorge/neues-altersvorsorgedepot-rentenchance-oder-teure-verkaufsfalle-118178)）。
 
+民間の認証商品の提供開始と、公的な標準口座（öffentliches Standarddepot）の開始は別です。ハンブルク消費者センターの12月15日発表では、民間商品は2027年1月1日から提供可能になる一方、公的標準口座は財務省の見通しとして2027年夏ごろと説明されています。確定した発売日ではありません。既存のリースター契約を移すときは、失う保証や新たな契約費用も比較してください。（[ハンブルク消費者センター](https://www.vzhh.de/presse/kostenfreie-online-vortraege-altersvorsorgedepot)）。
+
+消費者センターの無料オンライン講座では、例えば2027年1月13日（水）12:30〜13:00、1月20日（水）12:30〜13:15と同日18:00〜18:45に、新制度や既存契約の比較を解説する予定です。個別相談とは異なります。 日程・申込は[全国版の無料講座一覧](https://www.verbraucherzentrale.de/riesterreform-und-altersvorsorgedepot-was-bedeutet-das-fuer-mich-124026)から確認してください。
+
 1. **元本保証はない**：株式やETFで運用するため、値下がりすることもあります。長い期間で考えることが大切です。
 2. **費用を比べる**：標準商品の費用の上限は1％です。それより高い商品を勧められたときは、理由をよく確かめましょう。
 3. **焦って契約しない**：認証番号と個別の商品説明書がそろってから比較します。2027年の新しい認証手続きは提供会社の申告等を前提とするため、契約の全条件が事前に審査されたことや収益性を保証するものではありません。
@@ -132,7 +140,7 @@ image_credit: "J-Connect"
 
 2027年1月からのそのほかの変更は「[【2027年1月から】ドイツで何が変わる？](/germany/ja/events/news/germany-january-2027-changes/)」でまとめています。
 
-## 参考情報（2026年12月27日現在）
+## 参考情報（制度確認：2026年12月27日、講座情報：12月30日）
 
 - [連邦議会：個人年金の改革を可決（2026年3月）](https://www.bundestag.de/dokumente/textarchiv/2026/kw13-de-altersvorsorge-1156798)
 - [連邦議会：委員会での修正](https://www.bundestag.de/presse/hib/kurzmeldungen-1157838)
@@ -143,5 +151,7 @@ image_credit: "J-Connect"
 
 - [連邦官報：個人年金改革法（2026年5月29日公布、BGBl. I Nr. 156）](https://recht.bund.de/bgbl/1/2026/156/regelungstext.pdf?__blob=publicationFile)
 - [連邦財務省：契約前の確認チェックリスト（2026年11月）](https://www.bundesfinanzministerium.de/neue-altersvorsorge/private-altersvorsorge/checklist/Checkliste_PAV.pdf?__blob=publicationFile&v=5)
+- [ハンブルク消費者センター：無料オンライン講座・公的標準口座の開始見通し（2026年12月15日発表）](https://www.vzhh.de/presse/kostenfreie-online-vortraege-altersvorsorgedepot)
+- [消費者センター全国版：無料オンライン講座の日程・申込（2026年12月30日確認）](https://www.verbraucherzentrale.de/riesterreform-und-altersvorsorgedepot-was-bedeutet-das-fuer-mich-124026)
 
 本記事は2026年12月27日に公布法と財務省の11月チェックリストを照合した一般情報であり、金融商品の勧誘や個別の助言ではありません。契約の判断は専門家にご相談ください。

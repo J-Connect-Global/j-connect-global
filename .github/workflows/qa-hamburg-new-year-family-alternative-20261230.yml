@@ -1,0 +1,61 @@
+name: QA only - Hamburg New Year family alternative
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-hamburg-new-year-family-alternative-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/hamburg-new-year-family-alternative-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify bilingual Hamburg New Year family alternative
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const slugs=['germany-new-year-family-trips','hamburg-weekend-trip'];
+          const paths=slugs.flatMap(s=>['ja','en'].map(l=>'germany/'+l+'/living/'+s+'/index.html'));
+          for(const p of paths) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(paths[0],'utf8'),en=readFileSync(paths[1],'utf8');
+          for(const f of ['元日の屋内代替案','120分超','家族券は大人1人で21ユーロ','2027年1月1日が10〜18時']) assert.ok(ja.includes(f),'missing JA '+f);
+          for(const f of ['International Maritime Museum','120 minutes','€21','10:00 to 18:00']) assert.ok(en.includes(f),'missing EN '+f);
+          assert.ok(readFileSync(paths[2],'utf8').includes('日別営業時間は12月30日時点で公式カレンダーから直接確認できず'));
+          assert.ok(readFileSync(paths[3],'utf8').includes('could not be directly confirmed on the official calendar'));
+          const reg=JSON.parse(readFileSync('content/registry/living.json','utf8'));
+          for(const [i,id,count,verified,due,published] of [[0,'S-NEW-YEAR-FAMILY',28,'2026-12-23','2026-12-30','2026-11-29'],[2,'T010',32,'2026-12-15','2027-01-02','2026-06-29']]){
+            const r=reg.find(x=>x.id===id);
+            assert.equal(r.official_sources.length,count); assert.equal(r.last_verified,verified); assert.equal(r.review.last_reviewed_at,verified); assert.equal(r.review.next_review_due,due); assert.equal(r.published_at,published); assert.equal(r.updated_at,'2026-12-30');
+            for(const p of paths.slice(i,i+2)){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of r.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
+          }
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('HAMBURG_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/hamburg.patch
+          wc -c /tmp/hamburg.patch
+          if [ "$(wc -c < /tmp/hamburg.patch)" -le 300000 ]; then
+            printf 'HAMBURG_PATCH_START\n'
+            cat /tmp/hamburg.patch
+            printf 'HAMBURG_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

@@ -1,0 +1,41 @@
+name: Build-only draft - L060 deregistration
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-l060-build-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  generate:
+    if: github.head_ref == 'editorial/l060-abmeldung-window-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run build
+      - name: Show generated changes for review
+        run: |
+          git status --short
+          git diff --numstat
+          git diff --no-ext-diff --unified=0 --no-prefix > /tmp/l060-generated.diff
+          wc -c /tmp/l060-generated.diff
+          if [ "$(wc -c < /tmp/l060-generated.diff)" -le 200000 ]; then
+            echo BEGIN_GENERATED_DIFF
+            cat /tmp/l060-generated.diff
+            echo END_GENERATED_DIFF
+          else
+            echo 'Generated diff exceeds review limit; inspect artifact before applying.'
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: l060-generated-diff
+          path: /tmp/l060-generated.diff
+          retention-days: 1

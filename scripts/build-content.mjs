@@ -54,7 +54,10 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
   'munich-christmas-markets-2026-guide',
   'neuss-christmas-markets-2026-guide'
 ]);
-const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
+const ARTICLE_SECTION_ALIASES = new Map([
+  ['returning-to-japan-checklist', new Map([
+    ['退去の1週間前〜退去後2週間：住民登録の抹消（Abmeldung）', '出発の前後2週間-住民登録の抹消-abmeldung']
+  ])],
   ['germany-new-year-2026-27', new Map([
     [
       "デュッセルドルフ｜ライン川の両岸から街の花火を見る",
@@ -1207,7 +1210,7 @@ function markdownToHtml(markdown, context) {
       if ((level === 2 || level === 3) && COMPACT_CHRISTMAS_GUIDES.has(context.item.slug) && numberedVenue.test(headingText)) classAttribute = ' class="venue-heading"';
       let headingContent = renderInline(headingParts.markdown, context);
       // Keep the primary saved section links for the explicitly scoped rewrites.
-      const aliases = CHRISTMAS_GUIDE_SECTION_ALIASES.get(context.item.slug)?.get(headingText);
+      const aliases = ARTICLE_SECTION_ALIASES.get(context.item.slug)?.get(headingText);
       for (const aliasId of [aliases].flat().filter(Boolean)) {
         if (headingIdCounts.has(aliasId)) continue;
         headingIdCounts.set(aliasId, 1);

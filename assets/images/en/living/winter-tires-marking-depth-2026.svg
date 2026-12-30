@@ -20,7 +20,7 @@
   <text x="912" y="209" text-anchor="end" font-size="44" font-weight="700">1.6 mm</text>
   <rect x="504" y="226" width="408" height="25" rx="6" fill="#e4eaf0"/>
   <rect x="504" y="226" width="163.2" height="25" rx="6" fill="#184c82"/>
-  <text x="504" y="322" font-size="38" font-weight="600">Recommended</text>
+  <text x="504" y="322" font-size="38" font-weight="600">Advised</text>
   <text x="912" y="322" text-anchor="end" font-size="44" font-weight="700">4 mm+</text>
   <rect x="504" y="339" width="408" height="25" rx="6" fill="#327b77"/>
 </g>

@@ -149,7 +149,10 @@ jobs:
                   const otherImgs=body.locator('img:not([src*="/assets/icons/"]):not([data-article-gallery] img)');
                   for(let i=0;i<await otherImgs.count();i++){const img=otherImgs.nth(i);const figure=img.locator('xpath=ancestor::figure[1]');if(await figure.count()&&await figure.evaluate(e=>getComputedStyle(e).display!=='contents'&&e.getBoundingClientRect().height>0))await figure.scrollIntoViewIfNeeded();else await img.scrollIntoViewIfNeeded();await imageOk(img);}
                   const originalMaps=await page.evaluate(local=>[...new DOMParser().parseFromString(local,'text/html').querySelectorAll('.article-body a.article-heading-map')].map(e=>e.getAttribute('href')),local);
-                  assert(originalMaps.length>0);assert.deepEqual(await body.locator('a.article-heading-map').evaluateAll(es=>es.map(e=>e.getAttribute('href'))),originalMaps);
+                  assert(originalMaps.length>0);assert.deepEqual(await body.locator('a.article-heading-map:not([aria-describedby^="cologne-timeline-venue-"])').evaluateAll(es=>es.map(e=>e.getAttribute('href'))),originalMaps);
+                  const timelineSource=await page.evaluate(local=>[...new DOMParser().parseFromString(local,'text/html').querySelectorAll('#cologne-schedule-table tbody tr')].map(r=>r.cells[3]?.querySelector('a.article-heading-map')?.getAttribute('href')).filter(Boolean),local);
+                  const timelineMaps=await body.locator('a.article-heading-map[aria-describedby^="cologne-timeline-venue-"]').evaluateAll(es=>es.map(e=>e.getAttribute('href')));
+                  assert.deepEqual(timelineMaps,timelineSource,want.path+' runtime timeline clones match source locations');
                   const photos=body.locator('a.article-inline-image-zoom:visible');
                   if(await photos.count()){
                     const photo=photos.first();await photo.scrollIntoViewIfNeeded();await imageOk(photo.locator('img'));

@@ -9182,7 +9182,7 @@
       "アドベント",
       "冬"
     ],
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "related_articles": [
       "berlin-weekend-trip",
       "christmas-market-phrases",
@@ -9272,6 +9272,14 @@
       {
         "title": "ベルリン交通情報センター（VIZ）：2026〜27年末年始のS-Bahn・BVG特別ダイヤ（2026年12月28日確認）",
         "url": "https://viz.berlin.de/aktuelle-meldungen/fahrplan-weihnachten/"
+      },
+      {
+        "title": "ベルリン交通情報センター（VIZ）：大晦日の駅・道路閉鎖（2026年12月30日確認）",
+        "url": "https://viz.berlin.de/aktuelle-meldungen/sperrungen-zur-silvesterfeier-am-brandenburger-tor/"
+      },
+      {
+        "title": "ベルリン警察：2026/27年末年始の花火規制（2026年12月30日確認）",
+        "url": "https://www.berlin.de/polizei/aufgaben/praevention/artikel.1375537.php"
       }
     ],
     "image": "/assets/img/events/berlin-christmas-markets-real-20261206.webp",
@@ -12167,7 +12175,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-22",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-22",
     "next_review": "2026-12-30",
     "canonical_url": "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/",
@@ -12250,6 +12258,14 @@
       {
         "title": "ケルン観光局：クーリエンハウスの個別日程（2026年12月29日確認）",
         "url": "https://willkommen.koelntourismus.de/veranstaltungen/weihnachtmarkt-am-kurienhaus"
+      },
+      {
+        "title": "デュッセルドルフ市：2026/27年の旧市街の花火規制（2026年12月30日確認）",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt"
+      },
+      {
+        "title": "ケルン市：2026/27年の大聖堂周辺・旧市街の花火規制（2026年12月30日確認）",
+        "url": "https://www.stadt-koeln.de/artikel/65003/index.html"
       }
     ],
     "source_type": "manual",

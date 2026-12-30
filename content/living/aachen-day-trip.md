@@ -8,7 +8,7 @@ summary: "日曜の午前にアーヘンに着いたら、大聖堂を見渡せ�
 status: "published"
 published: true
 published_at: "2026-06-27"
-updated_at: "2026-12-29"
+updated_at: "2026-12-30"
 last_verified: "2026-12-26"
 next_review: "2026-12-30"
 canonical_url: "/germany/ja/living/aachen-day-trip/"
@@ -30,8 +30,8 @@ official_sources:
     url: "https://www.aachener-domschatz.de/highlights/"
   - title: "アーヘン観光局｜中央駅のロッカー（2026年12月15日確認）"
     url: "https://www.aachen-tourismus.de/service/faq/"
-  - title: "ASEAG｜市内の移動を調べるmovAアプリ（2026年12月15日確認）"
-    url: "https://www.aseag.de/mova-app"
+  - title: "ASEAG｜市内交通の経路検索・movAixアプリ（2026年12月30日確認）"
+    url: "https://www.aseag.de/movaix"
   - title: "ASEAG｜バスの経路と停留所（2026年12月15日確認）"
     url: "https://www.aseag.de/service/downloads/plaene"
   - title: "アーヘン市｜歩行者案内とカール大帝の印章（2026年12月15日確認）"
@@ -66,6 +66,8 @@ official_sources:
     url: "https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/"
   - title: "アーヘン大聖堂｜2027年の子ども向けツアー、対象年齢と料金（2026年12月29日確認）"
     url: "https://www.aachenerdom.de/2026/11/26/domfuehrungen-fuer-kinder-tickets-fuer-2027-ab-sofort-freigeschaltet/"
+  - title: "ASEAG｜大みそか・元日の特別バスダイヤ（2026年12月30日確認）"
+    url: "https://www.aseag.de/aktuelles/detail/so-fahren-die-busse-an-weihnachten-und-silvester"
 image_alt: "アーヘン大聖堂の外観"
 image_caption: "旧市街から見たアーヘン大聖堂｜J-Connect編集部撮影"
 image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
@@ -250,7 +252,11 @@ image: "/assets/images/living/aachen-cathedral-exterior-editorial-photo.webp"
 
 2026年12月24〜26日・31日と2027年1月1日は、宝物館と大聖堂案内所が休みです。元日は大聖堂だけなら13:00〜16:30に観光見学できます（最終入場16:15、礼拝による変更あり）。
 
-当日の朝は列車の到着時刻と大聖堂の特別日程を照らし合わせます。歩く距離を短くしたいときは、地元の交通事業者ASEAGのアプリ movA に Aachen Hbf と Elisenbrunnen を入れ、往復それぞれのバス停と発車時刻を確認しましょう。
+当日の朝は列車の到着時刻と大聖堂の特別日程を照らし合わせます。歩く距離を短くしたいときは、地元の交通事業者ASEAGのアプリ movAix に Aachen Hbf と Elisenbrunnen を入れ、往復それぞれのバス停と発車時刻を確認しましょう。
+
+2026年12月31日の市内バスは原則として土曜ダイヤです。23時以降は発車時刻が変わり、年越しの0時ごろから約30分間は運行を休止するため、夜遅い列車への乗り継ぎは余裕を持って計画してください。2027年1月1日のバスは9時ごろから運行を始め、その後は日曜ダイヤになります。元日の朝に中央駅へ着く方は、バスの出発時刻を確認するか、徒歩で旧市街に向かいましょう。市内バスと帰りの列車は別々に確認してください（ASEAG公式、12月30日確認）。
+
+[ASEAGの年末年始バス案内](https://www.aseag.de/aktuelles/detail/so-fahren-die-busse-an-weihnachten-und-silvester)
 
 列車の運行情報は[鉄道旅行ガイド](/germany/ja/living/germany-train-travel-guide/#公式アプリを-切符売り場-だけにしない)、駅で乗り場や遅延について尋ねるときは[旅行で使うドイツ語](/germany/ja/learn-german/travel-german-phrases/#駅でホーム-乗換-遅延を確認する)を参考にしてください。
 

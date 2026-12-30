@@ -1,0 +1,61 @@
+name: QA only - d-you online public service acceptance
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-d-you-public-service-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/d-you-public-service-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify d-you online public service acceptance in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/living/d-you-eudi-wallet-germany-2027/index.html','germany/en/living/d-you-eudi-wallet-germany-2027/index.html'];
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['行政機関がEUDI Walletを本人確認手段として受け入れる義務','証明書の発行や受領まで義務付けられるわけではありません','ログインできることと、必要書類をデジタルで提出できることは別']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['public authorities must accept EUDI Wallets for identification and authentication','obligation does not extend to issuing or receiving digital credentials','not the same as being able to submit every required document digitally']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='L094');
+          assert.equal(registry.official_sources.length,10);
+          assert.equal(registry.last_verified,'2026-11-05');
+          assert.equal(registry.review.last_reviewed_at,'2026-11-05');
+          assert.equal(registry.review.next_review_due,'2027-01-02');
+          assert.equal(registry.published_at,'2026-11-07');
+          assert.equal(registry.updated_at,'2026-12-30');
+          assert.ok(registry.official_sources.some(x=>x.url==="https://bmds.bund.de/themen/staatsmodernisierung/modernisierungsagenda-foederal/modernisierungsagenda-foederal-auf-einen-blick"));
+          for(const path of expected){const html=readFileSync(path,'utf8');assert.ok(html.includes('article-body'));for(const x of registry.official_sources)assert.ok(html.includes(x.url),'missing official link '+x.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('L094_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/l094.patch
+          wc -c /tmp/l094.patch
+          if [ "$(wc -c < /tmp/l094.patch)" -le 350000 ]; then
+            printf 'L094_PATCH_START\n'
+            cat /tmp/l094.patch
+            printf 'L094_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

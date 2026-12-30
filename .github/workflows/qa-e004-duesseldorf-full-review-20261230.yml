@@ -1,0 +1,61 @@
+name: QA only - E004 Düsseldorf final market day and New Year guidance
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-e004-duesseldorf-full-review-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/e004-duesseldorf-full-review-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify E004 bilingual full review
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/events/christmas-markets-duesseldorf/index.html','germany/en/events/christmas-markets-duesseldorf/index.html'];
+          for(const p of expected) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['合計42 €','NachtExpress','Rheinstraße','公式15出典','30日（水）']) assert.ok(ja.includes(fragment),'missing JA '+fragment);
+          for(const fragment of ['total €42','NachtExpress','Rheinstraße','All 15 official sources','Wednesday 30 December']) assert.ok(en.includes(fragment),'missing EN '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='E004');
+          assert.equal(registry.official_sources.length,15);
+          assert.equal(registry.last_verified,'2026-12-30');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-30');
+          assert.equal(registry.review.next_review_due,'2027-01-03');
+          assert.equal(registry.published_at,'2026-06-12');
+          assert.equal(registry.updated_at,'2026-12-30');
+          assert.ok(registry.review.reviewed_by.includes('公式15出典再確認'));
+          for(const p of expected){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of registry.official_sources)assert.ok(html.includes(s.url),'missing official link '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('E004_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/e004.patch
+          wc -c /tmp/e004.patch
+          if [ "$(wc -c < /tmp/e004.patch)" -le 350000 ]; then
+            printf 'E004_PATCH_START\n'
+            cat /tmp/e004.patch
+            printf 'E004_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

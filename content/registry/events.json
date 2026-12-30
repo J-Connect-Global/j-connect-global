@@ -99,7 +99,7 @@
     "status": "published",
     "published_at": "2026-06-12",
     "updated_at": "2026-12-30",
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-30",
     "tags": [
       "クリスマスマーケット",
       "デュッセルドルフ",
@@ -151,7 +151,7 @@
         "url": "https://www.duesseldorf.riesenrad.info/faq/"
       },
       {
-        "title": "Kö on Ice：スケート料金・貸し靴（2026年12月6日確認）",
+        "title": "Kö on Ice：スケート料金・貸し靴（2026年12月30日確認）",
         "url": "https://deg-winterwelt.de/eislaufen"
       },
       {
@@ -171,7 +171,7 @@
         "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2"
       },
       {
-        "title": "Rheinbahn：大晦日・元日のダイヤ（2026年12月29日確認）",
+        "title": "Rheinbahn：大晦日・元日のダイヤ（2026年12月30日確認）",
         "url": "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
       },
       {
@@ -193,12 +193,12 @@
     ],
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect AI editorial review: market closure dates and post-Christmas visitor guidance (organiser and municipal information)",
-      "last_reviewed_at": "2026-12-26",
-      "next_review_due": "2026-12-30"
+      "reviewed_by": "J-Connect編集部（AIによる公式15出典再確認：最終日営業時間、家族滑走料金、年末年始交通）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-03"
     },
     "content_type": "event",
-    "next_review": "2026-12-23",
+    "next_review": "2027-01-03",
     "source_type": "manual",
     "image": "/assets/img/events/duesseldorf-christmas-markets-real-20261206.webp",
     "image_alt": "デュッセルドルフのフリンガー通りに立つクリスマスピラミッドと夕暮れの屋台",

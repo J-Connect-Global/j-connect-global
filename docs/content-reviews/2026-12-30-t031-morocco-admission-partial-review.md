@@ -1,0 +1,6 @@
+# T031 — targeted Morocco admission and visitor-information recheck (30 December 2026)
+
+- Moroccan Ministry of Culture Bahia Palace booking page: foreign adult MAD 100, child 7–13 MAD 50, Moroccan citizen/resident separate; visiting hours 09:00–17:00.
+- Jardin Majorelle garden page: standard MAD 170, international students MAD 95 with proof, children under 10 accompanied by adult free; official online only. Two official pages differ in hours, garden page 08:00–18:30 last admission 18:00 versus homepage 08:00–17:30 last admission 17:00. Both shown without asserting which controls the date; verify booking slot.
+- FNM Al Batha Museum site: reopened February 2025, displays manuscripts/ceramics/textiles/metalwork, 5 Place Batha Oued Fejjaline, 10:00–18:00 closed Tuesday, foreign visitors MAD 60 and children MAD 15 (age unspecified). Conditional standard admission example 2 × (100 + 170 + 60) = MAD 660.
+- ONCF September 2026 PDF could not be retrieved again; no current timetable or fare claims. Preserve earlier historical references. Added official source registry entries for the four verified pages. No change to existing verification/review deadlines, photos, safety or entry advice; partial review only.

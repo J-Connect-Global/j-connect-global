@@ -3294,11 +3294,9 @@ function renderLifeArticleCard(item, { attributes, media, title, summary, save, 
 function renderEventHubCard(item) {
   const tags = item.tags.slice(0, 4).map((tag) => `<span class="jc-chip">${escapeHtml(tag)}</span>`).join('');
   const eventFilters = eventHubFilterValues(item);
-  // data-title supplies the original Japanese title in both editions.
-  // Keep the original Japanese summary and date searchable in either edition.
-  // Category, location and tags are already separate data attributes; avoid
-  // duplicating those terms inside data-search.
-  const searchText = [item.summary, item.event_date].join(' ');
+  // matchesHubText indexes the visible summary. Only the English build
+  // needs a separate copy of the Japanese text for bilingual searches.
+  const searchText = item.event_date || '';
   const media = renderCatalogueMedia(item);
   const mediaClass = media ? ' card--has-media' : '';
 

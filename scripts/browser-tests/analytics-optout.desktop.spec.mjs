@@ -50,3 +50,33 @@ test("opt-out does not grant consent and a normal browser is unaffected", async 
   await page.locator("#cookie-accept").click();
   await expect(page.locator(gaScript)).toHaveCount(1);
 });
+
+test("legacy exclusion repairs either missing copy without changing consent", async ({ page, context }) => {
+  await page.goto("/germany/ja/?jc_analytics=off");
+  await page.locator("#cookie-accept").click();
+  await context.clearCookies();
+  await page.reload();
+  await expectExcluded(page);
+  expect((await context.cookies()).some(c => c.name === key && c.value === "true")).toBe(true);
+  await page.evaluate(k => localStorage.removeItem(k), key);
+  await page.goto("/germany/en/living/");
+  await expectExcluded(page);
+  expect(await page.evaluate(k => localStorage.getItem(k), key)).toBe("true");
+  await page.goto("/germany/ja/?jc_analytics=on");
+  await page.reload();
+  await expect(page.locator(gaScript)).toHaveCount(1);
+});
+
+test("opt-out stops a previously active tab", async ({ page, context }) => {
+  await page.goto("/germany/ja/");
+  await page.locator("#cookie-accept").click();
+  await expect(page.locator(gaScript)).toHaveCount(1);
+  const other = await context.newPage();
+  await other.goto("/germany/ja/?jc_analytics=off");
+  await expectExcluded(other);
+  await expect.poll(() => page.evaluate(() =>
+    window["ga-disable-G-BSKBFKQY19"] === true && window.JCONNECT_GA_LOADED === false
+  )).toBe(true);
+  await page.reload();
+  await expectExcluded(page);
+});

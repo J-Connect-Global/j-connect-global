@@ -12167,7 +12167,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-22",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-22",
     "next_review": "2026-12-30",
     "canonical_url": "/germany/ja/events/nrw-christmas-markets-after-christmas-2026/",
@@ -12250,6 +12250,14 @@
       {
         "title": "ケルン観光局：クーリエンハウスの個別日程（2026年12月29日確認）",
         "url": "https://willkommen.koelntourismus.de/veranstaltungen/weihnachtmarkt-am-kurienhaus"
+      },
+      {
+        "title": "デュッセルドルフ市：2026/27年の旧市街の花火規制（2026年12月30日確認）",
+        "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt"
+      },
+      {
+        "title": "ケルン市：2026/27年の大聖堂周辺・旧市街の花火規制（2026年12月30日確認）",
+        "url": "https://www.stadt-koeln.de/artikel/65003/index.html"
       }
     ],
     "source_type": "manual",

@@ -9,7 +9,7 @@ summary: "ドイツからナミビアへ。砂丘・エトーシャ・大西洋�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/namibia-travel-guide/"
@@ -28,9 +28,9 @@ official_sources:
     url: "https://www.discover-airlines.com/lhg/de/de/o-d/cy-cy/frankfurt-windhoek"
   - title: "UNESCO：ナミブ砂海（2026年12月2日確認）"
     url: "https://whc.unesco.org/en/list/1430/"
-  - title: "NWR：セスリム（2026年12月2日確認）"
+  - title: "NWR：セスリム（料金表を2026年12月30日確認）"
     url: "https://www.nwr.com.na/resorts/sesriem-campsite/"
-  - title: "NWR：オカウクエジョ（2026年12月2日確認）"
+  - title: "NWR：オカウクエジョ（料金表を2026年12月30日確認）"
     url: "https://www.nwr.com.na/resorts/okaukuejo-resort/"
   - title: "ドイツ外務省：ナミビアとの関係（2026年12月2日確認）"
     url: "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/bilateral-208320"
@@ -38,6 +38,10 @@ official_sources:
     url: "https://www.na.emb-japan.go.jp/itpr_ja/11_000001_00805.html"
   - title: "ナミビア内務・移民・安全保障省：査証制度の概要・入国地点（2025年5月28日版、2026年12月27日確認）"
     url: "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf"
+  - title: "NWR：公園入園料・保全料とゲート案内（2026年12月30日確認）"
+    url: "https://www.nwr.com.na/park-entrance-and-conservation-fees-2/"
+  - title: "ナミビア環境・林業・観光省：2026年4月1日適用の公園料金表（2026年12月30日確認）"
+    url: "https://www.nwr.com.na/wp-content/uploads/2026/10/Namibia-Park-Entrance-Fees-April-2026.pdf"
 ---
 
 # ドイツから行くナミビア旅行ガイド｜砂丘・エトーシャ・大西洋を巡る計画
@@ -148,6 +152,26 @@ official_sources:
 
 公園内の宿泊費と入園料は同じものではありません。NWRの公式料金・予約窓口から条件を確認し、夕食やゲームドライブが含まれるかも比較します。通貨はナミビアドル（NAD）。カード利用可否と、通信が不安定な場所の支払い方法を宿に確認しておきましょう。
 
+### 2026年11月〜2027年10月の公表料金（ナミビアドル）
+
+NWRの施設別料金表を2026年12月30日に確認しました。以下は1人分の公表料金で、空室や希望日の確定見積もりではありません。宿泊と活動費を分けて比較してください。
+
+| 施設・サービス | 2026年11月〜2027年6月 | 2027年7〜10月 |
+| --- | ---: | ---: |
+| オカウクエジョ：キャンプ | 460 NAD | 560 NAD |
+| オカウクエジョ：2人利用のダブルルーム（朝食付） | 1,900 NAD | 2,380 NAD |
+| セスリム：キャンプ | 670 NAD | 670 NAD |
+| セスリム：デッドフレイへのシャトル | 180 NAD | 180 NAD |
+
+オカウクエジョで2人が同じダブルルームに泊まる場合、1,900×2＝3,800 NAD、7〜10月なら2,380×2＝4,760 NADです。キャンプなら2人で920 NADまたは1,120 NADですが、テント等の装備や食事の条件は別途確認してください。1人利用の部屋料金は別です。
+
+### 公園の入園料と保全料（2026年4月1日以降）
+
+ナミビア環境・林業・観光省の2026年4月1日適用の料金表では、エトーシャ国立公園とナミブ・ナウクルフト公園（サンドイッチ・ハーバーを除く）などで、ナミビア・SADC加盟国以外の国籍の大人は入園料140 NAD＋保全料140 NAD＝280 NAD、9〜15歳は合計180 NAD、8歳以下は無料です。10席以下の車は合計60 NADです。
+
+たとえば日本国籍の大人2人と10席以下の車1台なら、料金表の1回分の計算は280×2＋60＝620 NADです。滞在全体の料金ではありません。料金の適用期間、再入場の扱い、宿泊予約に含まれる費用、ゲートの営業時間を予約先や入口で確認してください。2027年に訪れる場合は、2026年版のゲート時刻をそのまま使わないようにしましょう。
+
+
 ![青空を背景に咲く赤い花](/assets/images/living/namibia-editorial-034.webp "青空を背景に咲く赤い花。ナミビアで撮影（撮影：J-Connect編集部）")
 
 ![砂地に広がるウェルウィッチアの帯状の葉](/assets/images/living/namibia-editorial-182.webp "砂地に広がるウェルウィッチアの帯状の葉。ナミビアで撮影（撮影：J-Connect編集部）")
@@ -175,7 +199,7 @@ official_sources:
 
 ## 公式情報・確認日
 
-査証・入国書類と入国地点の公式資料は2026年12月27日に追加確認しました。その他の資料は2026年12月2日確認です。掲載写真は過去の記録で、道路・施設・治安の現況を示すものではありません。
+査証・入国書類と入国地点の公式資料は2026年12月27日に追加確認し、NWRの施設料金と公園料金表は12月30日に部分確認しました。記事全体の確認日は2026年12月2日のままです。その他の資料と旅行条件は出発前に再確認してください。掲載写真は過去の記録で、道路・施設・治安の現況を示すものではありません。
 
 - [日本外務省：入国条件](https://www.anzen.mofa.go.jp/m/mbimmigration_143.html)
 - [日本外務省：危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_143.html)
@@ -187,6 +211,8 @@ official_sources:
 - [ドイツ外務省：ナミビアとの関係](https://www.auswaertiges-amt.de/de/service/laender/namibia-node/bilateral-208320)
 - [在ナミビア日本国大使館：査証と入国書類の準備](https://www.na.emb-japan.go.jp/itpr_ja/11_000001_00805.html)
 - [ナミビア内務・移民・安全保障省：査証制度の概要・入国地点（PDF）](https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf)
+- [NWR：公園入園料・保全料とゲート案内](https://www.nwr.com.na/park-entrance-and-conservation-fees-2/)
+- [ナミビア環境・林業・観光省：2026年4月1日適用の公園料金表（PDF）](https://www.nwr.com.na/wp-content/uploads/2026/10/Namibia-Park-Entrance-Fees-April-2026.pdf)
 
 ## まとめ
 

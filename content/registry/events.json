@@ -13431,12 +13431,16 @@
     "id": "N051",
     "content_type": "news",
     "category": "政治・社会",
-    "title": "デュッセルドルフのごみ収集料、1月から平均4.5％増　年25ユーロ上がるのはどの家？",
-    "summary": "市議会が決めた2027年の新料金。120リットル容器の年額と、賃貸住宅の精算書に載る金額を分けて読みます。",
+    "title": "デュッセルドルフ市がごみ収集料を引き上げへ　賃貸住宅の共益費にどう響く？",
+    "summary": "2027年1月から平均4.5％増。建物のごみ箱の料金が、各世帯の精算書に載るまでを追います。",
     "official_sources": [
       {
         "title": "市環境局の料金表（2026年12月30日確認）",
         "url": "https://www.duesseldorf.de/umweltamt/aktuell/detailseite/newsdetail/aenderungen-von-gebuehren-in-2027-1"
+      },
+      {
+        "title": "運営費令第2条（2026年12月30日確認）",
+        "url": "https://www.gesetze-im-internet.de/betrkv/__2.html"
       }
     ],
     "related_articles": [
@@ -13486,8 +13490,8 @@
     "id": "N052",
     "content_type": "news",
     "category": "経済",
-    "title": "ドイツの11月物価は2.6％上昇　エネルギーは9.6％高、家計で差がつく理由",
-    "summary": "商品全体は前年同月比2.7％高。暖房費の比重が大きい家庭で、平均と実感が離れる理由を100ユーロの例で見ます。",
+    "title": "ドイツの11月の物価は前年より2.6％上昇　燃料費が家計を圧迫",
+    "summary": "ガソリンなどの自動車燃料は前年比19.8％高。一方で10月より値下がりした理由を、給油代の例で読み解きます。",
     "official_sources": [
       {
         "title": "連邦統計局・11月消費者物価確報（2026年12月30日確認）",
@@ -13541,8 +13545,8 @@
     "id": "N053",
     "content_type": "news",
     "category": "文化",
-    "title": "元日は13時開館　デュッセルドルフ「ASIA POP」で見る、日本の「かわいい」の旅",
-    "summary": "NRWフォーラムの東アジア文化展は大晦日休館。ドイツで撮られたコスプレ写真から街のリトル東京まで、作品と街をつなぐ見方を紹介します。",
+    "title": "日本のアニメはドイツでどう育った？ デュッセルドルフの展覧会「ASIA POP」を歩く",
+    "summary": "コスプレ写真から見る東アジアの大衆文化。見どころと元日の開館時間、中央駅からの行き方を案内します。",
     "official_sources": [
       {
         "title": "展覧会の作品紹介（2026年12月30日確認）",
@@ -13604,12 +13608,20 @@
     "id": "N054",
     "content_type": "news",
     "category": "政治・社会",
-    "title": "NRW州議選は4月25日、初めて16歳から投票へ　日本国籍の住民は？",
-    "summary": "2027年の州議選で若者約30万人が新たに有権者に。年齢、国籍、転居した場合の住所要件を州内務省の案内で確認します。",
+    "title": "NRW州議選で16歳から投票できるように　州議会の役割と有権者の条件",
+    "summary": "2027年4月25日の州議選で変わることを、学校や家族に身近な例と投票用紙の読み方から解説します。",
     "official_sources": [
       {
         "title": "NRW州内務省・選挙日と有権者の要件（2026年12月30日確認）",
         "url": "https://www.im.nrw/landtagswahl-2027"
+      },
+      {
+        "title": "州内務省・投票方法（2026年12月30日確認）",
+        "url": "https://www.im.nrw/allgemeine-informationen"
+      },
+      {
+        "title": "州議会の役割（2026年12月30日確認）",
+        "url": "https://www.landtag.nrw.de/home/der-landtag/funktionen-und-aufgaben.html"
       }
     ],
     "related_articles": [
@@ -13659,12 +13671,16 @@
     "id": "N055",
     "content_type": "news",
     "category": "科学",
-    "title": "1月22日の満月は7月より約14％大きく見える　同じカメラで比べる方法",
-    "summary": "2027年に最も近い満月と遠い満月の距離差は約4万8,600キロ。冬と夏の写真を比べるとき、ズーム以外にもそろえたい条件があります。",
+    "title": "冬と夏の満月、写真に撮るとどれだけ違う？ ドイツで試す半年間の月観察",
+    "summary": "2027年1月22日と7月18日の満月を同じ倍率で撮ると、月の直径に約14％の差が出ます。",
     "official_sources": [
       {
         "title": "ハンブルク・プラネタリウムの2027年天文暦（PDF）（2026年12月30日確認）",
         "url": "https://www.planetarium-hamburg.de/de/presse/aktuelle-pressemitteilungen/highlights-des-sternenhimmels-im-juni-2?file=files%2Fusr%2Fmodule%2Fnews%2Fsternenhimmel%2F2026%2F12%2FPM_261214_Highlights_des_Himmelsjahrs_2027.pdf#page=1"
+      },
+      {
+        "title": "NASAによる月の錯視の解説（2026年12月30日確認）",
+        "url": "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/"
       }
     ],
     "related_articles": [
@@ -13714,12 +13730,16 @@
     "id": "N056",
     "content_type": "news",
     "category": "経済",
-    "title": "ドイツの実質賃金は1.3％増　昇給率4.3％がそのまま購買力にならない理由",
-    "summary": "7〜9月期の賃金を前年同期と比較。月給3,000ユーロを例に、給与明細の額面と物価調整後の価値を計算します。",
+    "title": "ドイツの賃金、物価を上回る伸び　昇給で買えるものはどれだけ増えたか",
+    "summary": "2026年7〜9月の実質賃金は前年比1.3％増。額面月給3,000ユーロの例で購買力を考えます。",
     "official_sources": [
       {
         "title": "連邦統計局・実質賃金指数（2026年12月30日確認）",
         "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html"
+      },
+      {
+        "title": "連邦統計局の賃金指数の算出方法（2026年12月30日確認）",
+        "url": "https://www.destatis.de/DE/Themen/Arbeit/Verdienste/Realloehne-Nominalloehne/Methoden/Erlaeuterungen/methodenpapier-nominal-reallohnindex.html"
       }
     ],
     "related_articles": [
@@ -13769,8 +13789,8 @@
     "id": "N057",
     "content_type": "news",
     "category": "政治・社会",
-    "title": "デュッセルドルフ市、2年分の赤字予算を可決　学校への投資はどうなる？",
-    "summary": "2027年の支出計画は約44億6,000万ユーロ。市長が示した学校投資額と、自分の学区の工事予定を読み分けます。",
+    "title": "デュッセルドルフ市、赤字でも学校に投資　市議会が決めた今後2年の予算",
+    "summary": "市は2027・28年に学校へ計2億2,200万ユーロを投じる計画です。予算の議決から工事までの流れを追います。",
     "official_sources": [
       {
         "title": "市の議決概要（2026年12月30日確認）",
@@ -13828,8 +13848,8 @@
     "id": "N058",
     "content_type": "news",
     "category": "経済",
-    "title": "ドイツの生産者物価、11月は8.5％上昇　店頭価格との間にある時差",
-    "summary": "約3年9カ月ぶりの大きな上昇率。仕入れから販売まで、在庫と契約期間が値札にどう響くかを考えます。",
+    "title": "ドイツの工業製品、出荷価格が上昇　家電の値札にはどう響く？",
+    "summary": "11月の生産者物価は前年同月比8.5％高。冷蔵庫が工場から家庭に届くまでを追います。",
     "official_sources": [
       {
         "title": "連邦統計局・工業製品生産者物価（2026年12月30日確認）",
@@ -13887,8 +13907,8 @@
     "id": "N059",
     "content_type": "news",
     "category": "政治・社会",
-    "title": "デュッセルドルフの省エネ助成、2月1日受付再開　工事を始めてよいのはいつ？",
-    "summary": "太陽光発電の改修も新たに対象に。申請後に着工できる条件と、市が支給を確約できない理由を整理します。",
+    "title": "デュッセルドルフの省エネ助成が2月再開　見積もりから着工までの注意点",
+    "summary": "住宅や事業所の改修を支援する市の制度に、家庭用エネルギー管理システムなどが加わります。",
     "official_sources": [
       {
         "title": "市環境局・助成要綱の改定（2026年12月30日確認）",
@@ -13897,6 +13917,10 @@
       {
         "title": "市予算の議決（2026年12月30日確認）",
         "url": "https://www2.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/rat-der-stadt-duesseldorf-beschliesst-doppelhaushalt-2027-2028-und-erteilt-konsolidierungsauftrag-an-die-verwaltung"
+      },
+      {
+        "title": "市の新要綱・家庭用エネルギー管理システム（PDF）（2026年12月30日確認）",
+        "url": "https://www2.duesseldorf.de/fileadmin/Amt19/umweltamt/foerderundberatungsprogramme/klimafreundlichwohnen/pdf/Richtlinien/Richtlinie_2027_vom_17_12_2026.pdf#page=20"
       }
     ],
     "related_articles": [
@@ -13946,8 +13970,8 @@
     "id": "N060",
     "content_type": "news",
     "category": "政治・社会",
-    "title": "ドイツ連邦予算、借り入れは1,230億か2,100億ユーロ超か　数字が二つある理由",
-    "summary": "連邦議会が可決した2027年予算。特別基金を含めるかで変わる借入額と、支出額の読み方を整理します。",
+    "title": "ドイツの2027年連邦予算　国の支出はどこに向かい、どう賄うのか",
+    "summary": "年金やインフラを支える連邦予算。税収でどこまで賄え、借り入れがどれだけ必要なのかを解説します。",
     "official_sources": [
       {
         "title": "連邦議会の採決記録（2026年12月30日確認）",

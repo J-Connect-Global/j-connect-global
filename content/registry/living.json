@@ -12829,7 +12829,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/jordan-travel-guide/",
@@ -12843,15 +12843,15 @@
     ],
     "official_sources": [
       {
-        "title": "日本外務省危険情報（2026年12月2日確認）",
+        "title": "日本外務省危険情報（2026年12月30日確認）",
         "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T073.html"
       },
       {
-        "title": "日本外務省入国（2026年12月2日確認）",
+        "title": "日本外務省入国（2026年12月30日確認）",
         "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_054.html"
       },
       {
-        "title": "ドイツ外務省（2026年12月2日確認）",
+        "title": "ドイツ外務省（2026年12月30日確認）",
         "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/jordaniensicherheit-218008"
       },
       {
@@ -12859,11 +12859,11 @@
         "url": "https://www.fra-airport.com/de/departures/RJ126-flight-status"
       },
       {
-        "title": "UNESCOペトラ（2026年12月2日確認）",
+        "title": "UNESCOペトラ（2026年12月30日確認）",
         "url": "https://whc.unesco.org/en/list/326/"
       },
       {
-        "title": "UNESCOワディラム（2026年12月2日確認）",
+        "title": "UNESCOワディラム（2026年12月30日確認）",
         "url": "https://whc.unesco.org/en/list/1377/"
       },
       {
@@ -12873,6 +12873,18 @@
       {
         "title": "独ヨルダン関係（2026年12月2日確認）",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/bilaterale-beziehungen-218014"
+      },
+      {
+        "title": "ペトラ開発観光地域庁・公式入場券規約（2026年12月30日確認）",
+        "url": "https://petrapass.pdtra.gov.jo/"
+      },
+      {
+        "title": "Jordan Pass公式料金（2026年12月30日確認）",
+        "url": "https://jordanpass.jo/contents/Prices.aspx"
+      },
+      {
+        "title": "Jordan Pass公式FAQ（2026年12月30日確認）",
+        "url": "https://www.jordanpass.jo/Contents/FAQs.aspx"
       }
     ],
     "url": "/germany/ja/living/jordan-travel-guide/",

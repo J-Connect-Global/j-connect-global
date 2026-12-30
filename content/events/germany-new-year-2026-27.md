@@ -107,7 +107,16 @@ official_sources:
 
 ### 旧市街の持ち込み規制と帰りの交通
 
+### デュッセルドルフの写真｜広場と川岸の目印
+
+過去の街並みと目印を紹介します。今年の年越し会場の設営や花火の写真ではありません。
+
+:::photo-gallery
+![ライン川沿いの遊歩道](/assets/images/living/t001-riverside-2023.webp "東岸からライン川に視界が開ける遊歩道。対岸が①のオーバーカッセル側です（2023年）。")
+![ブルク広場の城塔](/assets/images/events/duesseldorf-schlossturm-burgplatz-2013.webp "②の目印は広場に立つ白い城塔、シュロストゥルム（2013年）。")
+![冬のブルク広場の観覧車と屋台](/assets/images/events/duesseldorf-venue-1-burgplatz-front-stalls-20261223.webp "クリスマス市の頃の広場。大みそかは屋台の配置や通れる場所が変わります。")
 ![オーバーカッセル橋から見たトーンハレの赤れんがの外壁と緑色のドーム](/assets/images/events/opera-guide-tonhalle.webp "新年コンサートの会場は、ライン川沿いに丸い屋根が見えるトーンハレ。2012年6月撮影。")
+:::
 
 12月31日20時から元日6時まで、[市が指定する旧市街の公共スペース](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt)では、ロケット花火や爆竹などF2区分の花火は持ち歩くことも使うことも禁止です。ライン川とハインリヒ・ハイネ通りの間を歩く人は、区域の入口にある標識を目印にしてください。
 
@@ -133,7 +142,16 @@ official_sources:
 
 ### 橋の閉鎖時刻と元日のスケート
 
+### ケルンの写真｜上段と階段の違い
+
+過去の街並みと目印を紹介します。今年の年越し会場の設営や花火の写真ではありません。
+
+:::photo-gallery
+![夕暮れのラインブルバール](/assets/images/living/cologne-city-rheinboulevard-dusk-2017.webp "冬の夕暮れ、東岸から眺めるライン川。①で見る方角の参考に（2017年1月）。")
+![川に向かって下りるラインブルバールの階段](/assets/images/living/cologne-city-steps-bridge-2020.webp "普段は座れる大階段も大みそかは閉鎖。川へ下りず、上段に残ります（2020年）。")
+![ホーエンツォレルン橋の歩道](/assets/images/living/cologne-city-bridge-footpath-2015.webp "平常時の橋の歩道。帰路にここを渡る前提で予定を組まないように（2015年）。")
 ![夕暮れのライン川に架かるホーエンツォレルン橋と、その先に立つケルン大聖堂の双塔](/assets/images/events/c022-cathedral-rhine-2025.webp "大聖堂とドイツ地区を結ぶホーエンツォレルン橋。大みそかは18時から徒歩・自転車で渡れません。2025年12月撮影。")
+:::
 
 ドイツ地区のラインブルバールでは、川に面した大階段が31日15時から元日2時頃まで閉鎖され、上段の遊歩道は開放予定です。[市の通行規制図](https://www.stadt-koeln.de/artikel/08061/index.html)を見ながら、0時を迎えたい岸に夕食の店と集合場所をまとめるのがおすすめです。
 
@@ -161,7 +179,16 @@ official_sources:
 
 ### 駅の閉鎖とチケットがない場合の楽しみ方
 
+### ベルリンの写真｜中央駅から門の周辺へ
+
+過去の街並みと目印を紹介します。今年の年越し会場の設営や花火の写真ではありません。
+
+:::photo-gallery
+![ベルリン中央駅北側のヨーロッパ広場](/assets/images/living/berlin-hbf-europaplatz-december-2023.webp "中央駅の北側がヨーロッパ広場。門があるのは駅の反対側、シュプレー川の先です（2023年12月）。")
+![中央駅とグスタフ・ハイネマン橋](/assets/images/living/berlin-hbf-gustav-heinemann-2006.webp "駅の南側に延びる歩道橋。写真は平常時の様子で、当日は会場への誘導に従います（2006年）。")
+![壁に隔てられたブランデンブルク門](/assets/images/living/berlin-brandenburg-gate-wall-1988.webp "1988年、まだ門を通り抜けられなかった頃。次の写真と見比べてみてください。")
 ![ブランデンブルク門の柱の間に大勢の人が集まる1989年12月の記録写真](/assets/images/living/berlin-gate-reopened-december-1989.webp "1989年12月28日、ベルリンの壁の上から見たブランデンブルク門。4日後の元日、東西ベルリンの人々が新年ランでこの門を一緒にくぐりました。")
+:::
 
 ブランデンブルク門の西側、3月18日広場で開かれる[「Yeah 27!」](https://www.berlin.de/events/3303144-2229501-silvester-am-brandenburger-tor-2026.html)は、入場無料でもチケットが必要です。31日は20時から入場が始まり、0時には門の上の四頭立て馬車を背景に花火が上がります。年が明けた後も、DJの音楽に合わせて午前1時まで踊れます。
 
@@ -189,7 +216,16 @@ official_sources:
 
 ### 港の交通と元日のコンサート
 
+### ハンブルクの写真｜高台と水辺から見る港
+
+過去の街並みと目印を紹介します。今年の年越し会場の設営や花火の写真ではありません。
+
+:::photo-gallery
+![パーク・フィクションの人工のヤシの木](/assets/images/living/hamburg-park-fiction-palms-2016.webp "高台の①を探すときは、金属のヤシの木が目印です（2016年）。")
+![ハンブルク港のフェリー、ザンクト・パウリ号](/assets/images/living/hamburg-hadag-st-pauli-2022.webp "水面近くから見る港のフェリー。岸沿いでは目の前を船が横切ります（2022年）。")
+![ランドゥングスブリュッケンの水位塔](/assets/images/living/hamburg-landungsbruecken-gauge-2012.webp "二つの観覧候補より東にある桟橋の塔。魚市場へ向かう方角はここから西です（2012年）。")
 ![エルベ川から見たエルプフィルハーモニーの赤れんがの土台と波打つガラスの外壁](/assets/images/living/hamburg-elbphilharmonie-river-2016.webp "ハンブルク港に立つエルプフィルハーモニー。元日の公演は18時に始まります。2016年12月撮影。")
+:::
 
 もう一つの水辺、内アルスター湖の周辺と市庁舎前広場の指定区域では、31日18時から元日1時まで、F1を除く花火類の携帯・使用が禁止です。ユングフェルンシュティークで待ち合わせる人も[警察の規制図](https://www.polizei.hamburg/silvester)を確認しましょう。
 

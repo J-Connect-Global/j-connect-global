@@ -1,1 +1,30 @@
-<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d"><title id="t">25 October 2026: turn clocks back one hour</title><desc id="d">In Germany, the clock goes back from 03:00 to 02:00 on Sunday.</desc><rect width="1200" height="675" rx="28" fill="#eef5fb"/><g font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif"><text x="65" y="100" font-size="42" font-weight="700" fill="#153452">25 October 2026: turn clocks back one hour</text><text x="65" y="155" font-size="25" fill="#405a71">In Germany, the clock goes back from 03:00 to 02:00 on Sunday.</text><rect x="65" y="220" width="340" height="290" rx="20" fill="white"/><text x="90" y="280" font-size="29" font-weight="700" fill="#153452">Before</text><text x="90" y="345" font-size="25" fill="#29465f">Summer time</text><text x="90" y="393" font-size="25" fill="#29465f">03:00</text><rect x="430" y="220" width="340" height="290" rx="20" fill="white"/><text x="455" y="280" font-size="29" font-weight="700" fill="#153452">After</text><text x="455" y="345" font-size="25" fill="#29465f">Standard time</text><text x="455" y="393" font-size="25" fill="#29465f">02:00</text><rect x="795" y="220" width="340" height="290" rx="20" fill="white"/><text x="820" y="280" font-size="29" font-weight="700" fill="#153452">Japan time difference</text><text x="820" y="345" font-size="25" fill="#29465f">Japan moves eight hours ahead</text><text x="820" y="393" font-size="25" fill="#29465f">Check automatic settings</text><text x="65" y="590" font-size="24" fill="#405a71">Graphic: J-Connect. Sources: European Commission and PTB (checked 19 October 2026).</text></g></svg>
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">2027 clock changes</title>
+<desc id="d">Germany’s 2027 clock changes: 28 March, 02:00 to 03:00, Japan 7 hours ahead; 31 October, 03:00 to 02:00, Japan 8 hours ahead</desc>
+<rect width="1200" height="675" rx="28" fill="#eef5fb"/>
+<g font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif" text-anchor="middle">
+  <text x="600" y="77" font-size="60" font-weight="700" fill="#153452">2027 clock changes</text>
+  <text x="600" y="130" font-size="42" fill="#405a71">German local time</text>
+  <rect x="35" y="153" width="1130" height="235" rx="22" fill="#fff"/>
+  <rect x="35" y="406" width="1130" height="235" rx="22" fill="#fff"/>
+  <path d="M329 176V365M850 176V365M329 429V618M850 429V618" stroke="#d3e1ed" stroke-width="3"/>
+  <g fill="#144d62">
+    <text x="179" y="250" font-size="45" font-weight="700">28 Mar</text>
+    <text x="179" y="309" font-size="42">Forward 1 h</text>
+    <text x="455" y="286" font-size="72" font-weight="700">02:00</text>
+    <text x="724" y="286" font-size="72" font-weight="700">03:00</text>
+    <path d="M566 260H625L608 243M625 260L608 277" fill="none" stroke="#144d62" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1003" y="243" font-size="42">Japan ahead</text>
+    <text x="1003" y="312" font-size="57" font-weight="700">+7 h</text>
+  </g>
+  <g fill="#83501b">
+    <text x="179" y="503" font-size="45" font-weight="700">31 Oct</text>
+    <text x="179" y="562" font-size="42">Back 1 h</text>
+    <text x="455" y="539" font-size="72" font-weight="700">03:00</text>
+    <text x="724" y="539" font-size="72" font-weight="700">02:00</text>
+    <path d="M566 513H625L608 496M625 513L608 530" fill="none" stroke="#83501b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1003" y="496" font-size="42">Japan ahead</text>
+    <text x="1003" y="565" font-size="57" font-weight="700">+8 h</text>
+  </g>
+</g>
+</svg>

@@ -93,18 +93,16 @@
     "40〜60": "40–60"
   },
   "assets/images/events/winter-time-2026-clock-change.svg": {
-    "2026年10月25日：時計を1時間戻す": "25 October 2026: turn clocks back one hour",
-    "ドイツでは日曜日の午前3時に、午前2時へ戻ります": "In Germany, the clock goes back from 03:00 to 02:00 on Sunday.",
-    "変更前": "Before",
-    "夏時間": "Summer time",
-    "午前 3:00": "03:00",
-    "変更後": "After",
-    "標準時（冬時間）": "Standard time",
-    "午前 2:00": "02:00",
-    "日本との時差": "Japan time difference",
-    "日本が8時間先へ": "Japan moves eight hours ahead",
-    "自動設定の有無を確認": "Check automatic settings",
-    "図解：J-Connect。根拠：本文の欧州委員会・PTB案内（2026年10月19日確認）。": "Graphic: J-Connect. Sources: European Commission and PTB (checked 19 October 2026)."
+    "2027年 ドイツの時計": "2027 clock changes",
+    "1時間進む": "Forward 1 h",
+    "1時間戻る": "Back 1 h",
+    "日本が先": "Japan ahead",
+    "+7時間": "+7 h",
+    "+8時間": "+8 h",
+    "2027年のドイツの時刻変更：3月28日は2時から3時へ進み日本が7時間先、10月31日は3時から2時へ戻り日本が8時間先": "Germany’s 2027 clock changes: 28 March, 02:00 to 03:00, Japan 7 hours ahead; 31 October, 03:00 to 02:00, Japan 8 hours ahead",
+    "ドイツ現地時刻": "German local time",
+    "3月28日": "28 Mar",
+    "10月31日": "31 Oct"
   },
   "assets/images/living/bundid-eat-registration-germany.svg": {
     "BundIDのオンライン本人確認のしくみ": "Verifying your identity with BundID",

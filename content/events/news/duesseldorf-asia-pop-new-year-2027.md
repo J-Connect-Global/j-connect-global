@@ -143,7 +143,7 @@ NRWフォーラムの広報資料は、この街と東アジアとの結びつ�
 ### 相手の発見を聞く八つの場面
 
 :::article-info
-| 場面 | ドイツ語の会話例 | 日本語での意味と使いどころ |
+| 場面 | 作品を見ながら話してみよう | 日本語での意味と使いどころ |
 | --- | --- | --- |
 | 写真の前で | Was ist dir zuerst aufgefallen? Mir sind zuerst die Hände aufgefallen. Erst danach habe ich auf das Gesicht geachtet. | 「最初に何に気づいた？」「私はまず手が気になった。顔を見たのはその後」。同じ作品を同じ時間見ても、視線を動かした順序が違うことが分かります。 |
 | 昔見た絵に出会って | Woher kennst du das Motiv? Als Kind hatte ich ein Mäppchen mit genau diesem Bild. Ich wusste gar nicht mehr, dass ich das noch kenne. | 「どこでこの絵を知ったの？」「子どもの頃、まったく同じ絵の筆箱を持っていたんだ。覚えていたことさえ忘れていたよ」。作品の名前が出てこなくても話せる例です。 |

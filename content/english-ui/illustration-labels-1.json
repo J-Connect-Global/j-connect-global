@@ -12,8 +12,10 @@
     "西側の壁（": "Outer wall (",
     "約3.6m）": "approx. 3.6 m)",
     "西ベルリン": "West Berlin",
-    "壁と壁の間の帯は「死の帯」とも呼ばれた": "The area between the walls was known as the “death strip”.",
-    "ベルリンの壁財団などの資料をもとにした概略図。場所や時期によって構造は異なります": "Schematic based on Berlin Wall Foundation sources. The layout varied by place and period."
+    "壁と壁の間の帯は": "The area between the walls was known",
+    "「死の帯」とも呼ばれた": "as the “death strip”.",
+    "ベルリンの壁財団などの資料をもとにした概略図。": "Schematic based on Berlin Wall Foundation sources.",
+    "場所や時期によって構造は異なります": "The layout varied by place and period."
   },
   "assets/images/events/christmas-tree-history-timeline.svg": {
     "クリスマスツリーの歴史年表": "Timeline of the Christmas tree",

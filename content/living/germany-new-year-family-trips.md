@@ -7,7 +7,7 @@ summary: "ブリュールの遊園地、ミュンスターの動物園、ハン�
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-12-29"
+updated_at: "2026-12-30"
 last_verified: "2026-12-23"
 next_review: "2026-12-30"
 canonical_url: "/germany/ja/living/germany-new-year-family-trips/"
@@ -62,6 +62,10 @@ official_sources:
     url: "https://www.phantasialand.de/de/themenpark/faszinierende-shows/magic-symphony/"
   - title: "アルヴェッター動物園｜車いす貸し出し・同伴者の無料入園・専用駐車場（2026年12月29日確認）"
     url: "https://www.allwetterzoo.de/de/besuch-planen/barrierefreiheit/"
+  - title: "ミニチュア・ワンダーランド｜ベビーカー・荷物預け・見学所要時間の公式FAQ（2026年12月30日確認）"
+    url: "https://www.miniatur-wunderland.de/service/kontakt/kontaktformular-allgemeine-anfrage/"
+  - title: "ミニチュア・ワンダーランド｜車いすリフトの寸法・重量制限と別入口の案内（2026年12月30日確認）"
+    url: "https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/barrierefreiheit"
 ---
 
 # ドイツの年末年始の家族旅行2026–27｜デュッセルドルフ発、日帰り・宿泊の3プラン
@@ -198,6 +202,10 @@ Münster (Westf) Hbf から市バス14番で「Zoo/LWL-Naturkundemuseum」へ。
 入館料は大人22ユーロ、15歳以下13ユーロ。親または祖父母と一緒の身長1m未満の子どもは無料です。ちょうど1mなら、ブリュールのシャトルは無料でも、ここでは子ども料金がかかります。大人2人と身長1mの子ども1人なら合計57ユーロです。
 
 小さな子と長時間見学する場合は、館内のおむつ替え室とビストロの休憩に合わせて模型の見学順を決めると便利です。公式案内ではおむつ・おしり拭きを無料で利用でき、ビストロ奥には離乳食用の電子レンジと授乳できる場所があります。
+
+ベビーカーは展示室に持ち込めますが、通路が混雑し置き場所も少ないため、施設はクロークへの預け入れを勧めています。料金は1台1ユーロで、途中で預けた荷物を取り出すこともできます。見学時間は平均約2.5〜3時間。乳幼児連れは無理に全展示を回らず、休憩と移動の余裕を取りましょう（2026年12月30日確認）。[ベビーカー・所要時間の公式FAQ](https://www.miniatur-wunderland.de/service/kontakt/kontaktformular-allgemeine-anfrage/)
+
+車いすの場合、正面入口の4段の階段にあるリフトを係員が操作します。リフトは車いすと利用者を合わせて300kgまで、車いすの寸法は長さ100cm・幅77cmまで。大型の車いすは裏手のAm Sandtorkai 33から入れる場合がありますが、事前に施設へ相談してください。館内のエレベーター・バリアフリートイレは受付のガイドで確認できます（2026年12月30日確認）。[車いすリフト・バリアフリー公式案内](https://www.miniatur-wunderland.de/besuchen/wunderland-vor-ort/barrierefreiheit)
 
 [元日の予約ページ](https://www.miniatur-wunderland.de/tickets/booking/2027-01-01)
 

@@ -87,10 +87,14 @@ export async function compactStagedArticles(siteDir) {
       const dir = path.join(siteDir, "germany", lang, section);
       if (!await existsType(dir, "directory")) continue;
       for (const item of await readdir(dir, {withFileTypes: true})) {
-        if (!item.isDirectory() || !await existsType(path.join(dir, item.name, "index.html"), "file")) continue;
-        const file = path.join(dir, item.name, "index.html");
+        // The events hub grows with each new article. Compact its markup
+        // using the same whitespace safeguards as its individual stories.
+        const hub = section === "events" && item.isFile() && item.name === "index.html";
+        if (!hub && !item.isDirectory()) continue;
+        const file = hub ? path.join(dir, item.name) : path.join(dir, item.name, "index.html");
+        if (!await existsType(file, "file")) continue;
         const html = await readFile(file, "utf8");
-        if (!html.includes("<article") || html.includes("\uFFFD")) continue;
+        if ((!hub && !html.includes("<article")) || html.includes("\uFFFD")) continue;
         const compact = trimArticleIndentation(html);
         if (compact.length === html.length) continue;
         await writeFile(file, compact, "utf8");

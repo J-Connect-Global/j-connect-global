@@ -1,0 +1,79 @@
+name: QA only - PR 1744 language relationship figures
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths: ['.github/workflows/qa-1744-language-diagram-review-geometry-20261230.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.head_ref == 'qa/1744-language-diagram-review-geometry-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Geometry, labels and intrinsic dimensions
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { chromium } from '@playwright/test';
+          const specs=[{"id":"G006:ja","svg":"assets/images/learn-german/kita-school-inquiry-phrases-decision-flow.svg","html":"germany/ja/learn-german/kita-school-inquiry-phrases/index.html","de":["Können wir uns für einen Betreuungsplatz bewerben?","An welche Stelle sollen wir uns wegen der Schulanmeldung wenden?","Wie läuft der Schulwechsel ab?"]},{"id":"G006:en","svg":"assets/images/en/learn-german/kita-school-inquiry-phrases-decision-flow.svg","html":"germany/en/learn-german/kita-school-inquiry-phrases/index.html","de":["Können wir uns für einen Betreuungsplatz bewerben?","An welche Stelle sollen wir uns wegen der Schulanmeldung wenden?","Wie läuft der Schulwechsel ab?"]},{"id":"G026:ja","svg":"assets/images/learn-german/travel-german-phrases-decision-flow.svg","html":"germany/ja/learn-german/travel-german-phrases/index.html","de":["Welche Verbindung kann ich stattdessen nehmen?","Können wir unser Gepäck hier lassen?","Gibt es heute noch freie Plätze?","Können Sie mir das bitte aufschreiben?"]},{"id":"G026:en","svg":"assets/images/en/learn-german/travel-german-phrases-decision-flow.svg","html":"germany/en/learn-german/travel-german-phrases/index.html","de":["Welche Verbindung kann ich stattdessen nehmen?","Können wir unser Gepäck hier lassen?","Gibt es heute noch freie Plätze?","Können Sie mir das bitte aufschreiben?"]},{"id":"G003:ja","svg":"assets/images/learn-german/work-email-phrases-decision-flow.svg","html":"germany/ja/learn-german/work-email-phrases/index.html","de":["Bitte um Zusendung der Unterlagen zu [Thema]","Sehr geehrte Frau [Name],","Könnten Sie uns diese bitte bis [Datum] als PDF zusenden?","Mit freundlichen Grüßen"]},{"id":"G003:en","svg":"assets/images/en/learn-german/work-email-phrases-decision-flow.svg","html":"germany/en/learn-german/work-email-phrases/index.html","de":["Bitte um Zusendung der Unterlagen zu [Thema]","Sehr geehrte Frau [Name],","Könnten Sie uns diese bitte bis [Datum] als PDF zusenden?","Mit freundlichen Grüßen"]}];
+          const browser=await chromium.launch({...(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{}),headless:true});
+          let cases=0;
+          const failures=[];
+          try {
+            for(const spec of specs){
+              const svg=await readFile(spec.svg,'utf8'),html=await readFile(spec.html,'utf8');
+              const page=await browser.newPage({viewport:{width:390,height:900}});
+              try {
+                await page.setContent('<html><body style="margin:0">'+svg+'</body></html>');
+                await page.evaluate(()=>document.fonts.ready);
+                const result=await page.evaluate(()=>{
+                  const svg=document.querySelector('svg');
+                  const v=svg.viewBox.baseVal;
+                  const txt=[...svg.querySelectorAll('text')].map(e=>{
+                    const b=e.getBBox();
+                    return {label:e.textContent,x:b.x,y:b.y,w:b.width,h:b.height,fs:parseFloat(getComputedStyle(e).fontSize),ax:parseFloat(e.getAttribute('x')),ay:parseFloat(e.getAttribute('y'))};
+                  });
+                  const outside=txt.filter(t=>t.x<v.x||t.y<v.y||t.x+t.w>v.x+v.width||t.y+t.h>v.y+v.height);
+                  const overlaps=[];
+                  for(let i=0;i<txt.length;i++)for(let j=i+1;j<txt.length;j++){const a=txt[i],b=txt[j];if(a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y)overlaps.push([a.label,b.label]);}
+                  const minPx=Math.min(...txt.map(t=>t.fs))*285.96/v.width;
+                  const cards=[...svg.querySelectorAll('rect')].filter(e=>Number(e.getAttribute('x'))===20&&Number(e.getAttribute('width'))===800).map(e=>({x:Number(e.getAttribute('x')),y:Number(e.getAttribute('y')),w:Number(e.getAttribute('width')),h:Number(e.getAttribute('height'))}));
+                  const cardOverflow=txt.filter(t=>cards.some(c=>t.ay>c.y&&t.ay<c.y+c.h&&(t.x<c.x||t.x+t.w>c.x+c.w||t.y<c.y||t.y+t.h>c.y+c.h)));
+                  return {w:v.width,h:v.height,desc:svg.querySelector('desc')?.textContent,title:svg.querySelector('title')?.textContent,role:svg.getAttribute('role'),ariaLabel:svg.getAttribute('aria-labelledby'),labels:txt.map(t=>t.label),minPx,outside,overlaps,cardOverflow};
+                });
+                console.log('GEOMETRY',JSON.stringify({id:spec.id,...result}));
+                try {
+                  assert(result.desc&&result.title&&result.role==='img'&&!!result.ariaLabel);
+                  assert(result.minPx>=12, 'smallest label below 12 actual CSS px at 320 viewport');
+                  assert.equal(result.outside.length,0,'outside viewBox');
+                  assert.equal(result.overlaps.length,0,'text overlap');
+                  assert.equal(result.cardOverflow.length,0,'card label overflow');
+                  for(const expected of spec.de) { assert(html.includes(expected),'Selectable German example missing: '+expected); assert(!svg.includes(expected),'German example incorrectly baked into image: '+expected); }
+                  const img=html.split('<img').map(s=>s.split('>')[0]).filter(s=>s.includes('src="/'+spec.svg+'"'));
+                  assert.equal(img.length,1);
+                  assert(img[0].includes('width="'+result.w+'"')&&img[0].includes('height="'+result.h+'"'),'HTML intrinsic dimensions');
+                  cases++;
+                } catch(error){failures.push({id:spec.id,msg:String(error)});}
+              } finally{await page.close();}
+            }
+          } finally{await browser.close();}
+          console.log('GEOMETRY_RESULT',JSON.stringify({cases,failures}));
+          assert.equal(failures.length,0);
+          assert.equal(cases,6);
+          JS

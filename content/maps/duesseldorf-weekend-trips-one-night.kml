@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>1泊2日（15か所） / 1 night, 2 days (15) — Düsseldorf weekend trips · J-Connect</name>
+    <description><![CDATA[<p>日英記事で既存の通し番号を保持。各地を別々に選ぶための概略位置で、巡回ルート・入口の案内ではありません。/ Existing consecutive article numbers. These are approximate destinations to choose from, not a single itinerary or verified entrances.</p><p>Coordinates: J-Connect content/travel-atlases.json at main 10d348bb8ea4b0be57c9caf767245fd7095c235c. No coordinate re-survey. Existing illustrated map remains available.</p>]]></description>
+    <Placemark>
+      <name>15 ルール湖 / Rursee</name>
+      <description><![CDATA[<p>15 ルール湖｜シュヴァメナウエル桟橋</p><p>15 Rursee: Schwammenauel landing stage</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%AB%E3%83%BC%E3%83%AB%E6%B9%96-%E3%82%B7%E3%83%A5%E3%83%B4%E3%82%A1%E3%83%A1%E3%83%8A%E3%82%A6%E3%82%A8%E3%83%AB%E6%A1%9F%E6%A9%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%AB%E3%83%BC%E3%83%AB%E6%B9%96-%E3%82%B7%E3%83%A5%E3%83%B4%E3%82%A1%E3%83%A1%E3%83%8A%E3%82%A6%E3%82%A8%E3%83%AB%E6%A1%9F%E6%A9%8B">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>6.438,50.638,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>16 エルツ城 / Eltz Castle</name>
+      <description><![CDATA[<p>16 ヴィアシェム｜森のエルツ城</p><p>16 Wierschem: Burg Eltz in the forest</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%B4%E3%82%A3%E3%82%A2%E3%82%B7%E3%82%A7%E3%83%A0-%E6%A3%AE%E3%81%AE%E3%82%A8%E3%83%AB%E3%83%84%E5%9F%8E">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%B4%E3%82%A3%E3%82%A2%E3%82%B7%E3%82%A7%E3%83%A0-%E6%A3%AE%E3%81%AE%E3%82%A8%E3%83%AB%E3%83%84%E5%9F%8E">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>7.337,50.205,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>17 コッヘム / Cochem</name>
+      <description><![CDATA[<p>17 コッヘム｜モーゼルの城下町</p><p>17 Cochem | The town surrounding the Mosel Valley castle</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%82%B3%E3%83%83%E3%83%98%E3%83%A0-%E3%83%A2%E3%83%BC%E3%82%BC%E3%83%AB%E3%81%AE%E5%9F%8E%E4%B8%8B%E7%94%BA">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%82%B3%E3%83%83%E3%83%98%E3%83%A0-%E3%83%A2%E3%83%BC%E3%82%BC%E3%83%AB%E3%81%AE%E5%9F%8E%E4%B8%8B%E7%94%BA">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>7.162,50.145,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>18 ベルンカステル＝クース / Bernkastel-Kues</name>
+      <description><![CDATA[<p>18 ベルンカステル＝クース｜モーゼルのワイン産地</p><p>18 Bernkastel-Kues | The wine-producing region of the Mosel</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%99%E3%83%AB%E3%83%B3%E3%82%AB%E3%82%B9%E3%83%86%E3%83%AB-%E3%82%AF%E3%83%BC%E3%82%B9-%E3%83%A2%E3%83%BC%E3%82%BC%E3%83%AB%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%B3%E7%94%A3%E5%9C%B0">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%99%E3%83%AB%E3%83%B3%E3%82%AB%E3%82%B9%E3%83%86%E3%83%AB-%E3%82%AF%E3%83%BC%E3%82%B9-%E3%83%A2%E3%83%BC%E3%82%BC%E3%83%AB%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%B3%E7%94%A3%E5%9C%B0">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>7.075,49.915,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>19 デ・ホーヘ・フェルウェ / De Hoge Veluwe</name>
+      <description><![CDATA[<p>19 デ・ホーヘ・フェルウェ国立公園（Otterlo）</p><p>19 De Hoge Veluwe National Park (Otterlo)</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%87-%E3%83%9B%E3%83%BC%E3%83%98-%E3%83%95%E3%82%A7%E3%83%AB%E3%82%A6%E3%82%A7%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92-otterlo">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%87-%E3%83%9B%E3%83%BC%E3%83%98-%E3%83%95%E3%82%A7%E3%83%AB%E3%82%A6%E3%82%A7%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92-otterlo">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>5.805,52.095,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>20 ユトレヒト / Utrecht</name>
+      <description><![CDATA[<p>20 ユトレヒト（Utrecht）</p><p>20 Utrecht</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%A6%E3%83%88%E3%83%AC%E3%83%92%E3%83%88-utrecht">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%A6%E3%83%88%E3%83%AC%E3%83%92%E3%83%88-utrecht">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>5.121,52.09,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>21 デルフト / Delft</name>
+      <description><![CDATA[<p>21 デルフト（Delft）</p><p>21 Delft</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%87%E3%83%AB%E3%83%95%E3%83%88-delft">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%87%E3%83%AB%E3%83%95%E3%83%88-delft">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>4.359,52.011,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>22 ブリュッセル / Brussels</name>
+      <description><![CDATA[<p>22 ブリュッセル（Bruxelles / Brussel）</p><p>22 Brussels (Bruxelles / Brussel)</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%96%E3%83%AA%E3%83%A5%E3%83%83%E3%82%BB%E3%83%AB-bruxelles-brussel">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%96%E3%83%AA%E3%83%A5%E3%83%83%E3%82%BB%E3%83%AB-bruxelles-brussel">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>4.352,50.847,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>23 ディナン / Dinant</name>
+      <description><![CDATA[<p>23 ディナン（Dinant）</p><p>23 Dinant</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%87%E3%82%A3%E3%83%8A%E3%83%B3-dinant">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%87%E3%82%A3%E3%83%8A%E3%83%B3-dinant">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>4.912,50.26,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>24 デュルビュイ / Durbuy</name>
+      <description><![CDATA[<p>24 デュルビュイ（Durbuy）</p><p>24 Durbuy</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%87%E3%83%A5%E3%83%AB%E3%83%93%E3%83%A5%E3%82%A4-durbuy">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%87%E3%83%A5%E3%83%AB%E3%83%93%E3%83%A5%E3%82%A4-durbuy">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>5.456,50.352,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>25 ゲント / Ghent</name>
+      <description><![CDATA[<p>25 ゲント（Gent）</p><p>25 Ghent (Gent)</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%82%B2%E3%83%B3%E3%83%88-gent">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%82%B2%E3%83%B3%E3%83%88-gent">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>3.722,51.054,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>26 ルクセンブルク市 / Luxembourg City</name>
+      <description><![CDATA[<p>26 ルクセンブルク市（Luxembourg）</p><p>26 Luxembourg City</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%AB%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF%E5%B8%82-luxembourg">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%AB%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF%E5%B8%82-luxembourg">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>6.131,49.611,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>27 ヴィアンデン / Vianden</name>
+      <description><![CDATA[<p>27 ヴィアンデン（Vianden）</p><p>27 Vianden</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%B4%E3%82%A3%E3%82%A2%E3%83%B3%E3%83%87%E3%83%B3-vianden">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%B4%E3%82%A3%E3%82%A2%E3%83%B3%E3%83%87%E3%83%B3-vianden">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>6.208,49.935,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>28 エヒタナハ / Echternach</name>
+      <description><![CDATA[<p>28 エヒタナハと湖（Echternach）</p><p>28 Echternach and Lake</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%82%A8%E3%83%92%E3%82%BF%E3%83%8A%E3%83%8F%E3%81%A8%E6%B9%96-echternach">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%82%A8%E3%83%92%E3%82%BF%E3%83%8A%E3%83%8F%E3%81%A8%E6%B9%96-echternach">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>6.421,49.812,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>29 メッス / Metz</name>
+      <description><![CDATA[<p>29 メッス（Metz）</p><p>29 Metz</p><p><a href="https://j-connect-global.com/germany/ja/living/duesseldorf-weekend-trips/#%E3%83%A1%E3%83%83%E3%82%B9-metz">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/duesseldorf-weekend-trips/#%E3%83%A1%E3%83%83%E3%82%B9-metz">English guide</a></p><p>記事の地図データにある概略位置。実際の入口・経路は未確認 / Approximate location from the article's existing atlas data; not a verified entrance or route.</p>]]></description>
+      <Point><coordinates>6.175,49.119,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

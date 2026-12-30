@@ -653,7 +653,7 @@
     "status": "published",
     "published_at": "2026-06-27",
     "updated_at": "2026-12-30",
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-30",
     "tags": [
       "アーヘン",
       "日帰り旅行",
@@ -781,14 +781,22 @@
       {
         "title": "ASEAG｜大みそか・元日の特別バスダイヤ（2026年12月30日確認）",
         "url": "https://www.aseag.de/aktuelles/detail/so-fahren-die-busse-an-weihnachten-und-silvester"
+      },
+      {
+        "title": "アーヘン大聖堂｜英語公式案内・特別日程と閉館15分前の最終入場（2026年12月30日確認）",
+        "url": "https://www.aachenerdom.de/en/"
+      },
+      {
+        "title": "アーヘン市｜市庁舎の全館休館日・見学制限（2026年12月30日確認）",
+        "url": "https://www.aachen.de/in-aachen-leben/politik-und-verwaltung/aachener-rathaus/?sds=1"
       }
     ],
     "disclaimer_type": "tourism",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（大聖堂の見学時間と最終入場）",
-      "last_reviewed_at": "2026-12-26",
-      "next_review_due": "2026-12-30"
+      "reviewed_by": "J-Connect編集部（AI一次資料照合：公式27出典、公式英語で最終入場、市庁舎年末年始休館、予約条件・料金・交通を日英再確認）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-05"
     },
     "image_alt": "アーヘン大聖堂の外観",
     "image_caption": "旧市街から見たアーヘン大聖堂｜J-Connect編集部撮影",

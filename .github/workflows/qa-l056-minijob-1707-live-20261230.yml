@@ -1,4 +1,4 @@
-name: QA only - roleplay alt 1698 live
+name: QA only - L056 minijob diagram live
 on:
   pull_request:
     types: [opened, synchronize]
@@ -72,8 +72,11 @@ jobs:
                   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),spec.id+' horizontal overflow');
                   const diagram=page.locator('.article-body img[src="/'+spec.asset+'"]');assert.equal(await diagram.count(),1,spec.id+' diagram count');
                   await diagram.scrollIntoViewIfNeeded();
-                  const dim=await diagram.evaluate(e=>({width:e.getBoundingClientRect().width,natural:e.naturalWidth,alt:e.alt}));
-                  assert(dim.width>0&&dim.natural===1200&&dim.alt.length>0,spec.id+' diagram visible');
+                  const dim=await diagram.evaluate(async e=>{await e.decode();const r=e.getBoundingClientRect(),a=e.closest('a');return {width:r.width,height:r.height,natural:e.naturalWidth,naturalHeight:e.naturalHeight,alt:e.alt,currentSrc:e.currentSrc,src:e.getAttribute('src'),fallback:e.classList.contains('is-fallback-image'),zoom:a?.getAttribute('href'),zoomTarget:a?.getAttribute('target'),display:getComputedStyle(e).display};});
+                  console.log('DIAGRAM_DIM',JSON.stringify({id:spec.id,width,...dim}));
+                  assert(dim.width>0&&dim.height>0&&dim.natural>0&&dim.naturalHeight>0&&dim.alt.trim().length>0&&!dim.fallback,spec.id+' diagram visible and decoded');
+                  assert.equal(new URL(dim.currentSrc).pathname,'/'+spec.asset,spec.id+' actual image resource');
+                  assert.equal(dim.zoom,'/'+spec.asset,spec.id+' exact full-size accessible link');assert.equal(dim.zoomTarget,'_blank');
                   const svgPage=await browser.newPage({viewport:{width:1200,height:675}});
                   try{
                     const sr=await svgPage.goto(origin+'/'+spec.asset+'?qa='+Date.now(),{waitUntil:'load'});assert(sr?.ok());

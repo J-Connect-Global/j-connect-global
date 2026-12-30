@@ -1,0 +1,61 @@
+name: QA only - FAMILY New Year family trips full source review
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-family-new-year-full-review-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/family-new-year-full-review-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify FAMILY bilingual sources and prices
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/living/germany-new-year-family-trips/index.html','germany/en/living/germany-new-year-family-trips/index.html'];
+          for(const p of expected) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['自走するさまざまな飛行機45機','44台分','Singapurstraße 2','リフトに表示されている電話番号','ライブの空き枠は未確認']) assert.ok(ja.includes(fragment),'missing JA '+fragment);
+          for(const fragment of ['45 different self-moving aircraft','44 spaces','Singapurstraße 2','number displayed at the lift','live admission slots were not verified']) assert.ok(en.includes(fragment),'missing EN '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='S-NEW-YEAR-FAMILY');
+          assert.equal(registry.official_sources.length,26);
+          assert.equal(registry.last_verified,'2026-12-30');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-30');
+          assert.equal(registry.review.next_review_due,'2027-01-03');
+          assert.equal(registry.published_at,'2026-11-29');
+          assert.equal(registry.updated_at,'2026-12-30');
+          assert.ok(registry.review.reviewed_by.includes('公式26出典'));
+          for(const p of expected){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of registry.official_sources)assert.ok(html.includes(s.url),'missing official link '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('FAMILY_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/family.patch
+          wc -c /tmp/family.patch
+          if [ "$(wc -c < /tmp/family.patch)" -le 350000 ]; then
+            printf 'FAMILY_PATCH_START\n'
+            cat /tmp/family.patch
+            printf 'FAMILY_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

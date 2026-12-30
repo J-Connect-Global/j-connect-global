@@ -125,9 +125,9 @@ image_credit: "J-Connect"
 
 消費者センターは、新しい老後資金口座にはチャンスがある一方で、費用の高い商品を売り込まれるおそれもあると注意を呼びかけています。標準商品の細かい内容は、まだ政令で決める段階だとしています（[消費者センター](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/altersvorsorge/neues-altersvorsorgedepot-rentenchance-oder-teure-verkaufsfalle-118178)）。
 
-民間の認証商品の提供開始と、公的な標準口座（öffentliches Standarddepot）の開始は別です。ハンブルク消費者センターの12月15日発表では、民間商品は2027年1月1日から提供可能になる一方、公的標準口座は財務省の見通しとして2027年夏ごろと説明されています。確定した発売日ではありません。既存のリースター契約を移すときは、失う保証や新たな契約費用も比較してください。（[ハンブルク消費者センター](https://www.vzhh.de/presse/kostenfreie-online-vortraege-altersvorsorgedepot)）。
+民間の認証商品の提供開始と、公的な標準口座（öffentliches Standarddepot）の開始は別です。ハンブルク消費者センターの12月15日発表では、民間商品は2027年1月1日から提供可能になる一方、公的標準口座は財務省の見通しとして2027年夏ごろと説明されています。確定した発売日ではありません。既存のリースター契約を移すときは、失う保証や新たな契約費用も比較してください（[ハンブルク消費者センター](https://www.vzhh.de/presse/kostenfreie-online-vortraege-altersvorsorgedepot)）。
 
-消費者センターの無料オンライン講座では、例えば2027年1月13日（水）12:30〜13:00、1月20日（水）12:30〜13:15と同日18:00〜18:45に、新制度や既存契約の比較を解説する予定です。個別相談とは異なります。 日程・申込は[全国版の無料講座一覧](https://www.verbraucherzentrale.de/riesterreform-und-altersvorsorgedepot-was-bedeutet-das-fuer-mich-124026)から確認してください。
+消費者センターの無料オンライン講座では、例えば2027年1月13日（水）12:30〜13:00、1月20日（水）12:30〜13:15と同日18:00〜18:45に、新制度や既存契約の比較を解説する予定です。個別相談とは異なります。日程・申込は[全国版の無料講座一覧](https://www.verbraucherzentrale.de/riesterreform-und-altersvorsorgedepot-was-bedeutet-das-fuer-mich-124026)から確認してください。
 
 1. **元本保証はない**：株式やETFで運用するため、値下がりすることもあります。長い期間で考えることが大切です。
 2. **費用を比べる**：標準商品の費用の上限は1％です。それより高い商品を勧められたときは、理由をよく確かめましょう。

@@ -1,0 +1,61 @@
+name: QA only - L057 NRW holiday opening full source review
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-nrw-holiday-opening-full-review-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/nrw-holiday-opening-full-review-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify L057 bilingual sources and prices
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/living/nrw-christmas-opening-hours-2026/index.html','germany/en/living/nrw-christmas-opening-hours-2026/index.html'];
+          for(const p of expected) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['指定された国際空港','LadenöffnungsVO §2','U79はデュイスブルクまで30分間隔','0211 17168780','不足薬を卸業者から']) assert.ok(ja.includes(fragment),'missing JA '+fragment);
+          for(const fragment of ['designated international airports','U79 to Duisburg every 30 minutes','0211 17168780','order missing medicines from its wholesaler']) assert.ok(en.includes(fragment),'missing EN '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='L057');
+          assert.equal(registry.official_sources.length,12);
+          assert.equal(registry.last_verified,'2026-12-30');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-30');
+          assert.equal(registry.review.next_review_due,'2027-01-04');
+          assert.equal(registry.published_at,'2026-10-28');
+          assert.equal(registry.updated_at,'2026-12-30');
+          assert.ok(registry.review.reviewed_by.includes('公式12出典'));
+          for(const p of expected){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of registry.official_sources)assert.ok(html.includes(s.url),'missing official link '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('L057_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/l057.patch
+          wc -c /tmp/l057.patch
+          if [ "$(wc -c < /tmp/l057.patch)" -le 350000 ]; then
+            printf 'L057_PATCH_START\n'
+            cat /tmp/l057.patch
+            printf 'L057_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

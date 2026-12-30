@@ -5602,9 +5602,9 @@
     "disclaimer_type": "administrative",
     "review": {
       "status": "reviewed",
-      "reviewed_by": "J-Connect編集部（AIによる原典照合）2026-11-29：掲載した数値・利用条件を記載の公的情報で照合。計算例は仮定。",
-      "last_reviewed_at": "2026-12-15",
-      "next_review_due": "2027-01-02"
+      "reviewed_by": "J-Connect編集部（公式12出典、店舗営業時間法・施行規則・年末年始の営業案内を照合）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-04"
     },
     "tags": [
       "クリスマス",

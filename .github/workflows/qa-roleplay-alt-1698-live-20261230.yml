@@ -1,0 +1,76 @@
+name: QA only - roleplay alt 1698 live
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-roleplay-alt-1698-live-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  live:
+    if: github.head_ref == 'qa/roleplay-alt-1698-live-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify exact production version and bilingual pages
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFile} from 'node:fs/promises';
+          import {createHash} from 'node:crypto';
+          import {chromium} from '@playwright/test';
+          const origin='https://j-connect-global.com', expected='38e74215decce1f637308947522398018a2dc697';
+          const specs=[{"id":"G001:ja","path":"germany/ja/learn-german/appointment-phrase/index.html","sha":"1265cb27a74c91785dca62a90291874794eae378","lang":"ja"},{"id":"G001:en","path":"germany/en/learn-german/appointment-phrase/index.html","sha":"80c4ebbdf29ac352f5cbbbe17a39489878f12e8a","lang":"en","alts":["Illustration of the person making the appointment in the practice dialogue"]},{"id":"G007:ja","path":"germany/ja/learn-german/bank-account-phrases/index.html","sha":"49e33252a6e8962f03fa313e326308414516c111","lang":"ja"},{"id":"G007:en","path":"germany/en/learn-german/bank-account-phrases/index.html","sha":"869f4bfe81b4b464c4ef11a38069d33c2ef47d29","lang":"en","alts":["Illustration of the bank customer in the practice dialogue","Illustration of the bank customer in the practice dialogue","Illustration of the bank customer in the practice dialogue"]},{"id":"G004:ja","path":"germany/ja/learn-german/behoerde-anmeldung-phrases/index.html","sha":"23206f0b422c978421fad1d89e9d1425cf66bf26","lang":"ja"},{"id":"G004:en","path":"germany/en/learn-german/behoerde-anmeldung-phrases/index.html","sha":"b428c3f002dec32440abef569f183c21acd2a9a3","lang":"en","alts":["Illustration of the resident contacting the public office in the practice dialogue","Illustration of the resident contacting the public office in the practice dialogue","Illustration of the resident contacting the public office in the practice dialogue"]},{"id":"G008:ja","path":"germany/ja/learn-german/health-insurance-phrases/index.html","sha":"05b16000fd88f25d5a690b2176d9925b78f14bce","lang":"ja"},{"id":"G008:en","path":"germany/en/learn-german/health-insurance-phrases/index.html","sha":"ec2f4c45c7b9470dd73cda7300993c9ba84b6f66","lang":"en","alts":["Illustration of the person contacting the insurer in the practice dialogue","Illustration of the person contacting the insurer in the practice dialogue","Illustration of the person contacting the insurer in the practice dialogue"]},{"id":"G002:ja","path":"germany/ja/learn-german/hospital-phrases/index.html","sha":"86769b873992a49a50697275437b79a19da453da","lang":"ja"},{"id":"G002:en","path":"germany/en/learn-german/hospital-phrases/index.html","sha":"ef8942cb866bfebba1865b5886a95d2819feb9ef","lang":"en","alts":["Illustration of the person speaking with medical staff in the practice dialogue","Illustration of the person speaking with medical staff in the practice dialogue","Illustration of the person speaking with medical staff in the practice dialogue","Illustration of the person speaking with medical staff in the practice dialogue"]},{"id":"G005:ja","path":"germany/ja/learn-german/landlord-housing-email-phrases/index.html","sha":"4a95a68d10b47a947919550ef3fa8a2db6f14c19","lang":"ja"},{"id":"G005:en","path":"germany/en/learn-german/landlord-housing-email-phrases/index.html","sha":"ccd83c8552361c7456e790d29e8806517f372a14","lang":"en","alts":["Illustration of the person contacting the landlord in the practice dialogue","Illustration of the person contacting the landlord in the practice dialogue"]},{"id":"G009:ja","path":"germany/ja/learn-german/shopping-phrases/index.html","sha":"a83716fbfc4b5d2645030d0dbf1b9ab8880388fe","lang":"ja"},{"id":"G009:en","path":"germany/en/learn-german/shopping-phrases/index.html","sha":"bd1f6be74cb201b4b3ac55da87fc093d57c89d8c","lang":"en","alts":["Illustration of the customer in the practice dialogue","Illustration of the customer in the practice dialogue","Illustration of the customer in the practice dialogue"]}];
+          const manifest=async()=>{const r=await fetch(origin+'/deployment-manifest.json?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});assert(r.ok);return (await r.json()).commit_sha;};
+          let deployed=false;
+          for(let i=0;i<180;i++){try{if(await manifest()===expected){deployed=true;break;}}catch{}await new Promise(r=>setTimeout(r,4000));}
+          assert(deployed,'expected deployment manifest not available');
+          const shaBlob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+          const browser=await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
+          let cases=0, changes=0;
+          try{
+            for(const spec of specs){
+              const local=await readFile(spec.path);assert.equal(shaBlob(local),spec.sha,spec.id+' local blob');
+              const url=origin+'/'+spec.path.replace(/index\.html$/,'');
+              for(const width of [390,768,1440]){
+                const page=await browser.newPage({viewport:{width,height:900}});
+                try{
+                  let r;for(let t=0;t<4;t++){r=await page.goto(url+'?qa='+Date.now(),{waitUntil:'domcontentloaded',timeout:45000});if(r&&r.ok())break;await new Promise(f=>setTimeout(f,4000));}
+                  assert(r&&r.ok(),spec.id+' HTTP');
+                  assert.equal(await page.locator('html').getAttribute('lang'),spec.lang);
+                  const actual=await page.evaluate(local=>{
+                    const dom=new DOMParser().parseFromString(local,'text/html');
+                    const snap=d=>{const b=d.querySelector('.article-body');return {body:b.textContent.replace(/\s+/gu,''),alt:[...b.querySelectorAll('img')].map(e=>[e.getAttribute('src'),e.getAttribute('alt')]),title:d.title,desc:d.querySelector('meta[name=description]')?.content};};
+                    return {live:snap(document),expected:snap(dom)};
+                  },local.toString('utf8'));
+                  assert.deepEqual(actual.live,actual.expected,spec.id+' body/alt/meta match');
+                  if(spec.alts){for(const alt of new Set(spec.alts)){const num=spec.alts.filter(x=>x===alt).length;assert.equal(actual.live.alt.filter(x=>x[1]===alt).length,num,spec.id+' alt count');}if(width===390)changes+=spec.alts.length;}
+                  const images=page.locator('.article-body img');
+                  for(const img of await images.all()){
+                    if(!await img.isVisible())continue;
+                    await img.scrollIntoViewIfNeeded();
+                    assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>0&&e.alt.trim().length>0&&!e.classList.contains('is-fallback-image')}),spec.id+' visible image');
+                  }
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),spec.id+' horizontal overflow');
+                  cases++;console.log('LIVE_OK',JSON.stringify({id:spec.id,width,sha:spec.sha}));
+                }finally{await page.close();}
+              }
+            }
+          }finally{await browser.close();}
+          assert.equal(await manifest(),expected);assert.equal(cases,42);assert.equal(changes,19);
+          console.log('LIVE_QA_OK',JSON.stringify({commit:expected,cases,changes,manifestStable:true}));
+          JS

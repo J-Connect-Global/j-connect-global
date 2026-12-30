@@ -9,7 +9,7 @@ summary: "タンザニア本土とザンジバルの違いを解説。サファ�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/tanzania-travel-guide/"
@@ -34,6 +34,16 @@ official_sources:
     url: "https://www.visittanzania.org/tanzania-fast-facts/faq/"
   - title: "独タンザニア関係（2026年12月2日確認）"
     url: "https://www.auswaertiges-amt.de/de/service/laender/tansania-node/bilateral/208668"
+  - title: "TANAPA：一般料金ページ（旧年度表示・2026年12月30日閲覧）"
+    url: "https://tanzaniaparks.go.tz/tourism/visitor-information/tariff"
+  - title: "TANAPA：料金区分・予約規約（2026年12月30日確認）"
+    url: "https://www.tanzaniaparks.go.tz/terms-and-conditions"
+  - title: "NCAA：公式サイト・予約窓口（2026年12月30日確認）"
+    url: "https://www.ncaa.go.tz/"
+  - title: "Azam Marine：運航区間（2026年12月30日確認）"
+    url: "https://azammarine.com/"
+  - title: "Azam Marine：運賃・手荷物・支払条件（2026年12月30日確認）"
+    url: "https://azammarine.com/rates/"
 ---
 
 # ドイツからのタンザニア旅行ガイド｜サファリとザンジバルをどう組み合わせる？
@@ -76,9 +86,24 @@ Discover Airlinesはフランクフルト発ザンジバル・キリマンジャ
 
 日数が短い場合は、移動距離の大きい保護区を増やすより、同じ地域で朝夕の観察を重ねる方が旅程に余裕が生まれます。見積書では車の貸切か相乗りか、窓側席、ガイド言語、入園料、食事、飲料水、空港送迎を確認してください。
 
+### サファリ見積書は「公園名×滞在時間×料金区分」で照合
+
+タンザニア国立公園公社（TANAPA）の規約では、保全料・宿泊施設に伴うコンセッション料・指定の観光活動料などが区別されています。公式の一般料金ページは2023/24年度（2024年6月まで）と表示されるため、掲載額や24時間単位の説明を2026年末の確定条件として使わないでください。旅行日を指定した現行条件を事業者と公社に確認します。
+
+| 見積項目 | 確認する内容 |
+| --- | --- |
+| 保全料・入域料 | 公園ごと・人数ごとに、旅行日・年齢・非居住者などの適用区分と入退域時刻を記載 |
+| 宿泊・活動 | 宿泊代にコンセッション料やキャンプ料が含まれるか、別料金の活動を分ける |
+| 車・クレーター | 車両費の単位（1台か1人か）、ンゴロンゴロ入域・クレーター訪問・通過の料金を個別に確認 |
+| 支払い・税 | 税の内外、通貨、予約確定条件と支払証明、取り消し時の扱いを確認 |
+
+例えば、仮に24時間ごとに保全料が必要な条件なら、同じ公園で連続47時間と49時間の滞在は、それぞれ2枠と3枠になります。2人なら4人枠と6人枠の違いです。これは課金単位を確認するための計算例で、現在のセレンゲティ料金や再入場規則を保証するものではありません。
+
 ## ンゴロンゴロと北部の自然
 
 北部周遊で名前が並びやすいセレンゲティとンゴロンゴロは、一つの園内を続けて走るような感覚では計画できません。日ごとの移動時間・入域条件・宿泊場所を事業者の行程表で確認し、早朝到着便から直ちに長距離観光を始めないようにします。[ンゴロンゴロ](https://www.google.com/maps/search/?api=1&query=Ngorongoro+Conservation+Area)
+
+ンゴロンゴロ自然保護区当局（NCAA）の公式サイトは2027年1月の刷新を予告しており、料金ポータルの数値は今回確認できませんでした。見積書を取る際に、入域料、車両・クレーターの追加料、キャンプや宿泊に伴う料金、税、通過時の条件を明記してもらい、旅行日と入退域時刻を伝えて予約部門 reservations@ncaa.go.tz に照会できます。
 
 キリマンジャロは「麓を見る旅行」と「登頂を目指す旅行」を分けてください。登山は高度順応や救援体制を含む別の計画が必要で、サファリの空き日に付け足す活動として扱いません。[キリマンジャロ](https://www.google.com/maps/search/?api=1&query=Kilimanjaro+National+Park)
 
@@ -101,6 +126,12 @@ Discover Airlinesはフランクフルト発ザンジバル・キリマンジャ
 ![明るい浅瀬に停泊する複数の木舟](/assets/images/living/tanzania-editorial-064.webp "タンザニアの浅瀬と木舟の景色（撮影：J-Connect編集部）")
 
 ![水辺に並ぶ歴史的な建物と停泊する船](/assets/images/living/tanzania-editorial-118.webp "ストーンタウンの水辺の街並み（撮影：J-Connect編集部）")
+
+### 本土からザンジバルへ船で渡る場合
+
+Azam Marineはダルエスサラーム、ザンジバルなどを結ぶ定期船を案内しています。2026年12月30日に確認した運賃ページでは、非居住者の大人のエコノミー35米ドル、ビジネス40米ドル、VIP60米ドル、Royal100米ドルが掲載されています。区間・便ごとの適用額は予約画面で確認してください。
+
+仮に非居住者の大人2人がエコノミーを往復35米ドルずつで予約できる場合、船賃のみの例は2人×2区間×35米ドル＝140米ドルです。掲載条件では手荷物は1人25kgまでで、超過分は別料金。未払いのオンライン予約は確定扱いになりません。空港から港への送迎も含めて比較し、国際便とは余裕のある接続を選んでください。
 
 ## 季節・食事・ドイツとの関係
 
@@ -137,7 +168,7 @@ Discover Airlinesはフランクフルト発ザンジバル・キリマンジャ
 
 ## 公式情報・確認日
 
-以下は2026年12月2日確認。
+初回資料は2026年12月2日確認。サファリの料金区分・予約条件、船の運賃案内は2026年12月30日に部分確認しました。公園の現行金額と入域条件は未確認で、入国・健康・安全などの全項目再確認ではありません。
 - [日本外務省](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_111.html)
 - [ドイツ外務省](https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/tansaniasicherheit/208662)
 - [Discover ZNZ](https://www.discover-airlines.com/lhg/de/en/o-d/cy-cy/frankfurt-zanzibar)
@@ -146,6 +177,11 @@ Discover Airlinesはフランクフルト発ザンジバル・キリマンジャ
 - [UNESCOストーンタウン](https://whc.unesco.org/en/list/173/)
 - [タンザニア観光局・季節](https://www.visittanzania.org/tanzania-fast-facts/faq/)
 - [独タンザニア関係](https://www.auswaertiges-amt.de/de/service/laender/tansania-node/bilateral/208668)
+- [TANAPA一般料金ページ（旧年度表示）](https://tanzaniaparks.go.tz/tourism/visitor-information/tariff)
+- [TANAPA料金区分・予約規約](https://www.tanzaniaparks.go.tz/terms-and-conditions)
+- [NCAA公式サイト・予約窓口](https://www.ncaa.go.tz/)
+- [Azam Marine運航区間](https://azammarine.com/)
+- [Azam Marine運賃・手荷物・支払条件](https://azammarine.com/rates/)
 - NIC申請先：https://inbound.nicinsurance.co.tz/ （画面はJS依存。条件は日本外務省本文で確認）
 - ZIC申請先：https://inbound.visitzanzibar.go.tz/ （日本外務省のリンク先）
 

@@ -1,0 +1,8 @@
+# T032 — UAE cultural sites and safety partial recheck (30 December 2026)
+
+- The Japanese MOFA advisory dated 25 June 2026 still shows all UAE at level 2, and German Foreign Office currently advises against unnecessary travel. Maintain the non-travel cultural-guide framing; no present trip recommendation. Source titles record the selective 30 December recheck; existing whole-article last_verified/review/deadline unchanged.
+- Dubai RTA confirms cash AED 1 traditional abra per person crossing, CR1 on demand, published hours 06:00–24:00. Prior 24 December Al Shindagha museum admission figures remain historical because current sales page had no readable lines and the museum homepage required login. No claim to have checked current price.
+- Abu Dhabi mosque official FAQ shows AED 10 outside-UAE visitor, AED 5 Emirates ID, AED 8 tour-operator visitor; worshippers free; visitor hours Sat–Thu 09:00–20:30 and Friday 09:00–11:30/14:30–20:30. Cultural tours free, 30–45 minutes; this does not waive general admission. Booking form returned system error, no slot availability confirmed.
+- Louvre Abu Dhabi visitor page shows age 18+ AED 70, under 18 free; Mon–Thu galleries 10:00–18:30, Fri–Sun 10:00–20:30, last entry 30 minutes before closure and distinct dome hours. Conditional example 2 × (10 + 70) = AED 160, not a current travel recommendation.
+- UNESCO Al Ain serial property inscribed 2011, iron-age aflaj example at Hili, not all channels from same period. Add cultural insight, preserve photo origins.
+- No revised visa, safety beyond cited advisory, or whole-article review date; no score changes.

@@ -130,15 +130,18 @@
   },
   "assets/images/events/db-punctuality-2025.svg": {
     "ドイツ鉄道の定時率": "Deutsche Bahn punctuality",
-    "2025年のドイツ鉄道の定時率は長距離列車60.1%（前年62.5%）、地域の列車88.7%（前年90.3%）で、定時の基準は予定から6分未満の遅れであることを示した図": "In 2025, 60.1% of long-distance trains and 88.7% of regional trains were punctual, versus 62.5% and 90.3% respectively the year before. Punctual means less than six minutes late.",
-    "ドイツ鉄道の定時率（2025年）": "Deutsche Bahn punctuality in 2025",
-    "「定時」＝予定より6分未満の遅れ": "Punctual: less than six minutes late",
-    "長距離列車（ICE・ICなど）": "Long-distance trains (ICE, IC, etc.)",
-    "前年 62.5%": "Last year: 62.5%",
-    "地域の列車（RE・RBなど）": "Regional trains (RE, RB, etc.)",
-    "前年 90.3%": "Last year: 90.3%",
-    "長距離列車の停車の約4割で、6分以上の遅れ。主な原因は古い設備と列車の増加": "Around 40% of long-distance stops were at least six minutes late. Ageing infrastructure and more trains were major factors.",
-    "出典：ドイツ鉄道 2025年決算・年次報告書（2026年10月27日参照）": "Source: Deutsche Bahn 2025 annual report and results (accessed 27 October 2026)."
+    "2025年の定時停車の割合は長距離60.1%（2024年62.5%）、地域88.7%（2024年90.3%）。予定から6分未満の遅れを定時とする。": "In 2025, 60.1% of long-distance stops and 88.7% of regional stops were punctual; in 2024, 62.5% and 90.3%. A stop is punctual if less than six minutes late.",
+    "ドイツ鉄道の定時率（2025年）": "DB punctuality in 2025",
+    "予定から6分未満の遅れを「定時」": "On time: less than six minutes late",
+    "途中駅・終点の停車で計測": "Measured at intermediate and final stops",
+    "長距離列車（ICE・ICなど）": "Long-distance (ICE, IC, etc.)",
+    "地域の列車（RE・RBなど）": "Regional (RE, RB, etc.)",
+    "長距離列車の停車の約4割が": "About 4 in 10 long-distance stops",
+    "6分以上遅れて到着": "were at least six minutes late",
+    "出典：ドイツ鉄道 2025年決算・年次報告書": "Source: DB 2025 annual report and results",
+    "2026年10月27日参照": "Accessed 27 October 2026",
+    "前年（破線）62.5%": "Dashed: 2024 · 62.5%",
+    "前年（破線）90.3%": "Dashed: 2024 · 90.3%"
   },
   "assets/images/events/duesseldorf-carnival-hoppeditz-year.svg": {
     "ホッペディッツの1年": "A year with Hoppeditz",

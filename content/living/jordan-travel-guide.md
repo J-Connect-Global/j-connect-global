@@ -9,7 +9,7 @@ summary: "ペトラ、ジェラシュ、アンマンを実写真で知るヨル�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-28"
+updated_at: "2026-12-30"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/jordan-travel-guide/"
@@ -18,26 +18,32 @@ image_alt: "岩山と一体になったエド・ディルの正面"
 image_caption: "ペトラのエド・ディル｜J-Connect編集部撮影"
 related_articles: ["uae-travel-guide", "turkey-travel-guide", "duesseldorf-weekend-trips"]
 official_sources:
-  - title: "日本外務省危険情報（2026年12月2日確認）"
+  - title: "日本外務省危険情報（2026年12月30日確認）"
     url: "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T073.html"
-  - title: "日本外務省入国（2026年12月2日確認）"
+  - title: "日本外務省入国（2026年12月30日確認）"
     url: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_054.html"
-  - title: "ドイツ外務省（2026年12月2日確認）"
+  - title: "ドイツ外務省（2026年12月30日確認）"
     url: "https://www.auswaertiges-amt.de/de/reiseundsicherheit/jordaniensicherheit-218008"
   - title: "フランクフルト空港（2026年12月2日確認）"
     url: "https://www.fra-airport.com/de/departures/RJ126-flight-status"
-  - title: "UNESCOペトラ（2026年12月2日確認）"
+  - title: "UNESCOペトラ（2026年12月30日確認）"
     url: "https://whc.unesco.org/en/list/326/"
-  - title: "UNESCOワディラム（2026年12月2日確認）"
+  - title: "UNESCOワディラム（2026年12月30日確認）"
     url: "https://whc.unesco.org/en/list/1377/"
   - title: "ヨルダン観光局・文化とマンサフ（2026年12月2日確認）"
     url: "https://international.visitjordan.com/unesco/"
   - title: "独ヨルダン関係（2026年12月2日確認）"
     url: "https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/bilaterale-beziehungen-218014"
+  - title: "ペトラ開発観光地域庁・公式入場券規約（2026年12月30日確認）"
+    url: "https://petrapass.pdtra.gov.jo/"
+  - title: "Jordan Pass公式料金（2026年12月30日確認）"
+    url: "https://jordanpass.jo/contents/Prices.aspx"
+  - title: "Jordan Pass公式FAQ（2026年12月30日確認）"
+    url: "https://www.jordanpass.jo/Contents/FAQs.aspx"
 ---
 
 # ヨルダン文化ガイド｜ペトラ・ワディラムと交易の歴史を知る
-岩を削ったペトラの建築、砂岩の山が連なるワディラム、羊肉と米を囲む食卓。ヨルダンには、自然と交易、人の暮らしを一緒に理解できる文化遺産があります。2026年12月2日の確認時点で日本外務省は全土をレベル2、ドイツ外務省も不要不急の旅行を控えるよう案内しているため、本記事は現在の観光渡航を勧めず、文化理解と将来の検討用資料として構成します。
+岩を削ったペトラの建築、砂岩の山が連なるワディラム、羊肉と米を囲む食卓。ヨルダンには、自然と交易、人の暮らしを一緒に理解できる文化遺産があります。2026年12月30日の再確認時点で日本外務省は全土をレベル2、ドイツ外務省も一般の不要不急の旅行を控えるよう案内し、特定地域にはより強い勧告を出しているため、本記事は現在の観光渡航を勧めず、文化理解と将来の検討用資料として構成します。
 
 
 ## 位置関係と基本ルート
@@ -85,6 +91,8 @@ official_sources:
 
 岩の色は光の向きや時間で変わります。
 
+UNESCOの解説では、ペトラは岩を削った部分と建てられた部分が共存し、東方の伝統とヘレニズム建築が交わる遺跡です。写真では岩壁に彫られた正面と独立した石造構造を区別すると、建築技術と交易の影響を見比べられます。
+
 将来の訪問を考えるなら、遺跡の入口で写真を撮って終わる日程と、奥まで歩く日程は分けて検討してください。暑さ、歩行距離、段差、休憩、水分、雨による閉鎖の可能性があるため、個人の体力と現場の規制に合わせた計画が必要です。
 
 ![砂岩を彫り込んだ墓の外観](/assets/images/living/jordan-editorial-034.webp "ペトラの岩窟建築（撮影：J-Connect編集部）")
@@ -98,6 +106,8 @@ official_sources:
 ## ワディラム｜無人の砂漠という見方を越えて
 
 ワディラムの価値は、大きな岩山や自然のアーチだけではありません。岩絵や碑文は、人びとが長い時間この環境で暮らしてきたことを伝えます。ユネスコが自然と文化を合わせた遺産として扱う理由も、風景と人の痕跡を一緒に見ると理解しやすくなります。[ワディラム](https://www.google.com/maps/search/?api=1&query=Wadi+Rum+Protected+Area)
+
+UNESCOの登録対象は約74,000ヘクタールで、約12,000年にわたる人と環境の関わりが岩絵・碑文・考古遺構に残ります。砂岩のアーチを自然遺産として見るだけでなく、文字・放牧・定住の歴史と結びつけて読むと、複合遺産という呼び方の意味が分かります。
 
 「何もない砂漠」という表現は、地域の暮らしや歴史を見えにくくします。砂漠のキャンプや車での見学も、将来訪問できる状況になった際には、地域の事業者、保護区のルール、移動手段の安全性を確認する必要があります。現在は勧告に沿って観光旅行を控え、写真と解説で地形や文化を知る使い方にしてください。
 
@@ -125,6 +135,12 @@ official_sources:
 
 予算作例は2人・6泊で、航空券1人450€、1室90€×6泊、食事1人30€×7日、送迎・見学・ガイド600€なら計2,460€。市場の平均価格ではなく、見積書を分類するための仮の計算です。ペトラの入場、砂漠の送迎・食事・宿泊、空港送迎が別建てかを確認すれば、安く見えるプランの比較をしやすくなります。
 
+2026年12月30日にペトラ開発観光地域庁（PDTRA）の公式チケット規約を確認しました。ヨルダンに1泊以上する一般訪問者の昼間入場は1日50 JOD、2日55 JOD、3日60 JOD、宿泊しない一般訪問者の1日券は90 JODです。12歳未満は無料と記載されています。営業時間は観光局の検索結果と公式券売規約で異なるため、ここでは固定せず、将来の訪問時に現地の案内で確認してください。
+
+Jordan Passの公式価格はペトラ1日を含む券70 JOD、2日75 JOD、3日80 JODです。複数日のペトラは連続日で、他の対象施設は原則1回入場。地上交通やPetra by Nightは対象外です。パスを購入しても査証そのものにはならず、一般の査証料免除条件と日本旅券の無料アライバル・ビザは別に確認します。購入後3か月以内に利用し、最初の読み取りから1か月で失効します。
+
+将来の料金比較例として、ペトラ2日券のみなら一般宿泊者2人で110 JOD、2日ペトラを含むJordan Passなら150 JODです。差額40 JODで、ほかの対象施設の入場料を合計して比較します。これは入場料だけの仮定計算であり、現時点でのパス購入や旅行を勧めるものではありません。
+
 春・秋の比較的穏やかな時期を検討する場合でも、砂漠の夜の冷えや降雨時の急な増水は別に考える必要があります。写真の快晴から、その季節の安全や毎日の天候を推測してはいけません。
 
 ## 日本旅券の条件と現在の渡航判断
@@ -139,7 +155,7 @@ official_sources:
 
 ## 公式情報・確認日
 
-以下は2026年12月2日確認。
+確認日は各出典欄に記載しています。渡航勧告・入国条件・ユネスコ2件・入場券とパスの条件は2026年12月30日に部分再確認し、その他の資料は2026年12月2日の確認記録を維持しています。
 - [日本外務省危険情報](https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T073.html)
 - [日本外務省入国](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_054.html)
 - [ドイツ外務省](https://www.auswaertiges-amt.de/de/reiseundsicherheit/jordaniensicherheit-218008)
@@ -148,6 +164,9 @@ official_sources:
 - [UNESCOワディラム](https://whc.unesco.org/en/list/1377/)
 - [ヨルダン観光局・文化とマンサフ](https://international.visitjordan.com/unesco/)
 - [独ヨルダン関係](https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/bilaterale-beziehungen-218014)
+- [ペトラ開発観光地域庁・公式入場券規約](https://petrapass.pdtra.gov.jo/)
+- [Jordan Pass公式料金](https://jordanpass.jo/contents/Prices.aspx)
+- [Jordan Pass公式FAQ](https://www.jordanpass.jo/Contents/FAQs.aspx)
 
 ## まとめ
 

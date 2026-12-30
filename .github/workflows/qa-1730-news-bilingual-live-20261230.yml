@@ -1,0 +1,82 @@
+name: QA only - PR 1730 bilingual live
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-1730-news-bilingual-live-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  live:
+    if: github.head_ref == 'qa/1730-news-bilingual-live-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify deployed bilingual pages and diagrams
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFile} from 'node:fs/promises';
+          import {createHash} from 'node:crypto';
+          import {chromium} from '@playwright/test';
+          const origin='https://j-connect-global.com', expected='4e43b0740761551fc81fb48769eed811d3cc5716';
+          const specs=[{"id":"N051:ja","path":"germany/ja/events/news/duesseldorf-waste-fees-2027/index.html","sha":"34630b8b7175bf8514669414d28bae8ff6a62946","lang":"ja","asset":"assets/images/events/year-end-26/n051.svg","assetSha":"b905c63cff7ef48f710578728865fe94e450bc92"},{"id":"N051:en","path":"germany/en/events/news/duesseldorf-waste-fees-2027/index.html","sha":"7a0ad4557eef2d4bcaac114d8ebd81d268c120f1","lang":"en","asset":"assets/images/en/events/year-end-26/n051.svg","assetSha":"d661bc3975586f352339132d927f3a3397493726"},{"id":"N052:ja","path":"germany/ja/events/news/germany-inflation-november-2026/index.html","sha":"1ba27b01ae63e35593ce432e0eb4e7f12a6cc12e","lang":"ja","asset":"assets/images/events/year-end-26/n052.svg","assetSha":"cbe116c83a2b724f9fdeda9eff3026c7a79b965a"},{"id":"N052:en","path":"germany/en/events/news/germany-inflation-november-2026/index.html","sha":"4a01cb1fc7aa1edb9f9824a4704ae0eca4b20a9f","lang":"en","asset":"assets/images/en/events/year-end-26/n052.svg","assetSha":"d65479a465161af3d19367ff8792adca9527ada8"},{"id":"N053:ja","path":"germany/ja/events/news/duesseldorf-asia-pop-new-year-2027/index.html","sha":"822b96060c0b8b4ecfa45d8a1fa39b79dcfb08cd","lang":"ja","asset":"assets/images/events/year-end-26/n053.svg","assetSha":"ecfbd2679a25bae4b1257b203bb1aa0eb41b6e3e"},{"id":"N053:en","path":"germany/en/events/news/duesseldorf-asia-pop-new-year-2027/index.html","sha":"4eeb870994a90f4c382522d26b9a82ea581939b0","lang":"en","asset":"assets/images/en/events/year-end-26/n053.svg","assetSha":"b8cb321aae63216e0333e3d4b1c13de6b72c86ea"},{"id":"N054:ja","path":"germany/ja/events/news/nrw-election-april-2027/index.html","sha":"5758c3aae692701e49200bb9808bc7060d9197b4","lang":"ja","asset":"assets/images/events/year-end-26/n054.svg","assetSha":"22595be9e3de8166ebce8de9df3a3aa09a6f4bc3"},{"id":"N054:en","path":"germany/en/events/news/nrw-election-april-2027/index.html","sha":"130e6057322bf0254ca15c7bb38ae699f6c4841e","lang":"en","asset":"assets/images/en/events/year-end-26/n054.svg","assetSha":"e54cdc2359bbb20d48181de59b70d55603df1018"},{"id":"N055:ja","path":"germany/ja/events/news/full-moon-january-july-2027/index.html","sha":"3922805e518a46e2405d284cc1c2e2a4b9cc3832","lang":"ja","asset":"assets/images/events/year-end-26/n055.svg","assetSha":"defd690a4e438346ee53976378b97bde40072a98"},{"id":"N055:en","path":"germany/en/events/news/full-moon-january-july-2027/index.html","sha":"7478064136c70bea767fe3e3fe8d3623461e04ca","lang":"en","asset":"assets/images/en/events/year-end-26/n055.svg","assetSha":"f1da6f86967d032340d4af9078ca44221f7daa89"},{"id":"N056:ja","path":"germany/ja/events/news/germany-real-wages-q3-2026/index.html","sha":"c68b9cd1bab368320e2dc3c1b1d0eba32d637019","lang":"ja","asset":"assets/images/events/year-end-26/n056.svg","assetSha":"7a23716a7d4189ea452cb992aa55c352ad24e1c3"},{"id":"N056:en","path":"germany/en/events/news/germany-real-wages-q3-2026/index.html","sha":"a75a545cea0625e1eb76d8f60f97fc381d8194e2","lang":"en","asset":"assets/images/en/events/year-end-26/n056.svg","assetSha":"54931a10d410490e32f361ceb7e8eba98af6f948"},{"id":"N057:ja","path":"germany/ja/events/news/duesseldorf-double-budget-2027-2028/index.html","sha":"321e69c6c7650fadfc0db118bb7d104a3cdfb33c","lang":"ja","asset":"assets/images/events/year-end-26/n057.svg","assetSha":"778b6f56c8cff90e19214dec4f466505fbeff973"},{"id":"N057:en","path":"germany/en/events/news/duesseldorf-double-budget-2027-2028/index.html","sha":"9ea1f7f744d4a2dd04df6f7c8dfcf21dbf601147","lang":"en","asset":"assets/images/en/events/year-end-26/n057.svg","assetSha":"a2e4b1b80f02fe3d1bed6c9709f864ca8c4f53dc"},{"id":"N058:ja","path":"germany/ja/events/news/germany-producer-prices-november-2026/index.html","sha":"8055f7656e8dbc106a3e2c54f0f774280a5a997e","lang":"ja","asset":"assets/images/events/year-end-26/n058.svg","assetSha":"71126ac808b92b887f07f11011f5ac339d23f2b1"},{"id":"N058:en","path":"germany/en/events/news/germany-producer-prices-november-2026/index.html","sha":"61629b4082d050b169cb7eaa44e15aafdf8229f8","lang":"en","asset":"assets/images/en/events/year-end-26/n058.svg","assetSha":"90ed4c1f9541673ae39531eb25d9d6ff036bf903"},{"id":"N059:ja","path":"germany/ja/events/news/duesseldorf-energy-grants-february-2027/index.html","sha":"970cef6833fdee3c30314a5fc4c3c66b9b60f925","lang":"ja","asset":"assets/images/events/year-end-26/n059.svg","assetSha":"c8f032007071d009637f9e59ffd19bcae4a9bdae"},{"id":"N059:en","path":"germany/en/events/news/duesseldorf-energy-grants-february-2027/index.html","sha":"26419549cc9735dcc303ad9a71e0375b5bcf83cb","lang":"en","asset":"assets/images/en/events/year-end-26/n059.svg","assetSha":"850b530b8b57e071693458feeefa3ee954b47926"},{"id":"N060:ja","path":"germany/ja/events/news/germany-federal-budget-2027-vote/index.html","sha":"e8932fb092930cb33ccf1c38cd26bb192bafee30","lang":"ja","asset":"assets/images/events/year-end-26/n060.svg","assetSha":"eb0e0f61b19e9ef347b3b43f7ad8f1069fccc6f9"},{"id":"N060:en","path":"germany/en/events/news/germany-federal-budget-2027-vote/index.html","sha":"bd134326b6978f9158bd40c57fff9b04fc0adb07","lang":"en","asset":"assets/images/en/events/year-end-26/n060.svg","assetSha":"4c8fe657e3810c065f5747e0f8eb5bd50ac86304"}];
+          const manifest=async()=>{const r=await fetch(origin+'/deployment-manifest.json?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});assert(r.ok);return (await r.json()).commit_sha;};
+          let deployed=false;for(let i=0;i<90;i++){try{if(await manifest()===expected){deployed=true;break;}}catch{}await new Promise(r=>setTimeout(r,4000));}assert(deployed,'expected deployment unavailable');
+          const shaBlob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+          const browser=await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
+          let cases=0, svgChecks=0,zoomChecks=0,imageChecks=0;
+          try{
+           for(const spec of specs){
+            const local=await readFile(spec.path);assert.equal(shaBlob(local),spec.sha,spec.id+' local blob');
+            let info;
+            if(spec.asset){
+             const a=await readFile(spec.asset);assert.equal(shaBlob(a),spec.assetSha,spec.id+' local SVG');
+             const res=await fetch(origin+'/'+spec.asset+'?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});assert(res.ok);assert.equal(shaBlob(Buffer.from(await res.arrayBuffer())),spec.assetSha,spec.id+' served SVG');
+             const svg=await browser.newPage({viewport:{width:1440,height:1000}});
+             try{const rr=await svg.goto(origin+'/'+spec.asset+'?qa='+Date.now(),{waitUntil:'load'});assert(rr?.ok());await svg.evaluate(()=>document.fonts.ready);
+              info=await svg.evaluate(()=>{const box=document.documentElement.viewBox.baseVal;const texts=[...document.querySelectorAll('svg text')].map(e=>{const b=e.getBBox();return {text:e.textContent.trim(),x:b.x,y:b.y,w:b.width,h:b.height,fs:parseFloat(getComputedStyle(e).fontSize)}});return {box:{x:box.x,y:box.y,w:box.width,h:box.height},texts,desc:document.querySelector('desc')?.textContent};});
+              assert(info.box.w>0&&info.box.h>0&&info.texts.length>0,spec.id+' SVG text/viewBox');
+              const outside=info.texts.filter(t=>t.x<info.box.x-1||t.y<info.box.y-1||t.x+t.w>info.box.x+info.box.w+1||t.y+t.h>info.box.y+info.box.h+1);
+              const overlaps=[];for(let i=0;i<info.texts.length;i++)for(let j=i+1;j<info.texts.length;j++){const a=info.texts[i],b=info.texts[j];if(a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y)overlaps.push([a.text,b.text]);}
+              console.log('SVG_GEOMETRY',JSON.stringify({id:spec.id,view:info.box,outside,overlaps,desc:!!info.desc}));assert.equal(outside.length,0,spec.id+' SVG labels outside viewBox');assert.equal(overlaps.length,0,spec.id+' SVG labels overlap');assert(info.desc,spec.id+' SVG desc');
+             }finally{await svg.close();}
+            }
+            const url=origin+'/'+spec.path.replace(/index\.html$/,'');
+            for(const width of [390,768,1440]){
+             const page=await browser.newPage({viewport:{width,height:900}});
+             try{
+              let r;for(let t=0;t<4;t++){r=await page.goto(url+'?qa='+Date.now(),{waitUntil:'domcontentloaded',timeout:45000});if(r&&r.ok())break;await new Promise(f=>setTimeout(f,4000));}assert(r&&r.ok(),spec.id+' HTTP');assert.equal(await page.locator('html').getAttribute('lang'),spec.lang);
+              const responseText=await r.text();
+              const actual=await page.evaluate(({local,responseText})=>{const p=new DOMParser(),dom=p.parseFromString(local,'text/html'),served=p.parseFromString(responseText,'text/html');const snap=d=>{const b=d.querySelector('.article-body');return {body:b.textContent.replace(/\s+/gu,''),headings:[...b.querySelectorAll('h2,h3')].map(e=>e.textContent.trim()),alt:[...b.querySelectorAll('img')].map(e=>[e.getAttribute('src'),e.getAttribute('alt')]),links:[...b.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')),title:d.title,desc:d.querySelector('meta[name=description]')?.content,canonical:d.querySelector('link[rel=canonical]')?.href};};return {live:snap(document),served:snap(served),expected:snap(dom)};},{local:local.toString('utf8'),responseText});
+              assert.deepEqual(actual.served,actual.expected,spec.id+' served body/headings/links/meta');assert.deepEqual(actual.live.alt,actual.expected.alt,spec.id+' live images');assert.equal(actual.live.title,actual.expected.title);assert.equal(actual.live.desc,actual.expected.desc);
+              for(const img of await page.locator('.article-body img').all()){if(!await img.isVisible())continue;await img.scrollIntoViewIfNeeded();assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>0&&e.alt.trim().length>0&&!e.classList.contains('is-fallback-image')}),spec.id+' image');imageChecks++;}
+              assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),spec.id+' overflow');
+              if(spec.asset){
+               const diagram=page.locator('.article-body img[src="/'+spec.asset+'"]');assert.equal(await diagram.count(),1);await diagram.scrollIntoViewIfNeeded();const dim=await diagram.evaluate(async e=>{await e.decode();const r=e.getBoundingClientRect();return {w:r.width,h:r.height,nw:e.naturalWidth,nh:e.naturalHeight,src:e.currentSrc,zoom:e.closest('a')?.getAttribute('href')};});assert(dim.w>0&&dim.h>0&&dim.nw>0);assert.equal(new URL(dim.src).pathname,'/'+spec.asset);assert.equal(dim.zoom,'/'+spec.asset);
+               console.log('SVG_RENDER',JSON.stringify({id:spec.id,width,dim,fontPx:info.texts.map(t=>[t.text,Number((t.fs*dim.w/info.box.w).toFixed(2))])}));if(width===390)assert(Math.min(...info.texts.map(t=>t.fs*dim.w/info.box.w))>=12,spec.id+' 390px minimum label size');svgChecks++;
+               const trigger=diagram.locator('..');await trigger.click();const dialog=page.locator('#jc-article-image-dialog[open]');await dialog.waitFor({state:'visible',timeout:10000});const full=dialog.locator('.jc-article-lightbox-canvas img');await full.waitFor({state:'visible',timeout:10000});assert(await full.evaluate(async(e,asset)=>{await e.decode();return e.naturalWidth>0&&new URL(e.currentSrc).pathname==='/'+asset;},spec.asset));
+               const btn=dialog.getByRole('button',{name:spec.lang==='ja'?'原寸表示':'Actual size',exact:true});await btn.click();assert.equal(await btn.getAttribute('aria-pressed'),'true');assert(await full.evaluate(e=>e.getBoundingClientRect().width>=e.naturalWidth-1));
+               await dialog.getByRole('button',{name:spec.lang==='ja'?'画像を閉じる':'Close image',exact:true}).click();await dialog.waitFor({state:'hidden'});assert(await trigger.evaluate(e=>document.activeElement===e));zoomChecks++;
+              }
+              cases++;console.log('LIVE_OK',JSON.stringify({id:spec.id,width,sha:spec.sha}));
+             }finally{await page.close();}
+            }
+           }
+          }finally{await browser.close();}
+          assert.equal(await manifest(),expected);assert.equal(cases,60);assert.equal(svgChecks,60);assert.equal(zoomChecks,60);console.log('LIVE_QA_OK',JSON.stringify({commit:expected,cases,svgChecks,zoomChecks,imageChecks,manifestStable:true}));
+          JS

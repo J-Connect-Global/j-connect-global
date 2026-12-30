@@ -1,0 +1,60 @@
+name: QA only - Neuss year-end timetable and full venue source review
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-neuss-new-year-timetable-review-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/neuss-new-year-timetable-review-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify Neuss source review in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/events/neuss-christmas-markets-2026-guide/index.html','germany/en/events/neuss-christmas-markets-2026-guide/index.html'];
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['12月30日は金曜日、31日は土曜日の時刻表','無料（郡の案内）','車いす席はLoge・Premium Loge','特別営業時間は未確定','①②③についても']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['a Friday timetable on 30 December and a Saturday timetable on 31 December','Free (district listing)','wheelchair seating is available only in the Loge or Premium Loge categories','Special holiday hours for the market remain unconfirmed','venues 1, 2 and 3']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='E039');
+          assert.equal(registry.official_sources.length,14);
+          assert.equal(registry.last_verified,'2026-12-30');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-30');
+          assert.equal(registry.review.next_review_due,'2027-01-02');
+          assert.equal(registry.published_at,'2026-11-23');
+          assert.equal(registry.updated_at,'2026-12-30');
+          for(const path of expected){const html=readFileSync(path,'utf8');assert.ok(html.includes('article-body'));for(const x of registry.official_sources)assert.ok(html.includes(x.url),'missing official link '+x.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('E039_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/e039.patch
+          wc -c /tmp/e039.patch
+          if [ "$(wc -c < /tmp/e039.patch)" -le 350000 ]; then
+            printf 'E039_PATCH_START\n'
+            cat /tmp/e039.patch
+            printf 'E039_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

@@ -240,7 +240,6 @@
   "24時間券（24-Stunden-Karte）": "24-hour ticket (24-Stunden-Karte)",
   "11.20ユーロ": "€11.20",
   "12.90ユーロ": "€12.90",
-  "大人用の24時間券は6〜14歳の子どもを3人まで同伴できます。ベルリン・ブランデンブルク空港（BER）はC区域。ここに挙げた券で市内と空港の間を移動するなら、ABCを選びます。出発当日はBVGの「Traffic News」で路線とエレベーター、Sバーンの運行情報は同ページからS-Bahn Berlinに進んで確認します。": "An adult 24-hour ticket covers up to three accompanying children aged 6–14. Berlin Brandenburg Airport (BER) is in zone C, so choose ABC from the table for travel between the city and the airport. On the day, check BVG’s Traffic News for your line and lift status. Follow its S-Bahn Berlin link for suburban rail updates.",
   "列車の運行情報は": "For departure boards, see our ",
   "鉄道旅行ガイド": "rail travel guide",
   "、駅で乗り場や遅延について尋ねるときは": " and for questions about platforms and delays, see ",
@@ -265,5 +264,17 @@
   "／ 作者：JoachimKohler-HB ／ 利用条件：": " / Creator: JoachimKohler-HB / Licence: ",
   "最終更新: 2026-12-24": "Last updated: 24 December 2026",
   "フンボルト・フォーラム｜年末年始の館内開館（2026年12月27日確認）": "Humboldt Forum – holiday opening hours (checked 27 December 2026)",
-  "フンボルト・フォーラム｜屋上券の料金・積雪時の案内（2026年12月27日確認）": "Humboldt Forum – rooftop tickets and winter access (checked 27 December 2026)"
+  "フンボルト・フォーラム｜屋上券の料金・積雪時の案内（2026年12月27日確認）": "Humboldt Forum – rooftop tickets and winter access (checked 27 December 2026)",
+  "ベルリンAB・ABCの通常料金の24時間券は、券の本人が15歳以上なら6〜14歳の子どもを3人まで同伴できます。有効期間は打刻または券面の開始時刻から24時間です。ベルリン・ブランデンブルク空港（BER）はC区域。ここに挙げた券で市内と空港の間を移動するなら、ABCを選びます。出発当日はBVGの「Traffic News」で路線とエレベーター、Sバーンの運行情報は同ページからS-Bahn Berlinに進んで確認します。": "A standard Berlin AB or ABC 24-hour ticket covers up to three accompanying children aged 6–14 if the holder is at least 15. It is valid for 24 hours from validation or the start time printed on the ticket. Berlin Brandenburg Airport (BER) is in zone C, so choose ABC from the table for travel between the city and the airport. On the day, check BVG’s Traffic News for your line and lift status. Follow its S-Bahn Berlin link for suburban rail updates.",
+  "2026年の運賃で買った未使用の要打刻券は、値上げされた券でも2027年6月30日まで利用または交換できます。価格が変わらない要打刻券は引き続き有効です。紙の券は購入先の交通事業者へ。アプリで事前購入したデジタル券は原則払い戻し・差額変更不可で、運賃改定後の有効期間も最長6か月です。券の種類ごとの条件は": "Unused 2026 tickets that require validation can still be used or exchanged through 30 June 2027, even when the fare has increased. Tickets requiring validation whose price is unchanged remain valid. For paper tickets, contact the operator that sold them. Digital tickets bought in advance in the app generally cannot be refunded or upgraded, and remain valid for no more than six months after the fare change. See ",
+  "BVGの運賃改定案内": "BVG’s fare change guidance",
+  "で確認してください。": " for the rules that apply to your ticket type.",
+  "大晦日のSバーンは12月31日21時頃まで土曜ダイヤ。S3・S9などは元日にかけておおむね20分間隔、環状線S41・S42は10分間隔です。1月1日9時頃からは日曜ダイヤに切り替わります。出発前に": "On 31 December, the S-Bahn runs to a Saturday timetable until around 21:00. Lines including S3 and S9 run roughly every 20 minutes overnight into New Year’s Day; the S41 and S42 ring lines run every 10 minutes. From around 09:00 on 1 January, the Sunday timetable applies. Before travelling, check the ",
+  "ベルリン州の祝日ダイヤ案内": "Berlin holiday timetable",
+  "で自分の路線の例外を確認してください。": " for exceptions on your line.",
+  "最終更新: 2026-12-30": "Last updated: 30 December 2026",
+  "VBB｜2027年1月1日からの運賃表（PDF）（2026年12月30日確認）": "VBB – fares from 1 January 2027 (PDF; checked 30 December 2026)",
+  "VBB｜24時間券の有効期間・同伴年齢（2026年12月30日確認）": "VBB – 24-hour ticket validity and age limits for accompanying children (checked 30 December 2026)",
+  "BVG｜旧運賃券の有効期間・交換条件（2026年12月30日確認）": "BVG – validity and exchange of tickets bought at old fares (checked 30 December 2026)",
+  "ベルリン州交通情報センター｜年末年始のSバーン時刻表（2026年12月30日確認）": "Berlin traffic information centre – holiday S-Bahn timetables (checked 30 December 2026)"
 }

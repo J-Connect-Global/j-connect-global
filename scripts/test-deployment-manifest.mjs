@@ -37,8 +37,9 @@ const builtAt = new Date("2026-07-23T10:00:00.000Z");
 const tempDir = await mkdtemp(path.join(os.tmpdir(), "jconnect-deployment-"));
 try {
   const cases = [
-    ["ja/events", "<main>\n    <div>Events</div></main>", "<main>\n<div>Events</div></main>"],
+    ["ja/events", article, compact],
     ["en/events", article, compact],
+    ["ja/living", article, null],
     ["ja/events/news/story", article, compact],
     ["en/events/columns/story", article, compact],
     ["en/events/news/not-an-article", "<main>\n   <p>List</p></main>", null],

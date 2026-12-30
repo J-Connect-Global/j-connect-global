@@ -12217,7 +12217,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/egypt-travel-guide/",
@@ -12285,6 +12285,34 @@
       {
         "title": "DAI：エレファンティネ調査（2026年12月2日確認）",
         "url": "https://www.dainst.org/forschung/projekte/elephantine/5234"
+      },
+      {
+        "title": "エジプト観光・考古省：ギザ地区の入場券と対象外施設（2026年12月30日確認）",
+        "url": "https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau/"
+      },
+      {
+        "title": "EgyMonuments：ギザ地区の公式料金・最終入場（2026年12月30日確認）",
+        "url": "https://egymonuments.com/en/locations/details/Pyramids"
+      },
+      {
+        "title": "エジプト観光・考古省：クフ王の大ピラミッド内部券（2026年12月30日確認）",
+        "url": "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/"
+      },
+      {
+        "title": "EgyMonuments：カルナック神殿の公式料金・最終入場（2026年12月30日確認）",
+        "url": "https://egymonuments.com/details/KarnakTemple"
+      },
+      {
+        "title": "EgyMonuments：王家の谷の公式料金・最終入場（2026年12月30日確認）",
+        "url": "https://egymonuments.com/locations/details/ValleyOfKings"
+      },
+      {
+        "title": "EgyMonuments：公式購入窓口・払い戻し・決済（2026年12月30日確認）",
+        "url": "https://egymonuments.com/fAQ"
+      },
+      {
+        "title": "大エジプト博物館：公式予約・開催時間・入場条件（2026年12月30日確認）",
+        "url": "https://tickets.gem.eg/"
       }
     ],
     "url": "/germany/ja/living/egypt-travel-guide/",

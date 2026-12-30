@@ -47,11 +47,14 @@ official_sources:
     url: "https://www.awista-kommunal.de/weihnachtsbaum"
   - title: "AWISTA Kommunal：2026年末と2027年1月2日の持ち込み施設営業案内"
     url: "https://www.awista-kommunal.de/aktuelles/recyclinghoefe-zentraldeponie-hubbelrath-und-kompostierungsanlagen-sind-heiligabend-und-silvester-geschlossen"
+meta_title: "デュッセルドルフのごみ分別｜容器の見分け方と収集日の調べ方"
 ---
 
 # ドイツのゴミ分別｜デュッセルドルフの捨て方・収集日・よくある間違い
 
 ドイツの家庭ごみは「燃える・燃えない」だけでは分けず、紙、包装、生ごみ、ガラス、残りの一般ごみに分けます。ただし黄色い容器の対象などは自治体で違うため、色よりも容器の表示と居住地の案内を優先してください。この記事では、移住・引っ越し後に迷いやすい品目と、デュッセルドルフで捨て方・収集日を調べる方法を整理します。
+
+収集日を調べるときは、建物のごみ箱に書かれたRestmüllやPapierなどの表示を先にメモします。住所別のカレンダーで同じ表記を探すと、ほかの種類の収集日と混同しにくくなります。
 
 ## まずはこの早見表で分ける
 

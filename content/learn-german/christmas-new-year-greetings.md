@@ -27,11 +27,14 @@ official_sources:
     url: "https://lernen.goethe.de/deutschonline/A1/PDF/DE/deutschonline_Redemittel_und_Grammatik_11.pdf#page=4"
 related_articles: ["work-email-phrases", "workplace-conversation-phrases", "kita-school-inquiry-phrases", "landlord-housing-email-phrases"]
 image: "/assets/img/learn-german/christmas-new-year-greetings.webp"
+meta_title: "ドイツ語で「よいお年を」「あけましておめでとう」｜クリスマスの挨拶と返し方"
 ---
 
 # クリスマス・年末年始のドイツ語あいさつ｜カード・メール・職場で使う言い方と返し方
 
 12月のドイツでは、店のレジ、職場の廊下、メールの最後など、あらゆる場面で季節のあいさつが交わされます。この記事では、「メリークリスマス」「よいお年を」「あけましておめでとう」に当たるドイツ語を、使う時期と相手ごとに整理します。言われたときの短い返し方、カードやメールにそのまま使える文、休暇中の自動返信、職場の忘年会の表現まで、A1〜A2の文法で使える形にまとめました。
+
+12月31日に同僚と別れるときは「Guten Rutsch!」、年が明けて最初に会ったら「Frohes neues Jahr!」。先に相手から言われたら、親しい人には「Danke, dir auch!」、敬語なら「Danke, Ihnen auch!」と返せます。
 
 ## まず覚える3つのあいさつ
 

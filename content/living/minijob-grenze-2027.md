@@ -34,6 +34,7 @@ official_sources:
     url: "https://www.minijob-zentrale.de/DE/meta/faq-bereich/steuer/27_was_ist_die_einheitliche_pauschsteuer/faq_27_was_ist_die_einheitliche_pauschsteuer"
   - title: "ミニジョブ・センター：保険の扱い"
     url: "https://www.minijob-zentrale.de/DE/die-minijobs/versicherungen"
+meta_title: "ドイツのミニジョブ2027｜時給と月の勤務時間から収入を計算する方法"
 ---
 
 # ドイツのMinijob（ミニジョブ）2027｜月633ユーロの上限・勤務時間・税金と保険
@@ -43,6 +44,8 @@ official_sources:
 [ミニジョブセンターの2027年基準](https://magazin.minijob-zentrale.de/minijob-grenze-2027/)
 
 ドイツで短時間の仕事や副業をする人に向けて、2027年1月1日からのミニジョブの収入上限、働ける時間、掛け持ち、税金と社会保険の扱いを整理します。結論は、法定最低賃金が時給14.60ユーロになるため、収入上限は計算上、月633ユーロです。ただし、この金額は「必ず非課税になる枠」でも「何時間でも働ける枠」でもありません。
+
+シフトの長さが週ごとに変わる場合は、まず各週の予定時間を足してみましょう。たとえば10時間、12時間、8時間、12時間の4週分は計42時間です。月内に残る勤務日も忘れずに加えます。
 
 ## まず数字を確認
 

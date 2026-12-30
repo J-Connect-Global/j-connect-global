@@ -43,11 +43,14 @@ official_sources:
     url: "https://www.duesseldorf.de/umweltamt/aktuell/detailseite/newsdetail/zwischen-weihnachten-und-neujahr-ist-die-stadtverwaltung-eingeschraenkt-im-dienst-15"
   - title: "NRW州：店舗営業時間施行規則（LadenöffnungsVO §2、祝日の国際空港販売対象）"
     url: "https://recht.nrw.de/lrgv/rechtsverordnung/24072020-verordnung-zur-durchfuehrung-des-gesetzes-zur-regelung-der/"
+meta_title: "NRWのクリスマス2026｜スーパーの休業日と薬局・交通の確認方法"
 ---
 
 # ドイツのクリスマス休暇前の準備チェックリスト2026｜NRWのスーパー・薬局・営業時間
 
 2026年のクリスマスは、ドイツのNRW州で12月25日（金）から27日（日）まで一般の店舗が原則休業する3日間にあたります。子どものいる家庭や旅行する人は、買い物だけでなく薬・保育、交通、留守宅の準備も前もって進めると安心です。家族で分担できるチェックリストと営業日の確認方法をまとめました。
+
+年末年始にも使えるのが、店舗ページの「Sonderöffnungszeiten」という項目です。通常の曜日別営業時間とは別に、12月24日と31日の案内がそれぞれ出ていないか確認してください。
 
 ## まず結論
 

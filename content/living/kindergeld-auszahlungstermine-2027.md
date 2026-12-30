@@ -37,11 +37,14 @@ official_sources:
     url: "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/einkommensteuerreform-2027-2451192"
 image: "/assets/img/living/kindergeld-auszahlungstermine-2027-photo-20261202.webp"
 image_credit: "J-Connect"
+meta_title: "ドイツの児童手当2027年支給日｜Kindergeld番号の末尾で探す方法"
 ---
 
 # Kindergeld（ドイツの児童手当）2027年の支給日一覧｜番号末尾0〜9で確認
 
 ドイツの児童手当（Kindergeld）は、受給資格を満たす家庭に毎月支給されます。2027年の送金日は、Kindergeld番号の最後の数字によって異なります。この記事では、連邦雇用庁の公式日程を月別にまとめ、初回支給、申請が遅れた場合、予定日に入金が見えない場合の確認方法を説明します。
+
+支給日表で使うのはKindergeldnummerの最後の1桁です。たとえば末尾が07なら「7」の欄を見ます。銀行口座の末尾や子どもの税務識別番号と取り違えないようにしましょう。
 
 ## 先に確認すること
 

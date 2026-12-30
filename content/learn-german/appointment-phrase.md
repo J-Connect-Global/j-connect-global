@@ -17,11 +17,14 @@ image: "/assets/img/learn-german/appointment-phrase.webp"
 image_alt: "カレンダーを確認しながら電話で予約する女性"
 image_caption: "AI生成の編集イメージ。実在の人物・施設・出来事を記録したものではありません。"
 related_articles: ["telephone-phrases", "hospital-phrases", "behoerde-anmeldung-phrases", "work-email-phrases", "pharmacy-prescription-phrases"]
+meta_title: "ドイツ語で予約するには？電話の第一声・日時変更・キャンセルの例文"
 ---
 
 # 予約のドイツ語フレーズ｜電話・メールで予約・変更・キャンセルする
 
 ドイツ語で予約するときは、用件、希望日時、氏名を短く伝え、最後に決まった内容を確認します。病院・美容室・役所などへ初めて連絡する人に向けて、電話とメールの型、変更・キャンセル、聞き返しの表現を日本語訳とともにまとめました。角括弧の部分を自分の情報に置き換えて使ってください。
+
+提示された日が難しいときは「Am Dienstag kann ich leider nicht. Hätten Sie am Mittwochvormittag noch etwas frei?」（火曜は都合がつきません。水曜の午前に空きはありますか）と、代わりの時間帯まで続けると会話が進みます。
 
 ## まず覚える6文
 

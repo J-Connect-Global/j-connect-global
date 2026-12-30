@@ -170,7 +170,8 @@
       }
     ],
     "image": "/assets/img/living/germany-waste-sorting-guide.webp",
-    "image_alt": "青い資源容器へ段ボールを入れる住民"
+    "image_alt": "青い資源容器へ段ボールを入れる住民",
+    "meta_title": "デュッセルドルフのごみ分別｜容器の見分け方と収集日の調べ方"
   },
   {
     "id": "L043",
@@ -227,7 +228,7 @@
     "image_alt": "Pfandautomatと書かれた返却機の丸い投入口と発券ボタン",
     "image_credit": "Donald Trung / Wikimedia Commons / CC BY-SA 4.0",
     "image_caption": "ニーダーザクセン州レーアのLidlで2018年4月に撮影。店舗によって機種が異なります。",
-    "meta_title": "ドイツのPfand｜ボトル返却・返金券・返せる店"
+    "meta_title": "ドイツのPfand返却方法｜機械が受け付けないときと返金の手順"
   },
   {
     "id": "L041",
@@ -312,7 +313,8 @@
     "hero_image": "/assets/img/living/germany-bread-guide-cover-v2.webp",
     "image_alt": "焼きたてのドイツパン、プレッツェル、ライ麦パン、種入りの小型パンが並ぶ明るいパン店（AI生成イメージ）",
     "image_url": "/assets/img/living/germany-bread-guide-cover-v2.webp",
-    "image_caption": "画像：J-Connect編集部。パンの種類や魅力を表現したAI生成の編集イメージ。実際の店舗・商品を撮影したものではありません。"
+    "image_caption": "画像：J-Connect編集部。パンの種類や魅力を表現したAI生成の編集イメージ。実際の店舗・商品を撮影したものではありません。",
+    "meta_title": "ドイツのパン図鑑12選｜ライ麦パン・全粒粉パンの見分け方と注文例"
   },
   {
     "id": "L140",
@@ -926,7 +928,8 @@
     ],
     "image_url": "/assets/img/living/germany-therme-spa-guide.webp",
     "image_alt": "高い柱に囲まれたアーヘンの温浴プールと雲を映す天井",
-    "hero_image": "/assets/img/living/germany-therme-spa-guide.webp"
+    "hero_image": "/assets/img/living/germany-therme-spa-guide.webp",
+    "meta_title": "ドイツの温泉6選｜水着のルールと家族向けチケットの見方"
   },
   {
     "id": "T004",
@@ -4362,7 +4365,8 @@
       "next_review_due": "2027-02-28"
     },
     "image_alt": "スーツケースを持ち長距離列車の横に立つ旅行者",
-    "image": "/assets/img/living/germany-train-travel-guide.webp"
+    "image": "/assets/img/living/germany-train-travel-guide.webp",
+    "meta_title": "ドイツ鉄道DBの切符の買い方｜ICEの予約・乗り換え・遅延時の対応"
   },
   {
     "id": "L037",
@@ -4929,7 +4933,8 @@
     "image": "/assets/img/living/dhl-packstation-guide.webp",
     "image_alt": "駅前の自転車置き場の隣に並ぶ黄色いDHLのロッカー",
     "image_credit": "Molgreen / Wikimedia Commons / CC BY-SA 4.0",
-    "image_caption": "ドイツ東部シュトラウスベルクのPackstation 211。2024年3月撮影。"
+    "image_caption": "ドイツ東部シュトラウスベルクのPackstation 211。2024年3月撮影。",
+    "meta_title": "DHL Packstationの受け取り方｜不在票・受取コードと画面のない端末"
   },
   {
     "id": "L048",
@@ -5236,7 +5241,8 @@
         "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/einkommensteuerreform-2027-2451192"
       }
     ],
-    "image": "/assets/img/living/kindergeld-auszahlungstermine-2027-photo-20261202.webp"
+    "image": "/assets/img/living/kindergeld-auszahlungstermine-2027-photo-20261202.webp",
+    "meta_title": "ドイツの児童手当2027年支給日｜Kindergeld番号の末尾で探す方法"
   },
   {
     "id": "L052",
@@ -5359,7 +5365,8 @@
         "title": "NRW州学校省：学校休暇規則（BASS）",
         "url": "https://bass.schule.nrw/191.htm"
       }
-    ]
+    ],
+    "meta_title": "NRWの学校休暇2026/27年度｜春休み・夏休み・冬休みの日程"
   },
   {
     "id": "L054",
@@ -5429,7 +5436,7 @@
       }
     ],
     "image": "/assets/img/living/nrw-public-holidays-2027-photo-20261202.webp",
-    "meta_title": "NRWの祝日2027年｜法定祝日11日・連休・ブリッジデー"
+    "meta_title": "NRW州の祝日2027年カレンダー｜有休1日で4連休になる日は？"
   },
   {
     "id": "L055",
@@ -5593,7 +5600,8 @@
     "image_alt": "ドイツのカフェでショーケースにパンを並べるスタッフ",
     "image_caption": "AI生成の編集イメージ。ドイツのカフェでショーケースにパンを並べるスタッフ。",
     "image_credit": "J-Connect",
-    "image": "/assets/img/living/minijob-grenze-2027.webp"
+    "image": "/assets/img/living/minijob-grenze-2027.webp",
+    "meta_title": "ドイツのミニジョブ2027｜時給と月の勤務時間から収入を計算する方法"
   },
   {
     "id": "L057",
@@ -5692,7 +5700,8 @@
     "image_alt": "クリスマス休暇前に家族で食品やプレゼントを準備する食卓",
     "image_caption": "AI生成の編集イメージ。実在の人物、施設、店舗の記録ではありません。",
     "image_credit": "AI-generated editorial image / J-Connect Global",
-    "image": "/assets/img/living/nrw-christmas-opening-hours-2026.webp"
+    "image": "/assets/img/living/nrw-christmas-opening-hours-2026.webp",
+    "meta_title": "NRWのクリスマス2026｜スーパーの休業日と薬局・交通の確認方法"
   },
   {
     "id": "L060",
@@ -8505,7 +8514,7 @@
     "image_alt": "領事館を訪れる準備としてパスポートと封筒を持つ旅行者",
     "image_caption": "AI生成の編集イメージ。領事館を訪れる準備としてパスポートと封筒を持つ旅行者。",
     "image_credit": "J-Connect",
-    "meta_title": "ドイツで日本のパスポート更新｜申請方法・領事館"
+    "meta_title": "ドイツで日本のパスポートを更新するには？管轄の領事館とオンライン申請"
   },
   {
     "id": "L093",
@@ -8584,7 +8593,8 @@
     "image": "/assets/img/living/germany-import-fees-japan-packages-2026.webp",
     "image_alt": "ドイツの自宅玄関で国際小包を受け取る人",
     "image_caption": "AI生成の編集イメージ。ドイツの自宅玄関で国際小包を受け取る人。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "日本からドイツへの荷物｜関税・輸入消費税・配送会社の手数料の見分け方"
   },
   {
     "id": "L094",
@@ -9872,7 +9882,7 @@
     "image_url": "/assets/img/living/bundid-eat-registration-germany.webp",
     "image_caption": "AI生成の編集イメージ。実際の身分証や行政ポータル画面を撮影したものではありません。",
     "image_credit": "J-Connect編集部（AI生成画像）",
-    "meta_title": "ドイツのBundID登録｜電子滞在許可証・6桁PIN・NFC"
+    "meta_title": "BundIDの登録方法｜電子滞在許可証・PINと読み取りの準備"
   },
   {
     "id": "L126",
@@ -10658,7 +10668,8 @@
       "reviewed_by": "J-Connect編集部（ニーダーエッガーの容量と表示価格）",
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-09"
-    }
+    },
+    "meta_title": "ドイツで選ぶクリスマスプレゼント15選｜予算5・10・25ユーロ別"
   },
   {
     "id": "L583",
@@ -11546,7 +11557,8 @@
         "title": "連邦保健省の健康情報：電子処方箋",
         "url": "https://gesund.bund.de/das-e-rezept"
       }
-    ]
+    ],
+    "meta_title": "ドイツの祝日に急病になったら｜112・116117と当番薬局の探し方"
   },
   {
     "id": "T023",
@@ -13224,7 +13236,8 @@
       }
     ],
     "image_caption": "AI生成の編集イメージ。冬の住宅街でクリスマスツリーを回収場所に運ぶ住民。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "NRWのクリスマスツリー回収2027｜デュッセルドルフ・ケルン・ボンの調べ方"
   },
   {
     "id": "L591",

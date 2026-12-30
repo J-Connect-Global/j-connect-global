@@ -16,7 +16,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-29"
-updated_at: "2026-12-29"
+updated_at: "2026-12-30"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/columns/germany-winery-tours/"
 official_url: "https://www.deutscheweine.de/regionen"
@@ -95,6 +95,8 @@ official_sources:
     url: "https://kloster-eberbach.de/de/vor-ort/klosterrundgang"
   - title: "RMVの鉄道時刻表G10｜ヴィースバーデン中央駅とエルトヴィレの土曜の接続（PDF）（2026年12月15日確認）"
     url: "https://www.rmv.de/c/fileadmin/import/timetable/RMV_Linienfahrplan_G_10_ab_13.12.26_bis_11.12.27.pdf"
+  - title: "エーバーバッハ修道院｜年末年始の見学・ワインバー・レストラン・ホテルの特別営業（2026年12月30日確認）"
+    url: "https://kloster-eberbach.de/de/presse-und-oeffentlichkeitsarbeit/aktuelle-meldungen/geaenderte-oeffnungszeiten"
 
 image: "/assets/img/events/germany-winery-tours.webp"
 image_alt: "トラーベン＝トラーバッハで大きく蛇行するモーゼル川と、両岸の町並みや斜面の畑"
@@ -269,6 +271,8 @@ Rissbacherstraße 1のUlrich Langguthでは、築100年を超える蔵も訪ね�
 
 初日はデュッセルドルフからヴィースバーデンに移動し、駅の近くに1泊。翌朝はヴィースバーデン中央駅からRB10に乗り、エルトヴィレ駅（Eltville Bahnhof）で172番バスに乗り換えてHattenheim Kloster Eberbachへ。通常の土・日曜なら、修道院は4〜10月が9〜19時、11〜3月が10〜18時です。年末年始の特別開館と臨時の変更は別に確認してください。
 
+年末年始に限っては、修道院の特別案内により2027年1月3日まで毎日10〜18時（最終入場17時半）。ワインバーは12月31日が10〜14時、元日が13〜17時です。レストランKlosterschänkeは12月31日から1月7日まで休業し、修道院のホテルも1月10日まで休業します。修道院を見学できても昼食や宿泊ができるとは限らないので、ヴィースバーデンでの宿泊や昼食の手配を先に済ませましょう。セラー見学の開催枠は別途予約画面で確認してください。
+
 下の表は、仮に14時開始のセラー見学が取れた場合の土曜の組み方です。バスは2026年12月13日〜2027年12月11日の通常ダイヤ。セラーの開催日は先に予約画面で確認し、実際の開始時刻に合わせて便を選び直します。
 
 :::article-info
@@ -286,7 +290,7 @@ Rissbacherstraße 1のUlrich Langguthでは、築100年を超える蔵も訪ね�
 
 15時15分の終了から15時41分の発車までは26分。歩くのに約15分かかれば、残るのは約11分です。売店に寄るなら、最初から次の便を選んでおくと慌てずに済みます。
 
-[バス停と施設の地図](https://kloster-eberbach.de/de/anfahrt) ・ [172番バスの往復時刻表（PDF）](https://www.rmv.de/c/fileadmin/import/timetable/RTV_Linienfahrplan_Linie_172_gueltig_ab_13.12.2026_1.pdf) ・ [RB10の時刻表（PDF）](https://www.rmv.de/c/fileadmin/import/timetable/RMV_Linienfahrplan_G_10_ab_13.12.26_bis_11.12.27.pdf) ・ [RMVの最新運行案内](https://www.rmv.de/c/de/start/rtv/mobilitaet-vor-ort/fahrplaene-linien-und-netze)
+[バス停と施設の地図](https://kloster-eberbach.de/de/anfahrt) ・ [172番バスの往復時刻表（PDF）](https://www.rmv.de/c/fileadmin/import/timetable/RTV_Linienfahrplan_Linie_172_gueltig_ab_13.12.2026_1.pdf) ・ [RB10の時刻表（PDF）](https://www.rmv.de/c/fileadmin/import/timetable/RMV_Linienfahrplan_G_10_ab_13.12.26_bis_11.12.27.pdf) ・ [RMVの最新運行案内](https://www.rmv.de/c/de/start/rtv/mobilitaet-vor-ort/fahrplaene-linien-und-netze) ・ [修道院の年末年始の特別営業](https://kloster-eberbach.de/de/presse-und-oeffentlichkeitsarbeit/aktuelle-meldungen/geaenderte-oeffnungszeiten)
 
 ### 8月の初日はヴィースバーデンの広場へ
 

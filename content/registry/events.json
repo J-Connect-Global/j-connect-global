@@ -13969,5 +13969,151 @@
       "last_reviewed_at": "2026-12-30",
       "next_review_due": "2027-01-15"
     }
+  },
+  {
+    "slug": "germany-new-year-2026-27",
+    "id": "E-NY-DE-27",
+    "content_type": "event",
+    "category": "季節行事",
+    "title": "ドイツの年越しと新年 2026–2027｜4都市の大晦日と元日の楽しみ方",
+    "summary": "ドイツで迎える2026年の大晦日と2027年の元日。デュッセルドルフ、ケルン、ベルリン、ハンブルクの花火規制・交通・新年ランやコンサート、スーパーの営業日、ラクレット、年始の挨拶を紹介します。",
+    "related_articles": [
+      "germany-silvester-fireworks-rules",
+      "german-berliner-krapfen-silvester",
+      "germany-new-year-family-trips",
+      "christmas-new-year-greetings",
+      "nrw-carnival-2027"
+    ],
+    "city": "ドイツ全土",
+    "location": "Düsseldorf · Köln · Berlin · Hamburg",
+    "event_date": "2026-12-31〜2027-01-01",
+    "next_review": "2027-01-02",
+    "tags": [
+      "年末年始",
+      "大晦日",
+      "元日",
+      "花火"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
+    "canonical_url": "/germany/ja/events/germany-new-year-2026-27/",
+    "official_url": "https://www.deutschland.de/de/topic/leben/silvester-in-deutschland",
+    "image": "/assets/img/events/silvester-2026-raclette.webp",
+    "image_alt": "とろけるラクレットチーズとじゃがいも、ジャム入りの揚げ菓子、幸運を呼ぶピンクの子ブタ",
+    "image_caption": "大晦日の食卓にラクレットとベルリーナー。小皿の子ブタは新年の縁起物です。（AI生成イメージ）",
+    "image_credit": "J-Connect",
+    "official_sources": [
+      {
+        "title": "ドイツの年越しの習慣と縁起物",
+        "url": "https://www.deutschland.de/de/topic/leben/silvester-in-deutschland"
+      },
+      {
+        "title": "北ドイツ放送の大晦日の番組表",
+        "url": "https://www.ndr.de/fernsehen/programm/epg/Dinner-for-One-oder-Der-90-Geburtstag,sendung64956.html"
+      },
+      {
+        "title": "ケルン商工会議所のNRW州の店舗営業規定",
+        "url": "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/ladenoeffnungszeiten-in-nrw-5224656"
+      },
+      {
+        "title": "ドイツ連邦銀行の2027年祝日一覧（PDF）",
+        "url": "https://www.bundesbank.de/resource/blob/749314/d727f4a4d67d280c9d80b52c0f275e9c/472B63F073F071307366337C94F8C870/feiertage-in-deutschland-1-data.pdf"
+      },
+      {
+        "title": "第1爆発物令第22条（花火の販売期間）",
+        "url": "https://www.gesetze-im-internet.de/sprengv_1/__22.html"
+      },
+      {
+        "title": "第1爆発物令第23条（使用日と禁止場所）",
+        "url": "https://www.gesetze-im-internet.de/sprengv_1/__23.html"
+      },
+      {
+        "title": "ドイツ消防協会の年越しの注意点",
+        "url": "https://www.feuerwehrverband.de/deutscher-feuerwehrverband-gibt-zehn-sicherheitstipps-zum-jahreswechsel/"
+      },
+      {
+        "title": "ZDFの元日コンサート中継",
+        "url": "https://presseportal.zdf.de/pressemitteilung/festliche-konzerte-im-zdf-zu-weihnachten-und-zum-jahresauftakt"
+      },
+      {
+        "title": "デュッセルドルフ市の旧市街の花火規制",
+        "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/feuerwerksverbot-an-silvester-und-neujahr-2026-27-in-der-altstadt"
+      },
+      {
+        "title": "ラインバーンの特別ダイヤ",
+        "url": "https://www.rheinbahn.de/fahren/verbindungen/weihnachten"
+      },
+      {
+        "title": "トーンハレの新年コンサート",
+        "url": "https://www.tonhalle.de/veranstaltung/fixsterne/21498-neujahrskonzert"
+      },
+      {
+        "title": "ケルン市の橋と河岸の通行規制",
+        "url": "https://www.stadt-koeln.de/artikel/08061/index.html"
+      },
+      {
+        "title": "ケルン市の花火規制区域図",
+        "url": "https://www.stadt-koeln.de/artikel/65003/index.html"
+      },
+      {
+        "title": "ホイマルクトのスケートリンク",
+        "url": "https://www.heinzels-wintermaerchen.de/eislaufen/"
+      },
+      {
+        "title": "ベルリン市のブランデンブルク門の年越し",
+        "url": "https://www.berlin.de/events/3303144-2229501-silvester-am-brandenburger-tor-2026.html"
+      },
+      {
+        "title": "ベルリン交通情報センターの駅閉鎖予定",
+        "url": "https://viz.berlin.de/aktuelle-meldungen/sperrungen-zur-silvesterfeier-am-brandenburger-tor/"
+      },
+      {
+        "title": "ベルリン新年ランの主催者案内",
+        "url": "https://www.berliner-neujahrslauf.de/"
+      },
+      {
+        "title": "ハンブルク市の港の年越し案内",
+        "url": "https://www.hamburg.de/tourismus/silvester/feuerwerk-305866"
+      },
+      {
+        "title": "ハンブルク警察の規制区域図",
+        "url": "https://www.polizei.hamburg/silvester"
+      },
+      {
+        "title": "ハンブルク交通連合の年末年始ダイヤ（PDF）",
+        "url": "https://www.hvv.de/resource/blob/188114/3154e7bf93723c7bb884876afc5b51ab/PM261217_Sonderfahrplan.pdf"
+      },
+      {
+        "title": "エルプフィルハーモニーの元日の公演",
+        "url": "https://www.elbphilharmonie.de/de/programm/ndr-elbphilharmonie-orchester-josef-spacek-petr-popelka/28388"
+      },
+      {
+        "title": "ケルン市の大聖堂周辺の光の演出",
+        "url": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/gemeinsam-leuchten-zusammen-leben"
+      },
+      {
+        "title": "第1爆発物令第20条（年齢制限）",
+        "url": "https://www.gesetze-im-internet.de/sprengv_1/__20.html"
+      }
+    ],
+    "url": "/germany/ja/events/germany-new-year-2026-27/",
+    "markdown_path": "/content/events/germany-new-year-2026-27.md",
+    "home_visible": true,
+    "home_order": 1,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "event",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-02"
+    },
+    "image_url": "/assets/img/events/silvester-2026-raclette.webp"
   }
 ]

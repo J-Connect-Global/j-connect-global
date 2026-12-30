@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1]
+        shard: [0]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -118,7 +118,7 @@ jobs:
                   const toc=page.locator('.article-mobile-toc a[data-reader-heading], .reader-toc-chapters a[data-reader-heading]').filter({visible:true}).first();
                   if(await toc.count()){const anchor=await toc.getAttribute('href');await toc.click();assert.equal(decodeURIComponent(new URL(page.url()).hash),decodeURIComponent(anchor));}
                   await imageOk(page.locator('.article-hero-image'));
-                  await page.waitForFunction(n=>document.querySelectorAll('.article-body .article-editorial-photo-gallery.article-link-grid').length===n,want.groups);
+                  await page.waitForFunction(n=>document.querySelectorAll('.article-body .guide-gallery.is-gallery-ready[data-article-gallery="inline"]').length===n,want.groups,{timeout:45000});
                   const staticImgs=body.locator('img:not([src*="/assets/icons/"])');
                   assert.equal(await staticImgs.count(),want.bodyImages,want.path+' exact DOM body image count');
                   const hiddenExpected=new Set(),opened=new Set();
@@ -145,27 +145,44 @@ jobs:
                     else await img.scrollIntoViewIfNeeded({timeout:15000});
                     await img.waitFor({state:'visible',timeout:15000});await imageOk(img);
                   }
-                  assert.equal(hiddenExpected.size,0,want.path+' exact intentional overflow count');
-                  const gallery=body.locator('.article-editorial-photo-gallery.article-link-grid');assert.equal(await gallery.count(),want.groups);
-                  const expectedGroups=await page.evaluate(local=>[...new DOMParser().parseFromString(local,'text/html').querySelectorAll('.article-body .article-editorial-photo-gallery.article-link-grid')].map(g=>[...g.querySelectorAll('a.article-inline-image-zoom')].map(a=>({href:a.getAttribute('href'),alt:a.querySelector('img').alt}))),local);
+                  const gallery=body.locator('.guide-gallery.is-gallery-ready[data-article-gallery="inline"]');assert.equal(await gallery.count(),want.groups);
+                  const expectedGroups=await page.evaluate(local=>[...new DOMParser().parseFromString(local,'text/html').querySelectorAll('.article-body .article-editorial-photo-gallery.article-link-grid')].map(g=>[...g.querySelectorAll('a.article-inline-image-zoom')].map(a=>({href:a.getAttribute('href'),alt:a.querySelector('img').alt,caption:a.closest('figure').querySelector('figcaption')?.textContent.replace(/\s+/gu,' ').trim()}))),local);
                   assert.equal(expectedGroups.length,want.groups);
+                  assert.equal(hiddenExpected.size,expectedGroups.reduce((n,g)=>n+Math.max(0,g.length-5),0),want.path+' exact intentional overflow count');
                   for(let i=0;i<want.groups;i++){
                     const group=gallery.nth(i);await group.scrollIntoViewIfNeeded();
                     const links=group.locator('a.article-inline-image-zoom');
-                    const actualLinks=await links.evaluateAll(es=>es.map(a=>({href:a.getAttribute('href'),alt:a.querySelector('img').alt})));
-                    assert.deepEqual(actualLinks,expectedGroups[i],want.path+' exact gallery photo order');
-                    for(let k=0;k<actualLinks.length;k++){
-                      const photo=links.nth(k);await photo.scrollIntoViewIfNeeded();await photo.click();
-                      const dialog=page.locator('#jc-article-image-dialog[open]');await dialog.waitFor();
+                    const actualLinks=await links.evaluateAll(es=>es.map(a=>({href:a.getAttribute('href'),alt:a.querySelector('img').alt,caption:a.closest('figure').querySelector('figcaption')?.textContent.replace(/\s+/gu,' ').trim()})));
+                    assert.deepEqual(actualLinks,expectedGroups[i],want.path+' exact gallery photo order and captions');
+                    const n=actualLinks.length;
+                    assert.equal(await group.locator('figure[data-gallery-overflow]').count(),Math.max(0,n-5));
+                    assert.equal(await links.filter({visible:true}).count(),Math.min(n,5));
+                    const badge=group.locator('[data-gallery-more]');
+                    assert.equal(await badge.count(),n>5?1:0);
+                    if(n>5)assert.equal(Number(await badge.getAttribute('data-gallery-more')),n-4);
+                    const photo=links.first();await photo.scrollIntoViewIfNeeded();await photo.click();
+                    const dialog=page.locator('#jc-article-image-dialog[open]');await dialog.waitFor();
+                    const next=dialog.getByRole('button',{name:want.lang==='en'?'Next photo':'次の写真',exact:true});
+                    const prev=dialog.getByRole('button',{name:want.lang==='en'?'Previous photo':'前の写真',exact:true});
+                    for(let k=0;k<n;k++){
                       const full=dialog.locator('img');await full.waitFor({state:'visible',timeout:15000});
                       assert(await full.evaluate(async e=>{await e.decode();return e.naturalWidth>0}));
                       assert.equal(await full.getAttribute('src'),new URL(actualLinks[k].href,origin).href);
                       assert.equal(await full.getAttribute('alt'),actualLinks[k].alt);
+                      assert.equal((await dialog.locator('.jc-article-gallery-position').textContent()).trim(),(k+1)+' / '+n);
+                      assert.equal((await dialog.locator('.jc-article-gallery-caption').textContent()).replace(/\s+/gu,' ').trim(),actualLinks[k].caption);
                       opened.add(actualLinks[k].href);galleryImages++;
-                      await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden'});
+                      if(k<n-1)await next.click();
                     }
+                    await next.click();
+                    await dialog.locator('img').waitFor({state:'visible',timeout:15000});
+                    assert.equal(await dialog.locator('img').getAttribute('src'),new URL(actualLinks[0].href,origin).href);
+                    await prev.click();
+                    await dialog.locator('img').waitFor({state:'visible',timeout:15000});
+                    assert.equal(await dialog.locator('img').getAttribute('src'),new URL(actualLinks[n-1].href,origin).href);
+                    await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden'});
                     groups++;
-                    console.log('GALLERY_ALL_OK',JSON.stringify({lang:want.lang,width,index:i,photos:actualLinks.length}));
+                    console.log('GALLERY_ALL_OK',JSON.stringify({lang:want.lang,width,index:i,photos:n,overflow:Math.max(0,n-5)}));
                   }
                   assert([...hiddenExpected].every(src=>opened.has(src)),want.path+' all overflow images displayed in gallery viewer');
                   const photos=body.locator('a.article-inline-image-zoom:visible');

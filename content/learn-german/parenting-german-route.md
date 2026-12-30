@@ -57,7 +57,7 @@ image_credit: "J-Connect"
 ![ドイツの家庭で子どもの通園や学校の準備をする親子](/assets/images/learn-german/parenting-german-route-scene-20261202.webp "AI生成の編集イメージ。ドイツの家庭で子どもの通園や学校の準備をする親子。")
 
 :::article-info
-| 今日の連絡 | ドイツ語の例 | 意味 |
+| 今日の連絡 | 使う文 | 意味 |
 | --- | --- | --- |
 | 欠席 | Mein Kind kann heute leider nicht kommen. | 子どもは今日はお休みします。 |
 | 理由も添える | Meine Tochter kann heute leider nicht kommen, weil sie Fieber hat. | 娘は発熱のため、今日はお休みします。 |
@@ -82,7 +82,7 @@ image_credit: "J-Connect"
 Am Freitag, den 20. November, machen wir einen Ausflug. Bitte bringen Sie eine Trinkflasche und wetterfeste Kleidung mit. Geben Sie uns bitte bis Mittwoch, den 18. November, per E-Mail Bescheid, ob Ihr Kind teilnimmt.
 
 :::article-info
-| 確認の問い | 探す内容 | 架空のお知らせの答え |
+| 使う文 | 探す内容 | 架空のお知らせの答え |
 | --- | --- | --- |
 | Wann? | 行事の日 | 11月20日（金） |
 | Bis wann? | 返信の締切 | 11月18日（水） |
@@ -99,7 +99,7 @@ Am Freitag, den 20. November, machen wir einen Ausflug. Bitte bringen Sie eine T
 ## このルートでできるようになること
 
 :::article-info
-| 場面 | 練習する一言 |
+| 場面 | 使う文 |
 | --- | --- |
 | 園探し | Haben Sie derzeit freie Plätze? |
 | 見学の相談 | Könnten wir einen Besichtigungstermin vereinbaren? |

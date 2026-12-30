@@ -25,7 +25,7 @@ official_sources: [{"title":"ベルリン市の住民登録案内","url":"https:
 まず今いちばん困っている用事を選びます。電話に出る相手や住む地域によってやり取りは変わりますが、用件を一言で伝える準備は共通です。
 
 :::article-info
-| 次の用事 | 最初の一言 | 練習する記事 |
+| 次の用事 | 使う文 | 練習する記事 |
 | --- | --- | --- |
 | 住民登録 | Ich möchte meinen Wohnsitz anmelden. | [住民登録のフレーズ](/germany/ja/learn-german/behoerde-anmeldung-phrases/) |
 | 電話で問い合わせ | Guten Tag, ich rufe wegen eines Termins an. | [電話のドイツ語](/germany/ja/learn-german/telephone-phrases/) |
@@ -42,7 +42,7 @@ official_sources: [{"title":"ベルリン市の住民登録案内","url":"https:
 窓口や電話で、長い説明をすべて理解しようとしなくても大丈夫です。用件を伝える、聞き取れない部分を聞く、決まった内容を確認する、の3つを練習します。
 
 :::article-info
-| 場面 | ドイツ語の例 | 意味 |
+| 場面 | 使う文 | 意味 |
 | --- | --- | --- |
 | 用件を切り出す | Ich habe eine Frage zu meinem Termin. | 予約について質問があります。 |
 | 書面で受け取る | Könnten Sie mir das bitte per E-Mail schicken? | メールで送っていただけますか？ |
@@ -60,7 +60,7 @@ official_sources: [{"title":"ベルリン市の住民登録案内","url":"https:
 例えば金曜の10時半を提案されたとします。以下は練習用の架空の会話です。実際の予約日時や窓口の案内ではありません。
 
 :::article-info
-| 話す人 | ドイツ語の例 | 意味 |
+| 話す人 | 使う文 | 意味 |
 | --- | --- | --- |
 | あなた | Guten Tag. Ich möchte einen Termin vereinbaren. | こんにちは。予約を取りたいです。 |
 | 窓口 | Am Freitag um zehn Uhr dreißig wäre etwas frei. | 金曜の10時30分なら空いています。 |

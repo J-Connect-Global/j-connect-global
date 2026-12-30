@@ -13395,5 +13395,579 @@
       "last_reviewed_at": "2026-12-27",
       "next_review_due": "2027-01-15"
     }
+  },
+  {
+    "slug": "duesseldorf-waste-fees-2027",
+    "id": "N051",
+    "content_type": "news",
+    "category": "政治・社会",
+    "title": "デュッセルドルフのごみ収集料、1月から平均4.5％増　年25ユーロ上がるのはどの家？",
+    "summary": "市議会が決めた2027年の新料金。120リットル容器の年額と、賃貸住宅の精算書に載る金額を分けて読みます。",
+    "official_sources": [
+      {
+        "title": "市環境局の料金表（2026年12月30日確認）",
+        "url": "https://www.duesseldorf.de/umweltamt/aktuell/detailseite/newsdetail/aenderungen-von-gebuehren-in-2027-1"
+      }
+    ],
+    "related_articles": [
+      "germany-waste-sorting-guide",
+      "duesseldorf-european-week-waste-reduction-2026",
+      "duesseldorf-city-guide"
+    ],
+    "city": "デュッセルドルフ",
+    "area": "",
+    "location": "",
+    "event_date": "2026-12-30",
+    "next_review": "2027-01-15",
+    "tags": [
+      "ドイツ政治",
+      "ごみ収集料",
+      "Düsseldorf"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
+    "canonical_url": "/germany/ja/events/news/duesseldorf-waste-fees-2027/",
+    "official_url": "https://www.duesseldorf.de/umweltamt/aktuell/detailseite/newsdetail/aenderungen-von-gebuehren-in-2027-1",
+    "image": "/assets/img/events/eu-packaging-regulation-august-2026.webp",
+    "image_alt": "紙・ガラス・金属・プラスチックの包装表示を家庭で確認する生活者",
+    "image_caption": "AI生成の編集イメージ。紙・ガラス・金属・プラスチックの包装表示を家庭で確認する生活者。",
+    "image_credit": "AI-generated editorial image / J-Connect",
+    "url": "/germany/ja/events/news/duesseldorf-waste-fees-2027/",
+    "markdown_path": "/content/events/news/duesseldorf-waste-fees-2027.md",
+    "home_visible": false,
+    "home_order": 9900,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（市環境局の料金表と本文の数値・対象・時期を照合）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-15"
+    }
+  },
+  {
+    "slug": "germany-inflation-november-2026",
+    "id": "N052",
+    "content_type": "news",
+    "category": "経済",
+    "title": "ドイツの11月物価は2.6％上昇　エネルギーは9.6％高、家計で差がつく理由",
+    "summary": "商品全体は前年同月比2.7％高。暖房費の比重が大きい家庭で、平均と実感が離れる理由を100ユーロの例で見ます。",
+    "official_sources": [
+      {
+        "title": "連邦統計局・11月消費者物価確報（2026年12月30日確認）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+      }
+    ],
+    "related_articles": [
+      "germany-inflation-october-2026",
+      "germany-import-prices-november-2026",
+      "germany-heating-costs-renters-2027-outlook"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2026-12-30",
+    "next_review": "2027-01-15",
+    "tags": [
+      "ドイツ経済",
+      "物価",
+      "家計"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
+    "canonical_url": "/germany/ja/events/news/germany-inflation-november-2026/",
+    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
+    "image": "/assets/img/events/germany-inflation-august-2026.webp",
+    "image_alt": "ハンブルクの食品スーパーの店内",
+    "image_caption": "ハンブルクのスーパー（2014年の資料写真）。掲載商品の現在価格を示すものではありません。",
+    "image_credit": "Andrea Lang / CC BY-SA 4.0 / Wikimedia Commons",
+    "url": "/germany/ja/events/news/germany-inflation-november-2026/",
+    "markdown_path": "/content/events/news/germany-inflation-november-2026.md",
+    "home_visible": false,
+    "home_order": 9901,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（連邦統計局・11月消費者物価確報と本文の数値・対象・時期を照合）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-15"
+    }
+  },
+  {
+    "slug": "duesseldorf-asia-pop-new-year-2027",
+    "id": "N053",
+    "content_type": "news",
+    "category": "文化",
+    "title": "元日は13時開館　デュッセルドルフ「ASIA POP」で見る、日本の「かわいい」の旅",
+    "summary": "NRWフォーラムの東アジア文化展は大晦日休館。ドイツで撮られたコスプレ写真から街のリトル東京まで、作品と街をつなぐ見方を紹介します。",
+    "official_sources": [
+      {
+        "title": "展覧会の作品紹介（2026年12月30日確認）",
+        "url": "https://www.nrw-forum.de/ausstellungen/asia-pop"
+      },
+      {
+        "title": "開館日と入場料（2026年12月30日確認）",
+        "url": "https://www.nrw-forum.de/besuchen"
+      },
+      {
+        "title": "会場への行き方（2026年12月30日確認）",
+        "url": "https://www.nrw-forum.de/besuchen/anfahrt"
+      }
+    ],
+    "related_articles": [
+      "duesseldorf-city-guide",
+      "duesseldorf-eyes-on-japan-2027",
+      "cologne-museumsnacht-2026-guide"
+    ],
+    "city": "デュッセルドルフ",
+    "area": "",
+    "location": "",
+    "event_date": "2026-12-30",
+    "next_review": "2027-01-15",
+    "tags": [
+      "文化",
+      "Düsseldorf",
+      "ASIA POP"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
+    "canonical_url": "/germany/ja/events/news/duesseldorf-asia-pop-new-year-2027/",
+    "official_url": "https://www.nrw-forum.de/ausstellungen/asia-pop",
+    "image": "/assets/img/events/cologne-museumsnacht-2026-guide.webp",
+    "image_alt": "夜の美術館で展示作品を楽しむ来場者のイメージ",
+    "image_caption": "AI生成の編集イメージ。夜の美術館で展示作品を楽しむ来場者のイメージ。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/duesseldorf-asia-pop-new-year-2027/",
+    "markdown_path": "/content/events/news/duesseldorf-asia-pop-new-year-2027.md",
+    "home_visible": false,
+    "home_order": 9902,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（展覧会の作品紹介、開館日と入場料、会場への行き方と本文の数値・対象・時期を照合）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-15"
+    }
+  },
+  {
+    "slug": "nrw-election-april-2027",
+    "id": "N054",
+    "content_type": "news",
+    "category": "政治・社会",
+    "title": "NRW州議選は4月25日、初めて16歳から投票へ　日本国籍の住民は？",
+    "summary": "2027年の州議選で若者約30万人が新たに有権者に。年齢、国籍、転居した場合の住所要件を州内務省の案内で確認します。",
+    "official_sources": [
+      {
+        "title": "NRW州内務省・選挙日と有権者の要件（2026年12月30日確認）",
+        "url": "https://www.im.nrw/landtagswahl-2027"
+      }
+    ],
+    "related_articles": [
+      "germany-political-system-guide",
+      "duesseldorf-city-guide",
+      "afd-first-state-premier-saxony-anhalt-2026"
+    ],
+    "city": "NRW州",
+    "area": "",
+    "location": "",
+    "event_date": "2026-12-30",
+    "next_review": "2027-01-15",
+    "tags": [
+      "ドイツ政治",
+      "選挙",
+      "NRW"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
+    "canonical_url": "/germany/ja/events/news/nrw-election-april-2027/",
+    "official_url": "https://www.im.nrw/landtagswahl-2027",
+    "image": "/assets/img/living/overseas-voting-japan.webp",
+    "image_alt": "投票箱に投票用紙を入れる手元",
+    "image_caption": "AI生成の編集イメージ。投票箱に投票用紙を入れる手元。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/nrw-election-april-2027/",
+    "markdown_path": "/content/events/news/nrw-election-april-2027.md",
+    "home_visible": false,
+    "home_order": 9903,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（NRW州内務省・選挙日と有権者の要件と本文の数値・対象・時期を照合）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-15"
+    }
+  },
+  {
+    "slug": "full-moon-january-july-2027",
+    "id": "N055",
+    "content_type": "news",
+    "category": "科学",
+    "title": "1月22日の満月は7月より約14％大きく見える　同じカメラで比べる方法",
+    "summary": "2027年に最も近い満月と遠い満月の距離差は約4万8,600キロ。冬と夏の写真を比べるとき、ズーム以外にもそろえたい条件があります。",
+    "official_sources": [
+      {
+        "title": "ハンブルク・プラネタリウムの2027年天文暦（PDF）（2026年12月30日確認）",
+        "url": "https://www.planetarium-hamburg.de/de/presse/aktuelle-pressemitteilungen/highlights-des-sternenhimmels-im-juni-2?file=files%2Fusr%2Fmodule%2Fnews%2Fsternenhimmel%2F2026%2F12%2FPM_261214_Highlights_des_Himmelsjahrs_2027.pdf#page=1"
+      }
+    ],
+    "related_articles": [
+      "germany-winter-time-2026",
+      "duesseldorf-city-guide",
+      "nrw-christmas-together-2026"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2026-12-30",
+    "next_review": "2027-01-15",
+    "tags": [
+      "科学",
+      "天文",
+      "満月"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
+    "canonical_url": "/germany/ja/events/news/full-moon-january-july-2027/",
+    "official_url": "https://www.planetarium-hamburg.de/de/presse/aktuelle-pressemitteilungen/highlights-des-sternenhimmels-im-juni-2?file=files%2Fusr%2Fmodule%2Fnews%2Fsternenhimmel%2F2026%2F12%2FPM_261214_Highlights_des_Himmelsjahrs_2027.pdf#page=1",
+    "image": "/assets/images/events/full-moon-2027.webp",
+    "image_alt": "地球に近い月と遠い月の見かけの大きさ",
+    "image_caption": "満月の直径を同じ倍率で比較した模式図。J-Connect編集部作成。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/full-moon-january-july-2027/",
+    "markdown_path": "/content/events/news/full-moon-january-july-2027.md",
+    "home_visible": false,
+    "home_order": 9904,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（ハンブルク・プラネタリウムの2027年天文暦（PDF）と本文の数値・対象・時期を照合）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-15"
+    }
+  },
+  {
+    "slug": "germany-real-wages-q3-2026",
+    "id": "N056",
+    "content_type": "news",
+    "category": "経済",
+    "title": "ドイツの実質賃金は1.3％増　昇給率4.3％がそのまま購買力にならない理由",
+    "summary": "7〜9月期の賃金を前年同期と比較。月給3,000ユーロを例に、給与明細の額面と物価調整後の価値を計算します。",
+    "official_sources": [
+      {
+        "title": "連邦統計局・実質賃金指数（2026年12月30日確認）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html"
+      }
+    ],
+    "related_articles": [
+      "germany-inflation-october-2026",
+      "germany-labour-market-october-2026",
+      "germany-inflation-july-2026"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2026-12-30",
+    "next_review": "2027-01-15",
+    "tags": [
+      "ドイツ経済",
+      "実質賃金",
+      "労働市場"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
+    "canonical_url": "/germany/ja/events/news/germany-real-wages-q3-2026/",
+    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html",
+    "image": "/assets/img/events/germany-labour-market-october-2026.webp",
+    "image_alt": "ドイツのオフィスへ採用面接に向かう求職者",
+    "image_caption": "AI生成の編集イメージ。ドイツのオフィスへ採用面接に向かう求職者。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/germany-real-wages-q3-2026/",
+    "markdown_path": "/content/events/news/germany-real-wages-q3-2026.md",
+    "home_visible": false,
+    "home_order": 9905,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（連邦統計局・実質賃金指数と本文の数値・対象・時期を照合）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-15"
+    }
+  },
+  {
+    "slug": "duesseldorf-double-budget-2027-2028",
+    "id": "N057",
+    "content_type": "news",
+    "category": "政治・社会",
+    "title": "デュッセルドルフ市、2年分の赤字予算を可決　学校への投資はどうなる？",
+    "summary": "2027年の支出計画は約44億6,000万ユーロ。市長が示した学校投資額と、自分の学区の工事予定を読み分けます。",
+    "official_sources": [
+      {
+        "title": "市の議決概要（2026年12月30日確認）",
+        "url": "https://www2.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/rat-der-stadt-duesseldorf-beschliesst-doppelhaushalt-2027-2028-und-erteilt-konsolidierungsauftrag-an-die-verwaltung"
+      },
+      {
+        "title": "Ddorf-Aktuellの議会取材（2026年12月30日確認）",
+        "url": "https://www.ddorf-aktuell.de/2026/12/17/duesseldorf-stadtrat-beschliesst-doppelhaushalt-2027-2028/"
+      }
+    ],
+    "related_articles": [
+      "duesseldorf-city-guide",
+      "duesseldorf-eyes-on-japan-2027",
+      "germany-political-system-guide"
+    ],
+    "city": "デュッセルドルフ",
+    "area": "",
+    "location": "",
+    "event_date": "2026-12-30",
+    "next_review": "2027-01-15",
+    "tags": [
+      "ドイツ政治",
+      "市予算",
+      "Düsseldorf"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
+    "canonical_url": "/germany/ja/events/news/duesseldorf-double-budget-2027-2028/",
+    "official_url": "https://www2.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/rat-der-stadt-duesseldorf-beschliesst-doppelhaushalt-2027-2028-und-erteilt-konsolidierungsauftrag-an-die-verwaltung",
+    "image": "/assets/images/living/duesseldorf-schlossturm-lambertus-editorial-photo.webp",
+    "image_alt": "デュッセルドルフ旧市街の城塔と聖ランベルトゥス教会",
+    "image_caption": "ブルク広場の城塔と聖ランベルトゥス教会｜J-Connect編集部撮影",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/duesseldorf-double-budget-2027-2028/",
+    "markdown_path": "/content/events/news/duesseldorf-double-budget-2027-2028.md",
+    "home_visible": false,
+    "home_order": 9906,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（市の議決概要、Ddorf-Aktuellの議会取材と本文の数値・対象・時期を照合）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-15"
+    }
+  },
+  {
+    "slug": "germany-producer-prices-november-2026",
+    "id": "N058",
+    "content_type": "news",
+    "category": "経済",
+    "title": "ドイツの生産者物価、11月は8.5％上昇　店頭価格との間にある時差",
+    "summary": "約3年9カ月ぶりの大きな上昇率。仕入れから販売まで、在庫と契約期間が値札にどう響くかを考えます。",
+    "official_sources": [
+      {
+        "title": "連邦統計局・工業製品生産者物価（2026年12月30日確認）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html"
+      },
+      {
+        "title": "連邦統計局・消費者物価（2026年12月30日確認）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+      }
+    ],
+    "related_articles": [
+      "germany-import-prices-november-2026",
+      "germany-gdp-q2-2026",
+      "germany-inflation-october-2026"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2026-12-30",
+    "next_review": "2027-01-15",
+    "tags": [
+      "ドイツ経済",
+      "生産者物価",
+      "製造業"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
+    "canonical_url": "/germany/ja/events/news/germany-producer-prices-november-2026/",
+    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html",
+    "image": "/assets/img/events/germany-gdp-q2-2026.webp",
+    "image_alt": "ドイツの工場で産業機械の生産と輸出準備を進める作業員",
+    "image_caption": "AI生成の編集イメージ。ドイツの工場で産業機械の生産と輸出準備を進める作業員。",
+    "image_credit": "AI-generated editorial image / J-Connect",
+    "url": "/germany/ja/events/news/germany-producer-prices-november-2026/",
+    "markdown_path": "/content/events/news/germany-producer-prices-november-2026.md",
+    "home_visible": false,
+    "home_order": 9907,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（連邦統計局・工業製品生産者物価、連邦統計局・消費者物価と本文の数値・対象・時期を照合）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-15"
+    }
+  },
+  {
+    "slug": "duesseldorf-energy-grants-february-2027",
+    "id": "N059",
+    "content_type": "news",
+    "category": "政治・社会",
+    "title": "デュッセルドルフの省エネ助成、2月1日受付再開　工事を始めてよいのはいつ？",
+    "summary": "太陽光発電の改修も新たに対象に。申請後に着工できる条件と、市が支給を確約できない理由を整理します。",
+    "official_sources": [
+      {
+        "title": "市環境局・助成要綱の改定（2026年12月30日確認）",
+        "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/klimafreundliches-wohnen-und-arbeiten-in-duesseldorf"
+      },
+      {
+        "title": "市予算の議決（2026年12月30日確認）",
+        "url": "https://www2.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/rat-der-stadt-duesseldorf-beschliesst-doppelhaushalt-2027-2028-und-erteilt-konsolidierungsauftrag-an-die-verwaltung"
+      }
+    ],
+    "related_articles": [
+      "germany-heating-costs-renters-2027-outlook",
+      "baucode-nrw-september-2026",
+      "duesseldorf-city-guide"
+    ],
+    "city": "デュッセルドルフ",
+    "area": "",
+    "location": "",
+    "event_date": "2026-12-30",
+    "next_review": "2027-01-15",
+    "tags": [
+      "ドイツ政治",
+      "省エネ助成",
+      "Düsseldorf"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
+    "canonical_url": "/germany/ja/events/news/duesseldorf-energy-grants-february-2027/",
+    "official_url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/klimafreundliches-wohnen-und-arbeiten-in-duesseldorf",
+    "image": "/assets/img/events/baucode-nrw-september-2026.webp",
+    "image_alt": "NRWの既存集合住宅前で改修計画をタブレットで確認する所有者と専門家",
+    "image_caption": "AI生成の編集イメージ。NRWの既存集合住宅前で改修計画をタブレットで確認する所有者と専門家。",
+    "image_credit": "AI-generated editorial image / J-Connect",
+    "url": "/germany/ja/events/news/duesseldorf-energy-grants-february-2027/",
+    "markdown_path": "/content/events/news/duesseldorf-energy-grants-february-2027.md",
+    "home_visible": false,
+    "home_order": 9908,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（市環境局・助成要綱の改定、市予算の議決と本文の数値・対象・時期を照合）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-15"
+    }
+  },
+  {
+    "slug": "germany-federal-budget-2027-vote",
+    "id": "N060",
+    "content_type": "news",
+    "category": "政治・社会",
+    "title": "ドイツ連邦予算、借り入れは1,230億か2,100億ユーロ超か　数字が二つある理由",
+    "summary": "連邦議会が可決した2027年予算。特別基金を含めるかで変わる借入額と、支出額の読み方を整理します。",
+    "official_sources": [
+      {
+        "title": "連邦議会の採決記録（2026年12月30日確認）",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-dritte-lesung-1232350"
+      },
+      {
+        "title": "ZDFの財源解説（2026年12月30日確認）",
+        "url": "https://www.zdfheute.de/politik/deutschland/haushalt-2027-beschlossen-abstimmung-bundestag-100.html"
+      }
+    ],
+    "related_articles": [
+      "germany-political-system-guide",
+      "berlin-weekend-trip",
+      "altersvorsorgedepot-2027"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2026-12-30",
+    "next_review": "2027-01-15",
+    "tags": [
+      "ドイツ政治",
+      "連邦予算",
+      "特別基金"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "last_verified": "2026-12-30",
+    "canonical_url": "/germany/ja/events/news/germany-federal-budget-2027-vote/",
+    "official_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-dritte-lesung-1232350",
+    "image": "/assets/img/living/berlin-weekend-trip.webp",
+    "image_alt": "共和国広場から国会議事堂の石の正面とガラスのドームを望む",
+    "image_caption": "国会議事堂を西から見たところ。石柱の上にガラスのドームが重なります。写真は見学者入口の移転前の2021年撮影です。",
+    "image_credit": "Jörg Braukmann / Wikimedia Commons / CC BY-SA 4.0",
+    "url": "/germany/ja/events/news/germany-federal-budget-2027-vote/",
+    "markdown_path": "/content/events/news/germany-federal-budget-2027-vote.md",
+    "home_visible": false,
+    "home_order": 9909,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（連邦議会の採決記録、ZDFの財源解説と本文の数値・対象・時期を照合）",
+      "last_reviewed_at": "2026-12-30",
+      "next_review_due": "2027-01-15"
+    }
   }
 ]

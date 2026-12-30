@@ -1,0 +1,61 @@
+name: QA only - N029 care reform additional counselling
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-n029-care-reform-partial-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/n029-care-reform-partial-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify bilingual N029
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const paths=['germany/ja/events/news/pflegeversicherung-reform-2027/index.html','germany/en/events/news/pflegeversicherung-reform-2027/index.html'];
+          for(const p of paths) assert.ok(changed.includes(p),'changed generated article '+p);
+          const ja=readFileSync(paths[0],'utf8'),en=readFileSync(paths[1],'utf8');
+          for(const f of ['最初の3か月','介護手当（Pflegegeld）','2028年6月30日まで','25歳未満の要介護者','公布と施行の確認は引き続き必要']) assert.ok(ja.includes(f),'missing JA '+f);
+          assert.ok(en.includes('Source:')||en.includes('Source: '),'missing source attribution');
+          for(const f of ['first three months','care allowance (Pflegegeld)','30 June 2028','under 25','official promulgation and entry into force still need to be confirmed']) assert.ok(en.includes(f),'missing EN '+f);
+          const registry=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='N029');
+          assert.equal(registry.official_sources.length,11);
+          assert.equal(registry.last_verified,'2026-12-28');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-28');
+          assert.equal(registry.review.next_review_due,'2026-12-30');
+          assert.equal(registry.published_at,'2026-10-29');
+          assert.equal(registry.updated_at,'2026-12-30');
+          for(const p of paths){const html=readFileSync(p,'utf8');assert.ok(html.includes('article-body'));for(const s of registry.official_sources)assert.ok(html.includes(s.url.replaceAll('&','&amp;'))||html.includes(s.url),'missing official link '+s.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('N029_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/n029.patch
+          wc -c /tmp/n029.patch
+          if [ "$(wc -c < /tmp/n029.patch)" -le 300000 ]; then
+            printf 'N029_PATCH_START\n'
+            cat /tmp/n029.patch
+            printf 'N029_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

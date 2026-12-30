@@ -1,0 +1,60 @@
+name: QA only - Three European winter cities - post-Christmas source review
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-three-winter-cities-post-christmas-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/three-winter-cities-post-christmas-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify three winter cities in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/living/europe-christmas-cities-from-nrw/index.html','germany/en/living/europe-christmas-cities-from-nrw/index.html'];
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['屋台とスケートを両方楽しめるのは1月3日までのブルージュ','1月6日まで','12月31日は18時閉場','12歳未満€7','2027年1月7日まで申請','17時30分']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['Bruges offers markets and skating through 3 January','through 6 January','on 31 December it closes at 18:00','under-12s €7','7 January 2027','10:00–17:30']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/living.json','utf8')).find(x=>x.id==='S-XMAS-CITIES');
+          assert.equal(registry.official_sources.length,11);
+          assert.equal(registry.last_verified,'2026-12-30');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-30');
+          assert.equal(registry.review.next_review_due,'2027-01-03');
+          assert.equal(registry.published_at,'2026-11-29');
+          assert.equal(registry.updated_at,'2026-12-30');
+          for(const path of expected){const html=readFileSync(path,'utf8');assert.ok(html.includes('article-body'));for(const x of registry.official_sources)assert.ok(html.includes(x.url),'missing official link '+x.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('SXMAS_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/sxmas.patch
+          wc -c /tmp/sxmas.patch
+          if [ "$(wc -c < /tmp/sxmas.patch)" -le 350000 ]; then
+            printf 'SXMAS_PATCH_START\n'
+            cat /tmp/sxmas.patch
+            printf 'SXMAS_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

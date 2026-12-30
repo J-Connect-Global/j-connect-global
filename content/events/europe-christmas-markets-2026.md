@@ -15,7 +15,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-12-14"
-updated_at: "2026-12-28"
+updated_at: "2026-12-29"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/europe-christmas-markets-2026/"
 image: "/assets/img/living/europe-christmas-cities-from-nrw.webp"
@@ -45,9 +45,9 @@ official_sources:
     url: "https://www.magischmaastrichtvrijthof.nl/plan-je-bezoek"
   - title: "アントワープ（2026年12月14日確認）"
     url: "https://www.winterinantwerpen.be/en/frequently-asked-questions"
-  - title: "ブリュッセル（2026年12月14日確認）"
+  - title: "ブリュッセル｜Winter Wondersの年末年始営業（2026年12月29日確認）"
     url: "https://www.winterwonders.be/en/practical-info"
-  - title: "ブルージュ（2026年12月14日確認）"
+  - title: "ブルージュ｜観光局の市場営業時間（2026年12月29日確認）"
     url: "https://www.visitbruges.be/en/winter-glow/christmas-markets"
   - title: "ベルン（2026年12月14日確認）"
     url: "https://www.bern.ch/themen/freizeit-und-sport/markte/weihnachtsmarkt"
@@ -59,9 +59,9 @@ official_sources:
     url: "https://www.weihnachtsmarkt-luzern.com/datum-und-zeit"
   - title: "ヘルシンキ（2026年12月14日確認）"
     url: "https://tuomaanmarkkinat.fi/en/"
-  - title: "コペンハーゲン（2026年12月14日確認）"
+  - title: "コペンハーゲン｜チボリ公園の冬イベント（2026年12月29日確認）"
     url: "https://www.tivoli.dk/en/opening-hours-and-seasons/christmas-in-tivoli"
-  - title: "ブダペスト（2026年12月14日確認）"
+  - title: "ブダペスト｜Advent Bazilikaの年末年始営業時間（2026年12月29日確認）"
     url: "https://adventbazilika.hu/en/contact"
   - title: "HIS｜都市ラインアップの参考（2026年12月14日確認）"
     url: "https://www.his-j.com/theme/christmasmarket/location.html"
@@ -69,6 +69,12 @@ official_sources:
     url: "https://prague.eu/cs/akce/vanocni-trhy-staromestske-namesti"
   - title: "プラハ観光局｜大みそかのプログラム（2026年12月28日確認）"
     url: "https://prague.eu/en/akce/new-years-eve-at-old-town-square-2"
+  - title: "ザルツブルク市場主催者｜年末年始の特別営業時間（2026年12月29日確認）"
+    url: "https://christkindlmarkt.co.at/en/christmas-market-2/opening-hours-2/"
+  - title: "アントワープ市｜Winter in Antwerpenの営業日・時間（2026年12月29日確認）"
+    url: "https://www.winterinantwerpen.be/en/openinghours-wia"
+  - title: "チボリ公園｜大みそかの花火と入場券（2026年12月29日確認）"
+    url: "https://www.tivoli.dk/en/the-gardens/fireworks"
 ---
 
 # ヨーロッパのクリスマスマーケット2026｜20都市の地図と開催日程
@@ -136,9 +142,17 @@ official_sources:
 
 プラハ旧市街広場の市は1月6日まで通常10〜22時です。12月31日には17時から子ども向けの催しと音楽の年越しプログラムが別途予定されていますが、ライブが深夜まで続くことは屋台がすべて開いているという意味ではありません。
 
+オーストリアのザルツブルクは大聖堂前とレジデンツ広場の市が2027年1月1日まで。12月31日は10時開場、物販は少なくとも18時まで、飲食は一部が翌1月1日午前1時まで営業します。最終日の1月1日は11〜18時です。夜遅くの買い物を前提にせず、食事と買い物の時間を分けましょう。
+
+ベルギーのアントワープは会期が1月3日まででも、元日は休業日です。12月31日は12〜18時、1月3日は12〜17時。元日に屋台を訪れるなら、営業案内のある別の都市・会場を選びましょう。
+
+ブダペストの聖イシュトヴァーン大聖堂前の市は12月31日11時から翌1月1日の午前3時まで、1月1日は11〜18時で最終日を迎えます。コペンハーゲンのチボリ公園の冬イベントは1月3日までで、12月31日の花火は23時に予定されています。園内で見るには入場券または有効なパスが必要で、天候や安全上の理由により中止される場合があります。
+
 上記は2026/27年冬の公式案内です。ほかの年の訪問には開催日と営業時間を改めて確認しましょう。
 
 [ブリュッセル・Winter Wonders公式案内](https://www.winterwonders.be/en/practical-info) · [ブルージュ・観光局の営業時間](https://www.visitbruges.be/en/winter-glow/christmas-markets) · [プラハ観光局｜旧市街広場の営業時間](https://prague.eu/cs/akce/vanocni-trhy-staromestske-namesti) · [プラハ観光局｜大みそかのプログラム](https://prague.eu/en/akce/new-years-eve-at-old-town-square-2)
+
+[ザルツブルク市場主催者｜特別営業時間](https://christkindlmarkt.co.at/en/christmas-market-2/opening-hours-2/) · [アントワープ市｜特別営業時間](https://www.winterinantwerpen.be/en/openinghours-wia) · [ブダペスト・Advent Bazilika｜営業時間](https://adventbazilika.hu/en/contact) · [チボリ公園｜冬イベント](https://www.tivoli.dk/en/opening-hours-and-seasons/christmas-in-tivoli) · [チボリ公園｜年越し花火](https://www.tivoli.dk/en/the-gardens/fireworks)
 
 [NRW発・マーストリヒト、ストラスブール、ブルージュの実用ガイド](/germany/ja/living/europe-christmas-cities-from-nrw/)
 

@@ -1,0 +1,40 @@
+name: QA only - offline advertising preview session
+on:
+  push:
+    branches: ['qa/954-preview-session-20261230']
+    paths: ['.github/workflows/qa-preview-session.yml', 'scripts/qa-preview-session.mjs']
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: |
+          set -eu
+          cp scripts/qa-preview-session.mjs "$RUNNER_TEMP/qa-preview-session.mjs"
+          npm ci --ignore-scripts
+          npx --no-install playwright install --with-deps chromium webkit
+          npm run build
+          node scripts/build-advertising-preview.mjs --cloudflare
+          node scripts/verify-ad-preview-bundle.mjs
+          node scripts/qa-preview-session.mjs
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: 95363694cf29a8ddb9d4055ad2b5307df38a2690
+      - run: |
+          set -eu
+          test "$(git rev-parse HEAD)" = "95363694cf29a8ddb9d4055ad2b5307df38a2690"
+          npm ci --ignore-scripts
+          npx --no-install playwright install chromium webkit
+          npm run build
+          node scripts/build-advertising-preview.mjs --cloudflare
+          cp "$RUNNER_TEMP/qa-preview-session.mjs" scripts/
+          node scripts/qa-preview-session.mjs

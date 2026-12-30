@@ -1672,7 +1672,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "last_verified": "2026-12-15",
     "tags": [
       "ハンブルク",
@@ -1811,6 +1811,14 @@
       {
         "title": "hvv｜2026年大晦日・元日の地下鉄・港湾フェリー特別ダイヤ（2026年12月29日確認）",
         "url": "https://www.hvv.de/resource/blob/188114/3154e7bf93723c7bb884876afc5b51ab/PM261217_Sonderfahrplan.pdf#page=2"
+      },
+      {
+        "title": "ミニチュア・ワンダーランド｜日別営業カレンダー（個別時刻未確認）",
+        "url": "https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/"
+      },
+      {
+        "title": "ミニチュア・ワンダーランド｜休暇中の混雑予測と事前予約推奨（2026年12月30日確認）",
+        "url": "https://www.miniatur-wunderland.de/besuchen/planen/wartezeiten/"
       }
     ],
     "disclaimer_type": "tourism",
@@ -10519,6 +10527,14 @@
       {
         "title": "ミニチュア・ワンダーランド｜英語日別営業カレンダー（個別時刻未確認）",
         "url": "https://www.miniatur-wunderland.com/visiting/plan-your-visit/opening-hours/"
+      },
+      {
+        "title": "ミニチュア・ワンダーランド｜休暇中の混雑予測と事前予約推奨（2026年12月30日確認）",
+        "url": "https://www.miniatur-wunderland.de/besuchen/planen/wartezeiten/"
+      },
+      {
+        "title": "国際海事博物館｜元日の開館・家族料金・バリアフリー（2026年12月30日確認）",
+        "url": "https://imm-hamburg.de/preise-infos/"
       }
     ],
     "image": "/assets/img/living/germany-new-year-family-trips.webp",

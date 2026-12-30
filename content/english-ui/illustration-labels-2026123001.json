@@ -1,0 +1,18 @@
+{
+  "assets/images/events/year-end-26/rhein.svg": {
+    "① 東の旧市街へ　② 西の対岸へ": "① Look east   ② Look west",
+    "旧市街の指定区域　F2禁止　20:00–06:00": "Old town zone · F2 ban 20:00–06:00"
+  },
+  "assets/images/events/year-end-26/deutz.svg": {
+    "① 上段から西へ　② 光の演出": "① Upper walk   ② Light show",
+    "× 大階段は15時から、北の橋は18時から閉鎖": "× Steps close 15:00 · North bridge 18:00"
+  },
+  "assets/images/events/year-end-26/berlin.svg": {
+    "① 入場口　② 観覧エリアから東へ": "① Entry   ② Look east from the venue",
+    "× 東西の道路沿いからは入場不可": "× No approach along the east–west road"
+  },
+  "assets/images/events/year-end-26/elbe.svg": {
+    "① 公園から南へ　② 魚市場から港へ": "① Park facing south   ② Fish market",
+    "駅のホームでの観覧は不可": "No viewing from station platforms"
+  }
+}

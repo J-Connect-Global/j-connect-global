@@ -1,0 +1,60 @@
+name: QA only - Nuremberg year-end VAG and seasonal closure
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-nuremberg-year-end-vag-20261230.yml'
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.head_ref == 'qa/nuremberg-year-end-vag-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build and verify Nuremberg in JA and EN
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const changed=execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
+          const expected=['germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/index.html','germany/en/events/nuremberg-christkindlesmarkt-2026-guide/index.html'];
+          for(const path of expected) assert.ok(changed.includes(path),'changed generated article '+path);
+          const ja=readFileSync(expected[0],'utf8'),en=readFileSync(expected[1],'utf8');
+          for(const fragment of ['子どもの市は12月30日11〜20時が最終日','地下鉄は終夜10分間隔','N61もRöthenbach','1月3日（日）も利用できます','2027年11月26日〜12月23日','音楽プログラムも終了']) assert.ok(ja.includes(fragment),'missing JA fragment '+fragment);
+          for(const fragment of ['Kinderweihnacht’s final day is 30 December','every ten minutes throughout the night','N61 is extended','also valid on Sunday 3 January','26 November to 23 December 2027','music programme at ① have also ended']) assert.ok(en.includes(fragment),'missing EN fragment '+fragment);
+          const registry=JSON.parse(readFileSync('content/registry/events.json','utf8')).find(x=>x.id==='E023');
+          assert.equal(registry.official_sources.length,17);
+          assert.equal(registry.last_verified,'2026-12-30');
+          assert.equal(registry.review.last_reviewed_at,'2026-12-30');
+          assert.equal(registry.review.next_review_due,'2027-01-02');
+          assert.equal(registry.published_at,'2026-10-30');
+          assert.equal(registry.updated_at,'2026-12-30');
+          for(const path of expected){const html=readFileSync(path,'utf8');assert.ok(html.includes('article-body'));for(const x of registry.official_sources)assert.ok(html.includes(x.url),'missing official link '+x.url);}
+          for(const path of changed) {
+            const old=execFileSync('git',['rev-parse','HEAD:'+path],{encoding:'utf8'}).trim();
+            const next=execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim();
+            console.log('E023_CHANGED '+JSON.stringify({path,old,next,length:readFileSync(path).length}));
+          }
+          JS
+          git diff --check
+          git diff --binary --unified=0 > /tmp/e023.patch
+          wc -c /tmp/e023.patch
+          if [ "$(wc -c < /tmp/e023.patch)" -le 350000 ]; then
+            printf 'E023_PATCH_START\n'
+            cat /tmp/e023.patch
+            printf 'E023_PATCH_END\n'
+          else
+            echo 'Patch exceeds log cap; inspect changed paths before proceeding.'
+          fi
+      - run: npm run validate

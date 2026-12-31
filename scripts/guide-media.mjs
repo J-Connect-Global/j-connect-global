@@ -19,6 +19,10 @@ export function guideMedia(html, url) {
   if (guide.atlas && (!html.includes('class="christmas-atlas-map-panel travel-atlas') || !html.includes('class="article-heading-map"') && !html.includes('travel-spot-number'))) throw Error('Missing travel atlas or destination links on ' + url);
   // Some guides retain external destination links without displaying an overview map.
   if (guide.destinationLinks && !html.includes('class="article-heading-map"')) throw Error('Missing destination links on ' + url);
+  if (guide.myMapsId && !/^[A-Za-z0-9_-]+$/.test(guide.myMapsId)) {
+    throw Error('Invalid Google My Maps ID on ' + url);
+  }
+  const myMapsAttribute = guide.myMapsId ? ` data-guide-my-maps="${guide.myMapsId}"` : '';
   const hasVenueStyles = guide.map || guide.atlas || guide.destinationLinks;
   if (hasVenueStyles) html = html.replaceAll('class="article-heading-with-map"', 'class="venue-heading article-heading-with-map"');
   const styles = ['cologne-venue-gallery', ...(hasVenueStyles ? ['cologne-market-visit', 'christmas-guide-venues'] : []), 'guide-media'];
@@ -27,6 +31,6 @@ export function guideMedia(html, url) {
     .map(name => `  <link rel="stylesheet" href="/assets/css/${name}.css">`).join('\n');
   // Use the same apostrophe entity as the photo credit catalogue for author names.
   return html.replaceAll('&#039;', '&#39;').replace('</head>', `${links}
-  <script defer src="/assets/js/guide-media.js" data-guide-media="${guide.googleMap === false ? '' : guide.atlas ? 'travel-atlas' : guide.map || ''}"></script>
+  <script defer src="/assets/js/guide-media.js" data-guide-media="${guide.googleMap === false ? '' : guide.atlas ? 'travel-atlas' : guide.map || ''}"${myMapsAttribute}></script>
 </head>`);
 }

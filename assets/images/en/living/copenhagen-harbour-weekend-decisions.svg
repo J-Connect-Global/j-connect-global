@@ -1,0 +1,9 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="420" height="370" viewBox="0 0 420 370" role="img" aria-labelledby="title description">
+  <title id="title">Plan a half-day on the harbour</title>
+  <desc id="description">A planning diagram for Copenhagen’s harbour, showing weather, crossing and return checks</desc>
+  <rect x="0" y="0" width="420" height="370" rx="14" fill="#f8fbfb"/>
+  <g font-family="system-ui, sans-serif" fill="#173541">
+    <text x="22" y="40" font-size="24" font-weight="700">Plan a half-day on the harbour</text>
+    <rect x="22" y="62" width="376" height="82" rx="14" fill="#eaf4f5" stroke="#326875"/><circle cx="48" cy="92" r="14" fill="#225664"/><text x="48" y="97" text-anchor="middle" fill="#fff" font-size="15">1</text><text x="72" y="93" font-size="20" font-weight="700">Let the weather set the priority</text><text x="72" y="121" font-size="16">Clear: harbour. Wet: open venue.</text><path d="M210 147 v13 m-5 -5 l5 5 l5 -5" fill="none" stroke="#326875" stroke-width="2"/><rect x="22" y="165" width="376" height="82" rx="14" fill="#eaf4f5" stroke="#326875"/><circle cx="48" cy="195" r="14" fill="#225664"/><text x="48" y="200" text-anchor="middle" fill="#fff" font-size="15">2</text><text x="72" y="196" font-size="20" font-weight="700">Decide whether to cross</text><text x="72" y="224" font-size="16">Walk or take a boat. Check the return.</text><path d="M210 250 v13 m-5 -5 l5 5 l5 -5" fill="none" stroke="#326875" stroke-width="2"/><rect x="22" y="268" width="376" height="82" rx="14" fill="#eaf4f5" stroke="#326875"/><circle cx="48" cy="298" r="14" fill="#225664"/><text x="48" y="303" text-anchor="middle" fill="#fff" font-size="15">3</text><text x="72" y="299" font-size="20" font-weight="700">Work back from departure</text><text x="72" y="327" font-size="16">Bags → station or airport → buffer</text>
+  </g>
+</svg>

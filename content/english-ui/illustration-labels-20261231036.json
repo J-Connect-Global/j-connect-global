@@ -1,12 +1,15 @@
 {
   "assets/images/living/zimbabwe-route-choices.svg": {
-    "ジンバブエで滞在先を選ぶ": "Choose a base in Zimbabwe",
-    "滝を歩く｜3〜4日": "Falls walk | 3–4 days",
-    "ビクトリアフォールズに連泊": "Stay in Victoria Falls town",
-    "滝と動物｜6〜8日": "Falls and wildlife | 6–8 days",
-    "町の宿＋同じキャンプに連泊": "Town first, then one safari camp",
-    "石造遺跡｜6〜8日": "Stone ruins | 6–8 days",
-    "ハラレ・マシンゴ方面を軸に": "Harare and Masvingo area",
-    "滞在日数と、滝、動物観察、石造遺跡の三つの目的から拠点を選ぶ図": "Diagram comparing bases for the falls, wildlife and stone ruins by itinerary length"
+    "旅の目的から行き先を選ぶ": "Choose a Zimbabwe route",
+    "何を一番見たい？": "What is your priority?",
+    "滝が中心": "The falls",
+    "石造遺跡が中心": "Stone ruins",
+    "動物も観察する？": "Add wildlife drives?",
+    "滝の町": "Falls town",
+    "町＋ワンゲ": "Town + Hwange",
+    "ハラレ・マシンゴ": "Harare / Masvingo",
+    "滝だけ": "Falls only",
+    "加える": "Add them",
+    "目的で分岐し、滝から動物観察を加える場合はワンゲに宿を取る判断図": "A branching diagram: choose the central route for ruins, or a western base for the falls with an optional Hwange stay"
   }
 }

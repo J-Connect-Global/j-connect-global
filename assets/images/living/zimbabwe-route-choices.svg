@@ -1,17 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" lang="ja" width="420" height="360" viewBox="0 0 420 360" role="img" aria-labelledby="title description">
-  <title id="title">ジンバブエで滞在先を選ぶ</title>
-  <desc id="description">滞在日数と、滝、動物観察、石造遺跡の三つの目的から拠点を選ぶ図</desc>
-  <rect width="420" height="360" rx="14" fill="#f3f8f5"/>
-  <g font-family="system-ui, sans-serif" fill="#17382e">
-    <text x="20" y="39" font-size="24" font-weight="700">ジンバブエで滞在先を選ぶ</text>
-    <rect x="20" y="59" width="380" height="84" rx="12" fill="#fff" stroke="#548477"/>
-    <text x="39" y="93" font-size="20" font-weight="700">滝を歩く｜3〜4日</text>
-    <text x="39" y="121" font-size="16">ビクトリアフォールズに連泊</text>
-    <rect x="20" y="157" width="380" height="84" rx="12" fill="#fff" stroke="#548477"/>
-    <text x="39" y="191" font-size="20" font-weight="700">滝と動物｜6〜8日</text>
-    <text x="39" y="219" font-size="16">町の宿＋同じキャンプに連泊</text>
-    <rect x="20" y="255" width="380" height="84" rx="12" fill="#fff" stroke="#548477"/>
-    <text x="39" y="289" font-size="20" font-weight="700">石造遺跡｜6〜8日</text>
-    <text x="39" y="317" font-size="16">ハラレ・マシンゴ方面を軸に</text>
+<svg xmlns="http://www.w3.org/2000/svg" lang="ja" width="420" height="385" viewBox="0 0 420 385" role="img" aria-labelledby="title description">
+  <title id="title">旅の目的から行き先を選ぶ</title>
+  <desc id="description">目的で分岐し、滝から動物観察を加える場合はワンゲに宿を取る判断図</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#426d65"/></marker></defs>
+  <rect width="420" height="385" rx="14" fill="#f3f8f6"/>
+  <g font-family="system-ui, sans-serif" fill="#16342d"><text x="20" y="36" font-size="24" font-weight="700">旅の目的から行き先を選ぶ</text>
+  <g fill="none" stroke="#426d65" stroke-width="2.4" marker-end="url(#arrow)">
+    <path d="M210 104V115H137V129"/>
+    <path d="M210 104V115H319V129"/>
+    <path d="M137 179V205"/>
+    <path d="M319 179V269H342V307"/>
+    <path d="M137 255V270H68V273M68 293V306"/>
+    <path d="M137 255V270H197V273M197 293V306"/>
+  </g>
+  <rect x="91" y="57" width="238" height="47" rx="10" fill="#dceee6" stroke="#557a70"/>
+  <text x="210.0" y="86.58" text-anchor="middle" font-size="19" font-weight="700">何を一番見たい？</text>
+  <rect x="53" y="132" width="167" height="47" rx="10" fill="#fff" stroke="#557a70"/>
+  <text x="136.5" y="161.26" text-anchor="middle" font-size="18" font-weight="700">滝が中心</text>
+  <rect x="241" y="132" width="156" height="47" rx="10" fill="#fff" stroke="#557a70"/>
+  <text x="319.0" y="161.26" text-anchor="middle" font-size="18" font-weight="700">石造遺跡が中心</text>
+  <rect x="53" y="208" width="167" height="47" rx="10" fill="#dceee6" stroke="#557a70"/>
+  <text x="136.5" y="236.94" text-anchor="middle" font-size="17" font-weight="700">動物も観察する？</text>
+  <rect x="14" y="310" width="109" height="48" rx="10" fill="#fff" stroke="#557a70"/>
+  <text x="68.5" y="339.12" text-anchor="middle" font-size="16" font-weight="700">滝の町</text>
+  <rect x="130" y="310" width="135" height="48" rx="10" fill="#fff" stroke="#557a70"/>
+  <text x="197.5" y="339.12" text-anchor="middle" font-size="16" font-weight="700">町＋ワンゲ</text>
+  <rect x="277" y="310" width="130" height="48" rx="10" fill="#fff" stroke="#557a70"/>
+  <text x="342.0" y="338.8" text-anchor="middle" font-size="15" font-weight="700">ハラレ・マシンゴ</text>
+  <text x="66" y="286" text-anchor="middle" font-size="15" font-weight="700">滝だけ</text>
+  <text x="201" y="286" text-anchor="middle" font-size="15" font-weight="700">加える</text>
   </g>
 </svg>

@@ -3340,6 +3340,14 @@
         "url": "https://eur-lex.europa.eu/eli/C/2026/1660"
       },
       {
+        "title": "PTB：ドイツの夏時間切り替えと重複する2時台",
+        "url": "https://www.ptb.de/cms/ptb/fachabteilungen/abt4/fb-44/ag-441/darstellung-der-gesetzlichen-zeit/sommerzeiten-in-der-bundesrepublik-deutschland-ab-1980/"
+      },
+      {
+        "title": "NICT：日本標準時と協定世界時",
+        "url": "https://jjy.nict.go.jp/mission/page2.html"
+      },
+      {
         "title": "EU理事会：時間変更廃止提案の審議状況（2026年8月20日までの資料）",
         "url": "https://www.consilium.europa.eu/en/policies/seasonal-time-changes/"
       }
@@ -3365,7 +3373,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-19",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-10-19",
     "canonical_url": "/germany/ja/events/columns/germany-winter-time-2026/",
     "official_url": "https://germany.representation.ec.europa.eu/zeitumstellung_de",

@@ -20,8 +20,8 @@ related_articles: ["turkey-travel-guide", "georgia-travel-guide", "duesseldorf-w
 official_sources:
   - title: "アルメニア外務省：年間の査証免除日数"
     url: "https://www.mfa.am/en/visafreelist"
-  - title: "日本外務省：入国条件（2026年12月2日確認）"
-    url: "https://www.anzen.mofa.go.jp/m/mbimmigration_199.html"
+  - title: "日本外務省：査証・出入国審査（2026年12月31日確認）"
+    url: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_199.html"
   - title: "日本外務省：危険情報（2026年12月2日確認）"
     url: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_199.html"
   - title: "ドイツ外務省：安全・帰国書類（2026年12月2日確認）"
@@ -224,7 +224,7 @@ NRW在住ならDUSだけに絞らずCGN、FRAなども比較し、航空券と�
 入国条件・日本外務省の危険区分・ドイツ大使館の帰路書類案内は2026年12月23日に再確認しました。その他の資料は2026年12月2日確認です。博物館・美術館の利用案内は2026年12月30日に個別確認しました。安全勧告と国境運用は出発直前にも確認してください。
 
 - [アルメニア外務省：年間の査証免除日数](https://www.mfa.am/en/visafreelist)
-- [日本外務省：入国条件](https://www.anzen.mofa.go.jp/m/mbimmigration_199.html)
+- [日本外務省：査証・出入国審査](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_199.html)
 - [日本外務省：危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_199.html)
 - [ドイツ外務省：安全・帰国書類](https://www.auswaertiges-amt.de/de/reiseundsicherheit/armeniensicherheit-201872)
 - [ドイツ大使館：帰路の滞在書類と安全情報](https://eriwan.diplo.de/am-de/themen/reise-sicherheit)

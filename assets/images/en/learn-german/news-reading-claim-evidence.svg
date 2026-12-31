@@ -1,0 +1,25 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="420" height="365" viewBox="0 0 420 365" role="img" aria-labelledby="title description">
+  <title id="title">Three checks when reading news</title>
+  <desc id="description">A diagram linking the speakers, what their words establish, and the notice relevant to your date</desc>
+  <rect width="420" height="365" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui, sans-serif" fill="#20375c">
+    <text x="20" y="38" font-size="24" font-weight="700">Three checks when reading news</text>
+    <rect x="20" y="59" width="380" height="84" rx="12" fill="#fff" stroke="#6483ad"/>
+    <circle cx="47" cy="89" r="15" fill="#365680"/>
+    <text x="47" y="94" text-anchor="middle" fill="#fff" font-size="16">1</text>
+    <text x="73" y="94" font-size="20" font-weight="700">Identify the source</text>
+    <text x="73" y="121" font-size="16">Who said or reported what?</text>
+    <path d="M210 146v10m-5-5 5 5 5-5" fill="none" stroke="#365680" stroke-width="2"/>
+    <rect x="20" y="159" width="380" height="84" rx="12" fill="#fff" stroke="#6483ad"/>
+    <circle cx="47" cy="189" r="15" fill="#365680"/>
+    <text x="47" y="194" text-anchor="middle" fill="#fff" font-size="16">2</text>
+    <text x="73" y="194" font-size="20" font-weight="700">Read what the wording says</text>
+    <text x="73" y="221" font-size="16">Planned, confirmed or unclear?</text>
+    <path d="M210 246v10m-5-5 5 5 5-5" fill="none" stroke="#365680" stroke-width="2"/>
+    <rect x="20" y="259" width="380" height="84" rx="12" fill="#fff" stroke="#6483ad"/>
+    <circle cx="47" cy="289" r="15" fill="#365680"/>
+    <text x="47" y="294" text-anchor="middle" fill="#fff" font-size="16">3</text>
+    <text x="73" y="294" font-size="20" font-weight="700">Check the notice for your date</text>
+    <text x="73" y="321" font-size="16">Find the source responsible for it</text>
+  </g>
+</svg>

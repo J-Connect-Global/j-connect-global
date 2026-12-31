@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ja" width="420" height="365" viewBox="0 0 420 365" role="img" aria-labelledby="title description">
+  <title id="title">ニュースを読む三つの確認</title>
+  <desc id="description">発言者、文が伝える確かさ、実際に使う日の原典の順に読む図</desc>
+  <rect width="420" height="365" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui, sans-serif" fill="#20375c">
+    <text x="20" y="38" font-size="24" font-weight="700">ニュースを読む三つの確認</text>
+    <rect x="20" y="59" width="380" height="84" rx="12" fill="#fff" stroke="#6483ad"/>
+    <circle cx="47" cy="89" r="15" fill="#365680"/>
+    <text x="47" y="94" text-anchor="middle" fill="#fff" font-size="16">1</text>
+    <text x="73" y="94" font-size="20" font-weight="700">発言者を探す</text>
+    <text x="73" y="121" font-size="16">誰が何を知らせた？</text>
+    <path d="M210 146v10m-5-5 5 5 5-5" fill="none" stroke="#365680" stroke-width="2"/>
+    <rect x="20" y="159" width="380" height="84" rx="12" fill="#fff" stroke="#6483ad"/>
+    <circle cx="47" cy="189" r="15" fill="#365680"/>
+    <text x="47" y="194" text-anchor="middle" fill="#fff" font-size="16">2</text>
+    <text x="73" y="194" font-size="20" font-weight="700">述べている状態を読む</text>
+    <text x="73" y="221" font-size="16">予定・確認済み・未定のどれ？</text>
+    <path d="M210 246v10m-5-5 5 5 5-5" fill="none" stroke="#365680" stroke-width="2"/>
+    <rect x="20" y="259" width="380" height="84" rx="12" fill="#fff" stroke="#6483ad"/>
+    <circle cx="47" cy="289" r="15" fill="#365680"/>
+    <text x="47" y="294" text-anchor="middle" fill="#fff" font-size="16">3</text>
+    <text x="73" y="294" font-size="20" font-weight="700">自分が使う日の原典を確認</text>
+    <text x="73" y="321" font-size="16">施設・運行元・決定機関へ</text>
+  </g>
+</svg>

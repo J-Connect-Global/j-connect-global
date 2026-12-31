@@ -11,7 +11,7 @@ last_verified: "2026-12-26"
 tags: ["子育て","Kita","A1"]
 canonical_url: "/germany/ja/learn-german/parenting-phrases/"
 image_caption: "AI生成の編集イメージ。ドイツの保育施設で保育者と会話する日本人の親子。"
-updated_at: "2026-12-29"
+updated_at: "2026-12-31"
 image: "/assets/img/learn-german/parenting-phrases.webp"
 image_alt: "ドイツの保育施設で保育者と会話する日本人の親子"
 image_credit: "J-Connect"
@@ -188,6 +188,22 @@ meta_title: "子育て・育児で使うドイツ語｜Kita欠席・送迎・小
 架空の会話で保育者から「Sie hat heute wenig gegessen, aber gut geschlafen.」と言われたら、食事は少なかった一方で、よく眠ったと読み取れます。食事と睡眠を一つの情報にまとめず、それぞれ確認しましょう。
 
 「Habe ich richtig verstanden: Sie hat wenig gegessen, aber gut geschlafen?（食事は少なかったけれど、よく眠ったということで合っていますか）」と復唱します。そのあと「Wann hat sie zuletzt etwas gegessen?（最後に何か食べたのはいつですか）」と、知りたい点を一つだけ追加します。練習では主語や時刻を変えてみましょう。
+
+### 16時15分から16時45分へ、お迎えの提案を言い直す
+
+![元のお迎え16時15分から、希望の16時45分までの30分を示す時計の図](/assets/images/learn-german/kita-pickup-time-change.svg "架空の送迎例。元の予定と希望の時刻を伝え、園から返答を受けて確定します。")
+
+迎えの時刻を相談するときは、「遅れます」という一言に、元の時刻と希望の時刻を添えると先生が確認しやすくなります。図の架空の例では、現在の予定が16時15分、相談したい時刻が16時45分です。園の返答を受けたら、時刻と今日の予定であることをメモします。迎えに行く人も変わる場合は、園の登録方法を別に確認してください。
+
+まず、最初の時刻と希望の時刻を一文ずつ伝えます。
+
+*Wir hatten 16:15 Uhr vereinbart. Kann ich mein Kind heute um 16:45 Uhr abholen?*
+
+「16時15分のお約束でした。今日は16時45分に迎えに行ってもいいですか」。了承を受けたら、次のように復唱できます。
+
+*Danke, dann hole ich mein Kind heute um 16:45 Uhr ab.*
+
+「ありがとうございます。それでは今日16時45分に迎えに行きます」。別の時刻を示されたら、返答の数字に入れ替えて練習してください。
 
 ## 関連記事
 

@@ -2716,7 +2716,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-26",
     "tags": [
       "コペンハーゲン",
@@ -2799,7 +2799,9 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image": "/assets/images/living/nyhavn-night-reflections-editorial-photo.webp",
+    "image_alt": "夜のニューハウンの運河に映る建物の灯りと係留船"
   },
   {
     "id": "T018",

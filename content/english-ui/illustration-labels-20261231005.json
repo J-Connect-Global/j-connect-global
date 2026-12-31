@@ -1,0 +1,11 @@
+{
+  "assets/images/living/year-end-checkout-payment-credit-20261231.svg": {
+    "会計と次回残高の内訳": "Today’s payment and future credit",
+    "商品代17.90ユーロに預かり金0.50を加え、使った残高2.00を引くと今日の支払額は16.40。今回付いた還元0.45は次回以降の残高。": "€17.90 for products plus a €0.50 deposit minus €2.00 of redeemed credit gives a €16.40 payment. An extra €0.45 is credit for a later shop.",
+    "今日のレジ": "Today at the till",
+    "商品代": "Products",
+    "預かり金": "Deposit",
+    "使用残高": "Used credit",
+    "次回以降の残高": "Credit for later"
+  }
+}

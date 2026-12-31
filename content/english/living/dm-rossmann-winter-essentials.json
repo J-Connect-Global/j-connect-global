@@ -141,5 +141,10 @@
   "どの街で、いつ、どんな商品や表示を見かけましたか。個人が特定されない形で記事に紹介することがあります。お名前とメールアドレスは連絡にだけ使い、掲載しません。": "Tell us what you saw on the shelf or label, where you were and when you visited. We may share your tip anonymously. Your name and email address are for correspondence only and will stay private.",
   "価格や在庫、営業時間は店舗や時期によって変わります。購入前に店頭の表示と商品のラベルをご確認ください。": "Prices, availability and opening hours vary by store and date. Check the shelf signs and product labels before you buy.",
   "店頭で似たチューブを見分けるなら、商品名のUreaとUltra Sensitiveを確認してから、裏面の成分欄でParfumを探します。dmの商品番号1578748と3046806をメモしておけば、棚の値札とスマートフォンの商品ページを突き合わせられます。": "To distinguish similar tubes, match Urea or Ultra Sensitive on the front, then look for Parfum in the ingredient list on the back. Note dm item numbers 1578748 and 3046806 so you can match the shelf label to the product page on your phone.",
-  "dmのUltra Sensitive商品情報": "dm Ultra Sensitive product details"
+  "dmのUltra Sensitive商品情報": "dm Ultra Sensitive product details",
+  "家用と持ち歩き用を決めてから、容量と単価を比べる": "Decide where you will use it before comparing pack sizes",
+  "同用途の75mLと50mLを100mL当たりに換算した単価比較": "A worked unit-price comparison for two example packs. The figures are illustrative.",
+  "容量の異なる二つを同じ単位で比較する計算例。記事の商品価格を示した図ではありません。": "A worked unit-price comparison for two example packs. The figures are illustrative.",
+  "同じ用途の二つで迷ったら、棚で商品名と容量を確認してから値札の比較単価を見ます。例えば75mLが1.50ユーロ、50mLが1.20ユーロという仮の価格なら、100mL当たりではそれぞれ2.00ユーロ、2.40ユーロです。小さい方は会計で払う額が少なく、大きい方は同じ量を使うときの費用が低くなります。ミリリットル表示のクリームとグラム表示のリップは、数字だけそろえて比較する必要はありません。まず買う用途を一つに絞り、ポーチに入るか、家に置いて使い切れるかまで考えると選びやすくなります。": "When choosing between two packs for the same use, match the product and volume to the shelf label, then read the unit price. For example, 75 mL at €1.50 costs €2.00 per 100 mL, while 50 mL at €1.20 costs €2.40 per 100 mL. The smaller pack costs less at checkout. The larger one costs less for the same amount used. Compare like with like, using millilitres for two creams rather than comparing one with a lip balm measured in grams. Once you know the intended use, decide whether it needs to fit in a bag or whether you can finish a larger pack at home.",
+  "最終更新: 2026-12-31": "Last updated: December 31, 2026"
 }

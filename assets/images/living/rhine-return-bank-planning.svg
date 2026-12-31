@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="441" viewBox="0 0 640 441" role="img" aria-labelledby="title description">
+  <title id="title">下船先から帰り道を決める</title>
+  <desc id="description">左岸の町で降りる場合、右岸で降りる場合、船がない日の帰り道。</desc>
+  <rect x="0" y="0" width="640" height="441" rx="16" fill="#f3f7f6"/>
+  <g font-family="system-ui, sans-serif" fill="#142e2a">
+    <text x="32" y="48" font-size="32" font-weight="700">下船先から帰り道を決める</text>
+    <rect x="26" y="72" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
+    <circle cx="59" cy="100" r="16" fill="#195347"/>
+    <text x="59" y="107" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="86" y="108" font-size="26" font-weight="700">⑦ St. Goarで下船</text>
+    <text x="86" y="142" font-size="23">左岸のRB26でケルン方面へ</text>
+    <rect x="26" y="181" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
+    <circle cx="59" cy="209" r="16" fill="#195347"/>
+    <text x="59" y="216" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="86" y="217" font-size="26" font-weight="700">⑧ St. Goarshausenで下船</text>
+    <text x="86" y="251" font-size="23">右岸の列車で乗換駅を調べる</text>
+    <rect x="26" y="290" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
+    <circle cx="59" cy="318" r="16" fill="#195347"/>
+    <text x="59" y="325" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="86" y="326" font-size="26" font-weight="700">船が運休する日</text>
+    <text x="86" y="360" font-size="23">④ Bacharachまで列車で往復</text>
+  </g>
+</svg>

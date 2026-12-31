@@ -49,4 +49,4 @@ jobs:
       - name: Test full candidate using local Workers Static Assets
         run: node scripts/prepare-workers-free.mjs
 
-# Updated full candidate baseline: f4290018dd5dd301a4a5f3d51d6b00fb60c74da8; no remote deployment.
+# Updated full candidate baseline: 80bc275b9cdcf16ea87512541a366b2c6fbd2bc9; no remote deployment.

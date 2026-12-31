@@ -97,6 +97,8 @@ image_credit: "Sir James / Wikimedia Commons / CC BY-SA 2.0 DE"
 
 [ドイツの小型船舶免許と対象条件](https://www.boot.de/de/Overview_Sportbootführerschein-Aktion_Neulinge_kommen_gratis_zur_boot) · [ダイビング資格と申込方法](https://www.boot.de/de/Tauchschein-Aktion_-_gratis_zur_boot_2027)
 
+展示を見ることと体験への参加を両方楽しみたい日は、まず希望する体験の時間や受付方法を調べて、空いた時間で近くのホールを回るプランにします。子ども連れなら長いホール間の移動と休憩も見込んでおきましょう。
+
 ## 2027年のホール配置｜見たいものから入口を選ぶ
 
 :::photo-gallery

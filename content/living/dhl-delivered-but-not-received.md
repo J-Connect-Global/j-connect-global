@@ -32,6 +32,7 @@ official_sources:
     url: "https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083"
   - title: "連邦ネットワーク庁：郵便・荷物の紛争調停（2026年12月27日確認）"
     url: "https://www.bundesnetzagentur.de/DE/Vportal/Schlichtung/Schlichtung_Post/artikel.html"
+meta_title: "DHLで荷物が届かない時は？ドイツの配達済み表示・追跡停止と問い合わせ"
 ---
 
 # ドイツでDHLの荷物が届かない｜配達済み・追跡が止まった時の問い合わせ先
@@ -44,6 +45,8 @@ DHLの追跡に「配達済み」と出ても、自分の手元に荷物がな�
 - いつまでに：中身の不足や破損は、配達から**7日以内**にDHLへ申告する。「輸送中」のまま**5営業日**を超えて変わらなければ、調査（Nachforschung）を頼める（どちらもDHLの案内、2026年11月14日確認）。
 - どこで：通販の荷物は、まず販売店（差出人）へ。DHLも、受取人にはまず差出人への相談を勧めている。
 - 費用：追跡の確認・問い合わせは無料。返金・再送は販売店へ確認し、受取の事実や取引条件を整理する。
+
+問い合わせの前に、追跡画面の状態と時刻、注文番号、荷物の宛先、すでに確認した受取場所を一つにまとめます。販売店へは「配達済み表示なのに手元にない」と伝え、調査の依頼と、その後どの窓口から連絡が来るかを確認しましょう。
 
 ## あなたはどのケース？
 

@@ -56,6 +56,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![ドイツの薬局で薬剤師に質問する日本人の住民](/assets/images/learn-german/pharmacy-prescription-phrases-scene-20261202.webp "AI生成の編集イメージ。ドイツの薬局で薬剤師に質問する日本人の住民。")
 
+処方薬の受け取り時は「Können Sie mir bitte aufschreiben, wie und wann ich das Medikament einnehmen soll?（いつ、どのように服用すべきか書いていただけますか）」と尋ねる練習をしましょう。薬局からの回答が分かりにくい場合は、自己判断で薬や服用量を変えず、医師・薬剤師に確認してください。
+
 ## E-Rezeptを提示する
 
 公的健康保険の処方薬は、通常E-Rezeptで発行されます。薬局ではeGK、対応アプリ、または紙のトークンを使います。

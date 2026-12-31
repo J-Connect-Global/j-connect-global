@@ -15,7 +15,7 @@ canonical_url: "/germany/ja/living/germany-waste-sorting-guide/"
 image: "/assets/img/living/germany-waste-sorting-guide.webp"
 image_alt: "青い資源容器へ段ボールを入れる住民"
 image_caption: "AI生成の編集イメージ。実在の人物・施設・出来事を記録したものではありません。容器の色・回収対象は自治体により異なります。地域の分別方法は本文の公式案内で確認してください。"
-related_articles: ["germany-pfand-return-guide", "moving-checklist-germany", "germany-first-30-days"]
+related_articles: ["eu-packaging-regulation-august-2026", "germany-pfand-return-guide", "moving-checklist-germany", "germany-first-30-days"]
 official_sources:
   - title: "連邦環境庁：家庭のごみ分別"
     url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiger-muelltrennung-ressourcen-schonen-umwelt"

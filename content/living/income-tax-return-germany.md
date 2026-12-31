@@ -49,6 +49,7 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/ao_1977/__122.html"
   - title: "租税通則法第361条：異議と執行停止（2026年12月29日確認）"
     url: "https://www.gesetze-im-internet.de/ao_1977/__361.html"
+meta_title: "ドイツの確定申告｜申告義務・任意申告の違いとELSTERの準備"
 ---
 
 # ドイツの確定申告（Steuererklärung）入門｜会社員の義務・任意の見分け方、期限、ELSTERの流れ
@@ -84,6 +85,8 @@ official_sources:
 :::
 
 ![税金関係の資料と電卓を机に並べて申告を準備する人](/assets/images/living/income-tax-return-germany-scene-20261202.webp "AI生成の編集イメージ。税金関係の資料と電卓を机に並べて申告を準備する人。")
+
+転職した年や複数の給与明細がある年は、1社分の資料だけで判断しないようにしましょう。各勤務先の年次給与税証明書と受け取った給付の通知を年ごとに分け、申告義務の判断に必要な資料がそろってからELSTERで入力します。不明な条件は税務署や有資格者に確認してください。
 
 ## あなたはどのケース？
 

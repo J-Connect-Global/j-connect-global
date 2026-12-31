@@ -15,6 +15,7 @@ updated_at: "2026-12-26"
 image: "/assets/img/learn-german/job-seeker-german-route.webp"
 image_alt: "仕事探しに向けて会話を練習する求職者と相談員"
 image_credit: "J-Connect"
+related_living_guides: ["chancenkarte-germany-japanese", "tax-id-steuernummer-steuerklasse", "bank-account-germany"]
 ---
 
 # 仕事を探す人向けドイツ語ルート

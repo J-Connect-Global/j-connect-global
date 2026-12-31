@@ -32,6 +32,7 @@ official_sources:
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1257-20260923"
 disclaimer_type: "technical-news"
 source_type: "manual"
+meta_title: "Euro 7はいつから？2026年の新型車・2027年の新車適用とドイツでの車購入"
 ---
 
 # Euro 7は2026年11月29日から新しい車種の型式認証に適用｜ドイツで車を買う人向け
@@ -68,6 +69,8 @@ M1は一般的な乗用車、N1は最大質量3.5トン以下の小型商用車�
 :::
 
 ![自動車整備工場で車両の検査を行う技術者](/assets/images/events/euro-7-germany-2026-scene-20261202.webp "AI生成の編集イメージ。自動車整備工場で車両の検査を行う技術者。")
+
+見積書や注文書を見る際には、納車予定日と車両の排出基準の表記を別々に確認します。販売店に「Welche Emissionsnorm gilt für dieses Fahrzeug in der bestellten Ausführung?」と質問し、注文した仕様で適用される基準を車両書類でも確認してください。
 
 ## 「新しい車種」と「新車」は同じではない
 

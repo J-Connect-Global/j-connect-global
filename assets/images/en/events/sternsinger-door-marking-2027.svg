@@ -1,0 +1,21 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="620" height="430" viewBox="0 0 620 430" role="img" aria-labelledby="title desc">
+  <title id="title">Reading the mark above a door</title>
+  <desc id="desc">Join the 20 and 27 above the door to get 2027. The letters C, M and B among the star and three crosses stand for a blessing for the home.</desc>
+  <rect width="620" height="430" rx="24" fill="#fcf7e9"/>
+  <path d="M104 373V106H516V373" fill="#f1e0bb" stroke="#5d492b" stroke-width="6"/>
+  <path d="M124 373V208H496V373" fill="#e6c992" stroke="#5d492b" stroke-width="5"/>
+  <path d="M152 375V234H468V375" fill="#f6e5bb" stroke="#8a7048" stroke-width="4"/>
+  <rect x="419" y="310" width="25" height="8" rx="4" fill="#5d492b"/>
+  <path d="M151 172v31h-55v93h31m342-124v31h55v93h-31" fill="none" stroke="#285b77" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M310 173v50" fill="none" stroke="#854b2c" stroke-width="5" stroke-linecap="round"/>
+  <rect x="216" y="224" width="188" height="52" rx="12" fill="#fff7ed" stroke="#854b2c" stroke-width="3"/>
+  <rect x="127" y="273" width="366" height="52" rx="12" fill="#f1f8fa" stroke="#285b77" stroke-width="3"/>
+  <g font-family="Noto Sans CJK JP, sans-serif" text-anchor="middle" font-weight="700">
+    <text x="310" y="62" font-size="36" fill="#282016">Reading the mark above a door</text>
+    <text x="151" y="162" font-size="37" fill="#285b77">20</text>
+    <text x="310" y="162" font-size="37" fill="#854b2c">* C + M + B +</text>
+    <text x="469" y="162" font-size="37" fill="#285b77">27</text>
+    <text x="310" y="258" font-size="29" fill="#713915">Home blessing</text>
+    <text x="310" y="308" font-size="29" fill="#214c64">Join the ends to get 2027</text>
+  </g>
+</svg>

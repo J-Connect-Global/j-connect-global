@@ -84,7 +84,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-28"
+updated_at: "2026-12-31"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/aachen-christmas-market-2026-guide/"
 official_url: "https://aachenweihnachtsmarkt.de/"
@@ -425,7 +425,11 @@ meta_title: "アーヘンのクリスマスマーケット2026｜会場・終了
 
 ## 12月24日以降に訪れるなら
 
-主要マーケットは12月23日20時で終了します。クリスマス休暇中も同じ屋台が開いている前提では計画しないでください。建物の外観や旧市街を歩くことはできますが、館内・店・飲食店の営業とは別です。
+2026年の主要マーケットは12月23日20時で終了しました。大晦日と元日は、①市庁舎の外観、②カッチュホーフ、③ミュンスター広場を旧市街の散策先として使えます。大晦日は市立博物館が休館し、元日は同館が10:00〜18:00に無料で開館します。大聖堂の見学や店の営業は施設ごとに確認してください。
+
+![アーヘンのクリスマスマーケット最終日、大晦日の市立博物館休館、元日の無料開館を示す図](/assets/images/events/aachen-market-holiday-choices-20261231.svg "①〜③の屋台の会期と、②にある市立博物館の開館日を分けて確認できます。")
+
+[アーヘン観光局：2026年の市場の会期](https://www.aachen-tourismus.de/service/faq/) ／ [Centre Charlemagne：2027年元日の無料開館](https://centre-charlemagne.eu/termin/willkommen-im-neuen-jahr/)
 
 | 訪れたい場所 | クリスマス・年末年始の扱い |
 | --- | --- |

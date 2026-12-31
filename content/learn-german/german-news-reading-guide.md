@@ -154,7 +154,16 @@ Wegen Bauarbeiten wird die Bushaltestelle am Marktplatz vom 4. bis zum 8. Mai ve
 
 解答：水曜の案内では別の部屋になる可能性が残っていました。金曜には会場が市立図書館の3号室と示され、10時開始はそのままです。「sollen … benutzen」は中庭側入口を使うよう求める指示です。駅から施設まで何分か、帰りの列車が何時か、講座が何時に終わるかは分かりません。現地に行くためには、施設ページ、運行事業者、講座案内などで不足を確認します。
 
-友人への連絡例：「Weißt du, wo der Kurs stattfindet?」「Jetzt steht es fest: in der Stadtbibliothek, Raum 3. Los geht es wie geplant um zehn. Wir nehmen den Eingang am Innenhof.」相手に一つだけ伝えるなら、場所の変更から始めます。開始時刻を後に言うと、以前の予定と同じところも自然に確認できます。
+### 会話例｜友人に新しい会場を伝える
+
+会場変更を知らない友人と話す練習です。場所、開始時刻、入口の順に伝えます。
+
+| 話す人 | ドイツ語 | 日本語 |
+| --- | --- | --- |
+| 友人 | Weißt du, wo der Kurs stattfindet? | 講座の会場はどこか知ってる？ |
+| 私 | Jetzt steht es fest: in der Stadtbibliothek, Raum 3. | もう決まったよ。市立図書館の3号室。 |
+| 友人 | Also wie geplant um zehn? | じゃあ予定どおり10時から？ |
+| 私 | Ja. Wir nehmen den Eingang am Innenhof. | うん。中庭側の入口から入ろう。 |
 
 ## 音声を使った答え合わせ｜数字と短い表現を聞く
 

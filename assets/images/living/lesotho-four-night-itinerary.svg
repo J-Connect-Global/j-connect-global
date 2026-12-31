@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ja" width="420" height="365" viewBox="0 0 420 365" role="img" aria-labelledby="title description">
+  <title id="title">レソトで四泊する組み方</title>
+  <desc id="description">マセルに一泊、セモンコンに二泊、空港や国境に向かいやすい位置に最後の一泊を振り分ける図</desc>
+  <rect width="420" height="365" rx="14" fill="#faf8ef"/>
+  <g font-family="system-ui, sans-serif" fill="#302b20">
+    <text x="20" y="39" font-size="24" font-weight="700">レソトで四泊する組み方</text>
+    <rect x="20" y="59" width="380" height="85" rx="12" fill="#fffdf8" stroke="#996930"/>
+    <circle cx="47" cy="89" r="15" fill="#805322"/>
+    <text x="47" y="94" text-anchor="middle" fill="#fff" font-size="16">1</text>
+    <text x="73" y="95" font-size="20" font-weight="700">1泊目はマセル周辺</text>
+    <text x="73" y="122" font-size="16">到着日は宿に移動。翌日に文化村</text>
+    <path d="M210 146v10m-5-5 5 5 5-5" fill="none" stroke="#805322" stroke-width="2"/>
+    <rect x="20" y="159" width="380" height="85" rx="12" fill="#fffdf8" stroke="#996930"/>
+    <circle cx="47" cy="189" r="15" fill="#805322"/>
+    <text x="47" y="194" text-anchor="middle" fill="#fff" font-size="16">2</text>
+    <text x="73" y="195" font-size="20" font-weight="700">次の2泊はセモンコン</text>
+    <text x="73" y="222" font-size="16">道路と橋を確認。滝には予備時間</text>
+    <path d="M210 246v10m-5-5 5 5 5-5" fill="none" stroke="#805322" stroke-width="2"/>
+    <rect x="20" y="259" width="380" height="85" rx="12" fill="#fffdf8" stroke="#996930"/>
+    <circle cx="47" cy="289" r="15" fill="#805322"/>
+    <text x="47" y="294" text-anchor="middle" fill="#fff" font-size="16">3</text>
+    <text x="73" y="295" font-size="20" font-weight="700">最後の1泊は帰路側へ</text>
+    <text x="73" y="322" font-size="16">空港・国境への移動時間を確保</text>
+  </g>
+</svg>

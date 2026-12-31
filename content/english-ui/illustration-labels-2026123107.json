@@ -1,0 +1,20 @@
+{
+  "assets/images/living/souvenir-portions-12-plus-2.svg": {
+    "小袋は重さより個数": "Count portions, not grams",
+    "12人に一つずつ配るための12袋と、予備2袋を足して14袋を用意する例。各商品に入っている小袋数は現物で確認する。": "Twelve individual portions for twelve people plus two spares means fourteen portions; verify the number of little packs in the actual product.",
+    "12人分": "12 people",
+    "予備2個": "2 spares",
+    "必要な小袋": "Portions needed",
+    "入り数は店頭で確認": "Check actual pack count"
+  },
+  "assets/images/events/eyes-on-japan-ticket-collection.svg": {
+    "無料でも券の取り方は違う": "Free tickets: three ways",
+    "Black Boxは当日11時から窓口、市立博物館と大学会場は開始30分前から会場、EKŌ-Hausの1月19日の回はメールと確認返信が必要。": "Black Box: same-day counter from 11:00. Stadtmuseum and university venue: tickets from 30 minutes before the start. EKŌ-Haus 19 January: email and confirmation.",
+    "Black Box": "Black Box",
+    "当日11:00から": "From 11:00 that day",
+    "市立博物館・大学": "Museum / university",
+    "開演30分前から": "From 30 min before",
+    "EKŌ-Haus 1/19": "EKŌ-Haus 19 Jan",
+    "メール・確認返信": "Email + confirmation"
+  }
+}

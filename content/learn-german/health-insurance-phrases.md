@@ -11,7 +11,7 @@ last_verified: "2026-12-26"
 tags: ["健康保険","保険証","A1"]
 canonical_url: "/germany/ja/learn-german/health-insurance-phrases/"
 image_caption: "AI生成の編集イメージ。健康保険の手続きについて相談窓口の職員と会話する人。"
-updated_at: "2026-12-29"
+updated_at: "2026-12-31"
 image: "/assets/img/learn-german/health-insurance-phrases.webp"
 image_alt: "健康保険の手続きについて相談窓口の職員と会話する人"
 image_credit: "J-Connect"
@@ -195,6 +195,18 @@ image_credit: "J-Connect"
 次の架空の書面を読んでみましょう。「Ihr Antrag ist eingegangen. Bitte reichen Sie die fehlenden Unterlagen nach.」とあったら、加入や払い戻しが決定したのではなく、申請が届き、不足書類の追加提出を求められている段階です。
 
 返事では「Welche Unterlagen fehlen genau? Bis wann muss ich sie nachreichen?（具体的に何の書類が不足していますか。いつまでに追加提出すればよいですか）」と、書類名と期限を分けて尋ねましょう。実際の提出方法は保険者に確認し、保険番号や診療情報は練習に使わないでください。
+
+### 見出しのあとに、本文で求められた動作を確認する
+
+![一通の通知から受領・追加資料・決定の三つに分かれる読み分けの図](/assets/images/learn-german/insurance-notice-message-branches.svg "練習用の読み分け図。通知の語句で次に探す情報が変わります。")
+
+例えば件名が „Ihr Antrag“（あなたの申請）でも、本文の „Wir haben Ihren Antrag erhalten.“ は、申請を受け取ったという連絡です。„Uns fehlt noch eine Kopie.“ と続けば、何の写しを、いつまでに、どこへ送るかを探します。„Ihr Antrag wurde bewilligt.“ の場合は、承認の対象と、書面に記載された条件を読みます。件名は同じでも、本文の一文から次に確認する情報を選べます。これは語学練習用の例文です。
+
+「何を返せばよいか」を書面で確認したいときは、次のように尋ねられます。
+
+*Können Sie mir bitte schreiben, welche Kopie Sie benötigen?*
+
+「どの写しが必要か、書面で教えていただけますか」。控えに残すなら、相手が使った資料名をそのままメモしましょう。
 
 ## 関連記事
 

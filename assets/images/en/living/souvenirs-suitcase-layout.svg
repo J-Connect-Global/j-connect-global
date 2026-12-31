@@ -1,0 +1,21 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="620" height="524" viewBox="0 0 620 524" role="img" aria-labelledby="title description">
+  <title id="title">How to pack the suitcase</title>
+  <desc id="description">Labels and receipts are near the opening. The flat biscuit box and wrapped pot sit apart in the centre. The wheels are at the bottom.</desc>
+  <rect x="14" y="12" width="592" height="484" rx="46" fill="#f3f5fc" stroke="#1b374b" stroke-width="8"/>
+  <rect x="73" y="496" width="66" height="20" rx="8" fill="#1b374b"/>
+  <rect x="481" y="496" width="66" height="20" rx="8" fill="#1b374b"/>
+  <g font-family="system-ui, sans-serif" fill="#142d3f" font-size="30" text-anchor="middle" font-weight="650">
+    <rect x="64" y="44" width="492" height="101" rx="16" fill="#dfebe4" stroke="#32644d" stroke-width="4"/>
+    <path d="M92 75h44v42H92zm8 10h28m-28 9h28m-28 9h19" fill="none" stroke="#32644d" stroke-width="3" stroke-linecap="round"/>
+    <text x="332" y="106">Labels and receipts</text>
+    <rect x="62" y="180" width="220" height="220" rx="15" fill="#fce9cc" stroke="#855632" stroke-width="4"/>
+    <rect x="100" y="229" width="144" height="96" rx="8" fill="#fdf5e7" stroke="#855632" stroke-width="4"/>
+    <path d="M115 263h113m-113 8h113" stroke="#bb804d" stroke-width="5"/>
+    <text x="172" y="369">Flat biscuit box</text>
+    <rect x="338" y="180" width="220" height="220" rx="30" fill="#deebf2" stroke="#2b5d77" stroke-width="4"/>
+    <path d="M378 245c0-20 21-40 41-40h62c22 0 37 19 37 40v56c0 21-15 35-37 35h-62c-21 0-41-14-41-35z" fill="#f3f5fc" stroke="#2b5d77" stroke-width="4" stroke-dasharray="8 6"/>
+    <path d="M421 258q-6 34 9 52h36q15-18 9-52zm-4-10h62v10h-62z" fill="#fcf7e6" stroke="#855632" stroke-width="4"/>
+    <text x="448" y="369">Wrapped pot</text>
+    <text x="310" y="465">Wheel end</text>
+  </g>
+</svg>

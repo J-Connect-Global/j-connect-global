@@ -209,5 +209,15 @@
   "練習用の返答です。「Wir haben Ihre Anfrage erhalten. Eine Zusage können wir Ihnen noch nicht geben.」は、問い合わせは受け付けたが、まだ入園を確約できないという意味です。": "Here is a fictional reply for practice: “Wir haben Ihre Anfrage erhalten. Eine Zusage können wir Ihnen noch nicht geben.” This means the centre has received your enquiry but cannot yet offer a place.",
   "返事の練習では「Vielen Dank für Ihre Rückmeldung. Können Sie mir sagen, wann ich wieder nachfragen darf?（ご返信ありがとうございます。いつ頃改めて問い合わせてもよいか教えてください）」と聞きます。返答を読んだら、次に連絡する目安をメモします。": "Practise replying with “Vielen Dank für Ihre Rückmeldung. Können Sie mir sagen, wann ich wieder nachfragen darf?” (Thank you for your reply. Could you tell me when I may follow up?). Read the answer and note when to contact the centre again.",
   "逆に「Wir können Ihnen einen Platz anbieten. Bitte bestätigen Sie bis Freitag.」と返ってきたら、今度は受入れの提案と返信期限が読み取れます。金曜が具体的にいつか、受ける場合にどの方法で返答するかを確認してから自分の返事を書きましょう。": "By contrast, “Wir können Ihnen einen Platz anbieten. Bitte bestätigen Sie bis Freitag.” contains an offer and a reply deadline. Check which date Friday refers to and how to accept, then write your own reply.",
-  "最終更新: 2026-12-29": "Last updated: 29 December 2026"
+  "最終更新: 2026-12-29": "Last updated: 29 December 2026",
+  "見学の時刻と電話に出られる時間帯を分ける": "Separate the tour time from your callback window",
+  "園から見学は「um 10 Uhr」と連絡が来たら、10時に行く一つの時刻を指します。こちらが「von 10 Uhr bis 14 Uhr」と書く場合は、10時から14時までの時間帯です。例えば電話を受け取れる時間を知らせるときに使えます。": "If the Kita gives the tour time as um 10 Uhr, it means one specific time: 10 o’clock. Von 10 Uhr bis 14 Uhr means a window from 10 a.m. to 2 p.m. Use it, for example, when telling the Kita when you can answer the phone.",
+  "電話で候補が決まったら、時刻に曜日や日付も添えて復唱すると、同じ週のつもりでもすれ違うのを防げます。メールの返信では、見学なのか折り返しの電話なのかを文中で明示してから、時刻・時間帯を書きます。": "When you agree on a time over the phone, repeat the weekday or date along with the time to avoid confusion about which week you mean. In an email reply, name the event first—the tour or the callback—before stating a time or a window.",
+  "目盛りの10時に点を置く時刻と、10時から14時までを帯で示す時間帯を比べる図": "A timeline comparing a dot at 10 a.m. with a band from 10 a.m. to 2 p.m.",
+  "同じ10時でも、点は待ち合わせの時刻、帯は連絡がつく時間帯の例です。園の実際の営業時間を示していません。": "Both examples begin at 10 a.m. The dot marks an appointment and the band shows when you can be reached. These are sample times.",
+  "見学の開始時刻が午前10時と決まり、電話なら14時まで出られるとします。見学開始と、電話を受けられる時間をそれぞれどちらの表現で伝えますか。": "Imagine your tour is set for 10 a.m. and you can answer the phone until 2 p.m. Which expression describes the start of the tour, and which one gives the full callback window?",
+  "見学は um 10 Uhr、電話の時間帯は von 10 Uhr bis 14 Uhr です。連絡可能時間だけを書いて見学の約束と受け取られないように、用件も記載します。": "Use um 10 Uhr for the tour and von 10 Uhr bis 14 Uhr for the callback window. Mention what each time refers to so the window is not mistaken for a tour booking.",
+  "練習": "Practice",
+  "Goethe-Institut A1：時刻と時間帯の表現（2026年12月31日確認）": "Goethe-Institut A1: clock times and time ranges (checked 31 December 2026)",
+  "Goethe-InstitutのA1教材で時刻の表現を確認する": "Review time expressions in the Goethe-Institut A1 material"
 }

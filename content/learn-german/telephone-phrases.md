@@ -29,6 +29,9 @@ image: "/assets/img/learn-german/telephone-phrases.webp"
 
 相手の返答が速くても、すべて聞き取る必要はありません。次の表から必要な一文を選び、最後に日時や次の行動を確認します。
 
+![電話で名乗り、用件と希望を述べ、返答が不明なら聞き返して確認する流れの図](/assets/images/learn-german/telephone-phrases-confirmation-loop.svg "電話は四段階で進めます。聞き取れない返答は流さず、必要な項目だけ聞き返すか、メールでの確認を依頼してから最後の確認に戻ります。本文のドイツ語フレーズは選択してコピーできます。J-Connect編集部作成。")
+
+
 | 電話中の困りごと | ドイツ語 | 日本語 |
 | --- | --- | --- |
 | 名前だけ聞きたい | Können Sie den Namen bitte noch einmal sagen? | お名前だけもう一度お願いします。 |

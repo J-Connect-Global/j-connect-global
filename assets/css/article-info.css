@@ -1,4 +1,4 @@
-/* Editorial facts are selectable, theme-aware article text. */
+/* Editorial fact boxes. */
 .article-body .article-info-block {
   min-width: 0;
   margin: 15px 0 20px;
@@ -23,9 +23,7 @@
 .article-body .article-info-block .jc-info-table td:first-child { font-weight: 700; }
 .article-body .article-info-block .jc-table-wrap { border-color: var(--jc-line); }
 .article-body .article-inline-figure:has(img[src$=".svg"]) { max-width: 760px; margin-inline: auto; }
-.article-body .article-inline-figure img[src$=".svg"] { width: auto; max-width: 100%; max-height: 640px; margin-inline: auto; object-fit: contain; }
-/* Use the declared width before lazy SVGs have an intrinsic size. */
-.article-body .article-inline-figure img[src$=".svg"][width] { width: attr(width px, auto); }
+.article-body .article-inline-figure img[src$=".svg"] { width: auto; width: attr(width px, auto); max-width: 100%; max-height: 640px; margin-inline: auto; object-fit: contain; }
 @media (max-width: 640px) {
   .article-body .article-info-block { padding: 11px 12px; }
   .article-body .article-info-block .jc-info-table:not(:has(thead th:nth-child(3))) { display: table; table-layout: fixed; }

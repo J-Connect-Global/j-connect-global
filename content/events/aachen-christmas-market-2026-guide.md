@@ -157,6 +157,7 @@ meta_title: "アーヘンのクリスマスマーケット2026｜会場・終了
 ![青い夕空の下のアーヘン市庁舎とクリスマスマーケットの飾り](/assets/images/events/aachen-christmas-market-at-dusk-editorial-photo.webp "① 市庁舎前広場。過去のクリスマスマーケットの夕景（撮影：J-Connect編集部）")
 ![夜の市庁舎とクリスマスツリー、屋台が集まるマルクト広場](/assets/images/events/aachen-markt-night-rich-20261206.webp "マルクト広場のクリスマスツリーと市庁舎北側。2025年12月18日撮影。")
 ![マルクト広場の入口で来場者を迎える、青い看板とプリンテン人形（2025年撮影）](/assets/images/events/aachen-venue-1-markt-gingerbread-entrance-20261223.webp "マルクト広場の入口で来場者を迎える、青い看板とプリンテン人形（2025年撮影）")
+![マルクト広場で青いクリスマスマーケットの看板を挟む二体のプリンテン人形と、奥の木の屋台](/assets/images/events/aachen-venue-1-markt-entrance-archive-2008.webp "2008年12月、①マルクト広場の入口。青い看板とプリンテン人形は、隣の2025年の写真にも写っています。")
 ![マルクト広場を見下ろす夜景。屋台の赤い屋根と通路の灯り（2008年撮影）](/assets/images/events/aachen-venue-1-markt-stall-roofs-20261223.webp "マルクト広場を見下ろす夜景。屋台の赤い屋根と通路の灯り（2008年撮影）")
 ![雪が降る市庁舎前の市場。屋台の屋根にも雪が積もり、傘を差した来場者が行き交う（2017年撮影）](/assets/images/events/aachen-venue-1-markt-snowfall-2017.webp "雪が降る市庁舎前の市場。屋台の屋根にも雪が積もり、傘を差した来場者が行き交う（2017年撮影）")
 ![マルクト広場で、市庁舎の彫像を背景に屋台の軒先へ集まる来場者（2024年撮影）](/assets/images/events/aachen-venue-1-markt-town-hall-stall-2024.webp "マルクト広場で、市庁舎の彫像を背景に屋台の軒先へ集まる来場者（2024年撮影）")

@@ -1,0 +1,30 @@
+{
+  "assets/images/events/sunday-shopping-decision-20261231.svg": {
+    "日曜日の買い物の判断": "Deciding how to shop on Sunday",
+    "食材、パン、薬の必要性に応じ、出発前に店舗を確認する手順。": "Check the relevant shop before leaving, depending on whether you need groceries, bread or medicine.",
+    "今日必要なら": "Needed today?",
+    "必要な品物": "What you need",
+    "確認する候補": "Where to check",
+    "出発前に店舗・日付・営業時間を確認": "Check branch, date and hours before leaving",
+    "食材・日用品": "Groceries, basics",
+    "駅の店舗": "Station shops",
+    "パン": "Bread",
+    "パン屋": "Bakeries",
+    "薬": "Medicine",
+    "当番薬局": "Duty pharmacy"
+  },
+  "assets/images/learn-german/appointment-reply-next-step-20261231.svg": {
+    "予約の返答から次の質問へ": "From appointment reply to the next question",
+    "空きの提示、予約確定、折り返しのそれぞれに合う確認を選ぶ。": "Choose a follow-up question for an available slot, a confirmed booking or a callback.",
+    "受付の返答を聞く": "Listen to the reply",
+    "返答の意味": "Meaning of reply",
+    "次の確認": "Next question",
+    "確定した日時と未確定の候補を区別": "Separate confirmed times from proposals",
+    "空きの提示": "Slot available",
+    "予約を確定": "Confirm booking",
+    "予約済み": "Booked in",
+    "場所・持参物": "Place, documents",
+    "折り返し": "Callback",
+    "返答時期": "Reply timing"
+  }
+}

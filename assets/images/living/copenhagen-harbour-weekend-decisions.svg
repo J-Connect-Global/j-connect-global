@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ja" width="420" height="370" viewBox="0 0 420 370" role="img" aria-labelledby="title description">
+  <title id="title">港の半日を決める順番</title>
+  <desc id="description">コペンハーゲンの港散歩を、天候、対岸への移動、帰路の順で決める図</desc>
+  <rect x="0" y="0" width="420" height="370" rx="14" fill="#f8fbfb"/>
+  <g font-family="system-ui, sans-serif" fill="#173541">
+    <text x="22" y="40" font-size="24" font-weight="700">港の半日を決める順番</text>
+    <rect x="22" y="62" width="376" height="82" rx="14" fill="#eaf4f5" stroke="#326875"/><circle cx="48" cy="92" r="14" fill="#225664"/><text x="48" y="97" text-anchor="middle" fill="#fff" font-size="15">1</text><text x="72" y="93" font-size="20" font-weight="700">天候を見て主役を決める</text><text x="72" y="121" font-size="16">晴れ間は港、雨なら開館施設</text><path d="M210 147 v13 m-5 -5 l5 5 l5 -5" fill="none" stroke="#326875" stroke-width="2"/><rect x="22" y="165" width="376" height="82" rx="14" fill="#eaf4f5" stroke="#326875"/><circle cx="48" cy="195" r="14" fill="#225664"/><text x="48" y="200" text-anchor="middle" fill="#fff" font-size="15">2</text><text x="72" y="196" font-size="20" font-weight="700">対岸への移動を選ぶ</text><text x="72" y="224" font-size="16">徒歩か船か、帰りも確認</text><path d="M210 250 v13 m-5 -5 l5 5 l5 -5" fill="none" stroke="#326875" stroke-width="2"/><rect x="22" y="268" width="376" height="82" rx="14" fill="#eaf4f5" stroke="#326875"/><circle cx="48" cy="298" r="14" fill="#225664"/><text x="48" y="303" text-anchor="middle" fill="#fff" font-size="15">3</text><text x="72" y="299" font-size="20" font-weight="700">出発時刻から逆算する</text><text x="72" y="327" font-size="16">荷物 → 駅・空港 → 余裕時間</text>
+  </g>
+</svg>

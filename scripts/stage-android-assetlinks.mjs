@@ -13,19 +13,20 @@ const allowed = ".well-known/assetlinks.json";
 
 function exactKeys(value, expected) {
   assert(value && typeof value === "object" && !Array.isArray(value));
-  assert.deepEqual(Object.keys(value).sort(), [...expected].sort());
+  assert(Object.keys(value).length === expected.length && expected.every(key => Object.hasOwn(value,key)), "Unexpected association fields");
 }
 
 export function canonicalAndroidAssociation(raw) {
   assert(Buffer.byteLength(raw, "utf8") <= 4096, "Unexpected association size");
-  const parsed = JSON.parse(raw);
+  let parsed;
+  try { parsed = JSON.parse(raw); } catch { throw new Error("Invalid association JSON"); }
   assert(Array.isArray(parsed) && parsed.length === 1, "First release requires one statement");
   const statement = parsed[0];
   exactKeys(statement, ["relation", "target"]);
-  assert.deepEqual(statement.relation, [relation]);
+  assert(Array.isArray(statement.relation) && statement.relation.length === 1 && statement.relation[0] === relation, "Unexpected association relation");
   exactKeys(statement.target, ["namespace", "package_name", "sha256_cert_fingerprints"]);
-  assert.equal(statement.target.namespace, "android_app");
-  assert.equal(statement.target.package_name, packageName);
+  assert(statement.target.namespace === "android_app", "Unexpected association namespace");
+  assert(statement.target.package_name === packageName, "Unexpected association package");
   const fingerprints = statement.target.sha256_cert_fingerprints;
   assert(Array.isArray(fingerprints) && fingerprints.length === 1, "First release requires one reviewed certificate");
   assert(typeof fingerprints[0] === "string" && /^(?:[0-9a-f]{2}:){31}[0-9a-f]{2}$/i.test(fingerprints[0]), "Invalid certificate fingerprint");
@@ -68,7 +69,7 @@ export async function assertAndroidAssetLinksUpload({sourceRoot, siteDir}) {
         } else {
           assert(rel === allowed && entry.isFile(), "Unexpected hidden public entry");
           assert((await lstat(full)).size <= 4096, "Unexpected association size");
-          assert.equal(await readFile(full, "utf8"), expected, "Staged association mismatch");
+          assert((await readFile(full, "utf8")) === expected, "Staged association mismatch");
           seen = true;
         }
       }

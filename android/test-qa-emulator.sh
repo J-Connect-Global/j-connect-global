@@ -17,9 +17,13 @@ test -e /dev/kvm
 if [[ ! -r /dev/kvm || ! -w /dev/kvm ]]; then
   sudo chown "$(id -u):$(id -g)" /dev/kvm
 fi
+# The hosted runner may omit the emulator binary. Install only with existing SDK authorization.
+# Never pipe yes or automatically accept licenses; fail closed if installation cannot proceed.
+test -x "$sdk"
+test -x "$avd"
+"$sdk" --install "emulator" "$image" </dev/null
+test -x "$emu"
 "$emu" -accel-check
-# No automatic license acceptance; fail if existing SDK authorization is insufficient.
-"$sdk" --install "$image" </dev/null
 printf 'no\n' | "$avd" create avd --name "$name" --package "$image" --force
 "$emu" -avd "$name" -port 5554 -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -accel on >"$RUNNER_TEMP/jconnect-emulator.log" 2>&1 &
 pid=$!

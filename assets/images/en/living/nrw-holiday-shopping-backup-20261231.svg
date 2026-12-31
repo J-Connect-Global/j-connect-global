@@ -1,18 +1,18 @@
-<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="440" height="470" viewBox="0 0 440 470" role="img" aria-labelledby="title desc">
-  <title id="title">Shopping over New Year</title>
-  <desc id="desc">Check supplies, shop hours and the return trip</desc>
-  <rect x="3" y="3" width="434" height="464" rx="20" fill="#eef4f7" stroke="#28445b" stroke-width="3"/>
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="460" height="300" viewBox="0 0 460 300" role="img" aria-labelledby="title desc">
+  <title id="title">Search the return on 1 Jan</title>
+  <desc id="desc">Timeline separating an outward journey at 22:00 on 31 December from a return search at 00:40 on 1 January</desc>
+  <rect x="3" y="3" width="454" height="294" rx="18" fill="#eef4f7" stroke="#28445b" stroke-width="3"/>
+  <path d="M22 80h208v153H22Z" fill="#fbefe0"/><path d="M230 80h208v153H230Z" fill="#e2f1e7"/>
+  <path d="M38 182h382m-13-8 13 8-13 8m-177-88v126" fill="none" stroke="#344e65" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="111" cy="182" r="8" fill="#714725"/><circle cx="335" cy="182" r="8" fill="#215c48"/>
   <g font-family="system-ui, sans-serif" fill="#172d42" text-anchor="middle">
-    <text x="220" y="49" font-size="29" font-weight="700">Shopping over New Year</text>
-    <rect x="27" y="75" width="386" height="100" rx="15" fill="#f8eee0" stroke="#344e65" stroke-width="2"/>
-    <text x="220" y="116" font-size="25" font-weight="700">① Count supplies</text>
-    <text x="220" y="151" font-size="23">Until the next shop visit</text>
-    <rect x="27" y="200" width="386" height="100" rx="15" fill="#e4f2e9" stroke="#344e65" stroke-width="2"/>
-    <text x="220" y="241" font-size="25" font-weight="700">② Check branch hours</text>
-    <text x="220" y="276" font-size="23">Match address and date</text>
-    <rect x="27" y="325" width="386" height="100" rx="15" fill="#e7effb" stroke="#344e65" stroke-width="2"/>
-    <text x="220" y="366" font-size="25" font-weight="700">③ Plan the trip home</text>
-    <text x="220" y="401" font-size="23">After midnight: next date</text>
+    <text x="230" y="49" font-size="29" font-weight="700">Search the return on 1 Jan</text>
+    <text x="111" y="116" font-size="27" font-weight="700">31 Dec</text>
+    <text x="335" y="116" font-size="27" font-weight="700">1 Jan</text>
+    <text x="111" y="161" font-size="30" font-weight="700">22:00</text>
+    <text x="335" y="161" font-size="30" font-weight="700">00:40</text>
+    <text x="230" y="263" font-size="25" font-weight="700">00:00</text>
+    <text x="111" y="215" font-size="25">Outward</text>
+    <text x="335" y="215" font-size="25">Return</text>
   </g>
-  <path d="M220 177v19m-7-8 7 8 7-8m-7 114v19m-7-8 7 8 7-8" fill="none" stroke="#344e65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

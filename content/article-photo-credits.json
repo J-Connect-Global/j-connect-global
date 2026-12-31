@@ -3,6 +3,20 @@
   "images": [
     {
       "source_name": "Wikimedia Commons",
+      "source_title": "Distelhäuser Brauerei Sudhaus.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Distelh%C3%A4user_Brauerei_Sudhaus.jpg",
+      "author": "Distelhäuser Brauerei",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元画像と同じライセンスで掲載。",
+      "files": [
+        "/assets/images/events/distelhaeuser-sudhaus-2016.webp",
+        "/assets/images/events/distelhaeuser-sudhaus-2016-768w.webp",
+        "/assets/images/events/distelhaeuser-sudhaus-2016-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_title": "Aachen Rathaus Karlsbrunnen Winter.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:Aachen_Rathaus_Karlsbrunnen_Winter.jpg",
       "author": "© Geolina",

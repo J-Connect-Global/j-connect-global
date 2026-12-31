@@ -18,7 +18,7 @@ jobs:
           from html.parser import HTMLParser
           from datetime import datetime, timezone
           D = "j-connect-global.com"
-          expected_sha = "4ecb0b816bf19213c3e5fb13eb8fc9420139d10b"
+          expected_sha = "28390c26be9d41188db12aa8bb2fadc2d0dad6a3"
           endpoints = {"google": "https://dns.google/resolve", "cloudflare": "https://cloudflare-dns.com/dns-query"}
           names = {
               ("NS", D): 2, ("A", D): 4, ("CNAME", "www."+D): 1,
@@ -98,7 +98,7 @@ jobs:
               if status!=200 or final!="https://"+D+"/germany/ja/": failures.append("WWW HTTPS")
           except Exception as e: failures.append("WWW HTTPS "+type(e).__name__)
           try:
-              status,final,body=get("https://"+D+"/deployment-manifest.json?deployment_check=qa954-4ecb0b81")
+              status,final,body=get("https://"+D+"/deployment-manifest.json?deployment_check=qa954-28390c26")
               m=json.loads(body); sha=m.get("commit_sha","")
               print("PRODUCTION_MANIFEST",sha,"built",m.get("built_at"),"equals prior main",sha==expected_sha)
               if status!=200 or not re.fullmatch(r"[a-f0-9]{40}",sha): failures.append("manifest invalid")

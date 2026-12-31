@@ -164,8 +164,8 @@
   "音声を使って、手掛かりの語を聞き取る": "Use audio to listen for the words that matter",
   "読み上げが利用できる端末では、下の例文を一文ずつ再生できます。初回は意味の列を見ず、noch nicht、bis、dass のうち何が聞こえたかメモします。次に文字を読み、未定なのか、期限なのか、説明の内容なのかを口頭で区別します。端末に対応するドイツ語音声がないときは、文を音読するか、記事冒頭の公式ニュース音声を使って、同じ語を探す練習に替えられます。": "On a device with speech support, play the examples below one at a time. First listen without looking at the translation and note whether you heard noch nicht, bis or dass. Then read the sentence and say whether it expresses an unresolved date, an end point or the contents of a notice. If your device has no suitable German voice, read the sentences aloud or use the broadcasters’ official audio linked above to listen for the same clues.",
   "答えの確認は、初めに「新しい日程は未定」、次に「閉まるのは閲覧室で、木曜まで」、最後に「窓口返却が可能と書いてある」と短く行います。練習文に開館予定や曜日を付け足すと、意味を聞き取れていても要約が変わります。聞こえなかった語は一文を再生して位置を確認し、翌日は新しい記事から同じ用法が出ている一文だけを探します。毎回全文を訳す必要がなくなり、読む量を増やさずに判断の精度を上げられます。": "Check the essentials: the new date is undecided, it is the reading room that stays closed through Thursday, and the notice says counter returns are possible. Adding an opening date or day can change the summary even if you recognised several words. Replay the sentence to locate a word you missed. The next day, look for one sentence in a fresh report that uses the same construction.",
-  "ニュースの発言元と、実際の予定を確認する先を、順に整理します。": "Follow the attribution first, then find the notice that governs your plans.",
-  "発言者、文が伝える確かさ、実際に使う日の原典の順に読む図": "A diagram linking the speakers, what their words establish, and the notice relevant to your date",
   "ドイツ語フレーズ表": "German practice phrases",
-  "意味": "Meaning"
+  "意味": "Meaning",
+  "情報源で分岐し、発言元や未確認点を追う場合と、施設告知の対象日や場所を調べる場合の関係を示す図": "Diagram branching between a reported statement and a venue notice before the final check for your visit date",
+  "発言・見込みの文と、施設が出した告知では読むポイントが異なります。訪問予定を立てるときは、両方の場合で対象日の原典を確認します。": "A reported statement and a notice from the venue call for different checks. In either case, find the notice that applies to the day you want to go."
 }

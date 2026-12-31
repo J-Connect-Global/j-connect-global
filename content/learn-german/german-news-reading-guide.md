@@ -134,7 +134,7 @@ Wegen Bauarbeiten wird die Bushaltestelle am Marktplatz vom 4. bis zum 8. Mai ve
 
 ## 発言・予定・実施を区別する読解練習
 
-![発言者、文が伝える確かさ、実際に使う日の原典の順に読む図](/assets/images/learn-german/news-reading-claim-evidence.svg "ニュースの発言元と、実際の予定を確認する先を、順に整理します。")
+![情報源で分岐し、発言元や未確認点を追う場合と、施設告知の対象日や場所を調べる場合の関係を示す図](/assets/images/learn-german/news-reading-claim-evidence.svg "発言・見込みの文と、施設が出した告知では読むポイントが異なります。訪問予定を立てるときは、両方の場合で対象日の原典を確認します。")
 
 次の図書館の記事と例文は、編集部が学習用に作った架空の内容です。先にドイツ語を読み、「発言者」「予定の有無」「次に確認する点」を一つずつ書きます。日本語の列を覚える前に、どの語が根拠だったかを確認しましょう。
 

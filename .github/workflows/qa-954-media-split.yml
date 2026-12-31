@@ -32,13 +32,14 @@ jobs:
           import {readFile} from 'node:fs/promises';
           import {chromium,webkit} from '@playwright/test';
           const names=['jc001-brand-film-v07-720p.mp4','jc001-brand-film-v07-720p-en.mp4','jc004-christmas-in-germany-720p.mp4','jc004-christmas-in-germany-720p-en.mp4'];
-          const assets=new Map();
+          const assets=new Map(), trace=[];
           for(const name of names) assets.set('/assets/video/'+name,{bytes:await readFile('assets/video/'+name),mime:'video/mp4'});
           assets.set('/assets/audio/de/qa-synthetic.mp3',{bytes:await readFile('/tmp/jc-split-sample.mp3'),mime:'audio/mpeg'});
           const sw=await readFile('germany/app-worker.js');
           let mediaOrigin,siteOrigin;
           const media=http.createServer((req,res)=>{
             const url=new URL(req.url,mediaOrigin), a=assets.get(url.pathname);
+            trace.push({hop:'media',method:req.method,path:url.pathname,query:url.search,range:req.headers.range||null,origin:req.headers.origin||null,preflight:req.headers['access-control-request-headers']||null});
             res.setHeader('Access-Control-Allow-Origin','*');
             res.setHeader('Access-Control-Allow-Methods','GET, HEAD, OPTIONS');
             res.setHeader('Access-Control-Allow-Headers','Range');
@@ -67,6 +68,12 @@ jobs:
             const url=new URL(req.url,siteOrigin);
             res.setHeader('Cache-Control','no-store');
             if(assets.has(url.pathname)){
+              trace.push({hop:'site',method:req.method,path:url.pathname,query:url.search,range:req.headers.range||null,origin:req.headers.origin||null,preflight:req.headers['access-control-request-headers']||null});
+              res.setHeader('Access-Control-Allow-Origin','*');
+              res.setHeader('Access-Control-Allow-Methods','GET, HEAD, OPTIONS');
+              res.setHeader('Access-Control-Allow-Headers','Range');
+              res.setHeader('Access-Control-Expose-Headers','Content-Range, Accept-Ranges, Content-Length, Location');
+              if(req.method==='OPTIONS'){res.writeHead(204);return res.end();}
               if(!['GET','HEAD'].includes(req.method)){res.writeHead(405);return res.end();}
               res.writeHead(307,{Location:mediaOrigin+url.pathname+url.search});return res.end();
             }
@@ -92,6 +99,7 @@ jobs:
               assert.equal((await fetch(siteOrigin+path,{method,redirect:'manual'})).status,404);
             }
             console.log('HTTP: five allowlisted media, 307/query, exact range bytes, HEAD, 416, unknown 404 PASS');
+            const failures=[];
             for(const [engine,launcher] of [['chromium',chromium],['webkit',webkit]]){
               const browser=await launcher.launch({headless:true});
               try{
@@ -103,11 +111,18 @@ jobs:
                   await page.waitForFunction(()=>!!navigator.serviceWorker.controller,null,{timeout:15000});
                   assert.equal(await page.evaluate(async()=> (await caches.keys()).length),0);
                   for(const path of [...assets.keys()].filter(p=>p.endsWith('.mp3')||(lang==='en'?p.endsWith('-en.mp4'):!p.endsWith('-en.mp4')))){
-                    const result=await page.evaluate(async ({old,kind})=>{
+                    const traceStart=trace.length;
+                    try{
+                    const result=await page.evaluate(async ({old,direct,kind})=>{
                       const el=document.querySelector(kind);el.pause();el.muted=true;el.crossOrigin='anonymous';el.src=old;
-                      const r=await fetch(old+'?v=cors',{headers:{Range:'bytes=0-63'},credentials:'omit'});
-                      const range=r.headers.get('content-range');
-                      if(r.status!==206||!range||!range.startsWith('bytes 0-63/')||(await r.arrayBuffer()).byteLength!==64)throw new Error('CORS range');
+                      const probes=[];
+                      for(const [label,url] of [['direct',direct],['redirect',old]]){
+                        try{
+                          const r=await fetch(url+'?v=cors-'+label,{headers:{Range:'bytes=0-63'},credentials:'omit',cache:'no-store'});
+                          const range=r.headers.get('content-range'), bytes=(await r.arrayBuffer()).byteLength;
+                          probes.push({label,status:r.status,range,bytes,ok:r.status===206&&!!range&&range.startsWith('bytes 0-63/')&&bytes===64});
+                        }catch(e){probes.push({label,ok:false,error:String(e)});}
+                      }
                       await el.play();
                       await new Promise(r=>setTimeout(r,350));
                       const start=el.currentTime;
@@ -116,14 +131,18 @@ jobs:
                       el.pause();
                       const seek=new Promise((resolve,reject)=>{const t=setTimeout(()=>reject(new Error('seek timeout')),10000);el.addEventListener('seeked',()=>{clearTimeout(t);resolve();},{once:true});});
                       el.currentTime=target;await seek;await el.play();await new Promise(r=>setTimeout(r,250));el.pause();
-                      return {start,target,after:el.currentTime};
-                    },{old:siteOrigin+path,kind:path.endsWith('.mp4')?'video':'audio'});
+                      return {start,target,after:el.currentTime,probes};
+                    },{old:siteOrigin+path,direct:mediaOrigin+path,kind:path.endsWith('.mp4')?'video':'audio'});
+                    console.log(engine,lang,path,JSON.stringify(result));
+                    assert.ok(result.probes.every(p=>p.ok),'CORS direct and redirected byte range '+JSON.stringify(result.probes));
                     assert.ok(result.start>0 && result.after>=result.target,'play/seek/resume '+path);
                     console.log(engine,lang,path,'PASS');
+                    }catch(e){failures.push({engine,lang,path,error:String(e)});console.log('FAIL TRACE',JSON.stringify(trace.slice(traceStart)));}
                   }
                 }
               }finally{await browser.close();}
             }
+            assert.deepEqual(failures,[],'Every browser/media and both direct/redirect range probes must pass');
             console.log('Local split-origin QA PASS; no actual cloud provider, TLS, account, deployment or device Safari verification.');
           }finally{site.closeAllConnections();media.closeAllConnections();site.close();media.close();}
           JS

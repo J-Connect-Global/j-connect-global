@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Rhine · Cologne, Bacharach and Loreley · J-Connect</name>
+    <description><![CDATA[<p>本文の番号に対応した地点です。These numbered pins match both language editions; not a turn-by-turn route or a verified entrance location.</p><p>Coordinates from the route data (recorded verification: 2026-12-15) or the matching guide-media sources checked 2026-12-27. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>]]></description>
+    <Placemark>
+      <name>① Köln Hbf</name>
+      <description><![CDATA[<p>① ケルン中央駅｜大聖堂側の出口</p><p>① Köln Hbf • The exit for the cathedral</p><p><a href="https://j-connect-global.com/germany/ja/living/rhine-river-relax-guide/#1-%E3%82%B1%E3%83%AB%E3%83%B3%E4%B8%AD%E5%A4%AE%E9%A7%85-%E5%A4%A7%E8%81%96%E5%A0%82%E5%81%B4%E3%81%AE%E5%87%BA%E5%8F%A3">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/rhine-river-relax-guide/#1-%E3%82%B1%E3%83%AB%E3%83%B3%E4%B8%AD%E5%A4%AE%E9%A7%85-%E5%A4%A7%E8%81%96%E5%A0%82%E5%81%B4%E3%81%AE%E5%87%BA%E5%8F%A3">English guide</a></p><p><a href="https://www.openstreetmap.org/node/2399559029">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.959071,50.942784,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Kölner Dom</name>
+      <description><![CDATA[<p>② ケルン大聖堂｜西正面から南の広場へ</p><p>② Cologne Cathedral • West front to the south square</p><p><a href="https://j-connect-global.com/germany/ja/living/rhine-river-relax-guide/#2-%E3%82%B1%E3%83%AB%E3%83%B3%E5%A4%A7%E8%81%96%E5%A0%82-%E8%A5%BF%E6%AD%A3%E9%9D%A2%E3%81%8B%E3%82%89%E5%8D%97%E3%81%AE%E5%BA%83%E5%A0%B4%E3%81%B8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/rhine-river-relax-guide/#2-%E3%82%B1%E3%83%AB%E3%83%B3%E5%A4%A7%E8%81%96%E5%A0%82-%E8%A5%BF%E6%AD%A3%E9%9D%A2%E3%81%8B%E3%82%89%E5%8D%97%E3%81%AE%E5%BA%83%E5%A0%B4%E3%81%B8">English guide</a></p><p><a href="https://www.openstreetmap.org/way/4532022">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.957955,50.94132,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Fischmarkt</name>
+      <description><![CDATA[<p>③ フィッシュマルクト｜魚売りの噴水と川岸</p><p>③ Fischmarkt • The fountain and the riverbank</p><p><a href="https://j-connect-global.com/germany/ja/living/rhine-river-relax-guide/#3-%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%83%9E%E3%83%AB%E3%82%AF%E3%83%88-%E9%AD%9A%E5%A3%B2%E3%82%8A%E3%81%AE%E5%99%B4%E6%B0%B4%E3%81%A8%E5%B7%9D%E5%B2%B8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/rhine-river-relax-guide/#3-%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%83%9E%E3%83%AB%E3%82%AF%E3%83%88-%E9%AD%9A%E5%A3%B2%E3%82%8A%E3%81%AE%E5%99%B4%E6%B0%B4%E3%81%A8%E5%B7%9D%E5%B2%B8">English guide</a></p><p><a href="https://www.openstreetmap.org/way/635092846">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>6.962941,50.938481,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Bacharach Bahnhof</name>
+      <description><![CDATA[<p>④ バハラッハ駅｜帰りの列車を先に選ぶ</p><p>④ Bacharach station • Choosing the return train</p><p><a href="https://j-connect-global.com/germany/ja/living/rhine-river-relax-guide/#4-%E3%83%90%E3%83%8F%E3%83%A9%E3%83%83%E3%83%8F%E9%A7%85-%E5%B8%B0%E3%82%8A%E3%81%AE%E5%88%97%E8%BB%8A%E3%82%92%E5%85%88%E3%81%AB%E9%81%B8%E3%81%B6">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/rhine-river-relax-guide/#4-%E3%83%90%E3%83%8F%E3%83%A9%E3%83%83%E3%83%8F%E9%A7%85-%E5%B8%B0%E3%82%8A%E3%81%AE%E5%88%97%E8%BB%8A%E3%82%92%E5%85%88%E3%81%AB%E9%81%B8%E3%81%B6">English guide</a></p><p><a href="https://www.openstreetmap.org/node/60621698">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>7.769983,50.055463,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Altes Haus</name>
+      <description><![CDATA[<p>⑤ アルテス・ハウス｜路地越しに眺める城</p><p>⑤ Altes Haus • A castle glimpsed through the lanes</p><p><a href="https://j-connect-global.com/germany/ja/living/rhine-river-relax-guide/#5-%E3%82%A2%E3%83%AB%E3%83%86%E3%82%B9-%E3%83%8F%E3%82%A6%E3%82%B9-%E8%B7%AF%E5%9C%B0%E8%B6%8A%E3%81%97%E3%81%AB%E7%9C%BA%E3%82%81%E3%82%8B%E5%9F%8E">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/rhine-river-relax-guide/#5-%E3%82%A2%E3%83%AB%E3%83%86%E3%82%B9-%E3%83%8F%E3%82%A6%E3%82%B9-%E8%B7%AF%E5%9C%B0%E8%B6%8A%E3%81%97%E3%81%AB%E7%9C%BA%E3%82%81%E3%82%8B%E5%9F%8E">English guide</a></p><p><a href="https://www.openstreetmap.org/node/313205175">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>7.767962,50.060367,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑥ KD Bacharach</name>
+      <description><![CDATA[<p>⑥ バハラッハの川岸｜KD桟橋と市場の塔</p><p>⑥ Bacharach waterfront • The KD pier and market tower</p><p><a href="https://j-connect-global.com/germany/ja/living/rhine-river-relax-guide/#6-%E3%83%90%E3%83%8F%E3%83%A9%E3%83%83%E3%83%8F%E3%81%AE%E5%B7%9D%E5%B2%B8-kd%E6%A1%9F%E6%A9%8B%E3%81%A8%E5%B8%82%E5%A0%B4%E3%81%AE%E5%A1%94">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/rhine-river-relax-guide/#6-%E3%83%90%E3%83%8F%E3%83%A9%E3%83%83%E3%83%8F%E3%81%AE%E5%B7%9D%E5%B2%B8-kd%E6%A1%9F%E6%A9%8B%E3%81%A8%E5%B8%82%E5%A0%B4%E3%81%AE%E5%A1%94">English guide</a></p><p><a href="https://www.openstreetmap.org/node/1508531808">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>7.771191,50.059952,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑦ St. Goar Bahnhof</name>
+      <description><![CDATA[<p>⑦ ザンクト・ゴアール駅｜左岸の列車へ</p><p>⑦ St. Goar station • Trains on the left bank</p><p><a href="https://j-connect-global.com/germany/ja/living/rhine-river-relax-guide/#7-%E3%82%B6%E3%83%B3%E3%82%AF%E3%83%88-%E3%82%B4%E3%82%A2%E3%83%BC%E3%83%AB%E9%A7%85-%E5%B7%A6%E5%B2%B8%E3%81%AE%E5%88%97%E8%BB%8A%E3%81%B8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/rhine-river-relax-guide/#7-%E3%82%B6%E3%83%B3%E3%82%AF%E3%83%88-%E3%82%B4%E3%82%A2%E3%83%BC%E3%83%AB%E9%A7%85-%E5%B7%A6%E5%B2%B8%E3%81%AE%E5%88%97%E8%BB%8A%E3%81%B8">English guide</a></p><p><a href="https://www.openstreetmap.org/node/3547509367">Coordinate source: OpenStreetMap</a> · <a href="https://mapcarta.com/36295970">Location cross-check</a></p>]]></description>
+      <Point><coordinates>7.71454,50.150095,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑧ St. Goarshausen Bahnhof</name>
+      <description><![CDATA[<p>⑧ ザンクト・ゴアールスハウゼン駅｜カッツ城のある右岸</p><p>⑧ St. Goarshausen station • The bank with Burg Katz</p><p><a href="https://j-connect-global.com/germany/ja/living/rhine-river-relax-guide/#8-%E3%82%B6%E3%83%B3%E3%82%AF%E3%83%88-%E3%82%B4%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%B9%E3%83%8F%E3%82%A6%E3%82%BC%E3%83%B3%E9%A7%85-%E3%82%AB%E3%83%83%E3%83%84%E5%9F%8E%E3%81%AE%E3%81%82%E3%82%8B%E5%8F%B3%E5%B2%B8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/rhine-river-relax-guide/#8-%E3%82%B6%E3%83%B3%E3%82%AF%E3%83%88-%E3%82%B4%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%B9%E3%83%8F%E3%82%A6%E3%82%BC%E3%83%B3%E9%A7%85-%E3%82%AB%E3%83%83%E3%83%84%E5%9F%8E%E3%81%AE%E3%81%82%E3%82%8B%E5%8F%B3%E5%B2%B8">English guide</a></p><p><a href="https://www.openstreetmap.org/node/3547509368">Coordinate source: OpenStreetMap</a> · <a href="https://mapcarta.com/N3547509368">Location cross-check</a></p>]]></description>
+      <Point><coordinates>7.714614,50.155873,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

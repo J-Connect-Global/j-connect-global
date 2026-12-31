@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Cologne · Family outings · J-Connect</name>
+    <description><![CDATA[<p>本文番号と一致する地点。These numbered destination pins match both language editions; not a turn-by-turn route or verified entrances.</p><p>Rheinpark and museum coordinates match the existing 2026-12-15 route data. The zoo uses the existing JA/EN heading-link coordinate, near the GeoNames location for the same destination; not the route diagram's centre point. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>]]></description>
+    <Placemark>
+      <name>① Rheinpark</name>
+      <description><![CDATA[<p>① ライン公園｜すべり台の向こうに大聖堂を探す</p><p>1. Rheinpark – spot the cathedral beyond the slides</p><p><a href="https://j-connect-global.com/germany/ja/living/cologne-family-trip/#1-%E3%83%A9%E3%82%A4%E3%83%B3%E5%85%AC%E5%9C%92-%E3%81%99%E3%81%B9%E3%82%8A%E5%8F%B0%E3%81%AE%E5%90%91%E3%81%93%E3%81%86%E3%81%AB%E5%A4%A7%E8%81%96%E5%A0%82%E3%82%92%E6%8E%A2%E3%81%99">日本語の章</a> · <a href="https://j-connect-global.com/germany/en/living/cologne-family-trip/#1-%E3%83%A9%E3%82%A4%E3%83%B3%E5%85%AC%E5%9C%92-%E3%81%99%E3%81%B9%E3%82%8A%E5%8F%B0%E3%81%AE%E5%90%91%E3%81%93%E3%81%86%E3%81%AB%E5%A4%A7%E8%81%96%E5%A0%82%E3%82%92%E6%8E%A2%E3%81%99">English section</a></p><p><a href="https://www.openstreetmap.org/way/4532738">OpenStreetMap destination</a></p>]]></description>
+      <Point><coordinates>6.9764536,50.949472,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Kölner Zoo</name>
+      <description><![CDATA[<p>② ケルン動物園｜泳ぎ方を見比べるなら午前中に</p><p>2. Cologne Zoo – a morning with penguins and sea lions</p><p><a href="https://j-connect-global.com/germany/ja/living/cologne-family-trip/#2-%E3%82%B1%E3%83%AB%E3%83%B3%E5%8B%95%E7%89%A9%E5%9C%92-%E6%B3%B3%E3%81%8E%E6%96%B9%E3%82%92%E8%A6%8B%E6%AF%94%E3%81%B9%E3%82%8B%E3%81%AA%E3%82%89%E5%8D%88%E5%89%8D%E4%B8%AD%E3%81%AB">日本語の章</a> · <a href="https://j-connect-global.com/germany/en/living/cologne-family-trip/#2-%E3%82%B1%E3%83%AB%E3%83%B3%E5%8B%95%E7%89%A9%E5%9C%92-%E6%B3%B3%E3%81%8E%E6%96%B9%E3%82%92%E8%A6%8B%E6%AF%94%E3%81%B9%E3%82%8B%E3%81%AA%E3%82%89%E5%8D%88%E5%89%8D%E4%B8%AD%E3%81%AB">English section</a></p><p><a href="https://www.openstreetmap.org/way/4936527">OpenStreetMap destination</a> · <a href="https://www.geonames.org/6947526/koelner-zoo.html">GeoNames destination cross-check</a></p>]]></description>
+      <Point><coordinates>6.973333,50.958333,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Kölnisches Stadtmuseum</name>
+      <description><![CDATA[<p>③ ケルン市立博物館｜模型と絵で違う大聖堂の形</p><p>3. City museum – one cathedral, two very different skylines</p><p><a href="https://j-connect-global.com/germany/ja/living/cologne-family-trip/#3-%E3%82%B1%E3%83%AB%E3%83%B3%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8-%E6%A8%A1%E5%9E%8B%E3%81%A8%E7%B5%B5%E3%81%A7%E9%81%95%E3%81%86%E5%A4%A7%E8%81%96%E5%A0%82%E3%81%AE%E5%BD%A2">日本語の章</a> · <a href="https://j-connect-global.com/germany/en/living/cologne-family-trip/#3-%E3%82%B1%E3%83%AB%E3%83%B3%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8-%E6%A8%A1%E5%9E%8B%E3%81%A8%E7%B5%B5%E3%81%A7%E9%81%95%E3%81%86%E5%A4%A7%E8%81%96%E5%A0%82%E3%81%AE%E5%BD%A2">English section</a></p><p><a href="https://www.openstreetmap.org/node/618164720">OpenStreetMap destination</a></p>]]></description>
+      <Point><coordinates>6.9542661,50.939021,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

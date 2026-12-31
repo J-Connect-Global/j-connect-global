@@ -1,0 +1,17 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="640" height="438" viewBox="0 0 640 438" role="img" aria-labelledby="title description">
+  <title id="title">Aachen after the market</title>
+  <desc id="description">The 2026 market ended at 20:00 on 23 December. The city museum is closed on New Year's Eve and opens free from 10:00 to 18:00 on New Year's Day.</desc>
+  <rect width="640" height="438" rx="18" fill="#ecf1f8"/>
+  <g font-family="system-ui, sans-serif" fill="#1e3851">
+    <text x="34" y="56" font-size="34" font-weight="700">Aachen after the market</text>
+    <rect x="34" y="86" width="572" height="94" rx="13" fill="#fff"/>
+    <text x="54" y="125" font-size="33" font-weight="700">23 December: market ends</text>
+    <text x="54" y="160" font-size="29">Stalls at ①–③ end at 20:00</text>
+    <rect x="34" y="199" width="572" height="94" rx="13" fill="#fff"/>
+    <text x="54" y="238" font-size="33" font-weight="700">31 December: New Year's Eve</text>
+    <text x="54" y="273" font-size="29">City museum at ② closed</text>
+    <rect x="34" y="312" width="572" height="94" rx="13" fill="#fff"/>
+    <text x="54" y="351" font-size="33" font-weight="700">1 January: New Year's Day</text>
+    <text x="54" y="386" font-size="29">City museum at ② 10:00–18:00, free</text>
+  </g>
+</svg>

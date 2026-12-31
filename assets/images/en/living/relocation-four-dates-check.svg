@@ -1,0 +1,27 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="720" height="880" viewBox="0 0 720 880" font-family="Noto Sans CJK JP,Arial,sans-serif" role="img" aria-labelledby="diagram-title diagram-description">
+  <title id="diagram-title">Four dates to check</title>
+  <desc id="diagram-description">Keep arrival, actual move-in, confirmed permission to start work and insurance start dates for each family member separate. In the fictional Monday arrival and Friday move-in example, work and coverage dates remain unconfirmed until documented.</desc>
+  <rect width="720" height="880" rx="32" fill="#F8FAFC"/>
+  <text x="360" y="71" font-size="42" font-weight="700" fill="#172A40" text-anchor="middle">Four dates to check</text>
+  <rect x="30" y="124" width="660" height="144" rx="20" fill="#E8F0FE" stroke="#2059A5" stroke-width="3"/>
+  <circle cx="76" cy="166" r="25" fill="#2059A5"/>
+  <text x="76" y="178" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="120" y="177" font-size="34" font-weight="700" fill="#172A40">Arrival</text>
+  <text x="360" y="233" font-size="37" font-weight="700" fill="#2059A5" text-anchor="middle">Monday (example)</text>
+  <rect x="30" y="284" width="660" height="144" rx="20" fill="#E9F6ED" stroke="#156D49" stroke-width="3"/>
+  <circle cx="76" cy="326" r="25" fill="#156D49"/>
+  <text x="76" y="338" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="120" y="337" font-size="34" font-weight="700" fill="#172A40">Actual move-in</text>
+  <text x="360" y="393" font-size="37" font-weight="700" fill="#156D49" text-anchor="middle">Friday (example)</text>
+  <rect x="30" y="444" width="660" height="144" rx="20" fill="#FFF2D6" stroke="#925C00" stroke-width="3"/>
+  <circle cx="76" cy="486" r="25" fill="#925C00"/>
+  <text x="76" y="498" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="120" y="497" font-size="34" font-weight="700" fill="#172A40">Permission to work</text>
+  <text x="360" y="553" font-size="37" font-weight="700" fill="#925C00" text-anchor="middle">Unconfirmed: check documents</text>
+  <rect x="30" y="604" width="660" height="144" rx="20" fill="#FFF2D6" stroke="#925C00" stroke-width="3"/>
+  <circle cx="76" cy="646" r="25" fill="#925C00"/>
+  <text x="76" y="658" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="120" y="657" font-size="34" font-weight="700" fill="#172A40">Family insurance start</text>
+  <text x="360" y="713" font-size="37" font-weight="700" fill="#925C00" text-anchor="middle">Unconfirmed: check each person</text>
+  <text x="360" y="825" font-size="34" font-weight="700" text-anchor="middle" fill="#334155">Separate planned from confirmed</text>
+</svg>

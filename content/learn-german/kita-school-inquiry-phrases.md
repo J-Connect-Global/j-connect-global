@@ -12,8 +12,8 @@ next_review: "2027-06-26"
 tags: ["Kita","学校","メール"]
 canonical_url: "/germany/ja/learn-german/kita-school-inquiry-phrases/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-official_sources: [{"title":"デュッセルドルフ市のKita-Navigator利用案内（2026年12月26日確認）","url":"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/5237/show"}]
-updated_at: "2026-12-29"
+official_sources: [{"title":"デュッセルドルフ市のKita-Navigator利用案内（2026年12月26日確認）","url":"https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/5237/show"},{"title":"Goethe-Institut A1：時刻と時間帯の表現（2026年12月31日確認）","url":"https://lernplattform.goethe.de/pluginfile.php/1528797/mod_folder/content/0/DeutschOnline_Redemittel_Grammatik_1-18%20.pdf#page=16"}]
+updated_at: "2026-12-31"
 ---
 
 # Kita・学校への問い合わせで使うドイツ語｜空き確認・見学・待機リスト・メール
@@ -88,6 +88,22 @@ Kita・Tagespflege（保育ママ）への相談と学校への入学・転入�
 | Welche zusätzlichen Kosten gibt es? | 追加の費用はありますか。 |
 | Was passiert, wenn unser Kind noch wenig Deutsch spricht? | 子どもがまだあまりドイツ語を話せない場合はどうなりますか。 |
 | Wie informieren Sie die Eltern über den Alltag? | 日々の様子を保護者にはどう伝えますか。 |
+
+### 見学の時刻と電話に出られる時間帯を分ける
+
+園から見学は「um 10 Uhr」と連絡が来たら、10時に行く一つの時刻を指します。こちらが「von 10 Uhr bis 14 Uhr」と書く場合は、10時から14時までの時間帯です。例えば電話を受け取れる時間を知らせるときに使えます。
+
+電話で候補が決まったら、時刻に曜日や日付も添えて復唱すると、同じ週のつもりでもすれ違うのを防げます。メールの返信では、見学なのか折り返しの電話なのかを文中で明示してから、時刻・時間帯を書きます。
+
+![目盛りの10時に点を置く時刻と、10時から14時までを帯で示す時間帯を比べる図](/assets/images/learn-german/kita-appointment-time-window-20261231.svg "同じ10時でも、点は待ち合わせの時刻、帯は連絡がつく時間帯の例です。園の実際の営業時間を示していません。")
+
+**練習**
+
+見学の開始時刻が午前10時と決まり、電話なら14時まで出られるとします。見学開始と、電話を受けられる時間をそれぞれどちらの表現で伝えますか。
+
+見学は um 10 Uhr、電話の時間帯は von 10 Uhr bis 14 Uhr です。連絡可能時間だけを書いて見学の約束と受け取られないように、用件も記載します。
+
+[Goethe-InstitutのA1教材で時刻の表現を確認する](https://lernplattform.goethe.de/pluginfile.php/1528797/mod_folder/content/0/DeutschOnline_Redemittel_Grammatik_1-18%20.pdf#page=16)
 
 ## 会話例2：見学時に慣らし保育について聞く
 

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="552" viewBox="0 0 420 552" lang="ja" xml:lang="ja" role="img" aria-labelledby="title description">
+<title id="title">出発前の三つの確認</title><desc id="description">営業日、買う物、帰りの順に予定を組み立てます。</desc>
+<rect width="420" height="552" rx="22" fill="#eff3f8"/>
+<g font-family="Noto Sans JP, Meiryo, Arial, sans-serif" fill="#253b56">
+<text x="21" y="46" font-size="25" font-weight="700">出発前の三つの確認</text>
+<rect x="15" y="70" width="390" height="130" rx="16" fill="#ffffff" stroke="#7993ad" stroke-width="2"/>
+<circle cx="39" cy="100" r="15" fill="#b0d0e6"/>
+<text x="33" y="107" font-size="19" font-weight="700">1</text>
+<text x="63" y="108" font-size="23" font-weight="700">行ける日と店</text>
+<text x="31" y="147" font-size="22" font-weight="400">施設の営業日を確認</text>
+<text x="31" y="176" font-size="22" font-weight="400">目当ての店も開く？</text>
+<path d="M210 204v17m-7-6 7 6 7-6" fill="none" stroke="#4c6984" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="15" y="230" width="390" height="130" rx="16" fill="#ffffff" stroke="#7993ad" stroke-width="2"/>
+<circle cx="39" cy="260" r="15" fill="#b0d0e6"/>
+<text x="33" y="267" font-size="19" font-weight="700">2</text>
+<text x="63" y="268" font-size="23" font-weight="700">品番と持ち帰り</text>
+<text x="31" y="307" font-size="22" font-weight="400">① 靴は箱の品番を照合</text>
+<text x="31" y="336" font-size="22" font-weight="400">② 箱物は持ち帰れる？</text>
+<path d="M210 364v17m-7-6 7 6 7-6" fill="none" stroke="#4c6984" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="15" y="390" width="390" height="130" rx="16" fill="#ffffff" stroke="#7993ad" stroke-width="2"/>
+<circle cx="39" cy="420" r="15" fill="#b0d0e6"/>
+<text x="33" y="427" font-size="19" font-weight="700">3</text>
+<text x="63" y="428" font-size="23" font-weight="700">帰りの時刻から逆算</text>
+<text x="31" y="467" font-size="22" font-weight="400">駅まで歩く時間を確保</text>
+<text x="31" y="496" font-size="22" font-weight="400">③ 帰りの乗継も検索</text>
+</g></svg>

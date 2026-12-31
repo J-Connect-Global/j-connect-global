@@ -856,8 +856,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-12-23",
-    "last_verified": "2026-12-23",
+    "updated_at": "2026-12-31",
+    "last_verified": "2026-12-31",
     "tags": [
       "ケルン",
       "日本美術",
@@ -922,7 +922,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-23",
+      "last_reviewed_at": "2026-12-31",
       "next_review_due": "2027-01-15"
     }
   },
@@ -4506,7 +4506,7 @@
       "季節文化",
       "冬"
     ],
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-31",
     "related_articles": [
       "advent-wreath-calendar-origin",
       "christmas-markets-duesseldorf",
@@ -4566,6 +4566,10 @@
       {
         "title": "ドイツ連邦環境庁｜生木の産地、人工ツリーの再利用と回収",
         "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/oekologisch-zertifizierte-weihnachtsbaeume-aus-der"
+      },
+      {
+        "title": "AWISTA Kommunal｜デュッセルドルフの2027年回収表（12月31日確認）",
+        "url": "https://www.awista-kommunal.de/weihnachtsbaum"
       }
     ],
     "image": "/assets/img/events/christmas-tree-origin-germany.webp",
@@ -7661,7 +7665,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-30",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-26",
     "canonical_url": "/germany/ja/events/aachen-christmas-market-2026-guide/",
     "official_url": "https://aachenweihnachtsmarkt.de/",

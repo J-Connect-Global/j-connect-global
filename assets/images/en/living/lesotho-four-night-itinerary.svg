@@ -1,0 +1,25 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="420" height="365" viewBox="0 0 420 365" role="img" aria-labelledby="title description">
+  <title id="title">Four nights in Lesotho</title>
+  <desc id="description">A diagram showing one night near Maseru, two in Semonkong and the last nearer the route to the airport or border</desc>
+  <rect width="420" height="365" rx="14" fill="#faf8ef"/>
+  <g font-family="system-ui, sans-serif" fill="#302b20">
+    <text x="20" y="39" font-size="24" font-weight="700">Four nights in Lesotho</text>
+    <rect x="20" y="59" width="380" height="85" rx="12" fill="#fffdf8" stroke="#996930"/>
+    <circle cx="47" cy="89" r="15" fill="#805322"/>
+    <text x="47" y="94" text-anchor="middle" fill="#fff" font-size="16">1</text>
+    <text x="73" y="95" font-size="20" font-weight="700">Night 1: near Maseru</text>
+    <text x="73" y="122" font-size="16">Transfer on arrival. Heritage next.</text>
+    <path d="M210 146v10m-5-5 5 5 5-5" fill="none" stroke="#805322" stroke-width="2"/>
+    <rect x="20" y="159" width="380" height="85" rx="12" fill="#fffdf8" stroke="#996930"/>
+    <circle cx="47" cy="189" r="15" fill="#805322"/>
+    <text x="47" y="194" text-anchor="middle" fill="#fff" font-size="16">2</text>
+    <text x="73" y="195" font-size="20" font-weight="700">Nights 2–3: Semonkong</text>
+    <text x="73" y="222" font-size="16">Check roads and bridge. Allow time.</text>
+    <path d="M210 246v10m-5-5 5 5 5-5" fill="none" stroke="#805322" stroke-width="2"/>
+    <rect x="20" y="259" width="380" height="85" rx="12" fill="#fffdf8" stroke="#996930"/>
+    <circle cx="47" cy="289" r="15" fill="#805322"/>
+    <text x="47" y="294" text-anchor="middle" fill="#fff" font-size="16">3</text>
+    <text x="73" y="295" font-size="20" font-weight="700">Night 4: nearer departure</text>
+    <text x="73" y="322" font-size="16">Leave time for airport or border.</text>
+  </g>
+</svg>

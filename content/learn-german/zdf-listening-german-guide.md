@@ -122,7 +122,7 @@ ZDFのニュースを初めて使う日は、毎日話題が変わる総合番�
 | --- | --- |
 | Die Sporthalle bleibt am Donnerstag bis zwölf Uhr geschlossen. | 木曜日の何時までかを確認します。bis の後が終了時刻です。 |
 | Der Kurs um neun Uhr fällt aus, der Kurs am Nachmittag findet statt. | 中止と実施を区別します。二つの講座に同じ結論を付けないでください。 |
-| Ab zwölf Uhr ist nur der Eingang am Parkplatz geöffnet. | 入口は駐車場側です。温存する情報は ab と nur の二つです。 |
+| Ab zwölf Uhr ist nur der Eingang am Parkplatz geöffnet. | 入口は駐車場側です。聞き分ける語は ab と nur の二つです。 |
 | Teilnehmende sollen vor dem Besuch den Aushang prüfen. | 出発前の行動です。sollen と prüfen に着目します。 |
 | Falls die Prüfung länger dauert, meldet sich der Verein per E-Mail. | 時間が延びた場合だけの対応です。falls が条件を導きます。 |
 | Die Übungsstunde am Freitag beginnt wie gewohnt. | 金曜日は通常どおりです。木曜日の変更を翌日に広げません。 |

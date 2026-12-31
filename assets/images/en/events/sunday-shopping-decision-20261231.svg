@@ -22,8 +22,8 @@
   <path d="M346 399 H373 m-10 -10 10 10 -10 10" fill="none" stroke="#316e72" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="180" y="409" fill="#18333a" font-size="32" font-weight="600" text-anchor="middle">Medicine</text>
   <text x="540" y="409" fill="#18333a" font-size="32" font-weight="600" text-anchor="middle">Duty pharmacy</text>
-  <rect x="24" y="451" width="672" height="85" rx="12" fill="#114c55"/>
-  <text x="360" y="484" fill="#ffffff" font-size="32" font-weight="600" text-anchor="middle">Check the shop and date</text>
-  <text x="360" y="520" fill="#ffffff" font-size="32" font-weight="600" text-anchor="middle">Check hours before leaving</text>
+  <rect x="24" y="446" width="672" height="90" rx="12" fill="#114c55"/>
+  <text x="360" y="478" fill="#ffffff" font-size="32" font-weight="600" text-anchor="middle">Check the shop and date</text>
+  <text x="360" y="522" fill="#ffffff" font-size="32" font-weight="600" text-anchor="middle">Check hours before leaving</text>
   </g>
 </svg>

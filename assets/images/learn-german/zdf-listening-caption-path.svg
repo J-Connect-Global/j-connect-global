@@ -13,16 +13,16 @@
     <path d="M311 276V292H210V309"/>
   </g>
   <rect x="86" y="56" width="248" height="48" rx="10" fill="#dceee6" stroke="#557a70"/>
-  <text x="210.0" y="86.08" text-anchor="middle" font-size="19" font-weight="700">字幕が利用できる？</text>
+  <text x="210.0" y="86.08" text-anchor="middle" font-size="20" font-weight="700">字幕が利用できる？</text>
   <rect x="18" y="135" width="182" height="52" rx="10" fill="#fff" stroke="#557a70"/>
-  <text x="109.0" y="166.76" text-anchor="middle" font-size="18" font-weight="700">字幕あり</text>
+  <text x="109.0" y="166.76" text-anchor="middle" font-size="20" font-weight="700">字幕あり</text>
   <rect x="220" y="135" width="182" height="52" rx="10" fill="#fff" stroke="#557a70"/>
-  <text x="311.0" y="166.76" text-anchor="middle" font-size="18" font-weight="700">字幕なし</text>
+  <text x="311.0" y="166.76" text-anchor="middle" font-size="20" font-weight="700">字幕なし</text>
   <rect x="18" y="224" width="182" height="52" rx="10" fill="#fff" stroke="#557a70"/>
-  <text x="109.0" y="255.12" text-anchor="middle" font-size="16" font-weight="700">語句を一つ照合</text>
+  <text x="109.0" y="255.12" text-anchor="middle" font-size="20" font-weight="700">語句を一つ照合</text>
   <rect x="220" y="224" width="182" height="52" rx="10" fill="#fff" stroke="#557a70"/>
-  <text x="311.0" y="254.8" text-anchor="middle" font-size="15" font-weight="700">短い区間で確認</text>
+  <text x="311.0" y="254.8" text-anchor="middle" font-size="20" font-weight="700">短い区間で確認</text>
   <rect x="75" y="313" width="270" height="50" rx="10" fill="#dceee6" stroke="#557a70"/>
-  <text x="210.0" y="343.76" text-anchor="middle" font-size="18" font-weight="700">音だけで一文の要約</text>
+  <text x="210.0" y="343.76" text-anchor="middle" font-size="20" font-weight="700">音だけで一文の要約</text>
   </g>
 </svg>

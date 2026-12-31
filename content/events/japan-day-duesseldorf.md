@@ -63,6 +63,8 @@ image_url: "/assets/img/events/japan-day-duesseldorf-photo-20261202.webp"
 
 [観光局の2027年開催案内](https://www.visitduesseldorf.de/event/japan-tag-duesseldorfnrw-bd87f4367e) · [日本デー公式ページ・入場FAQ](https://www.visitduesseldorf.de/erleben/veranstaltungen/japan-tag-duesseldorf-nrw) · [出展者の募集状況](https://www.visitduesseldorf.de/erleben/veranstaltungen/japan-tag-duesseldorf-nrw/aussteller)
 
+2027年版の舞台プログラムが発表される前に、同行者と「昼の舞台を優先する」「川沿いを散策する」「夜まで滞在する」のどれを希望するか決めておくと、当日の時間配分がしやすくなります。花火や舞台時刻は前年の情報を予約の根拠にせず、主催者の2027年版発表を確認してください。
+
 ## 旧市街と北側の公園、どちらから歩く？
 
 | 川沿いの目印 | 2026年にあった企画（終了） | 同じ方面で合わせて見るなら |

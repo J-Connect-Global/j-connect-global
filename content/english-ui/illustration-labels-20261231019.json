@@ -1,0 +1,12 @@
+{
+  "assets/images/events/silvester-return-decision-20261231.svg": {
+    "年越しの帰り道を決める": "Getting home on New Year’s Eve",
+    "同じ岸なら駅を決め、川を渡るなら運行を確認。帰路が決まらない場合は自宅から参加。": "Choose a station on the same bank, check services if crossing the river, or join from home if the return is uncertain.",
+    "同じ岸で帰る": "Stay on the same bank",
+    "駅と入口を確認": "Check the station entrance",
+    "川を渡る": "Cross the river",
+    "運行と通行規制を照合": "Check services and closures",
+    "帰りの便が未確定": "Return journey uncertain",
+    "家から中継を楽しむ": "Enjoy the broadcast at home"
+  }
+}

@@ -128,10 +128,12 @@
     const groups = document.querySelectorAll('[data-article-gallery]');
     if (groups.length) import('/assets/js/cologne-venue-gallery.js').then(({ mount }) => {
       gallery = mount({ groups, dialog, toolbar, fit, showImage, enhanceTrigger, en });
+      if (dialog.open && lastTrigger) gallery.select(lastTrigger);
     }).catch(() => {});
     const guides = document.querySelectorAll('[data-guide-gallery]');
     if (guides.length) import('/assets/js/guide-gallery.js').then(({ mountGuide }) => {
       gallery = mountGuide({ groups: guides, dialog, toolbar, fit, showImage, enhanceTrigger, en });
+      if (dialog.open && lastTrigger) gallery.select(lastTrigger);
     }).catch(() => {});
     fit.addEventListener('click',()=>setActualSize(false));
     actual.addEventListener('click',()=>setActualSize(true));

@@ -86,6 +86,7 @@ image: "/assets/img/events/cologne-carnival-2026-27-guide.webp"
 image_alt: "色鮮やかな仮装の列と沿道を埋める見物客。ケルンのバラの月曜日"
 image_caption: "白とオレンジの隊列を迎えるケルンの街。バラの月曜日の行列（2023年）"
 image_credit: "Geolina163 / Wikimedia Commons / CC BY-SA 4.0"
+meta_title: "ケルンのカーニバル2027｜主要日程・会場マップとローゼンモンターク"
 ---
 
 # ケルンのカーニバル2026/27｜11月11日の開幕から、バラの月曜日の行列まで
@@ -108,6 +109,8 @@ image_credit: "Geolina163 / Wikimedia Commons / CC BY-SA 4.0"
 ケルンの街頭カーニバルは2月4日（木）に開幕します。幽霊のパレードはその前の土曜、1月30日です。2月6日（土）と間違えやすいのでご注意ください。時刻はすべてケルンの現地時間です。
 
 [市の主要日程](https://www.stadt-koeln.de/artikel/08212/index.html) · [今季の行事一覧](https://www.koeln.de/karneval/veranstaltungen-termine-karneval/) · [幽霊の行列の最新案内](https://www.geisterzug.de/)
+
+衣装を着て街の雰囲気を楽しむ日と山車を見たい日では、滞在場所と時間の選び方が異なります。大きなパレードが目的なら、公式ルート発表後に入口と帰りの駅を地図で確認し、同行者との集合場所も決めましょう。
 
 ## 街の見どころと会場マップ
 

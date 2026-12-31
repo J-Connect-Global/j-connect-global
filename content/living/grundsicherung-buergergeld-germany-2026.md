@@ -40,6 +40,7 @@ official_sources:
     url: "https://www.gesetze-im-internet.de/sgb_2/__37.html"
   - title: "社会法典第2編 §31a：義務違反時の給付減額"
     url: "https://www.gesetze-im-internet.de/sgb_2/__31a.html"
+meta_title: "ドイツの求職者向け基礎保障（旧Bürgergeld）｜対象条件・申請・必要書類"
 ---
 
 # ドイツの求職者向け基礎保障とは？旧Bürgergeldからの変更と申請方法【2026年】
@@ -68,6 +69,8 @@ official_sources:
 - 外国籍の人は、就労許可と在留資格、給付除外の規定を個別に確認してください。
 
 ![職業相談窓口で求職者の話を聞く相談員](/assets/images/living/grundsicherung-buergergeld-germany-2026-scene-20261202.webp "AI生成の編集イメージ。職業相談窓口で求職者の話を聞く相談員。")
+
+相談前に、世帯構成、収入の種類と直近の明細、住居費の内訳、現在の滞在資格を整理すると、ジョブセンターとのやり取りが進めやすくなります。同居人との関係や在留資格によって確認項目が異なるため、オンラインの概算だけで受給資格を決めつけず、個別の条件について尋ねてください。
 
 ## 2026年7月1日から何が変わった？
 

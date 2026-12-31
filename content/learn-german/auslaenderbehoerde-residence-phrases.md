@@ -48,6 +48,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 
 ![行政の窓口で手続きについて質問する住民](/assets/images/learn-german/auslaenderbehoerde-residence-phrases-scene-20261202.webp "AI生成の編集イメージ。行政の窓口で手続きについて質問する住民。")
 
+申請日を伝えて状況を尋ねる練習では「Ich habe meinen Antrag am 12. Mai eingereicht. Können Sie mir sagen, wie der aktuelle Stand ist?」（5月12日に申請しました。現在の状況を教えていただけますか）と続けると、相手が必要な情報を確認しやすくなります。
+
 ## 自分の状況を30秒で伝える型
 
 次の順で言えば、担当者が案件を探しやすくなります。

@@ -15,7 +15,7 @@ next_review: "2027-02-16"
 canonical_url: "/germany/ja/living/anmeldung-guide/"
 image_alt: "ドイツの住民登録窓口で書類を渡す日本人の住民と職員（AI生成イメージ）"
 image_url: "/assets/img/living/anmeldung-guide-cover-v2.webp"
-related_articles: ["germany-first-30-days","moving-checklist-germany","duesseldorf-secondary-residence-online-2026","bundid-eat-registration-germany","tax-id-steuernummer-steuerklasse","bank-account-germany","health-insurance-guide"]
+related_articles: ["arrival-german-learning-route", "germany-first-30-days", "moving-checklist-germany", "duesseldorf-secondary-residence-online-2026", "bundid-eat-registration-germany", "tax-id-steuernummer-steuerklasse", "bank-account-germany", "health-insurance-guide"]
 official_sources:
   - title: "連邦住民登録法第17条：登録と転出"
     url: "https://www.gesetze-im-internet.de/bmg/__17.html"
@@ -36,6 +36,7 @@ official_sources:
   - title: "連邦住民登録法第54条：過料"
     url: "https://www.gesetze-im-internet.de/bmg/__54.html"
 image_caption: "画像：J-Connect編集部。住民登録の窓口手続きを描いたAI生成の編集イメージ。実在の人物・施設・書類を記録したものではありません。"
+meta_title: "ドイツの住民登録（Anmeldung）｜必要書類・期限・予約の流れ"
 ---
 
 # ドイツの住民登録（Anmeldung）｜入居後2週間の期限・必要書類・予約が取れないとき
@@ -52,6 +53,8 @@ image_caption: "画像：J-Connect編集部。住民登録の窓口手続きを�
 - 持ち物：**パスポート**、家主などが出す**入居証明**（Wohnungsgeberbestätigung、同第19条）、**申請書**。結婚・出生の証明を求められることがある。費用はデュッセルドルフ市では無料。
 
 ![住民登録に向けてパスポートと鍵、書類を整理する住民の手元](/assets/images/living/anmeldung-guide-scene-20261202.webp "AI生成の編集イメージ。住民登録に向けてパスポートと鍵、書類を整理する住民の手元。")
+
+入居後の予定を立てるときは、実際に住み始めた日と賃貸契約上の開始日を分けて記録します。住所と氏名が確認書類で一致するかも見ておき、窓口の予約状況や求められる書類を自治体公式ページで確かめましょう。
 
 ## あなたはどのケース？
 

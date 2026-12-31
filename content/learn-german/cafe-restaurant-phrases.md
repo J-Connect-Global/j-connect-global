@@ -19,6 +19,7 @@ image_credit: "AI-generated editorial image / J-Connect Global"
 related_articles: ["shopping-phrases", "travel-german-phrases", "telephone-phrases"]
 official_sources: [{"title":"Deutsche Welle：Deutschtrainer 54『Im Restaurant』語彙・表現（2026年12月23日確認）","url":"https://static.dw.com/downloads/59710887/deutschtrainer-054-im-restaurant-wortschatz-englisch.pdf"}]
 image_url: "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp"
+meta_title: "カフェ・レストランで使うドイツ語｜注文・持ち帰り・別会計を聞く例文"
 ---
 
 # カフェ・レストランで使うドイツ語｜注文・聞き返し・別会計のフレーズ
@@ -34,6 +35,8 @@ image_url: "/assets/img/learn-german/cafe-restaurant-phrases-cover-v2.webp"
 | 会計をお願いする | Ich würde gern bezahlen. | お会計をお願いします。 |
 
 会話と金額は編集部が作った練習例です。実際の店では、注文する場所や使える支払い方法を先に確認しましょう。
+
+二人で食事するときは、最初に「Wir hätten gern die Speisekarte.（メニューをお願いします）」、注文後に「Können wir getrennt bezahlen?（別々に会計できますか）」を声に出して練習しましょう。「まとめて」は zusammen、「別々に」は getrennt と覚えると、店員から短く聞かれても区別しやすくなります。
 
 ## 注文の前に：席とメニューを確認する
 

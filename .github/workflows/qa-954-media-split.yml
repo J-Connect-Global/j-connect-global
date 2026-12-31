@@ -1,0 +1,130 @@
+name: Media origin split rehearsal (localhost only)
+on:
+  push:
+    branches: [qa/954-media-split-rehearsal-20261231]
+    paths: [.github/workflows/qa-954-media-split.yml]
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npx --no-install playwright install chromium --only-shell
+      - run: npx --no-install playwright install --with-deps webkit
+      - name: Test two local origins, actual public videos and synthetic audio
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          ffmpeg -hide_banner -loglevel error -f lavfi -i sine=frequency=440:duration=2 -codec:a libmp3lame /tmp/jc-split-sample.mp3
+          cat > .jc-split-qa.mjs <<'JS'
+          import assert from 'node:assert/strict';
+          import http from 'node:http';
+          import {readFile} from 'node:fs/promises';
+          import {chromium,webkit} from '@playwright/test';
+          const names=['jc001-brand-film-v07-720p.mp4','jc001-brand-film-v07-720p-en.mp4','jc004-christmas-in-germany-720p.mp4','jc004-christmas-in-germany-720p-en.mp4'];
+          const assets=new Map();
+          for(const name of names) assets.set('/assets/video/'+name,{bytes:await readFile('assets/video/'+name),mime:'video/mp4'});
+          assets.set('/assets/audio/de/qa-synthetic.mp3',{bytes:await readFile('/tmp/jc-split-sample.mp3'),mime:'audio/mpeg'});
+          const sw=await readFile('germany/app-worker.js');
+          let mediaOrigin,siteOrigin;
+          const media=http.createServer((req,res)=>{
+            const url=new URL(req.url,mediaOrigin), a=assets.get(url.pathname);
+            res.setHeader('Access-Control-Allow-Origin','*');
+            res.setHeader('Access-Control-Allow-Methods','GET, HEAD, OPTIONS');
+            res.setHeader('Access-Control-Allow-Headers','Range');
+            res.setHeader('Access-Control-Expose-Headers','Content-Range, Accept-Ranges, Content-Length, X-QA-Query');
+            res.setHeader('X-QA-Query',url.search||'-');
+            res.setHeader('Cache-Control','no-store');
+            if(req.method==='OPTIONS'){res.writeHead(204);return res.end();}
+            if(!a){res.writeHead(404);return res.end();}
+            if(!['GET','HEAD'].includes(req.method)){res.writeHead(405);return res.end();}
+            let start=0,end=a.bytes.length-1,status=200;
+            if(req.headers.range){
+              const m=/^bytes=(\d*)-(\d*)$/.exec(req.headers.range);
+              if(m && (m[1]||m[2])){
+                if(!m[1]){start=Math.max(0,a.bytes.length-Number(m[2]));}
+                else {start=Number(m[1]);if(m[2])end=Math.min(end,Number(m[2]));}
+                status=206;
+              } else {res.writeHead(416,{'Content-Range':'bytes */'+a.bytes.length});return res.end();}
+              if(start>end||start>=a.bytes.length){res.writeHead(416,{'Content-Range':'bytes */'+a.bytes.length});return res.end();}
+            }
+            const headers={'Content-Type':a.mime,'Content-Length':end-start+1,'Accept-Ranges':'bytes'};
+            if(status===206)headers['Content-Range']='bytes '+start+'-'+end+'/'+a.bytes.length;
+            res.writeHead(status,headers);
+            res.end(req.method==='HEAD'?undefined:a.bytes.subarray(start,end+1));
+          });
+          const site=http.createServer((req,res)=>{
+            const url=new URL(req.url,siteOrigin);
+            res.setHeader('Cache-Control','no-store');
+            if(assets.has(url.pathname)){
+              if(!['GET','HEAD'].includes(req.method)){res.writeHead(405);return res.end();}
+              res.writeHead(307,{Location:mediaOrigin+url.pathname+url.search});return res.end();
+            }
+            if(url.pathname==='/germany/app-worker.js'){res.writeHead(200,{'Content-Type':'text/javascript'});return res.end(sw);}
+            if(/^\/germany\/(ja|en)\/$/.test(url.pathname)){
+              res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Content-Security-Policy':"default-src 'self'; connect-src 'self' "+mediaOrigin+"; media-src 'self' "+mediaOrigin+"; worker-src 'self'"});
+              return res.end('<!doctype html><meta charset="utf-8"><title>Local media QA</title><video muted playsinline></video><audio muted></audio>');
+            }
+            res.writeHead(404);res.end();
+          });
+          const listen=s=>new Promise((resolve,reject)=>{s.once('error',reject);s.listen(0,'127.0.0.1',()=>resolve('http://127.0.0.1:'+s.address().port));});
+          try {
+            mediaOrigin=await listen(media);siteOrigin=await listen(site);
+            for(const [path,a] of assets){
+              const old=siteOrigin+path+'?v=qa';
+              const first=await fetch(old,{redirect:'manual'});assert.equal(first.status,307);assert.equal(first.headers.get('location'),mediaOrigin+path+'?v=qa');
+              const partial=await fetch(old,{headers:{Range:'bytes=0-63'}});
+              assert.equal(partial.status,206);assert.equal(partial.headers.get('content-range'),'bytes 0-63/'+a.bytes.length);assert.equal(partial.headers.get('x-qa-query'),'?v=qa');assert.deepEqual(Buffer.from(await partial.arrayBuffer()),a.bytes.subarray(0,64));
+              const head=await fetch(old,{method:'HEAD'});assert.equal(head.status,200);assert.equal(Number(head.headers.get('content-length')),a.bytes.length);
+              const invalid=await fetch(old,{headers:{Range:'bytes='+a.bytes.length+'-'}});assert.equal(invalid.status,416);
+            }
+            for(const method of ['GET','HEAD'])for(const path of ['/assets/audio/de/unknown.mp3','/assets/video/unknown.mp4','/missing']){
+              assert.equal((await fetch(siteOrigin+path,{method,redirect:'manual'})).status,404);
+            }
+            console.log('HTTP: five allowlisted media, 307/query, exact range bytes, HEAD, 416, unknown 404 PASS');
+            for(const [engine,launcher] of [['chromium',chromium],['webkit',webkit]]){
+              const browser=await launcher.launch({headless:true});
+              try{
+                const page=await browser.newPage();
+                await page.route('**/*',route=>[siteOrigin,mediaOrigin].includes(new URL(route.request().url()).origin)?route.continue():route.abort());
+                for(const lang of ['ja','en']){
+                  await page.goto(siteOrigin+'/germany/'+lang+'/');
+                  await page.evaluate(()=>navigator.serviceWorker.register('/germany/app-worker.js'));
+                  await page.waitForFunction(()=>!!navigator.serviceWorker.controller,null,{timeout:15000});
+                  assert.equal(await page.evaluate(async()=> (await caches.keys()).length),0);
+                  for(const path of [...assets.keys()].filter(p=>p.endsWith('.mp3')||(lang==='en'?p.endsWith('-en.mp4'):!p.endsWith('-en.mp4')))){
+                    const result=await page.evaluate(async ({old,kind})=>{
+                      const el=document.querySelector(kind);el.pause();el.muted=true;el.crossOrigin='anonymous';el.src=old;
+                      const r=await fetch(old+'?v=cors',{headers:{Range:'bytes=0-63'},credentials:'omit'});
+                      const range=r.headers.get('content-range');
+                      if(r.status!==206||!range||!range.startsWith('bytes 0-63/')||(await r.arrayBuffer()).byteLength!==64)throw new Error('CORS range');
+                      await el.play();
+                      await new Promise(r=>setTimeout(r,350));
+                      const start=el.currentTime;
+                      const target=el.duration*.65;
+                      if(!Number.isFinite(target))throw new Error('duration');
+                      el.pause();
+                      const seek=new Promise((resolve,reject)=>{const t=setTimeout(()=>reject(new Error('seek timeout')),10000);el.addEventListener('seeked',()=>{clearTimeout(t);resolve();},{once:true});});
+                      el.currentTime=target;await seek;await el.play();await new Promise(r=>setTimeout(r,250));el.pause();
+                      return {start,target,after:el.currentTime};
+                    },{old:siteOrigin+path,kind:path.endsWith('.mp4')?'video':'audio'});
+                    assert.ok(result.start>0 && result.after>=result.target,'play/seek/resume '+path);
+                    console.log(engine,lang,path,'PASS');
+                  }
+                }
+              }finally{await browser.close();}
+            }
+            console.log('Local split-origin QA PASS; no actual cloud provider, TLS, account, deployment or device Safari verification.');
+          }finally{site.closeAllConnections();media.closeAllConnections();site.close();media.close();}
+          JS
+          node .jc-split-qa.mjs

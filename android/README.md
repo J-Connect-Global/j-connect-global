@@ -27,3 +27,14 @@
 - CIではPowerShell構文と誤ったAPK SHA-256の拒否を検査する。秘密鍵を使う実署名テストではない。
 - Android Developer Consoleの新規Full distributionは25 USD、Limited distributionは無料・招待した50端末まで（個人アカウントのみ）。2027年の世界展開を踏まえ、既存の確認済み開発者アカウントがない場合は無償の一般配布を保証できない。無料PWAを維持する。出典: https://support.google.com/android-developer-console/answer/16640817 および https://developer.android.com/developer-verification/guides
 - Digital Asset Linksは公開証明書のSHA-256を確定してから別PRで公開し、HTTPSでリダイレクトなしのapplication/json応答を検証する。QA鍵は本番に登録しない。
+
+## Digital Asset Links 検証（公開証明書のみ）
+
+正式署名後に公開証明書SHA-256（APKファイルのハッシュとは別）を指定して検証する。
+
+```powershell
+node android/verify-assetlinks.mjs candidate "<公開証明書SHA-256>" "<出力先>/assetlinks.candidate.json"
+node android/verify-assetlinks.mjs live "<公開証明書SHA-256>"
+```
+
+後者は別PRで正規の配信が完了してから実行する。CIは架空の証明書値を用いたfixtureで誤ったpackage・指紋・QA関連付け・リダイレクト・HTTP・MIMEを拒否するだけで、本番への関連付けを変更しない。既存の正規署名・実機TWA確認・開発者登録・一般配布の要件は引き続き必須。

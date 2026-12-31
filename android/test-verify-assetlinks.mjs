@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import { verifyAssetLinks, verifyLiveAssetLinks, normalizeFingerprint, packageName, assetLinksUrl } from './verify-assetlinks.mjs';
+const a = 'AB'.repeat(32), b = 'CD'.repeat(32);
+const statement = (fingerprint = a, name = packageName) => ({relation:['delegate_permission/common.handle_all_urls'],target:{namespace:'android_app',package_name:name,sha256_cert_fingerprints:[normalizeFingerprint(fingerprint)]}});
+assert.equal(normalizeFingerprint(a.toLowerCase()), normalizeFingerprint(a));
+assert.throws(() => normalizeFingerprint('AB:AB'));
+assert.throws(() => normalizeFingerprint(':' + a));
+assert(verifyAssetLinks([statement()], a, {candidate:true}));
+assert(verifyAssetLinks([statement(), statement(b)], a));
+assert.throws(() => verifyAssetLinks([statement(),statement(b)], a, {candidate:true}));
+assert.throws(() => verifyAssetLinks([statement(b)], a));
+assert.throws(() => verifyAssetLinks([statement(a, packageName + '.qa')], a));
+assert.throws(() => verifyAssetLinks([statement(), statement(a, packageName + '.qa')], a));
+assert.throws(() => verifyAssetLinks({statements:[statement()]}, a));
+const mock = (overrides = {}) => async (url, opts) => {
+  assert.equal(url, assetLinksUrl);
+  assert.equal(opts.redirect,'error');
+  return {status:200,url,redirected:false,headers:new Headers({'content-type':'application/json; charset=utf-8'}),json:async()=>[statement()],...overrides};
+};
+assert(await verifyLiveAssetLinks(a,mock()));
+await assert.rejects(verifyLiveAssetLinks(a,mock({status:404})));
+await assert.rejects(verifyLiveAssetLinks(a,mock({redirected:true})));
+await assert.rejects(verifyLiveAssetLinks(a,mock({url:'https://example.com/'})));
+await assert.rejects(verifyLiveAssetLinks(a,mock({headers:new Headers({'content-type':'text/html'})})));
+await assert.rejects(verifyLiveAssetLinks(a,mock({json:async()=>[statement(b)]})));
+console.log('Digital Asset Links gate: positive and fail-closed cases passed (fixtures only; no live request).');

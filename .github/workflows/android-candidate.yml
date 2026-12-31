@@ -38,6 +38,11 @@ jobs:
       - name: Validate owner signing script without keys
         shell: pwsh
         run: ./android/test-sign-release.ps1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify Digital Asset Links release gate with fixtures
+        run: node android/test-verify-assetlinks.mjs
       - name: Check existing runner SDK
         run: |
           set -euo pipefail

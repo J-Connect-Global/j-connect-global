@@ -22,7 +22,9 @@ export function mount({ groups, dialog, toolbar, fit, showImage, enhanceTrigger,
 
   let photos = [];
   let position = 0;
+  let selectedTrigger;
   function select(trigger) {
+    selectedTrigger = trigger;
     const group = trigger?.closest('.is-gallery-ready[data-article-gallery]');
     photos = group ? [...group.querySelectorAll('a.article-inline-image-zoom')] : [];
     position = photos.indexOf(trigger);
@@ -79,6 +81,9 @@ export function mount({ groups, dialog, toolbar, fit, showImage, enhanceTrigger,
     }
     group.classList.add('is-gallery-ready');
     group.append(template.content);
+    if (dialog.open && selectedTrigger?.closest('[data-article-gallery]') === group) {
+      select(selectedTrigger);
+    }
   }
 
   if ('IntersectionObserver' in window) {

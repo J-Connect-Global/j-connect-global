@@ -1,0 +1,19 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="620" height="398" viewBox="0 0 620 398" role="img" aria-labelledby="title description">
+  <title id="title">Choose a Kermeter walk</title>
+  <desc id="description">The Kermeter rest area offers a 1.5 km boardwalk loop, shown left, or a 5.4 km round trip to the viewpoint, shown right. This is a choice diagram.</desc>
+  <rect x="8" y="8" width="604" height="382" rx="18" fill="#eff3f9" stroke="#30455b" stroke-width="4"/>
+  <rect x="87" y="30" width="446" height="78" rx="14" fill="#dbe9f5" stroke="#2b5d77" stroke-width="3"/>
+  <path d="M310 108v47m0 0H147v39m163-39h163v39" fill="none" stroke="#2b5d77" stroke-width="5"/>
+  <path d="M137 181l10 13 10-13m306 0 10 13 10-13" fill="none" stroke="#2b5d77" stroke-width="5" stroke-linecap="round"/>
+  <rect x="29" y="197" width="242" height="151" rx="15" fill="#deebe1" stroke="#32644d" stroke-width="3"/>
+  <rect x="349" y="197" width="242" height="151" rx="15" fill="#e1ecf5" stroke="#2b5d77" stroke-width="3"/>
+  <g font-family="system-ui, sans-serif" fill="#142d3f" font-size="29" text-anchor="middle" font-weight="700">
+    <text x="310" y="80">Kermeter rest area</text>
+    <text x="150" y="242">Boardwalk loop</text>
+    <text x="150" y="287">1.5 km</text>
+    <text x="150" y="326">See the forest</text>
+    <text x="470" y="242">Viewpoint walk</text>
+    <text x="470" y="287">5.4 km</text>
+    <text x="470" y="326">Lake view</text>
+  </g>
+</svg>

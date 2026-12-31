@@ -57,6 +57,8 @@ official_sources:
 
 :::travel-atlas-map
 
+冬は同じ距離でも明るい時間に回れる範囲が狭くなります。景色を楽しむ場所を先に一つ選び、日没前に歩く区間と暗くなってから駅へ戻る区間を分けて計画しましょう。
+
 ## 1. デュイスブルク北景観公園｜明るいうちに見た高炉を夜にもう一度 [Google マップ](https://www.google.com/maps/search/?api=1&query=51.4825402%2C6.7820988)
 
 :::photo-gallery

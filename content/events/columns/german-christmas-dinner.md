@@ -41,6 +41,7 @@ official_sources:
     url: "https://sac748263c4018983.jimcontent.com/download/version/1764063468/module/16747361422/name/Preisliste%2BEndkunden%2BHerbst%2BWinter%2Bab%2BKW%2B48.pdf"
   - title: "連邦リスク評価研究所｜鶏肉などの加熱（2026年12月26日確認）"
     url: "https://www.bfr.bund.de/fragen-und-antworten/thema/campylobacter-der-durchfall-erreger-findet-sich-oft-auf-gefluegelfleisch/"
+meta_title: "ドイツのクリスマス料理｜イブのポテトサラダと祝日の献立"
 ---
 
 # ドイツのクリスマス料理｜イブのポテトサラダと祝日のガチョウ、家庭の献立と買い物
@@ -50,6 +51,8 @@ official_sources:
 ## 24日の夕食と25・26日のごちそうは分けて考える
 
 ドイツ食品連盟がCiveyに委託した2022年の調査では、イブにポテトサラダとソーセージを予定していた人は30％。一方、祝日の食卓ではガチョウなどの家禽が好まれました。ラクレットやフォンデュを囲む家庭もあり、料理は家庭によって違います。
+
+人数が少ない家庭は、24日の夕食と25日の主菜を別々に考えると準備がしやすくなります。付け合わせや翌日の食卓でも使える食材を先に決めておくと、買い物の量を見積もりやすくなります。
 
 ## 人数と調理時間で選ぶ、三つの献立
 

@@ -80,6 +80,7 @@ image: "/assets/img/events/duesseldorf-carnival-2026-27-guide.webp"
 image_alt: "海洋プラスチックごみの削減を訴える幕と青い波の山車に乗った人々"
 image_caption: "海のプラスチックごみをテーマにした山車。デュッセルドルフのバラの月曜日（2018年）"
 image_credit: "@infozentrale / Wikimedia Commons / CC0"
+meta_title: "デュッセルドルフのカーニバル2027｜2月6〜8日の行列・ローゼンモンタークと会場"
 ---
 
 # デュッセルドルフのカーニバル2026/27｜ホッペディッツの目覚めから、風刺の山車が進むバラの月曜日まで
@@ -104,6 +105,8 @@ image_credit: "@infozentrale / Wikimedia Commons / CC0"
 時刻はすべてドイツの現地時間です。1月7日のテレビ収録（TV-Sitzung）は18時、2月8日の市庁舎前の観覧席は10時15分に開場します。料金は主催者の販売ページに掲載された金額です。旧市街の一部では、2月4日朝から翌朝までと、7日正午から9日早朝まで、屋外でのガラス容器の持ち込みと使用が禁止されます。
 
 [カーニバル委員会の日程](https://www.helau.cc/de/pages/veranstaltungen-3) · [テレビ収録の席と料金](https://www.helau.cc/de/ticketshop/events/30-135b50-tv-sitzung-2027) · [市庁舎の観覧席](https://www.helau.cc/de/ticketshop/events/31-d7c742-rosenmontag-tribune-2027) · [ガラス容器の規制と区域図（PDF）](https://www.duesseldorf.de/fileadmin/Amt13/bekanntmachungen/2026/26_12/AV_Glasverbot_Karneval_2027_unterschrieben_web_bf.pdf)
+
+2月の週末から月曜まで出かける場合は、子ども向けの行列、日曜の街歩き、月曜の山車のうち何を優先するか決め、集合場所と離脱経路を日ごとに設定してください。規制区域や当日の交通案内は変更されることがあるため、出発前に公式情報を確認しましょう。
 
 ## 週末のケーニヒスアレー｜土曜は子どもパレード、日曜は仮装で街歩き
 

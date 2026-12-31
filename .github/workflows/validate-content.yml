@@ -59,6 +59,18 @@ jobs:
       - name: Run deterministic validation contract
         run: npm run validate
 
+      - name: Inventory article body lengths
+        run: node scripts/validate-article-length.mjs --report > "${{ runner.temp }}/article-length-audit.json"
+
+      - name: Save article body length audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: article-length-audit
+          path: ${{ runner.temp }}/article-length-audit.json
+          if-no-files-found: ignore
+          retention-days: 7
+
       - name: Inventory published in-body article images
         run: node scripts/audit-inline-images.mjs --out "${{ runner.temp }}/inline-image-inventory.json"
 

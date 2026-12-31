@@ -45,6 +45,8 @@ official_sources: [{"title":"Verbraucherzentrale：Goldene Regeln für sicheres 
 | Mindestgeldeingang（最低入金額） | Wie hoch muss der monatliche Geldeingang sein? | 毎月いくら以上の入金が必要ですか。 |
 | zusätzliche Gebühren（追加料金） | Können Sie mir die Gebühren schriftlich nennen? | 手数料を書面で教えていただけますか。 |
 
+毎月の料金とカードの費用を別々に尋ねる練習をしましょう。「Was kostet das Konto im Monat? Und kostet die Karte zusätzlich etwas?」（口座は月いくらで、カードの追加料金はありますか）なら、合計費用を理解するための確認にもなります。
+
 ## 会話例1：窓口で口座開設を申し込む
 
 | 話す人 | ドイツ語 | 日本語 |

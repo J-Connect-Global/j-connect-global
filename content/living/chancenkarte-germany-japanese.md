@@ -16,7 +16,7 @@ image: "/assets/img/living/chancenkarte-germany-japanese.webp"
 image_alt: "ドイツのオフィス街を仕事の面接に向かって歩く求職者"
 image_caption: "AI生成の編集イメージ。ドイツのオフィス街を仕事の面接に向かって歩く求職者。"
 image_credit: "J-Connect"
-related_articles: ["germany-visa-types-japanese", "eu-blue-card-germany", "working-holiday-germany", "residence-permit-renewal-germany", "health-insurance-guide"]
+related_articles: ["job-seeker-german-route", "germany-visa-types-japanese", "eu-blue-card-germany", "working-holiday-germany", "residence-permit-renewal-germany", "health-insurance-guide"]
 official_sources:
   - title: "滞在法第20a条：チャンスカード"
     url: "https://www.gesetze-im-internet.de/aufenthg_2004/__20a.html"
@@ -70,6 +70,8 @@ official_sources:
 :::
 
 ![ドイツの街で応募の準備を確認する求職者](/assets/images/living/chancenkarte-germany-japanese-scene-20261202.webp "AI生成の編集イメージ。ドイツの街で応募の準備を確認する求職者。")
+
+まず卒業証明書と職歴を時系列に並べ、学歴・資格を証明できる書類と職歴を証明する書類を分けます。専門人材のルートと点数制のどちらに当てはまるかは、申請時点の公式チェックで確認しましょう。
 
 ## 条件1：専門人材なら点数は不要
 

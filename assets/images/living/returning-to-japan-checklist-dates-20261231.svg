@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="450" viewBox="0 0 640 450" role="img" aria-labelledby="title description">
+  <title id="title">二つの届出、二つの基準日</title><desc id="description">ドイツの退去日を基準とする届出の窓と、日本で住所を定めた日から14日以内の転入届を示す比較図。</desc>
+  <rect width="640" height="450" rx="20" fill="#eff5f8"/>
+  <g font-family="system-ui, sans-serif" fill="#143346">
+    <text x="34" y="58" font-size="35" font-weight="750">二つの届出、二つの基準日</text>
+    <text x="34" y="124" font-size="32" font-weight="650">ドイツ｜住民登録の抹消</text>
+    <path d="M56 185H584" stroke="#22627d" stroke-width="5"/>
+    <path d="M56 173v24m220-24v24m308-24v24" stroke="#22627d" stroke-width="5"/>
+    <text x="34" y="231" font-size="25">退去の1週間前</text>
+    <text x="276" y="231" font-size="25" text-anchor="middle">退去日</text>
+    <text x="608" y="231" font-size="25" text-anchor="end">退去後2週間まで</text>
+    <text x="34" y="302" font-size="32" font-weight="650">日本｜転入届</text>
+    <path d="M56 337H584l-13-10m13 10-13 10" stroke="#22627d" stroke-width="5" fill="none"/>
+    <text x="34" y="389" font-size="25">新しい住所を定めた日</text>
+    <text x="608" y="389" font-size="25" text-anchor="end">転入の日から14日以内</text>
+    <text x="34" y="430" font-size="17">出典：連邦住民登録法§17・住民基本台帳法第22条</text>
+  </g>
+</svg>

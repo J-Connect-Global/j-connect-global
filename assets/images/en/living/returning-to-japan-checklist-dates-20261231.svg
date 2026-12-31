@@ -1,0 +1,18 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="640" height="450" viewBox="0 0 640 450" role="img" aria-labelledby="title description">
+  <title id="title">Two filings, two reference dates</title><desc id="description">Diagram comparing the German filing window around the date you move out with the 14-day period after you establish residence in Japan.</desc>
+  <rect width="640" height="450" rx="20" fill="#eff5f8"/>
+  <g font-family="system-ui, sans-serif" fill="#143346">
+    <text x="34" y="58" font-size="35" font-weight="750">Two filings, two reference dates</text>
+    <text x="34" y="124" font-size="32" font-weight="650">Germany | Deregistration</text>
+    <path d="M56 185H584" stroke="#22627d" stroke-width="5"/>
+    <path d="M56 173v24m220-24v24m308-24v24" stroke="#22627d" stroke-width="5"/>
+    <text x="34" y="231" font-size="25">1 week before</text>
+    <text x="276" y="231" font-size="25" text-anchor="middle">Move-out day</text>
+    <text x="608" y="231" font-size="25" text-anchor="end">2 weeks after</text>
+    <text x="34" y="302" font-size="32" font-weight="650">Japan | Address registration</text>
+    <path d="M56 337H584l-13-10m13 10-13 10" stroke="#22627d" stroke-width="5" fill="none"/>
+    <text x="34" y="389" font-size="25">Establish residence</text>
+    <text x="608" y="389" font-size="25" text-anchor="end">Within 14 days</text>
+    <text x="34" y="430" font-size="17">Sources: BMG §17 and Japan’s Basic Resident Registration Act, Art. 22</text>
+  </g>
+</svg>

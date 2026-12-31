@@ -56,7 +56,8 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
 ]);
 const ARTICLE_SECTION_ALIASES = new Map([
   ['returning-to-japan-checklist', new Map([
-    ['退去の1週間前〜退去後2週間：住民登録の抹消（Abmeldung）', '出発の前後2週間-住民登録の抹消-abmeldung']
+    ['退去の1週間前〜退去後2週間：住民登録の抹消（Abmeldung）', '出発の前後2週間-住民登録の抹消-abmeldung'],
+    ['日本の住所が決まったら：転入届・年金・健康保険', '帰国後14日以内-転入届-年金-健康保険']
   ])],
   ['germany-new-year-2026-27', new Map([
     [

@@ -16,7 +16,7 @@ image: "/assets/img/living/drivers-license-japan-germany.webp"
 image_alt: "ドイツの街に停めた車内で車の鍵と運転免許証を確認する手元"
 image_caption: "AI生成の編集イメージ。ドイツの街に停めた車内で車の鍵と運転免許証を確認する手元。"
 image_credit: "J-Connect"
-related_articles: ["buying-registering-car-germany", "winter-tires-germany-2026", "returning-to-japan-checklist"]
+related_articles: ["germany-digital-driving-licence-december-2026", "buying-registering-car-germany", "winter-tires-germany-2026", "returning-to-japan-checklist"]
 official_sources:
   - title: "運転免許規則 別表11（試験を免除する国の一覧）"
     url: "https://www.gesetze-im-internet.de/fev_2010/anlage_11.html"
@@ -53,6 +53,8 @@ official_sources:
 6か月を過ぎても運転を続けるには、ドイツの免許への切り替えが必要です。6か月は「申請期限」ではなく、日本の免許で運転できる期間です。申請中でも6か月を過ぎれば、ドイツの免許を受け取るまで運転しないでください。
 
 ドイツでの通常の居所が合計12か月を超えないと証明できる場合、申請により運転可能期間を最大6か月延長できる規定があります。短期赴任などで使えるかは、期限前にFührerscheinstelleへ確認します。
+
+申請の前に免許証の有効期限を確認し、入国日や住み始めた日を示す記録も整理しましょう。翻訳や原本の扱いは自治体で確認する項目なので、予約時に求められる形式を確かめてから準備します。
 
 ## ドイツの免許への切り替えの手順
 

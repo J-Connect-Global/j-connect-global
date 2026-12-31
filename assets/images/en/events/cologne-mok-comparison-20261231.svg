@@ -1,0 +1,17 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="440" height="448" viewBox="0 0 440 448" role="img" aria-labelledby="title desc">
+  <title id="title">Three ways to look at art</title>
+  <desc id="desc">Choose a question about shape, material or use, then compare two works.</desc>
+  <rect x="3" y="3" width="434" height="442" rx="19" fill="#f2f5ef" stroke="#2b493e" stroke-width="3"/>
+  <g font-family="system-ui, sans-serif" fill="#172e28" text-anchor="middle">
+    <text x="220" y="49" font-size="29" font-weight="700">Three ways to look at art</text>
+    <rect x="24" y="73" width="392" height="96" rx="14" fill="#f8eee3" stroke="#37564a" stroke-width="2"/>
+    <text x="220" y="113" font-size="26" font-weight="700">Shape: a horse’s stance</text>
+    <text x="220" y="146" font-size="23">Look at hooves and mane</text>
+    <rect x="24" y="191" width="392" height="96" rx="14" fill="#e5f0e2" stroke="#37564a" stroke-width="2"/>
+    <text x="220" y="231" font-size="26" font-weight="700">Material: lacquer</text>
+    <text x="220" y="264" font-size="23">Look at sheen and pattern</text>
+    <rect x="24" y="309" width="392" height="96" rx="14" fill="#e8eef5" stroke="#37564a" stroke-width="2"/>
+    <text x="220" y="349" font-size="26" font-weight="700">Use: Buddhist figures</text>
+    <text x="220" y="382" font-size="23">Look at hands and distance</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="448" viewBox="0 0 440 448" lang="ja" xml:lang="ja" role="img" aria-labelledby="title desc">
+  <title id="title">一つの作品を比べて見る</title>
+  <desc id="desc">形、素材、使われた場面から問いを一つ選び、作品を二点比べる。</desc>
+  <rect x="3" y="3" width="434" height="442" rx="19" fill="#f2f5ef" stroke="#2b493e" stroke-width="3"/>
+  <g font-family="system-ui, sans-serif" fill="#172e28" text-anchor="middle">
+    <text x="220" y="49" font-size="29" font-weight="700">一つの作品を比べて見る</text>
+    <rect x="24" y="73" width="392" height="96" rx="14" fill="#f8eee3" stroke="#37564a" stroke-width="2"/>
+    <text x="220" y="113" font-size="26" font-weight="700">形｜馬の姿勢</text>
+    <text x="220" y="146" font-size="23">足とたてがみを見る</text>
+    <rect x="24" y="191" width="392" height="96" rx="14" fill="#e5f0e2" stroke="#37564a" stroke-width="2"/>
+    <text x="220" y="231" font-size="26" font-weight="700">素材｜漆の表面</text>
+    <text x="220" y="264" font-size="23">反射と模様を見る</text>
+    <rect x="24" y="309" width="392" height="96" rx="14" fill="#e8eef5" stroke="#37564a" stroke-width="2"/>
+    <text x="220" y="349" font-size="26" font-weight="700">使い方｜仏教の像</text>
+    <text x="220" y="382" font-size="23">手と人との距離を見る</text>
+  </g>
+</svg>

@@ -52,6 +52,8 @@ const steps = [
   ["Production parity markers", "scripts/validate-production-parity.mjs"],
   ["Pages size reporting", "scripts/test-pages-size.mjs"],
   ["Build Pages artifact", "scripts/build-pages-artifact.mjs", "--site-dir", "_site"],
+  ["Article length boundaries", "scripts/test-article-length.mjs"],
+  ["Bilingual article minimum", "scripts/validate-article-length.mjs"],
   ["Artifact site identity", "scripts/validate-site-identity.mjs", "--site-dir", "_site"],
   ["Crawler-first public list snapshots", "scripts/test-public-list-snapshots.mjs", "--site-dir", "_site"],
   ["Public detail generation", "scripts/test-public-detail-generation.mjs", "--site-dir", "_site"],

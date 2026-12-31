@@ -109,6 +109,40 @@ for (const edition of ['ja', 'en']) {
     await expect(more).toBeFocused();
   });
 
+  test('Inline guide enables photo navigation after a slow gallery load (' + edition + ')', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 900 });
+    await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+    let releaseGallery;
+    const galleryAllowed = new Promise(resolve => { releaseGallery = resolve; });
+    await page.route('**/assets/js/guide-gallery.js', async route => {
+      await galleryAllowed;
+      await route.continue();
+    });
+
+    try {
+      const response = await page.goto('/germany/' + edition + '/living/nrw-winter-scenic-day-trips/', { waitUntil: 'domcontentloaded' });
+      expect(response.ok()).toBe(true);
+      const firstPhoto = page.locator('a.article-inline-image-zoom[href$="/duisburg-night-furnace.webp"]');
+      await expect(firstPhoto).toHaveAttribute('aria-haspopup', 'dialog');
+      await firstPhoto.click();
+      const dialog = page.locator('#jc-article-image-dialog');
+      const photo = dialog.locator('img');
+      await expect(photo).toHaveAttribute('src', /duisburg-night-furnace\.webp$/);
+      const next = dialog.getByRole('button', { name: edition === 'ja' ? '次の写真' : 'Next photo' });
+      await expect(next).toBeHidden();
+
+      releaseGallery();
+      await next.click();
+      await expect(photo).toHaveAttribute('src', /nrw-winter-duisburg-02\.webp$/);
+      await expect(photo).toBeVisible();
+      await page.keyboard.press('Escape');
+      await expect(dialog).toBeHidden();
+      await expect(firstPhoto).toBeFocused();
+    } finally {
+      releaseGallery();
+    }
+  });
+
   test('Shared lightbox uses original SVG and handles a missing image (' + edition + ')', async ({ page, context }) => {
     test.setTimeout(60_000);
     await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));

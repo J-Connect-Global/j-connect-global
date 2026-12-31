@@ -1,23 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="441" viewBox="0 0 640 441" role="img" aria-labelledby="title description">
-  <title id="title">手持ちから掃除を組み立てる</title>
-  <desc id="description">場所を一つ選び、手持ちの道具とラベルを確かめ、足りないものだけを買う流れ。</desc>
-  <rect x="0" y="0" width="640" height="441" rx="16" fill="#f3f7f6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">道具を場所ごとに分ける</title>
+  <desc id="description">洗面台と台所の流し台、それぞれに違う形の目印を付けた布を一枚ずつ配した模式図。</desc>
+  <rect width="640" height="360" rx="16" fill="#f3f7f6"/>
+  <rect x="28" y="77" width="278" height="243" rx="12" fill="#ffffff" stroke="#79968b" stroke-width="2"/>
+  <rect x="334" y="77" width="278" height="243" rx="12" fill="#ffffff" stroke="#79968b" stroke-width="2"/>
+  <path d="M54 209h140c-5 24-23 45-70 45-47 0-65-21-70-45Z" fill="#e1eee9" stroke="#28413a" stroke-width="3"/>
+  <path d="M110 204v-30c0-16 29-19 29 3" fill="none" stroke="#28413a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M359 195h132v58H359z" fill="#e1eee9" stroke="#28413a" stroke-width="3"/><path d="M374 209h101v30H374z" fill="#ffffff" stroke="#527b6e" stroke-width="2"/>
+  <path d="M422 193v-21c0-17 30-18 30 3" fill="none" stroke="#28413a" stroke-width="5" stroke-linecap="round"/>
+  <rect x="211" y="228" width="63" height="62" rx="5" fill="#ffffff" stroke="#2b6655" stroke-width="3"/>
+  <path d="M221 247h43m-43 12h43m-43 12h43" fill="none" stroke="#2b6655" stroke-width="4" stroke-linecap="round"/>
+  <rect x="519" y="228" width="63" height="62" rx="5" fill="#ffffff" stroke="#2b6655" stroke-width="3"/>
+  <path d="M536 245v1m14-1v1m14-1v1m-28 13v1m14-1v1m14-1v1m-28 13v1m14-1v1m14-1v1" fill="none" stroke="#2b6655" stroke-width="5" stroke-linecap="round"/>
   <g font-family="system-ui, sans-serif" fill="#142e2a">
-    <text x="32" y="48" font-size="32" font-weight="700">手持ちから掃除を組み立てる</text>
-    <rect x="26" y="72" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
-    <circle cx="59" cy="100" r="16" fill="#195347"/>
-    <text x="59" y="107" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-    <text x="86" y="108" font-size="26" font-weight="700">今日片づける場所を選ぶ</text>
-    <text x="86" y="142" font-size="23">浴室・窓・台所を一度に広げない</text>
-    <rect x="26" y="181" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
-    <circle cx="59" cy="209" r="16" fill="#195347"/>
-    <text x="59" y="216" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-    <text x="86" y="217" font-size="26" font-weight="700">道具とラベルを確認</text>
-    <text x="86" y="251" font-size="23">使える素材と使う道具を照合</text>
-    <rect x="26" y="290" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
-    <circle cx="59" cy="318" r="16" fill="#195347"/>
-    <text x="59" y="325" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-    <text x="86" y="326" font-size="26" font-weight="700">買い足しと片づけ</text>
-    <text x="86" y="360" font-size="23">足りない品だけをメモする</text>
+    <text x="32" y="52" font-size="29" font-weight="700">布を置く二つの場所</text>
+    <text x="54" y="146" font-size="24" font-weight="600">浴室の洗面台</text>
+    <text x="361" y="146" font-size="24" font-weight="600">台所の流し台</text>
   </g>
 </svg>

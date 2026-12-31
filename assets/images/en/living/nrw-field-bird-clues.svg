@@ -1,23 +1,16 @@
-<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="640" height="441" viewBox="0 0 640 441" role="img" aria-labelledby="title description">
-  <title id="title">Clues to identify a distant bird</title>
-  <desc id="description">Compare clues for blackbirds on grass, tits in branches and coots on ponds.</desc>
-  <rect x="0" y="0" width="640" height="441" rx="16" fill="#f3f7f6"/>
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Head of a coot</title>
+  <desc id="description">Side-view diagram of the white frontal shield directly above the bill.</desc>
+  <rect width="640" height="360" rx="16" fill="#f3f7f6"/>
+  <path d="M66 331c30-36 68-60 92-86-8-28-10-60 1-87 14-37 47-55 87-55 46 0 80 22 96 58 13 29 5 56-5 80-13 30-29 54-57 90Z" fill="#263e3a"/>
+  <path d="M303 179c-6-21-2-45 8-53 10 5 23 14 29 30l-6 33Z" fill="#fffdf3" stroke="#28413a" stroke-width="2"/>
+  <path d="M301 184c19-7 32-6 40 4l51 26-55 15c-10-2-23-8-36-16Z" fill="#fffdf3" stroke="#28413a" stroke-width="2"/>
+  <circle cx="263" cy="174" r="13" fill="#ab4546"/><circle cx="264" cy="174" r="6" fill="#121d1b"/>
+  <path d="M340 111h-14l-11 38M407 251h-33l-19-35" fill="none" stroke="#527b6e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="315" cy="149" r="4" fill="#195347"/><circle cx="355" cy="216" r="4" fill="#195347"/>
   <g font-family="system-ui, sans-serif" fill="#142e2a">
-    <text x="32" y="48" font-size="32" font-weight="700">Clues to identify a distant bird</text>
-    <rect x="26" y="72" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
-    <circle cx="59" cy="100" r="16" fill="#195347"/>
-    <text x="59" y="107" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-    <text x="86" y="108" font-size="26" font-weight="700">Pauses while walking on grass</text>
-    <text x="86" y="142" font-size="23">Blackbird: size and bill</text>
-    <rect x="26" y="181" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
-    <circle cx="59" cy="209" r="16" fill="#195347"/>
-    <text x="59" y="216" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-    <text x="86" y="217" font-size="26" font-weight="700">Moves quickly through branches</text>
-    <text x="86" y="251" font-size="23">Tits: compare head and belly</text>
-    <rect x="26" y="290" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
-    <circle cx="59" cy="318" r="16" fill="#195347"/>
-    <text x="59" y="325" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-    <text x="86" y="326" font-size="26" font-weight="700">Dark bird swimming on a pond</text>
-    <text x="86" y="360" font-size="23">Coot: white plate above the bill</text>
+    <text x="32" y="52" font-size="29" font-weight="700">Head of a coot</text>
+    <text x="347" y="116" font-size="24" font-weight="600">Frontal shield</text>
+    <text x="418" y="258" font-size="24" font-weight="600">Bill</text>
   </g>
 </svg>

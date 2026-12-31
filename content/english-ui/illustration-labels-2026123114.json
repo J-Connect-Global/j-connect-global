@@ -1,0 +1,34 @@
+{
+  "assets/images/living/hamburg-group-fare-example-20261231.svg": {
+    "大人3人の運賃比較": "Fare comparison for three adults",
+    "本文の通常運賃の例で、大人1日券3枚は24.60ユーロ、グループ券は16.40ユーロ、差額は8.20ユーロ。": "Regular fare example from the article: three adult day tickets cost €24.60, a group day ticket €16.40, a difference of €8.20.",
+    "大人3人・同じ日": "Three adults, one day",
+    "本文の通常運賃": "Regular fare example",
+    "1日券×3枚": "3 day tickets",
+    "24.60€": "€24.60",
+    "グループ券": "Group day ticket",
+    "16.40€": "€16.40",
+    "差額 8.20€": "Difference €8.20",
+    "同じ行程で一緒に利用": "For travelling together",
+    "観光船は別": "Sightseeing boats excluded"
+  },
+  "assets/images/living/berlin-border-reunification-timeline-20261231.svg": {
+    "国境開放と再統一の時系列": "Border opening and reunification",
+    "1961年の壁、1989年11月9日の国境開放、12月22日の門の正式開通、1990年10月3日の再統一、1999年の議事堂のガラスドーム完成を分けて示す。": "Distinguishes the Wall in 1961, the border opening on 9 November 1989, gate reopening on 22 December, German reunification on 3 October 1990 and the glass dome completion in 1999.",
+    "分断から再統一、その後": "Division to reunification",
+    "日付": "Date",
+    "出来事": "Event",
+    "1961年": "1961",
+    "壁が築かれる": "Wall constructed",
+    "1989.11.09": "1989.11.09",
+    "国境開放": "Border opened",
+    "1989.12.22": "1989.12.22",
+    "門の正式開通": "Gate reopened",
+    "1990.10.03": "1990.10.03",
+    "ドイツ再統一": "German reunification",
+    "1999年": "1999",
+    "ガラスドーム完成": "Glass dome completed",
+    "開放・開通・再統一は別の日": "Three separate dates",
+    "②議事堂と③門で確認": "See stops ② and ③"
+  }
+}

@@ -1,0 +1,20 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="640" height="438" viewBox="0 0 640 438" role="img" aria-labelledby="title description">
+  <title id="title">Getting home on New Year’s Eve</title>
+  <desc id="description">Choose a station on the same bank, check services if crossing the river, or join from home if the return is uncertain.</desc>
+  <rect width="640" height="438" rx="18" fill="#edf5f2"/>
+  <g font-family="system-ui, sans-serif" fill="#19362d">
+    <text x="34" y="56" font-size="34" font-weight="700">Getting home on New Year’s Eve</text>
+    <rect x="34" y="86" width="572" height="94" rx="13" fill="#fff"/>
+    <rect x="34" y="199" width="572" height="94" rx="13" fill="#fff"/>
+    <rect x="34" y="312" width="572" height="94" rx="13" fill="#fff"/>
+    <path d="M83 108l26 14-26 14-26-14z" fill="#27624f"/>
+    <path d="M57 247h52m-43-13v26m34-26v26" stroke="#27624f" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M60 357l23-18 23 18v22H60z" fill="#27624f"/>
+    <text x="131" y="124" font-size="33" font-weight="700">Stay on the same bank</text>
+    <text x="131" y="159" font-size="28">Check the station entrance</text>
+    <text x="131" y="237" font-size="33" font-weight="700">Cross the river</text>
+    <text x="131" y="272" font-size="28">Check services and closures</text>
+    <text x="131" y="350" font-size="33" font-weight="700">Return journey uncertain</text>
+    <text x="131" y="385" font-size="28">Enjoy the broadcast at home</text>
+  </g>
+</svg>

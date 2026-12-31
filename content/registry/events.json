@@ -856,8 +856,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-08-01",
-    "updated_at": "2026-12-23",
-    "last_verified": "2026-12-23",
+    "updated_at": "2026-12-31",
+    "last_verified": "2026-12-31",
     "tags": [
       "ケルン",
       "日本美術",
@@ -922,7 +922,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-23",
+      "last_reviewed_at": "2026-12-31",
       "next_review_due": "2027-01-15"
     }
   },

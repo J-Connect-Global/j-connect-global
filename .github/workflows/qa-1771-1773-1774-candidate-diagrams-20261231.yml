@@ -1,0 +1,92 @@
+name: QA only - 1771 1773 1774 candidate diagrams
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-1771-1773-1774-candidate-diagrams-20261231.yml'
+permissions:
+  contents: read
+jobs:
+  candidate:
+    if: github.head_ref == 'qa/1771-1773-1774-candidate-diagrams-20261231'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - pr: 1771
+            ref: 'dc841cdd180ccb253e37aa17eb4bc52127c1f027'
+          - pr: 1773
+            ref: '61807885e5096540edc5a81bce0220821b047e1d'
+          - pr: 1774
+            ref: '4cd3c47e2c5dcd149c11c83422b539e9b899c423'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Geometry and responsive page QA (local candidate)
+        env:
+          CANDIDATE_PR: ${{ matrix.pr }}
+          CANDIDATE_SHA: ${{ matrix.ref }}
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/jc-qa-server.log 2>&1 &
+          trap 'kill $!' EXIT
+          for i in {1..20}; do curl --silent --fail http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFile} from 'node:fs/promises';
+          import {createHash} from 'node:crypto';
+          import {execFileSync} from 'node:child_process';
+          import {chromium} from '@playwright/test';
+          const groups=[{"pr":1771,"ref":"dc841cdd180ccb253e37aa17eb4bc52127c1f027","specs":[{"id":"L044:ja","path":"germany/ja/living/stroller-buying-guide-germany/index.html","asset":"assets/images/living/stroller-boot-fit-three-measures.svg","sha":"af7dbb25ee1475cda14f7ef7cda7e030f2a80c91","assetSha":"61aef22d4ea2995d7fce103d566e4b3d05fc1ae6","lang":"ja"},{"id":"L044:en","path":"germany/en/living/stroller-buying-guide-germany/index.html","asset":"assets/images/en/living/stroller-boot-fit-three-measures.svg","sha":"e7b763fe4b145d174c6a7aade96873b7d96df488","assetSha":"61f9eb6afe39085f223577f7bdc6f21a4142b494","lang":"en"},{"id":"E005:ja","path":"germany/ja/events/family-weekend-events-nrw/index.html","asset":"assets/images/events/family-weekend-activity-decision.svg","sha":"5653845e32b46cb087f7ea00bd67f5246486808d","assetSha":"d2efe9f1d436cfb46052c191be1251bfeaadb8fa","lang":"ja"},{"id":"E005:en","path":"germany/en/events/family-weekend-events-nrw/index.html","asset":"assets/images/en/events/family-weekend-activity-decision.svg","sha":"d5026c59cc0e7c2eab14bfb0a49a6ad55625d05f","assetSha":"3b4f857c394f8443c230bb20d03a448d882ba99c","lang":"en"}]},{"pr":1773,"ref":"61807885e5096540edc5a81bce0220821b047e1d","specs":[{"id":"T023:ja","path":"germany/ja/living/georgia-travel-guide/index.html","asset":"assets/images/living/georgia-base-planning-decision-20261231.svg","sha":"81f4a907760c917b1ae08bc7740c388447df2ea8","assetSha":"b3d637e185a247b4c70c5217557481c64c5d90b7","lang":"ja"},{"id":"T023:en","path":"germany/en/living/georgia-travel-guide/index.html","asset":"assets/images/en/living/georgia-base-planning-decision-20261231.svg","sha":"6e660451e593064587be85a3bd68866a6a465700","assetSha":"5703ec97b19214bb99836110b67a3174aa10a380","lang":"en"},{"id":"T027:ja","path":"germany/ja/living/turkey-travel-guide/index.html","asset":"assets/images/living/turkey-example-budget-comparison-20261231.svg","sha":"cfcebd35fec006b8e1a6ee741277832e83438916","assetSha":"808a87b9511c5117e30392e959b56e406a35911b","lang":"ja"},{"id":"T027:en","path":"germany/en/living/turkey-travel-guide/index.html","asset":"assets/images/en/living/turkey-example-budget-comparison-20261231.svg","sha":"e3661bb7a69dd86f4b1b84c635d70592c98bd086","assetSha":"82dac2f21cad24f2de73785f5453b67bf391a0c0","lang":"en"}]},{"pr":1774,"ref":"4cd3c47e2c5dcd149c11c83422b539e9b899c423","specs":[{"id":"C007:ja","path":"germany/ja/events/columns/germany-sunday-rest-shops-closed/index.html","asset":"assets/images/events/sunday-shopping-decision-20261231.svg","sha":"c263d762c05ba28a7896d44f256e4af7e3a9ba62","assetSha":"741622e41a336f7cd571b04f89965190b18ba1a8","lang":"ja"},{"id":"C007:en","path":"germany/en/events/columns/germany-sunday-rest-shops-closed/index.html","asset":"assets/images/en/events/sunday-shopping-decision-20261231.svg","sha":"1c2d1e0b67e59979d6123d2ddd3924eb33140c5b","assetSha":"d7e1f58849386a51ad56e4c7aa5630570d4d4700","lang":"en"},{"id":"G001:ja","path":"germany/ja/learn-german/appointment-phrase/index.html","asset":"assets/images/learn-german/appointment-reply-next-step-20261231.svg","sha":"dd6cb1e05a63026cc80f9bec65532e5cd7677006","assetSha":"75a71091918d12e3bd97033d310cb125cc0ae189","lang":"ja"},{"id":"G001:en","path":"germany/en/learn-german/appointment-phrase/index.html","asset":"assets/images/en/learn-german/appointment-reply-next-step-20261231.svg","sha":"1954513a217489b5a3c80e767bdc0f2235f7b5b9","assetSha":"6658c71692cb9be841b1f211d68c20e2d45be0c6","lang":"en"}]}];
+          const group=groups.find(x=>String(x.pr)===process.env.CANDIDATE_PR);
+          assert(group);assert.equal(group.ref,process.env.CANDIDATE_SHA);assert.equal(execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),group.ref);
+          const origin='http://127.0.0.1:8765';
+          const shaBlob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+          const browser=await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
+          const defects=[];let cases=0;
+          try {
+            for(const spec of group.specs){
+              for(const [path,sha] of [[spec.path,spec.sha],[spec.asset,spec.assetSha]]){
+                assert.equal(shaBlob(await readFile(path)),sha,spec.id+' local blob');
+                const response=await fetch(origin+'/'+path);assert(response.ok);assert.equal(shaBlob(Buffer.from(await response.arrayBuffer())),sha,spec.id+' served blob');
+              }
+              const context=await browser.newContext();
+              await context.route('**/*',route=>route.request().url().startsWith(origin+'/')?route.continue():route.abort());
+              try{
+                const svg=await context.newPage();await svg.goto(origin+'/'+spec.asset,{waitUntil:'load'});await svg.evaluate(()=>document.fonts.ready);
+                const info=await svg.evaluate(()=>{const v=document.documentElement.viewBox.baseVal;return {w:v.width,h:v.height,x:v.x,y:v.y,desc:!!document.querySelector('desc')?.textContent,texts:[...document.querySelectorAll('svg text')].map(e=>{const b=e.getBBox();return {s:e.textContent.trim(),x:b.x,y:b.y,w:b.width,h:b.height,fs:parseFloat(getComputedStyle(e).fontSize)}})}});await svg.close();
+                assert(info.w>0&&info.h>0&&info.desc&&info.texts.length>0);
+                const outside=info.texts.filter(t=>t.x<info.x-1||t.y<info.y-1||t.x+t.w>info.x+info.w+1||t.y+t.h>info.y+info.h+1);
+                const overlaps=[];for(let i=0;i<info.texts.length;i++)for(let j=i+1;j<info.texts.length;j++){const a=info.texts[i],b=info.texts[j];if(a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y)overlaps.push([a.s,b.s]);}
+                console.log('SVG_GEOMETRY',JSON.stringify({id:spec.id,outside,overlaps,desc:info.desc}));if(outside.length||overlaps.length)defects.push({id:spec.id,outside,overlaps});
+                for(const width of [320,390,768,1440]){
+                  const page=await context.newPage();await page.setViewportSize({width,height:900});
+                  try{
+                    const rr=await page.goto(origin+'/'+spec.path,{waitUntil:'domcontentloaded'});assert(rr?.ok());
+                    const fig=page.locator('.article-body img[src="/'+spec.asset+'"]');assert.equal(await fig.count(),1,spec.id+' image count');
+                    await fig.scrollIntoViewIfNeeded();await fig.evaluate(e=>e.decode());await page.evaluate(()=>document.fonts.ready);
+                    const dim=await fig.evaluate(e=>({w:e.getBoundingClientRect().width,h:e.getBoundingClientRect().height,nw:e.naturalWidth,nh:e.naturalHeight,alt:e.alt,zoom:e.closest('a')?.getAttribute('href'),caption:e.closest('figure')?.querySelector('figcaption')?.textContent?.trim(),lang:document.documentElement.lang,scroll:document.documentElement.scrollWidth}));
+                    assert(dim.w>0&&dim.h>0&&dim.nw>0&&dim.nh>0&&dim.alt&&dim.caption&&dim.lang===spec.lang&&dim.zoom==='/'+spec.asset,spec.id+' figure details');
+                    const min=Math.min(...info.texts.map(t=>t.fs*dim.w/info.w));console.log('FIGURE_RENDER',JSON.stringify({id:spec.id,width,renderW:dim.w,min,scroll:dim.scroll}));
+                    if((width===320||width===390)&&min<12)defects.push({id:spec.id,width,min});if(dim.scroll>width+1)defects.push({id:spec.id,width,scroll:dim.scroll});cases++;
+                  }finally{await page.close();}
+                }
+              }finally{await context.close();}
+            }
+          }finally{await browser.close();}
+          console.log('CANDIDATE_QA_RESULT',JSON.stringify({pr:group.pr,head:group.ref,cases,defects}));
+          assert.equal(cases,16);assert.equal(defects.length,0,'Review defects; do not publish until fixed');
+          JS

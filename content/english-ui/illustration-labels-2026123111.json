@@ -1,0 +1,14 @@
+{
+  "assets/images/learn-german/news-reading-four-checks.svg": {
+    "ニュースを4つの欄で整理": "Four checks for reading news",
+    "公開日と予定日、発表元、本文の根拠、確認できない点を分けるニュース読解の図。": "News-reading diagram separating publication and event dates, the source, textual evidence and what remains unconfirmed.",
+    "日付": "Dates",
+    "公開日と実施日を分ける": "Publication vs event date",
+    "発表元": "Source",
+    "誰の発表・発言かを確認": "Who made the statement?",
+    "根拠": "Evidence",
+    "本文の該当語句を抜き出す": "Find the supporting words",
+    "不明点": "Unknowns",
+    "原情報で何を調べるか": "What still needs checking?"
+  }
+}

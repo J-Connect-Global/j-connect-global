@@ -1,0 +1,22 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="640" height="438" viewBox="0 0 640 438" role="img" aria-labelledby="title description">
+  <title id="title">Which bank is your station on?</title>
+  <desc id="description">Not to scale. The RB26 serves Bacharach ④ and St. Goar ⑦ on the left bank. St. Goarshausen ⑧ is on the right bank.</desc>
+  <rect width="640" height="438" rx="18" fill="#eaf4ed"/>
+  <path d="M296 78C280 180 323 239 294 425h92c29-186-14-245 2-347z" fill="#c6e4ee"/>
+  <path d="M337 347l4-98m-13 13 13-16 12 16" stroke="#24657a" stroke-width="5" fill="none"/>
+  <path d="M55 175v195" stroke="#265b45" stroke-width="7"/>
+  <circle cx="55" cy="175" r="13" fill="#fff" stroke="#265b45" stroke-width="6"/>
+  <circle cx="55" cy="370" r="13" fill="#fff" stroke="#265b45" stroke-width="6"/>
+  <circle cx="421" cy="157" r="13" fill="#fff" stroke="#746091" stroke-width="6"/>
+  <g font-family="system-ui, sans-serif" fill="#19384b">
+    <text x="34" y="52" font-size="33" font-weight="700">Which bank is your station on?</text>
+    <text x="35" y="113" font-size="29" font-weight="700">Left bank</text>
+    <text x="425" y="113" font-size="29" font-weight="700">Right bank</text>
+    <text x="82" y="179" font-size="28">⑦ St. Goar</text>
+    <text x="82" y="375" font-size="28">④ Bacharach</text>
+    <text x="76" y="264" font-size="28" font-weight="700">RB26</text>
+    <text x="384" y="203" font-size="28">⑧ St. Goarshausen</text>
+    <text x="425" y="246" font-size="28">Opposite bank</text>
+    <text x="336" y="401" font-size="28" text-anchor="middle">Downriver</text>
+  </g>
+</svg>

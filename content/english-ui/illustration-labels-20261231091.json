@@ -1,0 +1,12 @@
+{
+  "assets/images/events/beer-brewing-flavour.svg": {
+    "ビールの味が変わる工程": "Where beer gains its flavour",
+    "麦芽を水と合わせて麦汁を作り、ホップを加えて煮沸した後、冷まして酵母で発酵させる流れ。麦芽は色や香ばしさ、ホップは苦みや香り、酵母は発酵由来の香りに影響する。": "Malt and water produce wort, which is boiled with hops, cooled and fermented with yeast. Malt affects colour and toasted flavours, hops contribute bitterness and aroma, and yeast produces aromas during fermentation.",
+    "麦芽と水で麦汁を作る": "Mash malt to make wort",
+    "色・香ばしさ": "Colour and toasted flavour",
+    "ホップを加え煮沸": "Boil the wort with hops",
+    "苦み・香り": "Bitterness and aroma",
+    "冷まして酵母で発酵": "Cool and ferment",
+    "発酵で生まれる香り": "Aromas from fermentation"
+  }
+}

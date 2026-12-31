@@ -66,6 +66,7 @@ image: "/assets/img/events/berlin-christmas-markets-real-20261206.webp"
 image_alt: "青く照らされたネプチューンの噴水へ続くベルリンのクリスマスマーケットの屋台通り"
 image_caption: "赤の市庁舎前の市場。ネプチューンの噴水へ続く屋台通り（2025年撮影）。"
 image_credit: "Leonhard Lenz"
+meta_title: "ベルリンのクリスマスマーケット2026｜5会場の日程・地図・年末年始の営業"
 ---
 
 # ベルリンのクリスマスマーケット完全ガイド
@@ -92,6 +93,8 @@ image_credit: "Leonhard Lenz"
 ①は月〜金11〜14時に無料で入れますが、**12月24・25・26・31日は対象外**です。12月31日20時からは10 €の別券が必要で、通常の2 €券は20時に失効します。[①主催者の入場案内](https://www.weihnachtsmarkt-berlin.de/faq/)と[年越しイベント](https://www.weihnachtsmarkt-berlin.de/silvester/)を確認してください。
 
 ①の12月24日と③の最終日の開場時刻は、観光案内に別の記載もあるため主催者を優先しています。④の終了日は、現在の主催者・ベルリン市・観光局で2027年1月1日と一致しています。[③主催者の営業日](https://www.berlinerweihnachtszeit.de/oeffnungszeiten/)／[④主催者の営業日](https://schaustellerverband-berlin.de/weihnachtsmarkt-berlin.html)
+
+短時間で回るなら、まず「行きたい日」と「体験したいこと」を決めて日程表で会場を絞りましょう。年末には隣接する広場でも営業終了時刻が異なります。ホテルから会場までの往路に加え、最後に訪れる会場から帰るU-Bahn・S-Bahnの経路も先に保存しておくと、混雑時に予定を組み直せます。
 
 ## どの会場に行くべき？目的別おすすめ
 

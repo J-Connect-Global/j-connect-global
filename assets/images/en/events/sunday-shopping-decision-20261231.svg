@@ -1,0 +1,28 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="720" height="560" viewBox="0 0 720 560" role="img" aria-labelledby="title description">
+  <title id="title">Deciding how to shop on Sunday</title>
+  <desc id="description">Check the relevant shop before leaving, depending on whether you need groceries, bread or medicine.</desc>
+  <rect x="0" y="0" width="720" height="560" rx="20" fill="#edf6f5"/>
+  <g font-family="system-ui, 'Noto Sans', 'Noto Sans JP', sans-serif">
+  <rect x="24" y="24" width="672" height="82" rx="14" fill="#114c55"/>
+  <text x="360" y="75" fill="#ffffff" font-size="32" font-weight="700" text-anchor="middle">Needed today?</text>
+  <text x="180" y="153" fill="#405e61" font-size="28" font-weight="600" text-anchor="middle">What you need</text>
+  <text x="540" y="153" fill="#405e61" font-size="28" font-weight="600" text-anchor="middle">Where to check</text>
+  <rect x="24" y="175" width="312" height="80" rx="12" fill="#ffffff" stroke="#90b4b1" stroke-width="2"/>
+  <rect x="384" y="175" width="312" height="80" rx="12" fill="#d4eae6" stroke="#629b95" stroke-width="2"/>
+  <path d="M346 215 H373 m-10 -10 10 10 -10 10" fill="none" stroke="#316e72" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="225" fill="#18333a" font-size="29" font-weight="600" text-anchor="middle">Groceries, basics</text>
+  <text x="540" y="225" fill="#18333a" font-size="29" font-weight="600" text-anchor="middle">Station shops</text>
+  <rect x="24" y="274" width="312" height="80" rx="12" fill="#ffffff" stroke="#90b4b1" stroke-width="2"/>
+  <rect x="384" y="274" width="312" height="80" rx="12" fill="#d4eae6" stroke="#629b95" stroke-width="2"/>
+  <path d="M346 314 H373 m-10 -10 10 10 -10 10" fill="none" stroke="#316e72" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="324" fill="#18333a" font-size="29" font-weight="600" text-anchor="middle">Bread</text>
+  <text x="540" y="324" fill="#18333a" font-size="29" font-weight="600" text-anchor="middle">Bakeries</text>
+  <rect x="24" y="373" width="312" height="80" rx="12" fill="#ffffff" stroke="#90b4b1" stroke-width="2"/>
+  <rect x="384" y="373" width="312" height="80" rx="12" fill="#d4eae6" stroke="#629b95" stroke-width="2"/>
+  <path d="M346 413 H373 m-10 -10 10 10 -10 10" fill="none" stroke="#316e72" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="423" fill="#18333a" font-size="29" font-weight="600" text-anchor="middle">Medicine</text>
+  <text x="540" y="423" fill="#18333a" font-size="29" font-weight="600" text-anchor="middle">Duty pharmacy</text>
+  <rect x="24" y="478" width="672" height="58" rx="12" fill="#114c55"/>
+  <text x="360" y="515" fill="#ffffff" font-size="25" font-weight="600" text-anchor="middle">Check branch, date and hours before leaving</text>
+  </g>
+</svg>

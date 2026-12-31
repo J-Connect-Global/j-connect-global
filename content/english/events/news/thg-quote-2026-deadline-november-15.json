@@ -1,5 +1,5 @@
 {
-  "ドイツのTHG-Quote 2026｜電気自動車の申告期限は11月15日（日）、休日扱いと手数料 | J-Connect Germany": "Germany's 2026 THG quota: the 15 November deadline for electric car holders and the Sunday rule | J-Connect Germany",
+  "ドイツのTHG-Quote 2026｜電気自動車の申告期限は11月15日（日）、休日扱いと手数料 | J-Connect Germany": "Germany THG Quota 2026: Expired EV Filing Deadline, Fees & Status Checks | J-Connect Germany",
   "ドイツで登録した純電気自動車の2026年分THG-Quoteは、非公開充電の定額推計について法令上の基準日が11月15日です。2026年は日曜日に当たるため、行政手続の一般的な期限延長規定が適用されるかを区別し、公共充電の翌年2月28日、環境庁手数料、仲介事業者の受付期限を整理します。": "Germany's 2026 THG quota for privately charged battery-electric vehicles had a statutory reference date of 15 November. How the Sunday date, public charging deadline, agency fees and broker cut-offs fit together.",
   "ドイツの住宅街で充電器につながれた電気自動車": "An electric vehicle connected to a charging station in a residential area in Germany",
   "電気自動車": "Electric vehicle",
@@ -136,5 +136,6 @@
   "を手がかりに、新旧それぞれの登録日と申請先を別々に記録しておくと、問い合わせの際に混同せずに済みます。": " to log the registration date and application provider for each car separately.",
   "仲介事業者が設けた受付期限は、法令上の期限より早い場合がありました。次回は利用する事業者の締切を先に確認してください。": "Brokers could close applications before the statutory deadline. For the next claim period, check your broker’s cut-off first.",
   "2026年分の定額申告の11月の期限は過ぎました。申請済みの人は、仲介事業者が書類を受け取った日と、連邦環境庁へ提出した日を分けて確認してください。事業者の受付メールだけでは、当局への提出日や入金日までは分かりません。": "The November deadline for the 2026 flat-rate claim has passed. If you already applied, distinguish the date your broker received the documents from the date it submitted them to the Federal Environment Agency. A broker’s receipt alone does not establish the submission or payment date.",
-  "連邦環境庁の申請処理状況": "Federal Environment Agency processing updates"
+  "連邦環境庁の申請処理状況": "Federal Environment Agency processing updates",
+  "すでに申請した人は、登録年、仲介事業者の受付メール、当局への提出・処理状況、契約上の入金条件を一か所にそろえてください。仲介事業者への依頼と当局の審査は区別し、何の手続きが終わっていないのかを事業者の回答や公式案内で確認しましょう。": "If you already applied, collect the registration year, intermediary's acknowledgement, submission or processing status at the authority and payment conditions from your contract. Distinguish the request to the intermediary from official processing and confirm which step is outstanding through the provider or official information."
 }

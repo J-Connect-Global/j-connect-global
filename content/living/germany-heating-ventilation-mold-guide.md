@@ -17,7 +17,7 @@ image: "/assets/img/living/germany-heating-ventilation-mold-guide.webp"
 image_alt: "冬のドイツの住まいでラジエーターの温度を調整する手元"
 image_caption: "AI生成の編集イメージ。実在の人物、施設、店舗の記録ではありません。"
 image_credit: "AI-generated editorial image / J-Connect Global"
-related_articles: ["electricity-internet-contracts-germany", "nebenkostenabrechnung-2025-deadline", "rent-apartment-germany", "nrw-christmas-opening-hours-2026"]
+related_articles: ["germany-heating-costs-renters-2027-outlook", "electricity-internet-contracts-germany", "nebenkostenabrechnung-2025-deadline", "rent-apartment-germany", "nrw-christmas-opening-hours-2026"]
 official_sources:
   - title: "連邦環境庁：正しい暖房と換気"
     url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel"
@@ -56,6 +56,8 @@ official_sources:
 | 3 | ラジエーターの前を空ける、夜は雨戸を閉める | 無料。熱を効率よく室内へ |
 | 4 | 電力計で家電の消費量を把握、まとめ洗い | 手持ちの機器や貸出を活用 |
 | 5 | 年間消費量と単価で電気・ガス契約を比較 | 契約条件次第。まず請求書を確認 |
+
+節約対策を試すなら、変更前と変更後の使用量を、同じ長さの期間で記録してみましょう。暖房費の比較では気温や在宅時間も併せてメモし、快適さと湿度を無理なく維持できたか確認します。室温を我慢して下げるだけでなく、実際の消費量と請求単価のどちらが変わったかを見分けることが重要です。
 
 ## あなたはどのケース？
 

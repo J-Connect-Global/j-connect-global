@@ -16,7 +16,7 @@ image: "/assets/img/living/germany-hands-on-experiences.webp"
 image_alt: "回転するろくろの上で、両手で粘土の壁を引き上げる手元"
 image_caption: "両手で粘土を挟み、器の縁を整える。グレントライテン野外博物館での制作風景で、紹介する教室の写真ではありません（2022年3月）。"
 image_credit: "Kritzolina / Wikimedia Commons / CC BY-SA 4.0"
-related_articles: ["germany-brewery-tours-altbier-koelsch", "germany-bread-guide", "duesseldorf-family-trip", "cologne-family-trip", "germany-winery-tours"]
+related_articles: ["nrw-family-day-trips", "germany-brewery-tours-altbier-koelsch", "germany-bread-guide", "duesseldorf-family-trip", "cologne-family-trip", "germany-winery-tours"]
 official_sources:
   - title: "デュッセルドルフ観光局｜旧市街の醸造所めぐり"
     url: "https://www.visitduesseldorf.de/event/altbier-safari-f763a39bc5"

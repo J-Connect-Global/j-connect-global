@@ -1,0 +1,11 @@
+{
+  "assets/images/events/ruhr-coal-jobs-output-index-20261231.svg": {
+    "ルール地方の炭鉱業 1970年": "Ruhr coal mining in 1970",
+    "1956年を100とした1970年の指数。炭鉱数40.0、従業者数41.6、硬炭生産量73.1。": "1970 index with 1956 set to 100: 40.0 for mines, 41.6 for the workforce and 73.1 for hard-coal output.",
+    "1956年の値をそれぞれ100": "1956 level = 100 for each measure",
+    "炭鉱数": "Mines",
+    "従業者数": "Workforce",
+    "硬炭生産量": "Hard-coal output",
+    "出典：LWL地理委員会 表61": "Source: LWL, table 61"
+  }
+}

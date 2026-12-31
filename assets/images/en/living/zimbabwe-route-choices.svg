@@ -1,0 +1,17 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="420" height="360" viewBox="0 0 420 360" role="img" aria-labelledby="title description">
+  <title id="title">Choose a base in Zimbabwe</title>
+  <desc id="description">Diagram comparing bases for the falls, wildlife and stone ruins by itinerary length</desc>
+  <rect width="420" height="360" rx="14" fill="#f3f8f5"/>
+  <g font-family="system-ui, sans-serif" fill="#17382e">
+    <text x="20" y="39" font-size="24" font-weight="700">Choose a base in Zimbabwe</text>
+    <rect x="20" y="59" width="380" height="84" rx="12" fill="#fff" stroke="#548477"/>
+    <text x="39" y="93" font-size="20" font-weight="700">Falls walk | 3–4 days</text>
+    <text x="39" y="121" font-size="16">Stay in Victoria Falls town</text>
+    <rect x="20" y="157" width="380" height="84" rx="12" fill="#fff" stroke="#548477"/>
+    <text x="39" y="191" font-size="20" font-weight="700">Falls and wildlife | 6–8 days</text>
+    <text x="39" y="219" font-size="16">Town first, then one safari camp</text>
+    <rect x="20" y="255" width="380" height="84" rx="12" fill="#fff" stroke="#548477"/>
+    <text x="39" y="289" font-size="20" font-weight="700">Stone ruins | 6–8 days</text>
+    <text x="39" y="317" font-size="16">Harare and Masvingo area</text>
+  </g>
+</svg>

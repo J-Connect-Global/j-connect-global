@@ -1,0 +1,23 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="640" height="441" viewBox="0 0 640 441" role="img" aria-labelledby="title description">
+  <title id="title">Three checks before your walk</title>
+  <desc id="description">Check the time to the trailhead, the surface and facilities, and the margin for the trip back.</desc>
+  <rect x="0" y="0" width="640" height="441" rx="16" fill="#f3f7f6"/>
+  <g font-family="system-ui, sans-serif" fill="#142e2a">
+    <text x="32" y="48" font-size="32" font-weight="700">Three checks before your walk</text>
+    <rect x="26" y="72" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
+    <circle cx="59" cy="100" r="16" fill="#195347"/>
+    <text x="59" y="107" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="86" y="108" font-size="26" font-weight="700">Getting to the trailhead</text>
+    <text x="86" y="142" font-size="23">Allow time to walk from the stop</text>
+    <rect x="26" y="181" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
+    <circle cx="59" cy="209" r="16" fill="#195347"/>
+    <text x="59" y="216" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="86" y="217" font-size="26" font-weight="700">Choosing a usable stretch</text>
+    <text x="86" y="251" font-size="23">Check grades, steps, surface and toilets</text>
+    <rect x="26" y="290" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
+    <circle cx="59" cy="318" r="16" fill="#195347"/>
+    <text x="59" y="325" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="86" y="326" font-size="26" font-weight="700">Setting a turn-back time</text>
+    <text x="86" y="360" font-size="23">Work back from the bus, allowing breaks</text>
+  </g>
+</svg>

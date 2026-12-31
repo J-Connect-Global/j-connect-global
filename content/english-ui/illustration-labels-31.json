@@ -1,0 +1,22 @@
+{
+  "assets/images/living/nrw-walk-return-decisions.svg": {
+    "散策を決める三つの確認": "Three checks before your walk",
+    "入口までの時間、現地の路面と設備、帰りの余裕を順に確認。": "Check the time to the trailhead, the surface and facilities, and the margin for the trip back.",
+    "入口までの移動": "Getting to the trailhead",
+    "下車地点から歩く時間も足す": "Allow time to walk from the stop",
+    "実際に歩ける区間": "Choosing a usable stretch",
+    "坂・段差・路面・トイレを確認": "Check grades, steps, surface and toilets",
+    "折り返す時刻": "Setting a turn-back time",
+    "帰りの便から休憩と待ち時間を引く": "Work back from the bus, allowing breaks"
+  },
+  "assets/images/events/ruhr-coal-processing-steps.svg": {
+    "地上に出た石炭はどこへ": "What happened to the coal?",
+    "立坑で原炭を引き上げ、選炭で岩を分け、製鉄向けの石炭はコークスに加工。": "A shaft brought raw coal to the surface. The washery removed rock and coal for steelmaking could be turned into coke.",
+    "立坑で引き上げる": "Shaft hoists raw coal",
+    "櫓の滑車と地下を結ぶ": "The headframe guides the hoist",
+    "選炭場で仕分ける": "Washery separates materials",
+    "石炭と岩を分け、粒を選別": "Rock is removed and coal is graded",
+    "コークス炉で加工する": "Ovens make coke",
+    "製鉄向けの石炭を加熱": "Coal for steelmaking is heated"
+  }
+}

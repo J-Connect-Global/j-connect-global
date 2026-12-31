@@ -1,0 +1,38 @@
+{
+  "assets/images/living/bundid-login-next-step-20261231.svg": {
+    "カード・PINの状況と次の手順": "Card and PIN: next checks",
+    "申請先の本人確認条件を優先し、一時PIN、PIN不明、ロック、カード未着・紛失に応じて確認先を選ぶ。": "Check the required assurance level first, then act according to a temporary PIN, forgotten or locked PIN, unavailable or lost card.",
+    "カード・PINの状況": "Card and PIN status",
+    "状況": "Situation",
+    "次の確認": "Next check",
+    "一時PINのみ": "Temp. PIN",
+    "アプリで変更": "Set via app",
+    "6桁PIN不明": "PIN forgotten",
+    "外国人局へ": "Ask the office",
+    "PINロック": "PIN locked",
+    "PUKか窓口": "PUK or office",
+    "カード未着": "No card yet",
+    "代替方式を確認": "Other login?",
+    "カード紛失": "Card lost",
+    "停止・窓口へ": "Block / report",
+    "申請先の本人確認条件": "Check service login rules",
+    "PINを推測しない": "Never guess your PIN"
+  },
+  "assets/images/living/egypt-budget-components-20261231.svg": {
+    "エジプト2人7泊8日の仮予算": "Egypt: sample budget for two",
+    "本文の架空の予算内訳は航空券800ユーロ、宿泊630ユーロ、食事400ユーロ、国内移動と入場650ユーロ。合計2480ユーロで、査証・保険・買い物は別。": "The article’s illustrative budget: return flights €800, accommodation €630, meals €400, local travel and admission €650, total €2,480. Visas, insurance and shopping are extra.",
+    "2人・7泊8日": "Two people, seven nights",
+    "仮の金額・€": "Example amounts in €",
+    "往復航空券": "Return flights",
+    "800€": "€800",
+    "宿泊": "Accommodation",
+    "630€": "€630",
+    "食事": "Meals",
+    "400€": "€400",
+    "国内移動・入場": "Local travel + entry",
+    "650€": "€650",
+    "合計 2,480€": "Total €2,480",
+    "査証・保険・買い物は別": "Visas, insurance, shopping extra",
+    "市場価格ではない": "Not actual prices"
+  }
+}

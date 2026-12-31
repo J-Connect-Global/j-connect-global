@@ -1,5 +1,5 @@
 {
-  "会社員に前払い税（Vorauszahlung）の通知が来たら｜年4回の納期とELSTERで調整を申請する手順【2026年】 | J-Connect Germany": "Advance income tax payments for employees: quarterly deadlines and adjustments through ELSTER | J-Connect Germany",
+  "会社員に前払い税（Vorauszahlung）の通知が来たら｜年4回の納期とELSTERで調整を申請する手順【2026年】 | J-Connect Germany": "German income tax prepayments: assessment notices and ELSTER adjustments | J-Connect Germany",
   "給与から税金が引かれている会社員でも、確定申告で追加の納税が出ると、税務署から所得税の前払い（Vorauszahlung）を求められることがあります。3月・6月・9月・12月の納期、収入が減ったときにELSTERで調整を申請する流れ、そのまま使えるドイツ語を整理します。": "Why the Finanzamt may ask for advance tax payments (Vorauszahlungen) when tax is already withheld from your salary, when to pay, and how to ask for a reduction through ELSTER if your income falls. Includes German wording you can use.",
   "税務署からの通知を開き自宅で金額を確認する人": "Person opening a tax office notice at home to check the amount",
   "税金": "Taxes",
@@ -131,5 +131,6 @@
   "たとえば年600ユーロを4回に分ける決定なら、変更がない場合の各回は150ユーロです。仮に今年の所得見込みが変わっても、自分で150ユーロを減らすのではなく、既納付額と今年の見込みを税務署へ伝え、調整の決定を受けてください。確定申告後は、納付済みの前払いが所得税額に充当されます。": "For example, a hypothetical annual advance assessment of €600 in four equal instalments means €150 per instalment if unchanged. If your projected income changes, do not reduce the €150 yourself; tell the tax office what you have already paid and your updated estimate, and obtain an adjustment decision. After the annual assessment, advance payments already made are credited against income tax.",
   "租税通則法第108条：納期限の計算（2026年12月29日確認）": "Fiscal Code §108: calculation of deadlines (checked 29 December 2026)",
   "租税通則法第361条：異議と執行停止（2026年12月29日確認）": "Fiscal Code §361: objection and suspension of enforcement (checked 29 December 2026)",
-  "ELSTER：前払い調整の専用フォーム（2026年12月29日確認）": "ELSTER: dedicated advance-payment adjustment form (checked 29 December 2026)"
+  "ELSTER：前払い調整の専用フォーム（2026年12月29日確認）": "ELSTER: dedicated advance-payment adjustment form (checked 29 December 2026)",
+  "通知書を受け取ったら、今後の支払期日と各回の金額をカレンダーに分けて記入します。収入見込みが変わった場合は、根拠となる新しい給与や収支の資料を整理し、税務署が変更を認めたかを新しい通知書で確認してください。": "List each due date and instalment from the assessment notice in your calendar. If your expected income changes, gather evidence of the new figures and check the subsequent tax notice for the authority's decision on any adjustment."
 }

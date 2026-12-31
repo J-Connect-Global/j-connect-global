@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" width="560" height="470" viewBox="0 0 560 470" role="img" aria-labelledby="title description">
+<title id="title">映画祭の入場券を受け取る</title>
+<desc id="description">ブラックボックスは当日11時、博物館と大学は開始30分前、EKŌ-Hausはメール申込後の確認返信が必要です。</desc>
+<rect width="560" height="470" rx="26" fill="#f3f5f6"/>
+<g font-family="system-ui, Noto Sans, sans-serif">
+<text x="29" y="58" font-size="35" font-weight="750" fill="#172944">映画祭の入場券を受け取る</text>
+<rect x="25" y="85" width="510" height="105" rx="16" fill="#ffffff" stroke="#71839a" stroke-width="2"/>
+<rect x="25" y="99" width="7" height="76" rx="3" fill="#24637a"/>
+<text x="50" y="127" font-weight="760" font-size="32" fill="#1b3450">Black Box</text>
+<text x="50" y="167" font-size="29" fill="#1d374a">上映当日、11時から窓口へ</text>
+<rect x="25" y="205" width="510" height="105" rx="16" fill="#ffffff" stroke="#71839a" stroke-width="2"/>
+<rect x="25" y="219" width="7" height="76" rx="3" fill="#24637a"/>
+<text x="50" y="247" font-weight="760" font-size="32" fill="#1b3450">市立博物館・大学</text>
+<text x="50" y="287" font-size="29" fill="#1d374a">開演30分前から会場で配布</text>
+<rect x="25" y="325" width="510" height="105" rx="16" fill="#ffffff" stroke="#71839a" stroke-width="2"/>
+<rect x="25" y="339" width="7" height="76" rx="3" fill="#24637a"/>
+<text x="50" y="367" font-weight="760" font-size="32" fill="#1b3450">EKŌ-Haus</text>
+<text x="50" y="407" font-size="29" fill="#1d374a">メールで申込、返信を確認</text>
+</g>
+</svg>

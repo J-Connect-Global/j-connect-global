@@ -84,6 +84,8 @@ image_credit: "TeKappa / Wikimedia Commons / CC BY-SA 4.0"
 
 遊び場や動物園を中心に回る日は、[子連れケルンのガイド](/germany/ja/living/cologne-family-trip/)に、同じ中央駅からの行き方をまとめました。
 
+半日しかないなら、大聖堂から旧市街を通って川沿いに出る順序を基本にすると街の変化を感じやすくなります。美術館や大聖堂内部をじっくり見る日は、屋外を歩く距離を短くし、帰りの列車までの余裕を確保しましょう。
+
 ## ① ケルン中央駅｜大きな荷物を預けて、大聖堂側へ [Google マップ](https://www.google.com/maps/search/?api=1&query=50.9427839%2C6.9590705)
 
 :::photo-gallery

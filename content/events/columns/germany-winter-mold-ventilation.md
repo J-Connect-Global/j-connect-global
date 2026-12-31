@@ -57,6 +57,8 @@ image_credit: "J-Connect編集部（AI生成画像）"
 
 ![寒い朝に窓を開けて換気する様子と室内の湿度計](/assets/images/events/germany-winter-mold-ventilation-scene-20261202.webp "AI生成の編集イメージ。寒い朝に窓を開けて換気する様子と室内の湿度計。")
 
+窓に結露が出るときは、その時刻の室温・湿度と、窓や家具の位置、換気の前後を日ごとにメモします。壁の変色が続く場合は経過の写真を添えて管理会社へ知らせ、原因の確認を依頼しましょう。住まいの状態は部屋ごとに異なるため、一室の記録だけで他の部屋の原因を決めつけないことも大切です。
+
 ## 数字で覚える：湿度と室温の目安
 
 まずは、目に見えない湿度を「見える」ようにすることから始めます。消費者センターは、数ユーロでホームセンターでも買える温湿度計（Thermo-Hygrometer）で湿度を確かめるよう勧めています（[Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/heizen-und-lueften-so-gehts-richtig-10426)）。

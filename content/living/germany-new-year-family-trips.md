@@ -98,6 +98,8 @@ NRW州の学校のクリスマス休暇は2026年12月23日（水）から2027�
 
 [NRW州の学校休暇](https://bass.schule.nrw/191.htm) · [遊園地カレンダー](https://www.phantasialand.de/de/themenpark/oeffnungszeiten/) · [動物園の特別営業時間](https://www.allwetterzoo.de/de/besuch-planen/oeffnungszeiten-anfahrt/) · [ミニチュア・ワンダーランドの日別営業時間](https://www.miniatur-wunderland.de/besuchen/planen/oeffnungszeiten/)
 
+家族旅行は営業中の施設を一つ主目的にし、その近くで食事や休憩が取れる場所を選ぶと余裕ができます。年末年始は通常の曜日と営業時間が違うことがあるため、施設ごとの案内と帰りの交通を確認しましょう。
+
 ## 1. ブリュールとケルン｜遊園地の明かりをゆっくり見るなら30日 [Google マップ](https://www.google.com/maps/search/?api=1&query=50.8%2C6.87944444)
 
 :::photo-gallery

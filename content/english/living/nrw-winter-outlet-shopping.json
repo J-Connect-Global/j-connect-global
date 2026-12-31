@@ -1,4 +1,7 @@
 {
+  "アウトレットへ出発する前の三つの確認。営業日と店、目当てと持ち帰り、帰りの交通の順。": "Three checks before an outlet trip: opening day and store, the item and how to carry it, then transport home.",
+  "営業時間の表で行ける日を選び、店ごとの条件と帰りの時刻まで確認します。": "Pick a day from the opening-hours table, then check the individual store and your journey home.",
+  "店の閉店と、買い物を切り上げる時刻を分けます。例えば①の駅まで徒歩約20分、帰りの列車が18時なら、17時40分は歩く時間を引いただけです。会計の列、出口までの移動、駅でのホーム移動を見込んで、先に会計へ向かう時刻を決めましょう。②で箱物を買う日は、同じ余裕で駅まで歩けるかを見直します。③は、施設が22時まで営業する日でも、ドイツまでの乗り継ぎを同じ日付で検索してから滞在時間を決めます。": "Closing time and the time you should stop shopping are two different things. If the walk to the station at ① takes about 20 minutes and your train leaves at 18:00, 17:40 only allows for the walk. Set an earlier time to join the checkout queue, leave the centre and find your platform. If you buy a bulky box at ②, check whether you can still reach the station with the same margin. At ③, search for your connections back to Germany on the date of your visit before deciding how long to stay, even on a day when the centre is open until 22:00.",
   "オホトルプ｜冬セールと年末年始の営業時間": "Ochtrup • Winter sale and holiday hours",
   "オホトルプ｜駅からの歩き方、通常の営業時間": "Ochtrup • Walk from the station and regular hours",
   "オホトルプ｜駐車場とサービス": "Ochtrup • Parking and services",
@@ -50,7 +53,7 @@
   "地域（例：デュッセルドルフ近郊）と時期、何を聞き、何と回答され、何日かかったかだけで十分です。いただいた体験は、個人が分からない形で記事に追加することがあります。お名前とメールアドレスは連絡にだけ使い、掲載しません。": "Please include the area, approximate date, what you asked, the answer and how long it took. We may include an anonymised account. Your name and email are used only to follow up.",
   "体験を送る": "Share your experience",
   "デュッセルドルフ発の冬のアウトレット3選｜年末の営業時間と交通費で選ぶ": "Three winter outlet trips from Düsseldorf: holiday hours and travel costs",
-  "デュッセルドルフ発の冬のアウトレット3選｜年末の営業時間と交通費で選ぶ | J-Connect Germany": "Three winter outlet trips from Düsseldorf: holiday hours and travel costs | J-Connect Germany",
+  "デュッセルドルフ発の冬のアウトレット3選｜年末の営業時間と交通費で選ぶ | J-Connect Germany": "Outlet shopping near Düsseldorf: three winter trips and opening hours | J-Connect Germany",
   "オランダ・ルールモントのアウトレット入口と観覧車（2024年11月撮影）": "Entrance and Ferris wheel at the outlet in Roermond, Netherlands, November 2024.",
   "オランダ・ルールモントのアウトレット入口と観覧車（2024年11月撮影） / Credit: © Anil Öztas": "Entrance and Ferris wheel at the outlet in Roermond, Netherlands, November 2024. / Credit: © Anil Öztas",
   "ドイツの年末セール2026｜スーパーの特売日・値札・アプリ割引の読み方": "German year-end sales in 2026: supermarket offers, shelf labels and app discounts",
@@ -244,5 +247,6 @@
   "濃い色が交通費、淡い色が通販と同額になる店頭価格の上限です。": "Dark green shows travel cost. Light green shows the shop-price limit that matches the online total.",
   "相乗りで安くなるのは、二人で移動費を分ける合意があるときです。たとえば同乗者が旧市街の散歩だけを楽しみ、費用を分けないなら、買う人の上限は79.50ユーロから69ユーロに戻ります。逆に、どちらも別の商品が目当てなら、店を回り始める前に各自の通販価格と交通費の負担額をメモしておくと、値札の割引率で予定外の品を選ぶのを避けやすくなります。": "Sharing a ride lowers your own travel cost when you agree to split it. If your companion only wants to walk around the old town and you will cover travel yourself, the example shop-price limit goes back from €79.50 to €69. If you are after different items, each of you can note the delivered online price and your own share of travel before visiting shops. That gives you a figure to use at the till when the discount sign catches your eye.",
   "品番や付属品が違う場合は、その場で無理に勝ち負けを決めず、どちらの内容なら使い切れるかを比較します。冬靴なら履いて行く靴下で試せる時間、調理器具なら箱の大きさと帰りの持ち運びが判断材料です。見送りになっても往復費用がかかるので、サイズの在庫と取り置きの可否を出発前に店舗へ確認し、取れなければ散歩や食事だけでも出かけたい日を選びます。": "If model numbers or accessories differ, compare which version you would use before declaring one the cheaper buy. For winter shoes, allow time to try them with the socks you plan to wear. For cookware, check the box size and whether you can carry it home. Travel costs still apply if you buy nothing. Ask the shop about size availability and whether it can hold the item, or choose a day when you would enjoy the walk or a meal as well.",
-  "最終更新: 2026-12-31": "Last updated: December 31, 2026"
+  "最終更新: 2026-12-31": "Last updated: December 31, 2026",
+  "値札の割引率だけで比較せず、出発地から往復する交通費、駐車料金、欲しい品があるかを合わせて考えましょう。週末に出発するなら公式施設案内の特別営業日も確認すると、目的の店が休みの日に遠出する失敗を防げます。": "Compare the return fare or parking costs with the likely saving on the items you actually want. For a weekend trip, check the centre's special opening dates and your intended shops individually before leaving."
 }

@@ -103,6 +103,7 @@
     ],
     "updated_at": "2026-12-28",
     "related_articles": [
+      "eu-packaging-regulation-august-2026",
       "germany-pfand-return-guide",
       "moving-checklist-germany",
       "germany-first-30-days"
@@ -353,6 +354,7 @@
     ],
     "updated_at": "2026-12-24",
     "related_articles": [
+      "nrw-family-day-trips",
       "germany-brewery-tours-altbier-koelsch",
       "germany-bread-guide",
       "duesseldorf-family-trip",
@@ -405,6 +407,7 @@
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/living/duesseldorf-city-guide/",
     "related_articles": [
+      "duesseldorf-weekend-trips",
       "duesseldorf-family-trip",
       "cologne-city-guide",
       "rhine-river-relax-guide",
@@ -496,7 +499,8 @@
         "day"
       ]
     },
-    "image": "/assets/images/living/duesseldorf-schlossturm-lambertus-editorial-photo.webp"
+    "image": "/assets/images/living/duesseldorf-schlossturm-lambertus-editorial-photo.webp",
+    "meta_title": "デュッセルドルフ観光｜日本人街・旧市街・ライン川を半日で巡る"
   },
   {
     "id": "T002",
@@ -1174,7 +1178,8 @@
     },
     "image_url": "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp",
     "image_alt": "ライン川沿いに連なるぶどう畑の斜面",
-    "image": "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp"
+    "image": "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp",
+    "meta_title": "ライン川の日帰り旅行｜ケルン・バハラッハ・ローレライを列車と船で楽しむ"
   },
   {
     "id": "T006",
@@ -3223,6 +3228,7 @@
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/living/duesseldorf-weekend-trips/",
     "related_articles": [
+      "duesseldorf-city-guide",
       "germany-train-travel-guide",
       "aachen-day-trip",
       "nrw-nature-relax-guide",
@@ -3374,7 +3380,8 @@
     },
     "image_caption": "AI生成の編集イメージ。テレビのあるドイツのリビングで放送負担金関連の通知を確認する夫婦。",
     "image_credit": "J-Connect",
-    "image": "/assets/img/living/rundfunkbeitrag-guide.webp"
+    "image": "/assets/img/living/rundfunkbeitrag-guide.webp",
+    "meta_title": "ドイツの放送負担金（旧GEZ）｜同居・引っ越し・手紙が届いた時の手続き"
   },
   {
     "id": "L004",
@@ -3597,7 +3604,8 @@
     "image_caption": "AI生成の編集イメージ。ドイツの銀行窓口で口座開設について相談する日本人の住民。",
     "image_alt": "ドイツの銀行窓口で口座開設について相談する日本人の住民",
     "image_credit": "J-Connect",
-    "image": "/assets/img/living/bank-account-germany.webp"
+    "image": "/assets/img/living/bank-account-germany.webp",
+    "meta_title": "ドイツの銀行口座開設｜Girokontoの必要書類・手数料・Basiskonto"
   },
   {
     "id": "L007",
@@ -3934,6 +3942,7 @@
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/living/anmeldung-guide/",
     "related_articles": [
+      "arrival-german-learning-route",
       "germany-first-30-days",
       "moving-checklist-germany",
       "duesseldorf-secondary-residence-online-2026",
@@ -3988,7 +3997,7 @@
       "next_review_due": "2027-02-16"
     },
     "image_caption": "画像：J-Connect編集部。住民登録の窓口手続きを描いたAI生成の編集イメージ。実在の人物・施設・書類を記録したものではありません。",
-    "meta_title": "ドイツの住民登録（Anmeldung）｜期限・必要書類・予約"
+    "meta_title": "ドイツの住民登録（Anmeldung）｜必要書類・期限・予約の流れ"
   },
   {
     "id": "L002",
@@ -4134,7 +4143,8 @@
     },
     "image_url": "/assets/img/living/health-insurance-guide-cover-v2.webp",
     "image_alt": "明るい診療所の受付で保険証を提示する日本人の住民（AI生成イメージ）",
-    "image_caption": "画像：J-Connect編集部。健康保険証を使う場面のAI生成の編集イメージ。実在の人物・施設・保険証を記録したものではありません。"
+    "image_caption": "画像：J-Connect編集部。健康保険証を使う場面のAI生成の編集イメージ。実在の人物・施設・保険証を記録したものではありません。",
+    "meta_title": "ドイツの健康保険（GKV・PKV）｜加入条件・保険料・家族の比較"
   },
   {
     "id": "L031",
@@ -4210,7 +4220,7 @@
   {
     "id": "L040",
     "title": "ドイツ・NRWで出会う野鳥｜街、公園、ライン川の見分け方",
-    "meta_title": "ドイツ・NRWでよく見かける野鳥図鑑｜日本語名とドイツ語名で見る身近な鳥",
+    "meta_title": "ドイツの野鳥図鑑｜NRWの身近な鳥・特徴・ドイツ語名",
     "slug": "germany-wild-birds-guide",
     "image": "/assets/img/living/germany-wild-birds/germany-wild-birds-hero.webp",
     "image_alt": "NRWの公園で見られるヨーロッパコマドリ、クロウタドリ、オオバン",
@@ -4447,7 +4457,7 @@
     },
     "image_alt": "ドイツの滞在許可に関する書類を自宅で整理する日本人の住民",
     "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。",
-    "meta_title": "ドイツの滞在許可申請・更新｜期限・書類・審査中の証明"
+    "meta_title": "ドイツの滞在許可を申請・更新する方法｜期限・書類・Fiktionsbescheinigung"
   },
   {
     "id": "L035",
@@ -4478,6 +4488,7 @@
     "sitemap_visible": true,
     "canonical_url": "/germany/ja/living/doctor-appointment-germany/",
     "related_articles": [
+      "pharmacy-prescription-phrases",
       "health-insurance-guide",
       "pregnancy-birth-germany",
       "germany-first-30-days",
@@ -4528,7 +4539,8 @@
       "next_review_due": "2027-01-26"
     },
     "image_alt": "ドイツの診療所で受付に健康保険証を提示する日本人の患者",
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。",
+    "meta_title": "ドイツで医師の予約を取る方法｜かかりつけ・専門医の探し方"
   },
   {
     "id": "L036",
@@ -4866,7 +4878,8 @@
       }
     ],
     "image_url": "/assets/images/living/birth-procedures-germany.webp",
-    "image_alt": "赤ちゃんの衣類と靴下、書類を入れるフォルダーを机に並べた出産手続きのイメージ"
+    "image_alt": "赤ちゃんの衣類と靴下、書類を入れるフォルダーを机に並べた出産手続きのイメージ",
+    "meta_title": "ドイツ出産後の手続き一覧｜出生届・保険・Kindergeld・Elterngeld・国籍"
   },
   {
     "id": "L047",
@@ -5009,7 +5022,8 @@
       }
     ],
     "image": "/assets/img/living/dhl-delivered-but-not-received.webp",
-    "image_alt": "荷物のない玄関とスマートフォンを確認する住民"
+    "image_alt": "荷物のない玄関とスマートフォンを確認する住民",
+    "meta_title": "DHLで荷物が届かない時は？ドイツの配達済み表示・追跡停止と問い合わせ"
   },
   {
     "id": "L049",
@@ -5617,7 +5631,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-10-28",
-    "updated_at": "2026-12-30",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-30",
     "next_review": "2026-12-15",
     "home_visible": true,
@@ -5856,7 +5870,8 @@
     "image_alt": "自宅の床にこぼれた水を確認する夫婦",
     "image_caption": "AI生成の編集イメージ。自宅の床にこぼれた水を確認する夫婦。",
     "image_credit": "J-Connect",
-    "image": "/assets/img/living/liability-household-insurance-germany.webp"
+    "image": "/assets/img/living/liability-household-insurance-germany.webp",
+    "meta_title": "ドイツの個人賠償責任保険と家財保険｜補償の違いと契約前の確認"
   },
   {
     "id": "L062",
@@ -6130,6 +6145,7 @@
       "一時帰国"
     ],
     "related_articles": [
+      "germany-digital-driving-licence-december-2026",
       "buying-registering-car-germany",
       "winter-tires-germany-2026",
       "returning-to-japan-checklist"
@@ -6955,7 +6971,8 @@
     "image": "/assets/img/living/income-tax-return-germany.webp",
     "image_alt": "自宅のデスクで書類と電卓を使って確定申告を準備する人",
     "image_caption": "AI生成の編集イメージ。自宅のデスクで書類と電卓を使って確定申告を準備する人。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツの確定申告｜申告義務・任意申告の違いとELSTERの準備"
   },
   {
     "id": "L075",
@@ -7057,7 +7074,7 @@
     "image_alt": "ドイツの住宅街を自宅のバルコニーから眺める夫婦",
     "image_caption": "AI生成の編集イメージ。ドイツの住宅街を自宅のバルコニーから眺める夫婦。",
     "image_credit": "J-Connect",
-    "meta_title": "ドイツの永住許可｜申請条件・手続き・失効"
+    "meta_title": "ドイツの永住許可（Niederlassungserlaubnis）｜条件・申請準備"
   },
   {
     "id": "L076",
@@ -7195,6 +7212,7 @@
     ],
     "updated_at": "2026-12-29",
     "related_articles": [
+      "birth-registration-foreign-spouse-germany",
       "permanent-residence-germany",
       "residence-permit-renewal-germany",
       "birth-procedures-germany",
@@ -7257,7 +7275,8 @@
     "image": "/assets/img/living/einbuergerung-germany-japanese.webp",
     "image_alt": "ドイツ国旗のある街の広場で書類を持つ人",
     "image_caption": "AI生成の編集イメージ。ドイツ国旗のある街の広場で書類を持つ人。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツ国籍取得（Einbürgerung）｜帰化条件・日本国籍への影響・子どもの国籍"
   },
   {
     "id": "L078",
@@ -7408,6 +7427,7 @@
     ],
     "updated_at": "2026-12-29",
     "related_articles": [
+      "job-seeker-german-route",
       "germany-visa-types-japanese",
       "eu-blue-card-germany",
       "working-holiday-germany",
@@ -8792,7 +8812,8 @@
     "image": "/assets/img/living/grundsicherung-buergergeld-germany-2026.webp",
     "image_alt": "相談窓口で就職支援について話す求職者と相談員",
     "image_caption": "AI生成の編集イメージ。相談窓口で就職支援について話す求職者と相談員。",
-    "image_credit": "J-Connect"
+    "image_credit": "J-Connect",
+    "meta_title": "ドイツの求職者向け基礎保障（旧Bürgergeld）｜対象条件・申請・必要書類"
   },
   {
     "id": "L096",
@@ -8911,6 +8932,7 @@
       "出産"
     ],
     "related_articles": [
+      "einbuergerung-germany-japanese",
       "birth-procedures-germany",
       "certified-translation-germany",
       "pregnancy-birth-germany",
@@ -9448,6 +9470,7 @@
     ],
     "updated_at": "2026-12-29",
     "related_articles": [
+      "germany-heating-costs-renters-2027-outlook",
       "electricity-internet-contracts-germany",
       "nebenkostenabrechnung-2025-deadline",
       "rent-apartment-germany",
@@ -10201,6 +10224,7 @@
     "next_review": "2027-03-01",
     "canonical_url": "/germany/ja/living/nrw-family-day-trips/",
     "related_articles": [
+      "germany-hands-on-experiences",
       "duesseldorf-family-trip",
       "cologne-family-trip",
       "nrw-nature-relax-guide",
@@ -11041,7 +11065,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-26",
     "next_review": "2026-12-23",
     "canonical_url": "/germany/ja/living/dm-rossmann-winter-essentials/",
@@ -11396,7 +11420,8 @@
       }
     ],
     "image_caption": "ミュンヘンのスーパーで売られていたクリスマス商品（2005年撮影）。記事の特売価格は2026年の公式情報に基づきます。",
-    "image_credit": "Mattes"
+    "image_credit": "Mattes",
+    "meta_title": "ドイツの年末セール2026｜スーパーの値札・単位価格・アプリ特売を比較"
   },
   {
     "id": "L587",
@@ -11731,7 +11756,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-30",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/namibia-travel-guide/",

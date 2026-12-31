@@ -84,7 +84,7 @@ published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-10-30"
-updated_at: "2026-12-28"
+updated_at: "2026-12-31"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/aachen-christmas-market-2026-guide/"
 official_url: "https://aachenweihnachtsmarkt.de/"
@@ -92,6 +92,7 @@ image: "/assets/img/events/aachen-katschhof-market-2026-hero.webp"
 image_alt: "2026年11月30日、アーヘンのカッチュホーフ。大聖堂を背景に屋台と来場者が広場に集まります。"
 image_caption: "2026年11月30日、アーヘンのカッチュホーフ。大聖堂を背景に屋台と来場者が広場に集まります。"
 image_credit: "Corradox"
+meta_title: "アーヘンのクリスマスマーケット2026｜会場・終了日と旧市街散策"
 ---
 
 # アーヘンのクリスマスマーケット完全ガイド
@@ -116,6 +117,8 @@ image_credit: "Corradox"
 [主催者の最新営業時間](https://aachenweihnachtsmarkt.de/) ／ [観光局：入場・会場案内](https://www.aachen-tourismus.de/aachen-entdecken/details/event/aachener-weihnachtsmarkt/) ／ [来場・支払いFAQ](https://www.aachen-tourismus.de/service/faq/)
 
 **12月24日以降は、このマーケットは開催されません。** クリスマス当日や年末に訪れる場合は、後半の施設休館日も確認してください。
+
+クリスマス市の期間後に訪れるなら、市庁舎と大聖堂の周囲を歩く旧市街観光として予定を組むと楽しめます。屋台を目当てにする場合は、次の開催日が主催者から発表されているかを確認しましょう。
 
 ## どの会場に行くべき？目的別おすすめ
 
@@ -154,6 +157,7 @@ image_credit: "Corradox"
 ![青い夕空の下のアーヘン市庁舎とクリスマスマーケットの飾り](/assets/images/events/aachen-christmas-market-at-dusk-editorial-photo.webp "① 市庁舎前広場。過去のクリスマスマーケットの夕景（撮影：J-Connect編集部）")
 ![夜の市庁舎とクリスマスツリー、屋台が集まるマルクト広場](/assets/images/events/aachen-markt-night-rich-20261206.webp "マルクト広場のクリスマスツリーと市庁舎北側。2025年12月18日撮影。")
 ![マルクト広場の入口で来場者を迎える、青い看板とプリンテン人形（2025年撮影）](/assets/images/events/aachen-venue-1-markt-gingerbread-entrance-20261223.webp "マルクト広場の入口で来場者を迎える、青い看板とプリンテン人形（2025年撮影）")
+![マルクト広場で青いクリスマスマーケットの看板を挟む二体のプリンテン人形と、奥の木の屋台](/assets/images/events/aachen-venue-1-markt-entrance-archive-2008.webp "2008年12月、①マルクト広場の入口。青い看板とプリンテン人形は、隣の2025年の写真にも写っています。")
 ![マルクト広場を見下ろす夜景。屋台の赤い屋根と通路の灯り（2008年撮影）](/assets/images/events/aachen-venue-1-markt-stall-roofs-20261223.webp "マルクト広場を見下ろす夜景。屋台の赤い屋根と通路の灯り（2008年撮影）")
 ![雪が降る市庁舎前の市場。屋台の屋根にも雪が積もり、傘を差した来場者が行き交う（2017年撮影）](/assets/images/events/aachen-venue-1-markt-snowfall-2017.webp "雪が降る市庁舎前の市場。屋台の屋根にも雪が積もり、傘を差した来場者が行き交う（2017年撮影）")
 ![マルクト広場で、市庁舎の彫像を背景に屋台の軒先へ集まる来場者（2024年撮影）](/assets/images/events/aachen-venue-1-markt-town-hall-stall-2024.webp "マルクト広場で、市庁舎の彫像を背景に屋台の軒先へ集まる来場者（2024年撮影）")
@@ -208,6 +212,7 @@ image_credit: "Corradox"
 :::market-venue-gallery
 ![クリスマスの灯りがともるミュンスター広場を大聖堂の屋根から見下ろした縦写真](/assets/images/events/aachen-muensterplatz-christmas-rich-20261206.webp "大聖堂の屋根から見たミュンスター広場とハルトマン通り。2013年12月1日、クリスマスの灯りがともる夕景。 拡大すると写真全体を表示します。")
 ![ミュンスター広場へ入るハルトマン通り側の木造パンチ屋台（2021年撮影）](/assets/images/events/aachen-venue-3-muensterplatz-hartmann-stall-20261223.webp "ミュンスター広場へ入るハルトマン通り側の木造パンチ屋台（2021年撮影）")
+![大聖堂の屋根越しに見えるミュンスター広場の市場と南側の街並み](/assets/images/events/aachen-venue-3-muensterplatz-south-rooftop-2013.webp "2013年12月1日、③ミュンスター広場。大聖堂の屋根から南を望むと、足元に赤や青の屋台の屋根が見えます。")
 :::
 
 **大聖堂のすぐそばで、屋台と小さな路地を楽しむ｜立ち寄り目安15〜30分**
@@ -422,7 +427,11 @@ image_credit: "Corradox"
 
 ## 12月24日以降に訪れるなら
 
-主要マーケットは12月23日20時で終了します。クリスマス休暇中も同じ屋台が開いている前提では計画しないでください。建物の外観や旧市街を歩くことはできますが、館内・店・飲食店の営業とは別です。
+2026年の主要マーケットは12月23日20時で終了しました。大晦日と元日は、①市庁舎の外観、②カッチュホーフ、③ミュンスター広場を旧市街の散策先として使えます。大晦日は市立博物館が休館し、元日は同館が10:00〜18:00に無料で開館します。大聖堂の見学や店の営業は施設ごとに確認してください。
+
+![アーヘンのクリスマスマーケット最終日、大晦日の市立博物館休館、元日の無料開館を示す図](/assets/images/events/aachen-market-holiday-choices-20261231.svg "①〜③の屋台の会期と、②にある市立博物館の開館日を分けて確認できます。")
+
+[アーヘン観光局：2026年の市場の会期](https://www.aachen-tourismus.de/service/faq/) ／ [Centre Charlemagne：2027年元日の無料開館](https://centre-charlemagne.eu/termin/willkommen-im-neuen-jahr/)
 
 | 訪れたい場所 | クリスマス・年末年始の扱い |
 | --- | --- |

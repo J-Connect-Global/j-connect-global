@@ -32,6 +32,7 @@ official_sources:
   - title: "ベルリン州公式サービス：審査中であることを示す証明"
     url: "https://service.berlin.de/dienstleistung/326233/en/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+meta_title: "ドイツの滞在許可を申請・更新する方法｜期限・書類・Fiktionsbescheinigung"
 ---
 
 # ドイツの滞在許可を申請・更新する方法｜期限、必要書類、審査中の証明（Fiktionsbescheinigung）
@@ -53,6 +54,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 短期滞在ビザ（C）は、[滞在法第81条4項](https://www.gesetze-im-internet.de/aufenthg_2004/__81.html)の従来の許可が継続する扱いから除外されます。期限前の申請だけで満了後の滞在が認められるとは判断せず、入国後の切替が可能か、国外のドイツ公館でビザを申請する必要があるかを管轄局と公館に確認してください。
 
 日本国籍者の入国後申請は[滞在令第41条](https://www.gesetze-im-internet.de/aufenthv/__41.html)と[在日ドイツ公館の長期滞在案内](https://japan.diplo.de/ja-ja/service/longterm-899240)を入口にしてください。外国籍の配偶者・子どもは本人の国籍と滞在目的で確認します。到着後の生活手続きは[最初の30日チェックリスト](/germany/ja/living/germany-first-30-days/)、窓口別の入口は[渡独直後の案内](/germany/ja/living/routes/new-arrival/)にまとめています。
+
+申請後に国外旅行や転職の予定がある場合は、現在の許可証の種類と有効期限を示し、審査中の旅行・再入国・就労条件を担当外国人局へ個別に確認しましょう。問い合わせの日付、回答文、受理記録をまとめて保管しておくと、次の窓口との連絡にも使えます。
 
 ## 最初に確認する三つの日付
 

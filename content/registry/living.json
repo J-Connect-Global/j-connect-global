@@ -12358,7 +12358,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-30",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/south-africa-travel-guide/",
@@ -12445,6 +12445,22 @@
       {
         "title": "SANParks：クルーガー日帰り予約・ゲート時刻（2026年12月30日確認）",
         "url": "https://www.sanparks.org/parks/kruger/what-to-do/day-visits"
+      },
+      {
+        "title": "テーブルマウンテン・ロープウェー：運行・天候（2026年12月31日確認）",
+        "url": "https://www.tablemountain.net/"
+      },
+      {
+        "title": "SANParks：ケープ半島のゲート別案内（2026年12月31日確認）",
+        "url": "https://www.sanparks.org/parks/table-mountain/travel/entrance-gates"
+      },
+      {
+        "title": "SANParks：ボルダーズの観察案内（2026年12月31日確認）",
+        "url": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+      },
+      {
+        "title": "SANParks：ケープ・ポイントの施設案内（2026年12月31日確認）",
+        "url": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/cape-of-good-hope-cape-point"
       }
     ],
     "url": "/germany/ja/living/south-africa-travel-guide/",

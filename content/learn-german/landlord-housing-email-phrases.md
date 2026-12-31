@@ -16,8 +16,8 @@ image_caption: "AI生成の編集イメージ。ドイツの住まいで大家�
 image: "/assets/img/learn-german/landlord-housing-email-phrases.webp"
 image_alt: "ドイツの住まいで大家さんと話し合う入居者のイメージ"
 image_credit: "J-Connect"
-official_sources: [{"title":"消費者センターの内見教材（2026年12月26日確認）","url":"https://www.verbraucherzentrale.de/media/21087/download?file=Baustein_5_komplett.pdf#page=8"}]
-updated_at: "2026-12-28"
+official_sources: [{"title":"消費者センターの内見教材（2026年12月26日確認）","url":"https://www.verbraucherzentrale.de/media/21087/download?file=Baustein_5_komplett.pdf#page=8"},{"title":"Duden：Heizkörper（2026年12月31日確認）","url":"https://www.duden.de/rechtschreibung/Heizkoerper"}]
+updated_at: "2026-12-31"
 ---
 
 # 大家・管理会社へのドイツ語｜内見・修理・書類・退去のメールと実践会話
@@ -38,6 +38,8 @@ updated_at: "2026-12-28"
 ![住まいの問い合わせメールを書く人とドイツの住宅街](/assets/images/learn-german/landlord-housing-email-phrases-scene-20261202.webp "AI生成の編集イメージ。住まいの問い合わせメールを書く人とドイツの住宅街。")
 
 家主（Vermieter / Vermieterin）、管理会社（Hausverwaltung）、不動産業者（Makler / Maklerin）など、連絡先によって担当する用件が違います。まずは契約書や案内にある適切な連絡先を確認してください。
+
+設備の不具合をメールで知らせるときは、希望する修理日を先に決めつけず、部屋・発見日時・現象・連絡先と在宅可能な時間帯をメモしてから文例へ当てはめましょう。たとえば「Seit gestern wird der Heizkörper im Schlafzimmer nicht warm. Wann wäre ein Termin möglich?」なら、発生時期と場所、次の希望が伝わります。
 
 ## 物件問い合わせ・内見で使うフレーズ
 
@@ -110,6 +112,22 @@ Warmmiete の金額だけでは、電気代や暖房などのどの費用が含�
 | 連絡希望 | Bitte teilen Sie mir mit, wie wir weiter vorgehen sollen. | 今後どのように進めるか教えてください。 |
 
 問題の場所、発生日、具体的な状況を伝えると担当者が確認しやすくなります。緊急の故障は、契約や管理会社の案内にある緊急連絡先を確認してください。
+
+### 暖房の不具合は場所と観察した範囲を伝える
+
+Heizung は暖房全体を指す場合もあります。部屋にある放熱器について話すなら Heizkörper と言い、続けて im Schlafzimmer（寝室の）などの場所を添えます。どの部屋を確認したかが分かると、管理会社が同じ部屋について聞き返す必要が少なくなります。
+
+図では寝室の放熱器が冷たいと分かっていますが、居間の状態はまだ確認していません。この状況ならメールの文例のように、冷たいままの放熱器と場所を伝えます。他の部屋も確認できたときは、既存の会話例のように、その部屋の暖房は動いていると補足できます。
+
+![寝室の放熱器が冷たいことと、居間の暖房は未確認であることを示す架空の間取り](/assets/images/learn-german/housing-heating-report-room-scope-20261231.svg "寝室だけを確認した例。居間の放熱器の状態は、この時点ではまだ分かりません。")
+
+**練習**
+
+確認できた部屋を寝室から居間に変えて、下のメールの Schlafzimmer をどの単語に置き換えるか考えます。ほかの部屋が冷たいかどうかは、まだ分からないという設定です。
+
+答えは Wohnzimmer です。その部屋の放熱器を指すには im Wohnzimmer と伝えます。
+
+[Dudenで Heizkörper の意味を確認する](https://www.duden.de/rechtschreibung/Heizkoerper)
 
 **件名：** Reparaturanfrage – [Problem], Wohnung [Adresse]
 

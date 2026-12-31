@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "51fb7506f07de4ec7a0c24064450e864f0bf2551",
+  "editions": {
+    "C036": {
+      "en": {
+        "count": 5854,
+        "previousCount": 6026
+      }
+    },
+    "E016": {
+      "en": {
+        "count": 5887,
+        "previousCount": 6045
+      }
+    },
+    "E018": {
+      "en": {
+        "count": 5871,
+        "previousCount": 6029
+      }
+    },
+    "N004": {
+      "en": {
+        "count": 5893,
+        "previousCount": 6100
+      }
+    },
+    "N032": {
+      "en": {
+        "count": 5945,
+        "previousCount": 6220
+      }
+    }
+  }
+}

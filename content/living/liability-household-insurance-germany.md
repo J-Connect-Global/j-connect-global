@@ -28,6 +28,7 @@ official_sources:
     url: "https://www.test.de/Vergleich-Haftpflichtversicherung-4775777-5902418/"
   - title: "民法 第823条（損害賠償の義務）"
     url: "https://www.gesetze-im-internet.de/bgb/__823.html"
+meta_title: "ドイツの個人賠償責任保険と家財保険｜補償の違いと契約前の確認"
 ---
 
 # ドイツの個人賠償責任保険と家財保険｜入るべき理由・補償額の目安・選び方
@@ -59,6 +60,8 @@ official_sources:
 :::
 
 ![住まいで起きた破損の状況をスマートフォンで撮影する人](/assets/images/living/liability-household-insurance-germany-scene-20261202.webp "AI生成の編集イメージ。住まいで起きた破損の状況をスマートフォンで撮影する人。")
+
+借りた住まいで他人の物を壊した場合と、自分の家具が被害を受けた場合では、確認すべき保険が異なります。見積もりを比べるときは保険料のほか、事故の例、対象外となる事由、自己負担額を保険会社の約款で確認してください。
 
 ## 個人賠償責任保険
 

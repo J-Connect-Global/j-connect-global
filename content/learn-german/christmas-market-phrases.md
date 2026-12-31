@@ -20,6 +20,7 @@ image_credit: "Bastian Riccardi / Pexels"
 related_articles: ["cafe-restaurant-phrases","christmas-new-year-greetings","travel-german-phrases","shopping-phrases"]
 official_sources: [{"title":"ケルン大聖堂前クリスマスマーケット：主催者のデポジット・返却・記念品の案内（2026年12月24日確認）","url":"https://www.koelnerweihnachtsmarkt.com/de/gutscheine-feiern-auf-dem-weihnachtsmarkt/"},{"title":"ケルン大聖堂前クリスマスマーケット：手工芸品・飲食・子ども向け催し（2026年12月6日確認）","url":"https://www.koelnerweihnachtsmarkt.com/de/"},{"title":"Goethe-Institut：クリスマスマーケットで楽しむ10の体験（2026年12月6日確認）","url":"https://www.goethe.de/ins/in/de/kul/soc/ars/26221753.html"},{"title":"Goethe-Institut：Weihnachtszeit – schöne Zeit、A2・B1向けの学習教材（2026年12月6日確認）","url":"https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/weihnachtszeit_schoene_zeit"}]
 image_url: "/assets/img/learn-german/christmas-market-phrases-munich.webp"
+meta_title: "クリスマスマーケットのドイツ語｜注文・Pfand返却・聞き返しの実践フレーズ"
 ---
 
 # ドイツのクリスマスマーケットで使えるドイツ語｜グリューワインの注文・Pfand・屋台グルメ・お土産の実践会話
@@ -44,6 +45,8 @@ image_url: "/assets/img/learn-german/christmas-market-phrases-munich.webp"
 - `Könnten Sie das bitte wiederholen?` もう一度言っていただけますか？
 
 **注文前に** Ohne Schuss でも元のワインにはアルコールが含まれます。ノンアルコールなら alkoholfrei と確認を。
+
+屋台役と交代で「Ist das Pfand schon im Preis enthalten?（表示価格にデポジットは含まれていますか）」と練習しましょう。
 
 ## 会場に着いたら：案内板・営業時間・列
 

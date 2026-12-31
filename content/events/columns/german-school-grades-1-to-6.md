@@ -87,6 +87,8 @@ NRW州学校法 第48条の6段階
 
 ![ドイツの教室で学習帳や色鉛筆を広げる生徒の手元](/assets/images/events/german-school-grades-1-to-6-scene-20261202.webp "AI生成の編集イメージ。ドイツの教室で学習帳や色鉛筆を広げる生徒の手元。")
 
+通知表を受け取ったら、評定の数字だけでなく科目名、評価欄、教師のコメントをまとめて読みましょう。不明点は「Was sollte mein Kind bis zum nächsten Zeugnis üben?（次の通知表までに何を練習したらよいですか）」と具体的に聞くと、家庭で取り組む課題につながります。
+
 ## 成績は、テストだけで決まるわけではない
 
 NRW州学校省によると、成績表の成績は、筆記のテスト（Klassenarbeit）だけでなく、授業中の発言や取り組み、宿題、小さなテスト、発表などの「その他の成績（Sonstige Mitarbeit）」もあわせて決まります（[NRW州学校省：成績表の成績はどう決まる？](https://www.schulministerium.nrw/wie-kommt-eine-zeugnisnote-zustande)）。

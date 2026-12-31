@@ -1,0 +1,23 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="640" height="438" viewBox="0 0 640 438" role="img" aria-labelledby="title description">
+  <title id="title">Aachen after the market</title>
+  <desc id="description">The 2026 market ended at 20:00 on 23 December. The city museum is closed on New Year's Eve and opens free from 10:00 to 18:00 on New Year's Day.</desc>
+  <rect width="640" height="438" rx="18" fill="#ecf1f8"/>
+  <g font-family="system-ui, sans-serif" fill="#1e3851">
+    <text x="34" y="56" font-size="34" font-weight="700">Aachen after the market</text>
+    <path d="M50 132V359m-8-10 8 11 8-11" fill="none" stroke="#516c94" stroke-width="5"/>
+    <path d="M50 144v89" fill="none" stroke="#f0f3f8" stroke-width="7" stroke-dasharray="7 7"/>
+    <circle cx="50" cy="133" r="13" fill="#6a3c56"/>
+    <circle cx="50" cy="246" r="13" fill="#6a3c56"/>
+    <circle cx="50" cy="359" r="13" fill="#245e58"/>
+    <path d="M44 127l12 12m0-12-12 12M44 240l12 12m0-12-12 12 M44 359l4 4 9-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <rect x="84" y="86" width="522" height="94" rx="13" fill="#fff"/>
+    <text x="104" y="125" font-size="33" font-weight="700">23 Dec: market ends</text>
+    <text x="104" y="160" font-size="29">Stalls at ①–③ end at 20:00</text>
+    <rect x="84" y="199" width="522" height="94" rx="13" fill="#fff"/>
+    <text x="104" y="238" font-size="33" font-weight="700">31 Dec: New Year's Eve</text>
+    <text x="104" y="273" font-size="29">City museum at ② closed</text>
+    <rect x="84" y="312" width="522" height="94" rx="13" fill="#fff"/>
+    <text x="104" y="351" font-size="33" font-weight="700">1 Jan: New Year's Day</text>
+    <text x="104" y="386" font-size="29">② Museum: 10:00–18:00, free</text>
+  </g>
+</svg>

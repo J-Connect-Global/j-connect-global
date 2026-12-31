@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="620" viewBox="0 0 640 620" lang="ja" xml:lang="ja" role="img" aria-labelledby="title description">
+  <title id="title">ナミビアの一日を決める</title>
+  <desc id="description">ゲート・移動・帰着の順に確認します。</desc>
+  <rect width="640" height="620" rx="24" fill="#f3ede1"/>
+  <rect x="22" y="24" width="596" height="77" rx="16" fill="#284c4d"/>
+  <g font-family="system-ui, 'Noto Sans', 'Noto Sans JP', sans-serif">
+    <text x="320" y="74" text-anchor="middle" font-size="35" font-weight="700" fill="#fff">砂丘・サファリの出発前</text>
+    <path d="M75 186V490" stroke="#36625c" stroke-width="8"/>
+    <g fill="#fff" stroke="#b48b60" stroke-width="2">
+      <rect x="119" y="127" width="499" height="139" rx="16"/>
+      <rect x="119" y="287" width="499" height="139" rx="16"/>
+      <rect x="119" y="447" width="499" height="139" rx="16"/>
+    </g>
+    <g fill="#285753">
+      <circle cx="75" cy="180" r="32"/>
+      <circle cx="75" cy="340" r="32"/>
+      <circle cx="75" cy="500" r="32"/>
+    </g>
+    <g fill="#fff" text-anchor="middle" font-size="33" font-weight="700">
+      <text x="75" y="191">1</text>
+      <text x="75" y="351">2</text>
+      <text x="75" y="511">3</text>
+    </g>
+    <g x="147" fill="#1e3439" font-size="32">
+      <text x="147" y="181" font-weight="700">ゲートを確認</text>
+      <text x="147" y="231">当日の入口と通行できる時間</text>
+      <text x="147" y="341" font-weight="700">移動手段を確認</text>
+      <text x="147" y="391">自走・送迎・徒歩の区間</text>
+      <text x="147" y="501" font-weight="700">帰着時刻から逆算</text>
+      <text x="147" y="551">閉門前に戻れる行程を選ぶ</text>
+    </g>
+  </g>
+</svg>

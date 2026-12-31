@@ -189,6 +189,10 @@ meta_title: "子育て・育児で使うドイツ語｜Kita欠席・送迎・小
 
 「Habe ich richtig verstanden: Sie hat wenig gegessen, aber gut geschlafen?（食事は少なかったけれど、よく眠ったということで合っていますか）」と復唱します。そのあと「Wann hat sie zuletzt etwas gegessen?（最後に何か食べたのはいつですか）」と、知りたい点を一つだけ追加します。練習では主語や時刻を変えてみましょう。
 
+![お迎えの架空会話。食事は少なかった、睡眠はよく眠った、追加質問は最後に何か食べた時刻、の三欄を分ける図。](/assets/images/learn-german/nursery-pickup-feedback-fields.svg "架空の保育者の返答を一つずつ聞き取る図です。食事・睡眠を分け、追加の質問を一つ選ぶ練習に使います。")
+
+図を見ながら「少なかった」と「よく眠った」を逆に覚えていないか確かめましょう。別の話題を付け加える前に、食事の情報と睡眠の情報を一度復唱します。最後に「Wann hat sie zuletzt etwas gegessen?」を声に出し、質問が食事についての時刻を尋ねていることを確認してください。これは会話練習であり、食事や睡眠の状態についての医学的判断ではありません。
+
 ## 関連記事
 
 - [Kita・学校への問い合わせで使うドイツ語](/germany/ja/learn-german/kita-school-inquiry-phrases/)

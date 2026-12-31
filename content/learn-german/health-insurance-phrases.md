@@ -196,6 +196,10 @@ image_credit: "J-Connect"
 
 返事では「Welche Unterlagen fehlen genau? Bis wann muss ich sie nachreichen?（具体的に何の書類が不足していますか。いつまでに追加提出すればよいですか）」と、書類名と期限を分けて尋ねましょう。実際の提出方法は保険者に確認し、保険番号や診療情報は練習に使わないでください。
 
+![保険書面の受領、不足書類、決定の三つを別々に読み分ける図。受領は決定ではなく、不足時は書類名と期限、決定時は具体的内容を確認する。](/assets/images/learn-german/insurance-letter-status-three.svg "書面の語句を分類するための学習図です。三つの欄は実際の保険手続きの順序を示すものではありません。")
+
+架空の例文を手がかりに三種類を分けます。eingegangen は届いたこと、fehlende Unterlagen は不足書類、Entscheidung は決定を表します。受領の連絡だけで保険加入や払い戻しが決まったと解釈せず、不足書類の依頼なら何が必要か、決定の書面なら何についてどのような内容が書かれているかを確かめます。実際の扱いが不明なら保険者に尋ねましょう。
+
 ## 関連記事
 
 - [ドイツの健康保険と加入の流れ](/germany/ja/living/health-insurance-guide/)

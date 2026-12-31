@@ -1,0 +1,34 @@
+{
+  "assets/images/learn-german/repair-message-four-fields.svg": {
+    "修理連絡：4つの情報": "Repair message: four details",
+    "架空の暖房不具合について、場所と症状、発生時点、在宅可能時間、日時の確定連絡を整理する図。": "A fictional heating fault: separate the affected room and symptom, when it began, availability, and a request for appointment confirmation.",
+    "場所・症状": "Room and fault",
+    "寝室の暖房不具合": "Bedroom heater fault",
+    "いつから": "Since when",
+    "昨日の夕方から": "Since yesterday evening",
+    "在宅可能な時間": "Availability",
+    "明日 8〜12時": "Tomorrow 8–12",
+    "確定を依頼": "Request confirmation",
+    "日時の連絡を待つ": "Ask for confirmed time"
+  },
+  "assets/images/learn-german/insurance-letter-status-three.svg": {
+    "保険の書面：3つの意味": "Insurance letter: 3 meanings",
+    "架空の保険書面の言葉から、受領、不足書類、決定の意味を区別する図。受領や不足書類の連絡は決定通知ではない。": "Distinguish three types of wording in a fictional insurance letter: receipt, missing documents, and a decision. Receipt and missing-document requests are not a decision.",
+    "受領": "Receipt",
+    "届いた ≠ 決定": "Received ≠ decided",
+    "不足書類": "Missing documents",
+    "書類名と期限を聞く": "Ask which and by when",
+    "決定": "Decision",
+    "具体的な内容を読む": "Read the exact decision"
+  },
+  "assets/images/learn-german/nursery-pickup-feedback-fields.svg": {
+    "お迎え：返答を分けて読む": "Pick-up: separate the details",
+    "架空の保育者の返答「食事は少なかったが、よく眠った」を食事と睡眠に分け、最後に食事の時刻を質問する会話練習図。": "A fictional nursery worker's reply, 'ate little but slept well', separates meals and sleep, followed by one question about the last meal.",
+    "食事": "Meals",
+    "少なかった": "Ate little",
+    "睡眠": "Sleep",
+    "よく眠った": "Slept well",
+    "追加質問": "Follow-up question",
+    "最後に食べた時刻": "When did she last eat?"
+  }
+}

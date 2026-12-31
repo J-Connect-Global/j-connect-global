@@ -93,3 +93,9 @@ jobs:
           path: ${{ runner.temp }}/android-qa/
           retention-days: 3
           if-no-files-found: error
+      - name: Offline QA emulator install and launch
+        if: ${{ github.event.repository.private == false }}
+        timeout-minutes: 18
+        run: |
+          bash -n android/test-qa-emulator.sh
+          bash android/test-qa-emulator.sh android/app/build/outputs/apk/debug/app-debug.apk

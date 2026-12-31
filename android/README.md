@@ -49,3 +49,7 @@ node android/verify-assetlinks.mjs live "<公開証明書SHA-256>"
 - QA 実機試験用に CI で別 artifact `android-qa-install-only` を保存する。これは `com.jconnectglobal.germany.qa` のデバッグ署名 APK とチェックサムのみで、本番配布物ではない。CI ごとにデバッグ署名が変わり得るため既存 QA アプリを上書きできない場合がある。端末の保護機能を無効化しない。署名済み本番アプリの TWA 検証の代替にはならない。
 
 公式: https://developer.android.com/developer-verification/guides/google-play-console / https://support.google.com/googleplay/android-developer/answer/9842756
+
+## オフラインエミュレーターの起動試験
+
+公開リポジトリの標準無料Ubuntu runnerのみで、Android 35のエミュレーターを使い、QA APKのインストール、ランチャー解決、Activity起動、クラッシュ有無、同一APKの再インストールと削除を検証する。ゲストの機内モードとデフォルトネットワークなしを確認してから起動するため、実サイトの表示・TWA関連付け・実機・本番署名・異なるバージョン間の更新互換性を保証しない。SDKのライセンス同意を自動化せず、環境不足なら失敗として記録する。秘密鍵・Playアカウント・本番設定は使用しない。

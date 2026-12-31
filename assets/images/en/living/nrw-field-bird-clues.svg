@@ -1,0 +1,23 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="640" height="441" viewBox="0 0 640 441" role="img" aria-labelledby="title description">
+  <title id="title">Clues to identify a distant bird</title>
+  <desc id="description">Compare clues for blackbirds on grass, tits in branches and coots on ponds.</desc>
+  <rect x="0" y="0" width="640" height="441" rx="16" fill="#f3f7f6"/>
+  <g font-family="system-ui, sans-serif" fill="#142e2a">
+    <text x="32" y="48" font-size="32" font-weight="700">Clues to identify a distant bird</text>
+    <rect x="26" y="72" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
+    <circle cx="59" cy="100" r="16" fill="#195347"/>
+    <text x="59" y="107" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="86" y="108" font-size="26" font-weight="700">Pauses while walking on grass</text>
+    <text x="86" y="142" font-size="23">Blackbird: size and bill</text>
+    <rect x="26" y="181" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
+    <circle cx="59" cy="209" r="16" fill="#195347"/>
+    <text x="59" y="216" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="86" y="217" font-size="26" font-weight="700">Moves quickly through branches</text>
+    <text x="86" y="251" font-size="23">Tits: compare head and belly</text>
+    <rect x="26" y="290" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
+    <circle cx="59" cy="318" r="16" fill="#195347"/>
+    <text x="59" y="325" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="86" y="326" font-size="26" font-weight="700">Dark bird swimming on a pond</text>
+    <text x="86" y="360" font-size="23">Coot: white plate above the bill</text>
+  </g>
+</svg>

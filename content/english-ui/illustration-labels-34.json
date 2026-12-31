@@ -1,0 +1,22 @@
+{
+  "assets/images/living/nrw-field-bird-clues.svg": {
+    "遠くの鳥を見分ける手掛かり": "Clues to identify a distant bird",
+    "芝生のクロウタドリ、枝先のシジュウカラ類、池を泳ぐオオバンの見分け方。": "Compare clues for blackbirds on grass, tits in branches and coots on ponds.",
+    "芝生で歩いて止まる": "Pauses while walking on grass",
+    "クロウタドリ：体の大きさと嘴": "Blackbird: size and bill",
+    "枝先を忙しく移動する": "Moves quickly through branches",
+    "シジュウカラ類：頭と腹を比べる": "Tits: compare head and belly",
+    "池を泳ぐ黒い鳥": "Dark bird swimming on a pond",
+    "オオバン：前額の白い板状部分": "Coot: white plate above the bill"
+  },
+  "assets/images/living/cleaning-supplies-room-plan.svg": {
+    "手持ちから掃除を組み立てる": "Plan cleaning around what you have",
+    "場所を一つ選び、手持ちの道具とラベルを確かめ、足りないものだけを買う流れ。": "Choose one area, check the tools and labels you already have, and buy only the missing items.",
+    "今日片づける場所を選ぶ": "Choose one area to work on",
+    "浴室・窓・台所を一度に広げない": "Keep the work to one area at a time",
+    "道具とラベルを確認": "Check tools and labels",
+    "使える素材と使う道具を照合": "Match the permitted surface to the tool",
+    "買い足しと片づけ": "Fill gaps and put tools away",
+    "足りない品だけをメモする": "List only items you are missing"
+  }
+}

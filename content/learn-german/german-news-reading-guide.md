@@ -12,7 +12,7 @@ published_at: "2026-06-28"
 last_verified: "2026-12-27"
 canonical_url: "/germany/ja/learn-german/german-news-reading-guide/"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
-updated_at: "2026-12-27"
+updated_at: "2026-12-31"
 official_sources:
   - title: "ARD：Tagesschau in Einfacher Sprache（やさしい言葉のニュース）"
     url: "https://www.tagesschau.de/tagesschau_in_einfacher_sprache"
@@ -123,3 +123,43 @@ Wegen Bauarbeiten wird die Bushaltestelle am Marktplatz vom 4. bis zum 8. Mai ve
 ドイツ語ニュースでは、動詞が文末に来る従属節や、名詞化された見出しがよく出ます。分からない文は、まず主語・動詞・数字を丸で囲み、修飾語を外して読みます。例えば *Die Stadt teilte mit, dass die Straße bis Freitag gesperrt bleibt.* なら、「市が知らせた」「道路は金曜まで閉鎖」の二つに切れます。
 
 要約は正確な翻訳ではなく、事実を誤らず短く残す練習です。`Wann? Was ist passiert? Was sollte ich prüfen?` の三つに答えられれば十分です。災害、医療、ビザ、法律など自分の行動に影響する内容は、ニュースだけで決めず必ず原典の公的案内も確認してください。
+
+## 発表した日と、実際に変わる日を分ける
+
+見出しの横にある日付は、通常、記事の公開日か更新日です。本文の「ab Montag」は実施の始まり、「bis Freitag」は終わりに関わります。火曜日に読み返した場合でも「ab Montag」を自分の来週に置き換えず、記事が何日に書かれ、本文の月曜が何日を指すかを確認します。更新日時が別に出ていても、更新された箇所が分からないときは、古い部分まで自動的に新しい案内になったとは扱いません。
+
+まず、読んだ時点で次の三行を書きます。①記事が出た日、②本文で出来事が起きる日、③自分が確認し直す日です。例えば、日曜の帰りに図書館へ寄りたい場合、記事を出した水曜に営業時間を一度読んでいても、出かける前に施設の当日の案内を開きます。終わる日が書かれていない記事は、空欄を「期間の終わりは本文から不明」と残します。分からない日を想像で埋めないのも読解の一部です。
+
+![上段は水曜の発表から土曜の実施への矢印。下段は「予定」から金曜の続報で「会場確定」への矢印です。](/assets/images/learn-german/news-reading-announcement-timeline.svg "記事の日付と予定の確度を別々に読むための図。水曜に発表されたことと、土曜に実施することを分けます。")
+
+「Die Stadt kündigte am Mittwoch an, dass die Bücherei ab Samstag früher schließt.」では、水曜に発表し、土曜から閉館が早まります。ただし何時に閉まるのか、何週間続くのか、この一文だけでは分かりません。独語でメモするなら、発表の日は am Mittwoch、開始日は ab Samstag、未確認は Die genaue Uhrzeit steht hier nicht. と分けておくと、内容を後で友人に説明しやすくなります。
+
+## 「予定」「発表」「意見」を確度ごとにメモする
+
+本文に „soll“ が出てきたら、何についての言い方かを見ます。「Die Straße soll am Montag wieder öffnen.」は、道路が月曜に再開する予定だという読み方ができます。一方、「Der Fahrer soll das Schild übersehen haben.」は、運転者が標識を見落としたと伝えられているという意味で、書き手が事実を確定させる表現ではありません。同じ動詞でも、再開予定と過去の行動に関する伝聞では要約の言い方が変わります。
+
+数字のそばに „rund“ や „mindestens“ があれば、その語も残します。「rund 200 Personen」はおよそ200人、「mindestens 200 Personen」は少なくとも200人です。どちらも「200人ちょうど」と書き換えると、元の説明より強い主張になります。数字の前後を読むと、どこまで確定しているかが短い表現に入っていると分かります。
+
+「Der Verein kritisierte die Entscheidung.」を「決定は問題だった」と訳すと、誰の評価なのかが消えます。「団体が決定を批判した」と書けば、批判したという出来事と批判の中身を分けて伝えられます。引用のかぎ括弧よりも、誰が述べたかを示す sagte、erklärte、kritisierte を見てください。発表元のプレスリリースでは発表した主体が当事者でもあります。別の人の反応を知りたい場合は、その人のコメントを区別して読みます。
+
+## 練習｜発表を二つ読んで、予定の変更を伝える
+
+次の例は実在しない施設の案内です。公民館で土曜の講座に参加するつもりで読んでください。初めは二つの文の違いを一つだけ探し、次に「会場」「開始時刻」「変更は決定か」を別々にメモしてから、下の解答を見ます。日付・施設名を実際の予定として使わないでください。
+
+水曜の案内：Der Kurs soll am Samstag um 10 Uhr im Bürgerhaus beginnen. Wegen einer Reparatur ist ein anderer Raum möglich.
+
+金曜の案内：Der Kurs findet am Samstag im Raum 3 der Stadtbibliothek statt. Der Beginn um 10 Uhr bleibt unverändert. Teilnehmende sollen den Eingang am Innenhof benutzen.
+
+問い1：水曜の時点で公民館という場所は確定していましたか。問い2：金曜に変わったことと、変わらなかったことをそれぞれ教えてください。問い3：「Teilnehmende sollen … benutzen.」の sollen は、講座の予定の読み方とどう違いますか。問い4：講座を電車で往復できるかを確認するには、本文の外で何を調べますか。
+
+解答：水曜の案内では別の部屋になる可能性が残っていました。金曜には会場が市立図書館の3号室と示され、10時開始はそのままです。「sollen … benutzen」は中庭側入口を使うよう求める指示です。駅から施設まで何分か、帰りの列車が何時か、講座が何時に終わるかは分かりません。現地に行くためには、施設ページ、運行事業者、講座案内などで不足を確認します。
+
+友人への連絡例：「Weißt du, wo der Kurs stattfindet?」「Jetzt steht es fest: in der Stadtbibliothek, Raum 3. Los geht es wie geplant um zehn. Wir nehmen den Eingang am Innenhof.」相手に一つだけ伝えるなら、場所の変更から始めます。開始時刻を後に言うと、以前の予定と同じところも自然に確認できます。
+
+## 音声を使った答え合わせ｜数字と短い表現を聞く
+
+音声つきの記事を選んだら、通しで辞書を引く前に、開始日・終了日・金額のうち一つを聞き取る目標にします。本文を一度読み、数字の前後三語の辺りを見つけてから音声を再生します。最初の一回は「聞こえた日付」、二回目は „ab“ や „bis“ のような範囲の目印をメモします。数字だけを拾うと4日と8日は分かっても、いつからいつまでかを取り違えることがあります。
+
+いきなり長い放送を聞く必要はありません。Nachrichtenleichtの一記事を開き、見出しを見ながら短い区切りまで聞きます。読んだときだけ分かった表現は、翌日に例文の主語または場所を変えて一度言ってみましょう。「Die Haltestelle wird verlegt.」を「Der Kurs wird verlegt.」に変えると、移されるものに合わせて主語と冠詞がどう変わるかを確かめられます。
+
+「最新の投稿を開く」と「語彙を練習する」を同じ画面に任せないと続けやすくなります。公式サイトでは元の記事と音声、手元のメモでは覚えたい一文を保存します。翌日には訳を隠して、Ab wann?、Wer sagt das?、Was bleibt offen? のどれか一つにドイツ語で答えます。分からない場合はニュースをもう一本読む前に、根拠になった文を見直します。

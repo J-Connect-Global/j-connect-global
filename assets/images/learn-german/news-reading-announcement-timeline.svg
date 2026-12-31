@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="372" viewBox="0 0 620 372" role="img" aria-labelledby="title description">
+  <title id="title">日付と予定の確度を読む</title>
+  <desc id="description">上段は水曜発表から土曜実施まで。下段は水曜の予定と、金曜に会場が確定した状態の違いを示します。</desc>
+  <rect x="8" y="8" width="604" height="356" rx="22" fill="#f3f5fc" stroke="#30455b" stroke-width="4"/>
+  <g font-family="system-ui, sans-serif" fill="#142d3f" font-size="29" text-anchor="middle" font-weight="650">
+    <text x="310" y="61">日付を読む</text>
+    <rect x="32" y="85" width="245" height="65" rx="14" fill="#dbeaf2" stroke="#2b5d77" stroke-width="3"/>
+    <rect x="343" y="85" width="245" height="65" rx="14" fill="#dbeaf2" stroke="#2b5d77" stroke-width="3"/>
+    <path d="M288 117h44m-12-10 12 10-12 10" fill="none" stroke="#2b5d77" stroke-width="4" stroke-linecap="round"/>
+    <text x="154" y="127">水曜に発表</text>
+    <text x="466" y="127">土曜に実施</text>
+    <path d="M46 183h528" stroke="#889cb0" stroke-width="2"/>
+    <text x="310" y="232">確度を読む</text>
+    <rect x="32" y="256" width="245" height="65" rx="14" fill="#fce9cc" stroke="#855632" stroke-width="3" stroke-dasharray="8 5"/>
+    <rect x="343" y="256" width="245" height="65" rx="14" fill="#dfebe4" stroke="#32644d" stroke-width="3"/>
+    <path d="M288 288h44m-12-10 12 10-12 10" fill="none" stroke="#32644d" stroke-width="4" stroke-linecap="round"/>
+    <text x="154" y="298">水曜は予定</text>
+    <text x="466" y="298">金曜に会場確定</text>
+  </g>
+</svg>

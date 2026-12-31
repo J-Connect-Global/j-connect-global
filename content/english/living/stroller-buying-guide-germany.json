@@ -174,5 +174,9 @@
   "認可ラベルの規格を確認します。現在も使用できる規格はUN R129、ECE R44/03・44/04です。R44/01・44/02は使用できません。ただし使用可能な規格でも、それだけで安全性が保証されるわけではありません。": "Check the approval label. UN R129 and ECE R44/03 or R44/04 seats remain permitted for use; R44/01 and R44/02 do not. Approval alone does not establish that an individual used seat is safe.",
   "正確な型番と製造時期から、メーカー指定の使用期間内か、リコール対象でないかを確認します。説明書・ベース等の必要部品がそろい、ベルトやバックル、シェルに劣化や損傷がないか確認します。安全性を確かめられない場合は購入を見送ってください。": "Check the exact model and manufacturing date against the manufacturer’s service-life guidance and recall information. Make sure required parts and the manual are present, and inspect straps, buckles and the shell for wear or damage. Do not buy the seat if you cannot establish its safety.",
   "ADAC：中古チャイルドシートの選び方・使用期間": "ADAC: choosing and checking the service life of a used child seat",
-  "ADAC：乳児の車内での安全な固定（PDF）": "ADAC: securing infants in vehicles (PDF)"
+  "ADAC：乳児の車内での安全な固定（PDF）": "ADAC: securing infants in vehicles (PDF)",
+  "荷室の正面開口の幅W・高さHと、上から見た荷室の奥行きD、折り畳み本体と荷物の位置を示した概略図": "Schematic of the boot opening width W and height H, floor depth D, and the position of the folded stroller and luggage.",
+  "荷室の形を単純化した確認図（縮尺不同）。開口の最も狭い部分と使える奥行きを測り、実物で積み込みを試す。": "Simplified boot-fit diagram (not to scale). Measure the narrowest usable opening and available depth, then test loading the actual stroller.",
+  "例えば、お店へ行く前に荷室の開口幅W、高さH、使える奥行きDを紙に書き、折り畳み寸法を横に並べます。カタログに載る荷室容量だけでは判断せず、車の内張りや開口の形、折り畳んだタイヤが張り出す部分も店頭で確かめます。": "For example, before visiting the store, write down the boot opening width W, height H and usable depth D, then compare them with the folded stroller dimensions. Do not rely on the advertised boot capacity alone; check the vehicle's trim, opening shape and protruding wheels on the folded stroller.",
+  "本体だけが収まっても、コットや日常の荷物を入れた状態で使いづらいことがあります。図のように置き場所を分け、持ち上げ方や毎回外す部品も、購入前に子どもを乗せていない状態で実物を確認します。": "Even if the folded frame fits, adding the carrycot and everyday luggage may make the arrangement impractical. Allocate space as shown in the diagram, and check how to lift the frame and which parts must be removed each time, using the actual stroller with no child in it before buying."
 }

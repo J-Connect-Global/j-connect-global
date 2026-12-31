@@ -1,0 +1,15 @@
+{
+  "assets/images/living/nrw-field-bird-clues.svg": {
+    "オオバンの頭部": "Head of a coot",
+    "嘴の上に白い額板が続く位置関係を示す側面模式図。": "Side-view diagram of the white frontal shield directly above the bill.",
+    "額板：嘴の上": "Frontal shield",
+    "嘴": "Bill"
+  },
+  "assets/images/living/cleaning-supplies-room-plan.svg": {
+    "道具を場所ごとに分ける": "Separate cloths by area",
+    "洗面台と台所の流し台、それぞれに違う形の目印を付けた布を一枚ずつ配した模式図。": "Two sinks with separate cloths. One cloth carries a striped marker, the other a dot marker.",
+    "布を置く二つの場所": "Two places to keep cloths",
+    "浴室の洗面台": "Bathroom sink",
+    "台所の流し台": "Kitchen sink"
+  }
+}

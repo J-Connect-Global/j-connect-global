@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">オオバンの頭部</title>
+  <desc id="description">嘴の上に白い額板が続く位置関係を示す側面模式図。</desc>
+  <rect width="640" height="360" rx="16" fill="#f3f7f6"/>
+  <path d="M66 331c30-36 68-60 92-86-8-28-10-60 1-87 14-37 47-55 87-55 46 0 80 22 96 58 13 29 5 56-5 80-13 30-29 54-57 90Z" fill="#263e3a"/>
+  <path d="M303 179c-6-21-2-45 8-53 10 5 23 14 29 30l-6 33Z" fill="#fffdf3" stroke="#28413a" stroke-width="2"/>
+  <path d="M301 184c19-7 32-6 40 4l51 26-55 15c-10-2-23-8-36-16Z" fill="#fffdf3" stroke="#28413a" stroke-width="2"/>
+  <circle cx="263" cy="174" r="13" fill="#ab4546"/><circle cx="264" cy="174" r="6" fill="#121d1b"/>
+  <path d="M340 111h-14l-11 38M407 251h-33l-19-35" fill="none" stroke="#527b6e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="315" cy="149" r="4" fill="#195347"/><circle cx="355" cy="216" r="4" fill="#195347"/>
+  <g font-family="system-ui, sans-serif" fill="#142e2a">
+    <text x="32" y="52" font-size="29" font-weight="700">オオバンの頭部</text>
+    <text x="347" y="116" font-size="28" font-weight="600">額板：嘴の上</text>
+    <text x="418" y="258" font-size="28" font-weight="600">嘴</text>
+  </g>
+</svg>

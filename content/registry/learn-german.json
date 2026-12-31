@@ -215,7 +215,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-19",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-26",
     "tags": ["住まい", "大家", "メール"],
     "home_visible": true,
@@ -233,6 +233,10 @@
       {
         "title": "消費者センターの内見教材（2026年12月26日確認）",
         "url": "https://www.verbraucherzentrale.de/media/21087/download?file=Baustein_5_komplett.pdf#page=8"
+      },
+      {
+        "title": "Duden：Heizkörper（2026年12月31日確認）",
+        "url": "https://www.duden.de/rechtschreibung/Heizkoerper"
       }
     ],
     "disclaimer_type": "language_learning",
@@ -266,7 +270,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-19",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-26",
     "tags": ["Kita", "学校", "メール"],
     "home_visible": true,
@@ -284,6 +288,10 @@
       {
         "title": "デュッセルドルフ市のKita-Navigator利用案内（2026年12月26日確認）",
         "url": "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/5237/show"
+      },
+      {
+        "title": "Goethe-Institut A1：時刻と時間帯の表現（2026年12月31日確認）",
+        "url": "https://lernplattform.goethe.de/pluginfile.php/1528797/mod_folder/content/0/DeutschOnline_Redemittel_Grammatik_1-18%20.pdf#page=16"
       }
     ],
     "disclaimer_type": "language_learning",

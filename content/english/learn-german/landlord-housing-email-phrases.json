@@ -201,5 +201,15 @@
   "本文の最初の2文を、水漏れの場所と発生日を伝える文に置き換えます。例えば「Seit gestern tritt unter dem Waschbecken Wasser aus.（昨日から洗面台の下から水が漏れています）」です。": "Replace the first two sentences in the body with one that says where and when the leak began. For example, “Seit gestern tritt unter dem Waschbecken Wasser aus.” (Water has been leaking under the bathroom sink since yesterday.)",
   "最後に、在宅できる日と時間帯を埋めます。日付・状況・希望する対応の3点を、メールだけで担当者が把握できるか確認します。": "Finally, fill in a date and time when you can be home. Check whether the property manager can tell from the email alone when the problem began, what happened and what you want them to do.",
   "最終更新: 2026-12-28": "Last updated: 28 December 2026",
+  "暖房の不具合は場所と観察した範囲を伝える": "Describe where the heating problem occurs and what you checked",
+  "Heizung は暖房全体を指す場合もあります。部屋にある放熱器について話すなら Heizkörper と言い、続けて im Schlafzimmer（寝室の）などの場所を添えます。どの部屋を確認したかが分かると、管理会社が同じ部屋について聞き返す必要が少なくなります。": "Heizung can refer to the heating system as a whole. To name the radiator in a room, use Heizkörper and add its location, such as im Schlafzimmer (in the bedroom). Identifying the room helps the property manager understand which radiator you checked.",
+  "図では寝室の放熱器が冷たいと分かっていますが、居間の状態はまだ確認していません。この状況ならメールの文例のように、冷たいままの放熱器と場所を伝えます。他の部屋も確認できたときは、既存の会話例のように、その部屋の暖房は動いていると補足できます。": "In the diagram, the bedroom radiator is cold and the living room has not been checked. Use the email example below to identify the cold radiator and its room. If you have checked other rooms and their radiators work, add that information as in the dialogue.",
+  "寝室の放熱器が冷たいことと、居間の暖房は未確認であることを示す架空の間取り": "An example floor plan showing a cold bedroom radiator and a living-room radiator that has not been checked",
+  "寝室だけを確認した例。居間の放熱器の状態は、この時点ではまだ分かりません。": "In this example, the bedroom has been checked and the state of the living-room radiator is still unknown.",
+  "確認できた部屋を寝室から居間に変えて、下のメールの Schlafzimmer をどの単語に置き換えるか考えます。ほかの部屋が冷たいかどうかは、まだ分からないという設定です。": "Change the room you checked from the bedroom to the living room. Which word replaces Schlafzimmer in the email below? Assume you still do not know whether other rooms are cold.",
+  "答えは Wohnzimmer です。その部屋の放熱器を指すには im Wohnzimmer と伝えます。": "Use Wohnzimmer. Say im Wohnzimmer to identify the radiator in that room.",
+  "練習": "Practice",
+  "Duden：Heizkörper（2026年12月31日確認）": "Duden: Heizkörper (checked 31 December 2026)",
+  "Dudenで Heizkörper の意味を確認する": "Look up Heizkörper in Duden",
   "設備の不具合をメールで知らせるときは、希望する修理日を先に決めつけず、部屋・発見日時・現象・連絡先と在宅可能な時間帯をメモしてから文例へ当てはめましょう。たとえば「Seit gestern wird der Heizkörper im Schlafzimmer nicht warm. Wann wäre ein Termin möglich?」なら、発生時期と場所、次の希望が伝わります。": "When emailing about a fault, first note the room, when you discovered the problem, what you observed, your contact details and when you are available. For example, \"Seit gestern wird der Heizkörper im Schlafzimmer nicht warm. Wann wäre ein Termin möglich?\" tells the landlord where and when the radiator stopped heating and asks for an appointment."
 }

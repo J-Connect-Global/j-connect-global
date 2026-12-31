@@ -1,0 +1,16 @@
+{
+  "assets/images/learn-german/housing-heating-report-room-scope-20261231.svg": {
+    "暖房の不具合の範囲": "One radiator or more?",
+    "寝室の放熱器は冷たい。居間の放熱器は未確認という仮の部屋の例です。": "The bedroom radiator is cold. In this example, the living-room radiator has not been checked.",
+    "寝室": "Bedroom",
+    "居間": "Living room",
+    "冷たい": "Cold",
+    "未確認": "Not checked"
+  },
+  "assets/images/learn-german/kita-appointment-time-window-20261231.svg": {
+    "見学時刻と連絡の時間帯": "Tour time and callback window",
+    "10時の点は見学時刻。10時から14時までの帯は電話を受けられる時間帯の例です。": "The dot at 10 a.m. is the tour time. The bar from 10 a.m. to 2 p.m. is a window for phone calls.",
+    "見学の時刻": "Tour time",
+    "電話を受けられる時間": "When you can take a call"
+  }
+}

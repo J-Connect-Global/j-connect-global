@@ -4,14 +4,20 @@
   <rect width="640" height="438" rx="18" fill="#ecf1f8"/>
   <g font-family="system-ui, sans-serif" fill="#1e3851">
     <text x="34" y="56" font-size="34" font-weight="700">アーヘン｜市場が終わったあと</text>
-    <rect x="34" y="86" width="572" height="94" rx="13" fill="#fff"/>
-    <text x="54" y="125" font-size="33" font-weight="700">12月23日｜市場最終日</text>
-    <text x="54" y="160" font-size="29">①〜③の屋台は20:00終了</text>
-    <rect x="34" y="199" width="572" height="94" rx="13" fill="#fff"/>
-    <text x="54" y="238" font-size="33" font-weight="700">12月31日｜大晦日</text>
-    <text x="54" y="273" font-size="29">②の市立博物館は休館</text>
-    <rect x="34" y="312" width="572" height="94" rx="13" fill="#fff"/>
-    <text x="54" y="351" font-size="33" font-weight="700">1月1日｜元日</text>
-    <text x="54" y="386" font-size="29">②の市立博物館 10:00〜18:00・無料</text>
+    <path d="M50 132V359m-8-10 8 11 8-11" fill="none" stroke="#516c94" stroke-width="5"/>
+    <path d="M50 144v89" fill="none" stroke="#f0f3f8" stroke-width="7" stroke-dasharray="7 7"/>
+    <circle cx="50" cy="133" r="13" fill="#6a3c56"/>
+    <circle cx="50" cy="246" r="13" fill="#6a3c56"/>
+    <circle cx="50" cy="359" r="13" fill="#245e58"/>
+    <path d="M44 127l12 12m0-12-12 12M44 240l12 12m0-12-12 12 M44 359l4 4 9-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <rect x="84" y="86" width="522" height="94" rx="13" fill="#fff"/>
+    <text x="104" y="125" font-size="33" font-weight="700">12月23日｜市場最終日</text>
+    <text x="104" y="160" font-size="29">①〜③の屋台は20:00終了</text>
+    <rect x="84" y="199" width="522" height="94" rx="13" fill="#fff"/>
+    <text x="104" y="238" font-size="33" font-weight="700">12月31日｜大晦日</text>
+    <text x="104" y="273" font-size="29">②の市立博物館は休館</text>
+    <rect x="84" y="312" width="522" height="94" rx="13" fill="#fff"/>
+    <text x="104" y="351" font-size="33" font-weight="700">1月1日｜元日</text>
+    <text x="104" y="386" font-size="29">②の市立博物館 10:00〜18:00・無料</text>
   </g>
 </svg>

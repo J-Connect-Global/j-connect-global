@@ -6274,5 +6274,93 @@
         ]
       }
     ]
+  },
+  "german-news-reading-guide--会話例-友人に新しい会場を伝える": {
+    "thumbnail": "/assets/images/learn-german/news-reading-announcement-timeline.svg",
+    "insertAt": 4,
+    "extension": [
+      [
+        "友人",
+        "Steht in der Meldung auch, wann der Kurs endet?",
+        "お知らせに講座の終了時刻も書いてある？"
+      ],
+      [
+        "私",
+        "Nein, danach frage ich bei der Kursleitung.",
+        "書いていないよ。講座の担当者に聞いてみる。"
+      ]
+    ],
+    "alternatives": [
+      {
+        "title": "入口と段差の有無を確認する",
+        "turns": [
+          [
+            "友人",
+            "Treffen wir uns vor dem Haupteingang?",
+            "正面入口で待ち合わせる？"
+          ],
+          [
+            "私",
+            "In der Meldung steht, dass wir den Eingang am Innenhof benutzen sollen.",
+            "お知らせには中庭側の入口を使うように書いてあるよ。"
+          ],
+          [
+            "友人",
+            "Kommt man dort ohne Stufen ins Gebäude?",
+            "そこから段差なしで建物に入れる？"
+          ],
+          [
+            "私",
+            "Das steht nicht in der Meldung. Ich frage bei der Bibliothek nach.",
+            "お知らせには書いていないよ。図書館に聞いてみる。"
+          ],
+          [
+            "友人",
+            "Und die Uhrzeit bleibt gleich?",
+            "開始時刻は変わらない？"
+          ],
+          [
+            "私",
+            "Ja. Der Kurs beginnt wie geplant um zehn.",
+            "うん。講座は予定どおり10時から。"
+          ]
+        ]
+      },
+      {
+        "title": "水曜の予定と金曜の決定を区別する",
+        "turns": [
+          [
+            "友人",
+            "Ich habe nur die Meldung von Mittwoch gelesen. Gehen wir ins Bürgerhaus?",
+            "水曜のお知らせしか読んでいないよ。公民館に行くの？"
+          ],
+          [
+            "私",
+            "Am Mittwoch war das noch der Plan. Seit Freitag steht der neue Ort fest.",
+            "水曜時点ではその予定だったよ。金曜に新しい会場が決まった。"
+          ],
+          [
+            "友人",
+            "Wo findet der Kurs jetzt statt?",
+            "今はどこで講座をやるの？"
+          ],
+          [
+            "私",
+            "In der Stadtbibliothek, im Raum 3. Die Anfangszeit hat sich nicht geändert.",
+            "市立図書館の3号室。開始時刻は変わっていないよ。"
+          ],
+          [
+            "友人",
+            "Dann prüfe ich noch, wann mein Bus ankommt.",
+            "じゃあバスの到着時刻も調べておくね。"
+          ],
+          [
+            "私",
+            "Gut. Die Abfahrtszeiten stehen beim Verkehrsunternehmen.",
+            "そうだね。出発時刻は交通事業者の案内に載っているよ。"
+          ]
+        ]
+      }
+    ]
   }
 }

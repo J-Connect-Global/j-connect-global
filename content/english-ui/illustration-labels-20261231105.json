@@ -1,0 +1,12 @@
+{
+  "assets/images/learn-german/news-reading-announcement-timeline.svg": {
+    "日付と予定の確度を読む": "Read the dates and certainty",
+    "上段は水曜発表から土曜実施まで。下段は水曜の予定と、金曜に会場が確定した状態の違いを示します。": "The top row connects Wednesday’s announcement to Saturday’s event. The lower row shows the tentative plan on Wednesday and the venue confirmation on Friday.",
+    "日付を読む": "Dates",
+    "水曜に発表": "Wed: announced",
+    "土曜に実施": "Sat: event",
+    "確度を読む": "Certainty",
+    "水曜は予定": "Wed: tentative",
+    "金曜に会場確定": "Fri: venue set"
+  }
+}

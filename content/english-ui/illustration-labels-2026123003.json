@@ -1,0 +1,34 @@
+{
+  "assets/images/learn-german/kita-school-inquiry-phrases-decision-flow.svg": {
+    "どの窓口に相談する？": "Where do I ask?",
+    "家族から保育先、入学相談、転入相談への三つの分岐を示す模式図。伝える情報は保育先なら希望開始月と年齢、入学なら居住地域と入学予定年度、転入なら転居予定と学年。正式な手続きは自治体・施設に確認する。": "A family can enquire about childcare, school enrolment or a school transfer. Initial details differ: desired start month and age, residential area and school year, or planned move and year group. Check formal procedures with the municipality or institution.",
+    "相談の用件": "Enquiry purpose",
+    "保育先": "Childcare",
+    "入学": "Enrolment",
+    "転入": "Transfer",
+    "開始月": "Start month",
+    "年齢": "Age",
+    "居住地域": "Area",
+    "入学年度": "School year",
+    "転居予定": "Move",
+    "学年": "Year group"
+  },
+  "assets/images/learn-german/travel-german-phrases-decision-flow.svg": {
+    "発車案内と番線の照合": "Match the platform sign",
+    "架空の駅の発車案内で列車番号、行き先、番線を確認し、番線6の標識と照らし合わせる模式図。番線が変更された場合は再確認する。実在の駅や発車情報ではない。": "A schematic connects the train number, destination and platform on a fictional departure board to the platform 6 sign. Recheck if the platform changes. This is not an actual station or departure.",
+    "発車案内（例）": "Departures (example)",
+    "列車番号": "Train no.",
+    "行き先": "Destination",
+    "番線": "Platform",
+    "変更時は再確認": "Recheck if changed"
+  },
+  "assets/images/learn-german/work-email-phrases-decision-flow.svg": {
+    "メールはどこに何を書く？": "Anatomy of an email",
+    "メールの件名欄と本文を模式的に描き、宛名、背景、具体的な依頼、締めと署名の位置を矢印で示す。実際のドイツ語文例は本文の選択可能なテキストを参照。": "A schematic email highlights the position of the subject, greeting, context, specific request, closing and signature using callout lines. The German examples are available as selectable text in the article.",
+    "件名": "Subject",
+    "宛名": "Greeting",
+    "背景": "Context",
+    "依頼": "Request",
+    "結び・署名": "Closing"
+  }
+}

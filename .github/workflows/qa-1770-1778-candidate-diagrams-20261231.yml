@@ -1,0 +1,90 @@
+name: QA only - 1770 1778 candidate diagrams
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-1770-1778-candidate-diagrams-20261231.yml'
+permissions:
+  contents: read
+jobs:
+  candidate:
+    if: github.head_ref == 'qa/1770-1778-candidate-diagrams-20261231'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - pr: 1770
+            ref: '3ae9b25ced8b99820f3e7b288548724e8834b92e'
+          - pr: 1778
+            ref: '42109b1bdc32d9fec189c91b397521267f14f0de'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Geometry and responsive page QA (local candidate)
+        env:
+          CANDIDATE_PR: ${{ matrix.pr }}
+          CANDIDATE_SHA: ${{ matrix.ref }}
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/jc-qa-server.log 2>&1 &
+          trap 'kill $!' EXIT
+          for i in {1..20}; do curl --silent --fail http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFile} from 'node:fs/promises';
+          import {createHash} from 'node:crypto';
+          import {execFileSync} from 'node:child_process';
+          import {chromium} from '@playwright/test';
+          const groups=[{"pr":1770,"ref":"3ae9b25ced8b99820f3e7b288548724e8834b92e","specs":[{"id":"L118:ja","lang":"ja","path":"germany/ja/living/duesseldorf-relocation-guide/index.html","asset":"assets/images/living/relocation-four-dates-check.svg","sha":"a6412f6185385fffb6249161b454d0f047b9f70c","assetSha":"3cccb03cc06f278f12ccae66fa361a1d3c144a8f"},{"id":"L118:en","lang":"en","path":"germany/en/living/duesseldorf-relocation-guide/index.html","asset":"assets/images/en/living/relocation-four-dates-check.svg","sha":"edddc6fdb0a1f0a4b1b90fb43ce6e91fcefde369","assetSha":"506e223a88e87adb66963d3f76f0e46843aaea8b"},{"id":"L004:ja","lang":"ja","path":"germany/ja/living/rent-apartment-germany/index.html","asset":"assets/images/living/rent-monthly-versus-deposit.svg","sha":"86c98d19a0c302b627178e17b33f7db49649fd2a","assetSha":"57222a241df615125b5312d1c1dc7a6977abb369"},{"id":"L004:en","lang":"en","path":"germany/en/living/rent-apartment-germany/index.html","asset":"assets/images/en/living/rent-monthly-versus-deposit.svg","sha":"fbcacfb0153fdef7e3b36e338c66d71f124838df","assetSha":"f4697155359b109eb34457f01a4b22519fe634c3"}]},{"pr":1778,"ref":"42109b1bdc32d9fec189c91b397521267f14f0de","specs":[{"id":"T010:ja","lang":"ja","path":"germany/ja/living/hamburg-weekend-trip/index.html","asset":"assets/images/living/hamburg-group-fare-example-20261231.svg","sha":"87640121dea5bfaf809b323f56bcc3e877032c9e","assetSha":"5e08555b003c32f4e20c883ed97fdd36bdf6a793"},{"id":"T010:en","lang":"en","path":"germany/en/living/hamburg-weekend-trip/index.html","asset":"assets/images/en/living/hamburg-group-fare-example-20261231.svg","sha":"0e2820db2d0e07d068073d4dd575e2d98e3f44e7","assetSha":"dbfebc138d910e3d5060f9309aaa53ad92047707"},{"id":"T011:ja","lang":"ja","path":"germany/ja/living/berlin-weekend-trip/index.html","asset":"assets/images/living/berlin-border-reunification-timeline-20261231.svg","sha":"1b14459a952a1eae833da0a8c9baf679ce2c45a0","assetSha":"c37d9c180a4bf1b89903b2c6c674098c26a95b3d"},{"id":"T011:en","lang":"en","path":"germany/en/living/berlin-weekend-trip/index.html","asset":"assets/images/en/living/berlin-border-reunification-timeline-20261231.svg","sha":"e157960b06f558dc9996a3b1371aad76d534007f","assetSha":"ed66b7e839d3c742500afdb977f96afe897ff421"}]}];
+          const group=groups.find(x=>String(x.pr)===process.env.CANDIDATE_PR);
+          assert(group);assert.equal(group.ref,process.env.CANDIDATE_SHA);assert.equal(execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),group.ref);
+          const origin='http://127.0.0.1:8765';
+          const shaBlob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+          const browser=await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
+          const defects=[];let cases=0;
+          try {
+            for(const spec of group.specs){
+              for(const [path,sha] of [[spec.path,spec.sha],[spec.asset,spec.assetSha]]){
+                assert.equal(shaBlob(await readFile(path)),sha,spec.id+' local blob');
+                const response=await fetch(origin+'/'+path);assert(response.ok);assert.equal(shaBlob(Buffer.from(await response.arrayBuffer())),sha,spec.id+' served blob');
+              }
+              const context=await browser.newContext();
+              await context.route('**/*',route=>route.request().url().startsWith(origin+'/')?route.continue():route.abort());
+              try{
+                const svg=await context.newPage();await svg.goto(origin+'/'+spec.asset,{waitUntil:'load'});await svg.evaluate(()=>document.fonts.ready);
+                const info=await svg.evaluate(()=>{const v=document.documentElement.viewBox.baseVal;return {w:v.width,h:v.height,x:v.x,y:v.y,desc:!!document.querySelector('desc')?.textContent,texts:[...document.querySelectorAll('svg text')].map(e=>{const b=e.getBBox();return {s:e.textContent.trim(),x:b.x,y:b.y,w:b.width,h:b.height,fs:parseFloat(getComputedStyle(e).fontSize)}})}});await svg.close();
+                assert(info.w>0&&info.h>0&&info.desc&&info.texts.length>0);
+                const outside=info.texts.filter(t=>t.x<info.x-1||t.y<info.y-1||t.x+t.w>info.x+info.w+1||t.y+t.h>info.y+info.h+1);
+                const overlaps=[];for(let i=0;i<info.texts.length;i++)for(let j=i+1;j<info.texts.length;j++){const a=info.texts[i],b=info.texts[j];if(a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y)overlaps.push([a.s,b.s]);}
+                console.log('SVG_GEOMETRY',JSON.stringify({id:spec.id,outside,overlaps,desc:info.desc}));if(outside.length||overlaps.length)defects.push({id:spec.id,outside,overlaps});
+                for(const width of [320,390,768,1440]){
+                  const page=await context.newPage();await page.setViewportSize({width,height:900});
+                  try{
+                    const rr=await page.goto(origin+'/'+spec.path,{waitUntil:'domcontentloaded'});assert(rr?.ok());
+                    const fig=page.locator('.article-body img[src="/'+spec.asset+'"]');assert.equal(await fig.count(),1,spec.id+' image count');
+                    await fig.scrollIntoViewIfNeeded();await fig.evaluate(e=>e.decode());await page.evaluate(()=>document.fonts.ready);
+                    const dim=await fig.evaluate(e=>({w:e.getBoundingClientRect().width,h:e.getBoundingClientRect().height,nw:e.naturalWidth,nh:e.naturalHeight,alt:e.alt,zoom:e.closest('a')?.getAttribute('href'),caption:e.closest('figure')?.querySelector('figcaption')?.textContent?.trim(),lang:document.documentElement.lang,scroll:document.documentElement.scrollWidth}));
+                    assert(dim.w>0&&dim.h>0&&dim.nw>0&&dim.nh>0&&dim.alt&&dim.caption&&dim.lang===spec.lang&&dim.zoom==='/'+spec.asset,spec.id+' figure details');
+                    const min=Math.min(...info.texts.map(t=>t.fs*dim.w/info.w));console.log('FIGURE_RENDER',JSON.stringify({id:spec.id,width,renderW:dim.w,min,scroll:dim.scroll}));
+                    if((width===320||width===390)&&min<12)defects.push({id:spec.id,width,min});if(dim.scroll>width+1)defects.push({id:spec.id,width,scroll:dim.scroll});cases++;
+                  }finally{await page.close();}
+                }
+              }finally{await context.close();}
+            }
+          }finally{await browser.close();}
+          console.log('CANDIDATE_QA_RESULT',JSON.stringify({pr:group.pr,head:group.ref,cases,defects}));
+          assert.equal(cases,16);assert.equal(defects.length,0,'Review defects; do not publish until fixed');
+          JS

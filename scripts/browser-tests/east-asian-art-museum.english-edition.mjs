@@ -11,7 +11,7 @@ for (const language of ['ja', 'en']) {
     expect(response.ok()).toBe(true);
     await expect(page.locator('h1')).toHaveCount(1);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://j-connect-global.com' + route);
-    const photos = page.locator('article img[src*="/cologne-mok-"]');
+    const photos = page.locator('article img[src*="/cologne-mok-"][src$=".webp"]');
     await expect(photos).toHaveCount(photoKeys.length);
     for (const key of photoKeys) {
       const photo = photos.and(page.locator(`img[src$="/cologne-mok-${key}.webp"]`));
@@ -24,6 +24,15 @@ for (const language of ['ja', 'en']) {
     await expect(body).toContainText(language === 'ja' ? '9.50ユーロ' : '€9.50');
     await expect(body).toContainText('Universitätsstraße');
     await expect(body.locator('img[src*="cologne-museum-visit-plan"]')).toHaveCount(0);
+    const diagram = body.locator('img[src$="/cologne-mok-comparison-20261231.svg"]');
+    await expect(diagram).toHaveCount(1);
+    await diagram.scrollIntoViewIfNeeded();
+    await expect.poll(() => diagram.evaluate(img => img.complete && img.naturalWidth > 0 && Boolean(img.alt.trim()))).toBe(true);
+    const diagramFigure = diagram.locator('xpath=ancestor::figure[1]');
+    await expect(diagramFigure.locator('figcaption')).toBeVisible();
+    const comparison = diagramFigure.locator('xpath=following-sibling::div[1]//table');
+    await expect(comparison.locator('thead th')).toHaveCount(2);
+    await expect(comparison.locator('tbody tr')).toHaveCount(3);
     const trigger = body.locator('a.article-inline-image-zoom[href$="/cologne-mok-scroll.webp"]');
     await trigger.scrollIntoViewIfNeeded();
     await expect(trigger).toHaveAttribute('aria-haspopup', 'dialog');

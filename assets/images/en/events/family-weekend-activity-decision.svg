@@ -14,7 +14,8 @@
   <rect x="479" y="257" width="201" height="171" rx="18" fill="#FFF2D6" stroke="#925C00" stroke-width="4"/>
   <text x="579" y="303" font-size="32" font-weight="700" text-anchor="middle" fill="#925C00">Full</text>
   <text x="579" y="339" font-size="32" font-weight="700" text-anchor="middle" fill="#925C00">/ cancelled</text>
-  <text x="579" y="381" font-size="32" font-weight="700" text-anchor="middle" fill="#172A40">Check other</text><text x="579" y="411" font-size="32" font-weight="700" text-anchor="middle" fill="#172A40">options</text>
+  <text x="579" y="381" font-size="32" font-weight="700" text-anchor="middle" fill="#172A40">Check other</text>
+  <text x="579" y="411" font-size="32" font-weight="700" text-anchor="middle" fill="#172A40">options</text>
   <rect x="42" y="501" width="400" height="92" rx="18" fill="#E8F0FE" stroke="#2059A5" stroke-width="4"/>
   <text x="242" y="558" font-size="34" font-weight="700" text-anchor="middle" fill="#193D73">Weather and travel</text>
   <rect x="479" y="483" width="201" height="173" rx="18" fill="#FFF2D6" stroke="#925C00" stroke-width="4"/>

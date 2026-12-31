@@ -6833,6 +6833,22 @@
     },
     {
       "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Tomb_of_the_Three_Magi_in_the_Cologne_Cathedral_in_Cologne_(2022).jpg",
+      "author": "OnwardToThePast",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "原比率のまま縮小・WebP変換。SNSプレビューは中央をトリミングしJPEG変換。",
+      "modifications_en": "Resized without changing the aspect ratio and converted to WebP. The social preview is centre-cropped and converted to JPEG.",
+      "files": [
+        "/assets/img/events/sternsinger-cologne-shrine-2022-hero.webp",
+        "/assets/img/events/sternsinger-cologne-shrine-2022-hero-768w.webp",
+        "/assets/img/events/sternsinger-cologne-shrine-2022-hero-480w.webp",
+        "/assets/img/events/sternsinger-cologne-shrine-2022-hero-og.jpg"
+      ],
+      "source_title": "The Tomb of the Three Magi in the Cologne Cathedral in Cologne (2022)"
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Bonifatiuskirche_HD_Eingang_Februar_2012.JPG",
       "author": "4028mdk09",
       "license": "CC BY-SA 3.0",

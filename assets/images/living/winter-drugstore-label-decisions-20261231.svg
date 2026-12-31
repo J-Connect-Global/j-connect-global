@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" width="560" height="470" viewBox="0 0 560 470" role="img" aria-labelledby="title description">
+<title id="title">棚で読む三つの表示</title>
+<desc id="description">図を見る順番は、何に使うか、数字の横の成分名、レジで一包装いくらかです。</desc>
+<rect width="560" height="470" rx="26" fill="#faf2e9"/>
+<g font-family="system-ui, Noto Sans, sans-serif">
+<text x="29" y="58" font-size="35" font-weight="760" fill="#352a45">棚で読む三つの表示</text>
+<rect x="25" y="85" width="510" height="105" rx="16" fill="#fff" stroke="#84718c" stroke-width="2"/>
+<text x="49" y="128" font-size="32" font-weight="750" fill="#352a45">① 用途</text>
+<text x="49" y="168" font-size="29" fill="#322a4a">手用・唇用・体用を選ぶ</text>
+<rect x="25" y="205" width="510" height="105" rx="16" fill="#fff" stroke="#84718c" stroke-width="2"/>
+<text x="49" y="248" font-size="32" font-weight="750" fill="#352a45">② 成分</text>
+<text x="49" y="288" font-size="29" fill="#322a4a">数字の横の単語を読む</text>
+<rect x="25" y="325" width="510" height="105" rx="16" fill="#fff" stroke="#84718c" stroke-width="2"/>
+<text x="49" y="368" font-size="32" font-weight="750" fill="#352a45">③ レジで払う額</text>
+<text x="49" y="408" font-size="29" fill="#322a4a">一包装の値段と本数を確認</text>
+</g>
+</svg>

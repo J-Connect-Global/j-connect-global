@@ -1,13 +1,11 @@
 {
   "assets/images/living/year-end-checkout-payment-credit-20261231.svg": {
-    "買い物の支払額と還元": "Shopping payments and credit",
-    "預かり金と古い残高はレジで精算し、新しく貯まる分は後日に使います。": "Account for deposits and existing credit at the till, and save newly earned credit for a later shop.",
-    "レジで払う額の見方": "What you pay at the till",
-    "預かり金を足す": "Add the deposit",
-    "商品代＋容器の預かり金": "Products + container deposit",
-    "既存の残高を使う": "Use existing credit",
-    "選んだ額を支払いから引く": "Subtract the amount you use",
-    "新しい還元を確認": "Check newly earned credit",
-    "次回以降の残高に入る": "Added to credit for later"
+    "会計と次回残高の内訳": "Today’s payment and future credit",
+    "商品代17.90ユーロに預かり金0.50を加え、使った残高2.00を引くと今日の支払額は16.40。今回付いた還元0.45は次回以降の残高。": "€17.90 for products plus a €0.50 deposit minus €2.00 of redeemed credit gives a €16.40 payment. An extra €0.45 is credit for a later shop.",
+    "今日のレジ": "Today at the till",
+    "商品代": "Products",
+    "預かり金": "Deposit",
+    "使用残高": "Used credit",
+    "次回以降の残高": "Credit for later"
   }
 }

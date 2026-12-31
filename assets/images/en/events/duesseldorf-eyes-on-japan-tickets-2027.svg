@@ -1,0 +1,20 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" role="img" aria-labelledby="title description">
+<title id="title">How to get a festival ticket</title>
+<desc id="description">Pick up Black Box tickets from 11:00 on the day, collect museum or university tickets 30 minutes before the start, or wait for the EKŌ-Haus email confirmation.</desc>
+<rect width="560" height="470" rx="26" fill="#f3f5f6"/>
+<g font-family="system-ui, Noto Sans, sans-serif">
+<text x="29" y="58" font-size="35" font-weight="750" fill="#172944">How to get a festival ticket</text>
+<rect x="25" y="85" width="510" height="105" rx="16" fill="#ffffff" stroke="#71839a" stroke-width="2"/>
+<rect x="25" y="99" width="7" height="76" rx="3" fill="#24637a"/>
+<text x="50" y="127" font-weight="760" font-size="32" fill="#1b3450">Black Box</text>
+<text x="50" y="167" font-size="29" fill="#1d374a">Box office from 11:00</text>
+<rect x="25" y="205" width="510" height="105" rx="16" fill="#ffffff" stroke="#71839a" stroke-width="2"/>
+<rect x="25" y="219" width="7" height="76" rx="3" fill="#24637a"/>
+<text x="50" y="247" font-weight="760" font-size="32" fill="#1b3450">Stadtmuseum · University</text>
+<text x="50" y="287" font-size="29" fill="#1d374a">At the venue 30 min before</text>
+<rect x="25" y="325" width="510" height="105" rx="16" fill="#ffffff" stroke="#71839a" stroke-width="2"/>
+<rect x="25" y="339" width="7" height="76" rx="3" fill="#24637a"/>
+<text x="50" y="367" font-weight="760" font-size="32" fill="#1b3450">EKŌ-Haus</text>
+<text x="50" y="407" font-size="29" fill="#1d374a">Email first, wait for confirmation</text>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="552" viewBox="0 0 420 552" lang="ja" xml:lang="ja" role="img" aria-labelledby="title description"><title id="title">四つの日曜と24の扉</title><desc id="description">黄土色の帯が12月1日から24日まで。丸は各年のアドベントの日曜日。</desc><rect x="2" y="2" width="416" height="548" rx="18" fill="#faf7ec" stroke="#31594e" stroke-width="2"/><g text-anchor="middle" font-family="system-ui, sans-serif" fill="#143a33"><text x="210" y="43" font-size="29" font-weight="700">四つの日曜と24の扉</text>
+<text x="150" y="91" font-size="27" font-weight="700">2027</text><rect x="137" y="162" width="26" height="299" rx="7" fill="#edcf87"/><path d="M150 123V461" stroke="#31594e" stroke-width="2"/>
+<circle cx="150" cy="123" r="8" fill="#275f54" stroke="#fdfcf8" stroke-width="2"/><text x="123" y="130" text-anchor="end" font-size="23">11/28</text>
+<circle cx="150" cy="214" r="8" fill="#275f54" stroke="#fdfcf8" stroke-width="2"/><text x="123" y="221" text-anchor="end" font-size="23">12/5</text>
+<circle cx="150" cy="305" r="8" fill="#275f54" stroke="#fdfcf8" stroke-width="2"/><text x="123" y="312" text-anchor="end" font-size="23">12/12</text>
+<circle cx="150" cy="396" r="8" fill="#275f54" stroke="#fdfcf8" stroke-width="2"/><text x="123" y="403" text-anchor="end" font-size="23">12/19</text>
+<text x="310" y="91" font-size="27" font-weight="700">2028</text><rect x="297" y="162" width="26" height="299" rx="7" fill="#edcf87"/><path d="M310 123V461" stroke="#31594e" stroke-width="2"/>
+<circle cx="310" cy="188" r="8" fill="#275f54" stroke="#fdfcf8" stroke-width="2"/><text x="283" y="195" text-anchor="end" font-size="23">12/3</text>
+<circle cx="310" cy="279" r="8" fill="#275f54" stroke="#fdfcf8" stroke-width="2"/><text x="283" y="286" text-anchor="end" font-size="23">12/10</text>
+<circle cx="310" cy="370" r="8" fill="#275f54" stroke="#fdfcf8" stroke-width="2"/><text x="283" y="377" text-anchor="end" font-size="23">12/17</text>
+<circle cx="310" cy="461" r="8" fill="#275f54" stroke="#fdfcf8" stroke-width="2"/><text x="283" y="468" text-anchor="end" font-size="23">12/24</text>
+<rect x="35" y="500" width="21" height="19" rx="4" fill="#edcf87"/><text x="65" y="517" text-anchor="start" font-size="19">24の扉：12月1〜24日</text><circle cx="254" cy="511" r="7" fill="#275f54"/><text x="268" y="517" text-anchor="start" font-size="18">日曜日</text></g></svg>

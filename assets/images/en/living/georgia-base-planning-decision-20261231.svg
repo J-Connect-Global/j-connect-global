@@ -16,11 +16,11 @@
   <rect x="24" y="338" width="200" height="84" rx="16" fill="#D8EAFE" stroke="#1D5F8A" stroke-width="3"/>
   <rect x="238" y="338" width="458" height="84" rx="16" fill="#FFFFFF" stroke="#97B3C3" stroke-width="3"/>
   <text x="124" y="391" font-size="37" font-weight="700" text-anchor="middle" fill="#172A40">8–10 days</text>
-  <text x="467" y="391" font-size="36" font-weight="700" text-anchor="middle" fill="#172A40">Eastern + western bases</text>
+  <text x="467" y="391" font-size="36" font-weight="700" text-anchor="middle" fill="#172A40">East + west bases</text>
   <rect x="24" y="442" width="200" height="84" rx="16" fill="#D8EAFE" stroke="#1D5F8A" stroke-width="3"/>
   <rect x="238" y="442" width="458" height="84" rx="16" fill="#FFFFFF" stroke="#97B3C3" stroke-width="3"/>
   <text x="124" y="495" font-size="37" font-weight="700" text-anchor="middle" fill="#172A40">10+ days</text>
-  <text x="467" y="495" font-size="36" font-weight="700" text-anchor="middle" fill="#172A40">Multiple bases, at leisure</text>
+  <text x="467" y="495" font-size="36" font-weight="700" text-anchor="middle" fill="#172A40">More bases, less rush</text>
   <rect x="24" y="558" width="672" height="264" rx="16" fill="#FFF0D7" stroke="#8D5710" stroke-width="3"/>
   <text x="360" y="614" font-size="40" font-weight="700" text-anchor="middle" fill="#724500">Before adding mountains</text>
   <text x="360" y="677" font-size="38" font-weight="700" text-anchor="middle" fill="#172A40">Reserve the return day</text>

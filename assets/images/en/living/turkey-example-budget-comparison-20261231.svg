@@ -18,13 +18,13 @@
   <text x="678" y="438" font-size="38" font-weight="700" text-anchor="end" fill="#172A40">€560</text>
   <rect x="42" y="453" width="636" height="38" rx="8" fill="#E1E8F0"/>
   <rect x="42" y="453" width="509" height="38" rx="8" fill="#9B610B"/>
-  <text x="42" y="549" font-size="36" font-weight="700" text-anchor="start" fill="#172A40">Domestic travel and entry</text>
+  <text x="42" y="549" font-size="36" font-weight="700" text-anchor="start" fill="#172A40">Local travel + entry</text>
   <text x="678" y="549" font-size="38" font-weight="700" text-anchor="end" fill="#172A40">€450</text>
   <rect x="42" y="564" width="636" height="38" rx="8" fill="#E1E8F0"/>
   <rect x="42" y="564" width="409" height="38" rx="8" fill="#7A4CBF"/>
   <rect x="24" y="640" width="672" height="148" rx="16" fill="#17465D"/>
-  <text x="360" y="692" font-size="44" font-weight="700" text-anchor="middle" fill="#FFFFFF">Total €2,310</text>
-  <text x="360" y="738" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Insurance, balloons, shopping extra</text>
-  <text x="360" y="775" font-size="34" font-weight="700" text-anchor="middle" fill="#FFFFFF">Not actual prices</text>
+  <text x="360" y="684" font-size="44" font-weight="700" text-anchor="middle" fill="#FFFFFF">Total €2,310</text>
+  <text x="360" y="730" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Insurance, balloons, shopping extra</text>
+  <text x="360" y="776" font-size="34" font-weight="700" text-anchor="middle" fill="#FFFFFF">Not actual prices</text>
   </g>
 </svg>

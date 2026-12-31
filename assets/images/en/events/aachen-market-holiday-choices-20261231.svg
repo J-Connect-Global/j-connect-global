@@ -11,13 +11,13 @@
     <circle cx="50" cy="359" r="13" fill="#245e58"/>
     <path d="M44 127l12 12m0-12-12 12M44 240l12 12m0-12-12 12 M44 359l4 4 9-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
     <rect x="84" y="86" width="522" height="94" rx="13" fill="#fff"/>
-    <text x="104" y="125" font-size="33" font-weight="700">23 December: market ends</text>
+    <text x="104" y="125" font-size="33" font-weight="700">23 Dec: market ends</text>
     <text x="104" y="160" font-size="29">Stalls at ①–③ end at 20:00</text>
     <rect x="84" y="199" width="522" height="94" rx="13" fill="#fff"/>
-    <text x="104" y="238" font-size="33" font-weight="700">31 December: New Year's Eve</text>
+    <text x="104" y="238" font-size="33" font-weight="700">31 Dec: New Year's Eve</text>
     <text x="104" y="273" font-size="29">City museum at ② closed</text>
     <rect x="84" y="312" width="522" height="94" rx="13" fill="#fff"/>
-    <text x="104" y="351" font-size="33" font-weight="700">1 January: New Year's Day</text>
-    <text x="104" y="386" font-size="29">City museum at ② 10:00–18:00, free</text>
+    <text x="104" y="351" font-size="33" font-weight="700">1 Jan: New Year's Day</text>
+    <text x="104" y="386" font-size="29">② Museum: 10:00–18:00, free</text>
   </g>
 </svg>

@@ -1,0 +1,20 @@
+{
+  "assets/images/living/dm-rossmann-winter-essentials-ingredient-percent-comparison.svg": {
+    "同じ5％、違う成分": "Same 5%, different ingredients",
+    "同じ5％表示でも、片方は尿素、もう片方はパンテノール。二つの一般的なチューブのラベルを見比べ、数字だけでなく成分名を確認する図。製品の実物ではない。": "Two generic tubes share a 5% label but one refers to urea and the other to panthenol. Compare the ingredient name, not just the number. These are not actual product packages.",
+    "尿素": "Urea",
+    "パンテノール": "Panthenol",
+    "成分名を確認": "Check the ingredient"
+  },
+  "assets/images/living/germany-supermarket-frozen-food-fish-finger-portion-cost.svg": {
+    "会計額と使った分は違う": "Bill total vs. cost used",
+    "15本の魚スティックのうち8本を今夜使用し、7本は残す。野菜0.99ユーロを全量使用する例では、会計3.98ユーロ、使った分は約2.58ユーロ。": "Eight of fifteen fish fingers are used tonight and seven remain. With the full €0.99 pack of vegetables, the till total is €3.98 while the cost used is about €2.58.",
+    "今夜の8本": "8 tonight",
+    "残り7本": "7 left",
+    "会計": "Checkout",
+    "使った分": "Cost used",
+    "＋野菜0.99 €": "＋ veg €0.99",
+    "約2.58 €": "About €2.58",
+    "3.98 €": "€3.98"
+  }
+}

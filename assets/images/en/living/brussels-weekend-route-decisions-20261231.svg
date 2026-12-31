@@ -1,0 +1,23 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="640" height="438" viewBox="0 0 640 438" role="img" aria-labelledby="title description">
+  <title id="title">Choose a weekend route</title>
+  <desc id="description">Drop bags at the station or your accommodation, group stops by elevation, and connect covered and indoor stops in the rain.</desc>
+  <rect width="640" height="438" rx="18" fill="#f3eff8"/>
+  <g font-family="system-ui, sans-serif" fill="#31264b">
+    <text x="34" y="56" font-size="34" font-weight="700">Choose a weekend route</text>
+    <rect x="34" y="86" width="572" height="94" rx="13" fill="#fff"/>
+    <circle cx="75" cy="133" r="22" fill="#635081"/>
+    <text x="75" y="143" fill="#fff" font-size="28" text-anchor="middle">1</text>
+    <text x="116" y="125" font-size="33" font-weight="700">Carrying luggage</text>
+    <text x="116" y="160" font-size="29">Store it on your return route</text>
+    <rect x="34" y="199" width="572" height="94" rx="13" fill="#fff"/>
+    <circle cx="75" cy="246" r="22" fill="#635081"/>
+    <text x="75" y="256" fill="#fff" font-size="28" text-anchor="middle">2</text>
+    <text x="116" y="238" font-size="33" font-weight="700">Fewer climbs</text>
+    <text x="116" y="273" font-size="29">Group lower and upper stops</text>
+    <rect x="34" y="312" width="572" height="94" rx="13" fill="#fff"/>
+    <circle cx="75" cy="359" r="22" fill="#635081"/>
+    <text x="75" y="369" fill="#fff" font-size="28" text-anchor="middle">3</text>
+    <text x="116" y="351" font-size="33" font-weight="700">Heavy rain</text>
+    <text x="116" y="386" font-size="29">Link covered and indoor stops</text>
+  </g>
+</svg>

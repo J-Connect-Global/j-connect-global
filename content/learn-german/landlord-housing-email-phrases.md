@@ -39,6 +39,8 @@ updated_at: "2026-12-31"
 
 家主（Vermieter / Vermieterin）、管理会社（Hausverwaltung）、不動産業者（Makler / Maklerin）など、連絡先によって担当する用件が違います。まずは契約書や案内にある適切な連絡先を確認してください。
 
+設備の不具合をメールで知らせるときは、希望する修理日を先に決めつけず、部屋・発見日時・現象・連絡先と在宅可能な時間帯をメモしてから文例へ当てはめましょう。たとえば「Seit gestern wird der Heizkörper im Schlafzimmer nicht warm. Wann wäre ein Termin möglich?」なら、発生時期と場所、次の希望が伝わります。
+
 ## 物件問い合わせ・内見で使うフレーズ
 
 Warmmiete の金額だけでは、電気代や暖房などのどの費用が含まれるかは判断できません。募集広告と契約条件によって違うため、金額と含まれる費用を別々に尋ねましょう。

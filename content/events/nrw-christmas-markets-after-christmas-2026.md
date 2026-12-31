@@ -131,6 +131,8 @@ image_credit: "KölnTourismus, Foto: Christoph Seelbach / CC BY-SA 4.0"
 - [デュッセルドルフ市：12月28日の臨時交通規制](https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2)
 - [Rheinbahn：大晦日・元日のダイヤ](https://www.rheinbahn.de/fahren/verbindungen/weihnachten)
 
+年明けの訪問では同じ名前の市場でも開催年が替わった公式ページに注意しましょう。ケルン旧市街の地図でホイマルクトと大聖堂前の会場の場所を確認してから、日付別の早見表で営業日を照合すると、駅から歩き始める前に行き先を決められます。
+
 ## 24日と26日、同じ広場でも待ち合わせは3時間ずれる
 
 ![デュッセルドルフ市庁舎前の広場に並ぶ屋台と来場者](/assets/images/events/duesseldorf-altstadt-wide-real-20261206.webp "旧市街のマルクト広場（2014年撮影）。市庁舎を目印にすると、屋台の列を探し回らずに合流できます。")

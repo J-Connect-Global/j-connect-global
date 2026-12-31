@@ -1,5 +1,5 @@
 {
-  "ドイツの税務IDが届かないとき｜税務署番号・給与税区分との違いと勤務先に伝えること | J-Connect Germany": "German tax ID hasn’t arrived? Steuer-ID, Steuernummer and payroll tax classes explained | J-Connect Germany",
+  "ドイツの税務IDが届かないとき｜税務署番号・給与税区分との違いと勤務先に伝えること | J-Connect Germany": "German tax ID vs tax number vs tax class: what employers need | J-Connect Germany",
   "ドイツの税務ID・税務署番号・給与税区分の違いを整理。税務IDが届かないときの住所確認、公式の再通知手続き、初回給与計算前に勤務先へ伝えることを解説します。": "Learn which tax number your employer needs, how to request another tax ID letter, and what to tell payroll if your first salary is due before the letter arrives.",
   "新しく届いた税務関連の通知書と給与明細を確認する会社員": "An employee comparing a new tax notice with a payslip",
   "税金": "Taxes",
@@ -151,5 +151,6 @@
   "ドイツ移住後の手続きチェックリスト｜最初の30日にすること": "Moving to Germany: what to do in your first 30 days",
   "ドイツの住民登録（Anmeldung）｜入居後2週間の期限・必要書類・予約が取れないとき": "Registering your address in Germany (Anmeldung): the two-week deadline, documents and what to do if you cannot get an appointment",
   "ドイツの銀行口座開設｜必要書類・選び方・Basiskonto": "Opening a bank account in Germany: required documents, choosing an account and the basic payment account (Basiskonto)",
-  "勤務先の入力欄が「IdNr.」でも、手元の税務署の手紙には Steuernummer しか見当たらない場合があります。まず以前の給与税証明書（Lohnsteuerbescheinigung）の Identifikationsnummer 欄を探してください。見つからなければ、別の番号を入力せず、給与担当者に提出期限と後日の提出方法を確認します。": "If payroll asks for your IdNr. but a tax office letter only shows a Steuernummer, look for Identifikationsnummer on a previous annual wage tax statement (Lohnsteuerbescheinigung). If you still cannot find it, ask payroll how and when to submit it later. Leave the field blank until you have the right number."
+  "勤務先の入力欄が「IdNr.」でも、手元の税務署の手紙には Steuernummer しか見当たらない場合があります。まず以前の給与税証明書（Lohnsteuerbescheinigung）の Identifikationsnummer 欄を探してください。見つからなければ、別の番号を入力せず、給与担当者に提出期限と後日の提出方法を確認します。": "If payroll asks for your IdNr. but a tax office letter only shows a Steuernummer, look for Identifikationsnummer on a previous annual wage tax statement (Lohnsteuerbescheinigung). If you still cannot find it, ask payroll how and when to submit it later. Leave the field blank until you have the right number.",
+  "書類にいくつも番号がある場合、発行した機関と書類の用途を見て区別します。勤務先への提出用と確定申告用の欄を分けて管理し、必要な番号が分からなければ受取先に名称を確認してから入力しましょう。": "When several reference numbers appear on your documents, note the issuing authority and purpose of each. Keep the payroll and tax-return fields separate and confirm the requested identifier with the recipient if you are unsure."
 }

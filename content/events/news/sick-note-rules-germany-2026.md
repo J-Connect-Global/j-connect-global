@@ -69,6 +69,8 @@ image_credit: "J-Connect"
 
 ![家庭で子どもの体温を確認する親](/assets/images/events/sick-note-rules-germany-2026-scene-20261202.webp "AI生成の編集イメージ。家庭で子どもの体温を確認する親。")
 
+朝の連絡では、会社が指定する欠勤連絡の窓口に予定の欠勤期間を伝え、診療所に連絡する時刻と次の報告予定をメモしておきましょう。電話診療を希望する場合も、症状と既往の受診状況を医師に伝え、対面受診など必要な対応について判断を仰いでください。
+
 ## 診断書は「電子」で保険組合へ
 
 2023年から、公的な健康保険に入っている人の診断書は、電子で扱われています（eAU）。医師が診断書のデータを保険組合に送り、会社はそのデータを保険組合から受け取ります。そのため、働く人が紙の診断書を会社に出す必要は、原則としてありません（[TK](https://www.tk.de/firmenkunden/versicherung/meldeverfahren-faq/datenaustausch-eau/seit-2023-eau-fuer-arbeitgeber-verpflichtend-2102198)）。

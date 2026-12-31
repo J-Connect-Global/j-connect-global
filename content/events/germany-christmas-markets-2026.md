@@ -138,6 +138,8 @@ official_url: "https://www.visitduesseldorf.de/erleben/veranstaltungen/weihnacht
 
 :::christmas-atlas-map
 
+年末の旅行先を選ぶ場合は、日程表で希望日以降も営業する会場を確認してから移動計画を立てましょう。広場のイルミネーションや観光施設が残る場合も、屋台の営業とは別の情報として扱います。
+
 ## 写真で選ぶ16会場
 
 写真は過去の開催時の様子です。カードを選ぶと、各地の詳しいガイドや主催者の案内が開きます。

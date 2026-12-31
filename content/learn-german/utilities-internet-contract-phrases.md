@@ -25,6 +25,7 @@ official_sources:
   - title: "Bundesnetzagentur：通信障害"
     url: "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Stoerung/artikel.html"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+meta_title: "電気・ネット契約のドイツ語｜開通日・引っ越し・障害・解約のメール例"
 ---
 
 # 電気・インターネット契約で使うドイツ語｜開通・引っ越し・解約のフレーズ
@@ -53,6 +54,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 | 解約 | Ich möchte den Vertrag zum nächstmöglichen Termin kündigen. | 可能な最短日で契約を解約したいです。 |
 
 ![自宅の通信機器を確認し電話で契約について問い合わせる人](/assets/images/learn-german/utilities-internet-contract-phrases-scene-20261202.webp "AI生成の編集イメージ。自宅の通信機器を確認し電話で契約について問い合わせる人。")
+
+工事日時を調整する場面は「Am Dienstag bin ich vormittags zu Hause. Wäre ein Termin möglich?（火曜の午前は家にいます。予約は可能ですか）」を練習しましょう。返答が来たら日時だけでなく、どの住所での作業か、何を準備すべきかを確認すると、他社や旧居の契約と取り違えにくくなります。
 
 ## 電気の入居登録
 

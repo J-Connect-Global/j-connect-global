@@ -38,3 +38,14 @@ node android/verify-assetlinks.mjs live "<公開証明書SHA-256>"
 ```
 
 後者は別PRで正規の配信が完了してから実行する。CIは架空の証明書値を用いたfixtureで誤ったpackage・指紋・QA関連付け・リダイレクト・HTTP・MIMEを拒否するだけで、本番への関連付けを変更しない。既存の正規署名・実機TWA確認・開発者登録・一般配布の要件は引き続き必須。
+
+
+## 既存 Google Play アカウントを利用する場合（追加登録料なし）
+
+- Play Console の既存アカウントでアプリ一覧・パッケージ登録状況・本人確認状態を確認する。別アプリの公開権限は本アプリの承認を意味しない。新規有料登録や契約・規約同意の代行は行わない。
+- 初回の配布経路は、同じ本番パッケージを別の署名で先行配布してしまう前に決定する。Google Play を優先する場合、Play App Signing の端末配信用証明書と AAB アップロード用証明書を区別する。Play からインストールするアプリの Digital Asset Links は **端末配信用公開証明書** を使用する。アップロード証明書や QA 証明書で代用しない。
+- Play 用 AAB はオーナーの Windows / Android Studio で署名する。既存の本アプリ専用アップロード鍵があれば再利用し、なければ登録状態を確認した後に新規作成・安全にバックアップする。CI の未署名 AAB と SHA256SUMS.txt を照合する。JDK の jarsigner は AAB を署名できるが APK 用 apksigner は AAB に使わない。署名前に正規 CI と最新ソースを確認し、署名後に JDK の署名検証・公開証明書 SHA-256 を照合し、Play Console のアップロード検証も通す。鍵やパスワードを引数・チャット・ログに記載しない。
+- 直接 APK 配布と Play 配布を併用する場合は端末上の署名互換性を確認する。互換性がない限り、同じパッケージを両方で公開しない。
+- QA 実機試験用に CI で別 artifact `android-qa-install-only` を保存する。これは `com.jconnectglobal.germany.qa` のデバッグ署名 APK とチェックサムのみで、本番配布物ではない。CI ごとにデバッグ署名が変わり得るため既存 QA アプリを上書きできない場合がある。端末の保護機能を無効化しない。署名済み本番アプリの TWA 検証の代替にはならない。
+
+公式: https://developer.android.com/developer-verification/guides/google-play-console / https://support.google.com/googleplay/android-developer/answer/9842756

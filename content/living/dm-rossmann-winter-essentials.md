@@ -7,7 +7,7 @@ summary: "ハンドクリームとリップはdmで€1.90、Rossmannで無香�
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-12-15"
+updated_at: "2026-12-31"
 last_verified: "2026-12-26"
 next_review: "2027-01-09"
 canonical_url: "/germany/ja/living/dm-rossmann-winter-essentials/"
@@ -138,6 +138,14 @@ Rossmannでは、同じ商品のページ内でも数字が違う例がありま
 Baleaのリップは裏面のバーコードの下に、細い縦長の成分欄があります。下からたどると「PARFUM」が見つかります。表の「Sensitive」は商品名の一部。無香料を示す言葉として探すなら「ohne Parfum」「0 % Parfüm」です。
 
 ISANA MEDのリップは正面の水色の枠に、大きな「0 %」と「Parfüm」「Farbstoffe」「Parabene」が並びます。避けたい材料が別にある場合は、成分欄「Inhaltsstoffe」も読みます。たとえばミツロウはドイツ語でBienenwachsです。
+
+### 売り場で迷ったときの確認順
+
+![容器の表では商品名と用途、裏では成分欄のPARFUMやCERA ALBAを読む。](/assets/images/living/winter-product-label-locations.svg "表は用途、裏は成分の手掛かり。容器を裏返す位置関係を示した模式図です。")
+
+香料を避けてリップを探すとき、目当ての品が棚に見当たらなければ、別の商品にも同じ順番で確認できます。まず表の「Lippenpflege」で唇用を選び、次に裏の「Inhaltsstoffe」を読みます。たとえば、このガイドで比べたBaleaのリップにはPARFUMが記載されています。「Sensitive」だけを条件にすると、この違いを見落とします。
+
+香料に加えてミツロウも避けたいときは、候補をもう一度絞ります。ISANA MEDのリップは「0 % Parfüm」と表示されていますが、成分欄にはCERA ALBA（ミツロウ）があります。無香料とミツロウ不使用は別の条件です。欲しい条件を満たすか読めなければ、似た色の台紙を選ぶ前に、包装の品番を控えて上の文例で店員に確認できます。
 
 ### 3. 自宅用の大きいボトルは用途を確かめる
 

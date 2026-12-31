@@ -1,0 +1,10 @@
+{
+  "assets/images/learn-german/insurance-notice-message-branches.svg": {
+    "保険者の通知を読む": "Reading an insurer’s notice",
+    "通知の本文から、受領、追加資料、決定の種類を見分ける図": "Branch diagram showing how the body of an insurer’s notice can tell you whether it concerns receipt, missing information or a decision",
+    "通知が届く": "A notice arrives",
+    "受領": "Receipt",
+    "追加資料": "Missing item",
+    "決定": "Decision"
+  }
+}

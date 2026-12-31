@@ -35,6 +35,9 @@ jobs:
         with:
           gradle-version: '8.13'
           cache-disabled: true
+      - name: Validate owner signing script without keys
+        shell: pwsh
+        run: ./android/test-sign-release.ps1
       - name: Check existing runner SDK
         run: |
           set -euo pipefail

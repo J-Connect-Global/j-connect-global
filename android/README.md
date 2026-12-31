@@ -21,3 +21,9 @@
 - https://developer.android.com/studio/publish/app-signing
 - https://support.google.com/googleplay/android-developer/answer/6112435
 - https://support.google.com/android-developer-console/answer/16604405
+
+## 署名スクリプトの検証と配布条件（2026-12-31）
+
+- CIではPowerShell構文と誤ったAPK SHA-256の拒否を検査する。秘密鍵を使う実署名テストではない。
+- Android Developer Consoleの新規Full distributionは25 USD、Limited distributionは無料・招待した50端末まで（個人アカウントのみ）。2027年の世界展開を踏まえ、既存の確認済み開発者アカウントがない場合は無償の一般配布を保証できない。無料PWAを維持する。出典: https://support.google.com/android-developer-console/answer/16640817 および https://developer.android.com/developer-verification/guides
+- Digital Asset Linksは公開証明書のSHA-256を確定してから別PRで公開し、HTTPSでリダイレクトなしのapplication/json応答を検証する。QA鍵は本番に登録しない。

@@ -1,0 +1,28 @@
+{
+  "german-news-reading-guide--会話例-友人に新しい会場を伝える": [
+    {
+      "source_sha256": "3bdde88bd4cb7d8c29397daf20c9c1794a33110e03c20e6cec44cb7351708c92",
+      "title": "Check the entrance and step-free access",
+      "turns": [
+        "Shall we meet outside the main entrance?",
+        "The notice says we should use the courtyard entrance.",
+        "Can you get into the building there without using steps?",
+        "The notice doesn’t say. I’ll ask the library.",
+        "And the start time stays the same?",
+        "Yes. The class starts at ten as planned."
+      ]
+    },
+    {
+      "source_sha256": "6ccabb894b545c696335281efc2a7b57e5bcaf10d40c4a987c31ff7989037a04",
+      "title": "Distinguish Wednesday’s plan from Friday’s decision",
+      "turns": [
+        "I’ve only read Wednesday’s notice. Are we going to the community centre?",
+        "That was still the plan on Wednesday. The new venue has been confirmed since Friday.",
+        "Where is the class taking place now?",
+        "In Room 3 of the city library. The start time hasn’t changed.",
+        "Then I’ll also check when my bus gets in.",
+        "Good idea. The transport operator lists the departure times."
+      ]
+    }
+  ]
+}

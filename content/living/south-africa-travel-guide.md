@@ -9,7 +9,7 @@ summary: "南アフリカのケープタウン、ケープ半島、サファリ�
 status: "published"
 published: true
 published_at: "2026-12-02"
-updated_at: "2026-12-30"
+updated_at: "2026-12-31"
 last_verified: "2026-12-02"
 next_review: "2027-01-02"
 canonical_url: "/germany/ja/living/south-africa-travel-guide/"
@@ -54,6 +54,14 @@ official_sources:
     url: "https://www.sanparks.org/parks/kruger/rates-entry-fees"
   - title: "SANParks：クルーガー日帰り予約・ゲート時刻（2026年12月30日確認）"
     url: "https://www.sanparks.org/parks/kruger/what-to-do/day-visits"
+  - title: "テーブルマウンテン・ロープウェー：運行・天候（2026年12月31日確認）"
+    url: "https://www.tablemountain.net/"
+  - title: "SANParks：ケープ半島のゲート別案内（2026年12月31日確認）"
+    url: "https://www.sanparks.org/parks/table-mountain/travel/entrance-gates"
+  - title: "SANParks：ボルダーズの観察案内（2026年12月31日確認）"
+    url: "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+  - title: "SANParks：ケープ・ポイントの施設案内（2026年12月31日確認）"
+    url: "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/cape-of-good-hope-cape-point"
 ---
 
 # ドイツからの南アフリカ旅行ガイド｜ケープタウン・ガーデンルート・サファリの選び方
@@ -111,6 +119,27 @@ official_sources:
 ロープウェー運営者の年末年始案内では2026年12月15日から通常券とFast Track券は下駅に着く前に公式オンライン経路で購入する必要があります。2027年1月31日までの延長運行は天候が許せば上り始発7:30、上り最終20:00、下り最終21:00です。未使用券の有効期間は7日間と案内されていますが、旅行日とその券種の条件、運休時の手続きを予約画面で確認してください。
 
 ロベン島の一般ツアーはV&Aウォーターフロントのネルソン・マンデラ・ゲートウェイから出航します。9月1日〜4月30日の繁忙期には9:00、11:00、13:00、15:00が案内されていますが、旅行日の空席と運航を確認し、山の見学と無理に同じ日に詰め込まないようにしましょう。ケープ・ポイントとボルダーズの入園券は各1回入場用で、オンライン購入でも混雑時の入場が保証されるわけではありません。
+
+### ケープタウンで2日取れるなら山と半島を別日にする
+
+テーブルマウンテンの山上と、ケープ・ポイントやボルダーズがある半島南部では、同じケープタウン周辺でも時間を取られる場面が違います。山の日はロープウェーが運行しているか、山上の視界と待ち時間がどの程度かで予定が変わります。半島の日はシモンズタウンと岬の間の移動に加え、施設ごとの入口、入園待ち、出口まで戻る時間を取ります。2日とも朝の出発前に確認し、山が見える時間と半島の閉門時刻を別々に管理すると、片方の遅れがもう片方に響きにくくなります。
+
+山を優先する日。運営者が案内する運行状況と視界を確認してから下駅に向かいます。往復券を持っていても乗車待ちは別に生じるので、次の予定は下山時刻を決め打ちせずに入れます。天候で使えなかった券の振替や払い戻しは、購入経路や券種の案内に従います。すでに予約したロベン島の出航に間に合わせるために、風が弱まるまで山で待ち続けるような日程は避けます。
+
+半島を優先する日。シモンズタウンのボルダーズでは、海辺の景観を眺める時間と、観察区画の遊歩道でペンギンを見る時間を分けます。鳥に近づこうと遊歩道を外れず、触ったり餌を与えたりしません。ケープ・ポイントでは岬への入園と灯台方面への移動を切り分け、同行者が長い坂を歩けるか、フニクラーを利用するなら運行時間と別料金を確認します。岬の最後の入園時刻だけでなく、門の外に出る時刻までを帰りの計画に入れます。
+
+半日しかないなら、山・ボルダーズ・ケープ・ポイントのうち一つを主目的にします。例えば子ども連れでペンギンが目的なら、ボルダーズの観察を終えた後にシモンズタウンで休憩し、岬は別日に回せます。逆に海岸の岬を歩きたい人はケープ・ポイントのゲートに余裕を持って向かい、ボルダーズを同じ券の立ち寄り先として扱いません。1日取れる場合も、門や道路の混雑で遅れたら、二つ目の入場より最初の場所で過ごす時間を優先します。
+
+同行者や送迎を予約する相手には、合流場所を「ケープ半島」とだけ伝えず、ボルダーズのビジターセンターとケープ・ポイントの入園ゲートのどちらかを言い分けます。ホテルに戻る予定を共有するときは、観光を終える目安と、車に乗って宿へ向かう時刻を分けて書きます。夕方に別の予約がある日は、現地で券を追加購入して予定を増やすより、帰りの余裕を確保する方が現実的です。
+
+![山は天候の変化、半島は移動と各ゲートの制約を別々の日程に分けて考える図](/assets/images/living/cape-town-mountain-peninsula-days-20261231.svg "市街の山の日と半島を回る日は見直す条件が違います。図は日程選択用で、距離や道路を表していません。")
+
+**当日の確認先**
+
+- [テーブルマウンテン・ロープウェーの運行情報](https://www.tablemountain.net/)
+- [SANParksのゲート別の入退場時刻](https://www.sanparks.org/parks/table-mountain/travel/entrance-gates)
+- [ボルダーズの観察案内](https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony)
+- [ケープ・ポイントの施設案内](https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/cape-of-good-hope-cape-point)
 
 ![低い草むらから顔を出す2羽のペンギン](/assets/images/living/south-africa-editorial-003.webp "南アフリカで撮影したペンギン（2013年撮影）（撮影：J-Connect編集部）")
 
@@ -185,7 +214,7 @@ SANParksは4〜9月を乾季として案内し、植生が薄くなり水場に�
 
 ## 公式情報・確認日
 
-初回資料は2026年12月2日確認。料金・予約条件とゲート時刻は2026年12月30日に部分確認しました。
+初回資料は2026年12月2日確認。料金・予約条件とゲート時刻は2026年12月30日に部分確認しました。12月31日には、山の運行情報、半島のゲート別案内と施設情報を確認しました。
 - [日本外務省](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_122.html)
 - [ドイツ外務省](https://www.auswaertiges-amt.de/de/reiseundsicherheit/suedafrikasicherheit-208400)
 - [Lufthansa CPT](https://www.lufthansa.com/lhg/de/de/o-d/cy-cy/frankfurt-kapstadt)

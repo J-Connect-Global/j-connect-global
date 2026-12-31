@@ -1,12 +1,9 @@
 {
   "assets/images/events/cologne-mok-comparison-20261231.svg": {
-    "一つの作品を比べて見る": "Three ways to look at art",
-    "形、素材、使われた場面から問いを一つ選び、作品を二点比べる。": "Choose a question about shape, material or use, then compare two works.",
-    "形｜馬の姿勢": "Shape: a horse’s stance",
-    "足とたてがみを見る": "Look at hooves and mane",
-    "素材｜漆の表面": "Material: lacquer",
-    "反射と模様を見る": "Look at sheen and pattern",
-    "使い方｜仏教の像": "Use: Buddhist figures",
-    "手と人との距離を見る": "Look at hands and distance"
+    "作品を見る三つの手がかり": "Three ways to look at art",
+    "馬の首と脚の向き、漆面の光の反射、仏像と見る人の距離を示す模式図": "Schematic showing a horse’s neck and legs, light reflecting off lacquer, and the distance between a Buddhist figure and a viewer",
+    "形｜馬の姿勢": "Horse stance",
+    "素材｜漆の反射": "Lacquer sheen",
+    "使い方｜像との距離": "Viewer distance"
   }
 }

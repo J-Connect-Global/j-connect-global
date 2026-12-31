@@ -1,17 +1,17 @@
-<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="440" height="448" viewBox="0 0 440 448" role="img" aria-labelledby="title desc">
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="440" height="438" viewBox="0 0 440 438" role="img" aria-labelledby="title desc">
   <title id="title">Three ways to look at art</title>
-  <desc id="desc">Choose a question about shape, material or use, then compare two works.</desc>
-  <rect x="3" y="3" width="434" height="442" rx="19" fill="#f2f5ef" stroke="#2b493e" stroke-width="3"/>
-  <g font-family="system-ui, sans-serif" fill="#172e28" text-anchor="middle">
-    <text x="220" y="49" font-size="29" font-weight="700">Three ways to look at art</text>
-    <rect x="24" y="73" width="392" height="96" rx="14" fill="#f8eee3" stroke="#37564a" stroke-width="2"/>
-    <text x="220" y="113" font-size="26" font-weight="700">Shape: a horse’s stance</text>
-    <text x="220" y="146" font-size="23">Look at hooves and mane</text>
-    <rect x="24" y="191" width="392" height="96" rx="14" fill="#e5f0e2" stroke="#37564a" stroke-width="2"/>
-    <text x="220" y="231" font-size="26" font-weight="700">Material: lacquer</text>
-    <text x="220" y="264" font-size="23">Look at sheen and pattern</text>
-    <rect x="24" y="309" width="392" height="96" rx="14" fill="#e8eef5" stroke="#37564a" stroke-width="2"/>
-    <text x="220" y="349" font-size="26" font-weight="700">Use: Buddhist figures</text>
-    <text x="220" y="382" font-size="23">Look at hands and distance</text>
+  <desc id="desc">Schematic showing a horse’s neck and legs, light reflecting off lacquer, and the distance between a Buddhist figure and a viewer</desc>
+  <rect x="3" y="3" width="434" height="432" rx="19" fill="#f2f5ef" stroke="#2b493e" stroke-width="3"/>
+  <g font-family="system-ui, sans-serif" fill="#172e28">
+    <text x="220" y="49" text-anchor="middle" font-size="29" font-weight="700">Three ways to look at art</text>
+    <rect x="22" y="73" width="396" height="102" rx="14" fill="#f8eee3" stroke="#37564a" stroke-width="2"/>
+    <g><path d="M59 141l13-14 40-2 17-28 15-6 10 5 5 17-17 6-7 22-4 23h-9l2-22-14 2-13 22h-10l13-28-19-2-15 17-10 1 4-13Z" fill="#d5b28a"/><path d="M72 127c-12 5-18 17-26 20m31-9l-8 26m60-55 10-10 9 2" fill="none" stroke="#42352b" stroke-width="3" stroke-linecap="round"/></g>
+    <text x="283" y="135" text-anchor="middle" font-size="24" font-weight="700">Horse stance</text>
+    <rect x="22" y="191" width="396" height="102" rx="14" fill="#e5f0e2" stroke="#37564a" stroke-width="2"/>
+    <g><path d="M51 272c18-35 86-35 109 0v9H51Z" fill="#743840"/><path d="M66 265c24-14 58-15 77-2" fill="none" stroke="#e9b3a5" stroke-width="4" stroke-linecap="round"/><path d="M62 211l43 37 41-42m-55 37 14 5-4-15m35-24 10-3-3 13" fill="none" stroke="#2c6054" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="283" y="253" text-anchor="middle" font-size="24" font-weight="700">Lacquer sheen</text>
+    <rect x="22" y="309" width="396" height="102" rx="14" fill="#e8eef5" stroke="#37564a" stroke-width="2"/>
+    <g><path d="M54 390h42v8H54Z" fill="#a98956"/><path d="M75 354a9 9 0 1 1 0-18 9 9 0 0 1 0 18m0 1c-12 0-14 17-21 26 12 7 28 7 42 0-8-10-10-26-21-26Z" fill="#a98956"/><circle cx="145" cy="349" r="7" fill="#3b596c"/><path d="M145 358v25m-11-15 11-7 11 7m-11 15-8 14m8-14 8 14m-49-32h25m-25 0 6-4m-6 4 6 4m19-4-6-4m6 4-6 4" fill="none" stroke="#3b596c" stroke-width="3" stroke-linecap="round"/></g>
+    <text x="283" y="371" text-anchor="middle" font-size="24" font-weight="700">Viewer distance</text>
   </g>
 </svg>

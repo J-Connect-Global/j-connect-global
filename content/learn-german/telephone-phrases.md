@@ -56,6 +56,8 @@ image: "/assets/img/learn-german/telephone-phrases.webp"
 > 予約の件で電話しています。
 > 予約を変更したいです。
 
+電話の終わりに日時を復唱すると、聞き間違いを見つけられます。「Habe ich Sie richtig verstanden: am Dienstag um zehn Uhr?」（火曜日の10時でよろしいですか）と確認し、最後にお礼を伝える練習をしましょう。
+
 ## 電話前に書く4項目
 
 電話をかける前に、次を紙または画面へ準備します。

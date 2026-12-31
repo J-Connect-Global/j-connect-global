@@ -109,6 +109,98 @@ for (const edition of ['ja', 'en']) {
     await expect(more).toBeFocused();
   });
 
+  for (const [slug, leadImage] of [
+    ['cologne-christmas-markets-2026-guide', 'cologne-mediapark-real-20261205'],
+    ['christmas-markets-duesseldorf', 'duesseldorf-maerchen-real-20261206']
+  ]) {
+    test(`Venue enables photo navigation after delayed thumbnails (${slug}, ${edition})`, async ({ page }) => {
+      await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+      let releaseModule;
+      let releaseThumbnails;
+      const moduleAllowed = new Promise(resolve => { releaseModule = resolve; });
+      const thumbnailsAllowed = new Promise(resolve => { releaseThumbnails = resolve; });
+      const thumbnailPath = /\/assets\/data\/.*venue-galleries-(ja|en)\.json$/;
+      await page.route('**/assets/js/cologne-venue-gallery.js', async route => {
+        await moduleAllowed;
+        await route.continue();
+      });
+      await page.route(thumbnailPath, async route => {
+        await thumbnailsAllowed;
+        await route.continue();
+      });
+      try {
+        await page.goto(`/germany/${edition}/events/${slug}/`, { waitUntil: 'domcontentloaded' });
+        const lead = page.locator(`a.article-inline-image-zoom[href$="/${leadImage}.webp"]`);
+        await expect(lead).toHaveAttribute('aria-haspopup', 'dialog');
+        await lead.click();
+        const dialog = page.locator('#jc-article-image-dialog');
+        const image = dialog.locator('img');
+        const position = dialog.locator('.jc-article-gallery-position');
+        const next = dialog.getByRole('button', { name: edition === 'ja' ? '次の写真' : 'Next photo' });
+        const previous = dialog.getByRole('button', { name: edition === 'ja' ? '前の写真' : 'Previous photo' });
+        const original = new URL(await lead.getAttribute('href'), page.url()).href;
+        await expect(image).toHaveAttribute('src', original);
+        await expect(next).toBeHidden();
+        const thumbnailRequest = page.waitForRequest(thumbnailPath);
+        releaseModule();
+        await thumbnailRequest;
+        releaseThumbnails();
+        const venue = lead.locator('xpath=ancestor::*[@data-article-gallery][1]');
+        await expect(venue).toHaveClass(/is-gallery-ready/);
+        const photoCount = await venue.locator('a.article-inline-image-zoom').count();
+        expect(photoCount).toBeGreaterThan(1);
+        await expect(position).toHaveText(`1 / ${photoCount}`);
+        await next.click();
+        await expect(position).toHaveText(`2 / ${photoCount}`);
+        await expect(image).not.toHaveAttribute('src', original);
+        await expect(image).toBeVisible();
+        await previous.click();
+        await expect(position).toHaveText(`1 / ${photoCount}`);
+        await expect(image).toHaveAttribute('src', original);
+        await page.keyboard.press('Escape');
+        await expect(dialog).toBeHidden();
+        await expect(lead).toBeFocused();
+      } finally {
+        releaseModule();
+        releaseThumbnails();
+      }
+    });
+  }
+
+  test('Inline guide enables photo navigation after a slow gallery load (' + edition + ')', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 900 });
+    await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+    let releaseGallery;
+    const galleryAllowed = new Promise(resolve => { releaseGallery = resolve; });
+    await page.route('**/assets/js/guide-gallery.js', async route => {
+      await galleryAllowed;
+      await route.continue();
+    });
+
+    try {
+      const response = await page.goto('/germany/' + edition + '/living/nrw-winter-scenic-day-trips/', { waitUntil: 'domcontentloaded' });
+      expect(response.ok()).toBe(true);
+      const firstPhoto = page.locator('a.article-inline-image-zoom[href$="/duisburg-night-furnace.webp"]');
+      await expect(firstPhoto).toHaveAttribute('aria-haspopup', 'dialog');
+      await firstPhoto.click();
+      const dialog = page.locator('#jc-article-image-dialog');
+      const photo = dialog.locator('img');
+      await expect(photo).toHaveAttribute('src', /duisburg-night-furnace\.webp$/);
+      const next = dialog.getByRole('button', { name: edition === 'ja' ? '次の写真' : 'Next photo' });
+      await expect(next).toBeHidden();
+
+      releaseGallery();
+      await next.click();
+      await expect(photo).toHaveAttribute('src', /nrw-winter-duisburg-02\.webp$/);
+      await expect(photo).toBeVisible();
+      await page.keyboard.press('Escape');
+      await expect(dialog).toBeHidden();
+      await expect(firstPhoto).toBeFocused();
+    } finally {
+      releaseGallery();
+    }
+  });
+
   test('Shared lightbox uses original SVG and handles a missing image (' + edition + ')', async ({ page, context }) => {
     test.setTimeout(60_000);
     await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));

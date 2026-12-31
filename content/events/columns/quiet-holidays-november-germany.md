@@ -33,6 +33,7 @@ image: "/assets/img/events/quiet-holidays-november-germany.webp"
 image_alt: "秋の夕暮れ、ドイツの墓地に赤い追悼用ろうそくが灯る風景"
 image_caption: "AI生成の編集イメージ。秋の夕暮れ、ドイツの墓地に赤い追悼用ろうそくが灯る風景。"
 image_credit: "J-Connect"
+meta_title: "ドイツ11月の静かな祝日2027｜NRWの3つの追悼日・イベント規制"
 ---
 
 # 11月のドイツはなぜ静か？｜万聖節・国民哀悼の日・死者の日曜日と、ダンスが禁止される「静かな祝日」
@@ -49,6 +50,8 @@ NRW州法第2条と教会暦の規則に従うと、2027年の万聖節は11月1
 
 - [国民哀悼の日の日付の決まり](https://www.volksbund.de/erinnern-gedenken/volkstrauertag)
 - [2027年の教会暦（死者の日曜日）](https://kirchenjahr-evangelisch.de/ewigkeitssonntag/2027/)
+
+11月に映画館や音楽イベント、ダンス教室などを予約するときは、開催地がどの州か、開催日と開始時刻、主催者の案内を確認してください。比較表の年月日だけで判断するより、実際に参加したい催しに適用される時間帯を照らし合わせることが重要です。
 
 ## 11月の「静かな祝日」は3つ
 

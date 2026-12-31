@@ -315,5 +315,7 @@
   "最後の3桁は4、5、6で合っていますか。": "Are the last three digits four, five, six?",
   "時刻や日付の一部だけが曖昧なら、その部分に絞って聞き直します。16日か17日かが聞き取れなかった場合は、次のように候補を示して確認しましょう。答えが返ってきたら、月と時刻を含めて復唱します。": "If you missed just one part of a date or time, ask about that detail. Here is how to check whether the other person said the 16th or the 17th. Once they answer, repeat the full date and time, including the month.",
   "Meinen Sie den sechzehnten oder den siebzehnten?": "Meinen Sie den sechzehnten oder den siebzehnten?",
-  "16日ですか、それとも17日ですか？": "Do you mean the 16th or the 17th?"
+  "16日ですか、それとも17日ですか？": "Do you mean the 16th or the 17th?",
+  "電話で名乗り、用件と希望を述べ、返答が不明なら聞き返して確認する流れの図": "Call flow: name, reason and request, with an option to clarify a reply before confirmation",
+  "電話は四段階で進めます。聞き取れない返答は流さず、必要な項目だけ聞き返すか、メールでの確認を依頼してから最後の確認に戻ります。本文のドイツ語フレーズは選択してコピーできます。J-Connect編集部作成。": "A call follows four stages. If an answer is unclear, ask for the specific detail again or request an email confirmation before returning to the final check. The German phrases in the article are selectable and can be copied. Diagram by J-Connect."
 }

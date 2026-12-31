@@ -1,0 +1,39 @@
+{
+  "assets/images/learn-german/bank-account-phrases-free-cost-branches.svg": {
+    "「無料」は何が無料？": "What does “free” cover?",
+    "無料という説明を口座維持、カード、ATM、海外送金の四つの異なる費用項目に分ける図。料金・条件は銀行に確認する。": "A branching diagram distinguishes four types of costs: account maintenance, card, ATM and international transfer. Check charges and conditions with the bank.",
+    "口座維持": "Account",
+    "毎月の費用": "Monthly fee",
+    "カード": "Card",
+    "発行・年会費": "Issue / annual fee",
+    "無料の条件": "Free conditions",
+    "海外送金": "International",
+    "送金の手数料": "Transfer fee",
+    "条件を書面で確認": "Check terms in writing"
+  },
+  "assets/images/learn-german/telephone-phrases-confirmation-loop.svg": {
+    "電話の流れと聞き返し": "Phone call and clarification",
+    "名前、用件、希望する対応、確認の順に話す。返答が不明な場合は聞き返す、またはメール確認を頼み、最後の確認に戻る模式図。": "A call follows name, reason, request and confirmation. If a reply is unclear, ask for repetition or an email confirmation and return to the final check.",
+    "名前": "Name",
+    "用件": "Reason",
+    "希望する対応": "Request",
+    "返答が不明": "Unclear reply",
+    "聞き返す": "Ask again",
+    "メール確認": "Ask for email",
+    "最後の確認": "Final check",
+    "日時・次の行動": "Time / next step"
+  },
+  "assets/images/learn-german/vhs-german-course-guide-purpose-branches.svg": {
+    "目的から選ぶVHSの講座": "Choose a VHS course by goal",
+    "初学者、仕事の後、指定の統合コース、試験対策という四つの目的をそれぞれのドイツ語検索語に結び付ける図。講座条件は開講元、統合コースはBAMFと担当窓口に確認する。": "Four purposes are mapped to German course search terms: first lessons, after work, required integration course and exam preparation. Check course conditions with the provider; check integration course requirements with BAMF and the relevant office.",
+    "目的": "Goal",
+    "検索語": "Search term",
+    "初めて学ぶ": "Beginner",
+    "仕事の後": "After work",
+    "指定の統合": "Required",
+    "コース": "integration",
+    "試験対策": "Exam prep",
+    "開講元で条件を確認": "Check with provider",
+    "統合コースは担当窓口にも確認": "Integration: check with authority"
+  }
+}

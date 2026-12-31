@@ -1,0 +1,30 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="720" height="812" viewBox="0 0 720 812" role="img" aria-labelledby="title description">
+  <title id="title">Example budget for two</title>
+  <desc id="description">Illustrative calculation from the article for two people and seven nights: return flights €600, accommodation €700, food €560, domestic travel and admission €450, total €2,310. Insurance, balloon flights and shopping are extra.</desc>
+  <g font-family="system-ui, 'Noto Sans', 'Noto Sans JP', sans-serif">
+  <rect x="0" y="0" width="720" height="812" rx="20" fill="#F4F8FF"/>
+  <rect x="24" y="22" width="672" height="86" rx="16" fill="#17465D"/>
+  <text x="360" y="76" font-size="40" font-weight="700" text-anchor="middle" fill="#FFFFFF">Two people, seven nights</text>
+  <text x="360" y="151" font-size="36" font-weight="700" text-anchor="middle" fill="#315168">Example amounts in €</text>
+  <text x="42" y="216" font-size="36" font-weight="700" text-anchor="start" fill="#172A40">Return flights</text>
+  <text x="678" y="216" font-size="38" font-weight="700" text-anchor="end" fill="#172A40">€600</text>
+  <rect x="42" y="231" width="636" height="38" rx="8" fill="#E1E8F0"/>
+  <rect x="42" y="231" width="545" height="38" rx="8" fill="#3678C2"/>
+  <text x="42" y="327" font-size="36" font-weight="700" text-anchor="start" fill="#172A40">Accommodation</text>
+  <text x="678" y="327" font-size="38" font-weight="700" text-anchor="end" fill="#172A40">€700</text>
+  <rect x="42" y="342" width="636" height="38" rx="8" fill="#E1E8F0"/>
+  <rect x="42" y="342" width="636" height="38" rx="8" fill="#176D50"/>
+  <text x="42" y="438" font-size="36" font-weight="700" text-anchor="start" fill="#172A40">Meals</text>
+  <text x="678" y="438" font-size="38" font-weight="700" text-anchor="end" fill="#172A40">€560</text>
+  <rect x="42" y="453" width="636" height="38" rx="8" fill="#E1E8F0"/>
+  <rect x="42" y="453" width="509" height="38" rx="8" fill="#9B610B"/>
+  <text x="42" y="549" font-size="36" font-weight="700" text-anchor="start" fill="#172A40">Domestic travel and entry</text>
+  <text x="678" y="549" font-size="38" font-weight="700" text-anchor="end" fill="#172A40">€450</text>
+  <rect x="42" y="564" width="636" height="38" rx="8" fill="#E1E8F0"/>
+  <rect x="42" y="564" width="409" height="38" rx="8" fill="#7A4CBF"/>
+  <rect x="24" y="640" width="672" height="148" rx="16" fill="#17465D"/>
+  <text x="360" y="692" font-size="44" font-weight="700" text-anchor="middle" fill="#FFFFFF">Total €2,310</text>
+  <text x="360" y="738" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Insurance, balloons, shopping extra</text>
+  <text x="360" y="775" font-size="34" font-weight="700" text-anchor="middle" fill="#FFFFFF">Not actual prices</text>
+  </g>
+</svg>

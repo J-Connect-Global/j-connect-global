@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" width="560" height="420" viewBox="0 0 560 420" role="img" aria-labelledby="title description">
+<title id="title">アイフェル｜歩く時間の目安</title>
+<desc id="description">時速2km、休憩20分での計画例。森の観察路は65分、展望台往復は182分。入口までの移動とバス待ちは別に見積もります。</desc>
+<rect width="560" height="420" rx="26" fill="#f3f6f1"/>
+<g font-family="system-ui, Noto Sans, sans-serif">
+<text x="26" y="56" font-size="35" font-weight="760" fill="#1e3c36">アイフェル｜歩く時間の目安</text>
+<rect x="24" y="82" width="512" height="126" rx="14" fill="#fff" stroke="#69837a" stroke-width="2"/>
+<text x="45" y="121" font-size="31" font-weight="740" fill="#17342e">森の観察路・1.5km</text>
+<text x="45" y="161" font-size="29" fill="#17342e">歩行45分＋休憩20分＝65分</text>
+<rect x="45" y="176" width="111" height="15" rx="4" fill="#246657"/>
+<rect x="156" y="176" width="49" height="15" rx="4" fill="#785433"/>
+<rect x="24" y="225" width="512" height="126" rx="14" fill="#fff" stroke="#69837a" stroke-width="2"/>
+<text x="45" y="264" font-size="31" font-weight="740" fill="#17342e">展望台往復・5.4km</text>
+<text x="45" y="304" font-size="29" fill="#17342e">歩行162分＋休憩20分＝182分</text>
+<rect x="45" y="319" width="401" height="15" rx="4" fill="#246657"/>
+<rect x="446" y="319" width="49" height="15" rx="4" fill="#785433"/>
+<text x="26" y="395" font-size="29" fill="#17342e">時速2kmで歩く場合の計画例</text>
+</g>
+</svg>

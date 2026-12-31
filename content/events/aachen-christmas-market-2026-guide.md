@@ -212,6 +212,7 @@ meta_title: "アーヘンのクリスマスマーケット2026｜会場・終了
 :::market-venue-gallery
 ![クリスマスの灯りがともるミュンスター広場を大聖堂の屋根から見下ろした縦写真](/assets/images/events/aachen-muensterplatz-christmas-rich-20261206.webp "大聖堂の屋根から見たミュンスター広場とハルトマン通り。2013年12月1日、クリスマスの灯りがともる夕景。 拡大すると写真全体を表示します。")
 ![ミュンスター広場へ入るハルトマン通り側の木造パンチ屋台（2021年撮影）](/assets/images/events/aachen-venue-3-muensterplatz-hartmann-stall-20261223.webp "ミュンスター広場へ入るハルトマン通り側の木造パンチ屋台（2021年撮影）")
+![大聖堂の屋根越しに見えるミュンスター広場の市場と南側の街並み](/assets/images/events/aachen-venue-3-muensterplatz-south-rooftop-2013.webp "2013年12月1日、③ミュンスター広場。大聖堂の屋根から南を望むと、足元に赤や青の屋台の屋根が見えます。")
 :::
 
 **大聖堂のすぐそばで、屋台と小さな路地を楽しむ｜立ち寄り目安15〜30分**

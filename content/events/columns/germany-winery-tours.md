@@ -146,6 +146,8 @@ image_credit: "Carsten Steger / Wikimedia Commons / CC BY-SA 4.0"
 
 [DBで旅行日の時刻を検索](https://www.bahn.de/)
 
+見学と試飲を両方希望する人は、予約ページで何が含まれるかを確認します。列車で行く場合は現地の駅から会場までの移動と最後の帰りの接続も確かめ、余裕のあるコースを選びましょう。
+
 ## ① アール｜マイショスの木樽蔵へ日帰りで [Google マップ](https://www.google.com/maps/search/?api=1&query=50.5191253%2C7.0208381)
 
 :::photo-gallery

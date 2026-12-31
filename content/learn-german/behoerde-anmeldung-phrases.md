@@ -18,6 +18,7 @@ official_sources:
     url: "https://service.duesseldorf.de/suche/-/vr-bis-detail/dienstleistung/227/show"
   - title: "連邦登録法（BMG）第17条：登録と登録解除（2026年12月24日確認）"
     url: "https://www.gesetze-im-internet.de/bmg/__17.html"
+meta_title: "住民登録Anmeldungで使うドイツ語｜予約・窓口・不足書類の会話例"
 ---
 
 # Anmeldung・ドイツの役所で使う会話フレーズ
@@ -45,6 +46,8 @@ official_sources:
 :::
 
 ![行政の窓口で書類を手に担当者と話す日本人の住民](/assets/images/learn-german/behoerde-anmeldung-phrases-scene-20261202.webp "AI生成の編集イメージ。行政の窓口で書類を手に担当者と話す日本人の住民。")
+
+窓口で書類名を聞き取れなければ「Könnten Sie den Namen des fehlenden Dokuments bitte aufschreiben?（不足書類の名前を書いていただけますか）」と頼んでみましょう。名前が分かったら「Bis wann soll ich es nachreichen?（いつまでに追加提出すればよいですか）」と期限を確認すると、帰宅後の準備につなげられます。
 
 ## まず覚える10文
 

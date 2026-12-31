@@ -33,8 +33,8 @@ test('English chat suggests an article FAQ and sends its matching section', asyn
   expect(request.action).toBe('chat');
   expect(request.question).toContain(question);
   expect(request.sources[0].url).toBe(article);
-  expect(request.sources[0].text).toContain('For a short rail trip try Venlo; by car, Zollverein in Essen offers wide outdoor space.');
-  expect(request.sources[0].text).toContain('At castles with stairs or cobbles, check the approach and interior separately and ask where to leave a pushchair.');
+  expect(request.sources[0].text).toContain('For a short train trip try Venlo; by car, Zollverein in Essen has wide outdoor spaces.');
+  expect(request.sources[0].text).toContain('At castles with stairs or cobbles, check the approach and interior separately and ask the venue about stroller storage.');
 });
 
 test('English chat keeps questions and topic prompts punctuated naturally', async ({ page }) => {

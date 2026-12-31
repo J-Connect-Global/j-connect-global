@@ -36,6 +36,8 @@ image_credit: "J-Connect"
 
 公的・民間の制度や選び方については[ドイツの健康保険ガイド](/germany/ja/living/health-insurance-guide/)も確認してください。
 
+保険者の回答を聞きながら、メモの用紙を「Versicherungsnummer」「fehlende Unterlagen」「Frist」「nächster Schritt」の四欄に分けると便利です。「Könnten Sie mir bitte schriftlich bestätigen, welche Unterlagen noch fehlen?」と尋ねれば、不足書類について書面でも確認できます。
+
 ## 会話例1：保険証が届かないときに電話する
 
 | 話す人 | ドイツ語 | 日本語 |

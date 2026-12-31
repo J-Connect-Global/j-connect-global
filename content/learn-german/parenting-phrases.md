@@ -15,6 +15,7 @@ updated_at: "2026-12-29"
 image: "/assets/img/learn-german/parenting-phrases.webp"
 image_alt: "ドイツの保育施設で保育者と会話する日本人の親子"
 image_credit: "J-Connect"
+meta_title: "子育て・育児で使うドイツ語｜Kita欠席・送迎・小児科の実践例文"
 ---
 
 # 子育て・育児で使うドイツ語｜Kitaの送迎・体調・食事・小児科の実践会話
@@ -35,6 +36,8 @@ image_credit: "J-Connect"
 ![子どもの日々の予定を確認する家庭の様子](/assets/images/learn-german/parenting-phrases-scene-20261202.webp "AI生成の編集イメージ。子どもの日々の予定を確認する家庭の様子。")
 
 短く話すときは、`mein Kind`（私の子ども）を使うと子どもの性別に関わらず伝えられます。娘なら `meine Tochter`、息子なら `mein Sohn`。Kitaは保育施設、`Erzieherin` / `Erzieher` は保育者です。
+
+お迎えが遅れるときの練習は「Ich komme heute voraussichtlich um 16 Uhr. Ist das in Ordnung?（今日はおそらく16時になります。よろしいですか）」から始めてください。時刻を変えて練習し、園から返答が来たら「迎え時刻」「引き渡す人」「必要な連絡」を確認しましょう。
 
 ## 会話例1：朝の引き渡しで子どもの様子を伝える
 

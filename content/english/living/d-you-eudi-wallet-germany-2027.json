@@ -1,5 +1,5 @@
 {
-  "ドイツのデジタル身分証「d-you」とは？2027年1月開始予定と日本人居住者の注意点 | J-Connect Germany": "Germany’s d-you digital identity wallet: January 2027 plans and what Japanese residents should check | J-Connect Germany",
+  "ドイツのデジタル身分証「d-you」とは？2027年1月開始予定と日本人居住者の注意点 | J-Connect Germany": "Germany’s d-you Digital ID Wallet: 2027 Launch Plans, Eligibility & What to Check | J-Connect Germany",
   "サービス窓口でスマートフォンのデジタル身分証を提示する人": "Presenting a digital ID on a smartphone at a service counter",
   "デジタル身分証": "Digital identity",
   "行政手続": "Public administration",
@@ -150,5 +150,6 @@
   "d-you公式：FAQ（2026年12月29日確認）": "Official d-you: FAQs (checked 29 December 2026)",
   "連邦デジタル・国家近代化省の12月進捗報告は、2027年1月2日から本人確認・認証を必要とするオンライン行政手続きで、行政機関がEUDI Walletを本人確認手段として受け入れる義務があると説明しています。一方、ウォレットを通じた証明書の発行や受領まで義務付けられるわけではありません。ログインできることと、必要書類をデジタルで提出できることは別です。開始後は自分が使う行政サービスのログイン画面と必要書類を確認し、初期版で対応できない手続きでは既存の本人確認方法を利用してください（同省12月進捗報告、12月30日確認）。": "The Federal Ministry for Digital and State Modernisation explains in its December progress report that, from 2 January 2027, public authorities must accept EUDI Wallets for identification and authentication in online administrative procedures that require it. The obligation does not extend to issuing or receiving digital credentials through the wallet. Being able to sign in is not the same as being able to submit every required document digitally. After launch, check the sign-in screen and document requirements of the public service you need; use an existing identification method where the initial version does not support your procedure (ministry’s December progress report, checked 30 December).",
   "連邦デジタル・国家近代化省：行政サービスでのEUDI Wallet受け入れ（2026年12月進捗報告、12月30日確認）": "Federal Ministry for Digital and State Modernisation: acceptance of EUDI Wallets in online public services (December 2026 progress report, checked 30 December)",
-  "最終更新: 2026-12-30": "Last updated: 30 December 2026"
+  "最終更新: 2026-12-30": "Last updated: 30 December 2026",
+  "利用を検討する場合は、手元の身分証の種類、オンライン本人確認の利用状況、利用したいサービスを整理しましょう。開始予定日と自分が利用できる日が一致するとは限らないため、対応書類やサービスの発表を公式案内で確認し、必要な手続きを急いでいる場合は現在の申請方法も確認してください。": "If you are considering the wallet, make a note of your identity document type, current online ID access and the service you intend to use. The announced start date may not be the day you can use it, so check the official list of supported documents and services and retain the current application route if time is short."
 }

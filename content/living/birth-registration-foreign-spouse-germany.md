@@ -15,7 +15,7 @@ article_standard: "2026-11"
 tags: ["出生届","国際結婚","外国籍の配偶者","認定翻訳","アポスティーユ","国籍留保","出産"]
 image_url: "/assets/images/living/birth-procedures-germany.webp"
 image_alt: "新生児のそばで出生登録の書類を確認する親"
-related_articles: ["birth-procedures-germany","certified-translation-germany","pregnancy-birth-germany","kita-u3-tagesmutter-guide"]
+related_articles: ["einbuergerung-germany-japanese", "birth-procedures-germany", "certified-translation-germany", "pregnancy-birth-germany", "kita-u3-tagesmutter-guide"]
 official_sources:
   - title: "戸籍法（Personenstandsgesetz）第18〜20条：出生の届出"
     url: "https://www.gesetze-im-internet.de/pstg/__18.html"

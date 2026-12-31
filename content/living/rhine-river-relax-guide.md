@@ -62,6 +62,7 @@ image_caption: "ライン川の岸辺とぶどう畑（2024年撮影）｜J-Conn
 image_url: "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp"
 image_alt: "ライン川沿いに連なるぶどう畑の斜面"
 image: "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp"
+meta_title: "ライン川の日帰り旅行｜ケルン・バハラッハ・ローレライを列車と船で楽しむ"
 ---
 
 # ライン川の日帰り旅行｜ケルンの河畔とバハラッハの列車・船の選び方
@@ -83,6 +84,8 @@ image: "/assets/images/living/rhine-vines-river-panorama-editorial-photo.webp"
 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 
 番号は三つのプランに分かれます。①〜③と④〜⑥の間は列車で約2時間。⑦と⑧は川を挟んだ別々の町の駅です。右岸・左岸は、川の流れに沿って下流を向いたときの左右で、上流へ向かう列車の座席から見ると逆になります。
+
+船に乗る日は、船の区間と列車で帰る区間を別々に地図へ書き込んでみましょう。対岸へ着く航路では、到着する側の駅や乗り換えを確認しておくと、川を戻るためだけに時間を使わずに済みます。
 
 ## ①〜③ ケルン半日｜大聖堂から魚市の広場へ
 

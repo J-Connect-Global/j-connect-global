@@ -13,7 +13,7 @@ last_verified: "2026-12-26"
 next_review: "2027-01-26"
 canonical_url: "/germany/ja/living/doctor-appointment-germany/"
 image_alt: "ドイツの診療所で受付に健康保険証を提示する日本人の患者"
-related_articles: ["health-insurance-guide", "pregnancy-birth-germany", "germany-first-30-days", "epa-guide-germany", "japanese-speaking-doctors-germany", "dentist-germany-guide", "christmas-holiday-medical-care-germany"]
+related_articles: ["pharmacy-prescription-phrases", "health-insurance-guide", "pregnancy-birth-germany", "germany-first-30-days", "epa-guide-germany", "japanese-speaking-doctors-germany", "dentist-germany-guide", "christmas-holiday-medical-care-germany"]
 official_sources:
   - title: "連邦保健省の健康情報：医師の選び方と予約"
     url: "https://gesund.bund.de/en/arztwahl-und-terminsuche"
@@ -32,6 +32,7 @@ official_sources:
   - title: "全国保険医協会（KBV）｜保険証と電子の代替証明"
     url: "https://www.kbv.de/praxis/praxisfuehrung/egk"
 image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）。実在の人物・施設・書類・画面を記録したものではありません。"
+meta_title: "ドイツで医師の予約を取る方法｜かかりつけ・専門医の探し方"
 ---
 
 # ドイツで医師の予約を取る方法｜かかりつけ医の探し方・夜間は116117・救急は112
@@ -55,6 +56,8 @@ image_caption: "画像：J-Connect編集部（AI生成の編集イメージ）�
 ドイツ語の正式名称は、かかりつけ医が **Hausarzt**、専門医が **Facharzt** です。医師検索で必要になるため初出だけ覚えれば十分で、以降は日本語で考えて構いません。
 
 ![ドイツの診療所で受付に健康保険証を提示する日本人の患者](/assets/images/living/german-clinic-reception-editorial-v1.webp "AI生成の編集イメージ。実在の診療所、患者、職員ではありません。")
+
+予約を問い合わせる際は、症状が始まった時期、現在困っていること、加入している保険の情報をまとめて伝えられるようにしましょう。命に関わる緊急時は通常の予約を待たず112へ、緊急性があって通常の診療時間まで待てない場合の相談先は116117です。
 
 ## かかりつけ医が担うこと
 

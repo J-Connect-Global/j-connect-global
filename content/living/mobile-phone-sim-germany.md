@@ -63,6 +63,8 @@ official_sources:
 
 ![スマートフォンのSIMカードトレイを取り出す手元](/assets/images/living/mobile-phone-sim-germany-scene-20261202.webp "AI生成の編集イメージ。スマートフォンのSIMカードトレイを取り出す手元。")
 
+料金の比較では、月額、初期費用、データを使い切った後の扱いを分けて確認します。長期契約を検討するときは、解約条件と契約期間も同じ表に記録しておくと、見かけの月額に左右されにくくなります。
+
 ## プリペイドでも本人確認が必要
 
 ドイツでは2017年7月から、プリペイドSIMを使い始める前に、身分証で本人確認をすることが法律で義務になっています（[連邦ネットワーク庁](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/IdentverfahrenPrepaid/start.html)、[電気通信法 第172条](https://www.gesetze-im-internet.de/tkg_2021/__172.html)）。

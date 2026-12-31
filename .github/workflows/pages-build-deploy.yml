@@ -343,10 +343,15 @@ jobs:
         continue-on-error: true
         run: node scripts/report-pages-size.mjs _site
 
+      - name: Verify exact hidden-file allowlist before Pages archive
+        id: android_assetlinks_upload_gate
+        run: node scripts/stage-android-assetlinks.mjs
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+          include-hidden-files: ${{ steps.android_assetlinks_upload_gate.outputs.include_hidden_files }}
 
   deploy:
     needs: build

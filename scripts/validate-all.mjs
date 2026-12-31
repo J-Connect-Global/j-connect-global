@@ -24,6 +24,7 @@ const steps = [
   ["German audio playback and budget", "scripts/test-german-audio.mjs"],
   ["News fetcher contract", "scripts/test-news-fetcher.mjs"],
   ["Deployment manifest contract", "scripts/test-deployment-manifest.mjs"],
+  ["Android association staging / hidden upload allowlist", "scripts/test-android-assetlinks-staging.mjs"],
   ["IndexNow submission", "scripts/test-indexnow.mjs"],
   ["Accessibility behavior contracts", "scripts/test-accessibility-contracts.mjs"],
   ["Artifact quality validator contracts", "scripts/test-artifact-quality.mjs"],

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="441" viewBox="0 0 640 441" role="img" aria-labelledby="title description">
+  <title id="title">同じ用途の単価を比べる</title>
+  <desc id="description">例の二つの容量と価格を、100mL当たりにそろえる計算。</desc>
+  <rect x="0" y="0" width="640" height="441" rx="16" fill="#f3f7f6"/>
+  <g font-family="system-ui, sans-serif" fill="#142e2a">
+    <text x="32" y="48" font-size="32" font-weight="700">同じ用途の単価を比べる</text>
+    <rect x="26" y="72" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
+    <circle cx="59" cy="100" r="16" fill="#195347"/>
+    <text x="59" y="107" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="86" y="108" font-size="26" font-weight="700">容量が75mLの場合</text>
+    <text x="86" y="142" font-size="23">1.50ユーロ → 100mL当たり2.00</text>
+    <rect x="26" y="181" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
+    <circle cx="59" cy="209" r="16" fill="#195347"/>
+    <text x="59" y="216" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="86" y="217" font-size="26" font-weight="700">容量が50mLの場合</text>
+    <text x="86" y="251" font-size="23">1.20ユーロ → 100mL当たり2.40</text>
+    <rect x="26" y="290" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
+    <circle cx="59" cy="318" r="16" fill="#195347"/>
+    <text x="59" y="325" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="86" y="326" font-size="26" font-weight="700">容量を決める</text>
+    <text x="86" y="360" font-size="23">持ち歩く量と使い切れる量を考える</text>
+  </g>
+</svg>

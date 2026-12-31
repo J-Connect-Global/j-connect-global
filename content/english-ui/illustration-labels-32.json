@@ -1,0 +1,22 @@
+{
+  "assets/images/living/rhine-return-bank-planning.svg": {
+    "下船先から帰り道を決める": "Plan your return from the landing",
+    "左岸の町で降りる場合、右岸で降りる場合、船がない日の帰り道。": "Return options for a left-bank landing, a right-bank landing and a day without a boat.",
+    "⑦ St. Goarで下船": "Land at ⑦ St. Goar",
+    "左岸のRB26でケルン方面へ": "Left-bank RB26 towards Cologne",
+    "⑧ St. Goarshausenで下船": "Land at ⑧ St. Goarshausen",
+    "右岸の列車で乗換駅を調べる": "Find a connection from the right bank",
+    "船が運休する日": "If boats are cancelled",
+    "④ Bacharachまで列車で往復": "Take the train both ways to ④ Bacharach"
+  },
+  "assets/images/living/winter-essentials-unit-prices.svg": {
+    "同じ用途の単価を比べる": "Compare like-for-like unit prices",
+    "例の二つの容量と価格を、100mL当たりにそろえる計算。": "Calculate two example prices on the same basis of 100 mL.",
+    "容量が75mLの場合": "Example A: 75 mL",
+    "1.50ユーロ → 100mL当たり2.00": "€1.50 ÷ 75 × 100 = €2.00",
+    "容量が50mLの場合": "Example B: 50 mL",
+    "1.20ユーロ → 100mL当たり2.40": "€1.20 ÷ 50 × 100 = €2.40",
+    "容量を決める": "Decide which size suits you",
+    "持ち歩く量と使い切れる量を考える": "Consider portability and how much you use"
+  }
+}

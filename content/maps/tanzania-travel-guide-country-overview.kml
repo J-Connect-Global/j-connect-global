@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>タンザニア · J-Connect destination overview</name>
+    <description><![CDATA[<p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p>Coordinates: existing <code>scripts/generate-country-overview-maps.py</code> (main 10d348bb8ea4b0be57c9caf767245fd7095c235c), representative places, not surveyed entrances. Numbering and labels match the existing Japanese and English SVG map legends. No coordinate re-survey.</p>]]></description>
+    <Placemark>
+      <name>1 セレンゲティ / Serengeti</name>
+      <description><![CDATA[<p>1 セレンゲティ / Serengeti</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/tanzania-travel-guide/#%E3%82%BB%E3%83%AC%E3%83%B3%E3%82%B2%E3%83%86%E3%82%A3-%E5%A4%A7%E7%A7%BB%E5%8B%95%E3%82%92%E7%A2%BA%E7%B4%84%E3%81%97%E3%81%AA%E3%81%84%E6%97%85%E3%81%AE%E7%B5%84%E3%81%BF%E6%96%B9">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/tanzania-travel-guide/#%E3%82%BB%E3%83%AC%E3%83%B3%E3%82%B2%E3%83%86%E3%82%A3-%E5%A4%A7%E7%A7%BB%E5%8B%95%E3%82%92%E7%A2%BA%E7%B4%84%E3%81%97%E3%81%AA%E3%81%84%E6%97%85%E3%81%AE%E7%B5%84%E3%81%BF%E6%96%B9">English article guidance</a></p>]]></description>
+      <Point><coordinates>34.833,-2.333,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>2 ンゴロンゴロ / Ngorongoro</name>
+      <description><![CDATA[<p>2 ンゴロンゴロ / Ngorongoro</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/tanzania-travel-guide/#%E3%83%B3%E3%82%B4%E3%83%AD%E3%83%B3%E3%82%B4%E3%83%AD%E3%81%A8%E5%8C%97%E9%83%A8%E3%81%AE%E8%87%AA%E7%84%B6">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/tanzania-travel-guide/#%E3%83%B3%E3%82%B4%E3%83%AD%E3%83%B3%E3%82%B4%E3%83%AD%E3%81%A8%E5%8C%97%E9%83%A8%E3%81%AE%E8%87%AA%E7%84%B6">English article guidance</a></p>]]></description>
+      <Point><coordinates>35.583,-3.2,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>3 キリマンジャロ / Kilimanjaro</name>
+      <description><![CDATA[<p>3 キリマンジャロ / Kilimanjaro</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/tanzania-travel-guide/#%E3%83%B3%E3%82%B4%E3%83%AD%E3%83%B3%E3%82%B4%E3%83%AD%E3%81%A8%E5%8C%97%E9%83%A8%E3%81%AE%E8%87%AA%E7%84%B6">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/tanzania-travel-guide/#%E3%83%B3%E3%82%B4%E3%83%AD%E3%83%B3%E3%82%B4%E3%83%AD%E3%81%A8%E5%8C%97%E9%83%A8%E3%81%AE%E8%87%AA%E7%84%B6">English article guidance</a></p>]]></description>
+      <Point><coordinates>37.355,-3.067,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>4 ザンジバル / Zanzibar</name>
+      <description><![CDATA[<p>4 ザンジバル / Zanzibar</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/tanzania-travel-guide/#%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3%E3%82%BF%E3%82%A6%E3%83%B3-%E6%B5%B7%E3%81%AE%E4%BA%A4%E6%98%93%E3%81%8C%E3%81%A4%E3%81%8F%E3%81%A3%E3%81%9F%E9%83%BD%E5%B8%82">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/tanzania-travel-guide/#%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3%E3%82%BF%E3%82%A6%E3%83%B3-%E6%B5%B7%E3%81%AE%E4%BA%A4%E6%98%93%E3%81%8C%E3%81%A4%E3%81%8F%E3%81%A3%E3%81%9F%E9%83%BD%E5%B8%82">English article guidance</a></p>]]></description>
+      <Point><coordinates>39.2,-6.165,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>5 ダルエスサラーム / Dar es Salaam</name>
+      <description><![CDATA[<p>5 ダルエスサラーム / Dar es Salaam</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/tanzania-travel-guide/#%E5%88%B0%E7%9D%80%E7%A9%BA%E6%B8%AF%E3%82%92%E6%97%85%E3%81%AE%E7%9B%AE%E7%9A%84%E3%81%A7%E6%B1%BA%E3%82%81%E3%82%8B">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/tanzania-travel-guide/#%E5%88%B0%E7%9D%80%E7%A9%BA%E6%B8%AF%E3%82%92%E6%97%85%E3%81%AE%E7%9B%AE%E7%9A%84%E3%81%A7%E6%B1%BA%E3%82%81%E3%82%8B">English article guidance</a></p>]]></description>
+      <Point><coordinates>39.208,-6.792,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

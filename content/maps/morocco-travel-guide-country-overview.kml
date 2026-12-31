@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>モロッコ · J-Connect destination overview</name>
+    <description><![CDATA[<p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p>Coordinates: existing <code>scripts/generate-country-overview-maps.py</code> (main 10d348bb8ea4b0be57c9caf767245fd7095c235c), representative places, not surveyed entrances. Numbering and labels match the existing Japanese and English SVG map legends. No coordinate re-survey.</p>]]></description>
+    <Placemark>
+      <name>1 フェズ / Fez</name>
+      <description><![CDATA[<p>1 フェズ / Fez</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/morocco-travel-guide/#%E3%83%95%E3%82%A7%E3%82%BA-%E8%81%B7%E4%BA%BA%E3%81%AE%E7%94%BA%E3%82%92%E3%82%86%E3%81%A3%E3%81%8F%E3%82%8A%E8%AA%AD%E3%82%80">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/morocco-travel-guide/#%E3%83%95%E3%82%A7%E3%82%BA-%E8%81%B7%E4%BA%BA%E3%81%AE%E7%94%BA%E3%82%92%E3%82%86%E3%81%A3%E3%81%8F%E3%82%8A%E8%AA%AD%E3%82%80">English article guidance</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Bab+Bou+Jeloud+Fes">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>-5,34.033,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>2 マラケシュ / Marrakesh</name>
+      <description><![CDATA[<p>2 マラケシュ / Marrakesh</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/morocco-travel-guide/#%E3%83%9E%E3%83%A9%E3%82%B1%E3%82%B7%E3%83%A5-%E6%97%A7%E5%B8%82%E8%A1%97%E3%81%AE%E4%B8%AD%E5%BA%AD%E3%81%A8%E5%BA%83%E5%A0%B4">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/morocco-travel-guide/#%E3%83%9E%E3%83%A9%E3%82%B1%E3%82%B7%E3%83%A5-%E6%97%A7%E5%B8%82%E8%A1%97%E3%81%AE%E4%B8%AD%E5%BA%AD%E3%81%A8%E5%BA%83%E5%A0%B4">English article guidance</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Jemaa+el-Fnaa">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>-7.982,31.63,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>3 アイット・ベン・ハドゥ / Aït Ben Haddou</name>
+      <description><![CDATA[<p>3 アイット・ベン・ハドゥ / Aït Ben Haddou</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/morocco-travel-guide/#%E5%B1%B1%E3%81%A8%E7%A0%82%E6%BC%A0-%E7%9F%AD%E3%81%84%E6%97%85%E8%A1%8C%E3%81%AB%E7%84%A1%E7%90%86%E3%81%AB%E5%8A%A0%E3%81%88%E3%81%AA%E3%81%84">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/morocco-travel-guide/#%E5%B1%B1%E3%81%A8%E7%A0%82%E6%BC%A0-%E7%9F%AD%E3%81%84%E6%97%85%E8%A1%8C%E3%81%AB%E7%84%A1%E7%90%86%E3%81%AB%E5%8A%A0%E3%81%88%E3%81%AA%E3%81%84">English article guidance</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Ait+Ben+Haddou">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>-7.132,31.048,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>4 メルズーガ / Merzouga</name>
+      <description><![CDATA[<p>4 メルズーガ / Merzouga</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/morocco-travel-guide/#%E5%B1%B1%E3%81%A8%E7%A0%82%E6%BC%A0-%E7%9F%AD%E3%81%84%E6%97%85%E8%A1%8C%E3%81%AB%E7%84%A1%E7%90%86%E3%81%AB%E5%8A%A0%E3%81%88%E3%81%AA%E3%81%84">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/morocco-travel-guide/#%E5%B1%B1%E3%81%A8%E7%A0%82%E6%BC%A0-%E7%9F%AD%E3%81%84%E6%97%85%E8%A1%8C%E3%81%AB%E7%84%A1%E7%90%86%E3%81%AB%E5%8A%A0%E3%81%88%E3%81%AA%E3%81%84">English article guidance</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Merzouga+Morocco">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>-4.013,31.08,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

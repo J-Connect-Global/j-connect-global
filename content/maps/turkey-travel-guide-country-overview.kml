@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>トルコ · J-Connect destination overview</name>
+    <description><![CDATA[<p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p>Coordinates: existing <code>scripts/generate-country-overview-maps.py</code> (main 10d348bb8ea4b0be57c9caf767245fd7095c235c), representative places, not surveyed entrances. Numbering and labels match the existing Japanese and English SVG map legends. No coordinate re-survey.</p>]]></description>
+    <Placemark>
+      <name>1 イスタンブール / Istanbul</name>
+      <description><![CDATA[<p>1 イスタンブール / Istanbul</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/turkey-travel-guide/#%E3%82%A4%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%96%E3%83%BC%E3%83%AB-%E5%BB%BA%E7%89%A9%E3%82%92%E5%B9%B4%E4%BB%A3%E9%A0%86%E3%81%AB%E8%A6%8B%E3%82%8B%E3%81%A8%E8%A1%97%E3%81%8C%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8B">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/turkey-travel-guide/#%E3%82%A4%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%96%E3%83%BC%E3%83%AB-%E5%BB%BA%E7%89%A9%E3%82%92%E5%B9%B4%E4%BB%A3%E9%A0%86%E3%81%AB%E8%A6%8B%E3%82%8B%E3%81%A8%E8%A1%97%E3%81%8C%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8B">English article guidance</a></p>]]></description>
+      <Point><coordinates>28.978,41.009,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>2 カッパドキア / Cappadocia</name>
+      <description><![CDATA[<p>2 カッパドキア / Cappadocia</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/turkey-travel-guide/#%E3%82%AB%E3%83%83%E3%83%91%E3%83%89%E3%82%AD%E3%82%A2-%E6%B0%97%E7%90%83%E3%81%A0%E3%81%91%E3%81%A7%E7%B5%82%E3%82%8F%E3%82%89%E3%81%9B%E3%81%AA%E3%81%84%E5%B2%A9%E3%81%AE%E6%99%AF%E8%A6%B3">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/turkey-travel-guide/#%E3%82%AB%E3%83%83%E3%83%91%E3%83%89%E3%82%AD%E3%82%A2-%E6%B0%97%E7%90%83%E3%81%A0%E3%81%91%E3%81%A7%E7%B5%82%E3%82%8F%E3%82%89%E3%81%9B%E3%81%AA%E3%81%84%E5%B2%A9%E3%81%AE%E6%99%AF%E8%A6%B3">English article guidance</a></p>]]></description>
+      <Point><coordinates>34.829,38.644,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>3 エフェソス / Ephesus</name>
+      <description><![CDATA[<p>3 エフェソス / Ephesus</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/turkey-travel-guide/#%E3%82%A8%E3%83%95%E3%82%A7%E3%82%BD%E3%82%B9%E3%81%A8%E3%83%91%E3%83%A0%E3%83%83%E3%82%AB%E3%83%AC-%E5%88%A5%E3%81%AE%E7%9B%AE%E7%9A%84%E5%9C%B0%E3%81%A8%E3%81%97%E3%81%A6%E6%97%A5%E6%95%B0%E3%82%92%E7%A2%BA%E4%BF%9D">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/turkey-travel-guide/#%E3%82%A8%E3%83%95%E3%82%A7%E3%82%BD%E3%82%B9%E3%81%A8%E3%83%91%E3%83%A0%E3%83%83%E3%82%AB%E3%83%AC-%E5%88%A5%E3%81%AE%E7%9B%AE%E7%9A%84%E5%9C%B0%E3%81%A8%E3%81%97%E3%81%A6%E6%97%A5%E6%95%B0%E3%82%92%E7%A2%BA%E4%BF%9D">English article guidance</a></p>]]></description>
+      <Point><coordinates>27.342,37.939,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>4 パムッカレ / Pamukkale</name>
+      <description><![CDATA[<p>4 パムッカレ / Pamukkale</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/turkey-travel-guide/#%E3%82%A8%E3%83%95%E3%82%A7%E3%82%BD%E3%82%B9%E3%81%A8%E3%83%91%E3%83%A0%E3%83%83%E3%82%AB%E3%83%AC-%E5%88%A5%E3%81%AE%E7%9B%AE%E7%9A%84%E5%9C%B0%E3%81%A8%E3%81%97%E3%81%A6%E6%97%A5%E6%95%B0%E3%82%92%E7%A2%BA%E4%BF%9D">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/turkey-travel-guide/#%E3%82%A8%E3%83%95%E3%82%A7%E3%82%BD%E3%82%B9%E3%81%A8%E3%83%91%E3%83%A0%E3%83%83%E3%82%AB%E3%83%AC-%E5%88%A5%E3%81%AE%E7%9B%AE%E7%9A%84%E5%9C%B0%E3%81%A8%E3%81%97%E3%81%A6%E6%97%A5%E6%95%B0%E3%82%92%E7%A2%BA%E4%BF%9D">English article guidance</a></p>]]></description>
+      <Point><coordinates>29.12,37.92,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

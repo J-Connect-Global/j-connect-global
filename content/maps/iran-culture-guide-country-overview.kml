@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>イラン · J-Connect cultural reference locations</name>
+    <description><![CDATA[<p>都市・遺跡の位置関係を示す文化資料です。渡航や現地移動を勧めません。 / Cultural reference for the relative locations of cities and sites; not a recommendation to travel or move locally.</p><p>Coordinates: existing <code>scripts/generate-country-overview-maps.py</code> (main 10d348bb8ea4b0be57c9caf767245fd7095c235c), representative places, not surveyed entrances. Numbering and labels match the existing Japanese and English SVG map legends. No coordinate re-survey.</p>]]></description>
+    <Placemark>
+      <name>1 イスファハン / Isfahan</name>
+      <description><![CDATA[<p>1 イスファハン / Isfahan</p><p>都市・遺跡の位置関係を示す文化資料です。渡航や現地移動を勧めません。 / Cultural reference for the relative locations of cities and sites; not a recommendation to travel or move locally.</p><p><a href="https://j-connect-global.com/germany/ja/living/iran-culture-guide/#%E3%82%A4%E3%82%B9%E3%83%95%E3%82%A1%E3%83%8F%E3%83%B3-%E5%BA%83%E5%A0%B4%E3%81%A8%E9%9D%92%E3%81%84%E8%A3%85%E9%A3%BE%E3%81%8C%E3%81%A4%E3%81%8F%E3%82%8B%E9%83%BD%E5%B8%82">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/iran-culture-guide/#%E3%82%A4%E3%82%B9%E3%83%95%E3%82%A1%E3%83%8F%E3%83%B3-%E5%BA%83%E5%A0%B4%E3%81%A8%E9%9D%92%E3%81%84%E8%A3%85%E9%A3%BE%E3%81%8C%E3%81%A4%E3%81%8F%E3%82%8B%E9%83%BD%E5%B8%82">English article guidance</a></p>]]></description>
+      <Point><coordinates>51.667,32.655,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>2 ヤズド / Yazd</name>
+      <description><![CDATA[<p>2 ヤズド / Yazd</p><p>都市・遺跡の位置関係を示す文化資料です。渡航や現地移動を勧めません。 / Cultural reference for the relative locations of cities and sites; not a recommendation to travel or move locally.</p><p><a href="https://j-connect-global.com/germany/ja/living/iran-culture-guide/#%E3%83%A4%E3%82%BA%E3%83%89-%E9%A2%A8%E3%81%A8%E6%B0%B4%E3%82%92%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E4%B9%BE%E7%87%A5%E5%9C%B0%E3%81%AE%E5%BB%BA%E7%AF%89">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/iran-culture-guide/#%E3%83%A4%E3%82%BA%E3%83%89-%E9%A2%A8%E3%81%A8%E6%B0%B4%E3%82%92%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E4%B9%BE%E7%87%A5%E5%9C%B0%E3%81%AE%E5%BB%BA%E7%AF%89">English article guidance</a></p>]]></description>
+      <Point><coordinates>54.367,31.897,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>3 ペルセポリス / Persepolis</name>
+      <description><![CDATA[<p>3 ペルセポリス / Persepolis</p><p>都市・遺跡の位置関係を示す文化資料です。渡航や現地移動を勧めません。 / Cultural reference for the relative locations of cities and sites; not a recommendation to travel or move locally.</p><p><a href="https://j-connect-global.com/germany/ja/living/iran-culture-guide/#%E3%83%9A%E3%83%AB%E3%82%BB%E3%83%9D%E3%83%AA%E3%82%B9-%E5%8F%A4%E4%BB%A3%E5%B8%9D%E5%9B%BD%E3%81%AE%E8%A6%8F%E6%A8%A1%E3%82%92%E8%AA%AD%E3%82%80">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/iran-culture-guide/#%E3%83%9A%E3%83%AB%E3%82%BB%E3%83%9D%E3%83%AA%E3%82%B9-%E5%8F%A4%E4%BB%A3%E5%B8%9D%E5%9B%BD%E3%81%AE%E8%A6%8F%E6%A8%A1%E3%82%92%E8%AA%AD%E3%82%80">English article guidance</a></p>]]></description>
+      <Point><coordinates>52.891,29.935,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>4 シーラーズ / Shiraz</name>
+      <description><![CDATA[<p>4 シーラーズ / Shiraz</p><p>都市・遺跡の位置関係を示す文化資料です。渡航や現地移動を勧めません。 / Cultural reference for the relative locations of cities and sites; not a recommendation to travel or move locally.</p><p><a href="https://j-connect-global.com/germany/ja/living/iran-culture-guide/#%E3%83%89%E3%82%A4%E3%83%84%E3%81%A8%E3%81%AE%E6%96%87%E5%8C%96%E7%9A%84%E3%81%AA%E6%8E%A5%E7%82%B9-%E3%82%B2%E3%83%BC%E3%83%86%E3%81%A8%E3%83%8F%E3%83%BC%E3%83%95%E3%82%A7%E3%82%BA">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/iran-culture-guide/#%E3%83%89%E3%82%A4%E3%83%84%E3%81%A8%E3%81%AE%E6%96%87%E5%8C%96%E7%9A%84%E3%81%AA%E6%8E%A5%E7%82%B9-%E3%82%B2%E3%83%BC%E3%83%86%E3%81%A8%E3%83%8F%E3%83%BC%E3%83%95%E3%82%A7%E3%82%BA">English article guidance</a></p>]]></description>
+      <Point><coordinates>52.583,29.591,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

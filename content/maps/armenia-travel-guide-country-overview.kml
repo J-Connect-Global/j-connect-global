@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>アルメニア · J-Connect destination overview</name>
+    <description><![CDATA[<p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p>Coordinates: existing <code>scripts/generate-country-overview-maps.py</code> (main 10d348bb8ea4b0be57c9caf767245fd7095c235c), representative places, not surveyed entrances. Numbering and labels match the existing Japanese and English SVG map legends. No coordinate re-survey.</p>]]></description>
+    <Placemark>
+      <name>1 セヴァン湖 / Lake Sevan</name>
+      <description><![CDATA[<p>1 セヴァン湖 / Lake Sevan</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/armenia-travel-guide/#%E3%82%BB%E3%83%B4%E3%82%A1%E3%83%B3%E6%B9%96-%E6%B9%96%E4%B8%80%E5%91%A8-%E3%82%92%E5%89%8D%E6%8F%90%E3%81%AB%E3%81%97%E3%81%AA%E3%81%84">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/armenia-travel-guide/#%E3%82%BB%E3%83%B4%E3%82%A1%E3%83%B3%E6%B9%96-%E6%B9%96%E4%B8%80%E5%91%A8-%E3%82%92%E5%89%8D%E6%8F%90%E3%81%AB%E3%81%97%E3%81%AA%E3%81%84">English article guidance</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Sevanavank+Armenia">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>45.34,40.325,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>2 エレバン / Yerevan</name>
+      <description><![CDATA[<p>2 エレバン / Yerevan</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/armenia-travel-guide/#%E3%82%A8%E3%83%AC%E3%83%90%E3%83%B3-%E8%A1%97%E6%AD%A9%E3%81%8D%E3%81%A8%E6%96%87%E5%8C%96%E3%82%92%E4%B8%80%E6%97%A5%E3%81%AB%E8%A9%B0%E3%82%81%E3%81%99%E3%81%8E%E3%81%AA%E3%81%84">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/armenia-travel-guide/#%E3%82%A8%E3%83%AC%E3%83%90%E3%83%B3-%E8%A1%97%E6%AD%A9%E3%81%8D%E3%81%A8%E6%96%87%E5%8C%96%E3%82%92%E4%B8%80%E6%97%A5%E3%81%AB%E8%A9%B0%E3%82%81%E3%81%99%E3%81%8E%E3%81%AA%E3%81%84">English article guidance</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Republic+Square+Yerevan">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>44.515,40.182,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>3 ガルニ / Garni</name>
+      <description><![CDATA[<p>3 ガルニ / Garni</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/armenia-travel-guide/#%E3%82%AC%E3%83%AB%E3%83%8B%E3%81%A7%E7%A5%9E%E6%AE%BF%E4%BB%A5%E5%A4%96%E3%81%AB%E4%BD%95%E3%82%92%E8%A6%8B%E3%82%8B">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/armenia-travel-guide/#%E3%82%AC%E3%83%AB%E3%83%8B%E3%81%A7%E7%A5%9E%E6%AE%BF%E4%BB%A5%E5%A4%96%E3%81%AB%E4%BD%95%E3%82%92%E8%A6%8B%E3%82%8B">English article guidance</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Garni+Temple+Armenia">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>44.73,40.112,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>4 ゲガルド / Geghard</name>
+      <description><![CDATA[<p>4 ゲガルド / Geghard</p><p>地域や都市の概略位置です。訪問順、入場口、道路や移動時間を示しません。 / Approximate regional/city reference points, not a visiting order, entrance, road route or travel time.</p><p><a href="https://j-connect-global.com/germany/ja/living/armenia-travel-guide/#%E3%82%AC%E3%83%AB%E3%83%8B%E3%81%A8%E3%82%B2%E3%82%AC%E3%83%AB%E3%83%89-%E7%95%B0%E3%81%AA%E3%82%8B%E5%BB%BA%E7%AF%89%E6%96%87%E5%8C%96%E3%82%92%E8%A6%8B%E6%AF%94%E3%81%B9%E3%82%8B">日本語の本文解説</a> · <a href="https://j-connect-global.com/germany/en/living/armenia-travel-guide/#%E3%82%AC%E3%83%AB%E3%83%8B%E3%81%A8%E3%82%B2%E3%82%AC%E3%83%AB%E3%83%89-%E7%95%B0%E3%81%AA%E3%82%8B%E5%BB%BA%E7%AF%89%E6%96%87%E5%8C%96%E3%82%92%E8%A6%8B%E6%AF%94%E3%81%B9%E3%82%8B">English article guidance</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Geghard+Monastery">記事にある個別地図検索 / Existing article map search</a></p>]]></description>
+      <Point><coordinates>44.817,40.14,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

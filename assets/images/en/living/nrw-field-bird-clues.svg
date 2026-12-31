@@ -10,7 +10,7 @@
   <circle cx="315" cy="149" r="4" fill="#195347"/><circle cx="355" cy="216" r="4" fill="#195347"/>
   <g font-family="system-ui, sans-serif" fill="#142e2a">
     <text x="32" y="52" font-size="29" font-weight="700">Head of a coot</text>
-    <text x="347" y="116" font-size="24" font-weight="600">Frontal shield</text>
-    <text x="418" y="258" font-size="24" font-weight="600">Bill</text>
+    <text x="347" y="116" font-size="28" font-weight="600">Frontal shield</text>
+    <text x="418" y="258" font-size="28" font-weight="600">Bill</text>
   </g>
 </svg>

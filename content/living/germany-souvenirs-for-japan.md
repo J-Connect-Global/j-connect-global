@@ -3,11 +3,11 @@ id: "L583"
 title: "日本への一時帰国におすすめのドイツ土産7選｜配りやすいお菓子からNRWの名物まで"
 slug: "germany-souvenirs-for-japan"
 category: "暮らし・買い物"
-summary: "職場に一人ずつ、親戚3世帯に一包ずつ。ドイツ土産7品の価格と包装、アーヘン直営店の年末営業を比較。陶器入りマスタードを選ぶ前に、手荷物の制限と日本到着時の検疫・税関を確認できます。"
+summary: "職場に一人ずつ、親戚3世帯に一包ずつ。ドイツ土産7品の価格と包装、アーヘン直営店の店舗ごとの営業と買い方を比較。陶器入りマスタードを選ぶ前に、手荷物の制限と日本到着時の検疫・税関を確認できます。"
 published: true
 status: "published"
 published_at: "2026-11-29"
-updated_at: "2026-12-15"
+updated_at: "2027-01-01"
 last_verified: "2026-12-15"
 next_review: "2027-01-15"
 canonical_url: "/germany/ja/living/germany-souvenirs-for-japan/"
@@ -39,7 +39,7 @@ official_sources:
     url: "https://www.dm.de/store/d2ei/duesseldorf"
   - title: "デュッセルドルフ観光局｜旧市街のマスタード店"
     url: "https://www.visitduesseldorf.de/attraktionen/duesseldorfer-senfladen-56bbf686b5"
-  - title: "Lambertz｜アーヘンの直営店・工場直売店、2026年末の営業"
+  - title: "Lambertz｜アーヘンの直営店・工場直売店、通常営業と臨時休業"
     url: "https://www.lambertz.de/de/shop/werksverkaeufe.html"
   - title: "デュッセルドルフ空港｜保安検査と透明の1L袋"
     url: "https://www.dus.com/de-de/informieren/sicherheitskontrolle"
@@ -65,9 +65,19 @@ HARIBOのMini-Tütenは小袋入り。一方、dmBioのMini Schokokekseはビス
 
 機内持ち込みだけでデュッセルドルフ空港から出発する人は、表の⑥を外して考えてください。市内で買う250mLのマスタードは、保安検査でペースト類に適用される容器1個100mLまでの制限を超えます。
 
+## 売り場へ行く前に決める3つのこと
+
+![職場と家庭への配り方、250mLのマスタードの荷造りを順に決める図](/assets/images/living/souvenir-packing-choice-20270101.svg "お土産を渡す単位から候補を決め、最後に荷物と到着時の条件を確認します。番号は商品比較表と同じです。")
+
+まず「配る単位」を数えます。職場は人数、親戚は家族の人数ではなく訪ねる世帯数、お菓子作りが好きな友人には一人分の道具や材料を一組として数えます。次に、会う日をカレンダーに書きます。到着してすぐ訪ねる先と一週間後の相手とでは、賞味期限だけでなく中身をつぶさず持ち運べるかも変わります。最後に、飛行機で預けられる荷物があるかを確認すると、陶器とペーストの両方を考える必要がある⑥を早い段階で判断できます。
+
+**職場に12人、予備2人分。** ①を候補にするなら、袋の総重量を袋数の代わりに使わず、包装単位を売り場で確認します。14個を用意できても、小袋に原材料表示がなければ、外袋を写真に撮るか一緒に持っていきます。受け取る人が食べられるか分からない場合は、その人の分だけ⑦に替える方法もあります。数をそろえる日と配る日が離れるなら、予備をどこに置いたかメモしておくと、別の届け先に回してしまうのを防げます。
+
+**親戚3世帯と、後日会う友人。** ④の200g袋を3つ買えば各世帯の包装と表示が分かれます。⑤は総量が多く、同時に開けるなら扱いやすい一方、包みを離して渡す前に各包みの表示を確認します。食べ比べが目的なら、3世帯分を全部変えるより、同じ袋を各世帯に用意し、友人とは②と④をお茶のときに分けて開けると、味の違いを一緒に確かめられます。
+
 ## あなたはどのケース？｜渡す相手で選ぶドイツ土産7品
 
-価格は2026年12月15日に確認したメーカー・小売店のオンライン掲載額で、税込み、送料別です。商品名から公式の写真と包装を確認できます。店頭の価格・在庫は購入する店でご確認ください。
+①〜⑥の価格は2027年1月1日にメーカー・小売店の掲載額を確認しました。⑦は2026年12月15日の参考価格です。税込み、送料別。商品名から公式の写真と包装を確認でき、店頭価格と在庫は購入する店で確かめてください。
 
 | 渡す相手 | 商品と公式写真 | 内容量と価格 | 売り場で見るところ |
 | --- | --- | --- | --- |
@@ -120,19 +130,22 @@ HARIBOのMini-Tütenは小袋入り。一方、dmBioのMini Schokokekseはビス
 
 ![青い文字でABBと書かれた大小の陶製マスタード容器](/assets/images/living/souvenirs-abb-pots.webp "2021年撮影のABBの容器例。背の高さや青い文字の形が違います。⑥は陶器1個入りの250mL商品です。")
 
-アーヘンのLambertzは観光の途中で寄れる直営店と、中心部から離れた工場直売店とで年末の営業時間が違います。2026年12月31日は、直営店だけが14時まで開きます。
+アーヘンのLambertzは、エリーゼンブルンネン前の直営店と、Ritterstraßeの工場直売店を区別して調べます。2027年1月1日の公式営業案内では、1月1日と3日は両店とも休業です。出発日に買う場合は、商品名より先に店舗名・曜日・臨時休業を確認します。
 
-| 2026年12月 | 直営店 Haus zur Sonne | 工場直売店 Werksverkauf |
+| 店舗の通常案内 | 直営店 Haus zur Sonne | 工場直売店 Werksverkauf |
 | --- | --- | --- |
 | 住所 | Friedrich-Wilhelm-Platz 9–10 | Ritterstraße 9 |
-| 通常の月〜金曜 | 10〜18時 | 9〜20時 |
-| 通常の土曜 | 10〜18時 | 9〜18時 |
-| 24日（木） | 10〜14時 | 9〜14時 |
-| 25〜27日 | 休業 | 休業 |
-| 28〜30日 | 10〜18時 | 9〜18時 |
-| 31日（木） | 10〜14時 | 休業 |
+| 1〜9月・月〜金曜 | 10〜18時 | 9〜18時 |
+| 1〜9月・土曜 | 10〜18時 | 9〜16時 |
+| 10〜12月・月〜金曜 | 10〜18時 | 9〜20時 |
+| 10〜12月・土曜 | 10〜18時 | 9〜18時 |
+| 立ち寄り方 | 旧市街の観光と合わせる | 店までの往復時間を確保する |
 
 日帰りなら[アーヘンの旧市街散歩](/germany/ja/living/aachen-day-trip/)と組み合わせ、出発前に[Lambertzの営業案内](https://www.lambertz.de/de/shop/werksverkaeufe.html)で店名と日付を照合してください。
+
+アーヘンを半日だけ歩く場合、最初に直営店の営業を確認して、焼き菓子を買う時間を観光の最後に置くと、袋を持ち歩く区間を短くできます。工場直売店を選ぶなら、移動の往復も含めて計画します。欲しい商品が決まっていて時間がない場合は、工場直売店にだけあると決めつけず、商品名と入り数を電話で確認してから向かいます。
+
+アーヘンまで足を延ばせない場合は、デュッセルドルフの中心部で②・③のように包装と価格が読み取れるものを確保し、そのうえで旧市街へ行くか決められます。日曜や祝日の旅行なら、空港売店に同じ品があるとは見込まず、営業と在庫を確認できた日に買うと予定を立てやすくなります。
 
 ## 手順｜買った日から空港までの荷造り
 
@@ -140,6 +153,12 @@ HARIBOのMini-Tütenは小袋入り。一方、dmBioのMini Schokokekseはビス
 2. ビスケット類は平たい箱に重ねて入れ、鉛筆は芯先が飛び出さないケースへ。マスタードのふたを確認し、漏れを防ぐ袋に入れて、陶器の底や側面まで衣類で包みます。
 3. 市内で購入した⑥は預け荷物へ。機内に持ち込む通常の液体・ペースト類は、デュッセルドルフ空港では容器ごとに100mL以下にし、再封できる透明な1L袋にまとめます。乗り継ぎ先と航空会社の条件も確認します。
 4. 税関で購入額を説明できるよう、レシートは手元に。原材料を確認する可能性のある食品は、荷物を開けたときにすぐ取り出せる位置に置きます。
+
+### 例｜荷物に1.1kgの余裕があるとき
+
+例えば④を3袋、②を2袋、③を1セット選ぶと、表示された中身は600＋250＋32＝882gです。1,100gから差し引いた218gには、外袋・箱・保護材のすべてが入ります。この例の16.50ユーロは上の掲載価格での試算です。実際には品物を一式で量り、218gを使い切るなら、②を1袋減らすなど渡し先への影響が小さいところから見直します。陶器入りの⑥を加える場合は、250mLを250gとみなさず、ふたと保護材を含んだ荷姿で量ります。
+
+**乗り継ぎがある場合。** 市内で買った250mLのマスタードは、容器を開けて中身が減っても、容器容量が250mLのままです。機内持ち込みだけの旅程なら、売り場で切り替えられるよう別の候補を一つ書いておきます。空港免税店の購入品は、市内購入品と扱いが異なる場合があります。密封袋やレシートの条件と経由空港での再検査を、購入前に空港・航空会社の案内で確認してください。
 
 ## 落とし穴｜日本の検疫と税関は別に確かめる
 
@@ -165,19 +184,19 @@ HARIBOのMini-Tütenは小袋入り。一方、dmBioのMini Schokokekseはビス
 
 ## 公式情報・参考ソース
 
-- [HARIBO｜Goldbären Minisの容量・原材料・価格](https://onlineshop.haribo.com/p/goldbaeren-minis-250g-DE10002077.html)（2026年12月15日確認）
-- [dm｜スペルト小麦のミニチョコビスケット](https://www.dm.de/p/d/1593466/dmbio-mini-schokokekse-dinkel)（2026年12月15日確認）
-- [dm｜ブルボンバニラ入りの砂糖4袋](https://www.dm.de/p/d/1465655/dmbio-vanillezucker-mit-bourbon-vanille-4x8g)（2026年12月15日確認）
-- [Lambertz｜Kräuter-Printenの香辛料と氷砂糖](https://www.lambertz-shop.de/printen-lebkuchen-lambertz/kraeuter-printen.html)（2026年12月15日確認）
-- [Lambertz｜Bruchprintenの包装と総重量](https://www.lambertz-shop.de/printen-lebkuchen-lambertz/aachener-printen-lambertz/aachener-bruchprinten.html)（2026年12月15日確認）
-- [Löwensenf｜ABBマスタード陶器入り1個](https://www.loewensenf.de/de/shop/184730/abb-aeltester-deutscher-mostert-gruss-aus-duesseldorf-1x250ml-)（2026年12月15日確認）
+- [HARIBO｜Goldbären Minisの容量・原材料・価格](https://onlineshop.haribo.com/p/goldbaeren-minis-250g-DE10002077.html)（2027年1月1日確認）
+- [dm｜スペルト小麦のミニチョコビスケット](https://www.dm.de/p/d/1593466/dmbio-mini-schokokekse-dinkel)（2027年1月1日確認）
+- [dm｜ブルボンバニラ入りの砂糖4袋](https://www.dm.de/p/d/1465655/dmbio-vanillezucker-mit-bourbon-vanille-4x8g)（2027年1月1日確認）
+- [Lambertz｜Kräuter-Printenの香辛料と氷砂糖](https://www.lambertz-shop.de/printen-lebkuchen-lambertz/kraeuter-printen.html)（2027年1月1日確認）
+- [Lambertz｜Bruchprintenの包装と総重量](https://www.lambertz-shop.de/printen-lebkuchen-lambertz/aachener-printen-lambertz/aachener-bruchprinten.html)（2027年1月1日確認）
+- [Löwensenf｜ABBマスタード陶器入り1個](https://www.loewensenf.de/de/shop/184730/abb-aeltester-deutscher-mostert-gruss-aus-duesseldorf-1x250ml-)（2027年1月1日確認）
 - [Müller｜Noris 120のHB、商品番号32483](https://www.mueller.de/p/staedtler-bleistift-noris-120-bleistift-hb-gelb-schwarz-PPN32483/)（2026年12月15日確認）
 - [dm｜Schadow-Arkaden店の所在地と営業時間](https://www.dm.de/store/d2ei/duesseldorf)（2026年12月15日確認）
 - [デュッセルドルフ観光局｜旧市街のマスタード店](https://www.visitduesseldorf.de/attraktionen/duesseldorfer-senfladen-56bbf686b5)（2026年12月15日確認）
-- [Lambertz｜アーヘンの直営店・工場直売店、2026年末の営業](https://www.lambertz.de/de/shop/werksverkaeufe.html)（2026年12月15日確認）
-- [デュッセルドルフ空港｜保安検査と透明の1L袋](https://www.dus.com/de-de/informieren/sicherheitskontrolle)（2026年12月15日確認）
+- [Lambertz｜アーヘンの直営店・工場直売店、通常営業と臨時休業](https://www.lambertz.de/de/shop/werksverkaeufe.html)（2027年1月1日確認）
+- [デュッセルドルフ空港｜保安検査と透明の1L袋](https://www.dus.com/de-de/informieren/sicherheitskontrolle)（2027年1月1日確認）
 - [デュッセルドルフ空港｜ペースト類と手荷物の条件](https://www.dus.com/de-de/informieren/gepäck/hand-und-reisegepäck)（2026年12月15日確認）
 - [欧州連合｜機内持ち込みと預け荷物、空港免税品の条件](https://europa.eu/youreurope/citizens/travel/carry/luggage-restrictions/index_de.htm)（2026年12月15日確認）
-- [農林水産省動物検疫所｜肉製品の持ち込み、証明書と検査](https://www.maff.go.jp/aqs/tetuzuki/product/aq2.html)（2026年12月15日確認）
-- [農林水産省植物防疫所｜持ち込みに制限のある果物・野菜など](https://www.maff.go.jp/pps/j/pqaqinfo_j.html)（2026年12月15日確認）
-- [日本税関｜海外旅行者の免税範囲と1品目の考え方](https://www.customs.go.jp/kaigairyoko/menzei.htm)（2026年12月15日確認）
+- [農林水産省動物検疫所｜肉製品の持ち込み、証明書と検査](https://www.maff.go.jp/aqs/tetuzuki/product/aq2.html)（2027年1月1日確認）
+- [農林水産省植物防疫所｜持ち込みに制限のある果物・野菜など](https://www.maff.go.jp/pps/j/pqaqinfo_j.html)（2027年1月1日確認）
+- [日本税関｜海外旅行者の免税範囲と1品目の考え方](https://www.customs.go.jp/kaigairyoko/menzei.htm)（2027年1月1日確認）

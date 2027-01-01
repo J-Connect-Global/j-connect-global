@@ -1,0 +1,26 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="420" height="552" viewBox="0 0 420 552" role="img" aria-labelledby="title description">
+<title id="title">Before booking a place to stay</title><desc id="description">For the dunes and Etosha, check your destination, gate and daylight for the return.</desc>
+<rect width="420" height="552" rx="22" fill="#f3f5ef"/>
+<g font-family="Noto Sans JP, Meiryo, Arial, sans-serif" fill="#20362b">
+<text x="21" y="46" font-size="25" font-weight="700">Before booking a place to stay</text>
+<rect x="15" y="70" width="390" height="130" rx="16" fill="#fffdf7" stroke="#738e75" stroke-width="2"/>
+<circle cx="39" cy="100" r="15" fill="#e1ae6e"/>
+<text x="33" y="107" font-size="19" font-weight="700">1</text>
+<text x="63" y="108" font-size="23" font-weight="700">Choose your destination</text>
+<text x="31" y="147" font-size="22" font-weight="400">④ Sesriem → Deadvlei</text>
+<text x="31" y="176" font-size="22" font-weight="400">① Etosha → waterhole</text>
+<path d="M210 204v17m-7-6 7 6 7-6" fill="none" stroke="#456552" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="15" y="230" width="390" height="130" rx="16" fill="#fffdf7" stroke="#738e75" stroke-width="2"/>
+<circle cx="39" cy="260" r="15" fill="#e1ae6e"/>
+<text x="33" y="267" font-size="19" font-weight="700">2</text>
+<text x="63" y="268" font-size="23" font-weight="700">Check the gate and lodging</text>
+<text x="31" y="307" font-size="22" font-weight="400">Dunes: shuttle stops</text>
+<text x="31" y="336" font-size="22" font-weight="400">Wildlife: inside or outside?</text>
+<path d="M210 364v17m-7-6 7 6 7-6" fill="none" stroke="#456552" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="15" y="390" width="390" height="130" rx="16" fill="#fffdf7" stroke="#738e75" stroke-width="2"/>
+<circle cx="39" cy="420" r="15" fill="#e1ae6e"/>
+<text x="33" y="427" font-size="19" font-weight="700">3</text>
+<text x="63" y="428" font-size="23" font-weight="700">Plan to return in daylight</text>
+<text x="31" y="467" font-size="22" font-weight="400">Dunes: confirm the return</text>
+<text x="31" y="496" font-size="22" font-weight="400">Wildlife: gate and reception</text>
+</g></svg>

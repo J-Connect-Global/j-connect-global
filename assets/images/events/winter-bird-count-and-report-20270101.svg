@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="650" viewBox="0 0 420 650" role="img" aria-labelledby="title heading">
+<title id="title">冬の野鳥調査の進め方</title><desc id="heading">観察・記録・報告の3段階</desc>
+<rect width="420" height="650" rx="26" fill="#eff5ef"/>
+<g font-family="system-ui, sans-serif" fill="#13372b">
+<text x="26" y="52" font-size="29" font-weight="750">冬の野鳥調査の進め方</text>
+<rect x="22" y="78" width="376" height="162" rx="16" stroke="#9bb6a8" fill="#fff"/>
+<circle cx="55" cy="114" r="18" fill="#1e6650"/>
+<text x="55" y="122" text-anchor="middle" fill="#fff" font-size="23" font-weight="700">1</text>
+<text x="84" y="123" font-size="26" font-weight="700">固定した1か所で観察</text>
+<text x="41" y="166" font-size="23">庭・窓辺・公園で1時間</text>
+<rect x="22" y="257" width="376" height="162" rx="16" stroke="#9bb6a8" fill="#fff"/>
+<circle cx="55" cy="293" r="18" fill="#1e6650"/>
+<text x="55" y="301" text-anchor="middle" fill="#fff" font-size="23" font-weight="700">2</text>
+<text x="84" y="302" font-size="26" font-weight="700">種ごとの最多数を記録</text>
+<text x="41" y="345" font-size="23">同時に見えた最多の羽数</text>
+<text x="41" y="379" font-size="23">2 → 1 → 4 なら「4」</text>
+<rect x="22" y="436" width="376" height="162" rx="16" stroke="#9bb6a8" fill="#fff"/>
+<circle cx="55" cy="472" r="18" fill="#1e6650"/>
+<text x="55" y="480" text-anchor="middle" fill="#fff" font-size="23" font-weight="700">3</text>
+<text x="84" y="481" font-size="26" font-weight="700">観察地点の州で報告</text>
+<text x="41" y="524" font-size="23">バイエルン州：LBV</text>
+<text x="41" y="558" font-size="23">その他の州：NABU</text>
+</g></svg>

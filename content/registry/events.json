@@ -3340,6 +3340,14 @@
         "url": "https://eur-lex.europa.eu/eli/C/2026/1660"
       },
       {
+        "title": "PTB：ドイツの夏時間切り替えと重複する2時台",
+        "url": "https://www.ptb.de/cms/ptb/fachabteilungen/abt4/fb-44/ag-441/darstellung-der-gesetzlichen-zeit/sommerzeiten-in-der-bundesrepublik-deutschland-ab-1980/"
+      },
+      {
+        "title": "NICT：日本標準時と協定世界時",
+        "url": "https://jjy.nict.go.jp/mission/page2.html"
+      },
+      {
         "title": "EU理事会：時間変更廃止提案の審議状況（2026年8月20日までの資料）",
         "url": "https://www.consilium.europa.eu/en/policies/seasonal-time-changes/"
       }
@@ -3365,7 +3373,7 @@
     "status": "published",
     "source_type": "manual",
     "published_at": "2026-10-19",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-10-19",
     "canonical_url": "/germany/ja/events/columns/germany-winter-time-2026/",
     "official_url": "https://germany.representation.ec.europa.eu/zeitumstellung_de",
@@ -4349,7 +4357,7 @@
       "季節文化",
       "ハンブルク"
     ],
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-31",
     "related_articles": [
       "christmas-markets-duesseldorf",
       "rhineland-carnival-11-11",
@@ -12216,7 +12224,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-20",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-01",
     "last_verified": "2026-12-20",
     "next_review": "2027-01-05",
     "canonical_url": "/germany/ja/events/germany-winter-bird-count-2027/",
@@ -12256,7 +12264,7 @@
         "url": "https://www.nabu.de/natur-erleben/natur-kennenlernen/voegel-kennenlernen"
       },
       {
-        "title": "LBV：オンライン報告フォーム（2026年版終了表示を2026年12月29日確認）",
+        "title": "LBV：オンライン報告フォーム（2026年版終了表示を2027年1月1日確認）",
         "url": "https://www.lbv.de/stunde-der-wintervoegel/melden/"
       }
     ],
@@ -14195,5 +14203,851 @@
       "next_review_due": "2027-01-02"
     },
     "image_url": "/assets/img/events/silvester-2026-raclette.webp"
+  },
+  {
+    "slug": "german-new-year-lucky-charms",
+    "id": "N061",
+    "content_type": "news",
+    "category": "文化",
+    "title": "なぜ新年にブタを贈る？　ドイツの幸運のお守りと、鉢いっぱいの四つ葉の秘密",
+    "summary": "子ブタ、煙突掃除人、馬蹄、硬貨。贈り物に込められた願いを、四つ葉の鉢と年賀カードの絵から読み解きます。",
+    "official_sources": [
+      {
+        "title": "オーバーハウゼン市の縁起物案内（2027年1月1日確認）",
+        "url": "https://www.oberhausen.de/de/index/leben-in-oberhausen/kinder-und-jugendliche/kinder-und-jugendportal/rund-ums-jahr/silvester/gluecksbringer.php"
+      },
+      {
+        "title": "ボーフム植物学会の植物図鑑・オキザリス（2027年1月1日確認）",
+        "url": "https://www.botanik-bochum.de/jahrbuch/Pflanzenportraet_Oxalis_deppei.pdf"
+      },
+      {
+        "title": "ドイツ煙突掃除業連邦協会と幸運の由来（2027年1月1日確認）",
+        "url": "https://www.schornsteinfeger.de/aktuelle-pressemeldungen/warum-bringen-schornsteinfeger-glueck"
+      }
+    ],
+    "related_articles": [
+      "german-berliner-krapfen-silvester",
+      "germany-new-year-2026-27",
+      "germany-silvester-fireworks-rules"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2027-01-01",
+    "next_review": "2027-12-01",
+    "tags": [
+      "新年",
+      "縁起物",
+      "四つ葉"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "canonical_url": "/germany/ja/events/news/german-new-year-lucky-charms/",
+    "official_url": "https://www.oberhausen.de/de/index/leben-in-oberhausen/kinder-und-jugendliche/kinder-und-jugendportal/rund-ums-jahr/silvester/gluecksbringer.php",
+    "image": "/assets/img/events/silvester-2026-raclette.webp",
+    "image_alt": "とろけるラクレットチーズとじゃがいも、ジャム入りの揚げ菓子、幸運を呼ぶピンクの子ブタ",
+    "image_caption": "大晦日の食卓にラクレットとベルリーナー。小皿の子ブタは新年の縁起物です。（AI生成イメージ）",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/german-new-year-lucky-charms/",
+    "markdown_path": "/content/events/news/german-new-year-lucky-charms.md",
+    "home_visible": false,
+    "home_order": 9910,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（オーバーハウゼン市の縁起物案内、ボーフム植物学会の植物図鑑・オキザリスなどで対象・用語・日程と図の内容を確認）",
+      "last_reviewed_at": "2027-01-01",
+      "next_review_due": "2027-12-01"
+    }
+  },
+  {
+    "slug": "german-new-year-pretzel-2027",
+    "id": "N062",
+    "content_type": "news",
+    "category": "文化",
+    "title": "新年のブレーツェルは甘い？　ドイツで幸運を分け合う大きなパン",
+    "summary": "黄金色の編み目や白い粒は何の印？　バーデンの年越しからケルンのパン店、1月9日の親子パン作りまで、ノイイヤースブレーツェルの楽しみ方を紹介します。",
+    "official_sources": [
+      {
+        "title": "ホルンモルトハウス市立博物館の親子講座（2027年1月1日確認）",
+        "url": "https://stadtmuseum.bietigheim-bissingen.de/en/workshops-and-events/workshops-and-events/eventview-the-hornmoldhaus/neujahrbrezeln-backen/"
+      },
+      {
+        "title": "マルシュ郷土史協会の記録と配合（2027年1月1日確認）",
+        "url": "https://www.heimatfreunde-malsch.de/malscher-geschichte/spiele/brezeln/"
+      },
+      {
+        "title": "ビーティヒハイム＝ビッシンゲン市の催し案内（2027年1月1日確認）",
+        "url": "https://www.bietigheim-bissingen.de/veranstaltungen/detailansicht/detail-neujahrbrezeln-backen/"
+      },
+      {
+        "title": "バイエルン放送のロール現地取材（2027年1月1日確認）",
+        "url": "https://www.br.de/br-fernsehen/sendungen/zwischen-spessart-und-karwendel/rezept-lohrer-neujahrsbrezel-3-januar-2026-zwischen-spessart-und-karwendel-100.html"
+      },
+      {
+        "title": "バート・クロイツナハ市の贈呈記録（2027年1月1日確認）",
+        "url": "https://www.bad-kreuznach.de/buergerservice/politik-und-verwaltung/archiv-pressemitteilungen/jahresarchiv-2026/januar-2026/baeckerobermeister-alfred-wenz-ueberbringt-neujahrbrezel-an-oberbuergermeister-letz/"
+      },
+      {
+        "title": "オーバーハウゼン市の贈呈記録（2027年1月1日確認）",
+        "url": "https://www.oberhausen.de/de/index/rathaus/aktuelle-pressemeldungen/meldungen_2025/baecker-innung_ueberreicht_oberbuergermeister_neujahrsbrezel.php?pagePresse=52&yearPresse=2025"
+      },
+      {
+        "title": "メットマン郡の贈呈記録（2027年1月1日確認）",
+        "url": "https://www.kreis-mettmann.de/Aktuelles/Pressemitteilungen/B%C3%A4cker-Innung-%C3%BCberreicht-Neujahrsbrezel-an-Landrat.php?FID=3718.11597.1&ModID=255"
+      },
+      {
+        "title": "Newzellaの年末年始の品ぞろえ（2027年1月1日確認）",
+        "url": "https://www.baeckerei-newzella.de/produkte/saison-zu-jeder-jahreszeit-kostlichkeiten/brezeln-silvester-neujahr/"
+      },
+      {
+        "title": "TRENDLE BECKの小型パンの表示（2027年1月1日確認）",
+        "url": "https://www.trendle-beck.de/bestellung/Neujahrsbrezel-klein-nur-am-31-12-p164952729"
+      },
+      {
+        "title": "Kienzleの新年のパンと営業案内（2027年1月1日確認）",
+        "url": "https://kienzle.org/aktuelles/"
+      },
+      {
+        "title": "ドクター・エトカーの編み飾りの作り方（2027年1月1日確認）",
+        "url": "https://www.oetker.de/rezepte/r/neujahrsbrezel"
+      }
+    ],
+    "related_articles": [
+      "germany-bread-guide",
+      "german-berliner-krapfen-silvester",
+      "cologne-city-guide"
+    ],
+    "city": "ドイツ各地",
+    "area": "",
+    "location": "",
+    "event_date": "2027-01-01",
+    "next_review": "2027-01-09",
+    "tags": [
+      "新年のパン",
+      "ブレーツェル",
+      "年始の風習"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "canonical_url": "/germany/ja/events/news/german-new-year-pretzel-2027/",
+    "official_url": "https://stadtmuseum.bietigheim-bissingen.de/en/workshops-and-events/workshops-and-events/eventview-the-hornmoldhaus/neujahrbrezeln-backen/",
+    "image": "/assets/img/living/germany-bread-guide-cover-v2.webp",
+    "image_alt": "焼きたてのドイツパン、プレッツェル、ライ麦パン、種入りの小型パンが並ぶ明るいパン店（AI生成イメージ）",
+    "image_caption": "画像：J-Connect編集部。パンの種類や魅力を表現したAI生成の編集イメージ。実際の店舗・商品を撮影したものではありません。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/german-new-year-pretzel-2027/",
+    "markdown_path": "/content/events/news/german-new-year-pretzel-2027.md",
+    "home_visible": false,
+    "home_order": 9911,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（ホルンモルトハウス市立博物館の親子講座、マルシュ郷土史協会の記録と配合などで対象・用語・日程と図の内容を確認）",
+      "last_reviewed_at": "2027-01-01",
+      "next_review_due": "2027-01-09"
+    }
+  },
+  {
+    "slug": "essen-grugapark-parkleuchten-2027",
+    "id": "N063",
+    "content_type": "news",
+    "category": "文化",
+    "title": "エッセンの公園を光の中で歩く　1月23日に始まるパークロイヒテン2027",
+    "summary": "正門から植物園へ、冬の夜だけの散歩道。通常券が使えない時間帯や閉鎖中の入口、子連れで折り返す目安をまとめました。",
+    "official_sources": [
+      {
+        "title": "グルーガパークの2027年開催概要（2027年1月1日確認）",
+        "url": "https://grugapark.de/erleben/veranstaltungskalender_2/parkleuchten.de.html"
+      },
+      {
+        "title": "エッセン市の特別入場券と時間別の入場条件（2027年1月1日確認）",
+        "url": "https://pretix.eu/grugapark/parkfeste/"
+      },
+      {
+        "title": "公園の一般料金と特別行事の扱い（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/eintrittspreise/eintrittspreise.de.html"
+      },
+      {
+        "title": "入口の住所とオランジェリーの閉鎖（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/grugapark_eingaenge/grugapark_eingaenge.de.html"
+      },
+      {
+        "title": "公式園内図の番号と凡例（PDF）（2027年1月1日確認）",
+        "url": "https://media.essen.de/media/wwwgrugaparkde/dokumente_26/grugaplan.pdf"
+      },
+      {
+        "title": "中央駅からの公共交通（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/anreise/anreise_mit_oeffentlichen_verkehrsmitteln_.de.html"
+      },
+      {
+        "title": "車でのアクセスと駐車券の割引条件（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/anreise/anreise_mit_dem_pkw.de.html"
+      },
+      {
+        "title": "バリアフリーの園路と駅のエレベーター（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/barrierefreiheit/barrierefreiheit_2.de.html"
+      },
+      {
+        "title": "トイレの冬季通常利用時間（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/oeffentliche_toiletten_1/toilettenanlagen.de.html"
+      },
+      {
+        "title": "園内での撮影と利用規則（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/parkregeln/parkregeln.de.html"
+      },
+      {
+        "title": "売店の冬季営業とレストラン閉店（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/gastronomie_2/gastronomie_3.de.html"
+      },
+      {
+        "title": "エッセン市の前回開催報告（2026年3月）（2027年1月1日確認）",
+        "url": "https://www.essen.de/meldungen/pressemeldung_1588234.de.html"
+      }
+    ],
+    "related_articles": [
+      "essen-light-festival-2026-guide",
+      "nrw-winter-scenic-day-trips",
+      "germany-events-2027"
+    ],
+    "city": "エッセン",
+    "area": "",
+    "location": "",
+    "event_date": "2027-01-01",
+    "next_review": "2027-01-21",
+    "tags": [
+      "パークロイヒテン",
+      "グルーガパーク",
+      "冬のイルミネーション"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "canonical_url": "/germany/ja/events/news/essen-grugapark-parkleuchten-2027/",
+    "official_url": "https://grugapark.de/erleben/veranstaltungskalender_2/parkleuchten.de.html",
+    "image": "/assets/img/events/essen-light-festival-2026-guide-photo-20261202.webp",
+    "image_alt": "ドイツの街に光のアート作品が並ぶ幻想的な夜景のイメージ",
+    "image_caption": "冬の光の展示を描いたAI生成のイメージです。グルーガパークの実際の展示とは異なります。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/essen-grugapark-parkleuchten-2027/",
+    "markdown_path": "/content/events/news/essen-grugapark-parkleuchten-2027.md",
+    "home_visible": false,
+    "home_order": 9912,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（グルーガパークの2027年開催概要、エッセン市の特別入場券と時間別の入場条件などで対象・用語・日程と図の内容を確認）",
+      "last_reviewed_at": "2027-01-01",
+      "next_review_due": "2027-01-21"
+    }
+  },
+  {
+    "slug": "berlin-gruene-woche-january-2027",
+    "id": "N064",
+    "content_type": "news",
+    "category": "文化",
+    "title": "ベルリンの「緑の週間」2027　1月15日からドイツ13州の味を訪ねる10日間",
+    "summary": "地元産のエビやジャガイモずし、真冬の桜に馬術大会。グリューネ・ヴォッヘで何を見たいかに合わせて、入口と切符を選びます。",
+    "official_sources": [
+      {
+        "title": "主催者の開場時間、駅と入口の案内（2027年1月1日確認）",
+        "url": "https://www.gruenewoche.de/de/besuchen"
+      },
+      {
+        "title": "一般券、割引、支払いと年齢条件（2027年1月1日確認）",
+        "url": "https://www.gruenewoche.de/de/besuchen/tickets"
+      },
+      {
+        "title": "会場図と出展者検索（2027年1月1日確認）",
+        "url": "https://www.gruenewoche.de/de/besuchen/gelaendeplan"
+      },
+      {
+        "title": "ドイツ13州の出展館と名物（2027年1月1日確認）",
+        "url": "https://www.gruenewoche.de/de/ueber-uns/themenwelten/deutsche-regionen"
+      },
+      {
+        "title": "ニーダーザクセン州農業省のパートナー発表（2027年1月1日確認）",
+        "url": "https://www.ml.niedersachsen.de/presse/pressemitteilungen/niedersachsen-wird-partnerland-der-grunen-woche-2027-254938.html"
+      },
+      {
+        "title": "NRW州農業省のルール地方紹介（2027年1月1日確認）",
+        "url": "https://www.mlv.nrw.de/stark-in-berlin-nordrhein-westfalen-praesentiert-sich-bei-der-gruenen-woche-2027-mit-dem-ruhrgebiet-als-neuer-partnerregion/"
+      },
+      {
+        "title": "花のホールの六つのテーマ（2027年1月1日確認）",
+        "url": "https://www.gruenewoche.de/de/ueber-uns/themenwelten/blumenhalle"
+      },
+      {
+        "title": "屋台と市場の新会場（2027年1月1日確認）",
+        "url": "https://www.gruenewoche.de/de/ueber-uns/themenwelten/markthalle"
+      },
+      {
+        "title": "農業体験と生産者との対話（2027年1月1日確認）",
+        "url": "https://www.gruenewoche.de/de/ueber-uns/themenwelten/erlebnisbauernhof"
+      },
+      {
+        "title": "動物展示と二つの週末の企画（2027年1月1日確認）",
+        "url": "https://www.gruenewoche.de/de/ueber-uns/themenwelten/tiere"
+      },
+      {
+        "title": "馬術大会の日程と会場（2027年1月1日確認）",
+        "url": "https://www.gruenewoche.de/de/events/hippologica"
+      },
+      {
+        "title": "食品の新しい試みと会場（2027年1月1日確認）",
+        "url": "https://www.gruenewoche.de/de/ueber-uns/themenwelten/gruenerleben/future-food-hub.html"
+      },
+      {
+        "title": "主催者の見本市概要（2027年1月1日確認）",
+        "url": "https://www.gruenewoche.de/de/ueber-uns"
+      },
+      {
+        "title": "緑の週間の歩み（2027年1月1日確認）",
+        "url": "https://www.gruenewoche.de/de/ueber-uns/geschichte"
+      }
+    ],
+    "related_articles": [
+      "berlin-weekend-trip",
+      "german-regional-cuisine-guide",
+      "nrw-fruit-picking-guide"
+    ],
+    "city": "ベルリン",
+    "area": "",
+    "location": "",
+    "event_date": "2027-01-01",
+    "next_review": "2027-01-15",
+    "tags": [
+      "緑の週間",
+      "ドイツの郷土料理",
+      "農業見本市"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "canonical_url": "/germany/ja/events/news/berlin-gruene-woche-january-2027/",
+    "official_url": "https://www.gruenewoche.de/de/besuchen",
+    "image": "/assets/img/living/nrw-fruit-picking-guide.webp",
+    "image_alt": "畝に沿っていちごを摘む人と、畑の奥まで続く通路",
+    "image_caption": "北ドイツの農園Gut Birkenmoorのいちご畑（2021年7月）。作物が育つ現場の資料写真です。",
+    "image_credit": "Michael Brandtner / Wikimedia Commons / CC BY 4.0",
+    "url": "/germany/ja/events/news/berlin-gruene-woche-january-2027/",
+    "markdown_path": "/content/events/news/berlin-gruene-woche-january-2027.md",
+    "home_visible": false,
+    "home_order": 9913,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（主催者の開場時間、駅と入口の案内、一般券、割引、支払いと年齢条件などで対象・用語・日程と図の内容を確認）",
+      "last_reviewed_at": "2027-01-01",
+      "next_review_due": "2027-01-15"
+    }
+  },
+  {
+    "slug": "hamburg-elbphilharmonie-tenth-anniversary-2027",
+    "id": "N065",
+    "content_type": "news",
+    "category": "文化",
+    "title": "ハンブルクのエルプフィルが10周年　1月11日はベートーヴェンからテクノへ、記念公演を生配信",
+    "summary": "記念公演はドイツ時間19時から。配信の見どころ、10日・13日との違い、展望広場プラザの新料金と工事中の行き方を案内します。",
+    "official_sources": [
+      {
+        "title": "1月11日の大ホール記念公演（2027年1月1日確認）",
+        "url": "https://www.elbphilharmonie.de/de/programm/ndr-elbphilharmonie-orchester-alan-gilbert-meute/28230"
+      },
+      {
+        "title": "公式中継と作品解説（2027年1月1日確認）",
+        "url": "https://www.elbphilharmonie.de/de/mediathek/geburtstagskonzert/1256"
+      },
+      {
+        "title": "1月10日の曲目と開演前解説（2027年1月1日確認）",
+        "url": "https://www.elbphilharmonie.de/de/programm/ndr-elbphilharmonie-orchester-alan-gilbert/28523"
+      },
+      {
+        "title": "1月13日の小ホール記念公演（2027年1月1日確認）",
+        "url": "https://www.elbphilharmonie.de/de/programm/ensemble-resonanz-charly-hubner-heja-netirk-kalle-kalima/28657"
+      },
+      {
+        "title": "開館10周年の公式発表（2027年1月1日確認）",
+        "url": "https://www.elbphilharmonie.de/de/presse/10JahreElbphilharmonie"
+      },
+      {
+        "title": "ホールの沿革と建築（2027年1月1日確認）",
+        "url": "https://www.elbphilharmonie.de/de/die-haeuser"
+      },
+      {
+        "title": "大ホールの音響解説（2027年1月1日確認）",
+        "url": "https://www.elbphilharmonie.de/de/mediathek/die-akustik-in-der-elbphilharmonie/221"
+      },
+      {
+        "title": "プラザの入場料と開場時間（2027年1月1日確認）",
+        "url": "https://www.elbphilharmonie.de/de/plaza"
+      },
+      {
+        "title": "プラザの料金変更と手荷物規定（2027年1月1日確認）",
+        "url": "https://www.elbphilharmonie.de/de/faq"
+      },
+      {
+        "title": "交通規制と往復の交通券（2027年1月1日確認）",
+        "url": "https://www.elbphilharmonie.de/de/anfahrt"
+      },
+      {
+        "title": "段差の少ない経路とエレベーター（2027年1月1日確認）",
+        "url": "https://www.elbphilharmonie.de/de/barrierefreiheit-elbphilharmonie"
+      }
+    ],
+    "related_articles": [
+      "hamburg-weekend-trip",
+      "germany-opera-ballet-classical-guide",
+      "duesseldorf-weekend-trips"
+    ],
+    "city": "ハンブルク",
+    "area": "",
+    "location": "",
+    "event_date": "2027-01-01",
+    "next_review": "2027-01-11",
+    "tags": [
+      "エルプフィルハーモニー",
+      "開館10周年",
+      "記念公演"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "canonical_url": "/germany/ja/events/news/hamburg-elbphilharmonie-tenth-anniversary-2027/",
+    "official_url": "https://www.elbphilharmonie.de/de/programm/ndr-elbphilharmonie-orchester-alan-gilbert-meute/28230",
+    "image": "/assets/images/living/hamburg-elbphilharmonie-river-2016.webp",
+    "image_alt": "川から見たエルプフィルハーモニーの赤れんがの土台と波打つガラスの建物",
+    "image_caption": "旧倉庫とガラスの上層部の間にプラザがあります。開館を控えた2016年12月の姿です。",
+    "image_credit": "Hackercatxxy / Wikimedia Commons / CC BY-SA 4.0",
+    "url": "/germany/ja/events/news/hamburg-elbphilharmonie-tenth-anniversary-2027/",
+    "markdown_path": "/content/events/news/hamburg-elbphilharmonie-tenth-anniversary-2027.md",
+    "home_visible": false,
+    "home_order": 9914,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（1月11日の大ホール記念公演、公式中継と作品解説などで対象・用語・日程と図の内容を確認）",
+      "last_reviewed_at": "2027-01-01",
+      "next_review_due": "2027-01-11"
+    }
+  },
+  {
+    "slug": "german-skat-card-game-first-deal",
+    "id": "N066",
+    "content_type": "news",
+    "category": "文化",
+    "title": "ドイツのカード遊び「スカート」入門　32枚を配って最後の1点まで追ってみよう",
+    "summary": "3人で遊ぶのに、勝負は1対2。ドイツの無形文化遺産に登録されたカード遊びを、練習用の手札と10回の実戦例で紹介します。",
+    "official_sources": [
+      {
+        "title": "ドイツ・ユネスコ国内委員会のスカート紹介（2027年1月1日確認）",
+        "url": "https://www.unesco.de/staette/skat-spielen/"
+      },
+      {
+        "title": "ドイツスカート協会の入門書（2027年1月1日確認）",
+        "url": "https://dskv.de/app/uploads/2021/03/Skat_gewusst-wie.indd_.pdf"
+      },
+      {
+        "title": "国際スカート規則・配り方とゲームの価値（2027年1月1日確認）",
+        "url": "https://dskv.de/app/uploads/sites/50/2020/08/Internationale-Skatordnung-2018.pdf"
+      }
+    ],
+    "related_articles": [
+      "spiel-essen-2026-guide",
+      "germany-belonging-three-layers",
+      "gamescom-2026-cologne-guide"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2027-01-01",
+    "next_review": "2027-07-01",
+    "tags": [
+      "スカート",
+      "カードゲーム",
+      "ドイツ文化"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "canonical_url": "/germany/ja/events/news/german-skat-card-game-first-deal/",
+    "official_url": "https://www.unesco.de/staette/skat-spielen/",
+    "image": "/assets/img/events/spiel-essen-2026-guide.webp",
+    "image_alt": "エッセンのボードゲーム見本市のホールと来場者",
+    "image_caption": "人が集まって卓上ゲームを楽しむエッセンの見本市。2024年の資料写真で、スカートの大会風景ではありません。",
+    "image_credit": "Schrapers~commonswiki / CC BY 4.0 / Wikimedia Commons",
+    "url": "/germany/ja/events/news/german-skat-card-game-first-deal/",
+    "markdown_path": "/content/events/news/german-skat-card-game-first-deal.md",
+    "home_visible": false,
+    "home_order": 9915,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（ドイツ・ユネスコ国内委員会のスカート紹介、ドイツスカート協会の入門書などで対象・用語・日程と図の内容を確認）",
+      "last_reviewed_at": "2027-01-01",
+      "next_review_due": "2027-07-01"
+    }
+  },
+  {
+    "slug": "germany-presidential-election-january-2027",
+    "id": "N067",
+    "content_type": "news",
+    "category": "政治・社会",
+    "title": "ドイツの大統領選は1月30日　投票する1,260人と「631票」の意味",
+    "summary": "連邦議会議員と州の代表が集まる一日。州別の人数、候補者、投票ごとに変わる当選ラインを、開票例で読み解きます。",
+    "official_sources": [
+      {
+        "title": "連邦議会の開催案内・州別人数と候補者（2027年1月1日確認）",
+        "url": "https://www.bundestag.de/parlament/aufgaben/bundesversammlung/wahl-des-bundespraesidenten-250722"
+      },
+      {
+        "title": "基本法第54条・選出と任期（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/gg/art_54.html"
+      },
+      {
+        "title": "基本法第51条・連邦参議院（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/gg/art_51.html"
+      },
+      {
+        "title": "基本法第56条・宣誓（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/gg/art_56.html"
+      },
+      {
+        "title": "基本法第59条・対外代表（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/gg/art_59.html"
+      },
+      {
+        "title": "基本法第65条・首相の権限（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/gg/art_65.html"
+      },
+      {
+        "title": "連邦大統領選挙法第9条（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/bpr_swahlg/__9.html"
+      },
+      {
+        "title": "連邦大統領選挙法第10条（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/bpr_swahlg/__10.html"
+      }
+    ],
+    "related_articles": [
+      "germany-political-system-guide",
+      "berlin-weekend-trip",
+      "germany-federal-budget-2027-vote"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2027-01-01",
+    "next_review": "2027-01-30",
+    "tags": [
+      "連邦大統領",
+      "連邦会議",
+      "ドイツ政治"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "canonical_url": "/germany/ja/events/news/germany-presidential-election-january-2027/",
+    "official_url": "https://www.bundestag.de/parlament/aufgaben/bundesversammlung/wahl-des-bundespraesidenten-250722",
+    "image": "/assets/img/living/berlin-weekend-trip.webp",
+    "image_alt": "共和国広場から国会議事堂の石の正面とガラスのドームを望む",
+    "image_caption": "国会議事堂を西から見たところ。石柱の上にガラスのドームが重なります。写真は見学者入口の移転前の2021年撮影です。",
+    "image_credit": "Jörg Braukmann / Wikimedia Commons / CC BY-SA 4.0",
+    "url": "/germany/ja/events/news/germany-presidential-election-january-2027/",
+    "markdown_path": "/content/events/news/germany-presidential-election-january-2027.md",
+    "home_visible": false,
+    "home_order": 9916,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（連邦議会の開催案内・州別人数と候補者、基本法第54条・選出と任期などで対象・用語・日程と図の内容を確認）",
+      "last_reviewed_at": "2027-01-01",
+      "next_review_due": "2027-01-30"
+    }
+  },
+  {
+    "slug": "lithuania-eu-council-presidency-2027-rail-tickets",
+    "id": "N068",
+    "content_type": "news",
+    "category": "政治・社会",
+    "title": "リトアニアがEU理事会議長国に　ドイツからの国際列車の切符はどう変わる？",
+    "summary": "1月から6月までの議長国が交渉を進める鉄道の通し切符。住宅、留学、次期予算も手がかりに、議長国ができることと合意までの道筋をたどります。",
+    "official_sources": [
+      {
+        "title": "議長国の政策計画・分野別の目標（2027年1月1日確認）",
+        "url": "https://lithuanian-presidency.consilium.europa.eu/media/xxxhxoke/lt27eu-presidency-programme.pdf"
+      },
+      {
+        "title": "3カ国の共同計画と任期（2027年1月1日確認）",
+        "url": "https://lithuanian-presidency.consilium.europa.eu/en/programme/trio-programme/"
+      },
+      {
+        "title": "EU理事会・議長国の役割（2027年1月1日確認）",
+        "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/"
+      },
+      {
+        "title": "欧州理事会とEU理事会の違い（2027年1月1日確認）",
+        "url": "https://www.consilium.europa.eu/en/european-council-and-council-of-the-eu/"
+      },
+      {
+        "title": "欧州委員会の乗客向け法案（2027年1月1日確認）",
+        "url": "https://transport.ec.europa.eu/passenger-package_en"
+      },
+      {
+        "title": "2026年11月30日交通担当相会合の記録（2027年1月1日確認）",
+        "url": "https://www.consilium.europa.eu/en/meetings/tte/2026/11/30/"
+      },
+      {
+        "title": "EUの通常立法手続きと三者協議（2027年1月1日確認）",
+        "url": "https://www.consilium.europa.eu/en/council-eu/decision-making/ordinary-legislative-procedure/"
+      },
+      {
+        "title": "EU次期多年度予算と分野別交渉の状況（2027年1月1日確認）",
+        "url": "https://www.consilium.europa.eu/en/policies/the-eu-s-long-term-budget-2028-2034/"
+      },
+      {
+        "title": "エラスムス・プラスの留学窓口（2027年1月1日確認）",
+        "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/studying-abroad"
+      },
+      {
+        "title": "欧州委員会の旅客政策案に関する一問一答（2027年1月1日確認）",
+        "url": "https://transport.ec.europa.eu/document/download/32fba5d7-3ac7-4dd0-bba7-873a5fa94ffe_en?filename=Questions_and_answers_Passenger_Package.pdf"
+      }
+    ],
+    "related_articles": [
+      "deutsche-bahn-delays-why",
+      "brussels-weekend-trip",
+      "germany-political-system-guide"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2027-01-01",
+    "next_review": "2027-01-31",
+    "tags": [
+      "EU理事会",
+      "リトアニア",
+      "国際列車"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "canonical_url": "/germany/ja/events/news/lithuania-eu-council-presidency-2027-rail-tickets/",
+    "official_url": "https://lithuanian-presidency.consilium.europa.eu/media/xxxhxoke/lt27eu-presidency-programme.pdf",
+    "image": "/assets/images/living/brussels-grand-place-editorial-photo.webp",
+    "image_alt": "ブリュッセルのグランプラスの歴史的建物",
+    "image_caption": "ブリュッセルのグランプラス（2025年撮影）｜J-Connect編集部撮影",
+    "image_credit": "",
+    "url": "/germany/ja/events/news/lithuania-eu-council-presidency-2027-rail-tickets/",
+    "markdown_path": "/content/events/news/lithuania-eu-council-presidency-2027-rail-tickets.md",
+    "home_visible": false,
+    "home_order": 9917,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（議長国の政策計画・分野別の目標、3カ国の共同計画と任期などで対象・用語・日程と図の内容を確認）",
+      "last_reviewed_at": "2027-01-01",
+      "next_review_due": "2027-01-31"
+    }
+  },
+  {
+    "slug": "germany-october-2026-exports-eu-trade-balance",
+    "id": "N069",
+    "content_type": "news",
+    "category": "経済",
+    "title": "ドイツの輸出は10月に2.1％減　米国向けは増えても貿易黒字が縮んだ理由",
+    "summary": "119億ユーロの黒字をEU域内と域外に分けると、ドイツの貿易相手の違いが見えてきます。輸入品の値段や工場の仕事と結びつける前に、統計の中身を確かめます。",
+    "official_sources": [
+      {
+        "title": "ドイツ連邦統計局・2026年10月貿易速報第427号（2027年1月1日確認）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_427_51.html"
+      },
+      {
+        "title": "連邦統計局の12月9日付配信原文・国別の金額と集計方法（2027年1月1日確認）",
+        "url": "https://www.presseportal.de/pm/32102/6406436"
+      },
+      {
+        "title": "EU統計局・モノの国際貿易統計の手引き（2027年1月1日確認）",
+        "url": "https://ec.europa.eu/eurostat/documents/3859598/23178546/KS-01-26-012-EN-N.pdf/a502437f-c3d2-b1c8-df8b-95ed12e992a0"
+      },
+      {
+        "title": "EU統計局・貿易統計の入門解説（2027年1月1日確認）",
+        "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/trade-in-goods"
+      }
+    ],
+    "related_articles": [
+      "germany-producer-prices-november-2026",
+      "germany-import-prices-november-2026",
+      "hamburg-weekend-trip"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2027-01-01",
+    "next_review": "2027-01-08",
+    "tags": [
+      "ドイツ経済",
+      "貿易収支",
+      "輸出入"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "canonical_url": "/germany/ja/events/news/germany-october-2026-exports-eu-trade-balance/",
+    "official_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_427_51.html",
+    "image": "/assets/images/living/hamburg-burchardkai-cargo-2023.webp",
+    "image_alt": "夕暮れのハンブルク港に並ぶコンテナ船とクレーン",
+    "image_caption": "ハンブルク港のコンテナ埠頭、ブルヒャルトカイ（Burchardkai）に並ぶ貨物船。2023年の資料写真。",
+    "image_credit": "Shotbyp4ul · CC BY-SA 4.0",
+    "url": "/germany/ja/events/news/germany-october-2026-exports-eu-trade-balance/",
+    "markdown_path": "/content/events/news/germany-october-2026-exports-eu-trade-balance.md",
+    "home_visible": false,
+    "home_order": 9918,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（ドイツ連邦統計局・2026年10月貿易速報第427号、連邦統計局の12月9日付配信原文・国別の金額と集計方法などで対象・用語・日程と図の内容を確認）",
+      "last_reviewed_at": "2027-01-01",
+      "next_review_due": "2027-01-08"
+    }
+  },
+  {
+    "slug": "ecb-december-2026-rate-rise-germany-savings-mortgages",
+    "id": "N070",
+    "content_type": "news",
+    "category": "経済",
+    "title": "欧州中央銀行が利上げ、預金ファシリティ金利は2.75％に　ドイツの預金と住宅ローンへの影響",
+    "summary": "12月23日に変わった三つの政策金利。預金の広告、住宅ローンの返済表、2027年の物価見通しを使って、家計までの道筋をたどります。",
+    "official_sources": [
+      {
+        "title": "欧州中央銀行・2026年12月17日の金融政策決定（2027年1月1日確認）",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+        "title": "欧州中央銀行・主要政策金利と適用日の一覧（2027年1月1日確認）",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.de.html"
+      },
+      {
+        "title": "ユーロシステム・2026年12月の経済見通し（2027年1月1日確認）",
+        "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html"
+      },
+      {
+        "title": "欧州中央銀行・金融政策が物価に伝わる経路（2027年1月1日確認）",
+        "url": "https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html"
+      },
+      {
+        "title": "欧州中央銀行・物価安定の目標（2027年1月1日確認）",
+        "url": "https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.de.html"
+      },
+      {
+        "title": "消費者相談機関・預金の優遇金利と期間の見方（2027年1月1日確認）",
+        "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/zinsen-fuer-tagesgeld-und-festgeld-so-finden-sie-sicher-das-beste-angebot-102422"
+      },
+      {
+        "title": "消費者相談機関・住宅ローンと固定金利期間（2027年1月1日確認）",
+        "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/bau-und-immobilienfinanzierung/immobilienfinanzierung-haeufige-fragen-rund-um-hauskauf-und-hauskredit-6992"
+      },
+      {
+        "title": "消費者相談機関・借入金利の比較（2027年1月1日確認）",
+        "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/bau-und-immobilienfinanzierung/immobilienfinanzierung-so-berechnen-sie-was-sie-sich-leisten-koennen-5822"
+      }
+    ],
+    "related_articles": [
+      "germany-inflation-november-2026",
+      "bank-account-germany",
+      "germany-real-wages-q3-2026"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2027-01-01",
+    "next_review": "2027-01-31",
+    "tags": [
+      "欧州中央銀行",
+      "政策金利",
+      "ユーロ圏"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "canonical_url": "/germany/ja/events/news/ecb-december-2026-rate-rise-germany-savings-mortgages/",
+    "official_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "image": "/assets/img/living/bank-account-germany.webp",
+    "image_alt": "ドイツの銀行窓口で口座開設について相談する日本人の住民",
+    "image_caption": "AI生成の編集イメージ。ドイツの銀行窓口で口座開設について相談する日本人の住民。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/ecb-december-2026-rate-rise-germany-savings-mortgages/",
+    "markdown_path": "/content/events/news/ecb-december-2026-rate-rise-germany-savings-mortgages.md",
+    "home_visible": false,
+    "home_order": 9919,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（欧州中央銀行・2026年12月17日の金融政策決定、欧州中央銀行・主要政策金利と適用日の一覧などで対象・用語・日程と図の内容を確認）",
+      "last_reviewed_at": "2027-01-01",
+      "next_review_due": "2027-01-31"
+    }
   }
 ]

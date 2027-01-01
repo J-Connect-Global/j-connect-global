@@ -1042,7 +1042,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-27",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-15",
     "tags": [
       "ライン川",
@@ -2266,7 +2266,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-26",
     "tags": [
       "ブリュッセル",
@@ -2334,7 +2334,10 @@
       "last_reviewed_at": "2026-12-26",
       "next_review_due": "2027-01-03"
     },
-    "image_caption": "画像：J-Connect編集部（AI生成の編集イメージ）。実際の現地写真・イベントの記録ではありません。",
+    "image_caption": "ブリュッセルのグランプラス（2025年撮影）｜J-Connect編集部撮影",
+    "image_url": "/assets/images/living/brussels-grand-place-editorial-photo.webp",
+    "image_alt": "ブリュッセルのグランプラスの歴史的建物",
+    "image": "/assets/images/living/brussels-grand-place-editorial-photo.webp",
     "travel": {
       "regions": [
         "europe"
@@ -2713,7 +2716,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-26",
     "tags": [
       "コペンハーゲン",
@@ -2796,7 +2799,9 @@
       "durations": [
         "weekend"
       ]
-    }
+    },
+    "image": "/assets/images/living/nyhavn-night-reflections-editorial-photo.webp",
+    "image_alt": "夜のニューハウンの運河に映る建物の灯りと係留船"
   },
   {
     "id": "T018",
@@ -5722,13 +5727,13 @@
     "slug": "returning-to-japan-checklist",
     "title": "ドイツから本帰国するときの手続き｜3か月前から帰国後まで、やることを時期順に",
     "category": "役所・滞在",
-    "summary": "本帰国が決まったら、住まいの解約は3か月前、住民登録の抹消は退去の1週間前から退去後2週間以内、日本の転入届は転入の日から14日以内です。ドイツ側と日本側の手続き、年金や銀行口座、放送負担金の止め方を時期順にまとめました。",
+    "summary": "本帰国が決まったら、賃貸契約の解約条件と通知期限を先に確認します。ドイツの住民登録の抹消は、退去の1週間前から退去後2週間以内。日本の転入届は住所を定めた転入日から14日以内です。年金や銀行口座、放送負担金の手続きも時期順に整理します。",
     "url": "/germany/ja/living/returning-to-japan-checklist/",
     "markdown_path": "/content/living/returning-to-japan-checklist.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-31",
+    "updated_at": "2027-01-01",
     "last_verified": "2026-10-29",
     "next_review": "2027-04-30",
     "home_visible": false,
@@ -11761,7 +11766,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-30",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/namibia-travel-guide/",
@@ -13190,7 +13195,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/zimbabwe-travel-guide/",
@@ -13234,6 +13239,26 @@
       {
         "title": "Ethiopian Airlines（2026年12月2日確認）",
         "url": "https://corporate.ethiopianairlines.com/AboutEthiopian/Destinations"
+      },
+      {
+        "title": "ZimParks｜ビクトリア滝国立公園と降り口",
+        "url": "https://www.zimparks.org.zw/victoria-falls-national-park/"
+      },
+      {
+        "title": "ZimParks｜ワンゲ国立公園の入口とキャンプ",
+        "url": "https://www.zimparks.org.zw/hwange-national-park/"
+      },
+      {
+        "title": "ZimParks｜公営宿泊施設の公式予約",
+        "url": "https://book.zimparks.org.zw/how_to_book"
+      },
+      {
+        "title": "NMMZ｜グレート・ジンバブエの開館と見学案内",
+        "url": "https://www.nmmz.co.zw/"
+      },
+      {
+        "title": "NMMZ｜マシンゴ地域の考古資料と遺跡の展示",
+        "url": "https://www.nmmz.co.zw/southern-region-masvingo/"
       }
     ],
     "url": "/germany/ja/living/zimbabwe-travel-guide/",

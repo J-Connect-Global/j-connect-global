@@ -201,5 +201,9 @@
   "ドイツのBundID登録｜電子滞在許可証・6桁PIN・NFC | J-Connect Germany": "BundID registration in Germany with eAT and PIN | J-Connect Germany",
   "非EU居住者が電子滞在許可証（eAT）でBundIDを登録する方法。6桁PIN、NFC、本人確認レベル、PINを忘れた場合の確認先を解説します。": "Register for BundID with an electronic residence permit (eAT): six-digit PIN, NFC, verification levels and what to do if your PIN is locked or forgotten.",
   "BundIDの登録方法｜電子滞在許可証・PINと読み取りの準備 | J-Connect Germany": "How to register for BundID with an eAT, PIN and AusweisApp | J-Connect Germany",
-  "カードの読み取りで止まったら、BundIDの入力画面に戻る前に、AusweisAppの「Gerät und Ausweis prüfen」で端末とカードの組み合わせを確認します。ログイン用パスワードとカードのPINは別々に管理しましょう。": "If the card scan stalls, use the device and ID check in AusweisApp before starting the BundID form again. Keep your BundID password separate from the PIN for the electronic residence card."
+  "カードの読み取りで止まったら、BundIDの入力画面に戻る前に、AusweisAppの「Gerät und Ausweis prüfen」で端末とカードの組み合わせを確認します。ログイン用パスワードとカードのPINは別々に管理しましょう。": "If the card scan stalls, use the device and ID check in AusweisApp before starting the BundID form again. Keep your BundID password separate from the PIN for the electronic residence card.",
+  "電子滞在許可証が未着・紛失、またはPINに問題がある場合の次の確認先": "Next checks if an electronic residence permit is unavailable, lost, or the PIN cannot be used",
+  "申請先の本人確認条件を先に確認し、カードとPINの状況に応じて次の手順を選ぶ。": "Check which assurance level the service requires, then choose a next step based on the card and PIN.",
+  "例えば申請先で高い本人確認が必要と表示されたのに、基本登録しかできていない場合は、申請先が認める別の提出方法や問い合わせ先を確認します。アカウントを作れたことと、必要な本人確認が済んだことを同じに考えないようにしましょう。": "For example, if the service asks for high assurance but you only have a basic account, check which alternative submission methods or contact channels the service accepts. Creating an account is not the same as completing the identification required for an application.",
+  "窓口へ相談するときは、カードの有無、PINの状態、利用したい行政サービス、表示されたエラーを整理すると説明しやすくなります。PINやPUKの数字そのものはメールやチャットで送らず、公式の窓口案内に従ってください。": "When contacting the authority, note whether you have the card, the PIN status, the public service you want to use and the error shown. Do not send the actual PIN or PUK in an email or chat; follow the official contact instructions."
 }

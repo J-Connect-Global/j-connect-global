@@ -17,8 +17,8 @@ related_articles: ["nrw-nature-relax-guide", "rhine-river-relax-guide", "cologne
 official_sources:
   - title: "ドイツ自然保護連盟：よく見られる庭の鳥"
     url: "https://www.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/stunde-der-gartenvoegel/portraets/index.html"
-  - title: "ドイツ自然保護連盟NRW：庭の鳥調査結果"
-    url: "https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/stunde-der-gartenvoegel/ergebnisse/16755.html"
+  - title: "NABU：庭の鳥調査結果（州・郡別）"
+    url: "https://www.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-gartenvoegel/alle-daten-auf-einen-blick"
   - title: "ケルン市：街に定着したインコの群れ"
     url: "https://www.stadt-koeln.de/leben-in-koeln/klima-umwelt-tiere/sittiche-am-schlafbaum-koeln"
   - title: "バイエルン州鳥類保護協会：水鳥への餌やり"
@@ -308,7 +308,9 @@ note: 飼育個体に由来する都市の個体群です。
 ## 公式・専門情報
 
 - [ドイツ自然保護連盟：よく見られる庭の鳥](https://www.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/stunde-der-gartenvoegel/portraets/index.html)
-- [ドイツ自然保護連盟NRW：庭の鳥調査結果](https://nrw.nabu.de/tiere-und-pflanzen/aktionen-und-projekte/stunde-der-gartenvoegel/ergebnisse/16755.html)
+- [NABU：庭の鳥調査結果（州・郡別）](https://www.nabu.de/aktiv-werden/mitmachaktionen/stunde-der-gartenvoegel/alle-daten-auf-einen-blick)
 - [ケルン市：街に定着したインコの群れ](https://www.stadt-koeln.de/leben-in-koeln/klima-umwelt-tiere/sittiche-am-schlafbaum-koeln)
+
+NABUの集計は観察者から寄せられた報告です。ライン川の散歩で見た鳥と比べるなら、まず州をノルトライン＝ヴェストファーレンに合わせ、観察した季節に近い調査年の結果を開きます。件数や順位は回答が集まった場所・時期の手掛かりとして使い、ある公園で必ず見られるという意味には取りません。
 
 野鳥の分布や保護区域の案内は変化します。珍しい鳥や弱った鳥を見つけたときは、触る前に地域の自然保護団体や行政の最新案内を確認してください。

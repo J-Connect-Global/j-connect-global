@@ -1,0 +1,26 @@
+{
+  "assets/images/living/relocation-four-dates-check.svg": {
+    "赴任の4つの確認日": "Four dates to check",
+    "入国予定、実際の入居、就労可能日、本人と家族の保険開始日を別々に記録する。架空の月曜入国・金曜入居の例で、就労と保険は書面を確認するまで日付を決めない図。": "Keep arrival, actual move-in, confirmed permission to start work and insurance start dates for each family member separate. In the fictional Monday arrival and Friday move-in example, work and coverage dates remain unconfirmed until documented.",
+    "入国予定": "Arrival",
+    "月曜（架空例）": "Monday (example)",
+    "実際の入居": "Actual move-in",
+    "金曜（架空例）": "Friday (example)",
+    "就労可能日": "Permission to work",
+    "未確認：書面を確認": "Unconfirmed: check documents",
+    "本人・家族の保険開始": "Family insurance start",
+    "未確認：各人を確認": "Unconfirmed: check each person",
+    "予定と確認済みを分ける": "Separate planned from confirmed"
+  },
+  "assets/images/living/rent-monthly-versus-deposit.svg": {
+    "家賃と敷金を分ける": "Rent versus deposit",
+    "本文の計算例として、毎月の基礎家賃900ユーロと共益費等250ユーロの合計1,150ユーロ、個別費用は未確定とする。敷金2,700ユーロは別の初期費用として表示。": "The article's example: €900 basic rent plus €250 in service and heating advances equals €1,150 per month; separate costs are not yet known. The €2,700 deposit is shown separately as an initial expense.",
+    "基礎家賃 ＋ 共益費等": "Basic rent + advances",
+    "900€ ＋ 250€ ＝ 1,150€": "€900 + €250 = €1,150",
+    "毎月の個別費用": "Separate monthly costs",
+    "電気・通信等：要確認": "Electricity, internet: check",
+    "敷金（別の初期費用）": "Deposit (separate initial cost)",
+    "2,700€（900€×3）": "€2,700 (€900 × 3)",
+    "金額は架空例・相場ではない": "Illustration only, not a market price"
+  }
+}

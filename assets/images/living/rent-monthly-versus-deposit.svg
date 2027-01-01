@@ -1,0 +1,22 @@
+<svg lang="ja" xml:lang="ja" xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 720 860" font-family="Noto Sans CJK JP,Arial,sans-serif" role="img" aria-labelledby="diagram-title diagram-description">
+  <title id="diagram-title">家賃と敷金を分ける</title>
+  <desc id="diagram-description">本文の計算例として、毎月の基礎家賃900ユーロと共益費等250ユーロの合計1,150ユーロ、個別費用は未確定とする。敷金2,700ユーロは別の初期費用として表示。</desc>
+  <rect width="720" height="860" rx="32" fill="#F8FAFC"/>
+  <text x="360" y="71" font-size="42" font-weight="700" fill="#172A40" text-anchor="middle">家賃と敷金を分ける</text>
+  <rect x="30" y="124" width="660" height="188" rx="20" fill="#E8F0FE" stroke="#2059A5" stroke-width="3"/>
+  <circle cx="76" cy="166" r="25" fill="#2059A5"/>
+  <text x="76" y="178" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="120" y="177" font-size="34" font-weight="700" fill="#172A40">基礎家賃 ＋ 共益費等</text>
+  <text x="360" y="252" font-size="37" font-weight="700" fill="#2059A5" text-anchor="middle">900€ ＋ 250€ ＝ 1,150€</text>
+  <rect x="30" y="328" width="660" height="188" rx="20" fill="#E9F6ED" stroke="#156D49" stroke-width="3"/>
+  <circle cx="76" cy="370" r="25" fill="#156D49"/>
+  <text x="76" y="382" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="120" y="381" font-size="34" font-weight="700" fill="#172A40">毎月の個別費用</text>
+  <text x="360" y="456" font-size="37" font-weight="700" fill="#156D49" text-anchor="middle">電気・通信等：要確認</text>
+  <rect x="30" y="532" width="660" height="188" rx="20" fill="#FFF2D6" stroke="#925C00" stroke-width="3"/>
+  <circle cx="76" cy="574" r="25" fill="#925C00"/>
+  <text x="76" y="586" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="120" y="585" font-size="34" font-weight="700" fill="#172A40">敷金（別の初期費用）</text>
+  <text x="360" y="660" font-size="37" font-weight="700" fill="#925C00" text-anchor="middle">2,700€（900€×3）</text>
+  <text x="360" y="805" font-size="34" font-weight="700" text-anchor="middle" fill="#334155">金額は架空例・相場ではない</text>
+</svg>

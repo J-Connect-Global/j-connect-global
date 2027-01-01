@@ -3,6 +3,19 @@
   "images": [
     {
       "source_name": "Wikimedia Commons",
+      "source_title": "2013 Weihnachtsmarkt (Aachen) 16.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_16.jpg",
+      "author": "Thomas Hummel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "縮小・WebP変換。元の縦横比を保持。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/aachen-venue-3-muensterplatz-night-rooftop-2013.webp",
+        "/assets/images/events/aachen-venue-3-muensterplatz-night-rooftop-2013-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
       "source_title": "2013 Weihnachtsmarkt (Aachen) 01.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_01.jpg",
       "author": "Thomas Hummel",
@@ -2163,8 +2176,7 @@
         "/assets/img/events/aachen-christmas-market-real-20261206-768w.webp",
         "/assets/img/events/aachen-christmas-market-real-20261206-480w.webp",
         "/assets/img/events/aachen-christmas-market-real-20261206-og.jpg"
-      ],
-      "archived": true
+      ]
     },
     {
       "source_name": "Wikimedia Commons",

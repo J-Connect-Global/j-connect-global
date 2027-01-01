@@ -1,0 +1,34 @@
+{
+  "assets/images/living/stroller-boot-fit-three-measures.svg": {
+    "車の荷室で3か所を確認": "Three boot measurements",
+    "正面図は荷室開口の幅Wと高さH、上から見た図は使える奥行きDと折り畳み本体・コット・荷物の場所を示す。寸法を保証する図ではない。": "Front view: opening width W and height H. Top view: usable depth D and space for the folded stroller, carrycot and luggage. The diagram is not a fit guarantee.",
+    "正面：開口部": "Front: opening",
+    "W 幅": "W width",
+    "H 高さ": "H height",
+    "上から：荷室床面": "Top: boot floor",
+    "折り畳み本体": "Folded frame",
+    "コット・荷物": "Cot + luggage",
+    "D 奥行き": "D depth",
+    "縮尺不同・実物で確認": "Not to scale — test the fit"
+  },
+  "assets/images/events/family-weekend-activity-decision.svg": {
+    "週末の催しを選ぶ順番": "Choose a weekend activity",
+    "公式案内の日付・対象年齢を確認し、開催・空き状況、天候の順に判断する。満席や中止なら常設展示等の別候補、雨なら屋内候補を検討し、最後に帰路と休憩を確認する図。": "Check the official listing for the date and target age, then availability and the weather. If full or cancelled, look for an alternative; in rain, consider an indoor option. Finish by checking the trip home and rest breaks.",
+    "希望日・対象年齢": "Date and target age",
+    "開催・空きあり？": "Open and available?",
+    "はい": "Yes",
+    "満席": "Full",
+    "／中止": "/ cancelled",
+    "別候補を": "Check other",
+    "確認": "options",
+    "天候・移動を確認": "Weather and travel",
+    "雨・移動": "Rain /",
+    "が難しい": "hard trip",
+    "屋内など": "Check indoor",
+    "を確認": "options",
+    "行けそう": "Practical",
+    "帰路と休憩から": "Allow time to get home",
+    "逆算する": "and rest",
+    "公式案内で確認": "Check official listings"
+  }
+}

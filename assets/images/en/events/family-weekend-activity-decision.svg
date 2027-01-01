@@ -1,0 +1,30 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960" font-family="Noto Sans CJK JP,Arial,sans-serif" role="img" aria-labelledby="diagram-title diagram-description">
+  <title id="diagram-title">Choose a weekend activity</title><desc id="diagram-description">Check the official listing for the date and target age, then availability and the weather. If full or cancelled, look for an alternative; in rain, consider an indoor option. Finish by checking the trip home and rest breaks.</desc>
+  <rect width="720" height="960" rx="32" fill="#F8FAFC"/>
+  <text x="360" y="71" font-size="42" font-weight="700" fill="#172A40" text-anchor="middle">Choose a weekend activity</text>
+  <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#52647C"/></marker></defs>
+  <g fill="none" stroke="#52647C" stroke-width="4" marker-end="url(#arr)">
+   <path d="M242 218 V265"/><path d="M242 370 V497"/><path d="M442 319 H478"/><path d="M242 594 V711"/><path d="M442 545 H478"/><path d="M580 438 V456 H443 V478"/><path d="M580 658 V686 H442 V701"/>
+  </g>
+  <rect x="42" y="124" width="636" height="93" rx="18" fill="#E8F0FE" stroke="#2059A5" stroke-width="4"/>
+  <text x="360" y="183" font-size="38" font-weight="700" text-anchor="middle" fill="#193D73">Date and target age</text>
+  <rect x="42" y="271" width="400" height="96" rx="18" fill="#E9F6ED" stroke="#156D49" stroke-width="4"/>
+  <text x="242" y="331" font-size="34" font-weight="700" text-anchor="middle" fill="#155E41">Open and available?</text>
+  <text x="219" y="428" font-size="34" font-weight="700" fill="#156D49" text-anchor="end">Yes</text>
+  <rect x="479" y="249" width="201" height="186" rx="18" fill="#FFF2D6" stroke="#925C00" stroke-width="4"/>
+  <text x="579" y="290" font-size="32" font-weight="700" text-anchor="middle" fill="#925C00">Full</text>
+  <text x="579" y="332" font-size="32" font-weight="700" text-anchor="middle" fill="#925C00">/ cancelled</text>
+  <text x="579" y="374" font-size="32" font-weight="700" text-anchor="middle" fill="#172A40">Check other</text>
+  <text x="579" y="416" font-size="32" font-weight="700" text-anchor="middle" fill="#172A40">options</text>
+  <rect x="42" y="501" width="400" height="92" rx="18" fill="#E8F0FE" stroke="#2059A5" stroke-width="4"/>
+  <text x="242" y="558" font-size="34" font-weight="700" text-anchor="middle" fill="#193D73">Weather and travel</text>
+  <rect x="479" y="478" width="201" height="178" rx="18" fill="#FFF2D6" stroke="#925C00" stroke-width="4"/>
+  <text x="579" y="512" font-size="32" font-weight="700" text-anchor="middle" fill="#925C00">Rain /</text>
+  <text x="579" y="554" font-size="32" font-weight="700" text-anchor="middle" fill="#925C00">hard trip</text>
+  <text x="579" y="596" font-size="32" font-weight="700" text-anchor="middle" fill="#172A40">Check indoor</text>
+  <text x="579" y="638" font-size="32" font-weight="700" text-anchor="middle" fill="#172A40">options</text>
+  <text x="218" y="659" font-size="32" font-weight="700" fill="#2059A5" text-anchor="end">Practical</text>
+  <rect x="42" y="716" width="636" height="124" rx="18" fill="#E9F6ED" stroke="#156D49" stroke-width="4"/>
+  <text x="360" y="763" font-size="36" font-weight="700" text-anchor="middle" fill="#155E41">Allow time to get home</text><text x="360" y="811" font-size="36" font-weight="700" text-anchor="middle" fill="#155E41">and rest</text>
+  <text x="360" y="912" font-size="34" font-weight="700" text-anchor="middle" fill="#334155">Check official listings</text>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "assets/images/learn-german/shopping-phrases-checkout-card-contrast.svg": {
+    "レジの2種類のカード": "Two cards at checkout",
+    "会員カードと支払いカードを物の違いで示す。Kundenkarteは会員カードの質問、mit Karteは支払い方法の質問。会員カードを持っていなくてもカード払いはできる。": "The diagram distinguishes a loyalty card from a payment card. Kundenkarte asks about loyalty membership, while mit Karte asks how to pay. You can pay by card without having a loyalty card.",
+    "会員カード": "Loyalty card",
+    "持っている？": "Do you have one?",
+    "支払いカード": "Payment card",
+    "支払い方法は？": "How to pay?",
+    "同じKarteでも別の質問": "Same word, different question"
+  },
+  "assets/images/learn-german/a1-daily-life-german-route-15-minute-practice-clock.svg": {
+    "1日15分の時間配分": "Your 15-minute plan",
+    "15分を3等分した時間軸。最初の5分は音読、次の5分は例文を自分の状況に置き換える、最後の5分は実際に使う準備をする。": "A 15-minute timeline in three equal parts: read aloud for five minutes, adapt the examples to your own situation for five minutes, and prepare to use the phrases for five minutes.",
+    "音読": "Read aloud",
+    "自分用に": "Make it yours",
+    "使う準備": "Ready to use",
+    "例文を選ぶ": "Pick phrases",
+    "情報を置換": "Adapt details",
+    "保存・録音": "Save/record"
+  }
+}

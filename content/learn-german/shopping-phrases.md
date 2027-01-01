@@ -56,6 +56,8 @@ meta_title: "ドイツ語で買い物｜レジの質問と答え方・返品や�
 
 聞き取りのコツは「Karte」の前の音です。「Kundenkarte?」なら会員カードの有無、「Bar oder mit Karte?」なら支払い方法を聞いています。会員カードは持っていないけれどカードで払う場合、最初は「Nein.」、次は「Mit Karte, bitte.」と答えます。
 
+![会員カードと支払いカードを絵で対比し、Kundenkarteとmit Karteの聞き分けを示す図](/assets/images/learn-german/shopping-phrases-checkout-card-contrast.svg "会員カードと支払いカードは別のものです。店員の質問の前後の語を聞き、本文の対訳表で答え方を確認します。図は架空のカードで、実在の店や決済サービスを示しません。J-Connect編集部作成。")
+
 ### 会計の短い会話
 
 | 話す人 | ドイツ語 | 日本語 |

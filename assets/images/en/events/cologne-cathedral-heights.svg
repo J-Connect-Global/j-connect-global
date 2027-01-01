@@ -11,5 +11,5 @@
 <path d="M54 202H366.98" stroke="#126c68" stroke-width="58"/>
 <path d="M54 354H929.28" stroke="#153452" stroke-width="58"/>
 <path d="M367 233V384" stroke="#126c68" stroke-width="3" stroke-dasharray="6 7"/>
-<text x="54" y="455" font-size="29" fill="#465a68">Tower height only. The crane is excluded.</text>
+<text x="54" y="455" font-size="35" fill="#465a68">Tower height only. The crane is excluded.</text>
 </g></svg>

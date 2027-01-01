@@ -5,13 +5,14 @@
     "今日必要なら": "Needed today?",
     "必要な品物": "What you need",
     "確認する候補": "Where to check",
-    "出発前に店舗・日付・営業時間を確認": "Check branch, date and hours before leaving",
     "食材・日用品": "Groceries, basics",
     "駅の店舗": "Station shops",
     "パン": "Bread",
     "パン屋": "Bakeries",
     "薬": "Medicine",
-    "当番薬局": "Duty pharmacy"
+    "当番薬局": "Duty pharmacy",
+    "出発前に店舗・日付": "Check the shop and date",
+    "営業時間を確認": "Check hours before leaving"
   },
   "assets/images/learn-german/appointment-reply-next-step-20261231.svg": {
     "予約の返答から次の質問へ": "From appointment reply to the next question",
@@ -19,12 +20,13 @@
     "受付の返答を聞く": "Listen to the reply",
     "返答の意味": "Meaning of reply",
     "次の確認": "Next question",
-    "確定した日時と未確定の候補を区別": "Separate confirmed times from proposals",
     "空きの提示": "Slot available",
-    "予約を確定": "Confirm booking",
     "予約済み": "Booked in",
     "場所・持参物": "Place, documents",
     "折り返し": "Callback",
-    "返答時期": "Reply timing"
+    "返答時期": "Reply timing",
+    "確定した日時と": "Distinguish confirmed times",
+    "未確定の候補を区別": "from proposed slots",
+    "予約の確定を確認": "Ask to confirm"
   }
 }

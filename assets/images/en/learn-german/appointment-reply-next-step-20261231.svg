@@ -4,25 +4,26 @@
   <rect x="0" y="0" width="720" height="560" rx="20" fill="#edf6f5"/>
   <g font-family="system-ui, 'Noto Sans', 'Noto Sans JP', sans-serif">
   <rect x="24" y="24" width="672" height="82" rx="14" fill="#114c55"/>
-  <text x="360" y="75" fill="#ffffff" font-size="32" font-weight="700" text-anchor="middle">Listen to the reply</text>
-  <text x="180" y="153" fill="#405e61" font-size="28" font-weight="600" text-anchor="middle">Meaning of reply</text>
-  <text x="540" y="153" fill="#405e61" font-size="28" font-weight="600" text-anchor="middle">Next question</text>
+  <text x="360" y="75" fill="#ffffff" font-size="36" font-weight="700" text-anchor="middle">Listen to the reply</text>
+  <text x="180" y="153" fill="#405e61" font-size="32" font-weight="600" text-anchor="middle">Meaning of reply</text>
+  <text x="540" y="153" fill="#405e61" font-size="32" font-weight="600" text-anchor="middle">Next question</text>
   <rect x="24" y="175" width="312" height="80" rx="12" fill="#ffffff" stroke="#90b4b1" stroke-width="2"/>
   <rect x="384" y="175" width="312" height="80" rx="12" fill="#d4eae6" stroke="#629b95" stroke-width="2"/>
   <path d="M346 215 H373 m-10 -10 10 10 -10 10" fill="none" stroke="#316e72" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="180" y="225" fill="#18333a" font-size="29" font-weight="600" text-anchor="middle">Slot available</text>
-  <text x="540" y="225" fill="#18333a" font-size="29" font-weight="600" text-anchor="middle">Confirm booking</text>
-  <rect x="24" y="274" width="312" height="80" rx="12" fill="#ffffff" stroke="#90b4b1" stroke-width="2"/>
-  <rect x="384" y="274" width="312" height="80" rx="12" fill="#d4eae6" stroke="#629b95" stroke-width="2"/>
-  <path d="M346 314 H373 m-10 -10 10 10 -10 10" fill="none" stroke="#316e72" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="180" y="324" fill="#18333a" font-size="29" font-weight="600" text-anchor="middle">Booked in</text>
-  <text x="540" y="324" fill="#18333a" font-size="29" font-weight="600" text-anchor="middle">Place, documents</text>
-  <rect x="24" y="373" width="312" height="80" rx="12" fill="#ffffff" stroke="#90b4b1" stroke-width="2"/>
-  <rect x="384" y="373" width="312" height="80" rx="12" fill="#d4eae6" stroke="#629b95" stroke-width="2"/>
-  <path d="M346 413 H373 m-10 -10 10 10 -10 10" fill="none" stroke="#316e72" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="180" y="423" fill="#18333a" font-size="29" font-weight="600" text-anchor="middle">Callback</text>
-  <text x="540" y="423" fill="#18333a" font-size="29" font-weight="600" text-anchor="middle">Reply timing</text>
-  <rect x="24" y="478" width="672" height="58" rx="12" fill="#114c55"/>
-  <text x="360" y="515" fill="#ffffff" font-size="25" font-weight="600" text-anchor="middle">Separate confirmed times from proposals</text>
+  <text x="180" y="225" fill="#18333a" font-size="32" font-weight="600" text-anchor="middle">Slot available</text>
+  <text x="540" y="225" fill="#18333a" font-size="32" font-weight="600" text-anchor="middle">Ask to confirm</text>
+  <rect x="24" y="267" width="312" height="80" rx="12" fill="#ffffff" stroke="#90b4b1" stroke-width="2"/>
+  <rect x="384" y="267" width="312" height="80" rx="12" fill="#d4eae6" stroke="#629b95" stroke-width="2"/>
+  <path d="M346 307 H373 m-10 -10 10 10 -10 10" fill="none" stroke="#316e72" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="317" fill="#18333a" font-size="32" font-weight="600" text-anchor="middle">Booked in</text>
+  <text x="540" y="317" fill="#18333a" font-size="32" font-weight="600" text-anchor="middle">Place, documents</text>
+  <rect x="24" y="359" width="312" height="80" rx="12" fill="#ffffff" stroke="#90b4b1" stroke-width="2"/>
+  <rect x="384" y="359" width="312" height="80" rx="12" fill="#d4eae6" stroke="#629b95" stroke-width="2"/>
+  <path d="M346 399 H373 m-10 -10 10 10 -10 10" fill="none" stroke="#316e72" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="409" fill="#18333a" font-size="32" font-weight="600" text-anchor="middle">Callback</text>
+  <text x="540" y="409" fill="#18333a" font-size="32" font-weight="600" text-anchor="middle">Reply timing</text>
+  <rect x="24" y="446" width="672" height="90" rx="12" fill="#114c55"/>
+  <text x="360" y="478" fill="#ffffff" font-size="32" font-weight="600" text-anchor="middle">Distinguish confirmed times</text>
+  <text x="360" y="522" fill="#ffffff" font-size="32" font-weight="600" text-anchor="middle">from proposed slots</text>
   </g>
 </svg>

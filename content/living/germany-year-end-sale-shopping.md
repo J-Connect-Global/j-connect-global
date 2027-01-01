@@ -29,10 +29,6 @@ official_sources:
     url: "https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/unternehmen/2026/aldi-sued-oeffnungszeiten-weihnachten"
   - title: "ALDI SÜD｜週替わり商品と販売開始日"
     url: "https://www.aldi-sued.de/tools/features/angebote"
-  - title: "ALDI SÜD｜スペイン産有機マンダリンの量と単価"
-    url: "https://www.aldi-sued.de/produkt/bio-naturland-bio-mandarinen-750-g-000000000000484273"
-  - title: "ALDI SÜD｜シナモン風味のプラムの固形量と単価"
-    url: "https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-pflaumen-580-ml-zimt-000000000595998001"
   - title: "REWE｜Bonus-Aktionenの対象品と会員証"
     url: "https://www.rewe.de/bonus/bonus-aktionen"
   - title: "REWE｜Bonus-Couponsの有効化"
@@ -120,6 +116,8 @@ meta_title: "ドイツの年末セール2026｜スーパーの値札・単位価
 
 同じ売り場でも、シナモン風味のプラム（Pflaumen, Zimt）は580mlの瓶に「0,305 KG/ATG」とあります。ATGはAbtropfgewicht、つまり汁を切った固形量です。12月4日発売分の2.29ユーロを0.305kgで割ると7.51ユーロ/kg。レシピに果肉500gとあれば2瓶で計610g、代金は4.58ユーロです。限定品のため在庫は店によります。
 
+上のマンダリンとプラムは、2026年12月15日に確認したALDI SÜD公式掲載の記録です。両商品ページの掲載は終了しました。別の商品で比べるときは、最新の週替わりチラシから量と値段を取り、瓶詰めならATGの有無も見ます。
+
 ## 値札の小さな文字｜過去30日の最安値を読む
 
 同じREWEの広告では、Oatlyの1Lパックに2.55ユーロと1.79ユーロが並びます。安くなった幅を考えるときは、星印の先の「Niedrigster Preis der letzten 30 Tage」も読みます。
@@ -194,8 +192,6 @@ NRWでは平日に当たるクリスマスイブの一般小売店の営業は�
 - [REWE｜同店の週替わり広告（掲載商品は毎週更新）](https://www.rewe.de/angebote/duesseldorf/1478434/rewe-oberbilker-allee-55/)（2026年12月15日確認）
 - [ALDI SÜD｜12月23・24・31日の営業時間と例外](https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/unternehmen/2026/aldi-sued-oeffnungszeiten-weihnachten)（2026年12月15日確認）
 - [ALDI SÜD｜週替わり商品と販売開始日](https://www.aldi-sued.de/tools/features/angebote)（2026年12月15日確認）
-- [ALDI SÜD｜スペイン産有機マンダリンの量と単価](https://www.aldi-sued.de/produkt/bio-naturland-bio-mandarinen-750-g-000000000000484273)（2026年12月15日確認）
-- [ALDI SÜD｜シナモン風味のプラムの固形量と単価](https://www.aldi-sued.de/produkt/gourmet-finest-cuisine-pflaumen-580-ml-zimt-000000000595998001)（2026年12月15日確認）
 - [REWE｜Bonus-Aktionenの対象品と会員証](https://www.rewe.de/bonus/bonus-aktionen)（2027年1月1日確認）
 - [REWE｜Bonus-Couponsの有効化](https://www.rewe.de/bonus/bonus-coupons)（2026年12月15日確認）
 - [REWE｜貯めた還元額の利用方法](https://www.rewe.de/bonus/einloesen)（2027年1月1日確認）

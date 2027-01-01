@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340" role="img" aria-labelledby="title description">
+<title id="title">観察に使える時間</title><desc id="description">4時間の予定のうち、観察に使える割合は50%。</desc>
+<rect width="420" height="340" rx="24" fill="#eff5ef"/>
+<g font-family="system-ui, sans-serif" fill="#163a2e">
+<text x="22" y="42" font-size="26" font-weight="750">観察に使える時間</text>
+<text x="22" y="77" font-size="22">4時間枠（計算例）</text>
+<!-- 376px × 37.5%, 12.5%, 50%; totals 90+30+120=240 minutes. -->
+<rect x="22" y="96" width="141" height="46" fill="#567982"/>
+<rect x="163" y="96" width="47" height="46" fill="#d5b784"/>
+<rect x="210" y="96" width="188" height="46" fill="#317458"/>
+<path d="M22 96H398V142H22Z M163 96V142 M210 96V142" fill="none" stroke="#163a2e" stroke-width="1"/>
+<rect x="22" y="172" width="22" height="22" fill="#567982"/>
+<text x="58" y="190" font-size="22">ゲート往復</text><text x="398" y="190" font-size="22" text-anchor="end">37.5%</text>
+<rect x="22" y="222" width="22" height="22" fill="#d5b784"/>
+<text x="58" y="240" font-size="22">受付など</text><text x="398" y="240" font-size="22" text-anchor="end">12.5%</text>
+<rect x="22" y="272" width="22" height="22" fill="#317458"/>
+<text x="58" y="290" font-size="22" font-weight="750">残りの観察</text><text x="398" y="290" font-size="22" text-anchor="end" font-weight="750">50%</text>
+</g></svg>

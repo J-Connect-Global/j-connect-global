@@ -1,0 +1,20 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="360" height="321" viewBox="0 0 360 321" role="img" aria-labelledby="title">
+  <title id="title">Winter in Stuttgart</title>
+  <rect x="1" y="1" width="358" height="319" rx="14" fill="#f3f6fa" stroke="#7186a4"/>
+  <path d="M33 95v174" stroke="#526f8a" stroke-width="4" fill="none"/>
+  <rect x="49" y="61" width="293" height="72" rx="9" fill="#fff" stroke="#8c9dad"/>
+  <rect x="49" y="148" width="293" height="72" rx="9" fill="#e1f4ed" stroke="#518070"/>
+  <rect x="49" y="235" width="293" height="72" rx="9" fill="#eaf0fb" stroke="#5d79a2"/>
+  <g fill="#205d70">
+    <circle cx="33" cy="95" r="7"/><circle cx="33" cy="182" r="7"/><circle cx="33" cy="269" r="7"/>
+  </g>
+  <g fill="#132d4f" font-family="system-ui, sans-serif">
+  <text x="180" y="35" text-anchor="middle" font-size="23" font-weight="700">Winter in Stuttgart</text>
+  <text x="59" y="90" text-anchor="start" font-size="20" font-weight="700">2026 Christmas market</text>
+  <text x="59" y="119" text-anchor="start" font-size="19" font-weight="500">Ended on 23 December</text>
+  <text x="59" y="177" text-anchor="start" font-size="20" font-weight="700">Wheel and Wintertraum</text>
+  <text x="59" y="206" text-anchor="start" font-size="19" font-weight="500">Through 6 January 2027</text>
+  <text x="59" y="264" text-anchor="start" font-size="20" font-weight="700">Next Christmas market</text>
+  <text x="59" y="293" text-anchor="start" font-size="19" font-weight="500">24 Nov – 23 Dec 2027</text>
+  </g>
+</svg>

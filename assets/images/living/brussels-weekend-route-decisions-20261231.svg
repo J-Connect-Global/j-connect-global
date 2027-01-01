@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="438" viewBox="0 0 640 438" role="img" aria-labelledby="title description">
+  <title id="title">低地と高台をつなぐ</title>
+  <desc id="description">低地のグラン・プラスと王室回廊から芸術の丘へは徒歩で上る。マロルの古物市側からポエラール広場へはリフトで上る。上下関係を示す模式図。</desc>
+  <rect width="640" height="438" rx="18" fill="#f3eff8"/>
+  <rect x="26" y="75" width="588" height="108" rx="14" fill="#e1d7f0"/>
+  <rect x="26" y="300" width="588" height="104" rx="14" fill="#dcebe7"/>
+  <path d="M168 300 C80 254 110 221 162 188" fill="none" stroke="#573781" stroke-width="6" stroke-dasharray="9 10"/>
+  <path d="M150 190l14-6-4 16" fill="none" stroke="#573781" stroke-width="5"/>
+  <path d="M454 300V189m-9 10 9-12 9 12" fill="none" stroke="#326254" stroke-width="6"/>
+  <g font-family="system-ui, sans-serif" fill="#302149">
+    <text x="34" y="52" font-size="34" font-weight="700">低地と高台をつなぐ</text>
+    <text x="43" y="112" font-size="28">高台</text>
+    <text x="166" y="153" font-size="28" font-weight="700" text-anchor="middle">芸術の丘</text>
+    <text x="454" y="153" font-size="28" font-weight="700" text-anchor="middle">ポエラール広場</text>
+    <text x="180" y="246" font-size="28">徒歩で上る</text>
+    <text x="474" y="246" font-size="28">リフト</text>
+    <text x="43" y="336" font-size="28">低地</text>
+    <text x="166" y="379" font-size="28" font-weight="700" text-anchor="middle">広場・王室回廊</text>
+    <text x="454" y="379" font-size="28" font-weight="700" text-anchor="middle">マロルの古物市</text>
+  </g>
+</svg>

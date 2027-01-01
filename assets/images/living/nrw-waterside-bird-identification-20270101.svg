@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ja" width="420" height="546" viewBox="0 0 420 546" role="img" aria-labelledby="title description">
+  <title id="title">池の水鳥の見分け方</title>
+  <desc id="description">横からの模式図で、オオバンの白い額、バンの赤い額と黄色い先端、カンムリカイツブリの細い首を比べる。</desc>
+  <rect width="420" height="546" rx="26" fill="#ecf4f4"/>
+  <g font-family="system-ui, sans-serif" fill="#133b40">
+    <text x="24" y="46" font-weight="750" font-size="29">池の水鳥の見分け方</text>
+    <rect x="18" y="72" width="384" height="136" rx="18" fill="#fff" stroke="#90b0b1"/>
+    <rect x="18" y="224" width="384" height="136" rx="18" fill="#fff" stroke="#90b0b1"/>
+    <rect x="18" y="376" width="384" height="146" rx="18" fill="#fff" stroke="#90b0b1"/>
+
+    <path d="M37 178h114m-114 152h114m-114 160h114" stroke="#7ea7ab" stroke-width="2.5"/>
+    <path d="M47 176c4-24 28-37 47-36l2-13q5-22 25-18 17 4 16 24l-4 36q-36 17-86 7z" fill="#303c44"/>
+    <path d="m129 112 8 8 14 2-17 8-7-1z" fill="#f3f1de" stroke="#596b70" stroke-width="1.5"/>
+    <circle cx="124" cy="122" r="2.1" fill="#cc6560"/>
+
+    <path d="M47 327c7-23 27-35 47-37l3-12q5-18 22-18 19 2 19 21l-5 41q-33 16-86 5z" fill="#344147"/>
+    <path d="m127 262 9 10 5 1-3 10-10 2-4-7z" fill="#bc383b"/>
+    <path d="m139 273 13 3-14 7 3-6z" fill="#eab948"/>
+    <path d="M62 317q16-10 32-7" fill="none" stroke="#f4f1e4" stroke-width="3"/>
+
+    <path d="M46 489q13-20 47-18l7-57q2-16 16-19 17-2 23 14l-13 12-4 55q-35 19-76 13z" fill="#566468"/>
+    <path d="m117 407 16 2-12 13-7 54-17 9 8-61z" fill="#eeeee2"/>
+    <path d="m133 410 21 3-22 6z" fill="#b0a191"/>
+    <circle cx="127" cy="412" r="2" fill="#492d26"/>
+
+    <text x="170" y="118" font-size="25" font-weight="700">オオバン</text>
+    <text x="170" y="151" font-size="23">白い額</text>
+    <text x="170" y="180" font-size="23">白いくちばし</text>
+    <text x="170" y="270" font-size="25" font-weight="700">バン</text>
+    <text x="170" y="303" font-size="23">赤い額</text>
+    <text x="170" y="332" font-size="23">嘴の先が黄色</text>
+    <text x="170" y="423" font-size="25" font-weight="700">カンムリ</text>
+    <text x="170" y="454" font-size="25" font-weight="700">カイツブリ</text>
+    <text x="170" y="491" font-size="23">細い首</text>
+  </g>
+</svg>

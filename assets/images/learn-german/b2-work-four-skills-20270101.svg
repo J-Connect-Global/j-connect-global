@@ -1,0 +1,28 @@
+<svg lang="ja" xml:lang="ja" xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640" role="img" aria-labelledby="title desc">
+  <title id="title">30分で四技能をつなぐ</title>
+  <desc id="desc">読む5分、聞く5分、話す10分、書く7分、振り返り3分。同じ職場課題で順に情報を整理し、合意を記録する。</desc>
+  <rect width="360" height="640" rx="14" fill="#f3f7fa"/>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#25495d"/></marker></defs>
+  <g fill="none" stroke="#25495d" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M180 144V160"/><path d="M180 248V264"/><path d="M180 352V368"/><path d="M180 456V472"/>
+  </g>
+  <rect x="14" y="62" width="332" height="82" rx="10" fill="#dceaf5" stroke="#31576d" stroke-width="2"/>
+  <rect x="14" y="166" width="332" height="82" rx="10" fill="#e2eef6" stroke="#31576d" stroke-width="2"/>
+  <rect x="14" y="270" width="332" height="82" rx="10" fill="#e2efe5" stroke="#37654a" stroke-width="2"/>
+  <rect x="14" y="374" width="332" height="82" rx="10" fill="#e2efe5" stroke="#37654a" stroke-width="2"/>
+  <rect x="14" y="478" width="332" height="102" rx="10" fill="#fff1d9" stroke="#865f16" stroke-width="2"/>
+  <g fill="#183648" text-anchor="middle" font-family="Noto Sans CJK JP, Noto Sans JP, Arial, sans-serif" font-size="21">
+    <text x="180" y="37" font-size="25" font-weight="700">30分で四技能をつなぐ</text>
+    <text x="180" y="95" font-size="23" font-weight="700">1 読む（5分）</text>
+    <text x="180" y="125">要点・候補日・条件を選ぶ</text>
+    <text x="180" y="199" font-size="23" font-weight="700">2 聞く（5分）</text>
+    <text x="180" y="229">未確定事項と疑問点をメモ</text>
+    <text x="180" y="303" font-size="23" font-weight="700">3 話す（10分）</text>
+    <text x="180" y="333">提案し、反論に答える</text>
+    <text x="180" y="407" font-size="23" font-weight="700">4 書く（7分）</text>
+    <text x="180" y="437">決定・担当・期限を記録</text>
+    <text x="180" y="513" font-size="23" font-weight="700">5 振り返り（3分）</text>
+    <text x="180" y="541">誤解を修正し</text>
+    <text x="180" y="569">再利用する表現を選ぶ</text>
+  </g>
+</svg>

@@ -54,6 +54,12 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
   'munich-christmas-markets-2026-guide',
   'neuss-christmas-markets-2026-guide'
 ]);
+const ARTICLE_SECTION_ID_OVERRIDES = new Map([
+  ['returning-to-japan-checklist', new Map([
+    ['退去の1週間前〜退去後2週間：住民登録の抹消（Abmeldung）', '出発の前後2週間-住民登録の抹消-abmeldung'],
+    ['日本の住所が決まったら：転入届・年金・健康保険', '帰国後14日以内-転入届-年金-健康保険']
+  ])]
+]);
 const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
   ['germany-new-year-2026-27', new Map([
     [
@@ -1190,7 +1196,8 @@ function markdownToHtml(markdown, context) {
       const anchorText = headingParts.mapHref && context.item.slug === 'cologne-christmas-markets-2026-guide'
         ? headingText.replace(/（[A-Za-zÀ-ž][^）]*）/gu, '')
         : headingText;
-      const headingId = createUniqueHeadingId(anchorText, headingIdCounts);
+      const savedId = ARTICLE_SECTION_ID_OVERRIDES.get(context.item.slug)?.get(headingText);
+      const headingId = createUniqueHeadingId(savedId ?? anchorText, headingIdCounts);
       context.headingId = headingId;
       const previousBudgetId = getChristmasAtlas(context.item.slug)?.previousBudgetId;
       if (previousBudgetId && headingText === '12月24日以降・年末年始') {

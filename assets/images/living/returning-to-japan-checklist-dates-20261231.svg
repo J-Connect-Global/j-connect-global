@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="470" viewBox="0 0 420 470" role="img" aria-labelledby="title description">
+  <title id="title">二つの届出、二つの基準日</title>
+  <desc id="description">ドイツの退去日を基準とする届出の窓と、日本で住所を定めた日から14日以内の転入届を示す比較図。</desc>
+  <rect x="1" y="1" width="418" height="468" rx="22" fill="#eff5f8" stroke="#c5d6e0"/>
+  <rect x="24" y="63" width="372" height="207" rx="16" fill="#fff"/>
+  <rect x="24" y="285" width="372" height="159" rx="16" fill="#e2eef5"/>
+  <g stroke="#22627d" stroke-width="3" fill="#22627d">
+    <path d="M52 132V230M52 355v48"/>
+    <circle cx="52" cy="132" r="5"/><circle cx="52" cy="181" r="5"/><circle cx="52" cy="230" r="5"/>
+    <circle cx="52" cy="355" r="5"/><circle cx="52" cy="403" r="5"/>
+  </g>
+  <g font-family="'Noto Sans CJK JP','Noto Sans JP',Arial,'DejaVu Sans',sans-serif" fill="#143346" font-size="24">
+    <text x="24" y="43" font-size="28" font-weight="700">二つの届出、二つの基準日</text>
+    <text x="42" y="103" font-weight="700">ドイツ｜住民登録の抹消</text>
+    <text x="78" y="141">退去1週間前から受付</text>
+    <text x="78" y="190" font-weight="700">基準日：退去日</text>
+    <text x="78" y="239">退去後2週間以内</text>
+    <text x="42" y="326" font-weight="700">日本｜転入届</text>
+    <text x="78" y="364" font-weight="700">基準日：住所を定めた日</text>
+    <text x="78" y="412">転入の日から14日以内</text>
+  </g>
+</svg>

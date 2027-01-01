@@ -5727,13 +5727,13 @@
     "slug": "returning-to-japan-checklist",
     "title": "ドイツから本帰国するときの手続き｜3か月前から帰国後まで、やることを時期順に",
     "category": "役所・滞在",
-    "summary": "本帰国が決まったら、住まいの解約は3か月前、住民登録の抹消は引っ越しの前後2週間、日本の転入届は帰国から14日以内が目安です。ドイツ側と日本側の手続き、年金や銀行口座、放送負担金の止め方を時期順にまとめました。",
+    "summary": "本帰国が決まったら、賃貸契約の解約条件と通知期限を先に確認します。ドイツの住民登録の抹消は、退去の1週間前から退去後2週間以内。日本の転入届は住所を定めた転入日から14日以内です。年金や銀行口座、放送負担金の手続きも時期順に整理します。",
     "url": "/germany/ja/living/returning-to-japan-checklist/",
     "markdown_path": "/content/living/returning-to-japan-checklist.md",
     "published": true,
     "status": "published",
     "published_at": "2026-10-29",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-01",
     "last_verified": "2026-10-29",
     "next_review": "2027-04-30",
     "home_visible": false,
@@ -5785,6 +5785,14 @@
       {
         "title": "外務省：在留届FAQ（帰国・転出届）",
         "url": "https://www.ezairyu.mofa.go.jp/RRnet/faq.html"
+      },
+      {
+        "title": "e-Gov：住民基本台帳法第22条（転入届）",
+        "url": "https://laws.e-gov.go.jp/law/342AC0000000081#Mp-At_22"
+      },
+      {
+        "title": "岐阜市：国外から転入するときの届出と持ち物",
+        "url": "https://www.city.gifu.lg.jp/kurashi/koseki/1001749/1001755.html"
       },
       {
         "title": "日本年金機構：海外への転出／海外からの転入",

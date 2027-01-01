@@ -181,6 +181,8 @@ Sバーン・地下鉄の駅に近く、ツァイル（Zeil）のショッピン
 :::market-venue-gallery
 ![ロスマルクト広場の大きなクリスマスピラミッドと高層ビル](/assets/images/events/frankfurt-rossmarkt-20261206.webp "④ ロスマルクト広場。クリスマスピラミッドと高層ビルの組み合わせが、フランクフルトらしい景色をつくります（2026年撮影）。")
 ![ロスマルクトのクリスマスピラミッドを足元から見上げた景色（2026年撮影）](/assets/images/events/frankfurt-market-gallery-08.webp "ロスマルクトのクリスマスピラミッドを足元から見上げた景色（2026年撮影）")
+![昼のロスマルクト広場。クリスマスピラミッドの全体と足元の屋台・通路（2025年11月29日撮影）](/assets/images/events/frankfurt-venue-4-rossmarkt-pyramid-day-2025.webp "昼のロスマルクト広場。クリスマスピラミッドの全体と足元の屋台・通路（2025年11月29日撮影）")
+![ロスマルクト広場に接するカイザー通り（Kaiserstraße）側で、灯りに彩られた飲食屋台と行き交う来場者（2026年11月25日撮影）](/assets/images/events/frankfurt-venue-4-rossmarkt-kaiserstrasse-approach-2026.webp "ロスマルクト広場に接するカイザー通り（Kaiserstraße）側で、灯りに彩られた飲食屋台と行き交う来場者（2026年11月25日撮影）")
 :::
 
 **都会の夜景・飲み物・短時間｜滞在目安：20〜35分**

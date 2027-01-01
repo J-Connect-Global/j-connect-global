@@ -149,7 +149,7 @@ for (const edition of ['ja', 'en']) {
       await expect(figure.locator('img')).toHaveAttribute('src', /frankfurt.*\.webp$/);
       await expect(figure.locator('img')).not.toHaveAttribute('alt', '');
       await expect(figure.locator('figcaption .article-photo-credit a')).toHaveCount(2);
-      const additionalPhotos = [8, 1, 4, 1, 0, 1][index];
+      const additionalPhotos = [8, 1, 4, 3, 0, 1][index];
       const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
       if (additionalPhotos) {
         await gallery.scrollIntoViewIfNeeded();

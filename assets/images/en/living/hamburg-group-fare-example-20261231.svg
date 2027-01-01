@@ -1,0 +1,22 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="720" height="650" viewBox="0 0 720 650" role="img" aria-labelledby="title description">
+  <title id="title">Fare comparison for three adults</title>
+  <desc id="description">Regular fare example from the article: three adult day tickets cost €24.60, a group day ticket €16.40, a difference of €8.20.</desc>
+  <g font-family="system-ui, 'Noto Sans', 'Noto Sans JP', sans-serif">
+  <rect x="0" y="0" width="720" height="650" rx="20" fill="#F4F8FF"/>
+  <rect x="24" y="24" width="672" height="86" rx="16" fill="#17465D"/>
+  <text x="360" y="78" font-size="38" font-weight="700" text-anchor="middle" fill="#FFFFFF">Three adults, one day</text>
+  <text x="360" y="158" font-size="34" font-weight="700" text-anchor="middle" fill="#315168">Regular fare example</text>
+  <text x="42" y="220" font-size="36" font-weight="700" text-anchor="start" fill="#172A40">3 day tickets</text>
+  <text x="678" y="220" font-size="38" font-weight="700" text-anchor="end" fill="#172A40">€24.60</text>
+  <rect x="42" y="238" width="636" height="46" rx="9" fill="#E1E8F0"/>
+  <rect x="42" y="238" width="636" height="46" rx="9" fill="#3678C2"/>
+  <text x="42" y="340" font-size="36" font-weight="700" text-anchor="start" fill="#172A40">Group day ticket</text>
+  <text x="678" y="340" font-size="38" font-weight="700" text-anchor="end" fill="#172A40">€16.40</text>
+  <rect x="42" y="358" width="636" height="46" rx="9" fill="#E1E8F0"/>
+  <rect x="42" y="358" width="424" height="46" rx="9" fill="#176D50"/>
+  <rect x="24" y="440" width="672" height="186" rx="16" fill="#17465D"/>
+  <text x="360" y="490" font-size="42" font-weight="700" text-anchor="middle" fill="#FFFFFF">Difference €8.20</text>
+  <text x="360" y="548" font-size="34" font-weight="700" text-anchor="middle" fill="#FFFFFF">For travelling together</text>
+  <text x="360" y="599" font-size="34" font-weight="700" text-anchor="middle" fill="#FFFFFF">Sightseeing boats excluded</text>
+  </g>
+</svg>

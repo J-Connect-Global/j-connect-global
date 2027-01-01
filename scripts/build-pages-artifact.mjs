@@ -136,13 +136,12 @@ async function compactStagedDiagrams(siteDir) {
 }
 
 // The news hub contains hundreds of repeated card attributes. Remove only
-// optional quotes around valid unquoted values and empty data attribute syntax.
+// optional quotes around valid nonempty values, preserving event filter fields.
 // Reject any change to the parsed document, including scripts and text nodes.
 function compactNewsHub(html) {
   // Keep image markup and document metadata intact for source-based SEO checks.
   const compact = html.replace(/<(?:article|time|div|span|a|h3|p|button|li|ul|summary|details|option|select|h2|section) [^>]+>/g, tag =>
-    tag.replace(/ (class|datetime|data-[a-z-]+|type|role|value|aria-[a-z-]+)="([^"'<>\x60=\s]+)"(?=[ >])/g, " $1=$2")
-       .replace(/ (data-[a-z-]+)=""(?=[ >])/g, " $1"));
+    tag.replace(/ (class|datetime|data-(?!event-(?:format|language|price)=)[a-z-]+|type|role|value|aria-[a-z-]+)="([^"'<>\x60=\s]+)"(?=[ >])/g, " $1=$2"));
   return serialize(parse(compact)) === serialize(parse(html)) ? compact : html;
 }
 

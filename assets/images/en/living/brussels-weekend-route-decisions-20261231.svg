@@ -1,0 +1,21 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="640" height="438" viewBox="0 0 640 438" role="img" aria-labelledby="title description">
+  <title id="title">Lower and upper Brussels</title>
+  <desc id="description">An uphill walk leads from the Grand-Place and covered galleries in the lower town to Mont des Arts. A lift links the Marolles near the flea market to Place Poelaert. This is a schematic of relative elevation.</desc>
+  <rect width="640" height="438" rx="18" fill="#f3eff8"/>
+  <rect x="26" y="75" width="588" height="108" rx="14" fill="#e1d7f0"/>
+  <rect x="26" y="300" width="588" height="104" rx="14" fill="#dcebe7"/>
+  <path d="M168 300 C80 254 110 221 162 188" fill="none" stroke="#573781" stroke-width="6" stroke-dasharray="9 10"/>
+  <path d="M150 190l14-6-4 16" fill="none" stroke="#573781" stroke-width="5"/>
+  <path d="M454 300V189m-9 10 9-12 9 12" fill="none" stroke="#326254" stroke-width="6"/>
+  <g font-family="system-ui, sans-serif" fill="#302149">
+    <text x="34" y="52" font-size="34" font-weight="700">Lower and upper Brussels</text>
+    <text x="43" y="112" font-size="28">Upper town</text>
+    <text x="166" y="153" font-size="28" font-weight="700" text-anchor="middle">Mont des Arts</text>
+    <text x="454" y="153" font-size="28" font-weight="700" text-anchor="middle">Place Poelaert</text>
+    <text x="180" y="246" font-size="28">Walk uphill</text>
+    <text x="474" y="246" font-size="28">Lift</text>
+    <text x="43" y="336" font-size="28">Lower town</text>
+    <text x="166" y="379" font-size="28" font-weight="700" text-anchor="middle">Square and galleries</text>
+    <text x="454" y="379" font-size="28" font-weight="700" text-anchor="middle">Marolles flea market</text>
+  </g>
+</svg>

@@ -553,8 +553,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
     "tags": ["職場", "会議", "A2"],
     "home_visible": false,
     "home_order": 120,
@@ -569,12 +569,16 @@
     "duration": ["15min"],
     "official_sources": [
       {
-        "title": "Goethe-Institut：職場の呼びかけ du / Sie の練習（2026年11月27日確認）",
-        "url": "https://www.goethe.de/de/spr/ueb/daa/all/ds0/ds1.html"
+        "title": "Goethe-Institut：Im Arbeitsalltag kommunizieren（2027年1月1日確認）",
+        "url": "https://www.goethe.de/prj/mwd/de/deu/tzs/muendlich/ima.html"
       },
       {
-        "title": "Goethe-Institut：Deutsch am Arbeitsplatz（2026年12月15日確認）",
-        "url": "https://www.goethe.de/de/spr/ueb/daa.html"
+        "title": "Goethe-Institut：Deutsch am Arbeitsplatz（2027年1月1日確認）",
+        "url": "https://www.goethe.de/prj/mwd/de/deu/tzs.html"
+      },
+      {
+        "title": "Goethe-Institut：Deutsch im Büro（2027年1月1日確認）",
+        "url": "https://www.goethe.de/prj/mwd/de/deu/tzs/dib.html"
       }
     ],
     "disclaimer_type": "business_language",
@@ -583,7 +587,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-15",
+      "last_reviewed_at": "2027-01-01",
       "next_review_due": "2027-03-15"
     },
     "image_alt": "ドイツのオフィスで仕事について話し合う同僚たち",

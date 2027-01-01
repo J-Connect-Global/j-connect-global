@@ -1,0 +1,35 @@
+.new-year-fireworks-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1100;
+}
+.new-year-fireworks-button {
+  appearance: none;
+  font: inherit;
+  font-size: .82rem;
+  font-weight: 600;
+  color: #82530a;
+  border: 1px solid #ca9b4a;
+  border-radius: 999px;
+  background: #fff6db;
+  padding: .3rem .75rem;
+  min-height: 36px;
+  cursor: pointer;
+}
+.new-year-fireworks-button:hover { background: #ffebaf; }
+.new-year-fireworks-button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+[data-theme="dark"] .new-year-fireworks-button {
+  color: #ffe4a3;
+  background: #352a1a;
+  border-color: #9c793c;
+}
+[data-theme="dark"] .new-year-fireworks-button:hover { background: #4a391d; }
+@media (max-width: 700px) {
+  .new-year-fireworks-button { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .new-year-fireworks-canvas, .new-year-fireworks-button { display: none !important; }
+}

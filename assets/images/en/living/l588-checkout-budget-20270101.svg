@@ -1,0 +1,18 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="360" height="397" viewBox="0 0 360 397" aria-labelledby="title" role="img">
+  <title id="title">What do you pay today?</title>
+  <rect x="1" y="1" width="358" height="395" rx="14" fill="#f3f6fa" stroke="#7186a4"/>
+  <rect x="22" y="62" width="316" height="77" rx="10" fill="#fff" stroke="#7889a1"/>
+  <rect x="22" y="153" width="316" height="77" rx="10" fill="#fff" stroke="#7889a1"/>
+  <rect x="22" y="244" width="316" height="48" rx="10" fill="#d5efdc" stroke="#407b4d"/>
+  <rect x="22" y="309" width="316" height="73" rx="10" fill="#fff4dd" stroke="#8f6819"/>
+  <g fill="#132d4f" font-family="system-ui, sans-serif">
+  <text x="180" y="34" text-anchor="middle" font-size="24" font-weight="700">What do you pay today?</text>
+  <text x="45" y="93" text-anchor="start" font-size="21" font-weight="700">1  Goods</text>
+  <text x="45" y="124" text-anchor="start" font-size="19" font-weight="500">€4.63 for three items</text>
+  <text x="45" y="184" text-anchor="start" font-size="21" font-weight="700">2  Add the deposit</text>
+  <text x="45" y="215" text-anchor="start" font-size="19" font-weight="500">One can: + €0.25</text>
+  <text x="45" y="275" text-anchor="start" font-size="23" font-weight="700">3  Pay €4.88 today</text>
+  <text x="45" y="338" text-anchor="start" font-size="19" font-weight="500">Return the can: €0.25</text>
+  <text x="45" y="370" text-anchor="start" font-size="19" font-weight="500">Credit added: +€0.30</text>
+  </g>
+</svg>

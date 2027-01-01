@@ -158,6 +158,7 @@ meta_title: "アーヘンのクリスマスマーケット2026｜会場・終了
 ![夜の市庁舎とクリスマスツリー、屋台が集まるマルクト広場](/assets/images/events/aachen-markt-night-rich-20261206.webp "マルクト広場のクリスマスツリーと市庁舎北側。2025年12月18日撮影。")
 ![マルクト広場の入口で来場者を迎える、青い看板とプリンテン人形（2025年撮影）](/assets/images/events/aachen-venue-1-markt-gingerbread-entrance-20261223.webp "マルクト広場の入口で来場者を迎える、青い看板とプリンテン人形（2025年撮影）")
 ![マルクト広場で青いクリスマスマーケットの看板を挟む二体のプリンテン人形と、奥の木の屋台](/assets/images/events/aachen-venue-1-markt-entrance-archive-2008.webp "2008年12月、①マルクト広場の入口。青い看板とプリンテン人形は、隣の2025年の写真にも写っています。")
+![プリンテン人形の電飾と青い看板、屋台が並ぶマルクト広場の入口](/assets/img/events/aachen-christmas-market-real-20261206.webp "2026年11月30日、①マルクト広場の主入口。2008年と2025年の写真から続く青い看板とプリンテン人形が、2026年にも確認できます。")
 ![マルクト広場を見下ろす夜景。屋台の赤い屋根と通路の灯り（2008年撮影）](/assets/images/events/aachen-venue-1-markt-stall-roofs-20261223.webp "マルクト広場を見下ろす夜景。屋台の赤い屋根と通路の灯り（2008年撮影）")
 ![雪が降る市庁舎前の市場。屋台の屋根にも雪が積もり、傘を差した来場者が行き交う（2017年撮影）](/assets/images/events/aachen-venue-1-markt-snowfall-2017.webp "雪が降る市庁舎前の市場。屋台の屋根にも雪が積もり、傘を差した来場者が行き交う（2017年撮影）")
 ![マルクト広場で、市庁舎の彫像を背景に屋台の軒先へ集まる来場者（2024年撮影）](/assets/images/events/aachen-venue-1-markt-town-hall-stall-2024.webp "マルクト広場で、市庁舎の彫像を背景に屋台の軒先へ集まる来場者（2024年撮影）")
@@ -213,6 +214,7 @@ meta_title: "アーヘンのクリスマスマーケット2026｜会場・終了
 ![クリスマスの灯りがともるミュンスター広場を大聖堂の屋根から見下ろした縦写真](/assets/images/events/aachen-muensterplatz-christmas-rich-20261206.webp "大聖堂の屋根から見たミュンスター広場とハルトマン通り。2013年12月1日、クリスマスの灯りがともる夕景。 拡大すると写真全体を表示します。")
 ![ミュンスター広場へ入るハルトマン通り側の木造パンチ屋台（2021年撮影）](/assets/images/events/aachen-venue-3-muensterplatz-hartmann-stall-20261223.webp "ミュンスター広場へ入るハルトマン通り側の木造パンチ屋台（2021年撮影）")
 ![大聖堂の屋根越しに見えるミュンスター広場の市場と南側の街並み](/assets/images/events/aachen-venue-3-muensterplatz-south-rooftop-2013.webp "2013年12月1日、③ミュンスター広場。大聖堂の屋根から南を望むと、足元に赤や青の屋台の屋根が見えます。")
+![大聖堂の屋根から見下ろす夜のミュンスター広場。建物の窓と小さな市場が灯りで浮かび上がる](/assets/images/events/aachen-venue-3-muensterplatz-night-rooftop-2013.webp "2013年12月1日の夜、③ミュンスター広場を南向きに撮影。前の写真と同じ方向から見ると、日没後は市場の灯りが広場の位置を示す目印になることが分かります。")
 :::
 
 **大聖堂のすぐそばで、屋台と小さな路地を楽しむ｜立ち寄り目安15〜30分**

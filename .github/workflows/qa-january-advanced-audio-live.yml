@@ -1,0 +1,143 @@
+name: Verify the January German audio catalogue and live playback
+on:
+  push:
+    branches:
+      - qa/verify-january-advanced-audio-live-20270101
+    paths:
+      - '.github/workflows/qa-january-advanced-audio-live.yml'
+permissions:
+  contents: read
+jobs:
+  verify-live-audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      SAMPLES: '[{"level":"b2","word":"der Kaufvertrag","example":"Lesen Sie den Kaufvertrag genau, bevor Sie unterschreiben.","key":"743d6a744f5ea7959e91350222042507"},{"level":"c1","word":"der Allesfresser","example":"Möglicherweise handelte es sich um einen Pflanzenfresser oder einen Allesfresser.","key":"f44a9f326fb26f3bb5bbd5109d01a8a2"},{"level":"c2","word":"erzittern","example":"Da macht ein Hauch mich von Verfall erzittern.","key":"c9157cf5d87ce6fb44ab7db9f0a911b3"}]'
+    steps:
+      - name: Check out the current production source
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Read verified original MP3s and completion marker
+        run: |
+          git fetch --no-tags --depth=1 origin refs/heads/german-audio-store
+          git worktree add --detach "$RUNNER_TEMP/verified-audio-store" FETCH_HEAD
+      - name: Compare every published entry and decode live samples
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get -qq update
+            sudo apt-get -qq install --no-install-recommends ffmpeg
+          fi
+          python3 - <<'PY'
+          import importlib.util
+          import json
+          import os
+          import re
+          import subprocess
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          
+          spec = importlib.util.spec_from_file_location("audio_inventory", "scripts/german-audio.py")
+          audio = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(audio)
+          origin = "https://j-connect-global.com"
+          store = Path(os.environ["RUNNER_TEMP"]) / "verified-audio-store"
+          if not (store / ".advanced-migration-complete").is_file():
+              raise RuntimeError("The completed migration marker is missing")
+          
+          def read_live(path):
+              request = Request(origin + path + "?audio_verification=" + os.environ["GITHUB_RUN_ID"],
+                                headers={"Cache-Control": "no-cache", "User-Agent": "J-Connect production audio verification"})
+              with urlopen(request, timeout=40) as response:
+                  if response.status != 200:
+                      raise RuntimeError(f"{path} returned {response.status}")
+                  return response.read()
+          
+          manifest = json.loads(read_live("/deployment-manifest.json"))
+          sha = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+          if manifest["commit_sha"] != sha:
+              raise RuntimeError(f"Production is {manifest['commit_sha']}, expected {sha}")
+          if manifest["built_at"] <= "2027-01-01T19:03:53.911Z":
+              raise RuntimeError("Production is still showing the previous audio build")
+          catalogue_source = read_live("/assets/audio/de/catalog.js").decode()
+          match = re.search(r"^window\.JCGermanClips = (\{.*\});$", catalogue_source, re.MULTILINE)
+          if not match:
+              raise RuntimeError("Cannot parse the production recording catalogue")
+          actual = json.loads(match[1])
+          expected = {text: clip[0] for text, clip in audio.inventory(include_existing_advanced=True).items()}
+          if actual != expected:
+              missing = sum(actual.get(text) != key for text, key in expected.items())
+              raise RuntimeError(f"Unexpected catalogue. Required keys missing or different: {missing}. Actual entries: {len(actual)}")
+          unique = set(expected.values())
+          for key in unique:
+              if not (store / (key + ".mp3")).is_file():
+                  raise FileNotFoundError(key)
+          print(f"Verified published catalogue: {len(actual)} entries, {len(unique)} unique recordings, zero missing.")
+          print(f"Production: {sha}, built at {manifest['built_at']}. Full coverage marker present.")
+          samples = json.loads(os.environ["SAMPLES"])
+          for row in samples:
+              text = row["example"]
+              key = row["key"]
+              assert actual["standard:" + text] == key, text
+              data = read_live("/assets/audio/de/" + key + ".mp3")
+              audio.verify_mp3(data)
+              if data != (store / (key + ".mp3")).read_bytes():
+                  raise RuntimeError(f"Published sample differs from its stored MP3: {key}")
+              subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-xerror", "-f", "mp3", "-i", "pipe:0",
+                              "-f", "null", "-"], input=data, check=True)
+              print(f"{row['level']}: live MP3 matches original, {len(data)} bytes, decoded: {text}")
+          PY
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install pinned browser test dependencies
+        run: npm ci --include=dev --ignore-scripts
+      - name: Check playback starts, advances, and ends on desktop and a mobile viewport
+        run: |
+          command -v google-chrome
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium, devices } from '@playwright/test';
+          const decks = { b2: 'b2-negotiate-and-document', c1: 'c1-broad-repertoire', c2: 'c2-nuance-repertoire' };
+          const samples = JSON.parse(process.env.SAMPLES);
+          const browser = await chromium.launch({channel:'chrome'});
+          try {
+            for (const [label, settings] of [['desktop', {viewport:{width:1360,height:900}}], ['mobile Chromium (Pixel 5 emulation)', devices['Pixel 5']]]) {
+              const context = await browser.newContext(settings);
+              await context.addInitScript(() => {
+                const originalPlay = HTMLMediaElement.prototype.play;
+                window.recordedPlayback = [];
+                HTMLMediaElement.prototype.play = function (...args) {
+                  const sample = {url: this.currentSrc || this.src, started: false, elapsed: 0, ended: false};
+                  window.recordedPlayback.push(sample);
+                  this.addEventListener('playing', () => {sample.started = true;}, {once:true});
+                  this.addEventListener('timeupdate', () => {sample.elapsed = Math.max(sample.elapsed, this.currentTime);});
+                  this.addEventListener('ended', () => {sample.ended = true;}, {once:true});
+                  return originalPlay.apply(this, args);
+                };
+              });
+              for (const sample of samples) {
+                const page = await context.newPage();
+                try {
+                  await page.goto('https://j-connect-global.com/germany/ja/learn-german/flashcards/?deck=' + decks[sample.level], {waitUntil:'domcontentloaded'});
+                  const filter = page.getByRole('searchbox',{name:'単語を検索'});
+                  await filter.fill(sample.example);
+                  const row = page.getByRole('row').filter({hasText:sample.example});
+                  await row.first().waitFor();
+                  await page.getByRole('button',{name:'絞り込み結果を学習'}).click();
+                  const face = page.getByRole('button',{name:new RegExp('^表面: ' + sample.word + '。')});
+                  await face.press('Enter');
+                  const button = page.getByRole('button',{name:'例文「' + sample.example + '」をドイツ語で読み上げる',exact:true});
+                  await button.press('Enter');
+                  const path = '/assets/audio/de/' + sample.key + '.mp3';
+                  await page.waitForFunction(path => window.recordedPlayback.some(p => p.url.endsWith(path) && p.started && p.elapsed > 0 && p.ended),path,{timeout:35000});
+                  const entry = await page.evaluate(path => window.recordedPlayback.find(p => p.url.endsWith(path) && p.ended),path);
+                  assert(entry.elapsed > 0);
+                  console.log(label + ' ' + sample.level.toUpperCase() + ': ' + sample.word + ', ' + entry.elapsed.toFixed(2) + ' seconds played through.');
+                } finally { await page.close(); }
+              }
+              await context.close();
+            }
+          } finally { await browser.close(); }
+          JS

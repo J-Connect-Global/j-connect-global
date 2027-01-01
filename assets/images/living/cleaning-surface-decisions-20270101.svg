@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="465" viewBox="0 0 420 465" role="img" aria-labelledby="title details">
+<title id="title">どの面を掃除する？</title>
+<desc id="details">使う前に素材を確認</desc>
+<rect width="420" height="465" rx="24" fill="#eef5f2"/>
+<g font-family="system-ui, sans-serif" fill="#163a32">
+  <text x="25" y="46" font-size="29" font-weight="750">どの面を掃除する？</text>
+  <text x="25" y="77" font-size="22">使う前に素材を確認</text>
+  <g stroke="#8eb2a5" stroke-width="1.5" fill="#fff">
+    <rect x="22" y="101" width="376" height="103" rx="16"/>
+    <rect x="22" y="216" width="376" height="103" rx="16"/>
+    <rect x="22" y="331" width="376" height="103" rx="16"/>
+  </g>
+  <g stroke="#246958" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M43 125h43v42H43zM64 125v42M43 146h43"/>
+    <path d="M65 241c-7 12-17 18-17 29a17 17 0 0 0 34 0c0-11-10-17-17-29z"/>
+    <circle cx="65" cy="381" r="20"/><circle cx="65" cy="381" r="11"/>
+  </g>
+  <text x="105" y="143" font-size="25" font-weight="700">普通の窓ガラス</text>
+  <text x="105" y="177" font-size="22">まず水と清潔な布</text>
+  <text x="105" y="258" font-size="25" font-weight="700">浴室の白い跡</text>
+  <text x="105" y="292" font-size="22">素材が不明なら保留</text>
+  <text x="105" y="373" font-size="25" font-weight="700">食器を洗う</text>
+  <text x="105" y="407" font-size="22">手洗いか食洗機か確認</text>
+</g>
+</svg>

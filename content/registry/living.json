@@ -11446,7 +11446,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-11-29",
-    "updated_at": "2026-12-26",
+    "updated_at": "2027-01-01",
     "last_verified": "2026-12-26",
     "next_review": "2027-01-15",
     "canonical_url": "/germany/ja/living/dm-action-year-end-cleaning/",
@@ -11536,6 +11536,14 @@
       {
         "title": "Action デュッセルドルフ・ビルク店",
         "url": "https://www.action.com/de-de/laden/dusseldorf-bilk-aachener-stasse-70/"
+      },
+      {
+        "title": "ドイツ連邦環境庁｜中身を使い切った包装と使い残しの分別",
+        "url": "https://www.umweltbundesamt.de/themen/abfall-ressourcen/produktverantwortung-in-der-abfallwirtschaft/verpackungen/fragen-antworten-verpackungen-verpackungsabfaelle"
+      },
+      {
+        "title": "デュッセルドルフ市｜有害ごみの回収と地区別の日程",
+        "url": "https://www.duesseldorf.de/umweltamt/umwelt-und-verbraucherthemen-von-a-z/abfall/schadstoffe/"
       }
     ]
   },

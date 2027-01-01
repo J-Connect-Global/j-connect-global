@@ -7,7 +7,7 @@ summary: "浴室の水垢、窓の拭き筋、食器の洗い物に、今ある�
 status: "published"
 published: true
 published_at: "2026-11-29"
-updated_at: "2026-12-26"
+updated_at: "2027-01-01"
 last_verified: "2026-12-26"
 next_review: "2027-01-15"
 canonical_url: "/germany/ja/living/dm-action-year-end-cleaning/"
@@ -47,6 +47,10 @@ official_sources:
     url: "https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66"
   - title: "Action デュッセルドルフ・ビルク店"
     url: "https://www.action.com/de-de/laden/dusseldorf-bilk-aachener-stasse-70/"
+  - title: "ドイツ連邦環境庁｜中身を使い切った包装と使い残しの分別"
+    url: "https://www.umweltbundesamt.de/themen/abfall-ressourcen/produktverantwortung-in-der-abfallwirtschaft/verpackungen/fragen-antworten-verpackungen-verpackungsabfaelle"
+  - title: "デュッセルドルフ市｜有害ごみの回収と地区別の日程"
+    url: "https://www.duesseldorf.de/umweltamt/umwelt-und-verbraucherthemen-von-a-z/abfall/schadstoffe/"
 
 ---
 
@@ -76,6 +80,18 @@ official_sources:
 台所だけなら、食器用洗剤にクロス3枚組を足して€1.94、無香料なら€2.24。浴室用にすでに3枚組を選んだなら、台所用に1枚取り分ければ、もう一袋は要りません。
 
 年末に掃除用品をそろえるときは、汚れだけでなく掃除する面の素材を確認してから選びましょう。製品の指示と注意表示を読み、異なる洗剤を混ぜないでください。目立たない場所で使用できるか確認すると素材を傷めにくくなります。
+
+## 買う前に、汚れと素材を見分ける
+
+引っ越し先でドイツ語の洗剤を初めてそろえるなら、まず床や壁の洗剤より、何の面を何のために洗うかを決めると選びやすくなります。同じ白い跡でも、水が乾いた浴室の跡と、窓を拭いた直後に浮く筋では対処が変わります。下の図で最初の一手を選び、洗剤が必要になったときだけ商品表に戻ってください。
+
+![清掃する面と汚れで分ける判断図。普通の窓は水と布、浴室は素材表示を確認、食器は洗い方に合う洗剤を選ぶ](/assets/images/living/cleaning-surface-decisions-20270101.svg "掃除前の判断例。コーティングや傷みがある面は、製品の指示と設備の取扱説明書を先に確認します。")
+
+### 買わずに済むものを実際に減らす
+
+たとえば、窓に指紋が一つ、浴室の棚の近くに白い跡があり、台所には使いかけの手洗い用洗剤があるとします。先に窓の一部分を水と清潔な布で拭き、乾いて跡が消えたらガラス洗剤を買い物メモから外せます。浴室は棚と壁を別々に確認します。棚の素材が分からなければ、浴室洗剤の購入はいったん保留。洗剤が残っている台所は、今の容器の用途を確かめれば、香料の違いを比較するのは次の補充で間に合います。
+
+布を洗う前に、どこで使ったかが分かる置き方を決めます。たとえば窓の仕上げ用を一枚だけ乾いたまま確保し、浴室と台所は別にします。色違いなら、乾いた布の置き場に「窓」「浴室」「台所」と書いておくと、同じ袋を分けても次に誰が使うか迷いません。布の色には業界共通の用途があるわけではないので、家の中で分かる組み合わせで十分です。
 
 ## あなたはどのケース？｜売り場で見分ける7品
 
@@ -164,6 +180,12 @@ Actionの目地ブラシはゴムの持ち手付きで、表示は27 cm。これ
 - 窓拭きセットのボトルが空でも、別の洗剤を小分けしません。注意事項を読める元の容器のまま、子どもの手の届かないところに保管します。使った布は場所別に分け、洗って広げて乾かします。
 - 手洗い用の食器洗剤は食洗機には使えません。食洗機には機器の取扱説明書に合った「Maschinengeschirrspülmittel」を選びます。
 
+### 使い残しと空き容器を片付ける
+
+片付けの最後に、使える状態の洗剤、処分したい中身入りの容器、使い切った容器を分けます。中身を除くために洗剤を排水口へ流したり、まとめて別のボトルに移したりしないでください。中身の残った製品は、ラベルにある製品名と注意表示を手掛かりに、市区町村のごみ相談・分別検索で扱いを確認します。たとえばデュッセルドルフ市は、回収施設とAWISTA Kommunalの少量向け移動回収を案内しています。市の電子ごみカレンダーで地区の回収場所・日時を探し、自分の容器が対象かも持ち込む前に確認します。
+
+連邦環境庁によると、普段どおり使い切った包装は、包装を捨てるためだけにすすぐ必要はありません。中身がまとまって残っている場合や、注意表示から扱いを判断できない場合は、空き容器の分別に進む前に地域の窓口に確認してください。
+
 ## そのまま使えるドイツ語
 
 :::article-info
@@ -197,3 +219,5 @@ dmのシャドウ通り店（Schadowstraße 64–66）は通常、月〜土曜8�
 - [ボッシュ｜食洗機用洗剤の選び方（取扱説明書15ページ、PDF）](https://media3.bosch-home.com/Documents/9000006533_B.pdf#page=15)（2026年12月15日確認）
 - [dm デュッセルドルフ・シャドウ通り店](https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66)（2026年12月15日確認）
 - [Action デュッセルドルフ・ビルク店](https://www.action.com/de-de/laden/dusseldorf-bilk-aachener-stasse-70/)（2026年12月15日確認）
+- [ドイツ連邦環境庁｜中身を使い切った包装と使い残しの分別](https://www.umweltbundesamt.de/themen/abfall-ressourcen/produktverantwortung-in-der-abfallwirtschaft/verpackungen/fragen-antworten-verpackungen-verpackungsabfaelle)（2027年1月1日確認）
+- [デュッセルドルフ市｜有害ごみの回収と地区別の日程](https://www.duesseldorf.de/umweltamt/umwelt-und-verbraucherthemen-von-a-z/abfall/schadstoffe/)（2027年1月1日確認）

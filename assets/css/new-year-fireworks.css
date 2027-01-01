@@ -1,12 +1,27 @@
-.new-year-fireworks-canvas {
+.new-year-fireworks-layer {
   position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1100;
+  isolation: isolate;
+}
+.new-year-fireworks-veil,
+.new-year-fireworks-canvas {
+  position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   pointer-events: none;
-  z-index: 1100;
 }
-.new-year-fireworks-button {
+.new-year-fireworks-veil {
+  opacity: 0;
+  background: radial-gradient(ellipse at 50% 40%, rgba(3, 10, 26, .92) 0%, rgba(5, 15, 33, .85) 48%, rgba(7, 14, 28, .73) 100%);
+}
+[data-theme="dark"] .new-year-fireworks-veil {
+  background: radial-gradient(ellipse at 50% 40%, rgba(2, 8, 24, .64), rgba(0, 6, 20, .37));
+}
+.new-year-fireworks-button,
+.new-year-fireworks-dismiss {
   appearance: none;
   font: inherit;
   font-size: .82rem;
@@ -20,16 +35,29 @@
   cursor: pointer;
 }
 .new-year-fireworks-button:hover { background: #ffebaf; }
-.new-year-fireworks-button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.new-year-fireworks-button:focus-visible,
+.new-year-fireworks-dismiss:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 [data-theme="dark"] .new-year-fireworks-button {
   color: #ffe4a3;
   background: #352a1a;
   border-color: #9c793c;
 }
 [data-theme="dark"] .new-year-fireworks-button:hover { background: #4a391d; }
+.new-year-fireworks-dismiss {
+  position: absolute;
+  pointer-events: auto;
+  bottom: max(22px, env(safe-area-inset-bottom));
+  left: max(16px, env(safe-area-inset-left));
+  min-height: 44px;
+  padding: .55rem 1rem;
+  background: rgba(13, 23, 41, .94);
+  color: #fff1c8;
+  border-color: rgba(255, 224, 143, .66);
+}
+.new-year-fireworks-dismiss:hover { background: #26364e; }
 @media (max-width: 700px) {
   .new-year-fireworks-button { min-height: 44px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .new-year-fireworks-canvas, .new-year-fireworks-button { display: none !important; }
+  .new-year-fireworks-layer, .new-year-fireworks-button { display: none !important; }
 }

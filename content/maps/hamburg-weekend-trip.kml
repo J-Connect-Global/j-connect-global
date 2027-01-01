@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Hamburg Highlights · J-Connect</name>
+    <description><![CDATA[<p>本文の番号に対応した地点です。These numbered pins match the JA/EN guides. Not a turn-by-turn route.</p><p>Coordinates from the existing route data (recorded verification: 2026-12-15); © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>]]></description>
+    <Placemark>
+      <name>① Hamburg Hbf</name>
+      <description><![CDATA[<p>① ハンブルク中央駅｜駅のホールで街の中心へ向かう出口を探す</p><p>1. Hamburg Hauptbahnhof – finding the city centre exit</p><p><a href="https://j-connect-global.com/germany/ja/living/hamburg-weekend-trip/#1-%E3%83%8F%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF%E4%B8%AD%E5%A4%AE%E9%A7%85-%E9%A7%85%E3%81%AE%E3%83%9B%E3%83%BC%E3%83%AB%E3%81%A7%E8%A1%97%E3%81%AE%E4%B8%AD%E5%BF%83%E3%81%B8%E5%90%91%E3%81%8B%E3%81%86%E5%87%BA%E5%8F%A3%E3%82%92%E6%8E%A2%E3%81%99">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/hamburg-weekend-trip/#1-%E3%83%8F%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF%E4%B8%AD%E5%A4%AE%E9%A7%85-%E9%A7%85%E3%81%AE%E3%83%9B%E3%83%BC%E3%83%AB%E3%81%A7%E8%A1%97%E3%81%AE%E4%B8%AD%E5%BF%83%E3%81%B8%E5%90%91%E3%81%8B%E3%81%86%E5%87%BA%E5%8F%A3%E3%82%92%E6%8E%A2%E3%81%99">English guide</a></p><p><a href="https://www.openstreetmap.org/way/137538320">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>10.0068238,53.5529765,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Binnenalster</name>
+      <description><![CDATA[<p>② 内アルスター湖畔｜白いアーチをたどって市庁舎へ</p><p>2. Binnenalster – follow the white arches to the town hall</p><p><a href="https://j-connect-global.com/germany/ja/living/hamburg-weekend-trip/#2-%E5%86%85%E3%82%A2%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E6%B9%96%E7%95%94-%E7%99%BD%E3%81%84%E3%82%A2%E3%83%BC%E3%83%81%E3%82%92%E3%81%9F%E3%81%A9%E3%81%A3%E3%81%A6%E5%B8%82%E5%BA%81%E8%88%8E%E3%81%B8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/hamburg-weekend-trip/#2-%E5%86%85%E3%82%A2%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E6%B9%96%E7%95%94-%E7%99%BD%E3%81%84%E3%82%A2%E3%83%BC%E3%83%81%E3%82%92%E3%81%9F%E3%81%A9%E3%81%A3%E3%81%A6%E5%B8%82%E5%BA%81%E8%88%8E%E3%81%B8">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/6693624">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>9.9940487,53.5526115,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Rathaus</name>
+      <description><![CDATA[<p>③ 市庁舎｜漁師と造船職人を窓の上に探す</p><p>3. Town Hall – find the fisherman and the shipbuilder</p><p><a href="https://j-connect-global.com/germany/ja/living/hamburg-weekend-trip/#3-%E5%B8%82%E5%BA%81%E8%88%8E-%E6%BC%81%E5%B8%AB%E3%81%A8%E9%80%A0%E8%88%B9%E8%81%B7%E4%BA%BA%E3%82%92%E7%AA%93%E3%81%AE%E4%B8%8A%E3%81%AB%E6%8E%A2%E3%81%99">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/hamburg-weekend-trip/#3-%E5%B8%82%E5%BA%81%E8%88%8E-%E6%BC%81%E5%B8%AB%E3%81%A8%E9%80%A0%E8%88%B9%E8%81%B7%E4%BA%BA%E3%82%92%E7%AA%93%E3%81%AE%E4%B8%8A%E3%81%AB%E6%8E%A2%E3%81%99">English guide</a></p><p><a href="https://www.openstreetmap.org/way/142944431">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>9.9923709,53.5504081,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Speicherstadtmuseum</name>
+      <description><![CDATA[<p>④ 倉庫街博物館の周辺｜運河に面した扉は何のため？</p><p>4. Around the Speicherstadtmuseum – why do the doors face the canal?</p><p><a href="https://j-connect-global.com/germany/ja/living/hamburg-weekend-trip/#4-%E5%80%89%E5%BA%AB%E8%A1%97%E5%8D%9A%E7%89%A9%E9%A4%A8%E3%81%AE%E5%91%A8%E8%BE%BA-%E9%81%8B%E6%B2%B3%E3%81%AB%E9%9D%A2%E3%81%97%E3%81%9F%E6%89%89%E3%81%AF%E4%BD%95%E3%81%AE%E3%81%9F%E3%82%81">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/hamburg-weekend-trip/#4-%E5%80%89%E5%BA%AB%E8%A1%97%E5%8D%9A%E7%89%A9%E9%A4%A8%E3%81%AE%E5%91%A8%E8%BE%BA-%E9%81%8B%E6%B2%B3%E3%81%AB%E9%9D%A2%E3%81%97%E3%81%9F%E6%89%89%E3%81%AF%E4%BD%95%E3%81%AE%E3%81%9F%E3%82%81">English guide</a></p><p><a href="https://www.openstreetmap.org/node/302710293">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>9.9875264,53.543075,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Elbphilharmonie</name>
+      <description><![CDATA[<p>⑤ エルプフィルハーモニー｜倉庫とガラスの間に上がる</p><p>5. Elbphilharmonie – between the brick warehouse and the glass</p><p><a href="https://j-connect-global.com/germany/ja/living/hamburg-weekend-trip/#5-%E3%82%A8%E3%83%AB%E3%83%97%E3%83%95%E3%82%A3%E3%83%AB%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%8B%E3%83%BC-%E5%80%89%E5%BA%AB%E3%81%A8%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%AE%E9%96%93%E3%81%AB%E4%B8%8A%E3%81%8C%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/hamburg-weekend-trip/#5-%E3%82%A8%E3%83%AB%E3%83%97%E3%83%95%E3%82%A3%E3%83%AB%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%8B%E3%83%BC-%E5%80%89%E5%BA%AB%E3%81%A8%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%AE%E9%96%93%E3%81%AB%E4%B8%8A%E3%81%8C%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/way/24981342">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>9.9841054,53.5412491,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑥ Landungsbrücken</name>
+      <description><![CDATA[<p>⑥ ランドゥングスブリュッケン｜62番のフェリー乗り場</p><p>6. Landungsbrücken – where to board ferry 62</p><p><a href="https://j-connect-global.com/germany/ja/living/hamburg-weekend-trip/#6-%E3%83%A9%E3%83%B3%E3%83%89%E3%82%A5%E3%83%B3%E3%82%B0%E3%82%B9%E3%83%96%E3%83%AA%E3%83%A5%E3%83%83%E3%82%B1%E3%83%B3-62%E7%95%AA%E3%81%AE%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC%E4%B9%97%E3%82%8A%E5%A0%B4">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/hamburg-weekend-trip/#6-%E3%83%A9%E3%83%B3%E3%83%89%E3%82%A5%E3%83%B3%E3%82%B0%E3%82%B9%E3%83%96%E3%83%AA%E3%83%A5%E3%83%83%E3%82%B1%E3%83%B3-62%E7%95%AA%E3%81%AE%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC%E4%B9%97%E3%82%8A%E5%A0%B4">English guide</a></p><p><a href="https://www.openstreetmap.org/node/7503774437">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>9.9698458,53.5450752,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑦ Park Fiction</name>
+      <description><![CDATA[<p>⑦ パーク・フィクション｜ザンクト・パウリの住民が残した水辺</p><p>7. Park Fiction – a stretch of waterfront saved by St Pauli residents</p><p><a href="https://j-connect-global.com/germany/ja/living/hamburg-weekend-trip/#7-%E3%83%91%E3%83%BC%E3%82%AF-%E3%83%95%E3%82%A3%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B6%E3%83%B3%E3%82%AF%E3%83%88-%E3%83%91%E3%82%A6%E3%83%AA%E3%81%AE%E4%BD%8F%E6%B0%91%E3%81%8C%E6%AE%8B%E3%81%97%E3%81%9F%E6%B0%B4%E8%BE%BA">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/hamburg-weekend-trip/#7-%E3%83%91%E3%83%BC%E3%82%AF-%E3%83%95%E3%82%A3%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B6%E3%83%B3%E3%82%AF%E3%83%88-%E3%83%91%E3%82%A6%E3%83%AA%E3%81%AE%E4%BD%8F%E6%B0%91%E3%81%8C%E6%AE%8B%E3%81%97%E3%81%9F%E6%B0%B4%E8%BE%BA">English guide</a></p><p><a href="https://www.openstreetmap.org/node/442010897">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>9.9570813,53.5461929,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

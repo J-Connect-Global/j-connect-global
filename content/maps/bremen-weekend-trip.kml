@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Bremen Highlights · J-Connect</name>
+    <description><![CDATA[<p>本文の番号に対応した地点です。These numbered pins match the JA/EN guides. Not a turn-by-turn route.</p><p>Coordinates from the existing route data (recorded verification: 2026-12-15); © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>]]></description>
+    <Placemark>
+      <name>① Bremen Hbf</name>
+      <description><![CDATA[<p>① ブレーメン中央駅｜正面の紋章を見て旧市街へ</p><p>1. Bremen Hauptbahnhof – a clue on the station façade</p><p><a href="https://j-connect-global.com/germany/ja/living/bremen-weekend-trip/#1-%E3%83%96%E3%83%AC%E3%83%BC%E3%83%A1%E3%83%B3%E4%B8%AD%E5%A4%AE%E9%A7%85-%E6%AD%A3%E9%9D%A2%E3%81%AE%E7%B4%8B%E7%AB%A0%E3%82%92%E8%A6%8B%E3%81%A6%E6%97%A7%E5%B8%82%E8%A1%97%E3%81%B8">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/bremen-weekend-trip/#1-%E3%83%96%E3%83%AC%E3%83%BC%E3%83%A1%E3%83%B3%E4%B8%AD%E5%A4%AE%E9%A7%85-%E6%AD%A3%E9%9D%A2%E3%81%AE%E7%B4%8B%E7%AB%A0%E3%82%92%E8%A6%8B%E3%81%A6%E6%97%A7%E5%B8%82%E8%A1%97%E3%81%B8">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/3340527">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>8.8135223,53.0831259,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Marktplatz</name>
+      <description><![CDATA[<p>② 市場広場｜長さ41.5メートルの広間が上下に二つ</p><p>2. Marktplatz – two halls, each 41.5 metres long</p><p><a href="https://j-connect-global.com/germany/ja/living/bremen-weekend-trip/#2-%E5%B8%82%E5%A0%B4%E5%BA%83%E5%A0%B4-%E9%95%B7%E3%81%9541-5%E3%83%A1%E3%83%BC%E3%83%88%E3%83%AB%E3%81%AE%E5%BA%83%E9%96%93%E3%81%8C%E4%B8%8A%E4%B8%8B%E3%81%AB%E4%BA%8C%E3%81%A4">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/bremen-weekend-trip/#2-%E5%B8%82%E5%A0%B4%E5%BA%83%E5%A0%B4-%E9%95%B7%E3%81%9541-5%E3%83%A1%E3%83%BC%E3%83%88%E3%83%AB%E3%81%AE%E5%BA%83%E9%96%93%E3%81%8C%E4%B8%8A%E4%B8%8B%E3%81%AB%E4%BA%8C%E3%81%A4">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/3316885">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>8.8071333,53.0755944,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Böttcherstraße</name>
+      <description><![CDATA[<p>③ ベットヒャー通り｜屋根の間に30個の磁器の鐘</p><p>3. Böttcherstraße – 30 porcelain bells between the rooftops</p><p><a href="https://j-connect-global.com/germany/ja/living/bremen-weekend-trip/#3-%E3%83%99%E3%83%83%E3%83%88%E3%83%92%E3%83%A3%E3%83%BC%E9%80%9A%E3%82%8A-%E5%B1%8B%E6%A0%B9%E3%81%AE%E9%96%93%E3%81%AB30%E5%80%8B%E3%81%AE%E7%A3%81%E5%99%A8%E3%81%AE%E9%90%98">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/bremen-weekend-trip/#3-%E3%83%99%E3%83%83%E3%83%88%E3%83%92%E3%83%A3%E3%83%BC%E9%80%9A%E3%82%8A-%E5%B1%8B%E6%A0%B9%E3%81%AE%E9%96%93%E3%81%AB30%E5%80%8B%E3%81%AE%E7%A3%81%E5%99%A8%E3%81%AE%E9%90%98">English guide</a></p><p><a href="https://www.openstreetmap.org/way/165241891">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>8.805789,53.0750714,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Schlachte</name>
+      <description><![CDATA[<p>④ シュラハテ｜川辺の二つの高さを歩く</p><p>4. Schlachte – two levels along the Weser</p><p><a href="https://j-connect-global.com/germany/ja/living/bremen-weekend-trip/#4-%E3%82%B7%E3%83%A5%E3%83%A9%E3%83%8F%E3%83%86-%E5%B7%9D%E8%BE%BA%E3%81%AE%E4%BA%8C%E3%81%A4%E3%81%AE%E9%AB%98%E3%81%95%E3%82%92%E6%AD%A9%E3%81%8F">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/bremen-weekend-trip/#4-%E3%82%B7%E3%83%A5%E3%83%A9%E3%83%8F%E3%83%86-%E5%B7%9D%E8%BE%BA%E3%81%AE%E4%BA%8C%E3%81%A4%E3%81%AE%E9%AB%98%E3%81%95%E3%82%92%E6%AD%A9%E3%81%8F">English guide</a></p><p><a href="https://www.openstreetmap.org/way/4020305">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>8.8013392,53.0769028,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Schnoor</name>
+      <description><![CDATA[<p>⑤ シュノーア地区｜三つの階を合わせて43平方メートルの宿</p><p>5. Schnoor – a hotel with 43 square metres across three floors</p><p><a href="https://j-connect-global.com/germany/ja/living/bremen-weekend-trip/#5-%E3%82%B7%E3%83%A5%E3%83%8E%E3%83%BC%E3%82%A2%E5%9C%B0%E5%8C%BA-%E4%B8%89%E3%81%A4%E3%81%AE%E9%9A%8E%E3%82%92%E5%90%88%E3%82%8F%E3%81%9B%E3%81%A643%E5%B9%B3%E6%96%B9%E3%83%A1%E3%83%BC%E3%83%88%E3%83%AB%E3%81%AE%E5%AE%BF">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/bremen-weekend-trip/#5-%E3%82%B7%E3%83%A5%E3%83%8E%E3%83%BC%E3%82%A2%E5%9C%B0%E5%8C%BA-%E4%B8%89%E3%81%A4%E3%81%AE%E9%9A%8E%E3%82%92%E5%90%88%E3%82%8F%E3%81%9B%E3%81%A643%E5%B9%B3%E6%96%B9%E3%83%A1%E3%83%BC%E3%83%88%E3%83%AB%E3%81%AE%E5%AE%BF">English guide</a></p><p><a href="https://www.openstreetmap.org/way/15515629">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>8.8096549,53.0728204,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑥ Kunsthalle</name>
+      <description><![CDATA[<p>⑥ ブレーメン美術館｜もう一度、犬の姿を探す</p><p>6. Kunsthalle Bremen – look for another dog</p><p><a href="https://j-connect-global.com/germany/ja/living/bremen-weekend-trip/#6-%E3%83%96%E3%83%AC%E3%83%BC%E3%83%A1%E3%83%B3%E7%BE%8E%E8%A1%93%E9%A4%A8-%E3%82%82%E3%81%86%E4%B8%80%E5%BA%A6-%E7%8A%AC%E3%81%AE%E5%A7%BF%E3%82%92%E6%8E%A2%E3%81%99">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/bremen-weekend-trip/#6-%E3%83%96%E3%83%AC%E3%83%BC%E3%83%A1%E3%83%B3%E7%BE%8E%E8%A1%93%E9%A4%A8-%E3%82%82%E3%81%86%E4%B8%80%E5%BA%A6-%E7%8A%AC%E3%81%AE%E5%A7%BF%E3%82%92%E6%8E%A2%E3%81%99">English guide</a></p><p><a href="https://www.openstreetmap.org/way/192685359">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>8.8134609,53.072758,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑦ Übersee-Museum</name>
+      <description><![CDATA[<p>⑦ 海外博物館｜収蔵品がたどった道を駅前で知る</p><p>7. Übersee-Museum – how the collection reached Bremen</p><p><a href="https://j-connect-global.com/germany/ja/living/bremen-weekend-trip/#7-%E6%B5%B7%E5%A4%96%E5%8D%9A%E7%89%A9%E9%A4%A8-%E5%8F%8E%E8%94%B5%E5%93%81%E3%81%8C%E3%81%9F%E3%81%A9%E3%81%A3%E3%81%9F%E9%81%93%E3%82%92%E9%A7%85%E5%89%8D%E3%81%A7%E7%9F%A5%E3%82%8B">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/bremen-weekend-trip/#7-%E6%B5%B7%E5%A4%96%E5%8D%9A%E7%89%A9%E9%A4%A8-%E5%8F%8E%E8%94%B5%E5%93%81%E3%81%8C%E3%81%9F%E3%81%A9%E3%81%A3%E3%81%9F%E9%81%93%E3%82%92%E9%A7%85%E5%89%8D%E3%81%A7%E7%9F%A5%E3%82%8B">English guide</a></p><p><a href="https://www.openstreetmap.org/way/247135794">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>8.810574,53.0833909,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

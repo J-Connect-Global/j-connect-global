@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Bad Wildungen Highlights · J-Connect</name>
+    <description><![CDATA[<p>本文の番号に対応した地点です。These numbered pins match the JA/EN guides. Not a turn-by-turn route.</p><p>Coordinates from the existing route data (recorded verification: 2026-12-15); © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>]]></description>
+    <Placemark>
+      <name>① Bahnhof Bad Wildungen</name>
+      <description><![CDATA[<p>① バート・ヴィルドゥンゲン駅｜坂の上までバスを使うなら</p><p>① Bad Wildungen station • Bus options for the climb</p><p><a href="https://j-connect-global.com/germany/ja/living/bad-wildungen-weekend-trip/#1-%E3%83%90%E3%83%BC%E3%83%88-%E3%83%B4%E3%82%A3%E3%83%AB%E3%83%89%E3%82%A5%E3%83%B3%E3%82%B2%E3%83%B3%E9%A7%85-%E5%9D%82%E3%81%AE%E4%B8%8A%E3%81%BE%E3%81%A7%E3%83%90%E3%82%B9%E3%82%92%E4%BD%BF%E3%81%86%E3%81%AA%E3%82%89">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/bad-wildungen-weekend-trip/#1-%E3%83%90%E3%83%BC%E3%83%88-%E3%83%B4%E3%82%A3%E3%83%AB%E3%83%89%E3%82%A5%E3%83%B3%E3%82%B2%E3%83%B3%E9%A7%85-%E5%9D%82%E3%81%AE%E4%B8%8A%E3%81%BE%E3%81%A7%E3%83%90%E3%82%B9%E3%82%92%E4%BD%BF%E3%81%86%E3%81%AA%E3%82%89">English guide</a></p><p><a href="https://www.openstreetmap.org/node/3986945668">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>9.136463,51.119607,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>② Evangelische Stadtkirche</name>
+      <description><![CDATA[<p>② 旧市街と市教会｜金色の祭壇画に眼鏡を探す</p><p>② Old town and Stadtkirche • A pair of spectacles amid the gold</p><p><a href="https://j-connect-global.com/germany/ja/living/bad-wildungen-weekend-trip/#2-%E6%97%A7%E5%B8%82%E8%A1%97%E3%81%A8%E5%B8%82%E6%95%99%E4%BC%9A-%E9%87%91%E8%89%B2%E3%81%AE%E7%A5%AD%E5%A3%87%E7%94%BB%E3%81%AB%E7%9C%BC%E9%8F%A1%E3%82%92%E6%8E%A2%E3%81%99">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/bad-wildungen-weekend-trip/#2-%E6%97%A7%E5%B8%82%E8%A1%97%E3%81%A8%E5%B8%82%E6%95%99%E4%BC%9A-%E9%87%91%E8%89%B2%E3%81%AE%E7%A5%AD%E5%A3%87%E7%94%BB%E3%81%AB%E7%9C%BC%E9%8F%A1%E3%82%92%E6%8E%A2%E3%81%99">English guide</a></p><p><a href="https://www.openstreetmap.org/relation/17931608">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>9.123353,51.119658,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>③ Touristinformation / Brunnenallee</name>
+      <description><![CDATA[<p>③ ブルンネンアレー｜城壁の外へ延びた町</p><p>③ Brunnenallee • How the town outgrew its walls</p><p><a href="https://j-connect-global.com/germany/ja/living/bad-wildungen-weekend-trip/#3-%E3%83%96%E3%83%AB%E3%83%B3%E3%83%8D%E3%83%B3%E3%82%A2%E3%83%AC%E3%83%BC-%E5%9F%8E%E5%A3%81%E3%81%AE%E5%A4%96%E3%81%B8%E5%BB%B6%E3%81%B3%E3%81%9F%E7%94%BA">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/bad-wildungen-weekend-trip/#3-%E3%83%96%E3%83%AB%E3%83%B3%E3%83%8D%E3%83%B3%E3%82%A2%E3%83%AC%E3%83%BC-%E5%9F%8E%E5%A3%81%E3%81%AE%E5%A4%96%E3%81%B8%E5%BB%B6%E3%81%B3%E3%81%9F%E7%94%BA">English guide</a></p><p><a href="https://www.openstreetmap.org/way/445986747">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>9.118268,51.118159,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>④ Wandelhalle / Kurpark</name>
+      <description><![CDATA[<p>④ ヴァンデルハレと療養公園｜歩きながら水を飲んだ回廊</p><p>④ Wandelhalle and Kurpark • Why a spring needed a promenade</p><p><a href="https://j-connect-global.com/germany/ja/living/bad-wildungen-weekend-trip/#4-%E3%83%B4%E3%82%A1%E3%83%B3%E3%83%87%E3%83%AB%E3%83%8F%E3%83%AC%E3%81%A8%E7%99%82%E9%A4%8A%E5%85%AC%E5%9C%92-%E6%AD%A9%E3%81%8D%E3%81%AA%E3%81%8C%E3%82%89%E6%B0%B4%E3%82%92%E9%A3%B2%E3%82%93%E3%81%A0%E5%9B%9E%E5%BB%8A">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/bad-wildungen-weekend-trip/#4-%E3%83%B4%E3%82%A1%E3%83%B3%E3%83%87%E3%83%AB%E3%83%8F%E3%83%AC%E3%81%A8%E7%99%82%E9%A4%8A%E5%85%AC%E5%9C%92-%E6%AD%A9%E3%81%8D%E3%81%AA%E3%81%8C%E3%82%89%E6%B0%B4%E3%82%92%E9%A3%B2%E3%82%93%E3%81%A0%E5%9B%9E%E5%BB%8A">English guide</a></p><p><a href="https://www.openstreetmap.org/node/4517325194">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>9.100929,51.111902,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑤ Schloss Friedrichstein</name>
+      <description><![CDATA[<p>⑤ フリードリヒシュタイン城｜二日目に丘を上るなら</p><p>⑤ Friedrichstein Castle • A second morning on the hill</p><p><a href="https://j-connect-global.com/germany/ja/living/bad-wildungen-weekend-trip/#5-%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3%E5%9F%8E-%E4%BA%8C%E6%97%A5%E7%9B%AE%E3%81%AB%E4%B8%98%E3%82%92%E4%B8%8A%E3%82%8B%E3%81%AA%E3%82%89">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/bad-wildungen-weekend-trip/#5-%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3%E5%9F%8E-%E4%BA%8C%E6%97%A5%E7%9B%AE%E3%81%AB%E4%B8%98%E3%82%92%E4%B8%8A%E3%82%8B%E3%81%AA%E3%82%89">English guide</a></p><p><a href="https://www.openstreetmap.org/node/7707202352">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>9.128018,51.124312,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>⑥ Helenenquelle</name>
+      <description><![CDATA[<p>⑥ ヘレーネの泉｜二日目に森を選ぶなら</p><p>⑥ Helenenquelle • A second morning by a woodland stream</p><p><a href="https://j-connect-global.com/germany/ja/living/bad-wildungen-weekend-trip/#6-%E3%83%98%E3%83%AC%E3%83%BC%E3%83%8D%E3%81%AE%E6%B3%89-%E4%BA%8C%E6%97%A5%E7%9B%AE%E3%81%AB%E6%A3%AE%E3%82%92%E9%81%B8%E3%81%B6%E3%81%AA%E3%82%89">日本語のガイド</a> · <a href="https://j-connect-global.com/germany/en/living/bad-wildungen-weekend-trip/#6-%E3%83%98%E3%83%AC%E3%83%BC%E3%83%8D%E3%81%AE%E6%B3%89-%E4%BA%8C%E6%97%A5%E7%9B%AE%E3%81%AB%E6%A3%AE%E3%82%92%E9%81%B8%E3%81%B6%E3%81%AA%E3%82%89">English guide</a></p><p><a href="https://www.openstreetmap.org/node/6703096880">Coordinate source: OpenStreetMap</a></p>]]></description>
+      <Point><coordinates>9.114275,51.099878,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

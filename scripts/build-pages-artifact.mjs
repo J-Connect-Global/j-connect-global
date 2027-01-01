@@ -1,4 +1,4 @@
-import { parse } from "parse5";
+import { parse, serialize } from "parse5";
 import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
@@ -135,6 +135,14 @@ async function compactStagedDiagrams(siteDir) {
   console.log("Staged SVG path whitespace saved " + saved + " bytes.");
 }
 
+// The news hub contains hundreds of repeated card attributes. Remove only
+// optional quotes around simple tokens; keep the bilingual search metadata.
+// Reject any change to the parsed document, including scripts and text nodes.
+function compactNewsHub(html) {
+  const compact = html.replace(/ (class|width|height|loading|datetime|data-[a-z-]+)="([A-Za-z0-9_-]+)"(?=[ >])/g, " $1=$2");
+  return serialize(parse(compact)) === serialize(parse(html)) ? compact : html;
+}
+
 export async function compactStagedArticles(siteDir) {
   let saved = 0, count = 0;
   for (const lang of ["ja", "en"]) {
@@ -152,10 +160,12 @@ export async function compactStagedArticles(siteDir) {
         if (!await existsType(file, "file")) continue;
         const html = await readFile(file, "utf8");
         if (!html.includes("<article") || html.includes("\uFFFD")) continue;
-        const compact = trimArticleIndentation(html);
+        const trimmed = trimArticleIndentation(html);
+        const compact = section === "events" && file === path.join(dir, "index.html")
+          ? compactNewsHub(trimmed) : trimmed;
         if (compact.length === html.length) continue;
         await writeFile(file, compact, "utf8");
-        saved += html.length - compact.length; // Only ASCII spaces and tabs removed.
+        saved += html.length - compact.length; // Only ASCII indentation and optional quotes removed.
         count++;
       }
     }

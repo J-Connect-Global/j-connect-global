@@ -99,114 +99,139 @@
     },
     {
       "slug": "amsterdam-weekend-trip",
-      "title": "アムステルダム中心部の基本ルート",
-      "alt": "Amsterdam Centraalから運河地区、Museumplein、Vondelparkを巡る観光案内図",
+      "title": "アムステルダム中心部の7地点",
+      "alt": "中央駅からダム広場、運河帯、ヨルダーン、美術館、公園の7地点を北を上にして示した位置関係図",
       "nodes": [
         {
           "id": "centraal",
           "label": "Amsterdam Centraal",
           "note": "到着地点",
-          "x": 710,
-          "y": 120,
+          "x": 449.9,
+          "y": 100.0,
           "latitude": 52.378901,
           "longitude": 4.9005805,
-          "source": "https://www.openstreetmap.org/node/4290854847"
+          "source": "https://www.openstreetmap.org/node/4290854847",
+          "number": 1
+        },
+        {
+          "id": "dam",
+          "label": "Dam",
+          "note": "旧市街の広場",
+          "x": 376.1,
+          "y": 187.8,
+          "latitude": 52.37312,
+          "longitude": 4.89261,
+          "source": "https://www.openstreetmap.org/way/94756489",
+          "number": 2,
+          "representative_coordinate_source": "https://mapcarta.com/26206444"
         },
         {
           "id": "canal",
-          "label": "Canal Belt",
-          "note": "運河を南へ",
-          "x": 449.1,
-          "y": 218.9,
+          "label": "Grachtengordel",
+          "note": "運河帯の目安地点",
+          "x": 303.0,
+          "y": 205.1,
           "latitude": 52.371979,
           "longitude": 4.8847268,
-          "source": "https://www.openstreetmap.org/way/222278733"
+          "source": "https://www.openstreetmap.org/way/222278733",
+          "number": 3
         },
         {
           "id": "jordaan",
           "label": "Jordaan",
-          "note": "西側の街歩き",
-          "x": 389.4,
-          "y": 169.8,
+          "note": "地区の目安地点",
+          "x": 269.4,
+          "y": 152.9,
           "latitude": 52.3754157,
           "longitude": 4.8810958,
-          "source": "https://www.openstreetmap.org/relation/12011952"
+          "source": "https://www.openstreetmap.org/relation/12011952",
+          "number": 4
         },
         {
-          "id": "nine",
-          "label": "De 9 Straatjes",
-          "note": "通り抜け",
-          "x": 453.5,
-          "y": 263.6,
-          "latitude": 52.3688508,
-          "longitude": 4.8849938,
-          "source": "https://www.openstreetmap.org/relation/17947340"
+          "id": "rijksmuseum",
+          "label": "Rijksmuseum",
+          "note": "一館を選ぶ",
+          "x": 305.5,
+          "y": 389.0,
+          "latitude": 52.35986,
+          "longitude": 4.885,
+          "source": "https://www.openstreetmap.org/way/29989787",
+          "number": 5,
+          "representative_coordinate_source": "https://mapcarta.com/26115248",
+          "optional": true
         },
         {
-          "id": "museum",
-          "label": "Museumplein",
-          "note": "予約施設は一つ",
-          "x": 396.7,
-          "y": 429,
-          "latitude": 52.3572706,
-          "longitude": 4.8815398,
-          "source": "https://www.openstreetmap.org/way/25965389"
+          "id": "vangogh",
+          "label": "Van Gogh Museum",
+          "note": "一館を選ぶ",
+          "x": 267.3,
+          "y": 409.1,
+          "latitude": 52.35854,
+          "longitude": 4.88088,
+          "source": "https://www.openstreetmap.org/relation/6577680",
+          "number": 6,
+          "representative_coordinate_source": "https://mapcarta.com/26115250",
+          "optional": true
         },
         {
           "id": "vondel",
           "label": "Vondelpark",
-          "note": "休憩の分岐",
-          "x": 110,
-          "y": 430,
-          "optional": true,
+          "note": "公園の目安地点",
+          "x": 112.0,
+          "y": 429.4,
           "latitude": 52.3571974,
           "longitude": 4.864119,
-          "source": "https://www.openstreetmap.org/relation/17080648"
+          "source": "https://www.openstreetmap.org/relation/17080648",
+          "number": 7,
+          "optional": true
         }
       ],
       "edges": [
         [
           "centraal",
+          "dam"
+        ],
+        [
+          "dam",
           "canal"
         ],
         [
           "canal",
           "jordaan"
-        ],
-        [
-          "jordaan",
-          "nine"
-        ],
-        [
-          "nine",
-          "museum"
         ]
       ],
       "optionalEdges": [
         [
-          "museum",
+          "rijksmuseum",
+          "vondel"
+        ],
+        [
+          "vangogh",
           "vondel"
         ]
       ],
       "illustration": {
-        "asset": "/assets/images/living/amsterdam-weekend-trip-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "asset": "/assets/images/living/amsterdam-weekend-location-20270101.webp",
+        "generated_at": "2027-01-01",
+        "style": "coordinate-based schematic; localized through article language and native place names",
+        "role": "numbered north-up local coordinate plot; no roads or route lines",
+        "editable_source": "/assets/images/living/amsterdam-weekend-location-20270101.svg"
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2027-01-01",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "data_license": "ODbL 1.0 (OpenStreetMap coordinate data)",
+        "data_license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "note": "7地点は2027-01-01にNominatimのOSM object検索・lookupで照合。①③④⑦は既存代表座標が一致、②⑤⑥のMapcarta代表座標はOSM objectのbounding box内。My Mapsドラフトの番号と代表点を保持。x/yは既存820×520の検証用座標、画像は同一倍率で位置をプロット。縮尺は直線距離の目安、道路や入口は示さない。"
       },
-      "asset": "/assets/images/living/amsterdam-weekend-trip-guide-map-v2.webp",
+      "asset": "/assets/images/living/amsterdam-weekend-location-20270101.webp",
       "asset_dimensions": {
         "width": 1440,
-        "height": 960
+        "height": 1456
       },
-      "caption": "アムステルダム1泊2日ルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "地点番号①〜⑦の位置関係。青は1日目、緑は2日目の候補です。現地の地名を示し、道路・正確な入口・徒歩経路は表示していません。縮尺は直線距離の目安。座標資料：OpenStreetMap contributors・Mapcarta（本文の位置資料参照）。"
     },
     {
       "slug": "berlin-weekend-trip",

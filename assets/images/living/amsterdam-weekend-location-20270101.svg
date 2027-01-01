@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="728" viewBox="0 0 720 728" lang="nl" xml:lang="nl" role="img" aria-labelledby="title desc">
+<title id="title">Amsterdam: 1–7</title><desc id="desc">Coordinate plot of seven representative points; north up. Not a route or exact entrances.</desc>
+<rect width="720" height="728" rx="18" fill="#f7fafc"/>
+<g font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" fill="#182a3d">
+<text x="35" y="47" font-size="30" font-weight="750" text-anchor="start" fill="#182a3d">Amsterdam: 1–7</text>
+<text x="35" y="83" font-size="25" font-weight="500" text-anchor="start" fill="#182a3d"></text>
+<rect x="34" y="100" width="652" height="550" rx="16" fill="#ffffff" stroke="#cfdde5" stroke-width="2"/>
+<path d="M75 100V650" stroke="#e8eef3" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M166 100V650" stroke="#e8eef3" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M257 100V650" stroke="#e8eef3" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M348 100V650" stroke="#e8eef3" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M439 100V650" stroke="#e8eef3" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M530 100V650" stroke="#e8eef3" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M621 100V650" stroke="#e8eef3" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M34 130H686" stroke="#e8eef3" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M34 221H686" stroke="#e8eef3" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M34 312H686" stroke="#e8eef3" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M34 403H686" stroke="#e8eef3" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M34 494H686" stroke="#e8eef3" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M34 585H686" stroke="#e8eef3" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M75 186V139 M65 154L75 138L85 154" fill="none" stroke="#526a80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="75" y="131" font-size="27" font-weight="700" text-anchor="middle" fill="#182a3d">N</text>
+<path d="M525 612V625H616V612" fill="none" stroke="#526a80" stroke-width="3" stroke-linecap="round"/>
+<text x="571" y="606" font-size="24" font-weight="500" text-anchor="middle" fill="#526a80">500 m</text>
+<circle cx="562.5" cy="160.0" r="19" fill="#1f5b87" stroke="#fff" stroke-width="3"/>
+<text x="562.5" y="169.0" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">1</text>
+<text x="585" y="133" font-size="25" font-weight="700" text-anchor="middle" fill="#1f5b87">Centraal</text>
+<circle cx="464.1" cy="277.0" r="19" fill="#1f5b87" stroke="#fff" stroke-width="3"/>
+<text x="464.1" y="286.0" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">2</text>
+<text x="494" y="283" font-size="25" font-weight="700" text-anchor="start" fill="#1f5b87">Dam</text>
+<path d="M366.6 300.1L356 339" stroke="#94a8b7" stroke-width="2" fill="none"/>
+<circle cx="366.6" cy="300.1" r="19" fill="#1f5b87" stroke="#fff" stroke-width="3"/>
+<text x="366.6" y="309.1" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">3</text>
+<text x="346" y="348" font-size="25" font-weight="700" text-anchor="end" fill="#1f5b87">Grachtengordel</text>
+<circle cx="321.8" cy="230.5" r="19" fill="#1f5b87" stroke="#fff" stroke-width="3"/>
+<text x="321.8" y="239.5" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">4</text>
+<text x="282" y="228" font-size="25" font-weight="700" text-anchor="end" fill="#1f5b87">Jordaan</text>
+<path d="M370.0 545.3L398 520" stroke="#94a8b7" stroke-width="2" fill="none"/>
+<circle cx="370.0" cy="545.3" r="19" fill="#287352" stroke="#fff" stroke-width="3"/>
+<text x="370.0" y="554.3" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">5</text>
+<text x="403" y="522" font-size="25" font-weight="700" text-anchor="start" fill="#287352">Rijksmuseum</text>
+<path d="M319.1 572.1L355 615" stroke="#94a8b7" stroke-width="2" fill="none"/>
+<circle cx="319.1" cy="572.1" r="19" fill="#287352" stroke="#fff" stroke-width="3"/>
+<text x="319.1" y="581.1" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">6</text>
+<text x="355" y="624" font-size="25" font-weight="700" text-anchor="middle" fill="#287352">Van Gogh Museum</text>
+<circle cx="112.0" cy="599.2" r="19" fill="#287352" stroke="#fff" stroke-width="3"/>
+<text x="112.0" y="608.2" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">7</text>
+<text x="126" y="642" font-size="25" font-weight="700" text-anchor="middle" fill="#287352">Vondelpark</text>
+<circle cx="430" cy="76" r="11" fill="#1f5b87"/>
+<text x="450" y="85" font-size="27" font-weight="650" text-anchor="start" fill="#182a3d">①–④</text>
+<circle cx="560" cy="76" r="11" fill="#287352"/>
+<text x="580" y="85" font-size="27" font-weight="650" text-anchor="start" fill="#182a3d">⑤–⑦</text>
+<text x="360" y="692" font-size="24" font-weight="500" text-anchor="middle" fill="#526a80">© OpenStreetMap contributors · Mapcarta</text>
+</g></svg>

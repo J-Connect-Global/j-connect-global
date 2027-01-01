@@ -1580,7 +1580,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-29",
-    "updated_at": "2026-12-27",
+    "updated_at": "2027-01-01",
     "last_verified": "2026-12-26",
     "tags": [
       "アムステルダム",
@@ -1606,11 +1606,15 @@
         "url": "https://www.gvb.nl/en/tourist-en"
       },
       {
-        "title": "NS：銀行カードでのチェックイン",
+        "title": "GVB Max：公開検索結果で料金・適用条件を確認（2027年1月1日、直接取得不可）",
+        "url": "https://www.gvb.nl/en/max-en"
+      },
+      {
+        "title": "NS：銀行カードでのチェックイン（2027年1月1日確認）",
         "url": "https://www.ns.nl/en/travel/check-in-check-out/debit-card"
       },
       {
-        "title": "Amsterdam市：P+R",
+        "title": "Amsterdam市：P+R（2027年1月1日確認）",
         "url": "https://www.amsterdam.nl/en/parking/park-ride/"
       },
       {
@@ -1618,11 +1622,11 @@
         "url": "https://www.amsterdam.nl/en/traffic-transport/low-emission-zone/rules-exemptions/"
       },
       {
-        "title": "Anne Frank House：公式チケット",
+        "title": "Anne Frank House：公式チケット（2027年1月1日確認）",
         "url": "https://www.annefrank.org/en/museum/tickets/"
       },
       {
-        "title": "アンネ・フランクの家：発売日と売り切れ時の案内（2026年12月27日確認）",
+        "title": "アンネ・フランクの家：発売日と売り切れ時の案内（2027年1月1日確認）",
         "url": "https://www.annefrank.org/en/museum/tickets/choose-your-ticket/"
       },
       {
@@ -1630,20 +1634,72 @@
         "url": "https://www.rijksmuseum.nl/en/tickets/articles"
       },
       {
-        "title": "I amsterdam：自転車利用",
+        "title": "I amsterdam：自転車利用（2027年1月1日確認）",
         "url": "https://www.iamsterdam.com/en/travel-stay/getting-around/cycling-in-amsterdam"
       },
       {
-        "title": "国立美術館：エレベーターのある入口（2026年12月27日確認）",
+        "title": "国立美術館：エレベーターのある入口（2027年1月1日確認）",
         "url": "https://www.rijksmuseum.nl/en/visit/accessibility/access-to-the-museum"
       },
       {
-        "title": "ゴッホ美術館：介助者の入館券（2026年12月27日確認）",
+        "title": "ゴッホ美術館：介助者の入館券（2027年1月1日確認）",
         "url": "https://www.vangoghmuseum.nl/en/visit/frequently-asked-questions"
       },
       {
-        "title": "アンネ・フランクの家：階段と車椅子で入れる範囲（2026年12月27日確認）",
+        "title": "アンネ・フランクの家：階段と車椅子で入れる範囲（2027年1月1日確認）",
         "url": "https://www.annefrank.org/en/museum/accessibility-museum/physical-accessibility/"
+      },
+      {
+        "title": "国立美術館：開館時間と2027年料金（2027年1月1日確認）",
+        "url": "https://www.rijksmuseum.nl/en/visit/practical-info/opening-hours-and-prices"
+      },
+      {
+        "title": "ゴッホ美術館：入館券（2027年1月1日確認）",
+        "url": "https://www.vangoghmuseum.nl/en/visit/tickets-and-ticket-prices?v=1"
+      },
+      {
+        "title": "ゴッホ美術館：開館日程（2027年1月1日確認）",
+        "url": "https://www.vangoghmuseum.nl/en/visit/address-and-opening-hours"
+      },
+      {
+        "title": "王宮：予約と料金（2027年1月1日確認）",
+        "url": "https://www.paleisamsterdam.nl/en/visit/"
+      },
+      {
+        "title": "王宮：見学案内（2027年1月1日確認）",
+        "url": "https://www.paleisamsterdam.nl/en/visitor-information/"
+      },
+      {
+        "title": "王宮：建物の歴史（2027年1月1日確認）",
+        "url": "https://www.paleisamsterdam.nl/en/about-palace/"
+      },
+      {
+        "title": "UNESCO：17世紀のアムステルダム運河帯（2027年1月1日確認）",
+        "url": "https://whc.unesco.org/en/list/1349/"
+      },
+      {
+        "title": "I amsterdam：市内公共交通（2027年1月1日確認）",
+        "url": "https://www.iamsterdam.com/en/travel-stay/getting-around/public-transport-in-amsterdam"
+      },
+      {
+        "title": "I amsterdam：街路とノールデルマルクト（2027年1月1日確認）",
+        "url": "https://www.iamsterdam.com/en/see-and-do/attractions-and-sights/prettiest-streets-in-amsterdam"
+      },
+      {
+        "title": "I amsterdam：フォンデル公園（2027年1月1日確認）",
+        "url": "https://www.iamsterdam.com/en/explore/neighbourhoods/oud-west/nature-and-active"
+      },
+      {
+        "title": "NS International：ICEの代表所要時間（2027年1月1日確認）",
+        "url": "https://www.nsinternational.com/en/trains/ice"
+      },
+      {
+        "title": "NS：駅ロッカー（2027年1月1日確認）",
+        "url": "https://www.ns.nl/en/travel/at-the-station/facilities/luggage-at-the-station"
+      },
+      {
+        "title": "ライトフェスティバル：日程・時間（2027年1月1日確認）",
+        "url": "https://amsterdamlightfestival.com/en/dates-hours"
       }
     ],
     "disclaimer_type": "tourism",

@@ -1,0 +1,38 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="720" height="625" viewBox="0 0 720 625" role="img" aria-labelledby="title desc">
+<title id="title">Admission for one adult</title><desc id="desc">Rijksmuseum €26.50, Van Gogh Museum €26, Rijksmuseum with Anne Frank House €43.50, Rijksmuseum with Royal Palace €40. Official prices checked 1 January 2027.</desc>
+<rect width="720" height="625" rx="18" fill="#f7fafc"/>
+<g font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" fill="#182a3d">
+<text x="32" y="43" font-size="34" font-weight="750" text-anchor="start" fill="#182a3d">Admission for one adult</text>
+<text x="32" y="84" font-size="24" font-weight="500" text-anchor="start" fill="#182a3d">Checked 1 Jan 2027; travel, meals and stay excluded</text>
+<path d="M48.0 118V534" stroke="#d8e2eb" stroke-width="2"/>
+<text x="48.0" y="570" font-size="25" font-weight="500" text-anchor="middle" fill="#526a80">€0</text>
+<path d="M172.0 118V534" stroke="#d8e2eb" stroke-width="2"/>
+<text x="172.0" y="570" font-size="25" font-weight="500" text-anchor="middle" fill="#526a80">€10</text>
+<path d="M296.0 118V534" stroke="#d8e2eb" stroke-width="2"/>
+<text x="296.0" y="570" font-size="25" font-weight="500" text-anchor="middle" fill="#526a80">€20</text>
+<path d="M420.0 118V534" stroke="#d8e2eb" stroke-width="2"/>
+<text x="420.0" y="570" font-size="25" font-weight="500" text-anchor="middle" fill="#526a80">€30</text>
+<path d="M544.0 118V534" stroke="#d8e2eb" stroke-width="2"/>
+<text x="544.0" y="570" font-size="25" font-weight="500" text-anchor="middle" fill="#526a80">€40</text>
+<path d="M668.0 118V534" stroke="#d8e2eb" stroke-width="2"/>
+<text x="668.0" y="570" font-size="25" font-weight="500" text-anchor="middle" fill="#526a80">€50</text>
+<text x="48" y="145" font-size="30" font-weight="700" text-anchor="start" fill="#182a3d">⑤ Rijksmuseum</text>
+<text x="671" y="145" font-size="30" font-weight="750" text-anchor="end" fill="#182a3d">€26.50</text>
+<rect x="48" y="159" width="328.6" height="35" rx="4" fill="#1f5b87"/>
+<text x="48" y="249" font-size="30" font-weight="700" text-anchor="start" fill="#182a3d">⑥ Van Gogh Museum</text>
+<text x="671" y="249" font-size="30" font-weight="750" text-anchor="end" fill="#182a3d">€26.00</text>
+<rect x="48" y="263" width="322.40000000000003" height="35" rx="4" fill="#287352"/>
+<text x="48" y="353" font-size="30" font-weight="700" text-anchor="start" fill="#182a3d">⑤ + Anne Frank House</text>
+<text x="671" y="353" font-size="30" font-weight="750" text-anchor="end" fill="#182a3d">€43.50</text>
+<rect x="48" y="367" width="328.6" height="35" rx="4" fill="#1f5b87"/>
+<rect x="376.6" y="367" width="210.8" height="35" rx="4" fill="#93581d"/>
+<text x="212.3" y="394" font-size="23" font-weight="650" text-anchor="middle" fill="#fff">€26.50</text>
+<text x="482.0" y="394" font-size="23" font-weight="650" text-anchor="middle" fill="#fff">€17.00</text>
+<text x="48" y="457" font-size="30" font-weight="700" text-anchor="start" fill="#182a3d">⑤ + Royal Palace</text>
+<text x="671" y="457" font-size="30" font-weight="750" text-anchor="end" fill="#182a3d">€40.00</text>
+<rect x="48" y="471" width="328.6" height="35" rx="4" fill="#1f5b87"/>
+<rect x="376.6" y="471" width="167.4" height="35" rx="4" fill="#93581d"/>
+<text x="212.3" y="498" font-size="23" font-weight="650" text-anchor="middle" fill="#fff">€26.50</text>
+<text x="460.3" y="498" font-size="23" font-weight="650" text-anchor="middle" fill="#fff">€13.50</text>
+<text x="360" y="604" font-size="25" font-weight="500" text-anchor="middle" fill="#526a80">Check age and discount rules separately</text>
+</g></svg>

@@ -1,0 +1,42 @@
+name: Build and verify January photo editions
+on:
+  push:
+    branches: ['qa/jan27-editions-*']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Build editions and verify gallery sources
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing | tail -c 10000; exit 1; }
+          node scripts/validate-article-photo-credits.mjs
+          node scripts/validate-article-images.mjs
+          node scripts/validate-editorial-content.mjs
+          node scripts/validate-static-site.mjs
+      - name: Collect generated output
+        if: always()
+        run: |
+          git ls-files -m -o --exclude-standard | head -100
+          git ls-files -m -o --exclude-standard -z | tar -czf "$RUNNER_TEMP/generated.tgz" --null -T -
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: output
+          path: ${{ runner.temp }}/generated.tgz
+          retention-days: 1
+      - name: Check production artefact
+        run: |
+          node scripts/build-pages-artifact.mjs --site-dir _site
+          node scripts/validate-article-length.mjs --report > "$RUNNER_TEMP/lengths.json"
+          du -sb _site
+          node scripts/validate-artifact-quality.mjs --site-dir _site

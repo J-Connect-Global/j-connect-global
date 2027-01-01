@@ -1,32 +1,24 @@
-<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="420" height="385" viewBox="0 0 420 385" role="img" aria-labelledby="title description">
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="420" height="570" viewBox="0 0 420 570" role="img" aria-labelledby="title description">
   <title id="title">Choose a Zimbabwe route</title>
   <desc id="description">A branching diagram: choose the central route for ruins, or a western base for the falls with an optional Hwange stay</desc>
-  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#426d65"/></marker></defs>
-  <rect width="420" height="385" rx="14" fill="#f3f8f6"/>
-  <g font-family="system-ui, sans-serif" fill="#16342d"><text x="20" y="36" font-size="24" font-weight="700">Choose a Zimbabwe route</text>
-  <g fill="none" stroke="#426d65" stroke-width="2.4" marker-end="url(#arrow)">
-    <path d="M210 104V115H137V129"/>
-    <path d="M210 104V115H319V129"/>
-    <path d="M137 179V205"/>
-    <path d="M319 179V269H342V307"/>
-    <path d="M137 255V270H68V273M68 293V306"/>
-    <path d="M137 255V270H197V273M197 293V306"/>
-  </g>
-  <rect x="91" y="57" width="238" height="47" rx="10" fill="#dceee6" stroke="#557a70"/>
-  <text x="210.0" y="86.58" text-anchor="middle" font-size="19" font-weight="700">What is your priority?</text>
-  <rect x="53" y="132" width="167" height="47" rx="10" fill="#fff" stroke="#557a70"/>
-  <text x="136.5" y="161.26" text-anchor="middle" font-size="18" font-weight="700">The falls</text>
-  <rect x="241" y="132" width="156" height="47" rx="10" fill="#fff" stroke="#557a70"/>
-  <text x="319.0" y="161.26" text-anchor="middle" font-size="18" font-weight="700">Stone ruins</text>
-  <rect x="53" y="208" width="167" height="47" rx="10" fill="#dceee6" stroke="#557a70"/>
-  <text x="136.5" y="236.94" text-anchor="middle" font-size="17" font-weight="700">Add wildlife drives?</text>
-  <rect x="14" y="310" width="109" height="48" rx="10" fill="#fff" stroke="#557a70"/>
-  <text x="68.5" y="339.12" text-anchor="middle" font-size="16" font-weight="700">Falls town</text>
-  <rect x="130" y="310" width="135" height="48" rx="10" fill="#fff" stroke="#557a70"/>
-  <text x="197.5" y="339.12" text-anchor="middle" font-size="16" font-weight="700">Town + Hwange</text>
-  <rect x="277" y="310" width="130" height="48" rx="10" fill="#fff" stroke="#557a70"/>
-  <text x="342.0" y="338.8" text-anchor="middle" font-size="15" font-weight="700">Harare / Masvingo</text>
-  <text x="66" y="286" text-anchor="middle" font-size="15" font-weight="700">Falls only</text>
-  <text x="201" y="286" text-anchor="middle" font-size="15" font-weight="700">Add them</text>
+  <rect width="420" height="570" rx="18" fill="#f3f8f6"/>
+  <g font-family="system-ui, sans-serif" fill="#16342d">
+    <text x="22" y="46" font-size="29" font-weight="750">Choose a Zimbabwe route</text>
+    <rect x="22" y="69" width="376" height="69" rx="12" fill="#dceee6" stroke="#557a70"/>
+    <text x="42" y="111" font-size="26" font-weight="700">What is your priority?</text>
+    <path d="M37 139v377" fill="none" stroke="#557a70" stroke-width="3"/>
+    <path d="M37 181h26m-26 304h26" fill="none" stroke="#557a70" stroke-width="3"/>
+    <rect x="64" y="157" width="334" height="62" rx="12" fill="#fff" stroke="#557a70"/>
+    <text x="81" y="196" font-size="27" font-weight="700">The falls</text>
+    <rect x="64" y="236" width="334" height="181" rx="12" fill="#fff" stroke="#9bb6a8"/>
+    <text x="81" y="274" font-size="24" font-weight="700">Wildlife drives too?</text>
+    <text x="81" y="321" font-size="22">Falls only</text>
+    <text x="214" y="321" font-size="22" font-weight="700">Falls town</text>
+    <path d="M81 341h297" stroke="#becfc8"/>
+    <text x="81" y="379" font-size="22">Add them</text>
+    <text x="214" y="379" font-size="22" font-weight="700">Town + Hwange</text>
+    <rect x="64" y="447" width="334" height="97" rx="12" fill="#fff" stroke="#557a70"/>
+    <text x="81" y="482" font-size="26" font-weight="700">Stone ruins</text>
+    <text x="81" y="519" font-size="23">Harare / Masvingo</text>
   </g>
 </svg>

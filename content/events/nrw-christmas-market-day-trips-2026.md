@@ -68,10 +68,11 @@ updated_at: "2026-12-30"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/nrw-christmas-market-day-trips-2026/"
 official_url: ""
-image: "/assets/images/living/cologne-harbour-christmas-market.webp"
-image_alt: "ケルンのチョコレート博物館前、水辺に白い屋根の屋台が並ぶクリスマスマーケット"
-image_caption: "ケルン港のクリスマスマーケットを見渡す。2021年11月20日撮影。2026年の設備や屋台配置は本文の公式会場図を参照。"
-image_credit: "Jorge Franganillo"
+image: "/assets/images/events/jan-visits/e033-01.webp"
+image_alt: "クリスマスツリーと夜のメローデ城"
+image_caption: "メローデ城のクリスマスマーケットを西側から見た夜景。明かりをともした大きなツリーが、城の塔の間に立っています（2015年12月10日）。"
+image_credit: "Cyberolm / Wikimedia Commons / CC BY-SA 4.0"
+hero_aspect_ratio: "original"
 ---
 
 # NRWの子連れクリスマスマーケット2026｜デュッセルドルフ・ケルン発、近場と日帰り7会場
@@ -93,6 +94,23 @@ image_credit: "Jorge Franganillo"
 モンシャウは12月20日、メローデ城は22日、ミュンスターは最も遅い会場で23日、マーストリヒトは27日に終了しました。以下の工作・ニコラウス・スケート等の記録は、来季に行き先を選ぶ際の参考にしてください。
 
 子ども連れの日帰りは、会場の魅力に加え、最寄り駅からベビーカーで歩ける区間、途中で休憩できる場所、帰りの列車を一つずつ確認しましょう。年末にファルケンブルフへ行くなら、チケットや地図で洞窟の市と地上のWinterGlowを取り違えていないか確認してください。
+
+### 谷の町、城、洞窟。写真で比べる5つの行き先
+
+モンシャウの高低差やミュンスターの石畳、ファルケンブルフの屋台の上に迫る岩肌を見比べられます。過去の写真と会期外の景色も含みます。営業日は上の表をご覧ください。
+
+:::market-venue-gallery
+![2013年12月、モンシャウの冬の街並み。](/assets/img/events/nrw-christmas-market-day-trips-2026.webp "2013年12月、モンシャウの冬の街並み。")
+![谷の町を見下ろすモンシャウ城。古い石壁が山の斜面に続きます（2010年）。](/assets/images/living/weekend-travel-08-02.webp "谷の町を見下ろすモンシャウ城。古い石壁が山の斜面に続きます（2010年）。")
+![ミュンスターのプリンツィパルマルクト。中央の石畳を挟んでアーチの回廊が続き、正面に聖ランベルティ教会の尖塔が見えます（2022年12月13日）。](/assets/images/events/jan-visits/e033-03.webp "ミュンスターのプリンツィパルマルクト。中央の石畳を挟んでアーチの回廊が続き、正面に聖ランベルティ教会の尖塔が見えます（2022年12月13日）。")
+![ミュンスターの聖ランベルティ教会前に立つリヒターマルクトの屋台。三角屋根の縁を小さな電球が一つずつ照らします（2026年12月2日）。](/assets/images/events/jan-visits/e033-04.webp "ミュンスターの聖ランベルティ教会前に立つリヒターマルクトの屋台。三角屋根の縁を小さな電球が一つずつ照らします（2026年12月2日）。")
+![冬の昼間のメローデ城。左の塔と右の城館の間に石造りの門が見えます（2024年1月27日、マーケットの会期外）。](/assets/images/events/jan-visits/e033-02.webp "冬の昼間のメローデ城。左の塔と右の城館の間に石造りの門が見えます（2024年1月27日、マーケットの会期外）。")
+![ファルケンブルフの市営洞窟に開かれたクリスマスマーケット。屋台の上まで岩肌が続きます（2012年）。](/assets/images/events/christmas-atlas/valkenburg.webp "ファルケンブルフの市営洞窟に開かれたクリスマスマーケット。屋台の上まで岩肌が続きます（2012年）。")
+![マーストリヒトのフライトホフ広場で開かれた「Magisch Maastricht」（2022年）。](/assets/images/living/maastricht-vrijthof-market.webp "マーストリヒトのフライトホフ広場で開かれた「Magisch Maastricht」（2022年）。")
+![夕暮れのマーストリヒト。聖ヤン教会と聖セルファース聖堂が並びます（2014年5月、会期外）。](/assets/images/living/weekend-travel-12-05.webp "夕暮れのマーストリヒト。聖ヤン教会と聖セルファース聖堂が並びます（2014年5月、会期外）。")
+:::
+
+[モンシャウ旧市街](https://www.google.com/maps/search/?api=1&query=Markt%20Monschau) · [聖ランベルティ教会](https://www.google.com/maps/search/?api=1&query=St%20Lamberti%20M%C3%BCnster) · [メローデ城](https://www.google.com/maps/search/?api=1&query=Schloss%20Merode%20Langerwehe) · [市営洞窟](https://www.google.com/maps/search/?api=1&query=Gemeentegrot%20Valkenburg) · [フライトホフ広場](https://www.google.com/maps/search/?api=1&query=Vrijthof%20Maastricht)
 
 ## 子連れならどこへ？ おむつ替え・工作・ニコラウスで選ぶ4会場
 
@@ -122,8 +140,6 @@ image_credit: "Jorge Franganillo"
 **メローデ城**では、12月5日（土）の公式販売価格例が大人13ユーロ、子ども区分4.50ユーロ。大人2人＋8歳1人なら券面合計30.50ユーロです。乗り物と飲食は別。無料の人形劇を見て、17時のニコラウスを楽しんで帰るプランが組めます。公共交通はMerode停留所（237・296番）、車はK27のWesterloer Allee沿いの指定無料駐車場へ。チケットに駐車枠は付きません。開催は11月25日〜12月22日、11月30日・12月1日休業。日曜は12時、土曜は14時、平日は15時開場です。[12月5日の公式販売ページ](https://weihnachtsmarkt-merode.ticket.io/VjmF6KwG/)・[主催者の子ども向け案内](https://www.weihnachtsmarkt-merode.de/de/haeufig-gestellte-fragen)・[アクセス](https://www.weihnachtsmarkt-merode.de/de/anfahrt)
 
 **モンシャウ**では、同じ家族構成なら郊外からのシャトル往復は家族券13ユーロ。通常は6歳以上が1人6.50ユーロ、6歳未満無料で、家族券は大人2人と18歳以下の子ども3人までを含みます。車なら例えばImgenbroich（Trierer Str. 113）に停め、乗車前に窓口で切符を購入します。帰りは切符の色と駐車場名を照合すると、別の駐車場行きの列に並ばずに済みます。11月27日〜12月20日の金・土・日のみ開催。工作を優先するなら土曜の昼、ニコラウスにも会いたければ15時前後を組み込んでください。[モンシャウ市の工作・催し案内](https://www.monschau.de/tourismus/weihnachtsmarkt/)・[市のシャトル路線図・料金表（PDF）](https://www.monschau.de/pdf/tourismus/monschau-weihnachtsmarkt-p-r-shuttle-flyer-2026.pdf?cid=60a)
-
-![2013年12月に撮影されたモンシャウの冬の街並みの写真](/assets/img/events/nrw-christmas-market-day-trips-2026.webp "2013年12月のモンシャウの写真。日帰り候補の1地点で、2026年の全会場を撮影したものではありません。")
 
 ## 大都市の市と何が違う？
 

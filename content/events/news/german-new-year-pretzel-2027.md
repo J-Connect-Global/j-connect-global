@@ -43,10 +43,11 @@ updated_at: "2027-01-01"
 last_verified: "2027-01-01"
 canonical_url: "/germany/ja/events/news/german-new-year-pretzel-2027/"
 official_url: "https://stadtmuseum.bietigheim-bissingen.de/en/workshops-and-events/workshops-and-events/eventview-the-hornmoldhaus/neujahrbrezeln-backen/"
-image: "/assets/img/living/germany-bread-guide-cover-v2.webp"
-image_alt: "焼きたてのドイツパン、プレッツェル、ライ麦パン、種入りの小型パンが並ぶ明るいパン店（AI生成イメージ）"
-image_caption: "画像：J-Connect編集部。パンの種類や魅力を表現したAI生成の編集イメージ。実際の店舗・商品を撮影したものではありません。"
-image_credit: "J-Connect"
+image: "/assets/img/events/n062.webp"
+image_alt: "太い部分に編み目を重ねた新年のブレーツェル"
+image_caption: "ハイルブロン周辺で売られる新年のブレーツェル。約40×30センチの大きなパンで、手前の太い部分に編んだ生地を重ねています（2011年12月31日）。"
+image_credit: "Rosenzweig / Wikimedia Commons / CC BY-SA 3.0"
+hero_aspect_ratio: "original"
 ---
 # 新年のブレーツェルは甘い？　ドイツで幸運を分け合う大きなパン
 
@@ -136,6 +137,8 @@ image_credit: "J-Connect"
 ## 三つ編みはどこへ消えた？　一本のパンから作り方を逆にたどる
 
 手に入ったパンを切る前に、いちばん太い部分と、細い生地が交差する部分を一度に写しておくと、あとで作り方を比べられます。マルシュの郷土史協会が紹介する方法は、最初に生地を三等分し、三本を編んで一本の太いひもにしてから、全体をブレーツェルの形にするものです。編んだ三本が細い先まで続く理由が分かります。
+
+![シュトゥットガルトのパン屋に並んだ幅約30センチの新年のブレーツェル。この店ではこれが中くらいのサイズです（2009年12月）。](/assets/images/events/january-27/n062-02.webp "シュトゥットガルトのパン屋に並んだ幅約30センチの新年のブレーツェル。この店ではこれが中くらいのサイズです（2009年12月）。")
 
 別の方法もあります。製菓材料メーカーのドクター・エトカーが紹介する家庭用の作り方では、まず全体の約3分の1を飾りのために取り分けます。残りの生地で中央が太く、両端へ向かって細くなるひもを作り、これを本体にします。取っておいた分で細い三つ編みを作り、太い弧に重ねると、背中だけに編み目が浮き上がります。
 

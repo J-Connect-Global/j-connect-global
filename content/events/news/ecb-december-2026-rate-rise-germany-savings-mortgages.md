@@ -37,10 +37,11 @@ updated_at: "2027-01-01"
 last_verified: "2027-01-01"
 canonical_url: "/germany/ja/events/news/ecb-december-2026-rate-rise-germany-savings-mortgages/"
 official_url: "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
-image: "/assets/img/living/bank-account-germany.webp"
-image_alt: "ドイツの銀行窓口で口座開設について相談する日本人の住民"
-image_caption: "AI生成の編集イメージ。ドイツの銀行窓口で口座開設について相談する日本人の住民。"
-image_credit: "J-Connect"
+image: "/assets/img/events/n070.webp"
+image_alt: "夕暮れのフランクフルトのECB本部"
+image_caption: "夕暮れのフランクフルトにそびえる欧州中央銀行（ECB）の本部ビル。2015年7月撮影。"
+image_credit: "Maslmaslmasl / Wikimedia Commons / CC BY-SA 4.0"
+hero_aspect_ratio: "original"
 ---
 # 欧州中央銀行が利上げ、預金ファシリティ金利は2.75％に　ドイツの預金と住宅ローンへの影響
 
@@ -110,6 +111,8 @@ ECBと、ドイツ連邦銀行などユーロを使う国の中央銀行を合�
 ## 住宅ローンで25ユーロの違いが出るのはどんなときか
 
 借りる側に回ると、金利差を掛ける相手は、今のローン残高です。家を買ったときの物件価格でも、最初に銀行から受け取った全額でもありません。返済予定表でRestschuldと書かれた欄を探すと、その時点で返し終えていない元金を確認できます。
+
+![電卓に載せた木の家。住宅ローンの月々の支払いを試算するときは、借入額と返済条件をそろえて金利の差を比べる（2012年撮影）。](/assets/images/events/january-27/n070-02.webp "電卓に載せた木の家。住宅ローンの月々の支払いを試算するときは、借入額と返済条件をそろえて金利の差を比べる（2012年撮影）。")
 
 住宅ローンの金利を一定期間固定している場合、契約の固定期間内は、今回のECBの決定だけで約束した金利は変わりません。書類にSollzinsbindungやZinsbindungと書かれているのが、この金利を固定する期間です。完済までの総年数とは違う場合があります。
 

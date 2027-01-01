@@ -27,10 +27,11 @@ updated_at: "2027-01-01"
 last_verified: "2027-01-01"
 canonical_url: "/germany/ja/events/news/german-skat-card-game-first-deal/"
 official_url: "https://www.unesco.de/staette/skat-spielen/"
-image: "/assets/img/events/spiel-essen-2026-guide.webp"
-image_alt: "エッセンのボードゲーム見本市のホールと来場者"
-image_caption: "人が集まって卓上ゲームを楽しむエッセンの見本市。2024年の資料写真で、スカートの大会風景ではありません。"
-image_credit: "Schrapers~commonswiki / CC BY 4.0 / Wikimedia Commons"
+image: "/assets/img/events/n066.webp"
+image_alt: "3人でスカートを囲む卓上と場に出た札"
+image_caption: "ドイツでスカートを楽しむ3人。中央に表向きで重なった3枚が、1人1枚ずつ出してできる「トリック」です（2023年8月）。"
+image_credit: "Steffen Prößdorf / Wikimedia Commons / CC BY-SA 4.0"
+hero_aspect_ratio: "original"
 ---
 # ドイツのカード遊び「スカート」入門　32枚を配って最後の1点まで追ってみよう
 
@@ -78,6 +79,8 @@ image_credit: "Schrapers~commonswiki / CC BY 4.0 / Wikimedia Commons"
 ## 強さと点数は別々に覚える
 
 場に一人1枚ずつ出した3枚のまとまりがStichです。英語ではトリックと呼びます。一番強い札を出した人が3枚すべてを受け取り、次の1枚を最初に出します。取ったカードに含まれる点数がAugen。ドイツ語で「目」を意味する単語で、ここではマークがいくつ描いてあるかを数える必要はありません。
+
+![札の「B」はドイツ語でジャックを表すBubeの頭文字です。この記事の練習では、右からクラブ、スペード、ハート、ダイヤの順に強い切り札になります（2023年撮影）。](/assets/images/events/january-27/n066-02.webp "札の「B」はドイツ語でジャックを表すBubeの頭文字です。この記事の練習では、右からクラブ、スペード、ハート、ダイヤの順に強い切り札になります（2023年撮影）。")
 
 :::article-info
 | カード | ドイツ語 | 1枚の点数 |

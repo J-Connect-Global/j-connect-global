@@ -29,10 +29,11 @@ updated_at: "2027-01-01"
 last_verified: "2027-01-01"
 canonical_url: "/germany/ja/events/news/germany-october-2026-exports-eu-trade-balance/"
 official_url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_427_51.html"
-image: "/assets/images/living/hamburg-burchardkai-cargo-2023.webp"
-image_alt: "夕暮れのハンブルク港に並ぶコンテナ船とクレーン"
-image_caption: "ハンブルク港のコンテナ埠頭、ブルヒャルトカイ（Burchardkai）に並ぶ貨物船。2023年の資料写真。"
-image_credit: "Shotbyp4ul · CC BY-SA 4.0"
+image: "/assets/img/events/n069.webp"
+image_alt: "ハンブルク港を行くコンテナ船"
+image_caption: "ハンブルク港のブルヒャルトカイ埠頭前を行くコンテナ船「エバー・リビング」。船尾までコンテナが積み上がっている（2013年10月撮影）。"
+image_credit: "Hummelhummel / Wikimedia Commons / CC BY-SA 3.0"
+hero_aspect_ratio: "original"
 ---
 # ドイツの輸出は10月に2.1％減　米国向けは増えても貿易黒字が縮んだ理由
 
@@ -154,6 +155,8 @@ EU域内の数字は、さらに通貨で二つに分かれます。ユーロを
 ## 国境を越えたものと、ドイツで生まれた価値の違い
 
 EU統計局の手引きによると、モノの貿易統計は原則として国境を越える物品の動きを追います。外国から来て、別の国に向かう途中でドイツを単に通過するだけの貨物は対象から外れます。また、ドイツで働く人が外国の顧客のためにオンラインで翻訳の仕事をしても、その報酬はこの表の輸出額には加わりません。
+
+![ブレーマーハーフェン港で、輸出用のアウディ車を上下二段に積んだ貨物列車（2010年5月撮影）。](/assets/images/events/january-27/n069-02.webp "ブレーマーハーフェン港で、輸出用のアウディ車を上下二段に積んだ貨物列車（2010年5月撮影）。")
 
 一方、ドイツの工場が海外から600ユーロ分の部品を買い、それを組み込んだ機械を1,000ユーロで輸出する例ではどうでしょうか。ほかの取引と評価額の調整を省けば、輸入に600ユーロ、輸出に1,000ユーロが計上され、差は400ユーロとなります。
 

@@ -41,10 +41,11 @@ updated_at: "2027-01-01"
 last_verified: "2027-01-01"
 canonical_url: "/germany/ja/events/news/lithuania-eu-council-presidency-2027-rail-tickets/"
 official_url: "https://lithuanian-presidency.consilium.europa.eu/media/xxxhxoke/lt27eu-presidency-programme.pdf"
-image: "/assets/images/living/brussels-grand-place-editorial-photo.webp"
-image_alt: "ブリュッセルのグランプラスの歴史的建物"
-image_caption: "ブリュッセルのグランプラス（2025年撮影）｜J-Connect編集部撮影"
-image_credit: ""
+image: "/assets/img/events/n068.webp"
+image_alt: "ブリュッセル南駅に並ぶICEとユーロシティ"
+image_caption: "ブリュッセル南駅に並ぶフランクフルトからのICE（右）と、ブリュッセルとロッテルダムを結ぶユーロシティ（2025年撮影）。"
+image_credit: "Stratoswift / Wikimedia Commons / CC BY-SA 4.0"
+hero_aspect_ratio: "original"
 ---
 # リトアニアがEU理事会議長国に　ドイツからの国際列車の切符はどう変わる？
 
@@ -97,6 +98,8 @@ image_credit: ""
 ## ドイツ語で似た名前が出てきたら
 
 新聞でRat der Europäischen Unionと出てくれば、いま見てきた閣僚の会議です。短くEU-Ratと呼ぶこともあります。これに対してEuropäischer Ratは、加盟国の首脳が集まってEUの大きな方向を決める欧州理事会です。後者は個々のEU法を採択する機関ではありません。
+
+![リトアニアが前回EU理事会議長国を務めた2013年8月、首都ビリニュスの国立美術館近くに並んだ加盟国の国旗。](/assets/images/events/january-27/n068-02.webp "リトアニアが前回EU理事会議長国を務めた2013年8月、首都ビリニュスの国立美術館近くに並んだ加盟国の国旗。")
 
 例えば、ニュースの映像にドイツ首相と各国首脳が並び、欧州全体で交通網の整備を急ぐという方針が示されたとします。別の日に交通担当相が集まり、切符の販売条件をめぐって条文を交渉する。二つの会議にはつながりがありますが、首脳が集合写真を撮った日の夜に、切符の約款が自動的に書き換わるわけではありません。
 

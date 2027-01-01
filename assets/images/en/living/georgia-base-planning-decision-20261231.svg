@@ -1,0 +1,30 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="720" height="852" viewBox="0 0 720 852" role="img" aria-labelledby="title description">
+  <title id="title">Adding another travel base</title>
+  <desc id="description">Start from Tbilisi for a short trip, then consider nearby or western bases with more days. Reserve time for the return journey before deciding on a mountain trip, checking roads and travel advice.</desc>
+  <g font-family="system-ui, 'Noto Sans', 'Noto Sans JP', sans-serif">
+  <rect x="0" y="0" width="720" height="852" rx="20" fill="#F4F8FF"/>
+  <rect x="24" y="22" width="672" height="86" rx="16" fill="#17465D"/>
+  <text x="360" y="76" font-size="40" font-weight="700" text-anchor="middle" fill="#FFFFFF">Choose bases by duration</text>
+  <rect x="24" y="130" width="200" height="84" rx="16" fill="#D8EAFE" stroke="#1D5F8A" stroke-width="3"/>
+  <rect x="238" y="130" width="458" height="84" rx="16" fill="#FFFFFF" stroke="#97B3C3" stroke-width="3"/>
+  <text x="124" y="183" font-size="37" font-weight="700" text-anchor="middle" fill="#172A40">3–4 days</text>
+  <text x="467" y="183" font-size="36" font-weight="700" text-anchor="middle" fill="#172A40">Tbilisi</text>
+  <rect x="24" y="234" width="200" height="84" rx="16" fill="#D8EAFE" stroke="#1D5F8A" stroke-width="3"/>
+  <rect x="238" y="234" width="458" height="84" rx="16" fill="#FFFFFF" stroke="#97B3C3" stroke-width="3"/>
+  <text x="124" y="287" font-size="37" font-weight="700" text-anchor="middle" fill="#172A40">5–6 days</text>
+  <text x="467" y="287" font-size="36" font-weight="700" text-anchor="middle" fill="#172A40">Tbilisi + Kakheti</text>
+  <rect x="24" y="338" width="200" height="84" rx="16" fill="#D8EAFE" stroke="#1D5F8A" stroke-width="3"/>
+  <rect x="238" y="338" width="458" height="84" rx="16" fill="#FFFFFF" stroke="#97B3C3" stroke-width="3"/>
+  <text x="124" y="391" font-size="37" font-weight="700" text-anchor="middle" fill="#172A40">8–10 days</text>
+  <text x="467" y="391" font-size="36" font-weight="700" text-anchor="middle" fill="#172A40">East + west bases</text>
+  <rect x="24" y="442" width="200" height="84" rx="16" fill="#D8EAFE" stroke="#1D5F8A" stroke-width="3"/>
+  <rect x="238" y="442" width="458" height="84" rx="16" fill="#FFFFFF" stroke="#97B3C3" stroke-width="3"/>
+  <text x="124" y="495" font-size="37" font-weight="700" text-anchor="middle" fill="#172A40">10+ days</text>
+  <text x="467" y="495" font-size="36" font-weight="700" text-anchor="middle" fill="#172A40">More bases, less rush</text>
+  <rect x="24" y="558" width="672" height="264" rx="16" fill="#FFF0D7" stroke="#8D5710" stroke-width="3"/>
+  <text x="360" y="614" font-size="40" font-weight="700" text-anchor="middle" fill="#724500">Before adding mountains</text>
+  <text x="360" y="677" font-size="38" font-weight="700" text-anchor="middle" fill="#172A40">Reserve the return day</text>
+  <text x="360" y="738" font-size="38" font-weight="700" text-anchor="middle" fill="#172A40">Check roads and advice</text>
+  <text x="360" y="796" font-size="34" font-weight="700" text-anchor="middle" fill="#724500">If unsuitable, stay near the city</text>
+  </g>
+</svg>

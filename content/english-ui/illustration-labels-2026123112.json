@@ -1,0 +1,36 @@
+{
+  "assets/images/living/georgia-base-planning-decision-20261231.svg": {
+    "旅の拠点を増やす前の確認": "Adding another travel base",
+    "短い旅行はトビリシを拠点にし、日数が増えたら近郊や西部を組み込む。帰路の時間を先に確保し、道路と安全情報を確認したうえで山岳地方を検討する。": "Start from Tbilisi for a short trip, then consider nearby or western bases with more days. Reserve time for the return journey before deciding on a mountain trip, checking roads and travel advice.",
+    "日数で拠点を選ぶ": "Choose bases by duration",
+    "3〜4日": "3–4 days",
+    "トビリシ": "Tbilisi",
+    "5〜6日": "5–6 days",
+    "トビリシ＋カヘティ": "Tbilisi + Kakheti",
+    "8〜10日": "8–10 days",
+    "東部＋西部の拠点": "East + west bases",
+    "10日以上": "10+ days",
+    "複数拠点をゆっくり": "More bases, less rush",
+    "山岳地方を加える前に": "Before adding mountains",
+    "帰路の移動日": "Reserve the return day",
+    "道路・安全情報": "Check roads and advice",
+    "条件が合わなければ近郊へ": "If unsuitable, stay near the city"
+  },
+  "assets/images/living/turkey-example-budget-comparison-20261231.svg": {
+    "2人・7泊8日の仮の予算": "Example budget for two",
+    "本文の架空の計算例。航空券600ユーロ、宿泊700ユーロ、食事560ユーロ、国内移動・入場450ユーロ、合計2310ユーロ。保険・気球・買い物は含まない。": "Illustrative calculation from the article for two people and seven nights: return flights €600, accommodation €700, food €560, domestic travel and admission €450, total €2,310. Insurance, balloon flights and shopping are extra.",
+    "2人・7泊8日": "Two people, seven nights",
+    "仮の金額・€": "Example amounts in €",
+    "往復航空券": "Return flights",
+    "宿泊": "Accommodation",
+    "食事": "Meals",
+    "国内移動・入場": "Local travel + entry",
+    "合計 2,310€": "Total €2,310",
+    "保険・気球・買い物は別": "Insurance, balloons, shopping extra",
+    "市場価格ではない": "Not actual prices",
+    "600€": "€600",
+    "700€": "€700",
+    "560€": "€560",
+    "450€": "€450"
+  }
+}

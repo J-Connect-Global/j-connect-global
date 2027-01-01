@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="640" viewBox="0 0 800 640" role="img" aria-labelledby="t d">
+<title id="t">Hamburg · Elbphilharmonie</title><desc id="d">Baumwall (U3), Überseequartier (U4), Anleger Elbphilharmonie (72). Schematische Lage, nicht maßstäblich.</desc>
+<defs><pattern id="b" width="23" height="22" patternUnits="userSpaceOnUse"><rect width="23" height="22" fill="#af563a"/><path d="M5 8h6v9H5z" fill="#672e32"/></pattern><pattern id="g" width="22" height="26" patternUnits="userSpaceOnUse"><rect width="22" height="26" fill="#337394"/><path d="M0 0H22V26H0Z" fill="none" stroke="#9cd8d7" stroke-width="2"/><path d="M13 18 Q2 5 19 2" fill="#d0edec"/></pattern><pattern id="w" width="68" height="36" patternUnits="userSpaceOnUse"><path d="M4 13 Q13 22 22 13 T40 13" fill="none" stroke="#82bfca" stroke-width="3"/></pattern></defs>
+<rect width="800" height="640" rx="26" fill="#b9e2e8"/><rect width="800" height="640" rx="26" fill="url(#w)"/>
+<path d="M0 155V26Q0 0 26 0H774Q800 0 800 26V167L448 135 320 158 170 112Z M132 196 292 211 451 195 800 217V488L634 481 596 510 176 485 158 356 672 364 674 298 151 291Z" fill="#faf2db"/>
+<path d="M35 116L156 83 331 127 523 90 790 112M347 454L529 424 808 457M276 205L298 288M472 210L463 298" fill="none" stroke="#fff" stroke-width="15"/>
+<path d="M106 98L160 205M203 282L214 365" stroke="#526370" stroke-width="24"/><path d="M106 98L160 205M203 282L214 365" stroke="#fff" stroke-width="14"/>
+<g fill="#e1cfad"><path d="M360 16h105v53H360zm124 0h110v53H484zm-181 217h119v40H303zm205 0h176v46H508zM414 381h123v30H414zm144 0h48v30h-48z"/></g>
+<g font-family="Arial,sans-serif" fill="#10334a" font-weight="bold" font-size="32">
+<rect x="22" y="24" rx="9" width="66" height="48" fill="#095890"/><text x="55" y="59" text-anchor="middle" fill="#fff">U3</text><text x="101" y="59">Baumwall</text>
+<text x="532" y="175" text-anchor="middle" font-size="29">Speicherstadt</text>
+<text x="486" y="340" text-anchor="middle" font-size="27">Sandtorhafen</text>
+<text x="558" y="397" text-anchor="middle" font-size="26">Am Kaiserkai</text>
+<rect x="424" y="420" rx="9" width="62" height="48" fill="#095890"/><text x="455" y="454" text-anchor="middle" fill="#fff">U4</text><text x="496" y="454" font-size="30">Überseequartier</text>
+<g stroke="#14334b" stroke-width="4" stroke-linejoin="round"><path d="M177 479V390H388V479Z" fill="url(#b)"/><path d="M177 401V292Q224 369 271 308 Q308 275 337 319 Q362 353 388 326V401Z" fill="url(#g)"/><path d="M179 406H386" stroke="#fff8d5" stroke-width="9"/></g>
+<rect x="113" y="497" width="344" height="56" rx="16" fill="#133752"/><text x="285" y="535" text-anchor="middle" fill="#fff">Elbphilharmonie</text>
+<path d="M121 440L175 415" stroke="#133752" stroke-width="7"/><path d="M36 432H135L115 454H52Z" fill="#154361"/><path d="M54 424V397H106L121 424Z" fill="white" stroke="#154361" stroke-width="4"/><text x="82" y="386" text-anchor="middle">72</text>
+<text x="521" y="579" font-size="36" font-style="italic">Elbe</text>
+<path d="M741 87L759 35 777 87 759 77Z" fill="#133752"/><text x="759" y="120" text-anchor="middle">N</text>
+</g></svg>

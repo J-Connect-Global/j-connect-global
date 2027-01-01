@@ -1255,7 +1255,7 @@ function markdownToHtml(markdown, context) {
       continue;
     }
 
-    if ((carnivalGuide(context.item.slug) || christmasCities.has(context.item.slug) || context.item.slug === 'duesseldorf-weekend-trips') && [':::market-venue-gallery', ':::cologne-venue-gallery'].includes(trimmed)) {
+    if ((context.type === 'events' || carnivalGuide(context.item.slug) || christmasCities.has(context.item.slug) || context.item.slug === 'duesseldorf-weekend-trips') && [':::market-venue-gallery', ':::cologne-venue-gallery'].includes(trimmed)) {
       const end = lines.findIndex((entry, position) => position > index && entry.trim() === ':::');
       if (end < 0) throw new Error(`Unclosed venue gallery in ${context.item.slug}.`);
       const photos = lines.slice(index + 1, end).filter(line => line.trim()).map(line => parseInlineArticleImage(line.trim()));

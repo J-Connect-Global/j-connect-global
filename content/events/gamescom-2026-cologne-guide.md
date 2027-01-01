@@ -45,6 +45,8 @@ official_sources:
 
 2027年に一般入場できるのは8月26日（木）〜29日（日）です。26・27日は10:00〜20:00、28・29日は9:00〜20:00。25日は業界・メディア向けで、一般向けはWildcard保有者のみ13:00から入れます。試遊が目当てなら入場券を買う前に、行ける日と試したい作品の予約方法を別々に確認してください。
 
+![ケルン・ドイツ地区のgamescom会場と交通の概略図](/assets/images/events/gamescom-2027-cologne-access-map.svg "Köln Messe/Deutz駅、KoelnmesseとLANXESS arenaの位置関係（概略、縮尺なし）。2027年の入口案内は主催者発表を確認してください。")
+
 主催者によると、2026年の来場者は36万8,000人でした。混雑する人気作品を一つに絞り、空いた時間をインディー展示に回すと、待ち時間で一日の予定が崩れにくくなります。
 
 [gamescom 2027 開催日・開場時間](https://www.gamescom.global/en/info/opening-times)

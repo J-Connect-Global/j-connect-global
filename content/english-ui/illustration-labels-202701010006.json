@@ -1,15 +1,15 @@
 {
   "assets/images/living/nrw-walk-turnaround-choices-20270101.svg": {
-    "帰りから散歩を組み立てる": "Plan the walk backwards",
+    "帰りから散歩を組み立てる": "Plan the return first",
     "帰りの便と日没を見て、本文番号から散歩を選ぶ": "Choose a walk using the return service and available daylight",
-    "先に帰る時刻を決める": "Set a return time first",
-    "停留所までの時間を残す": "Leave time for the bus stop",
-    "短くできる散歩なら": "Walks you can shorten",
-    "② 岸辺で折り返す": "② Turn back at the shore",
+    "先に帰る時刻を決める": "Set a return time",
+    "停留所までの時間を残す": "Time to reach the stop",
+    "短くできる散歩なら": "Shorter options",
+    "② 岸辺で折り返す": "② Turn at the shore",
     "⑤ 段差の少ない地上へ": "⑤ Stay on the level path",
-    "坂と路面を先に確認": "Check gradients and surface",
+    "坂と路面を先に確認": "Slope and footing",
     "① 入口と園内の坂": "① Ramps and slopes",
     "③ 木道か展望台を選択": "③ Boardwalk or viewpoint",
-    "④ 短い周回路の路面": "④ Surface of the short loop"
+    "④ 短い周回路の路面": "④ Check the loop surface"
   }
 }

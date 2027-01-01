@@ -1930,82 +1930,117 @@
     },
     {
       "slug": "strasbourg-weekend-trip",
-      "title": "ストラスブール旧市街の基本ルート",
-      "alt": "Gare de StrasbourgからBarrage Vauban、Petite France、Grande Île、Cathédrale、Ill川沿いを巡る観光案内図",
+      "title": "ストラスブールの8地点",
+      "alt": "ストラスブール中央駅、ヴォーバン堰、プティット・フランス、クレベール広場、大聖堂、イル川河岸、レピュブリック広場、欧州議会の8地点の位置関係図",
       "nodes": [
         {
           "id": "gare",
-          "label": "Gare Centrale",
-          "note": "鉄道の入口",
-          "x": 295.3,
-          "y": 294.8,
+          "label": "Gare centrale",
+          "note": "1 中央駅",
+          "x": 112.0,
+          "y": 285.9,
           "latitude": 48.5852933,
           "longitude": 7.7339249,
-          "source": "https://www.openstreetmap.org/node/3069229440"
+          "source": "https://www.openstreetmap.org/node/3069229440",
+          "number": 1
         },
         {
-          "id": "pr",
-          "label": "P+R",
-          "note": "車の入口",
-          "x": 110,
-          "y": 120,
-          "optional": true,
-          "latitude": 48.5913272,
-          "longitude": 7.7251045,
-          "source": "https://www.openstreetmap.org/relation/2029654"
+          "id": "vauban",
+          "label": "Barrage Vauban",
+          "note": "2 ヴォーバン堰",
+          "x": 154.7,
+          "y": 376.0,
+          "latitude": 48.5796,
+          "longitude": 7.738,
+          "source": "https://www.openstreetmap.org/way/40217747",
+          "number": 2
         },
         {
           "id": "petite",
           "label": "Petite France",
-          "note": "旧市街へ",
-          "x": 468.8,
-          "y": 408.6,
+          "note": "3 プティット・フランス",
+          "x": 198.6,
+          "y": 348.1,
           "latitude": 48.5813647,
           "longitude": 7.7421809,
-          "source": "https://www.openstreetmap.org/node/2597701571"
+          "source": "https://www.openstreetmap.org/node/2597701571",
+          "number": 3
         },
         {
-          "id": "grande",
-          "label": "Grande Île",
-          "note": "中心部",
-          "x": 548.2,
-          "y": 352.3,
-          "latitude": 48.5833106,
-          "longitude": 7.7459618,
-          "source": "https://www.openstreetmap.org/relation/9181975"
+          "id": "kleber",
+          "label": "Place Kléber",
+          "note": "4 クレベール広場",
+          "x": 236.0,
+          "y": 314.2,
+          "latitude": 48.5835,
+          "longitude": 7.74575,
+          "source": "https://www.openstreetmap.org/relation/9181975",
+          "number": 4,
+          "representative_coordinate_source": "https://mapcarta.com/38660010"
         },
         {
           "id": "cathedral",
-          "label": "Cathédrale周辺",
-          "note": "予約を確認",
-          "x": 655.2,
-          "y": 393.5,
+          "label": "Cathédrale",
+          "note": "5 大聖堂",
+          "x": 291.5,
+          "y": 339.8,
           "latitude": 48.5818885,
           "longitude": 7.7510521,
-          "source": "https://www.openstreetmap.org/relation/3541088"
+          "source": "https://www.openstreetmap.org/relation/3541088",
+          "number": 5
         },
         {
           "id": "river",
-          "label": "川沿い / 帰路",
-          "note": "最後の調整",
-          "x": 710,
-          "y": 430,
+          "label": "Quai des Bateliers",
+          "note": "6 イル川河岸",
+          "x": 318.9,
+          "y": 359.7,
           "latitude": 48.5806273,
           "longitude": 7.7536601,
-          "source": "https://www.openstreetmap.org/way/15806747"
+          "source": "https://www.openstreetmap.org/way/15806747",
+          "number": 6
+        },
+        {
+          "id": "neustadt",
+          "label": "Place République",
+          "note": "7 レピュブリック広場",
+          "x": 322.1,
+          "y": 255.5,
+          "latitude": 48.58721,
+          "longitude": 7.75397,
+          "source": "https://www.openstreetmap.org/way/1076930640",
+          "number": 7,
+          "representative_coordinate_source": "https://en.wikipedia.org/wiki/Place_de_la_R%C3%A9publique%2C_Strasbourg",
+          "optional": true
+        },
+        {
+          "id": "parlement",
+          "label": "Parlement européen",
+          "note": "8 欧州議会",
+          "x": 482.7,
+          "y": 100.0,
+          "latitude": 48.59702,
+          "longitude": 7.76929,
+          "source": "https://www.openstreetmap.org/relation/275451",
+          "number": 8,
+          "optional": true
         }
       ],
       "edges": [
         [
           "gare",
+          "vauban"
+        ],
+        [
+          "vauban",
           "petite"
         ],
         [
           "petite",
-          "grande"
+          "kleber"
         ],
         [
-          "grande",
+          "kleber",
           "cathedral"
         ],
         [
@@ -2015,29 +2050,29 @@
       ],
       "optionalEdges": [
         [
-          "pr",
-          "petite"
+          "neustadt",
+          "parlement"
         ]
       ],
       "illustration": {
-        "asset": "/assets/images/living/strasbourg-weekend-trip-guide-map-v2.webp",
-        "generated_at": "2026-07-26",
-        "style": "hand-painted watercolor-and-ink city guide",
-        "role": "north-up bilingual illustrated guide map with deterministic labels and no route lines"
+        "asset": "/assets/images/living/strasbourg-weekend-location-20270101.webp",
+        "generated_at": "2027-01-01",
+        "style": "J-Connect point-coordinate plot",
+        "role": "North-up coordinate plot of eight representative places, same scale in both axes; no road network or walking route."
       },
       "geography": {
-        "verified_at": "2026-07-22",
+        "verified_at": "2027-01-01",
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
-        "note": "OpenStreetMapの地点データでマーカーの相対位置を確認。背景街並みはAI生成の編集イメージで、道路形状や縮尺の資料ではない。"
+        "note": "Nominatimで8地点のOpenStreetMap objectと代表座標を照合。②④⑦⑧の代表位置は既存My MapsドラフトとOSM範囲の照合、③⑤⑥①の座標は同objectの記録。地図画像は同一物理スケールで描画、x/yは既存820×520の検証用座標。道路・入口・経路なし。"
       },
-      "asset": "/assets/images/living/strasbourg-weekend-trip-guide-map-v2.webp",
+      "asset": "/assets/images/living/strasbourg-weekend-location-20270101.webp",
       "asset_dimensions": {
         "width": 1440,
-        "height": 960
+        "height": 1376
       },
-      "caption": "ストラスブール旧市街・川沿いルートの概略図（縮尺不同）。地理参照：© OpenStreetMap contributors。"
+      "caption": "地点番号①〜⑧の位置関係。青は旧市街、緑は新市街・欧州地区の候補で、曜日により入れ替えます。座標から作成した概略図で、道路・正確な入口・徒歩経路は表示していません。縮尺は直線距離の目安。座標資料：© OpenStreetMap contributors・Mapcarta・Wikipedia（位置資料参照）。"
     },
     {
       "slug": "warsaw-weekend-trip",

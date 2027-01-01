@@ -49,8 +49,11 @@ function validateRoute(route) {
   }
   const illustrationPath = path.join(root, route.illustration.asset.replace(/^\//, ''));
   if (!fs.existsSync(illustrationPath)) throw new Error(`Missing illustrated map file: ${route.illustration.asset}`);
-  if (!Array.isArray(route.nodes) || route.nodes.length < 4 || route.nodes.length > 7) {
-    throw new Error(`${route.slug} must have 4-7 nodes`);
+  // The seven-node layout bound belongs to generated SVG composites.
+  // An external coordinate plot can display a separately designed eight-point map.
+  const maximumNodes = route.asset ? 8 : 7;
+  if (!Array.isArray(route.nodes) || route.nodes.length < 4 || route.nodes.length > maximumNodes) {
+    throw new Error(`${route.slug} must have 4-${maximumNodes} nodes`);
   }
   const ids = new Set(route.nodes.map((node) => node.id));
   if (ids.size !== route.nodes.length) throw new Error(`Duplicate node id in ${route.slug}`);

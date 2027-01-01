@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="764" viewBox="0 0 720 764" lang="ja" xml:lang="ja" role="img" aria-labelledby="title desc">
+<title id="title">大人1人の入館料を比較</title><desc id="desc">通常大聖堂無料、天文時計4ユーロ、市歴史博物館9ユーロ、展望台10ユーロ、時計と博物館13ユーロ、時計と展望台14ユーロ。2027年1月1日公式確認。</desc>
+<rect width="720" height="764" rx="18" fill="#f7fafc"/>
+<text x="32" y="45" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="34" font-weight="750" text-anchor="start" fill="#182a3d">大人1人の入館料を比較</text>
+<text x="32" y="84" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="23" font-weight="500" text-anchor="start" fill="#182a3d">2027年1月1日確認・交通／食事／宿泊は別</text>
+<path d="M48.0 116V682" stroke="#d8e2eb" stroke-width="2"/>
+<text x="48.0" y="714" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="500" text-anchor="middle" fill="#526a80">€0</text>
+<path d="M254.66666666666669 116V682" stroke="#d8e2eb" stroke-width="2"/>
+<text x="254.66666666666669" y="714" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="500" text-anchor="middle" fill="#526a80">€5</text>
+<path d="M461.33333333333337 116V682" stroke="#d8e2eb" stroke-width="2"/>
+<text x="461.33333333333337" y="714" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="500" text-anchor="middle" fill="#526a80">€10</text>
+<path d="M668.0 116V682" stroke="#d8e2eb" stroke-width="2"/>
+<text x="668.0" y="714" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="500" text-anchor="middle" fill="#526a80">€15</text>
+<text x="48" y="145" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="30" font-weight="750" text-anchor="start" fill="#182a3d">通常の大聖堂内部</text>
+<text x="672" y="145" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="29" font-weight="750" text-anchor="end" fill="#182a3d">€0</text>
+<circle cx="48" cy="176" r="7" fill="#1f5b87"/>
+<text x="48" y="239" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="30" font-weight="750" text-anchor="start" fill="#182a3d">天文時計</text>
+<text x="672" y="239" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="29" font-weight="750" text-anchor="end" fill="#182a3d">€4</text>
+<rect x="48" y="253" width="165.33333333333334" height="34" rx="3" fill="#1f5b87"/>
+<text x="48" y="333" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="30" font-weight="750" text-anchor="start" fill="#182a3d">市歴史博物館</text>
+<text x="672" y="333" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="29" font-weight="750" text-anchor="end" fill="#182a3d">€9</text>
+<rect x="48" y="347" width="372.0" height="34" rx="3" fill="#287352"/>
+<text x="48" y="427" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="30" font-weight="750" text-anchor="start" fill="#182a3d">展望台</text>
+<text x="672" y="427" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="29" font-weight="750" text-anchor="end" fill="#182a3d">€10</text>
+<rect x="48" y="441" width="413.33333333333337" height="34" rx="3" fill="#93581d"/>
+<text x="48" y="521" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="30" font-weight="750" text-anchor="start" fill="#182a3d">時計 + 市歴史博物館</text>
+<text x="672" y="521" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="29" font-weight="750" text-anchor="end" fill="#182a3d">€13</text>
+<rect x="48" y="535" width="165.33333333333334" height="34" rx="3" fill="#1f5b87"/>
+<text x="130.66666666666669" y="560" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#fff">€4</text>
+<rect x="213.33333333333334" y="535" width="372.0" height="34" rx="3" fill="#287352"/>
+<text x="399.33333333333337" y="560" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#fff">€9</text>
+<text x="48" y="615" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="30" font-weight="750" text-anchor="start" fill="#182a3d">時計 + 展望台</text>
+<text x="672" y="615" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="29" font-weight="750" text-anchor="end" fill="#182a3d">€14</text>
+<rect x="48" y="629" width="165.33333333333334" height="34" rx="3" fill="#1f5b87"/>
+<text x="130.66666666666669" y="654" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#fff">€4</text>
+<rect x="213.33333333333334" y="629" width="413.33333333333337" height="34" rx="3" fill="#93581d"/>
+<text x="420.0" y="654" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#fff">€10</text>
+<text x="360" y="748" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="24" font-weight="500" text-anchor="middle" fill="#526a80">年齢・施設別の割引条件を確認</text>
+</svg>

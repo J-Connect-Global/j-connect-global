@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="688" viewBox="0 0 720 688" lang="fr" xml:lang="fr" role="img" aria-labelledby="title desc">
+<title id="title">Strasbourg : 8 lieux</title><desc id="desc">Huit lieux, points représentatifs et nord en haut. Ni itinéraire ni entrée.</desc>
+<rect width="720" height="688" rx="18" fill="#f7fafc"/>
+<text x="34" y="48" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="34" font-weight="750" text-anchor="start" fill="#182a3d">Strasbourg : 8 lieux</text>
+<rect x="34" y="106" width="652" height="500" rx="14" fill="#fff" stroke="#cfdde5" stroke-width="2"/>
+<path d="M100 106V606" stroke="#e1eaf0" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M195 106V606" stroke="#e1eaf0" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M290 106V606" stroke="#e1eaf0" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M385 106V606" stroke="#e1eaf0" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M480 106V606" stroke="#e1eaf0" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M575 106V606" stroke="#e1eaf0" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M670 106V606" stroke="#e1eaf0" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M34 160H686" stroke="#e1eaf0" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M34 255H686" stroke="#e1eaf0" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M34 350H686" stroke="#e1eaf0" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M34 445H686" stroke="#e1eaf0" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M34 540H686" stroke="#e1eaf0" stroke-width="1" stroke-dasharray="5 8"/>
+<path d="M69 184V135 M59 149L69 133L79 149" fill="none" stroke="#526a80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="69" y="128" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="750" text-anchor="middle" fill="#182a3d">N</text>
+<path d="M547 580v11h95v-11" fill="none" stroke="#526a80" stroke-width="3"/>
+<text x="594.5" y="573" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="500" text-anchor="middle" fill="#526a80">500 m</text>
+<path d="M100.0 407.8L60 352" fill="none" stroke="#97a8b5" stroke-width="2"/>
+<circle cx="100.0" cy="407.8" r="19" fill="#1f5b87" stroke="#fff" stroke-width="3"/>
+<text x="100.0" y="416.8" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">1</text>
+<text x="60" y="360" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="750" text-anchor="start" fill="#1f5b87">Gare centrale</text>
+<path d="M156.9 528.0L42 567" fill="none" stroke="#97a8b5" stroke-width="2"/>
+<circle cx="156.9" cy="528.0" r="19" fill="#1f5b87" stroke="#fff" stroke-width="3"/>
+<text x="156.9" y="537.0" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">2</text>
+<text x="42" y="575" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="750" text-anchor="start" fill="#1f5b87">Barrage Vauban</text>
+<path d="M215.4 490.8L197 470" fill="none" stroke="#97a8b5" stroke-width="2"/>
+<circle cx="215.4" cy="490.8" r="19" fill="#1f5b87" stroke="#fff" stroke-width="3"/>
+<text x="215.4" y="499.8" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">3</text>
+<text x="202" y="478" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="750" text-anchor="end" fill="#1f5b87">Petite France</text>
+<path d="M265.3 445.6L166 404" fill="none" stroke="#97a8b5" stroke-width="2"/>
+<circle cx="265.3" cy="445.6" r="19" fill="#1f5b87" stroke="#fff" stroke-width="3"/>
+<text x="265.3" y="454.6" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">4</text>
+<text x="166" y="412" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="750" text-anchor="start" fill="#1f5b87">Place Kléber</text>
+<path d="M339.4 479.7L380 432" fill="none" stroke="#97a8b5" stroke-width="2"/>
+<circle cx="339.4" cy="479.7" r="19" fill="#1f5b87" stroke="#fff" stroke-width="3"/>
+<text x="339.4" y="488.7" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">5</text>
+<text x="380" y="440" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="750" text-anchor="start" fill="#1f5b87">Cathédrale</text>
+<path d="M375.8 506.3L398 540" fill="none" stroke="#97a8b5" stroke-width="2"/>
+<circle cx="375.8" cy="506.3" r="19" fill="#1f5b87" stroke="#fff" stroke-width="3"/>
+<text x="375.8" y="515.3" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">6</text>
+<text x="398" y="548" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="750" text-anchor="start" fill="#1f5b87">Quai des Bateliers</text>
+<path d="M380.1 367.3L410 329" fill="none" stroke="#97a8b5" stroke-width="2"/>
+<circle cx="380.1" cy="367.3" r="19" fill="#287352" stroke="#fff" stroke-width="3"/>
+<text x="380.1" y="376.3" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">7</text>
+<text x="410" y="337" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="750" text-anchor="start" fill="#287352">Place République</text>
+<path d="M594.2 160.0L645 122" fill="none" stroke="#97a8b5" stroke-width="2"/>
+<circle cx="594.2" cy="160.0" r="19" fill="#287352" stroke="#fff" stroke-width="3"/>
+<text x="594.2" y="169.0" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="27" font-weight="750" text-anchor="middle" fill="#fff">8</text>
+<text x="650" y="130" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="750" text-anchor="end" fill="#287352">Parlement européen</text>
+<circle cx="47" cy="80" r="10" fill="#1f5b87"/>
+<text x="65" y="89" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="650" text-anchor="start" fill="#182a3d">①–⑥</text>
+<circle cx="225" cy="80" r="10" fill="#287352"/>
+<text x="243" y="89" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="25" font-weight="650" text-anchor="start" fill="#182a3d">⑦–⑧</text>
+<text x="360" y="642" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="24" font-weight="500" text-anchor="middle" fill="#526a80">© OpenStreetMap contributors · Mapcarta</text>
+<text x="360" y="669" font-family="system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-size="24" font-weight="500" text-anchor="middle" fill="#526a80">Wikipedia</text>
+</svg>

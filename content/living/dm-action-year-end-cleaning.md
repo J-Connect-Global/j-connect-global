@@ -48,9 +48,9 @@ official_sources:
   - title: "Action デュッセルドルフ・ビルク店"
     url: "https://www.action.com/de-de/laden/dusseldorf-bilk-aachener-stasse-70/"
   - title: "ドイツ連邦環境庁｜中身を使い切った包装と使い残しの分別"
-    url: "https://www.umweltbundesamt.de/themen/abfall-ressourcen/produktverantwortung-in-der-abfallwirtschaft/verpackungen/fragen-antworten-verpackungsabfaelle"
-  - title: "AWISTA Kommunal｜デュッセルドルフの有害ごみ回収"
-    url: "https://www.awista-kommunal.de/privathaushalte/abgabemoeglichkeiten/schadstoffsammlung"
+    url: "https://www.umweltbundesamt.de/themen/abfall-ressourcen/produktverantwortung-in-der-abfallwirtschaft/verpackungen/fragen-antworten-verpackungen-verpackungsabfaelle"
+  - title: "デュッセルドルフ市｜有害ごみの回収と地区別の日程"
+    url: "https://www.duesseldorf.de/umweltamt/umwelt-und-verbraucherthemen-von-a-z/abfall/schadstoffe/"
 
 ---
 
@@ -182,7 +182,7 @@ Actionの目地ブラシはゴムの持ち手付きで、表示は27 cm。これ
 
 ### 使い残しと空き容器を片付ける
 
-片付けの最後に、使える状態の洗剤、処分したい中身入りの容器、使い切った容器を分けます。中身を除くために洗剤を排水口へ流したり、まとめて別のボトルに移したりしないでください。中身の残った製品は、ラベルにある製品名と注意表示を手掛かりに、市区町村のごみ相談・分別検索で扱いを確認します。たとえばデュッセルドルフのAWISTA Kommunalには、回収施設と移動回収の対象品目が掲載されています。持ち込む前に、自分の容器が対象か、受け入れ場所と日時も確認します。
+片付けの最後に、使える状態の洗剤、処分したい中身入りの容器、使い切った容器を分けます。中身を除くために洗剤を排水口へ流したり、まとめて別のボトルに移したりしないでください。中身の残った製品は、ラベルにある製品名と注意表示を手掛かりに、市区町村のごみ相談・分別検索で扱いを確認します。たとえばデュッセルドルフ市は、回収施設とAWISTA Kommunalの少量向け移動回収を案内しています。市の電子ごみカレンダーで地区の回収場所・日時を探し、自分の容器が対象かも持ち込む前に確認します。
 
 連邦環境庁によると、普段どおり使い切った包装は、包装を捨てるためだけにすすぐ必要はありません。中身がまとまって残っている場合や、注意表示から扱いを判断できない場合は、空き容器の分別に進む前に地域の窓口に確認してください。
 
@@ -219,5 +219,5 @@ dmのシャドウ通り店（Schadowstraße 64–66）は通常、月〜土曜8�
 - [ボッシュ｜食洗機用洗剤の選び方（取扱説明書15ページ、PDF）](https://media3.bosch-home.com/Documents/9000006533_B.pdf#page=15)（2026年12月15日確認）
 - [dm デュッセルドルフ・シャドウ通り店](https://www.dm.de/store/d1lc/duesseldorf/schadowstrasse-64-66)（2026年12月15日確認）
 - [Action デュッセルドルフ・ビルク店](https://www.action.com/de-de/laden/dusseldorf-bilk-aachener-stasse-70/)（2026年12月15日確認）
-- [ドイツ連邦環境庁｜中身を使い切った包装と使い残しの分別](https://www.umweltbundesamt.de/themen/abfall-ressourcen/produktverantwortung-in-der-abfallwirtschaft/verpackungen/fragen-antworten-verpackungsabfaelle)（2027年1月1日確認）
-- [AWISTA Kommunal｜デュッセルドルフの有害ごみ回収](https://www.awista-kommunal.de/privathaushalte/abgabemoeglichkeiten/schadstoffsammlung)（2027年1月1日確認）
+- [ドイツ連邦環境庁｜中身を使い切った包装と使い残しの分別](https://www.umweltbundesamt.de/themen/abfall-ressourcen/produktverantwortung-in-der-abfallwirtschaft/verpackungen/fragen-antworten-verpackungen-verpackungsabfaelle)（2027年1月1日確認）
+- [デュッセルドルフ市｜有害ごみの回収と地区別の日程](https://www.duesseldorf.de/umweltamt/umwelt-und-verbraucherthemen-von-a-z/abfall/schadstoffe/)（2027年1月1日確認）

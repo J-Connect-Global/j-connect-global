@@ -1100,7 +1100,8 @@
         "/assets/images/living/strasbourg-kleber-tree.webp",
         "/assets/images/living/strasbourg-kleber-tree-768w.webp",
         "/assets/images/living/strasbourg-kleber-tree-480w.webp"
-      ]
+      ],
+      "captured_at": "2018-12-04"
     },
     {
       "source_name": "Wikimedia Commons",
@@ -17034,7 +17035,8 @@
         "/assets/images/living/strasbourg-republique-neustadt-2023-commons.webp",
         "/assets/images/living/strasbourg-republique-neustadt-2023-commons-768w.webp",
         "/assets/images/living/strasbourg-republique-neustadt-2023-commons-480w.webp"
-      ]
+      ],
+      "captured_at": "2023-09-03"
     },
     {
       "source_name": "Wikimedia Commons",
@@ -20192,6 +20194,20 @@
       "files": [
         "/assets/images/events/nuremberg-feuerzangenbowle-2023-27.webp",
         "/assets/images/events/nuremberg-feuerzangenbowle-2023-27-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ill_Quai_Bateliers_Strasbourg_2.jpg",
+      "author": "Chabe01",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "縮小・WebP変換、個人情報保護のためEXIFを除去。",
+      "captured_at": "2019-08-24",
+      "files": [
+        "/assets/images/living/strasbourg-quai-des-bateliers-2019-commons.webp",
+        "/assets/images/living/strasbourg-quai-des-bateliers-2019-commons-480w.webp",
+        "/assets/images/living/strasbourg-quai-des-bateliers-2019-commons-768w.webp"
       ]
     }
   ]

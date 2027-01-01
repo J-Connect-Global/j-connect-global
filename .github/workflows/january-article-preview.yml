@@ -1,0 +1,33 @@
+name: January editorial build preview
+on:
+  push:
+    branches: [editorial/january-2027-ten-features]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - name: Build bilingual editions
+        run: |
+          npm run build || { node scripts/build-english.mjs --missing; exit 1; }
+      - name: Collect generated public pages
+        run: |
+          git add -- germany assets/data assets/images/en sitemap.xml content/registry/events.json
+          git diff --cached --stat
+          mkdir -p "$RUNNER_TEMP/preview"
+          git diff --cached --name-only -z --diff-filter=AM | tar --null -T - -czf "$RUNNER_TEMP/preview/pages.tgz"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preview-pages
+          path: ${{ runner.temp }}/preview/pages.tgz
+          retention-days: 1
+      - run: npm run validate

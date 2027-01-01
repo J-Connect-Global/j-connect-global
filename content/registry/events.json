@@ -14203,5 +14203,88 @@
       "next_review_due": "2027-01-02"
     },
     "image_url": "/assets/img/events/silvester-2026-raclette.webp"
+  },
+  {
+    "slug": "germany-presidential-election-january-2027",
+    "id": "N067",
+    "content_type": "news",
+    "category": "政治・社会",
+    "title": "ドイツの大統領選は1月30日　投票する1,260人と「631票」の意味",
+    "summary": "連邦議会議員と州の代表が集まる一日。州別の人数、候補者、投票ごとに変わる当選ラインを、開票例で読み解きます。",
+    "official_sources": [
+      {
+        "title": "連邦議会の開催案内・州別人数と候補者（2027年1月1日確認）",
+        "url": "https://www.bundestag.de/parlament/aufgaben/bundesversammlung/wahl-des-bundespraesidenten-250722"
+      },
+      {
+        "title": "基本法第54条・選出と任期（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/gg/art_54.html"
+      },
+      {
+        "title": "基本法第51条・連邦参議院（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/gg/art_51.html"
+      },
+      {
+        "title": "基本法第56条・宣誓（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/gg/art_56.html"
+      },
+      {
+        "title": "基本法第59条・対外代表（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/gg/art_59.html"
+      },
+      {
+        "title": "基本法第65条・首相の権限（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/gg/art_65.html"
+      },
+      {
+        "title": "連邦大統領選挙法第9条（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/bpr_swahlg/__9.html"
+      },
+      {
+        "title": "連邦大統領選挙法第10条（2027年1月1日確認）",
+        "url": "https://www.gesetze-im-internet.de/bpr_swahlg/__10.html"
+      }
+    ],
+    "related_articles": [
+      "germany-political-system-guide",
+      "berlin-weekend-trip",
+      "germany-federal-budget-2027-vote"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2027-01-01",
+    "next_review": "2027-01-30",
+    "tags": [
+      "連邦大統領",
+      "連邦会議",
+      "ドイツ政治"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "canonical_url": "/germany/ja/events/news/germany-presidential-election-january-2027/",
+    "official_url": "https://www.bundestag.de/parlament/aufgaben/bundesversammlung/wahl-des-bundespraesidenten-250722",
+    "image": "/assets/img/living/berlin-weekend-trip.webp",
+    "image_alt": "共和国広場から国会議事堂の石の正面とガラスのドームを望む",
+    "image_caption": "国会議事堂を西から見たところ。石柱の上にガラスのドームが重なります。写真は見学者入口の移転前の2021年撮影です。",
+    "image_credit": "Jörg Braukmann / Wikimedia Commons / CC BY-SA 4.0",
+    "url": "/germany/ja/events/news/germany-presidential-election-january-2027/",
+    "markdown_path": "/content/events/news/germany-presidential-election-january-2027.md",
+    "home_visible": false,
+    "home_order": 9916,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（連邦議会の開催案内・州別人数と候補者、基本法第54条・選出と任期などで対象・用語・日程と図の内容を確認）",
+      "last_reviewed_at": "2027-01-01",
+      "next_review_due": "2027-01-30"
+    }
   }
 ]

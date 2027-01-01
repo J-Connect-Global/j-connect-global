@@ -1,0 +1,37 @@
+<svg lang="ja" xml:lang="ja" xmlns="http://www.w3.org/2000/svg" width="720" height="624" viewBox="0 0 720 624" role="img" aria-labelledby="map-title map-desc">
+  <title id="map-title">SPIEL Essen 見本市会場アクセス略図</title>
+  <desc id="map-desc">エッセン中央駅から地下鉄U11でMesse West/Südへ。ひとつ手前はMesse Ost/Gruga。2026年は東入口がホール8、西入口がホール3、南入口がホール1。2027年の入口とホール配置は未確定、縮尺なし。</desc>
+  <rect width="720" height="624" rx="24" fill="#f4f7fa"/>
+  <g font-family="Arial, sans-serif" fill="#172e42">
+    <text x="30" y="46" font-size="33" font-weight="bold">SPIEL Essen · Messe Essen</text>
+    <text x="30" y="75" font-size="21" fill="#526779">地下鉄U11の概略図（縮尺なし）</text>
+    <rect x="30" y="105" width="660" height="431" rx="18" fill="#fff" stroke="#d5dee4"/>
+    <path d="M82 153 V480" stroke="#27765c" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="82" cy="160" r="15" fill="#fff" stroke="#27765c" stroke-width="6"/>
+    <circle cx="82" cy="290" r="15" fill="#fff" stroke="#27765c" stroke-width="6"/>
+    <circle cx="82" cy="478" r="15" fill="#fff" stroke="#27765c" stroke-width="6"/>
+    <text x="112" y="155" font-size="28" font-weight="bold">Essen Hbf</text>
+    <text x="112" y="184" font-size="21" fill="#526779">ICE · IC · RE · RB · S-Bahn</text>
+    <rect x="49" y="210" width="66" height="45" rx="8" fill="#27765c"/>
+    <text x="82" y="241" text-anchor="middle" font-size="27" font-weight="bold" fill="#fff">U11</text>
+    <text x="129" y="243" font-size="21" fill="#526779">Messe West/Süd 行き</text>
+    <text x="112" y="286" font-size="26" font-weight="bold">Messe Ost/Gruga</text>
+    <path d="M99 304 H394" stroke="#526779" stroke-width="4" stroke-dasharray="7 7"/>
+    <rect x="395" y="276" width="266" height="69" rx="10" fill="#e3ecef" stroke="#718a99" stroke-width="2"/>
+    <text x="528" y="304" font-size="25" font-weight="bold" text-anchor="middle">Eingang Ost</text>
+    <text x="528" y="330" font-size="21" text-anchor="middle">ホール8・2026年</text>
+    <rect x="397" y="364" width="264" height="69" rx="10" fill="#e3ecef" stroke="#718a99" stroke-width="2"/>
+    <text x="529" y="392" font-size="25" font-weight="bold" text-anchor="middle">Eingang West</text>
+    <text x="529" y="418" font-size="21" text-anchor="middle">ホール3・2026年</text>
+    <rect x="397" y="443" width="264" height="69" rx="10" fill="#e3ecef" stroke="#718a99" stroke-width="2"/>
+    <text x="529" y="471" font-size="25" font-weight="bold" text-anchor="middle">Eingang Süd</text>
+    <text x="529" y="497" font-size="21" text-anchor="middle">ホール1・2026年</text>
+    <path d="M99 478 V524 H367 V399 H397 M367 478 H397" stroke="#526779" stroke-width="4" fill="none" stroke-dasharray="7 7"/>
+    <rect x="108" y="438" width="246" height="79" fill="#fff" rx="6"/>
+    <text x="116" y="470" font-size="25" font-weight="bold">Messe West/Süd</text>
+    <text x="116" y="498" font-size="20" fill="#526779">終点</text>
+    <path d="M354 478 H367" stroke="#526779" stroke-width="4" stroke-dasharray="7 7"/>
+    <text x="30" y="566" font-size="25" font-weight="bold">Messeplatz 1, 45131 Essen</text>
+    <text x="30" y="597" font-size="21" fill="#95590e">2027年の入口・ホール配置は未発表。</text>
+  </g>
+</svg>

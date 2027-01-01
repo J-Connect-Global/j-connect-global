@@ -109,6 +109,8 @@ image_credit: "Schrapers~commonswiki / CC BY 4.0 / Wikimedia Commons"
 
 他の街から朝の開場に合わせて移動するなら、まずエッセン中央駅での乗り換えと、帰りに乗れる便を確認します。
 
+![エッセン中央駅からSPIEL会場までの地下鉄U11アクセス略図](/assets/images/events/spiel-essen-2027-access-map.svg "エッセン中央駅から地下鉄U11でMesse Essenへ。ホール番号は2026年の入口案内を参考掲載しており、2027年版ではありません。")
+
 [列車と乗り換えを確認する](/germany/ja/living/germany-train-travel-guide/)
 
 エッセンに泊まれるなら、見本市とは別の日にツォルフェアアインを訪ねると、同じ街の違う一面を見られます。

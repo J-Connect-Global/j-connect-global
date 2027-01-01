@@ -1,0 +1,46 @@
+plugins {
+    id 'com.android.application'
+}
+def brandIcon = tasks.register('copyBrandIcon', Copy) {
+    from(rootProject.file('../assets/images/brand/favicon.png'))
+    into(layout.buildDirectory.dir('generated/brandRes/drawable-nodpi'))
+    rename { 'ic_launcher.png' }
+    doFirst {
+        if (!rootProject.file('../assets/images/brand/favicon.png').isFile()) {
+            throw new GradleException('Existing J-Connect brand icon is required')
+        }
+    }
+}
+android {
+    namespace 'com.jconnectglobal.germany'
+    compileSdk 36
+    buildToolsVersion '36.0.0'
+    defaultConfig {
+        applicationId 'com.jconnectglobal.germany'
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName '0.1.0'
+    }
+    buildTypes {
+        debug {
+            applicationIdSuffix '.qa'
+            versionNameSuffix '-qa'
+        }
+        release {
+            minifyEnabled false
+            // No signing configuration. Release credentials must remain outside source/PR CI.
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    sourceSets {
+        main.res.srcDir(layout.buildDirectory.dir('generated/brandRes'))
+    }
+}
+tasks.named('preBuild').configure { dependsOn(brandIcon) }
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0'
+}

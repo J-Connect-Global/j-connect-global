@@ -801,7 +801,7 @@ function shouldRenderArticleHeroFigure(item) {
 
 function renderArticleExtraScripts(type, item) {
   if (item.slug === 'germany-new-year-2026-27') {
-    return '<script src="/assets/js/new-year-fireworks.js?v=20270101-cinematic" defer></script>';
+    return '<script src="/assets/js/new-year-fireworks.js?v=20270102-reading" defer></script>';
   }
   if (carnivalGuide(item.slug)) {
     return '<script src="/assets/js/cologne-market-visit.js?v=20261214-city-parity" defer></script>\n<script src="/assets/js/carnival-guides.js?v=20261228-illustrated" defer></script>';

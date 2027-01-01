@@ -10,6 +10,17 @@ for (const lang of ['ja', 'en']) {
   test('New Year: ' + lang + ' automatic ten-second fireworks on every load', async ({ page }, testInfo) => {
     await page.clock.install({ time: new Date('2027-01-01T10:00:00+01:00') });
     await page.clock.pauseAt(new Date('2027-01-01T10:00:01+01:00'));
+    // Observe actual numeral draw calls without changing production code.
+    await page.addInitScript(() => {
+      window.__newYearNumberDraws = 0;
+      const drawText = CanvasRenderingContext2D.prototype.fillText;
+      CanvasRenderingContext2D.prototype.fillText = function(text, ...args) {
+        if (text === '2027' && this.canvas.classList.contains('new-year-fireworks-canvas')) {
+          window.__newYearNumberDraws++;
+        }
+        return drawText.call(this, text, ...args);
+      };
+    });
     await page.goto(route(lang), { waitUntil: 'domcontentloaded' });
     await expect(page.locator(canvas)).toHaveCount(1);
     await expect(page.locator(canvas)).toHaveAttribute('aria-hidden', 'true');
@@ -18,7 +29,20 @@ for (const lang of ['ja', 'en']) {
     await expect(page.locator(replay)).toHaveText(lang === 'ja' ? '花火を停止' : 'Stop fireworks');
     await expect(page.locator(dismiss)).toBeVisible();
 
-    await page.clock.fastForward(3500);
+    const veil = page.locator('.new-year-fireworks-veil');
+    const yearDraws = () => page.evaluate(() => window.__newYearNumberDraws);
+    const veilOpacity = () => veil.evaluate(el => Number(getComputedStyle(el).opacity));
+    await expect(veil).toHaveCSS('pointer-events', 'none');
+
+    // The opening fireworks begin without text, and darkness is already fading.
+    await page.clock.fastForward(1900);
+    expect(await yearDraws()).toBe(0);
+    const openingVeil = await veilOpacity();
+    expect(openingVeil).toBeGreaterThan(0);
+
+    await page.clock.fastForward(1600);
+    expect(await yearDraws()).toBeGreaterThan(0);
+    expect(await veilOpacity()).toBeLessThan(openingVeil);
     // Verify actual coloured trails and a dense, gold centre, not just an empty canvas.
     const pixels = await page.locator(canvas).evaluate(el => {
       const { width, height } = el;
@@ -41,10 +65,37 @@ for (const lang of ['ja', 'en']) {
     expect(pixels.colour).toBeGreaterThan(100);
     await page.screenshot({ path: testInfo.outputPath('fireworks-midpoint.png') });
 
-    // Advance near the end, then past ten seconds. Browser time is virtual,
-    // so the test is fast and independent of CI execution speed.
-    await page.clock.fastForward(4800);
+    // By the five-second mark (with a frame allowance), article contrast
+    // returns completely and no further numeral text can be painted.
+    const midYearDraws = await yearDraws();
+    await page.clock.fastForward(1600);
+    await expect(veil).toHaveCSS('opacity', '0');
+    expect(await yearDraws()).toBe(midYearDraws);
     await expect(page.locator(canvas)).toHaveCount(1);
+    await expect(page.locator(canvas)).toHaveCSS('opacity', '1');
+    // Prove the later fireworks still draw while the veil is transparent.
+    const remaining = await page.locator(canvas).evaluate(el => {
+      const { width, height } = el;
+      const data = el.getContext('2d').getImageData(0, 0, width, height).data;
+      const step = Math.max(2, Math.floor(width / 400));
+      let colour = 0;
+      for (let y = 0; y < height; y += step) {
+        for (let x = 0; x < width; x += step) {
+          const i = (y * width + x) * 4;
+          const [r, g, b, a] = data.subarray(i, i + 4);
+          if (a > 75 && Math.max(r, g, b) - Math.min(r, g, b) > 40) colour++;
+        }
+      }
+      return colour;
+    });
+    expect(remaining).toBeGreaterThan(50);
+    await page.screenshot({ path: testInfo.outputPath('fireworks-readable-5s.png') });
+
+    // Advance near the end, then past ten seconds. Browser time is virtual.
+    await page.clock.fastForward(3200);
+    await expect(page.locator(canvas)).toHaveCount(1);
+    await expect(veil).toHaveCSS('opacity', '0');
+    expect(await yearDraws()).toBe(midYearDraws);
     await page.clock.fastForward(2300);
     await expect(page.locator(layer)).toHaveCount(0);
     await expect(page.locator(replay)).toHaveText(lang === 'ja' ? '花火を楽しむ' : 'Celebrate with fireworks');

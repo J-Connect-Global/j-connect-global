@@ -295,10 +295,11 @@
     gold.addColorStop(1, '#d87917');
 
     function renderYear(time) {
-      const appear = time - 1.80;
-      if (appear < 0) return;
-      const leave = smooth((time - 7.72) / 1.45);
-      const body = smooth((appear - .30) / 1.05) * (1 - leave);
+      // Numerals are a short accent: begin at 2s and disappear completely by 5s.
+      const appear = time - 2;
+      if (appear < 0 || time >= 5) return;
+      const leave = smooth((time - 4.10) / .90);
+      const body = smooth((appear - .10) / .75) * (1 - leave);
       if (body > 0) {
         // Solid luminous gold underneath the sparkling filaments.
         ctx.font = face;
@@ -349,9 +350,10 @@
       if (!active || active.layer !== layer) return;
       const time = (now - startTime) / 1000;
       if (time >= duration / 1000 || document.hidden || motion.matches) { stop(); return; }
-      // A soft night veil gives the bright trails contrast even on white pages.
-      // It and the fireworks never capture article links or scrolling.
-      veil.style.opacity = String(smooth(time / .38) * (1 - smooth((time - 8.55) / 1.45)));
+      // Briefly dim the page for the opening, then steadily restore reading contrast.
+      // At 5s the veil is exactly transparent; the original fireworks continue to 10s.
+      // Neither overlay captures article links or scrolling.
+      veil.style.opacity = String(smooth(time / .28) * (1 - smooth((time - .28) / 4.72)));
       canvas.style.opacity = String(1 - smooth((time - 9.0) / 1.0));
       ctx.clearRect(0, 0, width, height);
       ctx.globalCompositeOperation = 'lighter';

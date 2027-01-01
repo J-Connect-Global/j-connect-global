@@ -13187,7 +13187,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-02",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-02",
     "next_review": "2027-01-02",
     "canonical_url": "/germany/ja/living/zimbabwe-travel-guide/",
@@ -13231,6 +13231,26 @@
       {
         "title": "Ethiopian Airlines（2026年12月2日確認）",
         "url": "https://corporate.ethiopianairlines.com/AboutEthiopian/Destinations"
+      },
+      {
+        "title": "ZimParks｜ビクトリア滝国立公園と降り口",
+        "url": "https://www.zimparks.org.zw/victoria-falls-national-park/"
+      },
+      {
+        "title": "ZimParks｜ワンゲ国立公園の入口とキャンプ",
+        "url": "https://www.zimparks.org.zw/hwange-national-park/"
+      },
+      {
+        "title": "ZimParks｜公営宿泊施設の公式予約",
+        "url": "https://book.zimparks.org.zw/how_to_book"
+      },
+      {
+        "title": "NMMZ｜グレート・ジンバブエの開館と見学案内",
+        "url": "https://www.nmmz.co.zw/"
+      },
+      {
+        "title": "NMMZ｜マシンゴ地域の考古資料と遺跡の展示",
+        "url": "https://www.nmmz.co.zw/southern-region-masvingo/"
       }
     ],
     "url": "/germany/ja/living/zimbabwe-travel-guide/",

@@ -1,0 +1,33 @@
+<svg lang="ja" xml:lang="ja" xmlns="http://www.w3.org/2000/svg" width="360" height="675" viewBox="0 0 360 675" role="img" aria-labelledby="title desc">
+  <title id="title">25分から翌日の復習へ</title>
+  <desc id="desc">0〜5分で場面を確認し、5〜12分で一文を聞き直し、12〜20分で問題を解く。20〜25分で自分の文を作り、翌日は画面を閉じて思い出す。</desc>
+  <rect width="360" height="675" rx="14" fill="#f3f7fa"/>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#31576d"/></marker></defs>
+  <g stroke="#31576d" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <path d="M180 144V160" marker-end="url(#arrow)"/>
+    <path d="M180 255V271" marker-end="url(#arrow)"/>
+    <path d="M180 366V382" marker-end="url(#arrow)"/>
+    <path d="M180 477V500" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+  </g>
+  <g stroke="#31576d" stroke-width="2" fill="#ddeef6">
+    <rect x="14" y="52" width="332" height="92" rx="10"/>
+    <rect x="14" y="163" width="332" height="92" rx="10"/>
+    <rect x="14" y="274" width="332" height="92" rx="10"/>
+    <rect x="14" y="385" width="332" height="92" rx="10"/>
+    <rect x="14" y="503" width="332" height="103" rx="10" stroke="#37654a" fill="#e2efe5"/>
+  </g>
+  <g fill="#183648" font-family="Noto Sans CJK JP, Noto Sans JP, Arial, sans-serif" text-anchor="middle" font-size="21">
+    <text x="180" y="35" font-size="24" font-weight="700">25分から翌日の復習へ</text>
+    <text x="180" y="85" font-size="23" font-weight="700">0〜5分　場面を見る</text>
+    <text x="180" y="119">人物と目的をつかむ</text>
+    <text x="180" y="196" font-size="23" font-weight="700">5〜12分　聞き直す</text>
+    <text x="180" y="230">一文の意味を確認</text>
+    <text x="180" y="307" font-size="23" font-weight="700">12〜20分　問題を解く</text>
+    <text x="180" y="341">誤りを一つ記録</text>
+    <text x="180" y="418" font-size="23" font-weight="700">20〜25分　発話する</text>
+    <text x="180" y="452">自分の状況へ置き換える</text>
+    <text x="180" y="537" font-size="23" font-weight="700">翌日　見ずに想起する</text>
+    <text x="180" y="571">一文を自分で言う</text>
+    <text x="180" y="596">難しければ再練習</text>
+  </g>
+</svg>

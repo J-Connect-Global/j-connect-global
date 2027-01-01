@@ -27,10 +27,11 @@ updated_at: "2026-12-30"
 last_verified: "2026-12-30"
 canonical_url: "/germany/ja/events/news/duesseldorf-asia-pop-new-year-2027/"
 official_url: "https://www.nrw-forum.de/ausstellungen/asia-pop"
-image: "/assets/img/events/cologne-museumsnacht-2026-guide.webp"
-image_alt: "夜の美術館で展示作品を楽しむ来場者のイメージ"
-image_caption: "AI生成の編集イメージ。夜の美術館で展示作品を楽しむ来場者のイメージ。"
-image_credit: "J-Connect"
+image: "/assets/images/events/jan-visits/n053-01.webp"
+image_alt: "エーレンホーフにあるNRW-Forumの正面"
+image_caption: "展覧会「ASIA POP」の会場、デュッセルドルフのNRW-Forum。中央の階段の上が入口です（2026年4月撮影）。"
+image_credit: "© Raimond Spekking / Wikimedia Commons / CC BY-SA 4.0"
+hero_aspect_ratio: "original"
 ---
 # 日本のアニメはドイツでどう育った？ デュッセルドルフの展覧会「ASIA POP」を歩く
 
@@ -107,6 +108,21 @@ image_credit: "J-Connect"
 [GoogleマップでNRWフォーラムを開く](https://www.google.com/maps/search/?api=1&query=NRW-Forum+D%C3%BCsseldorf)
 
 通常は火曜から日曜の11〜18時、木曜は21時まで。月曜は休館です。一般11ユーロ、割引8ユーロ、18歳未満は無料。例えば一般の大人2人と17歳の子どもなら計22ユーロです。18歳からは割引条件を別途確認してください。
+
+### 駅から会場へ、帰りはリトル東京へ
+
+前半は最寄り駅や会場の目印、後半はライン川側の建物と、中央駅近くのインマーマン通りです。会場と街の過去の写真を集めました。展示作品は展覧会の公式ページでご覧ください。
+
+:::market-venue-gallery
+![中央駅からU78・U79で向かうノルトシュトラーセ駅のホーム。駅から会場までは徒歩約5分です（写真は2006年）。](/assets/images/events/jan-visits/n053-04.webp "中央駅からU78・U79で向かうノルトシュトラーセ駅のホーム。駅から会場までは徒歩約5分です（写真は2006年）。")
+![もう一つの最寄り駅、Tonhalle/Ehrenhofのガラス張りの出入口（2019年3月撮影）。](/assets/images/events/jan-visits/n053-05.webp "もう一つの最寄り駅、Tonhalle/Ehrenhofのガラス張りの出入口（2019年3月撮影）。")
+![エーレンホーフの中庭から見たトーンハレのドーム。写真右に並ぶれんが造りの建物がNRW-Forumです（2026年4月）。](/assets/images/events/jan-visits/n053-03.webp "エーレンホーフの中庭から見たトーンハレのドーム。写真右に並ぶれんが造りの建物がNRW-Forumです（2026年4月）。")
+![エーレンホーフの石壁に掲げられたNRW-Forumの館名プレート（2015年6月撮影）。](/assets/images/events/jan-visits/n053-02.webp "エーレンホーフの石壁に掲げられたNRW-Forumの館名プレート（2015年6月撮影）。")
+![ライン川側の目印、ラインテラッセ。丸みを帯びた壁に建物の名前が並びます（2011年3月）。](/assets/images/events/japan-day-2027-terr-02.webp "ライン川側の目印、ラインテラッセ。丸みを帯びた壁に建物の名前が並びます（2011年3月）。")
+![インマーマン通りを西に向かって見たところ。展覧会の帰りに立ち寄れるリトル東京の街並みです（2025年4月）。](/assets/images/events/japan-day-2027-city-01.webp "インマーマン通りを西に向かって見たところ。展覧会の帰りに立ち寄れるリトル東京の街並みです（2025年4月）。")
+![会場から離れ、中央駅に近いリトル東京へ。「Immermannstraße」のすぐ下に「インマーマン通り」とあります（2021年12月）。](/assets/images/living/t001-immermann-sign-2021.webp "会場から離れ、中央駅に近いリトル東京へ。「Immermannstraße」のすぐ下に「インマーマン通り」とあります（2021年12月）。")
+![インマーマン通り31番地の日本書店、TAKAGI。店名の横には「Books & More」の文字が見えます（2021年2月）。](/assets/images/events/jan-visits/n053-08.webp "インマーマン通り31番地の日本書店、TAKAGI。店名の横には「Books & More」の文字が見えます（2021年2月）。")
+:::
 
 ## 400点を全部見ようとすると、1点に何秒かけられる？
 

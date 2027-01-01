@@ -142,7 +142,9 @@ function compactNewsHub(html) {
   // Keep image markup and document metadata intact for source-based SEO checks.
   const compact = html.replace(/<(?:article|time|div|span|a|h3|p|button|li|ul|summary|details|option|select|h2|section) [^>]+>/g, tag =>
     tag.replace(/ (class|datetime|data-(?!event-(?:format|language|price)=)[a-z-]+|type|role|value|aria-[a-z-]+)="([^"'<>\x60=\s]+)"(?=[ >])/g, " $1=$2"));
-  return serialize(parse(compact)) === serialize(parse(html)) ? compact : html;
+  // An li end tag is optional right before the next li or the end of its list.
+  const lists = compact.replace(/<\/li>(?=<li[ >]|<\/[uo]l>)/g, "");
+  return serialize(parse(lists)) === serialize(parse(html)) ? lists : html;
 }
 
 export async function compactStagedArticles(siteDir) {
@@ -167,7 +169,7 @@ export async function compactStagedArticles(siteDir) {
           ? compactNewsHub(trimmed) : trimmed;
         if (compact.length === html.length) continue;
         await writeFile(file, compact, "utf8");
-        saved += html.length - compact.length; // Only ASCII indentation and optional quotes removed.
+        saved += html.length - compact.length; // ASCII indentation and optional syntax only.
         count++;
       }
     }

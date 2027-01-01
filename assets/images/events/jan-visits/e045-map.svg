@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="660" viewBox="0 0 720 660" role="img" aria-labelledby="e045title e045desc">
+<title id="e045title">Düsseldorf · Eyes on Japan 2027</title>
+<desc id="e045desc">Schematische Übersicht. Westlich des Rheins liegt das EKŌ-Haus, östlich liegen BLACK BOX im Filmmuseum, Stadtmuseum, Haus der Universität und Düsseldorf Hauptbahnhof. Nicht maßstäblich.</desc>
+<defs>
+<linearGradient id="sky" x2=".8" y2="1"><stop stop-color="#173d52"/><stop offset="1" stop-color="#071929"/></linearGradient>
+<linearGradient id="water" x1="0" x2="0" y2="1"><stop stop-color="#56cedb"/><stop offset=".46" stop-color="#30aac9"/><stop offset="1" stop-color="#0c819e"/></linearGradient>
+<linearGradient id="bank" x1=".7" x2=".3" y2="1"><stop stop-color="#1b5659"/><stop offset="1" stop-color="#102c3c"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#ffe2a1" stop-opacity=".46"/><stop offset="1" stop-color="#ffdf94" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect width="720" height="660" rx="26"/></clipPath>
+<path id="rhine" d="M288-20C327 86 374 206 354 335S273 514 198 578Q140 627 54 695"/>
+<g id="dot"><circle r="19" fill="#ffce71" stroke="#092638" stroke-width="5"/><circle r="6" fill="#8a4932"/></g>
+<g id="star"><path d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffd880"/></g>
+<g id="bridge">
+<path d="M-55-8H55V8H-55Z" fill="#293d4d" stroke="#a1c0c5" stroke-width="2"/>
+<path d="M-54 0H54" stroke="#a1c0c5" stroke-width="2" stroke-dasharray="7 6"/>
+<path d="M-40-8L-11-34 40-8M-30-8L-11-24 23-8" stroke="#cbe2d7" stroke-width="2.5" fill="none"/>
+<path d="M-11-38V8" stroke="#e4ecdf" stroke-width="5"/>
+</g>
+<g id="window"><path d="M-5 0V-10a5 5 0 0 1 10 0V0Z" fill="#153649"/><path d="M0-11v10" stroke="#8ba9a4" stroke-width="1.8"/></g>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="720" height="660" fill="url(#sky)"/>
+<path d="M0 0H292C337 100 380 234 353 337S261 540 192 594L93 660H0Z" fill="url(#bank)"/>
+<use href="#rhine" stroke="#326075" stroke-width="81" fill="none"/>
+<use href="#rhine" stroke="#96dadd" stroke-width="65" fill="none"/>
+<use href="#rhine" stroke="url(#water)" stroke-width="58" fill="none"/>
+<g stroke="#c8f9fa" stroke-width="3" stroke-linecap="round" fill="none" opacity=".8">
+<path d="M301 38l4 14m6-4 5 13m-2 2 3 8M348 215l1 14m11-8v13M344 355l-5 17m10-6-4 14M290 464l-10 14m13-5-7 12M121 629l-15 11m14-1-7 6"/>
+</g>
+<use href="#bridge" transform="translate(356 301) rotate(-6)"/>
+<use href="#bridge" transform="translate(257 530) rotate(23)"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#f3f9f3" text-anchor="middle" font-size="30">
+<text x="498" y="58" font-size="40">Düsseldorf</text>
+<text x="666" y="41" font-size="24">N</text>
+<path d="M666 49l-15 40 15-10 15 10Z" fill="#ecf8ec"/><path d="M666 49v30l15 10Z" fill="#71c5be"/>
+<text transform="translate(328 146) rotate(78)" fill="#0d3648" font-size="28" letter-spacing="2">Rhein</text>
+<text x="152" y="238" fill="#a5d6c6" font-size="25">Niederkassel</text>
+<text x="147" y="311" fill="#a5d6c6" font-size="26">Oberkassel</text>
+<g transform="translate(71 111)" stroke-linejoin="round">
+<ellipse cy="-39" rx="72" ry="69" fill="url(#light)"/>
+<path d="M-39-5V-42H39V-5Z" fill="#f7e5be"/>
+<path d="M-29-8V-35H29V-8M-39-37H39" stroke="#975438" fill="#24505b" stroke-width="5"/>
+<path d="M-20-32V-8M-10-32V-8M0-32V-8M10-32V-8M20-32V-8" stroke="#ecc997" stroke-width="2.6"/>
+<path d="M-47-10H47V-4H-47Z" fill="#b86a47"/>
+<path d="M-54-4H54V0H-54Z" fill="#f9dda0"/>
+<path d="M-50-47Q-34-47-27-77H27Q34-47 50-47L44-40H-44Z" fill="#425e67" stroke="#c9ddcf" stroke-width="2.8"/>
+<path d="M-32-82Q-30-76-24-76H24Q30-76 32-82M-54-48Q-43-42 0-42Q43-42 54-48" stroke="#ffe0a2" stroke-width="4" fill="none"/>
+<path d="M-17-72L-23-50M-8-72L-11-50M0-72V-50M8-72L11-50M17-72L23-50" stroke="#8ba4a7" stroke-width="2.4"/>
+</g>
+<use href="#dot" x="71" y="143"/>
+<text x="109" y="153" text-anchor="start" fill="#ffdb8d" font-size="34">EKŌ-Haus</text>
+<text x="35" y="196" text-anchor="start" font-size="28">Brüggener Weg 6</text>
+<g transform="translate(531 218)" stroke-linejoin="round">
+<ellipse cy="-46" rx="93" ry="87" fill="url(#light)"/>
+<path d="M-56-70H56V0H-56Z" fill="#eed6a6"/>
+<path d="M-59-73H59V-66H-59ZM-57-30H57V-25H-57Z" fill="#c69a66"/>
+<path d="M-59 0H59" stroke="#fdf2d1" stroke-width="5"/>
+<path d="M-36-72L0-92 36-72Z" fill="#c9a174" stroke="#ffe8b6" stroke-width="4"/>
+<circle cy="-79" r="4.5" fill="#875739"/>
+<path d="M0-92V-117" stroke="#c7d7df" stroke-width="3"/><path d="M1-116l23 3v15l-23-4Z" fill="#71ceeb"/>
+<path d="M-45-36V-58H-34V-36ZM-25-36V-58H-14V-36ZM-6-36V-58H6V-36ZM14-36V-58H25V-36ZM34-36V-58H45V-36Z" fill="#224053"/>
+<use href="#window" transform="translate(-40 -2) scale(1.25)"/><use href="#window" transform="translate(-20 -2) scale(1.25)"/><use href="#window" transform="translate(0 -2) scale(1.25)"/><use href="#window" transform="translate(20 -2) scale(1.25)"/><use href="#window" transform="translate(40 -2) scale(1.25)"/>
+</g>
+<g fill="#ffdb8d" font-size="31">
+<text x="535" y="263">Haus der</text>
+<text x="535" y="300">Universität</text>
+</g>
+<text x="535" y="339" font-size="28">Schadowplatz 14</text>
+<path d="M535 350v23" stroke="#ffce71" stroke-width="3"/><use href="#dot" x="535" y="377"/>
+<use href="#dot" x="389" y="440"/>
+<use href="#dot" x="354" y="533"/>
+<g text-anchor="start">
+<text x="417" y="434" fill="#ffdb8d" font-size="33">BLACK BOX</text>
+<text x="417" y="471" font-size="28">Schulstraße 4</text>
+<text x="389" y="528" fill="#ffdb8d" font-size="33">Stadtmuseum</text>
+<text x="389" y="565" font-size="28">Berger Allee 2</text>
+</g>
+<g transform="translate(660 598)">
+<rect x="-32" y="-32" width="64" height="64" rx="15" fill="#245482" stroke="#acd5ee" stroke-width="3"/>
+<rect x="-17" y="-23" width="34" height="37" rx="8" fill="#f2faff"/><rect x="-13" y="-17" width="26" height="15" rx="3" fill="#245482"/>
+<circle cx="-9" cy="7" r="3.5" fill="#245482"/><circle cx="9" cy="7" r="3.5" fill="#245482"/>
+<path d="M-10 13l-9 10m29-10 9 10M-16 20h32" fill="none" stroke="#f2faff" stroke-width="4"/>
+</g>
+<text x="605" y="620" text-anchor="end" fill="#c8e8f9" font-size="29">Düsseldorf Hbf</text>
+<g transform="translate(106 430) rotate(37) scale(.93)" opacity=".67">
+<path d="M0 69q46-1 65 34t35 41" fill="none" stroke="#498794" stroke-width="32"/>
+<path d="M0 69q46-1 65 34t35 41" fill="none" stroke="#14374a" stroke-width="15" stroke-dasharray="17 4"/>
+<path d="M0 69q46-1 65 34t35 41" fill="none" stroke="#14374a" stroke-width="24" stroke-dasharray="4 7"/>
+<circle r="74" fill="#173541" stroke="#71b4b6" stroke-width="4"/><circle r="66" fill="#448796" stroke="#87c7c5" stroke-width="3"/>
+<g fill="#123142" stroke="#8cc0be" stroke-width="2.5">
+<circle cy="-41" r="17"/><circle cy="-41" r="17" transform="rotate(72)"/><circle cy="-41" r="17" transform="rotate(144)"/><circle cy="-41" r="17" transform="rotate(216)"/><circle cy="-41" r="17" transform="rotate(288)"/><circle r="10"/>
+</g>
+</g>
+<use href="#star" x="33" y="363"/><use href="#star" x="222" y="438"/><use href="#star" x="35" y="534"/><use href="#star" x="429" y="140"/><use href="#star" x="643" y="191"/>
+</g></g></svg>

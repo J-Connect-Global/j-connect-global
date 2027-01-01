@@ -159,6 +159,21 @@ NABUの案内冊子では、姿が見えなくても鳴き声で確実に種を�
 - [NABU：イエスズメとスズメの識別](https://www.nabu.de/natur-und-artenwissen/voegel/vogelwissen-und-verhalten/haus-und-feldsperling-korrekt-unterscheiden)
 - [NABU：鳴き声の扱いと報告方法（PDF）](https://medienbibliothek.nabu.de/cdn/mgvCwXJLplhi/sdw2026-faltblatt-web.pdf)
 
+### 写真で見分ける冬の野鳥7種
+
+最初の2枚のクロウタドリは、体の色が違っても同じ種類です。4枚目と5枚目はどちらもおなかが黄色ですが、頭の色と胸の模様を見比べてください。
+
+:::market-venue-gallery
+![Amsel（クロウタドリ）の雄。黒い羽の中で、オレンジ色のくちばしと目の周りの細い輪が目立ちます（2013年1月）。](/assets/images/events/jan-visits/e044-01.webp "Amsel（クロウタドリ）の雄。黒い羽の中で、オレンジ色のくちばしと目の周りの細い輪が目立ちます（2013年1月）。")
+![Amsel（クロウタドリ）の雌。茶色い体に、喉から胸にかけて濃い斑点があります。雄と雌は同じ種類として数えます（2011年1月）。](/assets/images/events/jan-visits/e044-02.webp "Amsel（クロウタドリ）の雌。茶色い体に、喉から胸にかけて濃い斑点があります。雄と雌は同じ種類として数えます（2011年1月）。")
+![Rotkehlchen（ヨーロッパコマドリ）。顔から胸にかけてのオレンジ色と、明るい色のおなかが目印です（2021年1月）。](/assets/images/events/jan-visits/e044-03.webp "Rotkehlchen（ヨーロッパコマドリ）。顔から胸にかけてのオレンジ色と、明るい色のおなかが目印です（2021年1月）。")
+![Kohlmeise（ヨーロッパシジュウカラ）。白い頬を黒い羽が囲み、黄色いおなかの中央をネクタイのような黒い線が走ります（2018年12月）。](/assets/images/events/jan-visits/e044-04.webp "Kohlmeise（ヨーロッパシジュウカラ）。白い頬を黒い羽が囲み、黄色いおなかの中央をネクタイのような黒い線が走ります（2018年12月）。")
+![Blaumeise（アオガラ）。おなかはKohlmeiseと同じ黄色。頭のてっぺんが青く、白い顔に黒い線が目を横切ります（2014年2月）。](/assets/images/events/jan-visits/e044-05.webp "Blaumeise（アオガラ）。おなかはKohlmeiseと同じ黄色。頭のてっぺんが青く、白い顔に黒い線が目を横切ります（2014年2月）。")
+![Haussperling（イエスズメ）。左の雌は淡い茶色で、右の雄は頭の中央が灰色です。この2羽が一緒に見えたら、同じ種類の欄に2羽と記録します（2009年12月）。](/assets/images/events/jan-visits/e044-06.webp "Haussperling（イエスズメ）。左の雌は淡い茶色で、右の雄は頭の中央が灰色です。この2羽が一緒に見えたら、同じ種類の欄に2羽と記録します（2009年12月）。")
+![Elster（カササギ）。黒い頭と白い肩の境目がくっきり。枝の下へ長く伸びた尾にも注目してください（2025年12月）。](/assets/images/events/jan-visits/e044-07.webp "Elster（カササギ）。黒い頭と白い肩の境目がくっきり。枝の下へ長く伸びた尾にも注目してください（2025年12月）。")
+![Ringeltaube（モリバト）。がっしりした灰色のハトです。成鳥を横から見ると、首の側面に白い斑点が見えます（2026年2月）。](/assets/images/events/jan-visits/e044-08.webp "Ringeltaube（モリバト）。がっしりした灰色のハトです。成鳥を横から見ると、首の側面に白い斑点が見えます（2026年2月）。")
+:::
+
 ## 落とし穴：観察を楽しみながらデータを守る
 
 - **出入りした鳥を足し算しない。** 1種類ずつ、その時点での同時最大数を更新します。

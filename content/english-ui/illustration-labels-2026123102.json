@@ -1,0 +1,23 @@
+{
+  "assets/images/learn-german/hellotalk-language-exchange-guide-privacy-boundary.svg": {
+    "語学交換と個人情報の境界": "Practise without oversharing",
+    "左側の会話では学習用の例文を共有する。右側の住所、身分証、契約書や連絡先は会話から分離して手元に保つ模式図。": "A schematic separates practice sentences shared in a conversation from private details such as addresses, identity documents, contracts and contacts.",
+    "学習用の文": "Practice sentences",
+    "会話で共有": "Share in chat",
+    "個人情報": "Private details",
+    "住所・身分証": "Address, ID",
+    "連絡先・契約書": "Contacts, contracts",
+    "共有しない": "Keep private"
+  },
+  "assets/images/living/germany-bread-guide-bread-name-attributes.svg": {
+    "パンの名前は特徴の組み合わせ": "One loaf, several attributes",
+    "穀物の種類を示すライ麦、使う部分を示す全粒、加える材料を示すヒマワリの種が、一つのパンに組み合わさることを示す図。比率や実物の外観を表す図ではない。": "Rye describes the grain, wholegrain describes which parts are used, and sunflower seeds describe an added ingredient. All can apply to one loaf. This is not a diagram of ingredient proportions or an actual loaf.",
+    "穀物": "Grain",
+    "使う部分": "Parts used",
+    "加える種": "Added seeds",
+    "ライ麦": "Rye",
+    "全粒": "Wholegrain",
+    "ヒマワリ": "Sunflower",
+    "一つのパン": "One loaf"
+  }
+}

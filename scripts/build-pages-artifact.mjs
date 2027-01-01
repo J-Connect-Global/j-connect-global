@@ -11,6 +11,7 @@ import { publishUpdates } from "./publish-reader-updates.mjs";
 import { publishPwa } from "./pwa.mjs";
 import { publishAdvertising } from "./advertising-release.mjs";
 import { checkEditorialLanguage } from "./validate-editorial-language.mjs";
+import { stageAndroidAssetLinks } from "./stage-android-assetlinks.mjs";
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const sourceDirectories = ["assets", "germany", "de", "en", "ja", "admin"];
@@ -225,6 +226,7 @@ export async function buildPagesArtifact({
   await compactStagedDiagrams(resolvedSite);
   await checkEditorialLanguage(path.join(rootDir, "content"));
   await checkEditorialLanguage(resolvedSite);
+  await stageAndroidAssetLinks({sourceRoot:rootDir,siteDir:resolvedSite,preview});
   return { siteDir: resolvedSite, commitSha: resolvedCommitSha, ...generated };
 }
 

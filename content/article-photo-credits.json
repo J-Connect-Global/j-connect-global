@@ -20181,6 +20181,32 @@
         "/assets/images/events/nuremberg-feuerzangenbowle-2023-27.webp",
         "/assets/images/events/nuremberg-feuerzangenbowle-2023-27-480w.webp"
       ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Marché Noël Roßmarkt - Francfort-sur-le-Main (DE71) - 2025-11-29 - 2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March%C3%A9_No%C3%ABl_Ro%C3%9Fmarkt_-_Francfort-sur-le-Main_(DE71)_-_2025-11-29_-_2.jpg",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "原比率のまま縮小・WebP変換。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/frankfurt-venue-4-rossmarkt-pyramid-day-2025.webp",
+        "/assets/images/events/frankfurt-venue-4-rossmarkt-pyramid-day-2025-480w.webp"
+      ]
+    },
+    {
+      "source_name": "Wikimedia Commons",
+      "source_title": "Frankfurter Weihnachtsmarkt 2026 (Kaiserstraße).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurter_Weihnachtsmarkt_2026_(Kaiserstra%C3%9Fe).jpg",
+      "author": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "原比率のまま縮小・WebP変換。同じCC BY-SA 4.0で掲載。",
+      "files": [
+        "/assets/images/events/frankfurt-venue-4-rossmarkt-kaiserstrasse-approach-2026.webp",
+        "/assets/images/events/frankfurt-venue-4-rossmarkt-kaiserstrasse-approach-2026-480w.webp"
+      ]
     }
   ]
 }

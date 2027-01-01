@@ -1,0 +1,22 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="640" height="426" viewBox="0 0 640 426" role="img" aria-labelledby="title description">
+  <title id="title">Ruhr hard-coal mining</title>
+  <desc id="description">Ruhr in 1970 relative to 1956 at 100: mines 40, workforce 42, hard-coal output 73.</desc>
+  <rect width="640" height="426" rx="20" fill="#f3f8fa"/>
+  <g fill="#18374a" font-family="system-ui, sans-serif">
+    <text x="36" y="58" font-size="42" font-weight="750">Ruhr hard-coal mining</text>
+    <text x="36" y="100" font-size="32">1956 = 100 | Levels in 1970</text>
+    <text x="36" y="148" font-size="31" font-weight="650">Mines</text>
+    <rect x="36" y="160" width="520" height="27" rx="8" fill="#d2e0e9"/>
+    <rect x="36" y="160" width="208.0" height="27" rx="8" fill="#2c6e8f"/>
+    <text x="604" y="183" text-anchor="end" font-size="32" font-weight="700">40</text>
+    <text x="36" y="238" font-size="31" font-weight="650">Workforce</text>
+    <rect x="36" y="250" width="520" height="27" rx="8" fill="#d2e0e9"/>
+    <rect x="36" y="250" width="218.4" height="27" rx="8" fill="#2c6e8f"/>
+    <text x="604" y="273" text-anchor="end" font-size="32" font-weight="700">42</text>
+    <text x="36" y="328" font-size="31" font-weight="650">Coal output</text>
+    <rect x="36" y="340" width="520" height="27" rx="8" fill="#d2e0e9"/>
+    <rect x="36" y="340" width="379.6" height="27" rx="8" fill="#15546b"/>
+    <text x="604" y="363" text-anchor="end" font-size="32" font-weight="700">73</text>
+    <text x="36" y="409" font-size="34">LWL, table 61</text>
+  </g>
+</svg>

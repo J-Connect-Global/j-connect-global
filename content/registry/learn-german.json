@@ -998,7 +998,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-26",
+    "updated_at": "2027-01-01",
     "last_verified": "2026-12-26",
     "tags": ["DW", "Nicos Weg", "無料教材"],
     "home_visible": false,
@@ -1024,6 +1024,18 @@
       {
         "title": "DW Akademie 2024/25年次報告書（英語、49ページ）",
         "url": "https://static.dw.com/downloads/73181475/DWA%20Report_2025_EN_WEB250707.pdf#page=49"
+      },
+      {
+        "title": "DW：2017年のNicos Weg開始案内（2027年1月1日参照）",
+        "url": "https://amp.dw.com/de/die-deutsche-welle-startet-nicos-weg-einfach-deutsch-lernen/a-40782984"
+      },
+      {
+        "title": "連邦雇用庁：無料オンラインドイツ語教材（PDF、2027年1月1日参照）",
+        "url": "https://www.arbeitsagentur.de/vor-ort/api/download/vor-ort/datei/flyerkostenlosesprachkurse_ba200075.pdf#page=2"
+      },
+      {
+        "title": "Make it in Germany：語学学習案内（2027年1月1日参照）",
+        "url": "https://www.make-it-in-germany.com/en/arriving-living/learn-german-integration/language-classes"
       }
     ],
     "disclaimer_type": "language_learning",

@@ -139,7 +139,9 @@ async function compactStagedDiagrams(siteDir) {
 // optional quotes around simple tokens; keep the bilingual search metadata.
 // Reject any change to the parsed document, including scripts and text nodes.
 function compactNewsHub(html) {
-  const compact = html.replace(/ (class|width|height|loading|datetime|data-[a-z-]+)="([A-Za-z0-9_-]+)"(?=[ >])/g, " $1=$2");
+  // Keep image markup and document metadata intact for source-based SEO checks.
+  const compact = html.replace(/<(?:article|time|div|span|a|h3|p) [^>]+>/g, tag =>
+    tag.replace(/ (class|datetime|data-[a-z-]+)="([A-Za-z0-9_-]+)"(?=[ >])/g, " $1=$2"));
   return serialize(parse(compact)) === serialize(parse(html)) ? compact : html;
 }
 

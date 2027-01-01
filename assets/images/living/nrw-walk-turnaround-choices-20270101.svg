@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="603" viewBox="0 0 420 603" role="img" aria-labelledby="title heading">
+<title id="title">帰りから散歩を組み立てる</title><desc id="heading">帰りの便と日没を見て、本文番号から散歩を選ぶ</desc>
+<rect width="420" height="603" rx="26" fill="#eff5ef"/>
+<g font-family="system-ui, sans-serif" fill="#13372b">
+<text x="26" y="52" font-size="29" font-weight="750">帰りから散歩を組み立てる</text>
+<rect x="22" y="78" width="376" height="111" rx="16" stroke="#9bb6a8" fill="#fff"/>
+<text x="42" y="121" font-size="26" font-weight="700">先に帰る時刻を決める</text>
+<text x="42" y="161" font-size="23">停留所までの時間を残す</text>
+<rect x="22" y="205" width="376" height="157" rx="16" stroke="#9bb6a8" fill="#fff"/>
+<text x="42" y="248" font-size="26" font-weight="700">短くできる散歩なら</text>
+<text x="42" y="288" font-size="23">② 岸辺で折り返す</text>
+<text x="42" y="323" font-size="23">⑤ 段差の少ない地上へ</text>
+<rect x="22" y="378" width="376" height="200" rx="16" stroke="#9bb6a8" fill="#fff"/>
+<text x="42" y="421" font-size="26" font-weight="700">坂と路面を先に確認</text>
+<text x="42" y="461" font-size="23">① 入口と園内の坂</text>
+<text x="42" y="496" font-size="23">③ 木道か展望台を選択</text>
+<text x="42" y="531" font-size="23">④ 短い周回路の路面</text>
+</g></svg>

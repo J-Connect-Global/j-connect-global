@@ -46,7 +46,8 @@
 .new-year-fireworks-dismiss {
   position: absolute;
   pointer-events: auto;
-  bottom: max(22px, env(safe-area-inset-bottom));
+  /* Keep the stop control above the bottom-positioned cookie consent banner. */
+  top: max(22px, env(safe-area-inset-top));
   left: max(16px, env(safe-area-inset-left));
   min-height: 44px;
   padding: .55rem 1rem;

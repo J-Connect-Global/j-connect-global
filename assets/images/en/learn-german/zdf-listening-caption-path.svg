@@ -13,15 +13,15 @@
     <path d="M311 276V292H210V309"/>
   </g>
   <rect x="86" y="56" width="248" height="48" rx="10" fill="#dceee6" stroke="#557a70"/>
-  <text x="210.0" y="86.08" text-anchor="middle" font-size="20" font-weight="700">Are captions available?</text>
+  <text x="210.0" y="86.08" text-anchor="middle" font-size="20" font-weight="700">Captions available?</text>
   <rect x="18" y="135" width="182" height="52" rx="10" fill="#fff" stroke="#557a70"/>
   <text x="109.0" y="166.76" text-anchor="middle" font-size="20" font-weight="700">With captions</text>
   <rect x="220" y="135" width="182" height="52" rx="10" fill="#fff" stroke="#557a70"/>
   <text x="311.0" y="166.76" text-anchor="middle" font-size="20" font-weight="700">No captions</text>
   <rect x="18" y="224" width="182" height="52" rx="10" fill="#fff" stroke="#557a70"/>
-  <text x="109.0" y="255.12" text-anchor="middle" font-size="20" font-weight="700">Check one phrase</text>
+  <text x="109.0" y="255.12" text-anchor="middle" font-size="20" font-weight="700">Check a term</text>
   <rect x="220" y="224" width="182" height="52" rx="10" fill="#fff" stroke="#557a70"/>
-  <text x="311.0" y="254.8" text-anchor="middle" font-size="20" font-weight="700">Shorten the clip</text>
+  <text x="311.0" y="254.8" text-anchor="middle" font-size="20" font-weight="700">Shorter clip</text>
   <rect x="75" y="313" width="270" height="50" rx="10" fill="#dceee6" stroke="#557a70"/>
   <text x="210.0" y="343.76" text-anchor="middle" font-size="20" font-weight="700">Summarise from audio</text>
   </g>

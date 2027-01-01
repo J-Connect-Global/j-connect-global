@@ -1,11 +1,11 @@
 {
   "assets/images/learn-german/zdf-listening-caption-path.svg": {
     "字幕の有無で練習を選ぶ": "Choose a listening route",
-    "字幕が利用できる？": "Are captions available?",
+    "字幕が利用できる？": "Captions available?",
     "字幕あり": "With captions",
     "字幕なし": "No captions",
-    "語句を一つ照合": "Check one phrase",
-    "短い区間で確認": "Shorten the clip",
+    "語句を一つ照合": "Check a term",
+    "短い区間で確認": "Shorter clip",
     "音だけで一文の要約": "Summarise from audio",
     "字幕が利用できるかで二つに分かれ、字幕ありは語句を確認、字幕なしは短い区間で手掛かりを探し、最後に音だけで要約する図": "The exercise branches by caption availability and ends with an audio-only summary"
   }

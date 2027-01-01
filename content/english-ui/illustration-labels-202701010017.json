@@ -1,0 +1,16 @@
+{
+  "assets/images/learn-german/b1-reply-confirmation-20270101.svg": {
+    "返答別に次の行動を選ぶ": "Choose your next step",
+    "相手の返答を聞き、日時が確定した場合は復唱して記録する。保留の場合は確認方法を聞き、候補がない場合は別の日を尋ねる。": "Listen to the reply. Repeat and record a confirmed appointment, ask how to receive confirmation if it is pending, and suggest another day if there is no suitable slot.",
+    "相手の返答を聞く": "Listen to the reply",
+    "日時が確定した": "Date confirmed",
+    "日付と時刻を復唱": "Repeat date and time",
+    "予約を記録する": "Record the booking",
+    "まだ確認中": "Still pending",
+    "次の連絡方法を聞く": "Ask how to get an update",
+    "確定前と記録する": "Mark as not confirmed",
+    "候補がない": "No suitable slot",
+    "別の日を提案する": "Suggest another day",
+    "返答を待つ": "Wait for a reply"
+  }
+}

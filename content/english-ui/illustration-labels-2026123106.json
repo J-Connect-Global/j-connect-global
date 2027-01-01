@@ -1,0 +1,22 @@
+{
+  "assets/images/living/nrw-adult-hobbies-payment-patterns.svg": {
+    "通い方と費用の3パターン": "Three ways to pay for a hobby",
+    "単発の参加は1回のカレンダー、連続講座は決まった5日を例示するカレンダー、会員制は繰り返しを表す矢印で表現。": "A single date, a sample block of five dates and a recurring membership illustrate three fee patterns.",
+    "単発の参加": "One-off session",
+    "その1回の費用": "Cost of one session",
+    "連続講座": "Block of classes",
+    "日程と総額を確認": "Check dates and total",
+    "会員制": "Membership",
+    "支払周期と退会期限": "Billing and exit terms"
+  },
+  "assets/images/events/germany-events-2027-trip-planning.svg": {
+    "イベント旅行の組み立て方": "Plan an event trip",
+    "泊まりなら宿と帰りの列車、日帰りなら日程とプログラム、家族で行くなら子どもの年齢と交通込みの券の順序を整理する図。": "A planning diagram: overnight lodging and return trains, day trips and programme timing, family ages and transport-inclusive tickets.",
+    "泊まりの旅行": "Overnight trip",
+    "宿・帰りの列車": "Stay and return train",
+    "日帰りの旅行": "Day trip",
+    "日程・プログラム": "Date and programme",
+    "家族で行く": "Family visit",
+    "年齢・交通込みの券": "Ages and ticket zones"
+  }
+}

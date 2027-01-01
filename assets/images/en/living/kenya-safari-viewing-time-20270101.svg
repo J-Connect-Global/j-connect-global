@@ -7,7 +7,7 @@
 <text x="42" y="123" font-size="26" font-weight="700">4 hours scheduled</text>
 <text x="42" y="163" font-size="23">Departure to return</text>
 <rect x="22" y="210" width="376" height="155" rx="16" stroke="#9bb6a8" fill="#fff"/>
-<text x="42" y="253" font-size="26" font-weight="700">Subtract travel and entry</text>
+<text x="42" y="253" font-size="26" font-weight="700">Subtract those times</text>
 <text x="42" y="293" font-size="23">Gate round trip: 90 min</text>
 <text x="42" y="328" font-size="23">Check-in: 30 min</text>
 <rect x="22" y="380" width="376" height="115" rx="16" stroke="#9bb6a8" fill="#fff"/>

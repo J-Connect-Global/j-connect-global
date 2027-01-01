@@ -49,10 +49,11 @@ updated_at: "2027-01-01"
 last_verified: "2027-01-01"
 canonical_url: "/germany/ja/events/news/berlin-gruene-woche-january-2027/"
 official_url: "https://www.gruenewoche.de/de/besuchen"
-image: "/assets/img/living/nrw-fruit-picking-guide.webp"
-image_alt: "畝に沿っていちごを摘む人と、畑の奥まで続く通路"
-image_caption: "北ドイツの農園Gut Birkenmoorのいちご畑（2021年7月）。作物が育つ現場の資料写真です。"
-image_credit: "Michael Brandtner / Wikimedia Commons / CC BY 4.0"
+image: "/assets/img/events/n064.webp"
+image_alt: "緑の週間のベルリン州展示と来場者"
+image_caption: "2026年1月、ベルリンの「緑の週間」で来場者が集まったベルリン州の展示。頭上の大きな州名が目印です。"
+image_credit: "Anagoria / Wikimedia Commons / CC BY-SA 4.0"
+hero_aspect_ratio: "original"
 ---
 # ベルリンの「緑の週間」2027　1月15日からドイツ13州の味を訪ねる10日間
 
@@ -68,11 +69,30 @@ image_credit: "Michael Brandtner / Wikimedia Commons / CC BY 4.0"
 
 日本の百貨店で開かれる物産展を思い浮かべると、州ごとの名物を集めた部分は想像しやすいでしょう。その先に、袋に入る前の農作物や、畑で働く機械、動物を育てる人の仕事を知る場があります。そこで一度立ち止まると、店頭で「地域産」と書かれた品を手に取ったときの疑問を、そのまま生産者に聞けます。
 
+### 花のホールから郷土料理、家畜の展示まで
+
+冬の花畑、長いテーブルで食事をする人たち、馬が集まる広場。会場の広さと雰囲気は、写真をめくるとよく分かります。最初の7枚は2026年の会場、最後の1枚は2006年の正面入口です。
+
+:::market-venue-gallery
+![冬のベルリンで満開の花を楽しめる「花のホール」。2026年1月は、チューリップなどが何色もの帯を描いていました。](/assets/images/events/january-27/n064-08.webp "冬のベルリンで満開の花を楽しめる「花のホール」。2026年1月は、チューリップなどが何色もの帯を描いていました。")
+![青空のような照明の下で、長いテーブルを囲む来場者。2026年1月のベルリン「緑の週間」、バイエルン州のホールです。](/assets/images/events/january-27/n064-05.webp "青空のような照明の下で、長いテーブルを囲む来場者。2026年1月のベルリン「緑の週間」、バイエルン州のホールです。")
+![「緑の週間」の魚の売り場。細長いものから香辛料をまぶした切り身まで、値札を見比べながら選べます。2026年1月撮影。](/assets/images/events/january-27/n064-06.webp "「緑の週間」の魚の売り場。細長いものから香辛料をまぶした切り身まで、値札を見比べながら選べます。2026年1月撮影。")
+![ベルリンの「緑の週間」で、色とりどりのクリームを絞った小さな焼き菓子が並ぶ様子。2026年1月、ホール21bで撮影。](/assets/images/events/january-27/n064-02.webp "ベルリンの「緑の週間」で、色とりどりのクリームを絞った小さな焼き菓子が並ぶ様子。2026年1月、ホール21bで撮影。")
+![黒い森地方の名産品を扱う屋台。手前の黒板やカウンター脇の看板にも、土地の味を知る手がかりがあります。2026年1月撮影。](/assets/images/events/january-27/n064-07.webp "黒い森地方の名産品を扱う屋台。手前の黒板やカウンター脇の看板にも、土地の味を知る手がかりがあります。2026年1月撮影。")
+![「TIERHALLE」と大きく書かれた家畜ホール。馬が並ぶ広場と観客席の位置関係が分かります。2026年1月撮影。](/assets/images/events/january-27/n064-09.webp "「TIERHALLE」と大きく書かれた家畜ホール。馬が並ぶ広場と観客席の位置関係が分かります。2026年1月撮影。")
+![食品の売り場を離れて農業機械の展示へ。運転席まで何段ものステップがある大型トラクターです。2026年1月、ベルリンで撮影。](/assets/images/events/january-27/n064-10.webp "食品の売り場を離れて農業機械の展示へ。運転席まで何段ものステップがある大型トラクターです。2026年1月、ベルリンで撮影。")
+![緑の旗に迎えられるメッセ・ベルリンの正面。2006年の「緑の週間」の資料写真です。](/assets/images/events/january-27/n064-04.webp "緑の旗に迎えられるメッセ・ベルリンの正面。2006年の「緑の週間」の資料写真です。")
+:::
+
 例えば、ルピナスの種を使ったコーヒー風の飲み物に出会ったら、「どこで飲むのが普通ですか」と「原料をどこで育てていますか」は別々の質問です。地域で昔から親しまれた飲み方と、地元の畑で育つものを使った新しい商品では、話してくれる人の思い入れも変わります。初めての人は、一つだけ家に持ち帰りたい話を決めてから歩き出すと、広い会場で足を止める場所が見つかります。
 
 ## 南口と北口を使い分ける　駅名は案内板のドイツ語で
 
 遠方から列車で来る場合、行き先をベルリン中央駅までにしておくと、最後の乗り継ぎを考えるのが到着後になります。最初に見たい展示の館番号を先に調べ、そこに向かいやすい駅まで一緒に検索しておきましょう。主催者の入口案内に出てくるSは都市近郊鉄道Sバーン、Uは地下鉄Uバーンの目印です。
+
+![メッセ・ベルリンの北口19、南口、7・27号館入口と花のホールの位置](/assets/images/events/january-27/n064-map.svg "主催者の2027年版会場図をもとにした略図。矢印が入口で、ピンクの花は花のホール（1.2a）です。縮尺と歩行経路は示していません。")
+
+[公式会場図と出展者検索](https://www.gruenewoche.de/de/besuchen/gelaendeplan) · [北口をGoogle マップで開く](https://www.google.com/maps/search/?api=1&query=Messe%20Berlin%20Eingang%20Nord%20Halle%2019) · [南口をGoogle マップで開く](https://www.google.com/maps/search/?api=1&query=Messe%20Berlin%20Eingang%20S%C3%BCd%20Jaff%C3%A9stra%C3%9Fe)
 
 :::article-info
 | 最初の目的 | 公式案内の入口 | 乗換検索に使う駅 |
@@ -82,6 +102,10 @@ image_credit: "Michael Brandtner / Wikimedia Commons / CC BY 4.0"
 | 犬のいる暮らしに関する展示 | Eingang Halle 27 | S Messe Süd |
 | ラインラント＝プファルツ州の展示 | Eingang Halle 7 | S Messe Süd |
 :::
+
+![ホームに残る撮影当時の駅名標「Messe Nord/ICC」](/assets/images/events/january-27/n064-03.webp "2021年の駅名標には「Messe Nord/ICC」とあります。現在の駅名は「Messe Nord/ZOB」です。北口へ向かうときは新しい名前で検索してください。")
+
+[Sバーン公式の駅名変更案内](https://sbahn.berlin/das-unternehmen/presse/pressemitteilungen-pressearchiv/pressemitteilungen/fahrplan-2025-bringt-weitere-angebotsverbesserungen-bei-der-s-bahn/)
 
 ![南口から巡る半日](/assets/images/events/january-27/n064.svg "南口から入る場合の見学順。屋台で食べた材料を一つ選び、生産者に栽培の話を聞きに行きます。")
 

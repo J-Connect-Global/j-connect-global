@@ -1,0 +1,34 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="360" height="590" viewBox="0 0 360 590" role="img" aria-labelledby="title desc">
+  <title id="title">20-minute exchange</title>
+  <desc id="desc">Practise German and Japanese for ten minutes each: one minute to choose a task, seven to talk and two to review.</desc>
+  <rect width="360" height="590" rx="14" fill="#f3f7fa"/>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#244c61"/></marker></defs>
+  <rect x="14" y="55" width="332" height="193" rx="12" fill="#ddeef6" stroke="#31576d" stroke-width="2"/>
+  <rect x="14" y="300" width="332" height="193" rx="12" fill="#e2efe5" stroke="#37654a" stroke-width="2"/>
+  <g stroke="#244c61" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M42 248V297" marker-end="url(#arrow)"/>
+  </g>
+  <g stroke="#31576d" stroke-width="1.5">
+    <rect x="35" y="104" width="29" height="22" rx="2" fill="#fff1d9"/>
+    <rect x="64" y="104" width="203" height="22" rx="2" fill="#9dc7dc"/>
+    <rect x="267" y="104" width="58" height="22" rx="2" fill="#d2dfc8"/>
+    <rect x="35" y="349" width="29" height="22" rx="2" fill="#fff1d9"/>
+    <rect x="64" y="349" width="203" height="22" rx="2" fill="#9dc7dc"/>
+    <rect x="267" y="349" width="58" height="22" rx="2" fill="#d2dfc8"/>
+  </g>
+  <g fill="#183648" font-family="Noto Sans CJK JP, Noto Sans JP, Arial, sans-serif" font-size="21">
+    <text x="180" y="36" font-size="25" text-anchor="middle" font-weight="700">20-minute exchange</text>
+    <text x="180" y="89" font-size="24" font-weight="700" text-anchor="middle">German 0–10 min</text>
+    <text x="180" y="280" font-size="23" font-weight="700" text-anchor="middle">Swap roles</text>
+    <text x="180" y="334" font-size="24" text-anchor="middle" font-weight="700">Japanese 10–20 min</text>
+    <g>
+      <rect x="35" y="140" width="19" height="19" rx="2" stroke="#31576d" fill="#fff1d9"/><text x="66" y="157">1 min: choose the task</text>
+      <rect x="35" y="176" width="19" height="19" rx="2" stroke="#31576d" fill="#9dc7dc"/><text x="66" y="193">7 min: conversation</text>
+      <rect x="35" y="212" width="19" height="19" rx="2" stroke="#31576d" fill="#d2dfc8"/><text x="66" y="229">2 min: review</text>
+      <rect x="35" y="385" width="19" height="19" rx="2" stroke="#31576d" fill="#fff1d9"/><text x="66" y="402">1 min: choose the task</text>
+      <rect x="35" y="421" width="19" height="19" rx="2" stroke="#31576d" fill="#9dc7dc"/><text x="66" y="438">7 min: conversation</text>
+      <rect x="35" y="457" width="19" height="19" rx="2" stroke="#31576d" fill="#d2dfc8"/><text x="66" y="474">2 min: review</text>
+    </g>
+    <text x="180" y="519" text-anchor="middle" font-weight="700">Choose a sentence to reuse</text>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1080" viewBox="0 0 760 1080" role="img" aria-labelledby="title description" xml:lang="ja">
+<title id="title">エッセン光の祭典：中心街の位置関係</title><desc id="description">エッセン中央駅を南に、2026年の会場のうち代表6地点・エリア（Willy-Brandt-Platz、Grillo-Theater、Burgplatzと大聖堂、Kennedyplatz、Kopstadtplatz、TRUDI）の位置関係を北向きの略図で示す。2027年の展示場所・点灯時間は未発表。道順・縮尺を示すものではない。</desc>
+<metadata>Essen 2026 programme source: https://essen.de/meldungen/pressemeldung_1605407.de.html ; TRUDI address: https://visitessen.de/essentourismus_veranstaltungen/essen_light_festival/spielorte_2026/elf_mapping_trudi.de.html ; 2027 dates only: https://visitessen.de/festivals-highlights/essen-light-festival/ ; Official city-map reference: https://visitessen.de/wp-content/uploads/2026/11/Innenstadtplan-cityplan-touristik-2026.pdf ; Coordinates: https://www.wikidata.org/wiki/Q19828097 ; https://www.wikidata.org/wiki/Q108068214 ; https://www.wikidata.org/wiki/Q1015176 ; https://commons.wikimedia.org/wiki/File:Grillo-Theater-2012.jpg ; https://commons.wikimedia.org/wiki/Category:Kopstadtplatz ; TRUDI, Essen Hbf centre points from © OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/51246876 ; https://www.openstreetmap.org/node/3010827615 ; https://www.openstreetmap.org/copyright. Original editorial orientation map; not an official route or venue plan.</metadata>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#14293F"/><stop offset="100%" stop-color="#101A2C"/></linearGradient></defs>
+<rect width="760" height="1080" rx="28" fill="url(#bg)"/>
+<g font-family="Noto Sans CJK JP, Noto Sans, Arial, sans-serif">
+<text x="30" y="53" text-anchor="start" font-size="32" fill="#F9FAF3" font-weight="700">エッセン光の祭典：中心街の位置関係</text>
+<text x="30" y="94" text-anchor="start" font-size="26" fill="#E5C982" font-weight="600">2026年の会場例・2027年の展示地図ではありません</text>
+<circle cx="40" cy="142" r="13" fill="#F5C86A" stroke="#FEF1CC" stroke-width="2"/>
+<text x="63" y="151" text-anchor="start" font-size="27" fill="#F9FAF3" font-weight="600">2026年の会場例</text>
+<rect x="407" y="130" width="25" height="25" rx="5" fill="#7ED8E6" stroke="#D8F7F9" stroke-width="2"/>
+<text x="444" y="151" text-anchor="start" font-size="26" fill="#D8F7F9" font-weight="600">交通の目印</text>
+<path d="M24 176H736" stroke="#36546A" stroke-width="2"/>
+<path d="M328 191V916 M385 191V916 M442 191V916" stroke="#315164" stroke-width="1.5" stroke-dasharray="4 12" opacity=".65"/>
+<path d="M20 326H736 M20 678H736" stroke="#284658" stroke-width="1.5" stroke-dasharray="4 12" opacity=".5"/>
+<g transform="translate(78 230)"><path d="M0 -34L-12 -6 L0 -13 L12 -6Z" fill="#E5C982"/><path d="M0 -13V17" stroke="#E5C982" stroke-width="3"/><text x="0" y="51" text-anchor="middle" font-size="25" fill="#E5C982" font-weight="700">北 / N</text></g>
+<path d="M399.1 235.0H421.6V243.0H444" stroke="#F5C86A" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".83"/>
+<path d="M345.1 424.6H326.6V432.0H308" stroke="#F5C86A" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".83"/>
+<path d="M323.3 526.1H315.6V529.0H308" stroke="#F5C86A" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".83"/>
+<path d="M440.0 601.3H455.0V595.0H470" stroke="#F5C86A" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".83"/>
+<path d="M360.1 645.4H334.1V633.0H308" stroke="#F5C86A" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".83"/>
+<path d="M397.4 778.1H352.7V769.0H308" stroke="#F5C86A" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".83"/>
+<path d="M458.4 842.3H474.2V857.0H490" stroke="#7ED8E6" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".83"/>
+<rect x="444" y="199" width="288" height="88" rx="15" fill="#22364D" stroke="#F5C86A" stroke-opacity=".44" stroke-width="2"/>
+<text x="458" y="235" text-anchor="start" font-size="28" fill="#F9FAF3" font-weight="700">TRUDI</text>
+<text x="458" y="266" text-anchor="start" font-size="24" fill="#BFD3DF" font-weight="400">旧聖ゲルトルート教会</text>
+<rect x="28" y="388" width="280" height="88" rx="15" fill="#22364D" stroke="#F5C86A" stroke-opacity=".44" stroke-width="2"/>
+<text x="42" y="424" text-anchor="start" font-size="28" fill="#F9FAF3" font-weight="700">Kopstadtplatz</text>
+<text x="42" y="455" text-anchor="start" font-size="24" fill="#BFD3DF" font-weight="400">北側の広場</text>
+<rect x="28" y="485" width="280" height="88" rx="15" fill="#22364D" stroke="#F5C86A" stroke-opacity=".44" stroke-width="2"/>
+<text x="42" y="521" text-anchor="start" font-size="28" fill="#F9FAF3" font-weight="700">Kennedyplatz</text>
+<text x="42" y="552" text-anchor="start" font-size="24" fill="#BFD3DF" font-weight="400">市中心部の広場</text>
+<rect x="470" y="551" width="262" height="88" rx="15" fill="#22364D" stroke="#F5C86A" stroke-opacity=".44" stroke-width="2"/>
+<text x="484" y="587" text-anchor="start" font-size="28" fill="#F9FAF3" font-weight="700">Burgplatz / Dom</text>
+<text x="484" y="618" text-anchor="start" font-size="24" fill="#BFD3DF" font-weight="400">エッセン大聖堂周辺</text>
+<rect x="28" y="589" width="280" height="88" rx="15" fill="#22364D" stroke="#F5C86A" stroke-opacity=".44" stroke-width="2"/>
+<text x="42" y="625" text-anchor="start" font-size="28" fill="#F9FAF3" font-weight="700">Grillo-Theater</text>
+<text x="42" y="656" text-anchor="start" font-size="24" fill="#BFD3DF" font-weight="400">劇場</text>
+<rect x="28" y="725" width="280" height="88" rx="15" fill="#22364D" stroke="#F5C86A" stroke-opacity=".44" stroke-width="2"/>
+<text x="42" y="761" text-anchor="start" font-size="28" fill="#F9FAF3" font-weight="700">Willy-Brandt-Platz</text>
+<text x="42" y="792" text-anchor="start" font-size="24" fill="#BFD3DF" font-weight="400">中央駅前の広場</text>
+<rect x="490" y="813" width="242" height="88" rx="15" fill="#22364D" stroke="#7ED8E6" stroke-opacity=".44" stroke-width="2"/>
+<text x="504" y="849" text-anchor="start" font-size="28" fill="#F9FAF3" font-weight="700">Essen Hbf</text>
+<text x="504" y="880" text-anchor="start" font-size="24" fill="#BFD3DF" font-weight="400">エッセン中央駅</text>
+<circle cx="399.1" cy="235.0" r="14" fill="#F5C86A" stroke="#FEF1CC" stroke-width="3"/><circle cx="399.1" cy="235.0" r="4" fill="#513717"/>
+<circle cx="345.1" cy="424.6" r="14" fill="#F5C86A" stroke="#FEF1CC" stroke-width="3"/><circle cx="345.1" cy="424.6" r="4" fill="#513717"/>
+<circle cx="323.3" cy="526.1" r="14" fill="#F5C86A" stroke="#FEF1CC" stroke-width="3"/><circle cx="323.3" cy="526.1" r="4" fill="#513717"/>
+<circle cx="440.0" cy="601.3" r="14" fill="#F5C86A" stroke="#FEF1CC" stroke-width="3"/><circle cx="440.0" cy="601.3" r="4" fill="#513717"/>
+<circle cx="360.1" cy="645.4" r="14" fill="#F5C86A" stroke="#FEF1CC" stroke-width="3"/><circle cx="360.1" cy="645.4" r="4" fill="#513717"/>
+<circle cx="397.4" cy="778.1" r="14" fill="#F5C86A" stroke="#FEF1CC" stroke-width="3"/><circle cx="397.4" cy="778.1" r="4" fill="#513717"/>
+<rect x="445.4" y="829.3" width="26" height="26" rx="5" fill="#7ED8E6" stroke="#D8F7F9" stroke-width="3"/>
+<rect x="22" y="927" width="716" height="118" rx="16" fill="#344152" stroke="#D5B875" stroke-width="2"/>
+<text x="42" y="960" text-anchor="start" font-size="30" fill="#FFE2A4" font-weight="700">2027年10月1–10日 開催予定</text>
+<text x="42" y="995" text-anchor="start" font-size="27" fill="#F6F5E9" font-weight="700">展示場所・順路・点灯時間は未発表</text>
+<text x="42" y="1030" text-anchor="start" font-size="24" fill="#E6DFCE" font-weight="400">位置関係のみ（道順・縮尺なし）</text>
+<text x="24" y="1068" text-anchor="start" font-size="18" fill="#BCD0DB" font-weight="400">資料：エッセン市・Visit Essen ／ 位置：© OpenStreetMap contributors</text>
+</g></svg>

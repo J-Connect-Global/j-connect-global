@@ -1,0 +1,24 @@
+{
+  "assets/images/events/gamescom-2027-cologne-access-map.svg": {
+    "gamescom ケルン・ドイツ地区アクセス略図": "gamescom · Köln-Deutz access schematic",
+    "鉄道はKöln Messe/Deutz駅、南入口へは徒歩。市電3・4系統はDeutz駅と見本市東入口に停車。2027年のOpening Night Liveは別会場のLANXESS arena。縮尺なし、入場口の運用は出発前に確認。": "Rail passengers arrive at Köln Messe/Deutz. The south entrance of Koelnmesse is reached on foot. The Stadtbahn lines 3 and 4 serve Bahnhof Deutz/LANXESS arena and Koelnmesse Eingang Ost. The 2027 Opening Night Live is separately held at LANXESS arena. Not to scale; entrance plans for 2027 must be checked before departure.",
+    "公共交通の概略図（縮尺なし）": "Public transport · schematic / not to scale",
+    "徒歩": "on foot",
+    "ONL・2027年8月24日": "ONL · 24 Aug 2027",
+    "別会場": "separate venue",
+    "市電": "Stadtbahn",
+    "徒歩区間": "walking link",
+    "2027年の入場口・交通案内は公式発表を確認。": "Check event-specific entrances and service notices for 2027."
+  },
+  "assets/images/events/spiel-essen-2027-access-map.svg": {
+    "SPIEL Essen 見本市会場アクセス略図": "SPIEL Essen · Messe Essen access schematic",
+    "エッセン中央駅から地下鉄U11でMesse West/Südへ。ひとつ手前はMesse Ost/Gruga。2026年は東入口がホール8、西入口がホール3、南入口がホール1。2027年の入口とホール配置は未確定、縮尺なし。": "From Essen Hauptbahnhof, take the U11 toward Messe West/Süd. Messe Ost/Gruga is the preceding stop. In the 2026 arrangement Entrance East serves Hall 8, Entrance West Hall 3, and Entrance South Hall 1. The 2027 entrance and hall arrangement is not yet confirmed. Not to scale.",
+    "地下鉄U11の概略図（縮尺なし）": "U11 · schematic / not to scale",
+    "Messe West/Süd 行き": "toward Messe West/Süd",
+    "ホール8・2026年": "Hall 8 · 2026",
+    "ホール3・2026年": "Hall 3 · 2026",
+    "ホール1・2026年": "Hall 1 · 2026",
+    "終点": "last stop",
+    "2027年の入口・ホール配置は未発表。": "2027 entrance and hall plan: not yet confirmed."
+  }
+}

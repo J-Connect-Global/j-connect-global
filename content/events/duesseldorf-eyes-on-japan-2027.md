@@ -63,6 +63,8 @@ image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
 
 全会場の入場料は0ユーロです。ただし、無料であることと席が確保されていることは別です。Black Boxの夜の上映も、当日の11時から券を受け取れるので、観たい作品が決まっていれば早めに窓口へ。配布上限や残席は主催者に確認してください。
 
+総領事館の公式Web案内とBlack Boxの会場案内は当日11:00からの券配布、公式プログラムPDFは12:00と記載が異なります。特に午前の上映は出発前に窓口へ確認してください。
+
 ## なぜデュッセルドルフで日本映画祭？
 
 総領事館、映画博物館、ケルン日本文化会館が協力し、2007年から日本映画を紹介してきた催しです。第20回のテーマは音楽と東日本。東京の日常を描く作品、アニメ、歌舞伎、震災後の地域の記憶を扱うドキュメンタリーなどを一つの映画祭で見比べられます。
@@ -161,6 +163,8 @@ image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
 写真：[RalfHuels / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stadtmuseum_D%C3%BCsseldorf_Eingang.jpg)、2010年5月14日撮影、[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。縦横比を維持して縮小・WebP変換。同ライセンス。
 
 Black Boxは旧市街の映画博物館内、市立博物館の上映室はBerger AlleeにあるIbach-Saalです。Haus der UniversitätはSchadowplatz、EKŌ-Hausはライン川の西側にあり、1月19日の上映室はEKŌ-Saalです。同じ映画祭でも場所は一つではないので、地図検索には会場名と住所をセットで使いましょう。出発前に公共交通の当日経路と、必要なら段差のないルート・会場内の車いす対応を確認してください。
+
+![日本映画祭の4会場の位置関係](/assets/images/events/duesseldorf-eyes-on-japan-2027-venues-map.svg "ライン川を挟んだ4会場の位置関係（略図・縮尺なし）。経路は当日の交通案内で確認してください。")
 
 ### 車いすや移動に配慮が必要な方へ
 

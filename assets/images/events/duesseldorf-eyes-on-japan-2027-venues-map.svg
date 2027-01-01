@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="818" viewBox="0 0 560 818" role="img" aria-labelledby="map-title map-desc" xml:lang="ja">
+  <title id="map-title">日本映画祭 2027｜4会場</title>
+  <desc id="map-desc">ライン川を挟み、左上の4番がEKŌ-Haus、右下の1番がBlack Box、2番がStadtmuseum、3番がHaus der Universität。会場の概略位置のみを示し、川の形状は簡略化。経路や縮尺、入口の位置は示さない。</desc>
+  <rect x="1" y="1" width="558" height="816" rx="20" fill="#ffffff" stroke="#dbe2e4" stroke-width="2"/>
+  <g font-family="system-ui, Noto Sans, Noto Sans CJK JP, sans-serif">
+    <text x="24" y="43" fill="#172944" font-size="31" font-weight="700">日本映画祭 2027｜4会場</text>
+    <text x="24" y="81" fill="#486170" font-size="26">デュッセルドルフの会場位置</text>
+    <rect x="22" y="101" width="516" height="354" rx="15" fill="#f3f5f6" stroke="#dbe2e4" stroke-width="2"/>
+    <defs><clipPath id="map-panel"><rect x="23" y="102" width="514" height="352" rx="14"/></clipPath></defs>
+    <!-- Intentionally schematic Rhine shape, not a tracing or route. -->
+    <g clip-path="url(#map-panel)">
+      <path d="M 316 98 C 311 139, 344 167, 352 199 S 342 253, 315 283 S 270 329, 269 361 S 288 416, 312 459" stroke="#bddce5" stroke-width="75" fill="none" stroke-linecap="round"/>
+    </g>
+    <text x="327" y="237" fill="#24566b" font-size="25" font-weight="650" text-anchor="middle" transform="rotate(-67 327 237)">ライン川</text>
+    <text x="44" y="275" fill="#526578" font-size="21">オーバーカッセル周辺</text>
+    <text x="346" y="308" fill="#526578" font-size="21">旧市街周辺</text>
+    <g fill="#172944" stroke="#172944">
+      <text x="503" y="133" font-size="23" font-weight="700" text-anchor="middle" stroke="none">北</text>
+      <path d="M 503 142 L 491 168 L 503 161 L 515 168 Z" stroke-linejoin="round" stroke-width="1.5"/>
+      <path d="M 503 161 V 188" fill="none" stroke-width="3"/>
+    </g>
+
+    <g aria-label="1: Black Box（映画博物館）">
+      <circle cx="363.6" cy="379.7" r="16" stroke="#ffffff" stroke-width="3" fill="#215f76"/>
+      <text x="363.6" y="379.7" dy=".35em" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">1</text>
+    </g>
+    <g aria-label="2: Stadtmuseum（Ibach-Saal）">
+      <circle cx="350.2" cy="411.6" r="16" stroke="#ffffff" stroke-width="3" fill="#215f76"/>
+      <text x="350.2" y="411.6" dy=".35em" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">2</text>
+    </g>
+    <g aria-label="3: Haus der Universität">
+      <circle cx="475.9" cy="343.9" r="16" stroke="#ffffff" stroke-width="3" fill="#215f76"/>
+      <text x="475.9" y="343.9" dy=".35em" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">3</text>
+    </g>
+    <g aria-label="4: EKŌ-Haus（EKŌ-Saal）">
+      <circle cx="90.6" cy="138.8" r="16" stroke="#ffffff" stroke-width="3" fill="#215f76"/>
+      <text x="90.6" y="138.8" dy=".35em" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">4</text>
+    </g>
+
+    <circle cx="40" cy="492" r="16" fill="#215f76"/>
+    <text x="40" y="492" dy=".35em" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">1</text>
+    <text x="67" y="496" fill="#172944" font-size="27" font-weight="700">Black Box（映画博物館）</text>
+    <text x="68" y="525" fill="#486170" font-size="24">Schulstraße 4 · 40213</text>
+    <path d="M 25 535 H 535" stroke="#e1e6e8" stroke-width="1.5"/>
+
+    <circle cx="40" cy="558" r="16" fill="#215f76"/>
+    <text x="40" y="558" dy=".35em" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">2</text>
+    <text x="67" y="562" fill="#172944" font-size="27" font-weight="700">Stadtmuseum（Ibach-Saal）</text>
+    <text x="68" y="591" fill="#486170" font-size="24">Berger Allee 2 · 40213</text>
+    <path d="M 25 601 H 535" stroke="#e1e6e8" stroke-width="1.5"/>
+
+    <circle cx="40" cy="624" r="16" fill="#215f76"/>
+    <text x="40" y="624" dy=".35em" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">3</text>
+    <text x="67" y="628" fill="#172944" font-size="27" font-weight="700">Haus der Universität</text>
+    <text x="68" y="657" fill="#486170" font-size="24">Schadowplatz 14 · 40212</text>
+    <path d="M 25 667 H 535" stroke="#e1e6e8" stroke-width="1.5"/>
+
+    <circle cx="40" cy="690" r="16" fill="#215f76"/>
+    <text x="40" y="690" dy=".35em" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">4</text>
+    <text x="67" y="694" fill="#172944" font-size="27" font-weight="700">EKŌ-Haus（EKŌ-Saal）</text>
+    <text x="68" y="723" fill="#486170" font-size="24">Brüggener Weg 6 · 40547</text>
+
+    <rect x="22" y="747" width="516" height="56" rx="10" fill="#edf3f5"/>
+    <text x="32" y="770" fill="#365568" font-size="21">位置関係のみ・河川形状は簡略化</text>
+    <text x="32" y="793" fill="#365568" font-size="21">経路・縮尺・入口位置は示していません</text>
+  </g>
+</svg>

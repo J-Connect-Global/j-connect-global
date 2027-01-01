@@ -63,6 +63,21 @@ image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
 
 全会場の入場料は0ユーロです。ただし、無料であることと席が確保されていることは別です。Black Boxの夜の上映も、当日の11時から券を受け取れるので、観たい作品が決まっていれば早めに窓口へ。配布上限や残席は主催者に確認してください。
 
+### 写真で確かめる日本映画祭の4会場
+
+映画博物館と市立博物館は別の建物です。水辺から見た外観、シャドー広場に面した館名、川の対岸にある惠光日本文化センターの門を見比べてください。写真は過去のもので、上映当日の入場口は会場の案内が優先です。
+
+:::market-venue-gallery
+![旧港（Alter Hafen）の水辺から見たデュッセルドルフ映画博物館（2012年10月撮影）。](/assets/images/events/jan-visits/e045-02.webp "旧港（Alter Hafen）の水辺から見たデュッセルドルフ映画博物館（2012年10月撮影）。")
+![デュッセルドルフ映画博物館で展示されていた幻灯機。光を使って絵や写真を大きく映す装置だ（2006年5月撮影）。](/assets/images/events/jan-visits/e045-03.webp "デュッセルドルフ映画博物館で展示されていた幻灯機。光を使って絵や写真を大きく映す装置だ（2006年5月撮影）。")
+![バラの咲く庭園から見たデュッセルドルフ市立博物館。れんがの外壁に緑のよろい戸が並ぶ（2021年6月撮影）。](/assets/images/events/jan-visits/e045-04.webp "バラの咲く庭園から見たデュッセルドルフ市立博物館。れんがの外壁に緑のよろい戸が並ぶ（2021年6月撮影）。")
+![堀（Spee’scher Graben）の対岸から見たデュッセルドルフ市立博物館。木々の間から建物が水面に映る（2010年5月撮影）。](/assets/images/events/jan-visits/e045-05.webp "堀（Spee’scher Graben）の対岸から見たデュッセルドルフ市立博物館。木々の間から建物が水面に映る（2010年5月撮影）。")
+![デュッセルドルフ中心部のシャドー広場14番地にある「Haus der Universität」。広場に面した石造りの正面に青と白の旗が掲げられている（2019年8月撮影）。](/assets/images/events/jan-visits/e045-06.webp "デュッセルドルフ中心部のシャドー広場14番地にある「Haus der Universität」。広場に面した石造りの正面に青と白の旗が掲げられている（2019年8月撮影）。")
+![シャドー広場から見上げた「Haus der Universität」。三角形の装飾のすぐ下に館名が刻まれている（2018年6月撮影）。](/assets/images/events/jan-visits/e045-07.webp "シャドー広場から見上げた「Haus der Universität」。三角形の装飾のすぐ下に館名が刻まれている（2018年6月撮影）。")
+![ブリュッゲナー通り（Brüggener Weg）に面した惠光日本文化センターの門。右側の白い壁に番地「4–6」が見える（2014年7月撮影）。](/assets/images/events/jan-visits/e045-09.webp "ブリュッゲナー通り（Brüggener Weg）に面した惠光日本文化センターの門。右側の白い壁に番地「4–6」が見える（2014年7月撮影）。")
+![デュッセルドルフのニーダーカッセル地区にある惠光日本文化センター（EKŌ-Haus）の日本庭園。石橋の奥に鐘楼と本堂が見える（2014年7月撮影）。](/assets/images/events/jan-visits/e045-08.webp "デュッセルドルフのニーダーカッセル地区にある惠光日本文化センター（EKŌ-Haus）の日本庭園。石橋の奥に鐘楼と本堂が見える（2014年7月撮影）。")
+:::
+
 ## なぜデュッセルドルフで日本映画祭？
 
 総領事館、映画博物館、ケルン日本文化会館が協力し、2007年から日本映画を紹介してきた催しです。第20回のテーマは音楽と東日本。東京の日常を描く作品、アニメ、歌舞伎、震災後の地域の記憶を扱うドキュメンタリーなどを一つの映画祭で見比べられます。
@@ -161,6 +176,10 @@ image_credit: "Frank Vincentz / Wikimedia Commons / CC BY-SA 3.0"
 写真：[RalfHuels / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stadtmuseum_D%C3%BCsseldorf_Eingang.jpg)、2010年5月14日撮影、[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。縦横比を維持して縮小・WebP変換。同ライセンス。
 
 Black Boxは旧市街の映画博物館内、市立博物館の上映室はBerger AlleeにあるIbach-Saalです。Haus der UniversitätはSchadowplatz、EKŌ-Hausはライン川の西側にあり、1月19日の上映室はEKŌ-Saalです。同じ映画祭でも場所は一つではないので、地図検索には会場名と住所をセットで使いましょう。出発前に公共交通の当日経路と、必要なら段差のないルート・会場内の車いす対応を確認してください。
+
+![ライン川西岸の惠光日本文化センターと、東岸の3会場、デュッセルドルフ中央駅の略図](/assets/images/events/jan-visits/e045-map.svg "4会場の位置関係を示す略図です。惠光日本文化センターだけがライン川の西側にあります。実際の距離や移動経路は下の地図で確認してください。")
+
+[映画博物館・Black Box](https://www.google.com/maps/search/?api=1&query=Filmmuseum%20Schulstra%C3%9Fe%204%20D%C3%BCsseldorf) · [市立博物館](https://www.google.com/maps/search/?api=1&query=Stadtmuseum%20Berger%20Allee%202%20D%C3%BCsseldorf) · [大学会館](https://www.google.com/maps/search/?api=1&query=Haus%20der%20Universit%C3%A4t%20Schadowplatz%2014%20D%C3%BCsseldorf) · [惠光日本文化センター](https://www.google.com/maps/search/?api=1&query=EK%C5%8C-Haus%20Br%C3%BCggener%20Weg%206%20D%C3%BCsseldorf)
 
 ### 車いすや移動に配慮が必要な方へ
 

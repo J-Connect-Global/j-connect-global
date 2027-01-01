@@ -16,10 +16,11 @@ status: "published"
 published: true
 canonical_url: "/germany/ja/events/europe-scenic-marathons/"
 official_url: "https://www.jungfrau-marathon.ch/de/"
-image: "/assets/img/events/europe-scenic-marathons.webp"
-image_alt: "朝の光が差すアルプスの谷と青い湖を望む山道を、ランナーが進む写実的なイメージ"
-image_caption: "アルプスを走る旅を描いたAI生成の編集イメージです。"
-image_credit: "J-Connect編集部（AI生成）"
+image: "/assets/images/events/jan-visits/e042-01.webp"
+image_alt: "ウィーンのライヒス橋を渡る選手たち"
+image_caption: "2015年のウィーン・シティ・マラソン。赤い屋根のメキシコ教会を目印に、ランナーの波がライヒス橋を渡る。"
+image_credit: "C.Stadler/Bwag / Wikimedia Commons / CC BY-SA 4.0"
+hero_aspect_ratio: "original"
 related_articles: ["cologne-marathon-2026-guide", "cologne-family-trip", "prague-weekend-trip", "copenhagen-weekend-trip"]
 official_sources:
   - title: "ウィーン・主催者による一般受付終了の告知"
@@ -55,6 +56,21 @@ official_sources:
 
 候補を三つに絞ったら、景色に加え、スタートとゴールの標高、制限時間、参加費、宿から会場までの移動手段を同じ表で比べてください。同行する家族には応援地点と待ち合わせ場所を別に決めておくと、ランナーの移動計画と観光の予定を一緒に組み立てられます。
 
+### 山道から石畳まで、8大会の足元と沿道
+
+沿道の人との距離や、集団が広がれる道幅に注目してください。写真は各年の大会の一場面です。次回のコースと応援場所は各大会の公式図で確認してください。
+
+:::market-venue-gallery
+![2006年のユングフラウマラソン。雪と岩の山肌を背に、スイス国旗とアルプホルンがランナーを迎える。](/assets/img/events/europe-scenic-marathons-jungfrau-2006.webp "2006年のユングフラウマラソン。雪と岩の山肌を背に、スイス国旗とアルプホルンがランナーを迎える。")
+![2014年のモンブラン・マラソン。雨でゴールがプランプラからシャモニーの街中に移り、観客が通りの両側に並んだ。](/assets/images/events/jan-visits/e042-02.webp "2014年のモンブラン・マラソン。雨でゴールがプランプラからシャモニーの街中に移り、観客が通りの両側に並んだ。")
+![2008年のローザンヌ・マラソン。木々が色づく並木道で、白いスタートゲートから集団が道幅いっぱいに広がる。](/assets/images/events/jan-visits/e042-03.webp "2008年のローザンヌ・マラソン。木々が色づく並木道で、白いスタートゲートから集団が道幅いっぱいに広がる。")
+![2015年のデュッセルドルフマラソン。白いアーチを背に、オートバイのすぐ後ろを集団が走る。](/assets/images/events/jan-visits/e042-04.webp "2015年のデュッセルドルフマラソン。白いアーチを背に、オートバイのすぐ後ろを集団が走る。")
+![2016年のケルンマラソン。胸のゼッケンに名前を付けた選手たちが、横一列に近い形で競り合う。](/assets/images/events/jan-visits/e042-05.webp "2016年のケルンマラソン。胸のゼッケンに名前を付けた選手たちが、横一列に近い形で競り合う。")
+![2019年のローママラソン。二つのドームが並ぶ広場で、ランナーが石畳の上を進む。](/assets/images/events/jan-visits/e042-06.webp "2019年のローママラソン。二つのドームが並ぶ広場で、ランナーが石畳の上を進む。")
+![2013年のプラハマラソン。欄干沿いの石畳と車道の舗装の境目に沿って、ランナーの集団が進む。](/assets/images/events/jan-visits/e042-07.webp "2013年のプラハマラソン。欄干沿いの石畳と車道の舗装の境目に沿って、ランナーの集団が進む。")
+![2026年のコペンハーゲンマラソン。中間点を過ぎた約22キロ地点で、フレデリクスベアの街並みを走り抜ける。](/assets/images/events/jan-visits/e042-08.webp "2026年のコペンハーゲンマラソン。中間点を過ぎた約22キロ地点で、フレデリクスベアの街並みを走り抜ける。")
+:::
+
 ## アルプス｜谷から登るか、山を眺めて走るか
 
 山岳フルを初めて比べるなら、最後に立ちたい場所から選びたい。アイガー北壁の足元へ上がるのがユングフラウ、マッターホルンを望むリッフェルベルクへ向かうのがツェルマット。アルプスの姿が目的であれば、湖岸や山麓の街を走る選択肢もある。
@@ -85,8 +101,6 @@ official_sources:
 **家族の応援**　幼い子と待つなら標高2,320 mのフィニッシュよりウェンゲン駅が候補。30.7 kmの通過を目安に列車と待ち合わせを組める。
 
 [2027年の日程・受付開始](https://www.jungfrau-marathon.ch/de/) ／ [公式コース・途中関門・荷物](https://www.jungfrau-marathon.ch/de/strecke.html) ／ [参加費の前年実績](https://www.jungfrau-marathon.ch/de/anmeldung.html)
-
-![雪を頂いた山を背景に、山道の脇でスイス国旗が振られ、アルプホルンが並ぶ](/assets/img/events/europe-scenic-marathons-jungfrau-2006.webp "2006年のユングフラウマラソン。雪と岩の山肌を背に、スイス国旗とアルプホルンがランナーを迎える。")
 
 ### ゴルナーグラート・ツェルマット・マラソン
 

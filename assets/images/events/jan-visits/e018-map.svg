@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="720" viewBox="0 0 720 720" role="img" aria-labelledby="e018title e018desc">
+<title id="e018title">Essen · Innenstadt</title>
+<desc id="e018desc">Orientierungsskizze, nicht maßstabsgetreu. Nördlich des Hauptbahnhofs führt die Kettwiger Straße vom Willy-Brandt-Platz zum Markt. Westlich liegen das Grillo-Theater und der Kennedyplatz, östlich der Burgplatz. Die Kreuzeskirche liegt nordwestlich der Marktkirche.</desc>
+<defs>
+<linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#132f4c"/><stop offset="1" stop-color="#071928"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#ffbf5b" stop-opacity=".48"/><stop offset="1" stop-color="#ffbf5b" stop-opacity="0"/></radialGradient>
+<linearGradient id="sq" x2=".3" y2="1"><stop stop-color="#286c66"/><stop offset="1" stop-color="#114649"/></linearGradient>
+<g id="spark"><path d="M0-12Q2-1 10 0Q1 2 0 12Q-1 2-10 0Q-1-2 0-12" fill="#ffdd91"/></g>
+<g id="lamp">
+<circle cy="-34" r="44" fill="url(#light)"/><path d="M0-31V-1M-5-1H5" stroke="#fce8b9" stroke-width="4" stroke-linecap="round"/>
+<path d="M-8-42H8L5-29H-5Z" fill="#ffd46a" stroke="#fff4d5" stroke-width="2"/><path d="M-10-44L0-51L10-44Z" fill="#f3edc6"/>
+</g>
+<g id="tree"><path d="M0-22V0" stroke="#aeccaa" stroke-width="4"/><circle cy="-22" r="12" fill="#388b79" stroke="#7abca2" stroke-width="2"/><path d="M0-30V-9M-6-23L0-18L6-23" stroke="#bce2be" stroke-width="2" fill="none"/></g>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#aed5c5" stroke-width="2" opacity=".34"/></pattern>
+</defs>
+<rect width="720" height="720" rx="26" fill="url(#bg)"/>
+<g fill="none" stroke="#85a6bf" stroke-opacity=".18" stroke-linejoin="round" stroke-width="4">
+<path d="M16 193L148 132L283 201L356 270L526 138L699 202M12 244L150 188L233 233L270 274L357 270L527 265L695 307M47 125L139 318L63 425L25 475M16 398L194 398L270 374L355 374M227 392L191 483L281 555L368 562M21 537L133 475L245 414L367 415L570 427L709 434M13 592L128 574L282 555M678 132L579 265L565 392L469 531L373 567M492 284L478 440L683 548M570 427L704 483M618 454L540 563L682 596M560 546L368 561M115 226L174 283L270 274L256 374M58 535L93 604"/>
+</g>
+<path d="M16 628L185 608L379 606L699 603" stroke="#426277" stroke-width="9" fill="none"/>
+<g fill="#c6ecff"><circle cx="613" cy="169" r="2"/><circle cx="142" cy="226" r="2"/><circle cx="35" cy="376" r="2"/><circle cx="493" cy="501" r="2"/><circle cx="560" cy="102" r="2"/><circle cx="77" cy="104" r="2"/></g>
+<use xlink:href="#spark" transform="translate(57 171)"/><use xlink:href="#spark" transform="translate(489 56) scale(.8)"/><use xlink:href="#spark" transform="translate(636 497)"/><use xlink:href="#spark" transform="translate(258 213) scale(.68)"/><use xlink:href="#spark" transform="translate(75 497) scale(.68)"/>
+<path d="M581 40Q565 64 585 80Q598 91 616 83Q599 108 574 94Q549 78 564 53Q570 44 581 40" fill="#ffe2a1"/>
+<g font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-weight="700" fill="#f3f9f3" font-size="29">
+<text x="30" y="58" font-size="39">Essen · Innenstadt</text>
+<text x="665" y="43" font-size="22" text-anchor="middle">N</text>
+<path d="M665 50l-15 40 15-10 15 10Z" fill="#ecf8ec"/><path d="M665 50v30l15 10Z" fill="#71c5be"/>
+<path d="M359 268L365 561" stroke="#27506a" stroke-width="48"/>
+<text transform="translate(371 413) rotate(-91.2)" text-anchor="middle" fill="#c2e6f4" font-size="26">Kettwiger Straße</text>
+<g transform="translate(208 174)" stroke-linejoin="round">
+<ellipse cy="-36" rx="84" ry="74" fill="url(#light)"/>
+<path d="M-47 0V-31L-34-46H30L49-31V0Z" fill="#c76e51" stroke="#f2bc87" stroke-width="2.5"/>
+<path d="M-52-30L-34-49H30L51-30Z" fill="#37637d" stroke="#aec7d2" stroke-width="2"/>
+<path d="M-30 0V-58H-4V0Z" fill="#b65743" stroke="#f5c69c" stroke-width="2"/>
+<path d="M-34-57L-17-93L0-57Z" fill="#26465c" stroke="#b3d2e0" stroke-width="2.5"/>
+<path d="M-17-92V-104M-23-99H-11" stroke="#ffdda0" stroke-width="3"/>
+<path d="M-22-37V-48M-13-37V-48M8-11V-22M22-11V-22M36-11V-22" stroke="#ffea9d" stroke-width="6" stroke-linecap="round"/>
+<path d="M-24 0V-12a7 7 0 0 1 14 0V0Z" fill="#ffce72"/>
+<path d="M-53 1H54M-31-30H-2" stroke="#ffdfaa" stroke-width="3"/>
+</g>
+<text x="287" y="154">Kreuzeskirche</text>
+<g transform="translate(356 277)" stroke-linejoin="round">
+<ellipse cy="-31" rx="89" ry="70" fill="url(#light)"/>
+<path d="M-54-3H53L71 12H-69Z" fill="#2c7368" stroke="#87c7ad" stroke-width="2"/>
+<path d="M-38-33H42V0H-38Z" fill="#c19671" stroke="#ffdda0" stroke-width="2"/>
+<path d="M-44-31L-25-57H23L46-31Z" fill="#355b6d" stroke="#b8d5dc" stroke-width="2"/>
+<path d="M3-6V-19L7-25L11-19V-6ZM19-6V-19L23-25L27-19V-6Z" fill="#ffea95"/>
+<rect x="-49" y="-35" width="42" height="35" fill="#2860bb" stroke="#a3e6ff" stroke-width="2.5"/>
+<path d="M-35-34V0M-21-34V0M-48-23H-7M-48-12H-7" stroke="#69c7fd" stroke-width="2"/>
+</g>
+<text x="445" y="235" fill="#a2e2cf">Markt</text>
+<text x="445" y="272">Marktkirche</text>
+<g transform="translate(147 353)">
+<rect x="-82" y="-32" width="164" height="65" rx="7" fill="url(#sq)" stroke="#77c8af" stroke-width="3"/>
+<rect x="-81" y="-32" width="162" height="64" rx="6" fill="url(#grid)"/>
+<use xlink:href="#lamp" x="-60" y="13"/><use xlink:href="#tree" x="34" y="13"/><use xlink:href="#tree" x="60" y="13"/>
+</g>
+<text x="149" y="299" text-anchor="middle" fill="#b3efdb">Kennedyplatz</text>
+<g transform="translate(501 375)">
+<path d="M-70-29H65L53 30H-70Z" fill="url(#sq)" stroke="#77c8af" stroke-width="3"/>
+<path d="M-70-29H65L53 30H-70Z" fill="url(#grid)"/>
+<path d="M-57-17V16H6M-49-17V8H6M-41-17V0H6" fill="none" stroke="#a1c9bf" stroke-width="3"/>
+<use xlink:href="#lamp" x="34" y="14"/>
+</g>
+<text x="501" y="331" text-anchor="middle" fill="#b3efdb">Burgplatz</text>
+<g transform="translate(257 475)" stroke-linejoin="round">
+<ellipse cy="-24" rx="75" ry="66" fill="url(#light)"/>
+<path d="M-47-42H47V0H-47Z" fill="#edc58e" stroke="#fff0d3" stroke-width="2"/>
+<path d="M-41-33H41V-20H-41Z" fill="#305472"/>
+<path d="M-33-14H33V0H-33Z" fill="#c06a51"/>
+<path d="M-28-36V0M-10-36V0M10-36V0M28-36V0" stroke="#fff2d6" stroke-width="5"/>
+<path d="M-49-43H49M-50 1H50M-36 6H36" stroke="#ffdf9a" stroke-width="4"/>
+<path d="M-29-43V-51H29V-43Z" fill="#fff1cd"/>
+</g>
+<text x="195" y="460" text-anchor="end" font-size="26">Grillo-Theater</text>
+<g transform="translate(367 565)">
+<rect x="-48" y="-29" width="98" height="58" rx="7" fill="url(#sq)" stroke="#77c8af" stroke-width="3"/>
+<rect x="-47" y="-28" width="96" height="56" rx="6" fill="url(#grid)"/>
+<use xlink:href="#tree" x="-26" y="12"/><use xlink:href="#lamp" x="24" y="12"/>
+</g>
+<text x="297" y="576" text-anchor="end" fill="#b3efdb" font-size="27">Willy-Brandt-Platz</text>
+<g transform="rotate(-3 385 669)" stroke="#45677d">
+<path d="M20 670H701" stroke-width="32" stroke-dasharray="6 14"/>
+<path d="M20 660H701M20 680H701" stroke="#7798ac" stroke-width="4"/>
+</g>
+<g transform="translate(426 664)">
+<rect x="-142" y="-36" width="284" height="72" rx="14" fill="#134d86" stroke="#b4e3fa" stroke-width="3"/>
+<rect x="-119" y="-24" width="38" height="40" rx="9" fill="#edf8ff"/>
+<rect x="-114" y="-16" width="28" height="15" rx="3" fill="#134d86"/>
+<circle cx="-110" cy="7" r="3" fill="#134d86"/><circle cx="-90" cy="7" r="3" fill="#134d86"/>
+<path d="M-110 14L-118 24M-90 14L-82 24M-114 21H-86" stroke="#edf8ff" stroke-width="3"/>
+<text x="-55" y="11" font-size="30">Essen Hbf</text>
+</g>
+</g>
+</svg>

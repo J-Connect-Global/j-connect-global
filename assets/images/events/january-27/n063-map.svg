@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="672" viewBox="0 0 720 672" role="img" aria-labelledby="n063title">
+<title id="n063title">Grugapark Essen · Messe Ost/Gruga</title>
+<defs>
+<linearGradient id="night" x2="0.8" y2="1"><stop stop-color="#132f4c"/><stop offset="1" stop-color="#071928"/></linearGradient>
+<linearGradient id="lawn" x2="0.4" y2="1"><stop stop-color="#24736a"/><stop offset="1" stop-color="#143e43"/></linearGradient>
+<linearGradient id="lake" x2="1" y2="0.4"><stop stop-color="#21a7cd"/><stop offset="1" stop-color="#62e2ef"/></linearGradient>
+<radialGradient id="warm"><stop stop-color="#fcdd87" stop-opacity=".6"/><stop offset="1" stop-color="#fcdd87" stop-opacity="0"/></radialGradient>
+<g id="tree" stroke-linejoin="round"><path d="M0 0v-22" stroke="#abd2ad" stroke-width="3"/><path d="M0-41l-10 19h4l-9 13h30L6-22h4Z" fill="#418c75" stroke="#72b894" stroke-width="1.8"/><path d="M0-40L-10-22h4l-9 13H0Z" fill="#19564e"/></g>
+<g id="trees"><use href="#tree" transform="translate(-13 0) scale(.8)"/><use href="#tree" transform="translate(13 -4) scale(.65)"/><use href="#tree" transform="translate(1 5)"/></g>
+<g id="star"><path d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffd880"/></g>
+<g id="stem"><path d="M0 1v-21m0 14q-10-1-10-10Q0-15 0-6q1-9 10-10Q10-6 0-6" fill="#9ad99c" stroke="#9ad99c" stroke-width="2"/><path d="M-8-30l5 4 3-6 3 6 5-4v8a8 8 0 0 1-16 0Z" fill="currentColor"/></g>
+</defs>
+<rect width="720" height="672" rx="26" fill="url(#night)"/>
+<g fill="none" stroke="#6b8ea6" stroke-opacity=".23" stroke-width="3" stroke-linecap="round">
+<path d="M20 437Q66 407 77 342L102 288L233 135Q239 128 257 134Q386 178 522 177L700 208"/>
+<path d="M529 173L691 177M13 485L81 445H382L392 448M25 506L138 653M273 647L380 602L533 492L700 357M408 452L467 526M606 170L601 343M624 203L620 311M107 411L42 392L12 355"/>
+</g>
+<path d="M421 403H506V386H604V407L560 442H533L471 491L421 456Z" fill="#23435b" stroke="#3a5b74" stroke-width="2"/>
+<path d="M431 412H496V447H431ZM514 395H581L547 426H514ZM440 454H494L471 479Z" fill="#345673"/>
+<path d="M75 438L97 362Q105 306 160 257L237 159Q246 153 276 166Q374 208 481 203L580 217V244L544 254V285L557 332L537 357H442L396 383L393 565L369 593L329 533L293 523L245 571L209 591L244 635L176 653Q146 650 137 632L35 490Z" fill="url(#lawn)" stroke="#82ceb2" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M271 172L300 185L276 270L216 351L127 355L158 272L217 199ZM77 471L148 454L177 502L220 539L172 584L144 596L75 515Z" fill="#236257"/>
+<path d="M70 442H390" stroke="#132e3f" stroke-width="8"/>
+<path d="M70 442H390" stroke="#6f9ca1" stroke-width="2"/>
+<path d="M299 386Q280 404 305 436H327L322 392Z M304 448Q317 472 322 494L354 503L344 457Z" fill="#3194aa" stroke="#5ebcbf" stroke-width="2"/>
+<path d="M463 310H485Q491 284 512 303L517 309H535L530 322H463Z" fill="#2995a3"/>
+<g opacity=".8">
+<use href="#trees" transform="translate(238 330) scale(.85)"/><use href="#trees" transform="translate(353 265) scale(.66)"/><use href="#trees" transform="translate(537 241) scale(.62)"/>
+<use href="#trees" transform="translate(265 396)"/><use href="#trees" transform="translate(367 416) scale(.8)"/><use href="#trees" transform="translate(201 413) scale(.6)"/>
+<use href="#trees" transform="translate(105 505)"/><use href="#trees" transform="translate(146 558) scale(.74)"/><use href="#trees" transform="translate(266 512) scale(.9)"/>
+<use href="#trees" transform="translate(177 628) scale(.68)"/><use href="#trees" transform="translate(372 552) scale(.73)"/>
+</g>
+<g fill="none" stroke="#71bc99" stroke-width="3" opacity=".8">
+<path d="M145 482L180 457L228 486L194 507Z M153 482L180 463L218 486L194 500Z M189 546L167 532L181 516L203 530Z M203 533l20-13 13 10-21 13Z"/>
+<circle cx="185" cy="480" r="8"/>
+</g>
+<g fill="#e1f7e3">
+<circle cx="313" cy="93" r="2"/><circle cx="610" cy="148" r="2"/><circle cx="53" cy="170" r="2"/><circle cx="86" cy="120" r="2"/><circle cx="667" cy="521" r="2"/><circle cx="584" cy="602" r="2"/><circle cx="630" cy="651" r="2"/>
+</g>
+<use href="#star" transform="translate(43 118)"/><use href="#star" transform="translate(157 148) scale(.75)"/><use href="#star" transform="translate(593 57)"/><use href="#star" transform="translate(658 584)"/><use href="#star" transform="translate(444 73) scale(.7)"/>
+<path d="M517 586q-16 22 3 41q15 14 35 6q-15 25-43 13q-27-12-18-40q5-13 23-20" fill="#ffe2a1" transform="translate(37 -11)"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#f3f9f3" text-anchor="middle" font-size="26">
+<text x="30" y="58" font-size="38" text-anchor="start">Grugapark Essen</text>
+<text x="665" y="43" font-size="22">N</text>
+<path d="M665 50l-15 40 15-10 15 10Z" fill="#ecf8ec"/><path d="M665 50v30l15 10Z" fill="#71c5be"/>
+<g transform="translate(418 171)">
+<path d="M0 25V27" fill="none" stroke="#ff9881" stroke-width="4"/>
+<circle r="23" fill="#bc3d39" stroke="#ffe0cf" stroke-width="3"/>
+<path d="M-8-8L8 8M8-8L-8 8" stroke="#fff9ee" stroke-width="6" stroke-linecap="round"/>
+</g>
+<text x="418" y="118" fill="#ffc5b4">Eingang Orangerie</text>
+<g transform="translate(301 278)">
+<path d="M-11-34Q-28-30-23-8Q-29 5-6 17Q7 38 18 32Q39 23 22 6Q22-6 8-17Q-1-39-11-34Z" fill="url(#lake)" stroke="#ace5e6" stroke-width="3"/>
+<path d="M-15-12H-4M-5-3H10M5 8H19" stroke="#d3ffff" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(413 307) scale(.93 .84)" stroke-linejoin="round">
+<ellipse cy="-58" rx="68" ry="78" fill="url(#warm)"/>
+<path d="M-18 0L-15-63H15L18 0Z" fill="#fae8c1" stroke="#143440" stroke-width="2"/>
+<path d="M-10-60H9V0H-10Z" fill="#24465f"/>
+<path d="M-9-9H8M-9-19H8M-9-29H8M-9-39H8M-9-49H8" stroke="#7ea7ba" stroke-width="3"/>
+<path d="M-22-68H22L17-60H-17Z" fill="#ffe5ae"/>
+<path d="M-18-82H18V-68H-18Z" fill="#ffe49a" stroke="#12394b" stroke-width="2"/>
+<path d="M-10-82V-68M0-82V-68M10-82V-68" stroke="#385d74" stroke-width="3"/>
+<path d="M-22-82L-14-87H14L22-82ZM-10-88V-96H10V-88Z" fill="#f8efdb"/>
+<path d="M0-96V-103Q-5-104-6-112L-2-110L0-113L2-110L6-112Q5-104 0-103" fill="none" stroke="#fc7c64" stroke-width="3"/>
+</g>
+<g transform="translate(137 394)"><ellipse cy="-2" rx="49" ry="12" fill="#213f43"/><use href="#stem" transform="translate(-26 -2)" color="#f78d79"/><use href="#stem" transform="translate(0 -8) scale(1.25)" color="#ffd675"/><use href="#stem" transform="translate(26 -2)" color="#f78d79"/></g>
+<g transform="translate(559 331)" stroke-linejoin="round">
+<circle cx="0" cy="-19" r="61" fill="url(#warm)"/>
+<path d="M-39-49H39V-27H-39Z" fill="#77c3c0" stroke="#ffedbf" stroke-width="4"/>
+<path d="M-33 0V-56M0 0V-56M33 0V-56" fill="none" stroke="#fffbea" stroke-width="5"/>
+<path d="M-17-30Q-27-32-26-45Q-17-44-17-30Q-16-44-8-45Q-7-32-17-30M17-30Q7-32 8-45Q17-44 17-30Q18-44 26-45Q27-32 17-30" fill="#bc293c"/>
+<path d="M-40 1H40" stroke="#ffdd8a" stroke-width="4"/>
+</g>
+<g stroke="#102c39" stroke-width="7" stroke-linejoin="round" paint-order="stroke">
+<text x="288" y="225" fill="#a5f4fb">Waldsee</text>
+<text x="133" y="428">Mustergärten</text>
+<text x="383" y="338">Grugaturm</text>
+<text x="555" y="375" fill="#ffdd8a" font-size="28">Haupteingang</text>
+</g>
+<rect x="630" y="294" width="78" height="52" rx="11" fill="#125db5" stroke="#d9f1ff" stroke-width="3"/>
+<text x="669" y="330" fill="#fff" font-size="30">U11</text>
+<path d="M686 346V392Q686 401 676 401H653" stroke="#89c5ff" fill="none" stroke-width="3"/>
+<text x="604" y="425" font-size="24" fill="#bfddff">Messe Ost/</text>
+<text x="605" y="453" font-size="24" fill="#bfddff">Gruga</text>
+<text x="486" y="505" font-size="22" fill="#b4cde1">Messe Essen</text>
+</g>
+</svg>

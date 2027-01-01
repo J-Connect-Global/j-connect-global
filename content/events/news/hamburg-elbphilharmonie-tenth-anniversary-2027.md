@@ -43,10 +43,11 @@ updated_at: "2027-01-01"
 last_verified: "2027-01-01"
 canonical_url: "/germany/ja/events/news/hamburg-elbphilharmonie-tenth-anniversary-2027/"
 official_url: "https://www.elbphilharmonie.de/de/programm/ndr-elbphilharmonie-orchester-alan-gilbert-meute/28230"
-image: "/assets/images/living/hamburg-elbphilharmonie-river-2016.webp"
-image_alt: "川から見たエルプフィルハーモニーの赤れんがの土台と波打つガラスの建物"
-image_caption: "旧倉庫とガラスの上層部の間にプラザがあります。開館を控えた2016年12月の姿です。"
-image_credit: "Hackercatxxy / Wikimedia Commons / CC BY-SA 4.0"
+image: "/assets/img/events/n065.webp"
+image_alt: "波打つ屋根と赤れんがのエルプフィルハーモニー"
+image_caption: "赤れんがの旧倉庫にガラスの上層部が重なるエルプフィルハーモニー。二つの境目に展望広場プラザがあります。2018年、ハンブルク。"
+image_credit: "Kai Pilger / Wikimedia Commons / CC BY-SA 4.0"
+hero_aspect_ratio: "original"
 ---
 # ハンブルクのエルプフィルが10周年　1月11日はベートーヴェンからテクノへ、記念公演を生配信
 
@@ -126,6 +127,21 @@ image_credit: "Hackercatxxy / Wikimedia Commons / CC BY-SA 4.0"
 
 ですから、「プラザで10周年を祝った」という2026年11月の話と、「この1月で10周年」という演奏会の話は両立します。同じ港の建物に二つの誕生日があるわけです。
 
+### 写真で見るプラザからの眺めと、記念公演に出演するMEUTE
+
+最初の6枚でプラザと港の位置関係をつかんだら、最後の2枚ではMEUTEの赤い衣装と楽器に注目してください。いずれも記念公演より前の写真です。
+
+:::market-venue-gallery
+![南側から見たプラザ。半円を描く大きな開口部の下にいる人たちを見ると、建物の大きさが分かります。2026年8月撮影。](/assets/images/events/january-27/n065-06.webp "南側から見たプラザ。半円を描く大きな開口部の下にいる人たちを見ると、建物の大きさが分かります。2026年8月撮影。")
+![展望広場プラザから望むハーフェンシティと倉庫街。運河と赤れんがの建物の向こうに教会の尖塔が見えます。2023年6月撮影。](/assets/images/events/january-27/n065-07.webp "展望広場プラザから望むハーフェンシティと倉庫街。運河と赤れんがの建物の向こうに教会の尖塔が見えます。2023年6月撮影。")
+![プラザからザントーアハーフェンを見下ろすと、建物の間に細長い船だまりが広がります。2026年8月撮影。](/assets/images/events/january-27/n065-08.webp "プラザからザントーアハーフェンを見下ろすと、建物の間に細長い船だまりが広がります。2026年8月撮影。")
+![開館を控えた2016年12月、エルベ川から見たエルプフィルハーモニー。旧倉庫の赤れんがの部分と波打つ屋根が一望できます。](/assets/images/living/hamburg-elbphilharmonie-river-2016.webp "開館を控えた2016年12月、エルベ川から見たエルプフィルハーモニー。旧倉庫の赤れんがの部分と波打つ屋根が一望できます。")
+![雨上がりの夕日を浴びるエルプフィルハーモニー。港の船や橋の向こうに窓の光が並びます。2018年撮影。](/assets/images/events/january-27/n065-09.webp "雨上がりの夕日を浴びるエルプフィルハーモニー。港の船や橋の向こうに窓の光が並びます。2018年撮影。")
+![夜のエルプフィルハーモニー。外からも、赤れんがの上に光るプラザと上層階の位置関係がよく分かります。2021年撮影。](/assets/images/events/january-27/n065-10.webp "夜のエルプフィルハーモニー。外からも、赤れんがの上に光るプラザと上層階の位置関係がよく分かります。2021年撮影。")
+![赤い制服が目印のテクノ・マーチングバンド、MEUTE。2016年に撮影されたグループ写真です。](/assets/images/events/january-27/n065-02.webp "赤い制服が目印のテクノ・マーチングバンド、MEUTE。2016年に撮影されたグループ写真です。")
+![2019年のブルク・ヘルツベルク・フェスティバルでサクソフォンを吹くMEUTEのメンバー。ハンブルクでの記念公演に先立つ別のステージです。](/assets/images/events/january-27/n065-03.webp "2019年のブルク・ヘルツベルク・フェスティバルでサクソフォンを吹くMEUTEのメンバー。ハンブルクでの記念公演に先立つ別のステージです。")
+:::
+
 ## 展望料金は家族でいくら？　無料だったころの旅行記との違い
 
 プラザの一般入場が有料になったのは2026年10月5日。ホールの公式FAQによると、それまではハンブルク市が無料公開を支え、直近では文化・観光税から360万ユーロを充てていました。市政府は2026年6月の予算協議で、ほかの文化事業の予算削減を避けるために、この財源の使い道を変えることにしました。以前の旅行記で「現地で無料券をもらう」と読んだ人は、ここが変わっています。
@@ -149,7 +165,13 @@ image_credit: "Hackercatxxy / Wikimedia Commons / CC BY-SA 4.0"
 
 目的地を入れるときは、Elbphilharmonie Hamburg、Platz der Deutschen Einheit、20457 Hamburgで検索します。公式公演カレンダーには別の演奏会場ライスハレ（Laeiszhalle）の予定も同居しているため、出演者の名前だけで会場を決めず、券面の会場欄も見ておきましょう。
 
+![エルプフィルハーモニーと地下鉄U3・U4の駅、72番フェリーの船着き場](/assets/images/events/january-27/n065-map.svg "左上のバウムヴァル駅からは橋を渡って港へ。72番フェリーならホールのすぐそばで降りられます。駅と船着き場の位置を示す略図です。縮尺は実際と異なります。工事中の迂回路は公式案内で確認してください。")
+
+[公式アクセス・工事情報](https://www.elbphilharmonie.de/de/anfahrt) · [ホールをGoogle マップで開く](https://www.google.com/maps/search/?api=1&query=Elbphilharmonie%20Platz%20der%20Deutschen%20Einheit%20Hamburg)
+
 初めてなら、地下鉄U3のBaumwall（Elbphilharmonie）駅から約450メートルを歩く方法が分かりやすいでしょう。U4のÜberseequartier駅からは約950メートルです。水辺から建物の全体を眺めたい人には、Landungsbrückenから72番のフェリーでElbphilharmonieの船着き場へ渡る方法もあります。桟橋から目的地までは約80メートルです。
+
+![バウムヴァル駅から見えるエルプフィルハーモニー](/assets/images/events/january-27/n065-05.webp "U3のバウムヴァル駅から望むエルプフィルハーモニー。建物の向こうに、波打つガラスの上層部がのぞきます（2019年）。")
 
 注意したいのは、歴史的な岸壁の補修工事です。ホールの交通案内は、2028年2月までの予定で、バウムヴァル駅からハーフェンシティへ向かう西側の橋に車、バス、自転車の通行規制があると伝えています。歩行者は両方向に通れます。古い地図にバス停の印が残っていても、進行方向で扱いが異なります。
 

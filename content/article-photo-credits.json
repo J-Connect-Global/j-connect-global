@@ -2,6 +2,19 @@
   "schema_version": 1,
   "images": [
     {
+      "source_name": "Flickr",
+      "source_title": "Weihnachtsmarkt am Marktplatz, Düsseldorf, Deutschland",
+      "source_url": "https://www.flickr.com/photos/charles79/52576450416/",
+      "author": "Charles (usf1fan2)",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "提供画像1024×768を拡大せずWebP変換、サムネイルのみ縮小。元の縦横比を保持。同じCC BY 2.0で掲載。",
+      "files": [
+        "/assets/images/events/duesseldorf-venue-3-marktplatz-tree-stall-lane-2022.webp",
+        "/assets/images/events/duesseldorf-venue-3-marktplatz-tree-stall-lane-2022-480w.webp"
+      ]
+    },
+    {
       "source_name": "Wikimedia Commons",
       "source_title": "2013 Weihnachtsmarkt (Aachen) 01.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:2013_Weihnachtsmarkt_(Aachen)_01.jpg",

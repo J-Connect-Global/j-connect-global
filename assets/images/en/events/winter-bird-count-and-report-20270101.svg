@@ -11,13 +11,13 @@
 <rect x="22" y="257" width="376" height="162" rx="16" stroke="#9bb6a8" fill="#fff"/>
 <circle cx="55" cy="293" r="18" fill="#1e6650"/>
 <text x="55" y="301" text-anchor="middle" fill="#fff" font-size="23" font-weight="700">2</text>
-<text x="84" y="302" font-size="26" font-weight="700">Maximum per species</text>
+<text x="84" y="302" font-size="26" font-weight="700">Max per species</text>
 <text x="41" y="345" font-size="23">Most seen together at once</text>
 <text x="41" y="379" font-size="23">2 → 1 → 4: report 4</text>
 <rect x="22" y="436" width="376" height="162" rx="16" stroke="#9bb6a8" fill="#fff"/>
 <circle cx="55" cy="472" r="18" fill="#1e6650"/>
 <text x="55" y="480" text-anchor="middle" fill="#fff" font-size="23" font-weight="700">3</text>
-<text x="84" y="481" font-size="26" font-weight="700">Choose the organiser</text>
+<text x="84" y="481" font-size="26" font-weight="700">Report by state</text>
 <text x="41" y="524" font-size="23">Bavaria: LBV</text>
 <text x="41" y="558" font-size="23">Other states: NABU</text>
 </g></svg>

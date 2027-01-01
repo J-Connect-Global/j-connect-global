@@ -1,16 +1,18 @@
-<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="420" height="520" viewBox="0 0 420 520" role="img" aria-labelledby="title description">
-<title id="title">Compare viewing time</title><desc id="description">Example: subtract travel and entry</desc>
-<rect width="420" height="520" rx="24" fill="#eff5ef"/>
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340" role="img" aria-labelledby="title description">
+<title id="title">Usable viewing time</title><desc id="description">Half the four-hour slot remains for viewing.</desc>
+<rect width="420" height="340" rx="24" fill="#eff5ef"/>
 <g font-family="system-ui, sans-serif" fill="#163a2e">
-<text x="26" y="52" font-size="29" font-weight="750">Compare viewing time</text>
-<rect x="22" y="80" width="376" height="115" rx="16" stroke="#9bb6a8" fill="#fff"/>
-<text x="42" y="123" font-size="26" font-weight="700">4 hours scheduled</text>
-<text x="42" y="163" font-size="23">Departure to return</text>
-<rect x="22" y="210" width="376" height="155" rx="16" stroke="#9bb6a8" fill="#fff"/>
-<text x="42" y="253" font-size="26" font-weight="700">Subtract those times</text>
-<text x="42" y="293" font-size="23">Gate round trip: 90 min</text>
-<text x="42" y="328" font-size="23">Check-in: 30 min</text>
-<rect x="22" y="380" width="376" height="115" rx="16" stroke="#9bb6a8" fill="#fff"/>
-<text x="42" y="423" font-size="26" font-weight="700">Viewing time: 2 hours</text>
-<text x="42" y="463" font-size="23">For comparing quotes</text>
+<text x="22" y="42" font-size="26" font-weight="750">Usable viewing time</text>
+<text x="22" y="77" font-size="22">4-hour slot (example)</text>
+<!-- 376px × 37.5%, 12.5%, 50%; totals 90+30+120=240 minutes. -->
+<rect x="22" y="96" width="141" height="46" fill="#567982"/>
+<rect x="163" y="96" width="47" height="46" fill="#d5b784"/>
+<rect x="210" y="96" width="188" height="46" fill="#317458"/>
+<path d="M22 96H398V142H22Z M163 96V142 M210 96V142" fill="none" stroke="#163a2e" stroke-width="1"/>
+<rect x="22" y="172" width="22" height="22" fill="#567982"/>
+<text x="58" y="190" font-size="22">Gate round trip</text><text x="398" y="190" font-size="22" text-anchor="end">37.5%</text>
+<rect x="22" y="222" width="22" height="22" fill="#d5b784"/>
+<text x="58" y="240" font-size="22">Check-in / stops</text><text x="398" y="240" font-size="22" text-anchor="end">12.5%</text>
+<rect x="22" y="272" width="22" height="22" fill="#317458"/>
+<text x="58" y="290" font-size="22" font-weight="750">Remaining viewing</text><text x="398" y="290" font-size="22" text-anchor="end" font-weight="750">50%</text>
 </g></svg>

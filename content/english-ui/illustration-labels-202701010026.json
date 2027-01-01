@@ -1,13 +1,10 @@
 {
   "assets/images/living/kenya-safari-viewing-time-20270101.svg": {
-    "観察に使える時間を比べる": "Compare viewing time",
-    "移動と受付を引く簡易例": "Example: subtract travel and entry",
-    "予定の4時間枠": "4 hours scheduled",
-    "開始から帰着まで": "Departure to return",
-    "移動と受付を引く": "Subtract those times",
-    "ゲート往復90分": "Gate round trip: 90 min",
-    "受付など30分": "Check-in: 30 min",
-    "観察は計算上2時間": "Viewing time: 2 hours",
-    "見積もり比較の例": "For comparing quotes"
+    "観察に使える時間": "Usable viewing time",
+    "4時間枠（計算例）": "4-hour slot (example)",
+    "ゲート往復": "Gate round trip",
+    "受付など": "Check-in / stops",
+    "残りの観察": "Remaining viewing",
+    "4時間の予定のうち、観察に使える割合は50%。": "Half the four-hour slot remains for viewing."
   }
 }

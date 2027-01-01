@@ -1,7 +1,7 @@
-<svg lang="ja" xml:lang="ja" xmlns="http://www.w3.org/2000/svg" width="360" height="600" viewBox="0 0 360 600" role="img" aria-labelledby="title desc">
+<svg lang="ja" xml:lang="ja" xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640" role="img" aria-labelledby="title desc">
   <title id="title">30分で四技能をつなぐ</title>
   <desc id="desc">読む5分、聞く5分、話す10分、書く7分、振り返り3分。同じ職場課題で順に情報を整理し、合意を記録する。</desc>
-  <rect width="360" height="600" rx="14" fill="#f3f7fa"/>
+  <rect width="360" height="640" rx="14" fill="#f3f7fa"/>
   <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#25495d"/></marker></defs>
   <g fill="none" stroke="#25495d" stroke-width="2.5" marker-end="url(#arrow)">
     <path d="M180 144V160"/><path d="M180 248V264"/><path d="M180 352V368"/><path d="M180 456V472"/>

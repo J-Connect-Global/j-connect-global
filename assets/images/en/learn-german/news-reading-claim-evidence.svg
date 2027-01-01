@@ -1,0 +1,28 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="420" height="385" viewBox="0 0 420 385" role="img" aria-labelledby="title description">
+  <title id="title">Two ways to trace a claim</title>
+  <desc id="description">Diagram branching between a reported statement and a venue notice before the final check for your visit date</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#426d65"/></marker></defs>
+  <rect width="420" height="385" rx="14" fill="#f3f8f6"/>
+  <g font-family="system-ui, sans-serif" fill="#16342d"><text x="20" y="36" font-size="24" font-weight="700">Two ways to trace a claim</text>
+  <g fill="none" stroke="#426d65" stroke-width="2.4" marker-end="url(#arrow)">
+    <path d="M210 104V117H109V132"/>
+    <path d="M210 104V117H311V132"/>
+    <path d="M109 187V221"/>
+    <path d="M311 187V221"/>
+    <path d="M109 276V292H210V309"/>
+    <path d="M311 276V292H210V309"/>
+  </g>
+  <rect x="86" y="56" width="248" height="48" rx="10" fill="#dceee6" stroke="#557a70"/>
+  <text x="210.0" y="86.08" text-anchor="middle" font-size="19" font-weight="700">Where did it come from?</text>
+  <rect x="18" y="135" width="182" height="52" rx="10" fill="#fff" stroke="#557a70"/>
+  <text x="109.0" y="166.76" text-anchor="middle" font-size="18" font-weight="700">Statement or plan</text>
+  <rect x="220" y="135" width="182" height="52" rx="10" fill="#fff" stroke="#557a70"/>
+  <text x="311.0" y="166.76" text-anchor="middle" font-size="18" font-weight="700">Notice from venue</text>
+  <rect x="18" y="224" width="182" height="52" rx="10" fill="#fff" stroke="#557a70"/>
+  <text x="109.0" y="255.12" text-anchor="middle" font-size="16" font-weight="700">Source and open points</text>
+  <rect x="220" y="224" width="182" height="52" rx="10" fill="#fff" stroke="#557a70"/>
+  <text x="311.0" y="254.8" text-anchor="middle" font-size="15" font-weight="700">Applicable date and place</text>
+  <rect x="75" y="313" width="270" height="50" rx="10" fill="#dceee6" stroke="#557a70"/>
+  <text x="210.0" y="343.76" text-anchor="middle" font-size="18" font-weight="700">Check the notice for your date</text>
+  </g>
+</svg>

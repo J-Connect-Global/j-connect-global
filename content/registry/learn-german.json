@@ -1227,7 +1227,7 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-28",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-31",
     "last_verified": "2026-12-27",
     "tags": ["ニュース", "読解", "B1-B2"],
     "home_visible": false,
@@ -1260,8 +1260,12 @@
         "url": "https://www.nachrichtenleicht.de/benutzung-100.html"
       },
       {
-        "title": "Deutschlandfunk：11月29日の平日放送の案内（2026年12月27日確認）",
+        "title": "Deutschlandfunk：19時の放送と番組の利用方法（2026年12月31日確認）",
         "url": "https://www.nachrichtenleicht.de/nachrichtenleicht-taeglich-im-deutschlandfunk-100.html"
+      },
+      {
+        "title": "ライプニッツ・ドイツ語研究所 grammis：間接話法の接続法と直説法（2026年12月31日確認）",
+        "url": "https://grammis.ids-mannheim.de/fragen/6829"
       }
     ],
     "disclaimer_type": "language_learning",

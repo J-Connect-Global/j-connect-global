@@ -54,11 +54,13 @@ const COMPACT_CHRISTMAS_GUIDES = new Set([
   'munich-christmas-markets-2026-guide',
   'neuss-christmas-markets-2026-guide'
 ]);
-const ARTICLE_SECTION_ALIASES = new Map([
+const ARTICLE_SECTION_ID_OVERRIDES = new Map([
   ['returning-to-japan-checklist', new Map([
     ['退去の1週間前〜退去後2週間：住民登録の抹消（Abmeldung）', '出発の前後2週間-住民登録の抹消-abmeldung'],
     ['日本の住所が決まったら：転入届・年金・健康保険', '帰国後14日以内-転入届-年金-健康保険']
-  ])],
+  ])]
+]);
+const CHRISTMAS_GUIDE_SECTION_ALIASES = new Map([
   ['germany-new-year-2026-27', new Map([
     [
       "デュッセルドルフ｜ライン川の両岸から街の花火を見る",
@@ -1194,7 +1196,8 @@ function markdownToHtml(markdown, context) {
       const anchorText = headingParts.mapHref && context.item.slug === 'cologne-christmas-markets-2026-guide'
         ? headingText.replace(/（[A-Za-zÀ-ž][^）]*）/gu, '')
         : headingText;
-      const headingId = createUniqueHeadingId(anchorText, headingIdCounts);
+      const savedId = ARTICLE_SECTION_ID_OVERRIDES.get(context.item.slug)?.get(headingText);
+      const headingId = createUniqueHeadingId(savedId ?? anchorText, headingIdCounts);
       context.headingId = headingId;
       const previousBudgetId = getChristmasAtlas(context.item.slug)?.previousBudgetId;
       if (previousBudgetId && headingText === '12月24日以降・年末年始') {
@@ -1211,7 +1214,7 @@ function markdownToHtml(markdown, context) {
       if ((level === 2 || level === 3) && COMPACT_CHRISTMAS_GUIDES.has(context.item.slug) && numberedVenue.test(headingText)) classAttribute = ' class="venue-heading"';
       let headingContent = renderInline(headingParts.markdown, context);
       // Keep the primary saved section links for the explicitly scoped rewrites.
-      const aliases = ARTICLE_SECTION_ALIASES.get(context.item.slug)?.get(headingText);
+      const aliases = CHRISTMAS_GUIDE_SECTION_ALIASES.get(context.item.slug)?.get(headingText);
       for (const aliasId of [aliases].flat().filter(Boolean)) {
         if (headingIdCounts.has(aliasId)) continue;
         headingIdCounts.set(aliasId, 1);

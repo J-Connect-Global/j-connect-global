@@ -18,7 +18,7 @@ jobs:
           import {execFileSync as exec} from "node:child_process";
           import {createHash} from "node:crypto";
           import {writeFileSync} from "node:fs";
-          const files={"e033-01":"File:Schloss Merode Weihnachtsmarkt.jpg","e033-02":"File:Schloss Merode Jan. 2024, Düren-Merode.jpg","e033-03":"File:Münster, Prinzipalmarkt -- 2022 -- 5156.jpg","e033-04":"File:Münster, Lichtermarkt -- 2026 -- 5772.jpg"};
+          const files={"e009-02":"File:Visitors at Gamescom 2025 in Cologne, Germany.jpg","e009-04":"File:Gamers at Gamescom 2025.jpg","e009-05":"File:People playing video games at Gamescom 2026, Cologne (P1260615).jpg","e009-06":"File:People playing video games at Gamescom 2026, Cologne (P1260621).jpg","e009-08":"File:Cosplay Contest Main Stage at Gamescom 2025 in Cologne, Germany.jpg","e017-01":"File:Stand des MOFF-Magazins auf der Art Cologne.jpg","e017-02":"File:1985-11 Art Cologne am Messestand - vlnr Volker Stelzmann, Waldemar Otto, Timm Gierig, Eberhard Fiebig.png","e017-03":"File:Galerie Anselm Dreher Messekoje Art Cologne 1992.jpg","e017-04":"File:Verleihung Art Cologne Preis 2018-9157.jpg","e017-05":"File:Verleihung Art Cologne Preis 2018-9211.jpg","e017-06":"File:Aerial view of the Koelnmesse exhibition grounds in Cologne, Germany (48986474178).jpg","e017-07":"File:Bahnhof Koeln Messe Deutz Empfangsgebäude.JPG","e017-08":"File:Koelnmesse Eingang Süd.jpg","e038-05":"File:Düsseldorf Südpark Gartenanlage.jpg","e038-06":"File:Südpark Düsseldorf Deichsee.jpg","e038-07":"File:Repair Café Trier Reparatur.jpg","e038-08":"File:Repair Café.JPG"};
           let n=0;
           for (let [name,src] of Object.entries(files)){
             if(!/^[en]0\d\d-\d\d$/.test(name))throw Error(name);

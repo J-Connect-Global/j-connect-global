@@ -1109,8 +1109,8 @@
     "published": true,
     "status": "published",
     "published_at": "2026-06-20",
-    "updated_at": "2026-12-27",
-    "last_verified": "2026-12-27",
+    "updated_at": "2026-12-31",
+    "last_verified": "2026-12-31",
     "tags": ["ZDF", "リスニング", "B1"],
     "home_visible": false,
     "home_order": 230,
@@ -1135,6 +1135,10 @@
       {
         "title": "ZDF：logo! ニュース（2026年12月27日確認）",
         "url": "https://www.zdf.de/magazine/logo-154"
+      },
+      {
+        "title": "ZDF：字幕・音声解説・機器別操作（2026年12月31日確認）",
+        "url": "https://www.zdf.de/fragen-und-antworten-zur-barrierefreiheit-im-zdf-104"
       }
     ],
     "disclaimer_type": "language_learning",
@@ -1143,7 +1147,7 @@
     "review": {
       "status": "reviewed",
       "reviewed_by": "J-Connect Global editorial",
-      "last_reviewed_at": "2026-12-27",
+      "last_reviewed_at": "2026-12-31",
       "next_review_due": "2027-03-15"
     },
     "image_caption": "AI生成の編集イメージ。自宅のソファでタブレットからドイツ語のニュースを聴く学習者。",

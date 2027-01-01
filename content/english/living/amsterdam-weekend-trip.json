@@ -207,5 +207,6 @@
   "③ 運河帯 → ④ ヨルダーン": "③ Canal Belt → ④ Jordaan",
   "⑤ または⑥ ミュージアム広場": "⑤ or ⑥ Museumplein",
   "⑦ フォンデル公園": "⑦ Vondelpark",
-  "地点番号①〜⑦の位置関係。青は1日目、緑は2日目の候補です。現地の地名を示し、道路・正確な入口・徒歩経路は表示していません。縮尺は直線距離の目安。座標資料：OpenStreetMap contributors・Mapcarta（本文の位置資料参照）。": "Relative locations of points ①–⑦; blue denotes day-one options and green day-two options. The map uses local place names and does not show roads, exact entrances or walking routes. The scale represents approximate straight-line distance. Coordinate sources: OpenStreetMap contributors and Mapcarta (see location references in the text)."
+  "地点番号①〜⑦の位置関係。青は1日目、緑は2日目の候補です。現地の地名を示し、道路・正確な入口・徒歩経路は表示していません。縮尺は直線距離の目安。座標資料：OpenStreetMap contributors・Mapcarta（本文の位置資料参照）。": "Relative locations of points ①–⑦; blue denotes day-one options and green day-two options. The map uses local place names and does not show roads, exact entrances or walking routes. The scale represents approximate straight-line distance. Coordinate sources: OpenStreetMap contributors and Mapcarta (see location references in the text).",
+  "OpenStreetMapの座標データと利用条件（ODbL）": "OpenStreetMap coordinate data and licence (ODbL)"
 }

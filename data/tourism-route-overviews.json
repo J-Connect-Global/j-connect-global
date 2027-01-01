@@ -222,6 +222,8 @@
         "orientation": "north-up",
         "source": "https://www.openstreetmap.org/copyright",
         "geocoder": "https://nominatim.org/release-docs/latest/api/Search/",
+        "data_license": "ODbL 1.0 (OpenStreetMap coordinate data)",
+        "data_license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
         "note": "7地点は2027-01-01にNominatimのOSM object検索・lookupで照合。①③④⑦は既存代表座標が一致、②⑤⑥のMapcarta代表座標はOSM objectのbounding box内。My Mapsドラフトの番号と代表点を保持。x/yは既存820×520の検証用座標、画像は同一倍率で位置をプロット。縮尺は直線距離の目安、道路や入口は示さない。"
       },
       "asset": "/assets/images/living/amsterdam-weekend-location-20270101.webp",

@@ -80,6 +80,8 @@ image_credit: "Fons Heijnsbroek / Wikimedia Commons / CC0 1.0"
 
 ![中央駅からダム広場、運河帯、ヨルダーン、美術館、公園の7地点を北を上にして示した位置関係図](/assets/images/living/amsterdam-weekend-location-20270101.webp "地点番号①〜⑦の位置関係。青は1日目、緑は2日目の候補です。現地の地名を示し、道路・正確な入口・徒歩経路は表示していません。縮尺は直線距離の目安。座標資料：OpenStreetMap contributors・Mapcarta（本文の位置資料参照）。")
 
+[OpenStreetMapの座標データと利用条件（ODbL）](https://www.openstreetmap.org/copyright) · [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/)
+
 中央駅の南側に旧市街が広がり、その外側を十七世紀の主要運河が弧のように囲みます。さらに南西へ進むと国立美術館やゴッホ美術館が集まる美術館広場、その先にフォンデル公園があります。すべてを一続きに歩くより、初日は運河と旧市街、二日目は美術館と住宅街に分けると、街の異なる表情が見えます。
 
 地図番号（地点の目安）：① アムステルダム中央駅 ／ ② ダム広場 ／ ③ 運河帯の目安地点 ／ ④ ヨルダーン地区周辺 ／ ⑤ 国立美術館（一館を選ぶ） ／ ⑥ ゴッホ美術館（一館を選ぶ） ／ ⑦ フォンデル公園周辺。番号は選択肢を示すもので、順番通りに全て回る行程や正確な入口ではありません。

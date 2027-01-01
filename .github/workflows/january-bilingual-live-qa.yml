@@ -1,0 +1,84 @@
+name: January bilingual release verification
+on:
+  push:
+    branches: [qa/january-2027-ten-features]
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 41a179a54dfb7f5e5bea12ff8c32b82271bc32a3
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify deployed bilingual pages and diagrams
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFile} from 'node:fs/promises';
+          import {createHash} from 'node:crypto';
+          import {chromium} from '@playwright/test';
+          const origin='https://j-connect-global.com', expected='41a179a54dfb7f5e5bea12ff8c32b82271bc32a3';
+          const specs=[{"id":"N061:ja","path":"germany/ja/events/news/german-new-year-lucky-charms/index.html","sha":"af1fc077e552557d2d366ad937daee7249baa393","lang":"ja","asset":"assets/images/events/january-27/n061.svg","assetSha":"86c7326b9a9717b640cb76d15a781e600c4ce2b2"},{"id":"N061:en","path":"germany/en/events/news/german-new-year-lucky-charms/index.html","sha":"73f6f5d1d9b9ce7cc1cb5657e389a4df37101c25","lang":"en","asset":"assets/images/en/events/january-27/n061.svg","assetSha":"476d5bb750a756d53f26622b05566e20c3d4e1bf"},{"id":"N062:ja","path":"germany/ja/events/news/german-new-year-pretzel-2027/index.html","sha":"552595c1c1362f0f0cfe3880b1cbb409d9a6377f","lang":"ja","asset":"assets/images/events/january-27/n062.svg","assetSha":"e52d16b321edf9bd09be971c007964e11b4ab9db"},{"id":"N062:en","path":"germany/en/events/news/german-new-year-pretzel-2027/index.html","sha":"40edc2975e7134c9a3aa7fc0b5e466d24d739ccc","lang":"en","asset":"assets/images/en/events/january-27/n062.svg","assetSha":"1e048cc00b41b27b50286756c50c8fdd9f916db3"},{"id":"N063:ja","path":"germany/ja/events/news/essen-grugapark-parkleuchten-2027/index.html","sha":"07fb7cda150c924c383f3fd369bbc1719d9ecd3e","lang":"ja","asset":"assets/images/events/january-27/n063.svg","assetSha":"099dbc6bd870ebaadd4ff6fe7d0a84eb8c6407b5"},{"id":"N063:en","path":"germany/en/events/news/essen-grugapark-parkleuchten-2027/index.html","sha":"87c14e5d296b7dda3e7ea6c8dc6c6d0ea75cdb39","lang":"en","asset":"assets/images/en/events/january-27/n063.svg","assetSha":"a31b6573aaef5a7535c623bdcbd5b6f1d6a38b10"},{"id":"N064:ja","path":"germany/ja/events/news/berlin-gruene-woche-january-2027/index.html","sha":"7629f98cf21c6bd3557073f729aadfe790e7e259","lang":"ja","asset":"assets/images/events/january-27/n064.svg","assetSha":"1bd7eeaec79ee13a9360fb23a1bbeb937d38db13"},{"id":"N064:en","path":"germany/en/events/news/berlin-gruene-woche-january-2027/index.html","sha":"4d64e10123f14e8cd20deb80c8441a2af9292484","lang":"en","asset":"assets/images/en/events/january-27/n064.svg","assetSha":"6c3da810d7cb8d3e03cfb901f9cb06750f2b19a3"},{"id":"N065:ja","path":"germany/ja/events/news/hamburg-elbphilharmonie-tenth-anniversary-2027/index.html","sha":"172a684243781cdedf45c881bd355b41491b0f55","lang":"ja","asset":"assets/images/events/january-27/n065.svg","assetSha":"98f9ccd4baaf14683aa38965395c4a37f41b8f61"},{"id":"N065:en","path":"germany/en/events/news/hamburg-elbphilharmonie-tenth-anniversary-2027/index.html","sha":"37d12daefb9fee63854659468a321c210ab34d0c","lang":"en","asset":"assets/images/en/events/january-27/n065.svg","assetSha":"463d51ef06ada1d799c96382b8af1276f45dea06"},{"id":"N066:ja","path":"germany/ja/events/news/german-skat-card-game-first-deal/index.html","sha":"1c774434435589779be228775590a46e5cd00d34","lang":"ja","asset":"assets/images/events/january-27/n066.svg","assetSha":"3ae789c37191a135ddccc346aecb60581c3f391f"},{"id":"N066:en","path":"germany/en/events/news/german-skat-card-game-first-deal/index.html","sha":"3ec47151eb3d06bb58c3eb461c3496db0c8f923f","lang":"en","asset":"assets/images/en/events/january-27/n066.svg","assetSha":"7643226f047167f4d064d65adfa999795d9974ee"},{"id":"N067:ja","path":"germany/ja/events/news/germany-presidential-election-january-2027/index.html","sha":"561a572770a3fd07f86ee207da20d30998c6109d","lang":"ja","asset":"assets/images/events/january-27/n067.svg","assetSha":"28b694e2dc1e6503a4f0c2f291171fc073eab520"},{"id":"N067:en","path":"germany/en/events/news/germany-presidential-election-january-2027/index.html","sha":"ed5614e1c66d38473988be70c36e89f0b17253d2","lang":"en","asset":"assets/images/en/events/january-27/n067.svg","assetSha":"4de03ff8d9e4d54a6dcebe4b247015282691fcf1"},{"id":"N068:ja","path":"germany/ja/events/news/lithuania-eu-council-presidency-2027-rail-tickets/index.html","sha":"18ef2f3a9f48e8d2426359d4d9026a56cc0e3c96","lang":"ja","asset":"assets/images/events/january-27/n068.svg","assetSha":"3912cd3afcf53af2b91bbcbcd709cc4004cb93f3"},{"id":"N068:en","path":"germany/en/events/news/lithuania-eu-council-presidency-2027-rail-tickets/index.html","sha":"013b9d7020f4e845ddb648ed63dabd67d3e598dc","lang":"en","asset":"assets/images/en/events/january-27/n068.svg","assetSha":"e8f95539bd26509a73fac92a92cb1989291fdfb3"},{"id":"N069:ja","path":"germany/ja/events/news/germany-october-2026-exports-eu-trade-balance/index.html","sha":"23e36b43fa95331466e4365744ae8a2573b3ede8","lang":"ja","asset":"assets/images/events/january-27/n069.svg","assetSha":"465dcb18fb224778b1c32d0aba9cbc20e50e1613"},{"id":"N069:en","path":"germany/en/events/news/germany-october-2026-exports-eu-trade-balance/index.html","sha":"8260cc8220e77c2fb5f948519054327560a19f8b","lang":"en","asset":"assets/images/en/events/january-27/n069.svg","assetSha":"9961035033afbae569ac929e31cfb999594bf246"},{"id":"N070:ja","path":"germany/ja/events/news/ecb-december-2026-rate-rise-germany-savings-mortgages/index.html","sha":"ca15e72104daf7ec8e2b106c11a838f18840dd35","lang":"ja","asset":"assets/images/events/january-27/n070.svg","assetSha":"d0e877c118dc3f9ab9ea7693397981cfa4d37fb7"},{"id":"N070:en","path":"germany/en/events/news/ecb-december-2026-rate-rise-germany-savings-mortgages/index.html","sha":"55ee4fda6e8908e9e79480f301ebd5bf3c4bbdeb","lang":"en","asset":"assets/images/en/events/january-27/n070.svg","assetSha":"ffc4144a6333f286824fd4b09b0eb7f6d0c64be3"}];
+          const manifest=async()=>{const r=await fetch(origin+'/deployment-manifest.json?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});assert(r.ok);return (await r.json()).commit_sha;};
+          let deployed=false;for(let i=0;i<165;i++){try{if(await manifest()===expected){deployed=true;break;}}catch{}await new Promise(r=>setTimeout(r,4000));}assert(deployed,'expected deployment unavailable');
+          const shaBlob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+          const browser=await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
+          let cases=0, svgChecks=0,zoomChecks=0,imageChecks=0;
+          try{
+           for(const lang of ['ja','en']){
+            const hub=await browser.newPage({viewport:{width:390,height:900}});
+            try{const response=await hub.goto(origin+'/germany/'+lang+'/events/?qa='+Date.now(),{waitUntil:'domcontentloaded'});assert(response?.ok());const links=await hub.evaluate(()=>[...document.querySelectorAll('a[href]')].map(a=>a.pathname));const paths=specs.filter(x=>x.lang===lang).map(x=>'/'+x.path.replace(/index\.html$/,''));assert.equal(paths.length,10);assert(paths.every(x=>links.includes(x)),lang+' hub links');console.log('HUB_OK',lang,paths.length);}finally{await hub.close();}
+           }
+           for(const spec of specs){
+            const local=await readFile(spec.path);assert.equal(shaBlob(local),spec.sha,spec.id+' local blob');
+            let info;
+            if(spec.asset){
+             const a=await readFile(spec.asset);assert.equal(shaBlob(a),spec.assetSha,spec.id+' local SVG');
+             const res=await fetch(origin+'/'+spec.asset+'?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});assert(res.ok);assert.equal(shaBlob(Buffer.from(await res.arrayBuffer())),spec.assetSha,spec.id+' served SVG');
+             const svg=await browser.newPage({viewport:{width:1440,height:1000}});
+             try{const rr=await svg.goto(origin+'/'+spec.asset+'?qa='+Date.now(),{waitUntil:'load'});assert(rr?.ok());await svg.evaluate(()=>document.fonts.ready);
+              info=await svg.evaluate(()=>{const box=document.documentElement.viewBox.baseVal;const texts=[...document.querySelectorAll('svg text')].map(e=>{const b=e.getBBox();return {text:e.textContent.trim(),x:b.x,y:b.y,w:b.width,h:b.height,fs:parseFloat(getComputedStyle(e).fontSize)}});return {box:{x:box.x,y:box.y,w:box.width,h:box.height},texts,desc:document.querySelector('desc')?.textContent};});
+              assert(info.box.w>0&&info.box.h>0&&info.texts.length>0,spec.id+' SVG text/viewBox');
+              const outside=info.texts.filter(t=>t.x<info.box.x-1||t.y<info.box.y-1||t.x+t.w>info.box.x+info.box.w+1||t.y+t.h>info.box.y+info.box.h+1);
+              const overlaps=[];for(let i=0;i<info.texts.length;i++)for(let j=i+1;j<info.texts.length;j++){const a=info.texts[i],b=info.texts[j];if(a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y)overlaps.push([a.text,b.text]);}
+              console.log('SVG_GEOMETRY',JSON.stringify({id:spec.id,view:info.box,outside,overlaps,desc:!!info.desc}));assert.equal(overlaps.length,0,spec.id+' overlapping labels');assert.equal(outside.length,0,spec.id+' SVG labels outside viewBox');
+             }finally{await svg.close();}
+            }
+            const url=origin+'/'+spec.path.replace(/index\.html$/,'');
+            for(const width of [320,390,768,1440]){
+             const page=await browser.newPage({viewport:{width,height:900}});
+             try{
+              let r;for(let t=0;t<4;t++){r=await page.goto(url+'?qa='+Date.now(),{waitUntil:'domcontentloaded',timeout:45000});if(r&&r.ok())break;await new Promise(f=>setTimeout(f,4000));}assert(r&&r.ok(),spec.id+' HTTP');assert.equal(await page.locator('html').getAttribute('lang'),spec.lang);
+              const responseText=await r.text();
+              assert(await page.evaluate(()=>{const links=Array.from(document.querySelectorAll('.article-sidebar-toc-list a[href^="#"]'));return links.length>=2&&links.every(a=>document.getElementById(decodeURIComponent(a.hash.slice(1))))}),spec.id+' TOC destinations');
+              const actual=await page.evaluate(({local,responseText})=>{const p=new DOMParser(),dom=p.parseFromString(local,'text/html'),served=p.parseFromString(responseText,'text/html');const snap=d=>{const b=d.querySelector('.article-body');return {body:b.textContent.replace(/\s+/gu,''),headings:[...b.querySelectorAll('h2,h3')].map(e=>e.textContent.trim()),alt:[...b.querySelectorAll('img')].map(e=>[e.getAttribute('src'),e.getAttribute('alt')]),links:[...b.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')),title:d.title,desc:d.querySelector('meta[name=description]')?.content,canonical:d.querySelector('link[rel=canonical]')?.href};};return {live:snap(document),served:snap(served),expected:snap(dom)};},{local:local.toString('utf8'),responseText});
+              assert.deepEqual(actual.served,actual.expected,spec.id+' served body/headings/links/meta');assert.deepEqual(actual.live.alt,actual.expected.alt,spec.id+' live images');assert.equal(actual.live.title,actual.expected.title);assert.equal(actual.live.desc,actual.expected.desc);
+              for(const img of await page.locator('.article-hero-media img, .article-body img').all()){if(!await img.isVisible())continue;await img.scrollIntoViewIfNeeded();assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>0&&e.alt.trim().length>0&&!e.classList.contains('is-fallback-image')}),spec.id+' image');imageChecks++;}
+              assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),spec.id+' overflow');
+              if(spec.asset){
+               const diagram=page.locator('.article-body img[src="/'+spec.asset+'"]');assert.equal(await diagram.count(),1);await diagram.scrollIntoViewIfNeeded();const dim=await diagram.evaluate(async e=>{await e.decode();const r=e.getBoundingClientRect();return {w:r.width,h:r.height,nw:e.naturalWidth,nh:e.naturalHeight,src:e.currentSrc,zoom:e.closest('a')?.getAttribute('href')};});assert(dim.w>0&&dim.h>0&&dim.nw>0);assert.equal(new URL(dim.src).pathname,'/'+spec.asset);assert.equal(dim.zoom,'/'+spec.asset);
+               console.log('SVG_RENDER',JSON.stringify({id:spec.id,width,dim,fontPx:info.texts.map(t=>[t.text,Number((t.fs*dim.w/info.box.w).toFixed(2))])}));svgChecks++;
+               const trigger=diagram.locator('..');await trigger.click();const dialog=page.locator('#jc-article-image-dialog[open]');await dialog.waitFor({state:'visible',timeout:10000});const full=dialog.locator('.jc-article-lightbox-canvas img');await full.waitFor({state:'visible',timeout:10000});assert(await full.evaluate(async(e,asset)=>{await e.decode();return e.naturalWidth>0&&new URL(e.currentSrc).pathname==='/'+asset;},spec.asset));
+               const btn=dialog.getByRole('button',{name:spec.lang==='ja'?'原寸表示':'Actual size',exact:true});await btn.click();assert.equal(await btn.getAttribute('aria-pressed'),'true');assert(await full.evaluate(e=>e.getBoundingClientRect().width>=e.naturalWidth-1));
+               await dialog.getByRole('button',{name:spec.lang==='ja'?'画像を閉じる':'Close image',exact:true}).click();await dialog.waitFor({state:'hidden'});assert(await trigger.evaluate(e=>document.activeElement===e));zoomChecks++;
+              }
+              cases++;console.log('LIVE_OK',JSON.stringify({id:spec.id,width,sha:spec.sha}));
+             }finally{await page.close();}
+            }
+           }
+          }finally{await browser.close();}
+          assert.equal(await manifest(),expected);assert.equal(cases,80);assert.equal(imageChecks,160);assert.equal(svgChecks,80);assert.equal(zoomChecks,80);console.log('LIVE_QA_OK',JSON.stringify({commit:expected,cases,svgChecks,zoomChecks,imageChecks,manifestStable:true}));
+          JS

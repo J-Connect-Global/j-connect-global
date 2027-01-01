@@ -206,5 +206,12 @@
   "KWS：ナクル湖国立公園の料金（公式検索本文、2026年12月30日確認）": "KWS: Lake Nakuru National Park rates (official indexed text, checked 30 December 2026)",
   "KWS：ナイロビ国立公園の料金（公式検索本文、2026年12月30日確認）": "KWS: Nairobi National Park rates (official indexed text, checked 30 December 2026)",
   "マラ保全協会：マラ・トライアングルの入園券・支払い条件（2026年12月30日確認）": "Mara Conservancy: Mara Triangle admission and payment conditions (checked 30 December 2026)",
-  "最終更新: 2026-12-30": "Last updated: 30 December 2026"
+  "最終更新: 2026-12-30": "Last updated: 30 December 2026",
+  "宿泊数だけでなく観察に使える時間を比べる": "Compare usable viewing time as well as nights",
+  "同じ「現地2泊・観察3回」の見積もりでも、到着日の観察が宿への送迎と兼用か、翌日の午前と午後が独立した観察かで内容が違います。たとえば出発8時・帰着12時の4時間枠に往復のゲート移動が計90分、受付などに30分を見込むなら、観察に使える時間は計算上約2時間です。実際の所要時間や動物との遭遇を示す例ではありません。ゲートが近い案でも、出発時刻や車の集合時刻が遅ければ、差が縮まることがあります。": "Two quotes may both offer two nights and three drives, yet one might count the transfer to your lodge as the first drive while another includes separate morning and afternoon outings. For illustration, in a four-hour slot from 8 to noon, allow 90 minutes for the round trip to the gate and 30 minutes for entry and other stops. That leaves about two hours of viewing time on paper. This is a calculation example, not a transfer estimate or a promise of sightings. Even a lodge closer to a gate may offer less of an advantage if the departure or group meeting time is later.",
+  "マラを選ぶ場合は、予約票に地区名と宿を入れ、実際に通る入口、券の対象区域、期限を同じ行に書いてもらいます。マラ・トライアングルの管理団体は入園時刻にかかわらず適用される12時間券を案内しており、ゲートの開閉時間と券の有効時間は別に確認します。アンボセリを選ぶ場合は、観察丘を入れるか、湿地周辺で車から観察する時間を優先するかを相談します。KWSは観察丘を展望地点として案内しています。足元の条件が気になる場合は、現地での散策の有無と車が待てる場所も手配先に確認できます。": "For a Mara itinerary, ask the operator to put the specific area and lodge on the booking sheet, then list the gate you will use, the area covered by the ticket and its expiry together. Mara Conservancy lists a 12-hour ticket whose validity is independent of when you enter. Check that period separately from gate opening hours. For Amboseli, discuss whether to include Observation Hill or prioritize time watching wildlife from the vehicle around the wetlands. Kenya Wildlife Service identifies the hill as a viewpoint. If uneven ground is a concern, ask the operator whether the stop involves walking and where the vehicle can wait.",
+  "滞在時間を比べるため、移動・入場・観察を分けた解説図": "Diagram separating travel, entry and viewing time when comparing safari plans",
+  "同じ4時間の予定でも、ゲートまでの往復と入場手続きに使う時間を引くと、観察に使える時間が分かります。数値は計算例です。": "Subtract the round trip to the gate and time for check-in from the four-hour slot to compare usable viewing time. The figures are illustrative.",
+  "マラ・トライアングル：見学案内とゲート": "Mara Triangle: visitor information and gates",
+  "KWS：アンボセリの観察丘と園内情報": "Kenya Wildlife Service: Amboseli's Observation Hill and park information"
 }

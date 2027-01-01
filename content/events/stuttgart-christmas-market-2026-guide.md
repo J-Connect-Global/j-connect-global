@@ -54,13 +54,13 @@ related_articles: ["christmas-market-phrases", "christmas-market-food-guide", "g
 city: "シュトゥットガルト"
 location: "マルクト広場、シラー広場、シュロス広場、カール広場"
 event_date: "2026-11-25〜2026-12-23"
-next_review: "2026-12-30"
+next_review: "2027-01-06"
 tags: ["クリスマスマーケット", "シュトゥットガルト", "2026年12月", "アドベント", "冬"]
 published: true
 status: "published"
 source_type: "manual"
 published_at: "2026-11-01"
-updated_at: "2026-12-30"
+updated_at: "2027-01-01"
 last_verified: "2026-12-26"
 canonical_url: "/germany/ja/events/stuttgart-christmas-market-2026-guide/"
 official_url: "https://www.stuttgarter-weihnachtsmarkt.de/"
@@ -73,11 +73,23 @@ meta_title: "シュトゥットガルトのクリスマスマーケット2026｜
 
 # シュトゥットガルトのクリスマスマーケット完全ガイド
 
-4つの広場の市は12月23日に終了しました。年末に大観覧車を目当てに訪れるときは、屋台の時刻表とは別に乗車時間を確認します。12月31日は17時まで、元日は14時からなので、同じ時刻の待ち合わせでも乗れる時間が変わります。
+2026年のクリスマスマーケットは4広場とも12月23日に終了しました。2027年1月1〜6日にシュロス広場へ行くなら、開催中の別催事は大観覧車とWintertraumです。屋台を目当てに次の市へ行くなら、主催者発表の日程は2027年11月24日〜12月23日です。
 
 シュトゥットガルトのクリスマスマーケットは、精巧な屋根飾りと、宮殿・教会に囲まれた4つの広場を楽しめる冬の市です。2026年は11月25日（水）〜12月23日（水）に開催され、散策は無料。初めてなら①マルクト広場と②シラー広場、子ども連れなら③シュロス広場、古い道具やアクセサリーを探すなら④カール広場を軸にすると、好みに合った半日を組み立てられます。
 
 **2026年12月6日：開催情報を公式原典で再確認。** 掲載写真には過去の会場風景を含みます。市場、子どもの体験、旧宮殿のコンサート、大観覧車はそれぞれの実施条件を分けて紹介します。
+
+## 年明けに行くか、次の市を待つか
+
+![シュトゥットガルトの冬の日程図。2026年12月23日に市場が終了。観覧車とWintertraumは2027年1月6日まで。次の市場は2027年11月24日から12月23日。](/assets/images/events/stuttgart-winter-season-transition-20270101.svg "屋台、大観覧車、Wintertraumの会期を分けて、目的に合う日を先に選びます。図の間隔は日数に比例しません。")
+
+2027年1月1日、観覧車は14〜18時、Wintertraumは11〜18時の案内です。短時間だけ行くなら、午前のローラースケートと午後の観覧車で、出発時刻を分けて考えられます。1月6日が両催事の案内上の最終日です。天候で変わる場合があるため、当日に各運営者の時刻を確認してください。
+
+11月以降の市を予定する場合は、今出ている2027年の会期だけを予定表に入れます。下の営業時間、料金、屋台や公演は2026年の記録です。2027年の詳細が主催者から出てから、会場別の営業や予約を決めると、去年の条件を持ち込まずに済みます。
+
+- [主催者｜シュトゥットガルトの次回開催日](https://www.stuttgarter-weihnachtsmarkt.de/de/)（2027年1月1日確認）
+- [主催者｜シュロス広場の観覧車と祝日時間](https://www.stuttgarter-weihnachtsmarkt.de/de/allgemein/riesenrad-auf-dem-schlossplatz)（2027年1月1日確認）
+- [Wintertraum｜年始の営業時間と料金](https://www.wintertraum-stuttgart.de/infos-preise/)（2027年1月1日確認）
 
 ## 2026年の開催日程・営業時間早見表
 
@@ -98,7 +110,7 @@ meta_title: "シュトゥットガルトのクリスマスマーケット2026｜
 | ③近くの新宮殿前の大観覧車 | 11月18日〜2027年1月6日 | 大人8 €・割引6 €。市場と異なる会期・祝日時間あり |
 :::
 
-**市場は12月23日21時で終了します。** 12月24日以降に屋台巡りを予定しないでください。初日の11月25日は市場の営業が17:00〜21:00、旧宮殿の開幕式が18時からでした。開幕式は終了済みです。
+**2026年の市場は12月23日21時に終了しました。** 12月24日以降に屋台巡りを予定しないでください。初日の11月25日は市場の営業が17:00〜21:00、旧宮殿の開幕式が18時からでした。開幕式は終了済みです。
 
 日程は[主催者の2026年案内](https://www.stuttgarter-weihnachtsmarkt.de/de/)と[公式フライヤー](https://www.stuttgarter-weihnachtsmarkt.de/fileadmin/Weihnachtsmarkt/content/2026/Flyer/WM_26_Flyer.pdf)、④は[骨董市の運営者](https://www.maerkte-stuttgart.de/antik-und-kunsthandwerkermarkt/)、入場無料は[地域観光局](https://www.erlebnisregion-stuttgart.de/themenwelten/weihnachtsmaerkte-region-stuttgart)で確認しました。飲食・買い物・乗り物は別料金です。通常の散策に予約は不要ですが、飲食店の席や団体プランは[個別の予約案内](https://www.stuttgarter-weihnachtsmarkt.de/de/service/reservierungen)を確認してください。
 
@@ -344,7 +356,7 @@ meta_title: "シュトゥットガルトのクリスマスマーケット2026｜
 
 ### 大みそかは観覧車のあとに使う駅を決める
 
-12月31日に観覧車へ行くなら、17時までの営業時間に合わせて先に乗り、夜は別の予定へ。大みそかの21時から元日の1時ごろまでは、U5・U6・U7・U12・U15がSchlossplatz駅を通過します。この時間はCharlottenplatzかHauptbahnhofへ歩いて乗ります。VVSは元日1:30〜4:00にCharlottenplatzから複数路線の臨時便も案内しています。利用する路線・発車時刻は当日の経路検索で確認し、午前0時以降は検索日を1月1日に切り替えてください。
+以下は2026年12月31日夜から2027年1月1日未明までの運行記録です。12月31日は観覧車が17時に閉まり、21時から翌1時ごろまでU5・U6・U7・U12・U15はSchlossplatz駅を通過する案内でした。代替の乗車駅はCharlottenplatzまたはHauptbahnhofで、1月1日1:30〜4:00にはCharlottenplatz発の臨時便が案内されました。別の日に移動するなら、VVSの経路検索をその日の日付に切り替えてください。
 
 ### 年末年始に残る別の遊び・観光案内所
 

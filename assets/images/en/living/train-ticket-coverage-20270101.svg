@@ -1,0 +1,24 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="520" height="548" viewBox="0 0 520 548" role="img" aria-labelledby="t d">
+<title id="t">Ticket coverage</title><desc id="d">Comparison of ticket coverage on the same trip from Düsseldorf via Cologne to Berlin. A through ticket covers the regional train and ICE within a single contract; a Deutschlandticket and separate ICE saver fare are separate contracts at Cologne.</desc>
+<rect width="520" height="548" rx="18" fill="#eff5f8"/>
+<g font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif" fill="#17374b" text-anchor="middle" font-size="29">
+ <text x="260" y="46" font-size="34" font-weight="700">Ticket coverage</text>
+ <text x="115" y="91" font-size="26">Düsseldorf</text><text x="282" y="91">Cologne</text><text x="448" y="91">Berlin</text>
+ <rect x="14" y="112" width="492" height="185" rx="15" fill="white" stroke="#90bba9" stroke-width="2"/>
+ <text x="260" y="148" font-weight="700" fill="#135f49">A: one through ticket</text>
+ <line x1="115" y1="209" x2="448" y2="209" stroke="#135f49" stroke-width="11" stroke-linecap="round"/>
+ <g stroke="#135f49" stroke-width="5" fill="#fff"><circle cx="115" cy="209" r="13"/><circle cx="282" cy="209" r="13"/><circle cx="448" cy="209" r="13"/></g>
+ <text x="187" y="191" font-size="28">Regional</text><text x="365" y="191" font-size="28">ICE</text>
+ <rect x="33" y="239" width="454" height="43" rx="10" fill="#e2f2eb"/>
+ <text x="260" y="269" font-size="28" fill="#135f49">Origin to destination</text>
+ <rect x="14" y="315" width="492" height="214" rx="15" fill="white" stroke="#c3a76a" stroke-width="2"/>
+ <text x="260" y="356" font-weight="700" fill="#735113">B: two separate tickets</text>
+ <line x1="115" y1="418" x2="267" y2="418" stroke="#195d7d" stroke-width="11" stroke-linecap="round"/>
+ <line x1="297" y1="418" x2="448" y2="418" stroke="#92581c" stroke-width="11" stroke-linecap="round"/>
+ <g stroke-width="5" fill="#fff"><circle cx="115" cy="418" r="13" stroke="#195d7d"/><circle cx="267" cy="418" r="11" stroke="#195d7d"/><circle cx="297" cy="418" r="11" stroke="#92581c"/><circle cx="448" cy="418" r="13" stroke="#92581c"/></g>
+ <text x="181" y="395" fill="#195d7d" font-size="28">D-Ticket</text><text x="373" y="395" fill="#735113" font-size="28">ICE saver</text>
+ <line x1="282" y1="434" x2="282" y2="464" stroke="#735113" stroke-width="3" stroke-dasharray="5 5"/>
+ <rect x="33" y="466" width="454" height="43" rx="10" fill="#faefd9"/>
+ <text x="260" y="496" font-size="28" fill="#735113">Separate at Cologne</text>
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="420" height="650" viewBox="0 0 420 650" role="img" aria-labelledby="title description">
+<title id="title">Ordering a Berliner</title><desc id="description">Do not rely on the name</desc>
+<rect width="420" height="650" rx="26" fill="#fff5e8"/>
+<g font-family="system-ui, sans-serif" fill="#392b21">
+<text x="22" y="46" font-size="24" font-weight="750">Ordering a Berliner</text>
+<text x="22" y="73" font-size="20">Do not rely on the name</text>
+<rect x="18" y="96" width="384" height="119" rx="16" stroke="#d7a977" fill="#fff"/>
+<circle cx="45" cy="126" r="16" fill="#8a481c"/>
+<text x="45" y="133" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">1</text>
+<text x="70" y="134" font-size="23" font-weight="700">Check the local name</text>
+<text x="37" y="168" font-size="21">Berliner / Pfannkuchen</text>
+<text x="37" y="197" font-size="21">Krapfen / Kreppel</text>
+<path d="M210 216v14m-5 -6 5 6 5 -6" fill="none" stroke="#8a481c" stroke-width="2.5"/>
+<rect x="18" y="232" width="384" height="119" rx="16" stroke="#d7a977" fill="#fff"/>
+<circle cx="45" cy="262" r="16" fill="#8a481c"/>
+<text x="45" y="269" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">2</text>
+<text x="70" y="270" font-size="23" font-weight="700">Check shape and dough</text>
+<text x="37" y="304" font-size="21">Round fried pastry?</text>
+<text x="37" y="333" font-size="21">Not a flat pancake</text>
+<path d="M210 352v14m-5 -6 5 6 5 -6" fill="none" stroke="#8a481c" stroke-width="2.5"/>
+<rect x="18" y="368" width="384" height="119" rx="16" stroke="#d7a977" fill="#fff"/>
+<circle cx="45" cy="398" r="16" fill="#8a481c"/>
+<text x="45" y="405" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">3</text>
+<text x="70" y="406" font-size="23" font-weight="700">Check filling &amp; ingredients</text>
+<text x="37" y="440" font-size="21">Jam or custard?</text>
+<text x="37" y="469" font-size="21">Ask or read the label</text>
+<path d="M210 488v14m-5 -6 5 6 5 -6" fill="none" stroke="#8a481c" stroke-width="2.5"/>
+<rect x="18" y="504" width="384" height="119" rx="16" stroke="#d7a977" fill="#fff"/>
+<circle cx="45" cy="534" r="16" fill="#8a481c"/>
+<text x="45" y="541" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">4</text>
+<text x="70" y="542" font-size="23" font-weight="700">Choose quantity &amp; packing</text>
+<text x="37" y="576" font-size="21">Label flavours; pickup time</text>
+<text x="37" y="605" font-size="21">Do not guess ingredients</text>
+</g></svg>

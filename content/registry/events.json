@@ -12425,7 +12425,7 @@
     "id": "C037",
     "slug": "german-berliner-krapfen-silvester",
     "title": "ベルリンで「ベルリーナー」は何と呼ぶ？ ドイツの年越しドーナツ、4つの名前と中身の選び方",
-    "summary": "ドイツの大晦日に並ぶ丸い揚げ菓子。ベルリンのPfannkuchen、バイエルンのKrapfen、ケルンで同じ名前を頼むと出会う別のお菓子まで、パン屋で使える言葉と写真風イメージで紹介します。",
+    "summary": "ドイツの年越しやカーニバルの丸い揚げ菓子。地域別の名前、生地と中身の違い、実写真、選び方の図、予約・注文のドイツ語と手土産の買い方を紹介。",
     "content_type": "column",
     "category": "季節・文化",
     "city": "ドイツ全土",
@@ -12441,7 +12441,7 @@
     "status": "published",
     "published": true,
     "published_at": "2026-12-22",
-    "updated_at": "2026-12-22",
+    "updated_at": "2027-01-01",
     "last_verified": "2026-12-22",
     "next_review": "2027-11-15",
     "canonical_url": "/germany/ja/events/columns/german-berliner-krapfen-silvester/",
@@ -12454,11 +12454,11 @@
     ],
     "official_sources": [
       {
-        "title": "ドイツ語日常語地図の地域別調査（2026年12月22日確認）",
+        "title": "ドイツ語日常語地図の地域別調査（2027年1月1日確認）",
         "url": "https://www.atlas-alltagssprache.de/runde-4/f03/"
       },
       {
-        "title": "ベルリン市の言葉と食文化の解説（2026年12月22日確認）",
+        "title": "ベルリン市の言葉と食文化の解説（2027年1月1日確認）",
         "url": "https://www.berlin.de/tourismus/berlinerisch/5078282-4528094-pfannkuchen.html"
       },
       {
@@ -12466,15 +12466,19 @@
         "url": "https://schmitz-nittenwilm.de/die-geschichte-des-berliners/"
       },
       {
-        "title": "パン店 BrotHaus のクラプフェンの特徴（2026年12月22日確認）",
+        "title": "パン店 BrotHaus のクラプフェンの特徴（2027年1月1日確認）",
         "url": "https://brot-haus.de/schmecken/backwaren/krapfen/"
+      },
+      {
+        "title": "ケルンのパン店 Newzella の2026年カーニバル商品案内（2027年1月1日確認）",
+        "url": "https://www.baeckerei-newzella.de/2026/02/karneval-2024/"
       }
     ],
     "source_type": "manual",
-    "image": "/assets/img/events/silvester-berliner-ai-20261222.webp",
-    "image_alt": "粉砂糖のかかった丸い揚げ菓子と赤いジャムの断面",
-    "image_caption": "大晦日の食卓に並ぶベルリーナー。（AI生成イメージ）",
-    "image_credit": "J-Connect",
+    "image": "/assets/images/events/c037-berliner-hamburg-2016.webp",
+    "image_alt": "粒砂糖をまぶした丸いベルリーナーとプラムペーストの入った断面",
+    "image_caption": "ハンブルクのパン店Kleine Konditoreiの商品（2016年1月9日撮影）。粒砂糖とプラムペーストの実物例。",
+    "image_credit": "Sebastian Koppehel / Wikimedia Commons (CC BY 4.0)",
     "url": "/germany/ja/events/columns/german-berliner-krapfen-silvester/",
     "markdown_path": "/content/events/columns/german-berliner-krapfen-silvester.md",
     "home_visible": false,

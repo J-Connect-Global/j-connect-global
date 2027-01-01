@@ -22,7 +22,7 @@
     <text x="180" y="223" font-weight="700">Is the plan</text>
     <text x="180" y="248" font-weight="700">feasible?</text>
     <text x="74" y="299" font-weight="700" fill="#275939">Yes</text>
-    <text x="285" y="299" font-weight="700" fill="#71520e">Not yet</text>
+    <text x="270" y="299" text-anchor="start" font-weight="700" fill="#71520e">Not yet</text>
     <text x="91" y="355" font-size="23" font-weight="700">Accept</text>
     <text x="91" y="388">Repeat task</text>
     <text x="91" y="415">and due date</text>

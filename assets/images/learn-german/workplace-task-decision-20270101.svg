@@ -22,7 +22,7 @@
     <text x="180" y="223" font-weight="700">予定どおり</text>
     <text x="180" y="248" font-weight="700">対応できる？</text>
     <text x="74" y="299" font-weight="700" fill="#275939">はい</text>
-    <text x="285" y="299" font-weight="700" fill="#71520e">難しい</text>
+    <text x="270" y="299" text-anchor="start" font-weight="700" fill="#71520e">難しい</text>
     <text x="91" y="355" font-size="23" font-weight="700">承諾</text>
     <text x="91" y="388">成果物と</text>
     <text x="91" y="415">提出日を復唱</text>

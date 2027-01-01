@@ -1,0 +1,82 @@
+name: QA only - PR 1759 C007 G001 bilingual live
+on:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - '.github/workflows/qa-1759-c007-g001-bilingual-live-20261231.yml'
+permissions:
+  contents: read
+jobs:
+  live:
+    if: github.head_ref == 'qa/1759-c007-g001-bilingual-live-20261231'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          npm ci --ignore-scripts
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo 'JC_BROWSER_CHANNEL=chrome' >> "$GITHUB_ENV"
+          else
+            npx playwright install chromium
+          fi
+      - name: Verify deployed bilingual pages and diagrams
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFile} from 'node:fs/promises';
+          import {createHash} from 'node:crypto';
+          import {chromium} from '@playwright/test';
+          const origin='https://j-connect-global.com', expected='a921cdf4c61c81a1487be60fd646b0aaececa5b9';
+          const specs=[{"id":"C007:ja","path":"germany/ja/events/columns/germany-sunday-rest-shops-closed/index.html","sha":"c263d762c05ba28a7896d44f256e4af7e3a9ba62","lang":"ja","asset":"assets/images/events/sunday-shopping-decision-20261231.svg","assetSha":"dd9e00e59bff5ca58291c3860a3e77c3dc3d7f6a"},{"id":"C007:en","path":"germany/en/events/columns/germany-sunday-rest-shops-closed/index.html","sha":"1c2d1e0b67e59979d6123d2ddd3924eb33140c5b","lang":"en","asset":"assets/images/en/events/sunday-shopping-decision-20261231.svg","assetSha":"1a6c3ee8272e37ec59318c76a9e744e978a42d34"},{"id":"G001:ja","path":"germany/ja/learn-german/appointment-phrase/index.html","sha":"dd6cb1e05a63026cc80f9bec65532e5cd7677006","lang":"ja","asset":"assets/images/learn-german/appointment-reply-next-step-20261231.svg","assetSha":"c544eb4ad5d161dd24a8ccd51a2af8fc05efa8bf"},{"id":"G001:en","path":"germany/en/learn-german/appointment-phrase/index.html","sha":"1954513a217489b5a3c80e767bdc0f2235f7b5b9","lang":"en","asset":"assets/images/en/learn-german/appointment-reply-next-step-20261231.svg","assetSha":"85c92cced89897c93a7ea5c55ab545bd82715f35"}];
+          const manifest=async()=>{const r=await fetch(origin+'/deployment-manifest.json?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});assert(r.ok);return (await r.json()).commit_sha;};
+          let deployed=false;for(let i=0;i<90;i++){try{if(await manifest()===expected){deployed=true;break;}}catch{}await new Promise(r=>setTimeout(r,4000));}assert(deployed,'expected deployment unavailable');
+          const shaBlob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+          const browser=await chromium.launch(process.env.JC_BROWSER_CHANNEL?{channel:process.env.JC_BROWSER_CHANNEL}:{});
+          let cases=0, svgChecks=0,zoomChecks=0,imageChecks=0; const smallLabels=[];
+          try{
+           for(const spec of specs){
+            const local=await readFile(spec.path);assert.equal(shaBlob(local),spec.sha,spec.id+' local blob');
+            let info;
+            if(spec.asset){
+             const a=await readFile(spec.asset);assert.equal(shaBlob(a),spec.assetSha,spec.id+' local SVG');
+             const res=await fetch(origin+'/'+spec.asset+'?qa='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});assert(res.ok);assert.equal(shaBlob(Buffer.from(await res.arrayBuffer())),spec.assetSha,spec.id+' served SVG');
+             const svg=await browser.newPage({viewport:{width:1440,height:1000}});
+             try{const rr=await svg.goto(origin+'/'+spec.asset+'?qa='+Date.now(),{waitUntil:'load'});assert(rr?.ok());await svg.evaluate(()=>document.fonts.ready);
+              info=await svg.evaluate(()=>{const box=document.documentElement.viewBox.baseVal;const texts=[...document.querySelectorAll('svg text')].map(e=>{const b=e.getBBox();return {text:e.textContent.trim(),x:b.x,y:b.y,w:b.width,h:b.height,fs:parseFloat(getComputedStyle(e).fontSize)}});return {box:{x:box.x,y:box.y,w:box.width,h:box.height},texts,desc:document.querySelector('desc')?.textContent};});
+              assert(info.box.w>0&&info.box.h>0&&info.texts.length>0,spec.id+' SVG text/viewBox');
+              const outside=info.texts.filter(t=>t.x<info.box.x-1||t.y<info.box.y-1||t.x+t.w>info.box.x+info.box.w+1||t.y+t.h>info.box.y+info.box.h+1);
+              const overlaps=[];for(let i=0;i<info.texts.length;i++)for(let j=i+1;j<info.texts.length;j++){const a=info.texts[i],b=info.texts[j];if(a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y)overlaps.push([a.text,b.text]);}
+              console.log('SVG_GEOMETRY',JSON.stringify({id:spec.id,view:info.box,outside,overlaps,desc:!!info.desc}));assert.equal(outside.length,0,spec.id+' SVG labels outside viewBox');assert.equal(overlaps.length,0,spec.id+' SVG labels overlap');assert(info.desc,spec.id+' SVG desc');
+             }finally{await svg.close();}
+            }
+            const url=origin+'/'+spec.path.replace(/index\.html$/,'');
+            for(const width of [320,390,768,1440]){
+             const page=await browser.newPage({viewport:{width,height:900}});
+             try{
+              let r;for(let t=0;t<4;t++){r=await page.goto(url+'?qa='+Date.now(),{waitUntil:'domcontentloaded',timeout:45000});if(r&&r.ok())break;await new Promise(f=>setTimeout(f,4000));}assert(r&&r.ok(),spec.id+' HTTP');assert.equal(await page.locator('html').getAttribute('lang'),spec.lang);
+              const responseText=await r.text();
+              const actual=await page.evaluate(({local,responseText})=>{const p=new DOMParser(),dom=p.parseFromString(local,'text/html'),served=p.parseFromString(responseText,'text/html');const snap=d=>{const b=d.querySelector('.article-body');return {body:b.textContent.replace(/\s+/gu,''),headings:[...b.querySelectorAll('h2,h3')].map(e=>e.textContent.trim()),alt:[...b.querySelectorAll('img')].map(e=>[e.getAttribute('src'),e.getAttribute('alt'),e.getAttribute('width'),e.getAttribute('height')]),links:[...b.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')),title:d.title,desc:d.querySelector('meta[name=description]')?.content,canonical:d.querySelector('link[rel=canonical]')?.href};};return {live:snap(document),served:snap(served),expected:snap(dom)};},{local:local.toString('utf8'),responseText});
+              assert.deepEqual(actual.served,actual.expected,spec.id+' served body/headings/links/meta');assert.deepEqual(actual.live.alt,actual.expected.alt,spec.id+' live images');assert.equal(actual.live.title,actual.expected.title);assert.equal(actual.live.desc,actual.expected.desc);
+              for(const img of await page.locator('.article-body img').all()){if(!await img.isVisible())continue;await img.scrollIntoViewIfNeeded();assert(await img.evaluate(async e=>{await e.decode();return e.naturalWidth>0&&e.alt.trim().length>0&&!e.classList.contains('is-fallback-image')}),spec.id+' image');imageChecks++;}
+              assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),spec.id+' overflow');
+              if(spec.asset){
+               const diagram=page.locator('.article-body img[src="/'+spec.asset+'"]');assert.equal(await diagram.count(),1);await diagram.scrollIntoViewIfNeeded();const dim=await diagram.evaluate(async e=>{await e.decode();const r=e.getBoundingClientRect();return {w:r.width,h:r.height,nw:e.naturalWidth,nh:e.naturalHeight,src:e.currentSrc,zoom:e.closest('a')?.getAttribute('href')};});assert(dim.w>0&&dim.h>0&&dim.nw>0);assert.equal(new URL(dim.src).pathname,'/'+spec.asset);assert.equal(dim.zoom,'/'+spec.asset);
+               console.log('SVG_RENDER',JSON.stringify({id:spec.id,width,dim,fontPx:info.texts.map(t=>[t.text,Number((t.fs*dim.w/info.box.w).toFixed(2))])}));if(width<=390){const min=Math.min(...info.texts.map(t=>t.fs*dim.w/info.box.w));if(min<12)smallLabels.push({id:spec.id,width,min});}svgChecks++;
+               const trigger=diagram.locator('..');await trigger.click();const dialog=page.locator('#jc-article-image-dialog[open]');await dialog.waitFor({state:'visible',timeout:10000});const full=dialog.locator('.jc-article-lightbox-canvas img');await full.waitFor({state:'visible',timeout:10000});assert(await full.evaluate(async(e,asset)=>{await e.decode();return e.naturalWidth>0&&new URL(e.currentSrc).pathname==='/'+asset;},spec.asset));
+               const btn=dialog.getByRole('button',{name:spec.lang==='ja'?'原寸表示':'Actual size',exact:true});await btn.click();assert.equal(await btn.getAttribute('aria-pressed'),'true');assert(await full.evaluate(e=>e.getBoundingClientRect().width>=e.naturalWidth-1));
+               await dialog.getByRole('button',{name:spec.lang==='ja'?'画像を閉じる':'Close image',exact:true}).click();await dialog.waitFor({state:'hidden'});assert(await trigger.evaluate(e=>document.activeElement===e));zoomChecks++;
+              }
+              cases++;console.log('LIVE_OK',JSON.stringify({id:spec.id,width,sha:spec.sha}));
+             }finally{await page.close();}
+            }
+           }
+          }finally{await browser.close();}
+          assert.equal(await manifest(),expected);assert.equal(cases,16);assert.equal(svgChecks,16);assert.equal(zoomChecks,16);console.log('LIVE_QA_RESULT',JSON.stringify({commit:expected,cases,svgChecks,zoomChecks,imageChecks,manifestStable:true,smallLabels}));assert.equal(smallLabels.length,0,'Mobile labels under 12px');
+          JS

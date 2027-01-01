@@ -1,0 +1,42 @@
+name: Check and encode credited press photos
+on:
+  push:
+    branches: [qa/jan-27-source-photos]
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Fetch selected Commons originals and make web copies
+        run: |
+          set -eu
+          mkdir -p photos
+          command -v convert || (sudo apt-get update -qq && sudo apt-get install -y imagemagick)
+          node --input-type=module <<'JS'
+          import {execFileSync as exec} from "node:child_process";
+          import {createHash} from "node:crypto";
+          import {writeFileSync} from "node:fs";
+          const files={"n061-01":"File:Marzipan Glückschweine.jpg","n061-02":"File:Marzipanschwein.jpg","n061-03":"File:Glücksklee Neujahr.jpg","n061-04":"File:Schornsteinfeger und Klee.jpg","n061-05":"File:Lucky charm 1.JPG","n061-06":"File:Lucky charm.JPG","n062-01":"File:Neujahrsbrezel 20111231.jpg","n062-02":"File:Neujahrsbrezelmittel.JPG","n066-01":"File:2023-08-26 Skatspiel 1DX 0750 by Stepro.jpg","n066-02":"File:Skat-bubenordnung.jpg","n067-01":"File:Berlin-Reichstag-Plenarsaal des Bundestags-04-2022-gje.jpg","n067-02":"File:Berlin - Schloss Bellevue (2013).jpg","n068-01":"File:ICE 3neo 8035 - Bruxelles-Midi - 16-04-2025 - 02.jpg","n068-02":"File:EU flags next to national art gallery, Vilnius, Lithuania presidency.jpg","n069-01":"File:Container ship Ever Living in the port of Hamburg in front of the terminal Burchardkai.jpg","n069-02":"File:Audi cars transport by rail.jpg","n070-01":"File:ECB Frankfurt with Skyline.jpg","n070-02":"File:Budżet domowy.jpg","n063-01":"File:Parkleuchten Essen Gruga.jpg","n063-02":"File:Parkleuchten 2017, Essen, Grugapark 36.jpg","n064-01":"File:20260120 Grüne Woche Berlin Halle 21b Berlin anagoria.jpg","n064-02":"File:20260120 Grüne Woche Berlin Halle 21b Gebäck anagoria.jpg","n065-01":"File:Hamburg-Elbphilharmonie.jpg","n065-02":"File:MEUTE by Steffi Rettinger.jpg"};
+          let n=0;
+          for (let [name,src] of Object.entries(files)){
+            if(!/^n0\d\d-\d\d$/.test(name))throw Error(name);
+            const file=src.slice(5).replaceAll(' ','_');
+            const hash=createHash('md5').update(file).digest('hex');
+            const url='https://upload.wikimedia.org/wikipedia/commons/'+hash[0]+'/'+hash.slice(0,2)+'/'+encodeURIComponent(file);
+            try{
+              exec('curl',['-A','JConnectArticleImages/1.0 (https://j-connect-global.com/; editorial photo credits)','--retry','2','--retry-max-time','35','-sfS','--max-time','55','--max-filesize','45000000',url,'-o','original.jpg']);
+              const f='photos/'+name+'.webp';
+              exec('convert',['original.jpg[0]','-auto-orient','-colorspace','sRGB','-strip','-resize','1200x1100>','-quality','83','-define','webp:target-size=139000',f]);
+              console.log(name,src,exec('identify',['-format','%wx%h %b',f]).toString());n++;
+            }catch(e){console.log('FAIL',name,url,e.message.slice(0,200))}
+            await new Promise(r=>setTimeout(r,1100))
+          }
+          if(!n)throw Error('No photos downloaded');
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: photos
+          path: photos/
+          retention-days: 1

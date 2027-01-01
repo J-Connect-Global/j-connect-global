@@ -164,6 +164,7 @@ meta_title: "シュトゥットガルトのクリスマスマーケット2026｜
 ![シュトゥットガルトのシラー広場。参事会教会を背景に輝く屋台の屋根（2013年撮影）](/assets/images/events/stuttgart-market-gallery-12.webp "シュトゥットガルトのシラー広場。参事会教会を背景に輝く屋台の屋根（2013年撮影）")
 ![夕暮れのシラー広場に集まる来場者とシュティフト教会（2004年撮影）](/assets/images/events/stuttgart-venue-2-schillerplatz-early-evening-20261223.webp "夕暮れのシラー広場に集まる来場者とシュティフト教会（2004年撮影）")
 ![シラー広場の雪化粧した屋台とシュティフト教会。旧宮殿のそばからの夜景（2022年撮影）](/assets/images/events/stuttgart-venue-2-schillerplatz-snow-church-20261224.webp "シラー広場の雪化粧した屋台とシュティフト教会。旧宮殿のそばからの夜景（2022年撮影）")
+![雪が舞うシラー広場。飾りを載せた屋台の間を歩く人々と、正面のシュティフト教会（2022年撮影）](/assets/images/events/stuttgart-venue-2-schillerplatz-snowfall-2022.webp "雪が舞うシラー広場。飾りを載せた屋台の間を歩く人々と、正面のシュティフト教会（2022年撮影）")
 :::
 
 **歴史ある街並み・写真・工芸品｜滞在目安：40〜60分**

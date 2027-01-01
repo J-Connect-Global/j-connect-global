@@ -1,0 +1,34 @@
+<svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="360" height="570" viewBox="0 0 360 570" role="img" aria-labelledby="title desc">
+  <title id="title">Before accepting work</title>
+  <desc id="desc">Check scope, deadline and priority. Confirm feasible work or discuss alternatives, then record the agreement.</desc>
+  <rect width="360" height="570" rx="14" fill="#f3f7fa"/>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#25495d"/></marker></defs>
+  <g fill="none" stroke="#25495d" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M180 148V174"/>
+    <path d="M104 264V310"/>
+    <path d="M256 264V310"/>
+    <path d="M91 438V458Q91 468 101 468H168Q180 468 180 480V494"/>
+    <path d="M269 438V458Q269 468 259 468H192Q180 468 180 480V494"/>
+  </g>
+  <rect x="16" y="58" width="328" height="90" rx="10" fill="#e1eff5" stroke="#31576d" stroke-width="2"/>
+  <path d="M180 174L344 230L180 280L16 230Z" fill="#fff" stroke="#31576d" stroke-width="2"/>
+  <rect x="10" y="320" width="162" height="118" rx="10" fill="#dcefe5" stroke="#37654a" stroke-width="2"/>
+  <rect x="188" y="320" width="162" height="118" rx="10" fill="#fff1d9" stroke="#865f16" stroke-width="2"/>
+  <rect x="16" y="494" width="328" height="58" rx="10" fill="#dbe9f5" stroke="#31576d" stroke-width="2"/>
+  <g font-family="Noto Sans CJK JP, Noto Sans JP, Arial, sans-serif" fill="#183648" text-anchor="middle" font-size="21">
+    <text x="180" y="37" font-size="25" font-weight="700">Before accepting work</text>
+    <text x="180" y="95" font-weight="700">Check three points</text>
+    <text x="180" y="128">Scope · deadline · priority</text>
+    <text x="180" y="223" font-weight="700">Is the plan</text>
+    <text x="180" y="248" font-weight="700">feasible?</text>
+    <text x="74" y="299" font-weight="700" fill="#275939">Yes</text>
+    <text x="270" y="299" text-anchor="start" font-weight="700" fill="#71520e">Not yet</text>
+    <text x="91" y="355" font-size="23" font-weight="700">Accept</text>
+    <text x="91" y="388">Repeat task</text>
+    <text x="91" y="415">and due date</text>
+    <text x="269" y="355" font-size="23" font-weight="700">Discuss</text>
+    <text x="269" y="388">Agree on</text>
+    <text x="269" y="415">alternatives</text>
+    <text x="180" y="531" font-size="23" font-weight="700">Record the agreement</text>
+  </g>
+</svg>

@@ -179,6 +179,7 @@ meta_title: "デュッセルドルフのクリスマスマーケット2026｜会
 ![デュッセルドルフ市庁舎前の赤い屋台とクリスマスツリー（2014年撮影）](/assets/images/events/duesseldorf-market-gallery-01.webp "デュッセルドルフ市庁舎前の赤い屋台とクリスマスツリー（2014年撮影）")
 ![市庁舎の照明と赤い屋根のクリスマス屋台（2014年撮影）](/assets/images/events/duesseldorf-venue-3-town-hall-and-red-roofs-20261222.webp "市庁舎の照明と赤い屋根のクリスマス屋台（2014年撮影）")
 ![市庁舎前のクリスマスツリーと灯りがともる屋台（2025年撮影）](/assets/images/events/duesseldorf-venue-3-marktplatz-tree-at-night-20261222.webp "市庁舎前のクリスマスツリーと灯りがともる屋台（2025年撮影）")
+![マルクト広場でクリスマスツリーを正面に見ながら、灯りのともる両側の屋台の間を歩く来場者（2022年撮影）](/assets/images/events/duesseldorf-venue-3-marktplatz-tree-stall-lane-2022.webp "2022年12月6日の③マルクト広場。市庁舎の建築を見上げる写真とは異なり、来場者の目線からツリーと屋台の間の通路の様子が分かります。")
 ![デュッセルドルフのマルクト広場。「Nikolausdörfchen」の入口に屋台の灯りが並ぶ（2001年撮影）](/assets/images/events/duesseldorf-venue-3-historical-nikolausdoerfchen-2001.webp "デュッセルドルフのマルクト広場。「Nikolausdörfchen」の入口に屋台の灯りが並ぶ（2001年撮影）")
 ![フリンガー通りのクリスマスピラミッド。灯りを見上げる来場者（2001年撮影）](/assets/images/events/duesseldorf-venue-3-historical-flinger-pyramid-2001.webp "フリンガー通りのクリスマスピラミッド。灯りを見上げる来場者（2001年撮影）")
 :::

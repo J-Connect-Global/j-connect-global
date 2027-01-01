@@ -181,7 +181,7 @@ for (const edition of ['ja', 'en']) {
       await expect(figure.locator('figcaption')).toContainText(index === 2 ? '2014'
         : edition === 'ja' ? /撮影年(?:不明|未確認)/ : /(?:year(?: of photograph| taken)? unknown|year of the photograph is unconfirmed)/i);
 
-      const minimumPhotos = [8, 5, 5, 7, 1, 3, 0][index];
+      const minimumPhotos = [8, 5, 6, 7, 1, 3, 0][index];
       const gallery = heading.locator('xpath=following-sibling::*[1][@data-article-gallery]');
       if (minimumPhotos) await expect(gallery).toHaveCount(1);
       if (await gallery.count()) {
@@ -190,6 +190,15 @@ for (const edition of ['ja', 'en']) {
         const thumbnails = gallery.locator('.cologne-gallery-previews figure');
         const additionalPhotos = await thumbnails.count();
         expect(additionalPhotos).toBeGreaterThanOrEqual(minimumPhotos);
+        if (index === 2) {
+          const photo = thumbnails.filter({ has: page.locator('img[src="/assets/images/events/duesseldorf-venue-3-marktplatz-tree-stall-lane-2022.webp"]') });
+          await expect(photo).toHaveCount(1);
+          await expect(photo.locator('img')).toHaveAttribute('width', '1024');
+          await expect(photo.locator('img')).toHaveAttribute('height', '768');
+          await expect(photo.locator('figcaption')).toContainText('Charles (usf1fan2)');
+          await expect(photo.locator('figcaption')).toContainText('CC BY 2.0');
+          await expect(photo.locator('figcaption a[href="https://www.flickr.com/photos/charles79/52576450416/"]')).toHaveCount(1);
+        }
         await expect(thumbnails.filter({ visible: true })).toHaveCount(Math.min(4, additionalPhotos));
         if (additionalPhotos > 4) {
           await expect(thumbnails.nth(3).locator('[data-gallery-more]')).toHaveText(`+${additionalPhotos - 3}`);

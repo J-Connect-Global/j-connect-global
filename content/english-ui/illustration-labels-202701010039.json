@@ -1,0 +1,15 @@
+{
+  "assets/images/living/train-ticket-coverage-20270101.svg": {
+    "切符の範囲と乗換": "Ticket coverage",
+    "デュッセルドルフ": "Düsseldorf",
+    "ケルン": "Cologne",
+    "ベルリン": "Berlin",
+    "A：通し券（1契約）": "A: one through ticket",
+    "地域列車": "Regional",
+    "出発駅から目的地まで": "Origin to destination",
+    "B：別切符（2契約）": "B: two separate tickets",
+    "ICE早割": "ICE saver",
+    "ケルンで契約が分かれる": "Separate at Cologne",
+    "同じデュッセルドルフ、ケルン、ベルリンの経路の切符範囲を比較。通し券は地域列車とICEを一契約でカバーするが、Deutschlandticketと別々のICE早割はケルンで運送契約が分かれる。": "Comparison of ticket coverage on the same trip from Düsseldorf via Cologne to Berlin. A through ticket covers the regional train and ICE within a single contract; a Deutschlandticket and separate ICE saver fare are separate contracts at Cologne."
+  }
+}

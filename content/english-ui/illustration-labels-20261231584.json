@@ -1,0 +1,15 @@
+{
+  "assets/images/living/outlet-trip-checks.svg": {
+    "出発前の三つの確認": "Three checks before you go",
+    "営業日、買う物、帰りの順に予定を組み立てます。": "Check opening hours, plan your purchases and work back from your return.",
+    "行ける日と店": "Choose a day and store",
+    "施設の営業日を確認": "Check centre hours",
+    "目当ての店も開く？": "Is your store open?",
+    "品番と持ち帰り": "Check the item and its size",
+    "① 靴は箱の品番を照合": "① Match the shoe code",
+    "② 箱物は持ち帰れる？": "② Can you carry the box?",
+    "帰りの時刻から逆算": "Work back from your return",
+    "駅まで歩く時間を確保": "Allow time to reach the train",
+    "③ 帰りの乗継も検索": "③ Check the connections home"
+  }
+}

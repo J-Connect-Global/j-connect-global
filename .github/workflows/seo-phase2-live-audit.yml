@@ -1,0 +1,113 @@
+name: Phase 2 SEO live audit (read only)
+on:
+  push:
+    branches: [seo/phase2-live-audit-20261231]
+permissions: {}
+jobs:
+  live-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Audit 236 public URLs against the merged release
+        shell: bash
+        run: |
+          python3 -u - <<'PY'
+          import concurrent.futures as cf, hashlib, html.parser, json, re, threading, time, urllib.request, urllib.parse
+          ORIGIN="https://j-connect-global.com"
+          MERGE="f4290018dd5dd301a4a5f3d51d6b00fb60c74da8"
+          RAW="https://raw.githubusercontent.com/J-Connect-Global/j-connect-global/"+MERGE+"/"
+          paths=["germany/en/events/aachen-christmas-market-2026-guide/index.html","germany/en/events/berlin-christmas-markets-2026-guide/index.html","germany/en/events/boot-duesseldorf-2027-guide/index.html","germany/en/events/cologne-carnival-2026-27-guide/index.html","germany/en/events/cologne-christmas-markets-2026-guide/index.html","germany/en/events/columns/advent-wreath-calendar-origin/index.html","germany/en/events/columns/barbara-branches-germany/index.html","germany/en/events/columns/german-beer-purity-law/index.html","germany/en/events/columns/german-bread-culture/index.html","germany/en/events/columns/german-christmas-dinner/index.html","germany/en/events/columns/german-christmas-supermarket-sweets/index.html","germany/en/events/columns/german-school-grades-1-to-6/index.html","germany/en/events/columns/germany-autobahn-speed-limit/index.html","germany/en/events/columns/germany-cash-payment-habits/index.html","germany/en/events/columns/germany-flour-types-405-550/index.html","germany/en/events/columns/germany-public-holidays-by-state/index.html","germany/en/events/columns/germany-winery-tours/index.html","germany/en/events/columns/germany-winter-mold-ventilation/index.html","germany/en/events/columns/germany-winter-time-2026/index.html","germany/en/events/columns/job-notice-period-germany/index.html","germany/en/events/columns/online-shopping-returns-germany/index.html","germany/en/events/columns/quiet-holidays-november-germany/index.html","germany/en/events/columns/ruhr-coal-mining-history/index.html","germany/en/events/columns/unused-vacation-days-germany/index.html","germany/en/events/dresden-striezelmarkt-2026-guide/index.html","germany/en/events/duesseldorf-carnival-2026-27-guide/index.html","germany/en/events/europe-christmas-markets-2026/index.html","germany/en/events/europe-scenic-marathons/index.html","germany/en/events/germany-christmas-markets-2026/index.html","germany/en/events/germany-opera-ballet-classical-guide/index.html","germany/en/events/japan-day-duesseldorf/index.html","germany/en/events/neuss-christmas-markets-2026-guide/index.html","germany/en/events/news/building-modernisation-law-germany-2026/index.html","germany/en/events/news/deutschlandticket-2027-price-consent/index.html","germany/en/events/news/euro-7-germany-2026/index.html","germany/en/events/news/pflegeversicherung-reform-2027/index.html","germany/en/events/news/sick-note-rules-germany-2026/index.html","germany/en/events/news/tax-refund-2022-deadline-december-2026/index.html","germany/en/events/news/thg-quote-2026-deadline-november-15/index.html","germany/en/events/nrw-christmas-market-day-trips-2026/index.html","germany/en/events/nrw-christmas-markets-after-christmas-2026/index.html","germany/en/events/nrw-ice-rinks-winter-2026-27/index.html","germany/en/events/nuremberg-christkindlesmarkt-2026-guide/index.html","germany/en/events/stuttgart-christmas-market-2026-guide/index.html","germany/en/learn-german/auslaenderbehoerde-residence-phrases/index.html","germany/en/learn-german/bank-account-phrases/index.html","germany/en/learn-german/behoerde-anmeldung-phrases/index.html","germany/en/learn-german/cafe-restaurant-phrases/index.html","germany/en/learn-german/christmas-market-phrases/index.html","germany/en/learn-german/duolingo-german-guide/index.html","germany/en/learn-german/dw-nicos-weg-guide/index.html","germany/en/learn-german/health-insurance-phrases/index.html","germany/en/learn-german/job-seeker-german-route/index.html","germany/en/learn-german/landlord-housing-email-phrases/index.html","germany/en/learn-german/parenting-german-route/index.html","germany/en/learn-german/parenting-phrases/index.html","germany/en/learn-german/pharmacy-prescription-phrases/index.html","germany/en/learn-german/telephone-phrases/index.html","germany/en/learn-german/utilities-internet-contract-phrases/index.html","germany/en/learn-german/vhs-german-course-guide/index.html","germany/en/learn-german/workplace-conversation-phrases/index.html","germany/en/living/aachen-day-trip/index.html","germany/en/living/anmeldung-guide/index.html","germany/en/living/ausbildung-germany-japanese/index.html","germany/en/living/bank-account-germany/index.html","germany/en/living/birth-procedures-germany/index.html","germany/en/living/birth-registration-foreign-spouse-germany/index.html","germany/en/living/buying-registering-car-germany/index.html","germany/en/living/certified-translation-germany/index.html","germany/en/living/chancenkarte-germany-japanese/index.html","germany/en/living/christmas-post-germany-to-japan-2026/index.html","germany/en/living/church-tax-germany/index.html","germany/en/living/cologne-city-guide/index.html","germany/en/living/d-you-eudi-wallet-germany-2027/index.html","germany/en/living/dhl-delivered-but-not-received/index.html","germany/en/living/dm-action-year-end-cleaning/index.html","germany/en/living/doctor-appointment-germany/index.html","germany/en/living/drivers-license-japan-germany/index.html","germany/en/living/duesseldorf-city-guide/index.html","germany/en/living/duesseldorf-weekend-trips/index.html","germany/en/living/einbuergerung-germany-japanese/index.html","germany/en/living/electricity-internet-contracts-germany/index.html","germany/en/living/elterngeld-guide-germany/index.html","germany/en/living/eu-blue-card-germany/index.html","germany/en/living/german-regional-cuisine-guide/index.html","germany/en/living/germany-hands-on-experiences/index.html","germany/en/living/germany-heating-ventilation-mold-guide/index.html","germany/en/living/germany-new-year-family-trips/index.html","germany/en/living/germany-political-system-guide/index.html","germany/en/living/germany-supermarket-wine/index.html","germany/en/living/germany-visa-types-japanese/index.html","germany/en/living/germany-waste-sorting-guide/index.html","germany/en/living/germany-wild-birds-guide/index.html","germany/en/living/germany-year-end-sale-shopping/index.html","germany/en/living/grundsicherung-buergergeld-germany-2026/index.html","germany/en/living/health-insurance-guide/index.html","germany/en/living/income-tax-prepayment-germany/index.html","germany/en/living/income-tax-return-germany/index.html","germany/en/living/kindergeld-application-germany/index.html","germany/en/living/liability-household-insurance-germany/index.html","germany/en/living/mobile-phone-sim-germany/index.html","germany/en/living/moving-checklist-germany/index.html","germany/en/living/nebenkostenabrechnung-2025-deadline/index.html","germany/en/living/newborn-items-checklist-germany/index.html","germany/en/living/nrw-family-day-trips/index.html","germany/en/living/nrw-fruit-picking-guide/index.html","germany/en/living/nrw-winter-outlet-shopping/index.html","germany/en/living/nrw-winter-scenic-day-trips/index.html","germany/en/living/permanent-residence-germany/index.html","germany/en/living/residence-permit-renewal-germany/index.html","germany/en/living/rhine-river-relax-guide/index.html","germany/en/living/rundfunkbeitrag-guide/index.html","germany/en/living/schufa-guide/index.html","germany/en/living/tax-id-steuernummer-steuerklasse/index.html","germany/en/living/werkstudent-student-jobs-germany/index.html","germany/en/living/winter-tires-germany-2026/index.html","germany/en/living/wohngeld-antrag-germany-2026/index.html","germany/en/living/working-holiday-germany/index.html","germany/ja/events/aachen-christmas-market-2026-guide/index.html","germany/ja/events/berlin-christmas-markets-2026-guide/index.html","germany/ja/events/boot-duesseldorf-2027-guide/index.html","germany/ja/events/cologne-carnival-2026-27-guide/index.html","germany/ja/events/cologne-christmas-markets-2026-guide/index.html","germany/ja/events/columns/advent-wreath-calendar-origin/index.html","germany/ja/events/columns/barbara-branches-germany/index.html","germany/ja/events/columns/german-beer-purity-law/index.html","germany/ja/events/columns/german-bread-culture/index.html","germany/ja/events/columns/german-christmas-dinner/index.html","germany/ja/events/columns/german-christmas-supermarket-sweets/index.html","germany/ja/events/columns/german-school-grades-1-to-6/index.html","germany/ja/events/columns/germany-autobahn-speed-limit/index.html","germany/ja/events/columns/germany-cash-payment-habits/index.html","germany/ja/events/columns/germany-flour-types-405-550/index.html","germany/ja/events/columns/germany-public-holidays-by-state/index.html","germany/ja/events/columns/germany-winery-tours/index.html","germany/ja/events/columns/germany-winter-mold-ventilation/index.html","germany/ja/events/columns/germany-winter-time-2026/index.html","germany/ja/events/columns/job-notice-period-germany/index.html","germany/ja/events/columns/online-shopping-returns-germany/index.html","germany/ja/events/columns/quiet-holidays-november-germany/index.html","germany/ja/events/columns/ruhr-coal-mining-history/index.html","germany/ja/events/columns/unused-vacation-days-germany/index.html","germany/ja/events/dresden-striezelmarkt-2026-guide/index.html","germany/ja/events/duesseldorf-carnival-2026-27-guide/index.html","germany/ja/events/europe-christmas-markets-2026/index.html","germany/ja/events/europe-scenic-marathons/index.html","germany/ja/events/germany-christmas-markets-2026/index.html","germany/ja/events/germany-opera-ballet-classical-guide/index.html","germany/ja/events/japan-day-duesseldorf/index.html","germany/ja/events/neuss-christmas-markets-2026-guide/index.html","germany/ja/events/news/building-modernisation-law-germany-2026/index.html","germany/ja/events/news/deutschlandticket-2027-price-consent/index.html","germany/ja/events/news/euro-7-germany-2026/index.html","germany/ja/events/news/pflegeversicherung-reform-2027/index.html","germany/ja/events/news/sick-note-rules-germany-2026/index.html","germany/ja/events/news/tax-refund-2022-deadline-december-2026/index.html","germany/ja/events/news/thg-quote-2026-deadline-november-15/index.html","germany/ja/events/nrw-christmas-market-day-trips-2026/index.html","germany/ja/events/nrw-christmas-markets-after-christmas-2026/index.html","germany/ja/events/nrw-ice-rinks-winter-2026-27/index.html","germany/ja/events/nuremberg-christkindlesmarkt-2026-guide/index.html","germany/ja/events/stuttgart-christmas-market-2026-guide/index.html","germany/ja/learn-german/auslaenderbehoerde-residence-phrases/index.html","germany/ja/learn-german/bank-account-phrases/index.html","germany/ja/learn-german/behoerde-anmeldung-phrases/index.html","germany/ja/learn-german/cafe-restaurant-phrases/index.html","germany/ja/learn-german/christmas-market-phrases/index.html","germany/ja/learn-german/duolingo-german-guide/index.html","germany/ja/learn-german/dw-nicos-weg-guide/index.html","germany/ja/learn-german/health-insurance-phrases/index.html","germany/ja/learn-german/job-seeker-german-route/index.html","germany/ja/learn-german/landlord-housing-email-phrases/index.html","germany/ja/learn-german/parenting-german-route/index.html","germany/ja/learn-german/parenting-phrases/index.html","germany/ja/learn-german/pharmacy-prescription-phrases/index.html","germany/ja/learn-german/telephone-phrases/index.html","germany/ja/learn-german/utilities-internet-contract-phrases/index.html","germany/ja/learn-german/vhs-german-course-guide/index.html","germany/ja/learn-german/workplace-conversation-phrases/index.html","germany/ja/living/aachen-day-trip/index.html","germany/ja/living/anmeldung-guide/index.html","germany/ja/living/ausbildung-germany-japanese/index.html","germany/ja/living/bank-account-germany/index.html","germany/ja/living/birth-procedures-germany/index.html","germany/ja/living/birth-registration-foreign-spouse-germany/index.html","germany/ja/living/buying-registering-car-germany/index.html","germany/ja/living/certified-translation-germany/index.html","germany/ja/living/chancenkarte-germany-japanese/index.html","germany/ja/living/christmas-post-germany-to-japan-2026/index.html","germany/ja/living/church-tax-germany/index.html","germany/ja/living/cologne-city-guide/index.html","germany/ja/living/d-you-eudi-wallet-germany-2027/index.html","germany/ja/living/dhl-delivered-but-not-received/index.html","germany/ja/living/dm-action-year-end-cleaning/index.html","germany/ja/living/doctor-appointment-germany/index.html","germany/ja/living/drivers-license-japan-germany/index.html","germany/ja/living/duesseldorf-city-guide/index.html","germany/ja/living/duesseldorf-weekend-trips/index.html","germany/ja/living/einbuergerung-germany-japanese/index.html","germany/ja/living/electricity-internet-contracts-germany/index.html","germany/ja/living/elterngeld-guide-germany/index.html","germany/ja/living/eu-blue-card-germany/index.html","germany/ja/living/german-regional-cuisine-guide/index.html","germany/ja/living/germany-hands-on-experiences/index.html","germany/ja/living/germany-heating-ventilation-mold-guide/index.html","germany/ja/living/germany-new-year-family-trips/index.html","germany/ja/living/germany-political-system-guide/index.html","germany/ja/living/germany-supermarket-wine/index.html","germany/ja/living/germany-visa-types-japanese/index.html","germany/ja/living/germany-waste-sorting-guide/index.html","germany/ja/living/germany-wild-birds-guide/index.html","germany/ja/living/germany-year-end-sale-shopping/index.html","germany/ja/living/grundsicherung-buergergeld-germany-2026/index.html","germany/ja/living/health-insurance-guide/index.html","germany/ja/living/income-tax-prepayment-germany/index.html","germany/ja/living/income-tax-return-germany/index.html","germany/ja/living/kindergeld-application-germany/index.html","germany/ja/living/liability-household-insurance-germany/index.html","germany/ja/living/mobile-phone-sim-germany/index.html","germany/ja/living/moving-checklist-germany/index.html","germany/ja/living/nebenkostenabrechnung-2025-deadline/index.html","germany/ja/living/newborn-items-checklist-germany/index.html","germany/ja/living/nrw-family-day-trips/index.html","germany/ja/living/nrw-fruit-picking-guide/index.html","germany/ja/living/nrw-winter-outlet-shopping/index.html","germany/ja/living/nrw-winter-scenic-day-trips/index.html","germany/ja/living/permanent-residence-germany/index.html","germany/ja/living/residence-permit-renewal-germany/index.html","germany/ja/living/rhine-river-relax-guide/index.html","germany/ja/living/rundfunkbeitrag-guide/index.html","germany/ja/living/schufa-guide/index.html","germany/ja/living/tax-id-steuernummer-steuerklasse/index.html","germany/ja/living/werkstudent-student-jobs-germany/index.html","germany/ja/living/winter-tires-germany-2026/index.html","germany/ja/living/wohngeld-antrag-germany-2026/index.html","germany/ja/living/working-holiday-germany/index.html"]
+          def norm(s): return re.sub(r"\s+"," ",s).strip()
+          def digest(s): return hashlib.sha256(norm(s).encode()).hexdigest()[:32]
+          def fetch(url, method="GET"):
+              err=None
+              for attempt in range(2):
+                  try:
+                      req=urllib.request.Request(url,method=method,headers={"User-Agent":"J-Connect public SEO release audit","Cache-Control":"no-cache"})
+                      with urllib.request.urlopen(req,timeout=18) as res:
+                          return res.status,res.geturl(),res.headers,res.read() if method=="GET" else b""
+                  except Exception as e:
+                      err=e
+                      time.sleep(0.4)
+              raise err
+          def manifest():
+              status,url,h,b=fetch(ORIGIN+"/deployment-manifest.json?audit="+str(time.time_ns()))
+              return json.loads(b)
+          class Page(html.parser.HTMLParser):
+              def __init__(self,s):
+                  super().__init__(convert_charrefs=True)
+                  self.title="";self.in_title=False;self.main=0;self.ignore=0;self.blocks=[];self.p=None;self.text=[];self.canonical=[];self.alts=[];self.img=set();self.links=set();self.og=[]
+                  self.feed(s)
+              def handle_starttag(self,t,attrs):
+                  a=dict(attrs)
+                  if t=="title":self.in_title=True
+                  if t=="main":self.main+=1
+                  if t in ("script","style"):self.ignore+=1
+                  if t in ("p","li","td","th","h1","h2","h3","h4","figcaption") and self.main and self.p is None:self.p=[t,[]]
+                  if t=="br" and self.main and self.p:self.p[1].append(" ")
+                  if t=="link":
+                      if a.get("rel")=="canonical":self.canonical.append(a.get("href",""))
+                      if a.get("rel")=="alternate" and a.get("hreflang"):self.alts.append((a["hreflang"],a.get("href","")))
+                  if t=="meta" and a.get("property")=="og:image":self.og.append(a.get("content",""))
+                  if self.main and t=="a" and a.get("href"):self.links.add(a["href"])
+                  if t in ("img","source"):
+                      for k in ("src","data-src"):
+                          if a.get(k):self.img.add(a[k])
+                      for k in ("srcset","data-srcset"):
+                          for q in a.get(k,"").split(","):
+                              q=q.strip().split()
+                              if q:self.img.add(q[0])
+              def handle_startendtag(self,t,attrs):self.handle_starttag(t,attrs)
+              def handle_endtag(self,t):
+                  if t=="title":self.in_title=False
+                  if t in ("script","style"):self.ignore=max(0,self.ignore-1)
+                  if self.p and t==self.p[0]:
+                      s=norm("".join(self.p[1]))
+                      if s:self.blocks.append(s)
+                      self.p=None
+                  if t=="main":self.main=max(0,self.main-1)
+              def handle_data(self,d):
+                  if self.in_title:self.title+=d
+                  if self.main and not self.ignore:
+                      self.text.append(d)
+                      if self.p:self.p[1].append(d)
+          def block_hashes(p):
+              result=set()
+              for i in range(len(p.blocks)):
+                  for n in range(1,min(4,len(p.blocks)-i)+1):
+                      for sep in (" ",""):
+                          result.add(digest(sep.join(p.blocks[i:i+n])))
+              return result
+          def site_url(base,u):
+              q=urllib.parse.urlsplit(urllib.parse.urljoin(base,u))
+              return urllib.parse.urlunsplit((q.scheme,q.netloc,q.path,q.query,""))
+          img_cache={}; lock=threading.Lock()
+          def check_image(u):
+              with lock:
+                  if u in img_cache:return img_cache[u]
+              try:
+                  s,_,h,_=fetch(u,"HEAD")
+                  ok=s in (200,206) and h.get("Content-Type","").lower().startswith("image/")
+              except Exception:ok=False
+              with lock:img_cache[u]=ok
+              return ok
+          def run(path):
+              u=ORIGIN+"/"+path.removesuffix("index.html")
+              try:
+                  _,_,_,old=fetch(RAW+path)
+                  status,final,headers,live=fetch(u)
+                  a,b=Page(old.decode("utf-8")),Page(live.decode("utf-8"))
+                  imgs={site_url(u,x) for x in b.img.union(b.og) if x and not x.startswith("data:")}
+                  local=sorted(x for x in imgs if urllib.parse.urlsplit(x).netloc=="j-connect-global.com")
+                  external=sorted(imgs-set(local))
+                  bad=[x for x in local if not check_image(x)]
+                  links=sorted({site_url(u,x) for x in b.links if urllib.parse.urlsplit(site_url(u,x)).netloc=="j-connect-global.com"})
+                  orig=block_hashes(a); actual=block_hashes(b)
+                  return {"url":u,"status":status,"final":final,"title":norm(b.title),"originalTitle":norm(a.title),"canonical":b.canonical,"canonicalMatch":b.canonical==a.canonical and b.canonical==[u],"hreflang":b.alts,"hreflangMatch":sorted(b.alts)==sorted(a.alts),"bodySame":digest("".join(a.text))==digest("".join(b.text)),"bodyHashes":sorted(orig&actual),"liveBodyHashes":sorted(actual-orig),"localImages":len(local),"imageFailures":bad,"externalImages":external,"links":links,"ogImage":b.og}
+              except Exception as e:return {"url":u,"error":str(e)}
+          print("MANIFEST_START "+json.dumps(manifest(),ensure_ascii=False),flush=True)
+          with cf.ThreadPoolExecutor(max_workers=5) as pool:
+              for row in pool.map(run,paths):print("SEO_AUDIT "+json.dumps(row,ensure_ascii=False,separators=(",",":")),flush=True)
+          print("MANIFEST_END "+json.dumps(manifest(),ensure_ascii=False),flush=True)
+          
+          PY

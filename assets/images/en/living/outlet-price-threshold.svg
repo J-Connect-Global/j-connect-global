@@ -1,21 +1,21 @@
 <svg lang="en" xml:lang="en" xmlns="http://www.w3.org/2000/svg" width="640" height="438" viewBox="0 0 640 438" role="img" aria-labelledby="title description">
-  <title id="title">Travel changes your in-store price limit</title>
+  <title id="title">Your in-store price limit</title>
   <desc id="description">For a €90 online purchase, deduct travel costs. The shop-price limits are €66 by train, €69 driving alone, and €79.50 per person sharing a car.</desc>
   <rect width="640" height="438" rx="16" fill="#f3f7f6"/>
   <g font-family="system-ui, sans-serif" fill="#142e2a">
-    <text x="32" y="46" font-size="29" font-weight="700">Travel changes your in-store price limit</text>
-    <text x="42" y="85" font-size="25" font-weight="700">Train, one person</text>
+    <text x="32" y="46" font-size="32" font-weight="700">Your in-store price limit</text>
+    <text x="42" y="85" font-size="30" font-weight="700">Train, one person</text>
     <rect x="42" y="95" width="550" height="18" rx="4" fill="#89b8aa"/>
     <rect x="42" y="95" width="146.67" height="18" rx="4" fill="#195347"/>
-    <text x="42" y="143" font-size="24">Travel €24 + shop price up to €66</text>
-    <text x="42" y="193" font-size="25" font-weight="700">Car, one person</text>
+    <text x="42" y="143" font-size="29">Travel €24 + limit €66</text>
+    <text x="42" y="193" font-size="30" font-weight="700">Car, one person</text>
     <rect x="42" y="203" width="550" height="18" rx="4" fill="#89b8aa"/>
     <rect x="42" y="203" width="128.33" height="18" rx="4" fill="#195347"/>
-    <text x="42" y="251" font-size="24">Travel €21 + shop price up to €69</text>
-    <text x="42" y="301" font-size="25" font-weight="700">Shared car, per person</text>
+    <text x="42" y="251" font-size="29">Travel €21 + limit €69</text>
+    <text x="42" y="301" font-size="30" font-weight="700">Shared car, per person</text>
     <rect x="42" y="311" width="550" height="18" rx="4" fill="#89b8aa"/>
     <rect x="42" y="311" width="64.17" height="18" rx="4" fill="#195347"/>
-    <text x="42" y="359" font-size="24">Travel €10.50 + shop price up to €79.50</text>
-    <text x="42" y="406" font-size="22">Each example adds up to the €90 online price</text>
+    <text x="42" y="359" font-size="29">Travel €10.50 + limit €79.50</text>
+    <text x="42" y="406" font-size="28">Same total as online: €90</text>
   </g>
 </svg>

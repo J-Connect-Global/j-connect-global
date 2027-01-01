@@ -1,14 +1,14 @@
 {
   "assets/images/living/outlet-price-threshold.svg": {
-    "交通費で変わる店頭価格の上限": "Travel changes your in-store price limit",
+    "交通費で変わる店頭価格の上限": "Your in-store price limit",
     "通販90ユーロの例。交通費を引くと、鉄道24ユーロなら66ユーロ、車1人21ユーロなら69ユーロ、2人で相乗りなら1人79.50ユーロが店頭価格の上限です。": "For a €90 online purchase, deduct travel costs. The shop-price limits are €66 by train, €69 driving alone, and €79.50 per person sharing a car.",
-    "いずれも通販と同じ合計90€になる例": "Each example adds up to the €90 online price",
     "鉄道で1人": "Train, one person",
-    "交通費 24€ ＋ 店頭上限 66€": "Travel €24 + shop price up to €66",
+    "交通費 24€ ＋ 店頭上限 66€": "Travel €24 + limit €66",
     "車で1人": "Car, one person",
-    "交通費 21€ ＋ 店頭上限 69€": "Travel €21 + shop price up to €69",
+    "交通費 21€ ＋ 店頭上限 69€": "Travel €21 + limit €69",
     "車で2人・1人当たり": "Shared car, per person",
-    "交通費 10.50€ ＋ 店頭上限 79.50€": "Travel €10.50 + shop price up to €79.50"
+    "交通費 10.50€ ＋ 店頭上限 79.50€": "Travel €10.50 + limit €79.50",
+    "合計は通販と同じ90€": "Same total as online: €90"
   },
   "assets/images/living/armenia-day-plan-decisions.svg": {
     "近郊を一日ずつ選ぶ": "Choose one outing each day",
@@ -16,8 +16,8 @@
     "石造建築を比べる日": "Stone architecture",
     "③ ガルニと④ ゲガルド": "③ Garni and ④ Geghard",
     "湖の景色を楽しむ日": "Lake views",
-    "① セヴァン湖西岸の一か所": "① Choose one stop on Lake Sevan",
+    "① セヴァン湖西岸の一か所": "① One stop on Sevan’s west shore",
     "移動を減らしたい日": "A day with less travel",
-    "② エレバンで屋内見学": "② Choose an indoor visit in Yerevan"
+    "② エレバンで屋内見学": "② Indoor visit in Yerevan"
   }
 }

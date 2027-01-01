@@ -3,19 +3,19 @@
   <desc id="description">通販90ユーロの例。交通費を引くと、鉄道24ユーロなら66ユーロ、車1人21ユーロなら69ユーロ、2人で相乗りなら1人79.50ユーロが店頭価格の上限です。</desc>
   <rect width="640" height="438" rx="16" fill="#f3f7f6"/>
   <g font-family="system-ui, sans-serif" fill="#142e2a">
-    <text x="32" y="46" font-size="29" font-weight="700">交通費で変わる店頭価格の上限</text>
-    <text x="42" y="85" font-size="25" font-weight="700">鉄道で1人</text>
+    <text x="32" y="46" font-size="32" font-weight="700">交通費で変わる店頭価格の上限</text>
+    <text x="42" y="85" font-size="30" font-weight="700">鉄道で1人</text>
     <rect x="42" y="95" width="550" height="18" rx="4" fill="#89b8aa"/>
     <rect x="42" y="95" width="146.67" height="18" rx="4" fill="#195347"/>
-    <text x="42" y="143" font-size="24">交通費 24€ ＋ 店頭上限 66€</text>
-    <text x="42" y="193" font-size="25" font-weight="700">車で1人</text>
+    <text x="42" y="143" font-size="29">交通費 24€ ＋ 店頭上限 66€</text>
+    <text x="42" y="193" font-size="30" font-weight="700">車で1人</text>
     <rect x="42" y="203" width="550" height="18" rx="4" fill="#89b8aa"/>
     <rect x="42" y="203" width="128.33" height="18" rx="4" fill="#195347"/>
-    <text x="42" y="251" font-size="24">交通費 21€ ＋ 店頭上限 69€</text>
-    <text x="42" y="301" font-size="25" font-weight="700">車で2人・1人当たり</text>
+    <text x="42" y="251" font-size="29">交通費 21€ ＋ 店頭上限 69€</text>
+    <text x="42" y="301" font-size="30" font-weight="700">車で2人・1人当たり</text>
     <rect x="42" y="311" width="550" height="18" rx="4" fill="#89b8aa"/>
     <rect x="42" y="311" width="64.17" height="18" rx="4" fill="#195347"/>
-    <text x="42" y="359" font-size="24">交通費 10.50€ ＋ 店頭上限 79.50€</text>
-    <text x="42" y="406" font-size="22">いずれも通販と同じ合計90€になる例</text>
+    <text x="42" y="359" font-size="29">交通費 10.50€ ＋ 店頭上限 79.50€</text>
+    <text x="42" y="406" font-size="28">合計は通販と同じ90€</text>
   </g>
 </svg>

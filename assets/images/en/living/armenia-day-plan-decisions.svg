@@ -5,19 +5,19 @@
   <g font-family="system-ui, sans-serif" fill="#142e2a">
     <text x="32" y="48" font-size="32" font-weight="700">Choose one outing each day</text>
     <rect x="26" y="72" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
-    <circle cx="59" cy="100" r="16" fill="#195347"/>
-    <text x="59" y="107" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-    <text x="86" y="108" font-size="26" font-weight="700">Stone architecture</text>
-    <text x="86" y="142" font-size="23">③ Garni and ④ Geghard</text>
+    <circle cx="59" cy="100" r="22" fill="#195347"/>
+    <text x="59" y="110" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="86" y="108" font-size="30" font-weight="700">Stone architecture</text>
+    <text x="86" y="142" font-size="28">③ Garni and ④ Geghard</text>
     <rect x="26" y="181" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
-    <circle cx="59" cy="209" r="16" fill="#195347"/>
-    <text x="59" y="216" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-    <text x="86" y="217" font-size="26" font-weight="700">Lake views</text>
-    <text x="86" y="251" font-size="23">① Choose one stop on Lake Sevan</text>
+    <circle cx="59" cy="209" r="22" fill="#195347"/>
+    <text x="59" y="219" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="86" y="217" font-size="30" font-weight="700">Lake views</text>
+    <text x="86" y="251" font-size="28">① One stop on Sevan’s west shore</text>
     <rect x="26" y="290" width="588" height="94" rx="12" fill="#ffffff" stroke="#79968b"/>
-    <circle cx="59" cy="318" r="16" fill="#195347"/>
-    <text x="59" y="325" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-    <text x="86" y="326" font-size="26" font-weight="700">A day with less travel</text>
-    <text x="86" y="360" font-size="23">② Choose an indoor visit in Yerevan</text>
+    <circle cx="59" cy="318" r="22" fill="#195347"/>
+    <text x="59" y="328" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="86" y="326" font-size="30" font-weight="700">A day with less travel</text>
+    <text x="86" y="360" font-size="28">② Indoor visit in Yerevan</text>
   </g>
 </svg>

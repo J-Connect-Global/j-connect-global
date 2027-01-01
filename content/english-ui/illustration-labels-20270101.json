@@ -14,6 +14,15 @@
     "編み目をたどる": "Trace the braid",
     "太い弧だけ？ 端まで？": "Curve only or full plait?"
   },
+  "assets/images/events/january-27/n063.svg": {
+    "何時までに入る？": "When to arrive",
+    "毎日15時から特別料金": "Special rate from 3 pm",
+    "催しは16時から": "Lights event from 4 pm",
+    "日曜から木曜の場合": "Sunday to Thursday",
+    "20時入場締切・21時終了": "Last entry 8 pm • ends 9",
+    "金曜と土曜の場合": "Friday and Saturday",
+    "21時入場締切・22時終了": "Last entry 9 pm • ends 10"
+  },
   "assets/images/events/january-27/n064.svg": {
     "南口から巡る半日": "A south entrance visit",
     "花のホール 1.2a": "Flower hall 1.2a",
@@ -67,5 +76,14 @@
     "−48億ユーロ": "−€4.8 billion",
     "世界全体で黒字": "Worldwide surplus",
     "＋119億ユーロ": "+€11.9 billion"
+  },
+  "assets/images/events/january-27/n070.svg": {
+    "利上げが家計に届くまで": "From policy to households",
+    "12月23日から適用": "From 23 December",
+    "政策金利を引き上げ": "ECB raises policy rates",
+    "金融市場と銀行": "Markets and banks",
+    "資金調達の条件に影響": "Funding terms can change",
+    "家計の預金と借り入れ": "Savings and loans",
+    "適用日は契約ごとに確認": "Check your contract dates"
   }
 }

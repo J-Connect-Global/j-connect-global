@@ -43,7 +43,7 @@ canonical_url: "/germany/ja/events/news/lithuania-eu-council-presidency-2027-rai
 official_url: "https://lithuanian-presidency.consilium.europa.eu/media/xxxhxoke/lt27eu-presidency-programme.pdf"
 image: "/assets/images/living/brussels-grand-place-editorial-photo.webp"
 image_alt: "ブリュッセルのグランプラスの歴史的建物"
-image_caption: "ブリュッセルのグランプラス（2025年撮影）｜J-Connect編集部撮影"
+image_caption: "政策を巡る交渉の舞台となるブリュッセルの街並み。中心部のグランプラス、2025年撮影。"
 image_credit: "J-Connect"
 ---
 # リトアニアがEU理事会議長国に　ドイツからの国際列車の切符はどう変わる？

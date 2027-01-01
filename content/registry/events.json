@@ -14363,6 +14363,105 @@
     }
   },
   {
+    "slug": "essen-grugapark-parkleuchten-2027",
+    "id": "N063",
+    "content_type": "news",
+    "category": "文化",
+    "title": "エッセンの公園を光の中で歩く　1月23日に始まるパークロイヒテン2027",
+    "summary": "正門から植物園へ、冬の夜だけの散歩道。通常券が使えない時間帯や閉鎖中の入口、子連れで折り返す目安をまとめました。",
+    "official_sources": [
+      {
+        "title": "グルーガパークの2027年開催概要（2027年1月1日確認）",
+        "url": "https://grugapark.de/erleben/veranstaltungskalender_2/parkleuchten.de.html"
+      },
+      {
+        "title": "エッセン市の特別入場券と時間別の入場条件（2027年1月1日確認）",
+        "url": "https://pretix.eu/grugapark/parkfeste/"
+      },
+      {
+        "title": "公園の一般料金と特別行事の扱い（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/eintrittspreise/eintrittspreise.de.html"
+      },
+      {
+        "title": "入口の住所とオランジェリーの閉鎖（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/grugapark_eingaenge/grugapark_eingaenge.de.html"
+      },
+      {
+        "title": "公式園内図の番号と凡例（PDF）（2027年1月1日確認）",
+        "url": "https://media.essen.de/media/wwwgrugaparkde/dokumente_26/grugaplan.pdf"
+      },
+      {
+        "title": "中央駅からの公共交通（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/anreise/anreise_mit_oeffentlichen_verkehrsmitteln_.de.html"
+      },
+      {
+        "title": "車でのアクセスと駐車券の割引条件（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/anreise/anreise_mit_dem_pkw.de.html"
+      },
+      {
+        "title": "バリアフリーの園路と駅のエレベーター（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/barrierefreiheit/barrierefreiheit_2.de.html"
+      },
+      {
+        "title": "トイレの冬季通常利用時間（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/oeffentliche_toiletten_1/toilettenanlagen.de.html"
+      },
+      {
+        "title": "園内での撮影と利用規則（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/parkregeln/parkregeln.de.html"
+      },
+      {
+        "title": "売店の冬季営業とレストラン閉店（2027年1月1日確認）",
+        "url": "https://grugapark.de/besuchen/gastronomie_2/gastronomie_3.de.html"
+      },
+      {
+        "title": "エッセン市の前回開催報告（2026年3月）（2027年1月1日確認）",
+        "url": "https://www.essen.de/meldungen/pressemeldung_1588234.de.html"
+      }
+    ],
+    "related_articles": [
+      "essen-light-festival-2026-guide",
+      "nrw-winter-scenic-day-trips",
+      "germany-events-2027"
+    ],
+    "city": "エッセン",
+    "area": "",
+    "location": "",
+    "event_date": "2027-01-01",
+    "next_review": "2027-01-21",
+    "tags": [
+      "パークロイヒテン",
+      "グルーガパーク",
+      "冬のイルミネーション"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "canonical_url": "/germany/ja/events/news/essen-grugapark-parkleuchten-2027/",
+    "official_url": "https://grugapark.de/erleben/veranstaltungskalender_2/parkleuchten.de.html",
+    "image": "/assets/img/events/essen-light-festival-2026-guide-photo-20261202.webp",
+    "image_alt": "ドイツの街に光のアート作品が並ぶ幻想的な夜景のイメージ",
+    "image_caption": "冬の光の展示を描いたAI生成のイメージです。グルーガパークの実際の展示とは異なります。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/essen-grugapark-parkleuchten-2027/",
+    "markdown_path": "/content/events/news/essen-grugapark-parkleuchten-2027.md",
+    "home_visible": false,
+    "home_order": 9912,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（グルーガパークの2027年開催概要、エッセン市の特別入場券と時間別の入場条件などで対象・用語・日程と図の内容を確認）",
+      "last_reviewed_at": "2027-01-01",
+      "next_review_due": "2027-01-21"
+    }
+  },
+  {
     "slug": "berlin-gruene-woche-january-2027",
     "id": "N064",
     "content_type": "news",
@@ -14784,7 +14883,7 @@
     "official_url": "https://lithuanian-presidency.consilium.europa.eu/media/xxxhxoke/lt27eu-presidency-programme.pdf",
     "image": "/assets/images/living/brussels-grand-place-editorial-photo.webp",
     "image_alt": "ブリュッセルのグランプラスの歴史的建物",
-    "image_caption": "ブリュッセルのグランプラス（2025年撮影）｜J-Connect編集部撮影",
+    "image_caption": "政策を巡る交渉の舞台となるブリュッセルの街並み。中心部のグランプラス、2025年撮影。",
     "image_credit": "J-Connect",
     "url": "/germany/ja/events/news/lithuania-eu-council-presidency-2027-rail-tickets/",
     "markdown_path": "/content/events/news/lithuania-eu-council-presidency-2027-rail-tickets.md",
@@ -14866,6 +14965,89 @@
       "reviewed_by": "J-Connect編集部（ドイツ連邦統計局・2026年10月貿易速報第427号、連邦統計局の12月9日付配信原文・国別の金額と集計方法などで対象・用語・日程と図の内容を確認）",
       "last_reviewed_at": "2027-01-01",
       "next_review_due": "2027-01-08"
+    }
+  },
+  {
+    "slug": "ecb-december-2026-rate-rise-germany-savings-mortgages",
+    "id": "N070",
+    "content_type": "news",
+    "category": "経済",
+    "title": "欧州中央銀行が利上げ、預金ファシリティ金利は2.75％に　ドイツの預金と住宅ローンへの影響",
+    "summary": "12月23日に変わった三つの政策金利。預金の広告、住宅ローンの返済表、2027年の物価見通しを使って、家計までの道筋をたどります。",
+    "official_sources": [
+      {
+        "title": "欧州中央銀行・2026年12月17日の金融政策決定（2027年1月1日確認）",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+        "title": "欧州中央銀行・主要政策金利と適用日の一覧（2027年1月1日確認）",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.de.html"
+      },
+      {
+        "title": "ユーロシステム・2026年12月の経済見通し（2027年1月1日確認）",
+        "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html"
+      },
+      {
+        "title": "欧州中央銀行・金融政策が物価に伝わる経路（2027年1月1日確認）",
+        "url": "https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html"
+      },
+      {
+        "title": "欧州中央銀行・物価安定の目標（2027年1月1日確認）",
+        "url": "https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.de.html"
+      },
+      {
+        "title": "消費者相談機関・預金の優遇金利と期間の見方（2027年1月1日確認）",
+        "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/zinsen-fuer-tagesgeld-und-festgeld-so-finden-sie-sicher-das-beste-angebot-102422"
+      },
+      {
+        "title": "消費者相談機関・住宅ローンと固定金利期間（2027年1月1日確認）",
+        "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/bau-und-immobilienfinanzierung/immobilienfinanzierung-haeufige-fragen-rund-um-hauskauf-und-hauskredit-6992"
+      },
+      {
+        "title": "消費者相談機関・借入金利の比較（2027年1月1日確認）",
+        "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/bau-und-immobilienfinanzierung/immobilienfinanzierung-so-berechnen-sie-was-sie-sich-leisten-koennen-5822"
+      }
+    ],
+    "related_articles": [
+      "germany-inflation-november-2026",
+      "bank-account-germany",
+      "germany-real-wages-q3-2026"
+    ],
+    "city": "ドイツ全土",
+    "area": "",
+    "location": "",
+    "event_date": "2027-01-01",
+    "next_review": "2027-01-31",
+    "tags": [
+      "欧州中央銀行",
+      "政策金利",
+      "ユーロ圏"
+    ],
+    "published": true,
+    "status": "published",
+    "source_type": "manual",
+    "published_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "canonical_url": "/germany/ja/events/news/ecb-december-2026-rate-rise-germany-savings-mortgages/",
+    "official_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "image": "/assets/img/living/bank-account-germany.webp",
+    "image_alt": "ドイツの銀行窓口で口座開設について相談する日本人の住民",
+    "image_caption": "AI生成の編集イメージ。ドイツの銀行窓口で口座開設について相談する日本人の住民。",
+    "image_credit": "J-Connect",
+    "url": "/germany/ja/events/news/ecb-december-2026-rate-rise-germany-savings-mortgages/",
+    "markdown_path": "/content/events/news/ecb-december-2026-rate-rise-germany-savings-mortgages.md",
+    "home_visible": false,
+    "home_order": 9919,
+    "hub_visible": true,
+    "search_visible": true,
+    "sitemap_visible": true,
+    "disclaimer_type": "news_explainer",
+    "review": {
+      "status": "reviewed",
+      "reviewed_by": "J-Connect編集部（欧州中央銀行・2026年12月17日の金融政策決定、欧州中央銀行・主要政策金利と適用日の一覧などで対象・用語・日程と図の内容を確認）",
+      "last_reviewed_at": "2027-01-01",
+      "next_review_due": "2027-01-31"
     }
   }
 ]

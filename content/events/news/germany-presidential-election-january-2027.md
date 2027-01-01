@@ -37,10 +37,11 @@ updated_at: "2027-01-01"
 last_verified: "2027-01-01"
 canonical_url: "/germany/ja/events/news/germany-presidential-election-january-2027/"
 official_url: "https://www.bundestag.de/parlament/aufgaben/bundesversammlung/wahl-des-bundespraesidenten-250722"
-image: "/assets/img/living/berlin-weekend-trip.webp"
-image_alt: "共和国広場から国会議事堂の石の正面とガラスのドームを望む"
-image_caption: "国会議事堂を西から見たところ。石柱の上にガラスのドームが重なります。写真は見学者入口の移転前の2021年撮影です。"
-image_credit: "Jörg Braukmann / Wikimedia Commons / CC BY-SA 4.0"
+image: "/assets/img/events/n067.webp"
+image_alt: "連邦議会本会議場の青い議席"
+image_caption: "ベルリンの国会議事堂にある連邦議会の本会議場。半円形に青い議席が並ぶ（2022年4月撮影）。"
+image_credit: "Gerd Eichmann / Wikimedia Commons / CC BY 4.0"
+hero_aspect_ratio: "original"
 ---
 # ドイツの大統領選は1月30日　投票する1,260人と「631票」の意味
 
@@ -113,6 +114,8 @@ image_credit: "Jörg Braukmann / Wikimedia Commons / CC BY-SA 4.0"
 
 連邦議会が紹介している州代表の中には、元首相アンゲラ・メルケル氏の名前があります。政治の第一線を退いたあとも首相経験者には大統領を選ぶ特別な権利があるのか、と読みたくなるところです。今回メルケル氏が参加できる理由は、州議会から選ばれたことにあります。
 
+![1954年の大統領選で会場に集まった選挙人](/assets/images/events/january-27/n067-03.webp "1954年7月17日、西ベルリンで連邦大統領を選ぶために集まった第2回連邦会議の出席者。")
+
 テレビの司会者ギュンター・ヤウホ氏、作家カロリーネ・ヴァール氏、車いすバスケットボール選手エディナ・ミュラー氏も、連邦議会が州側の参加者として紹介した人たちです。議場の映像に俳優や選手が映ったときには、来賓席の招待客か、投票権を持つ代表かで、その人がそこにいる意味は大きく違います。
 
 州議会のサイトで名簿を探すときは、州名に「18. Bundesversammlung」と「gewählte Mitglieder」を添えて検索してみてください。選出された人の一覧に続いてErsatzmitgliederという見出しがある場合、そこから下は交代要員です。両方を足して定数と比べると、地元の枠を超えるように見えてしまいます。
@@ -180,6 +183,8 @@ Die gewählte Person hat erklärt, die Wahl anzunehmen.
 ## 1月に決まって、3月に引き継ぐ理由
 
 現職のフランク＝ヴァルター・シュタインマイヤー大統領の任期は、2027年3月18日が終わるところまでです。基本法は、通常の任期満了に先立って遅くとも30日前には連邦会議を開くよう定めています。連邦議会が示した今回の期限は2月16日。年明けの1月30日は、その期限に先立って選ばれた開催日です。
+
+![ドイツ連邦大統領の公邸、ベルリンのベルビュー宮殿（2013年9月撮影）。](/assets/images/events/january-27/n067-02.webp "ドイツ連邦大統領の公邸、ベルリンのベルビュー宮殿（2013年9月撮影）。")
 
 選挙のあとには、当選者が就任を引き受ける手続きがあります。選挙法では、連邦議会議長が当選者に結果を伝え、2日以内に返答するよう求めます。この期間中に意思表示がなければ辞退した扱いになります。中継で当選者がその場ですぐに引き受ければ、2日間の待ち時間が別に置かれることはありません。
 

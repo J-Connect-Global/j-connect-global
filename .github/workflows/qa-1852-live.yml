@@ -1,0 +1,160 @@
+name: QA only - PR 1852 live verification (do not merge)
+on:
+  push:
+    branches: [qa/pages-1852-live-20270102]
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Confirm exact deployed main and inventory stored audio (no generation)
+        run: |
+          set -eu
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = 0a4a399ff16110b2c7540151eb468d381d2fda8e
+          git fetch --no-tags --depth=1 origin ba0b8f29abed1f0bd99ff508779990b1c3704270
+          git fetch --no-tags --depth=1 origin refs/heads/german-audio-store
+          git worktree add --detach "$RUNNER_TEMP/audio" FETCH_HEAD
+          git -C "$RUNNER_TEMP/audio" rev-parse HEAD
+          python3 scripts/german-audio.py plan --store "$RUNNER_TEMP/audio" | tee "$RUNNER_TEMP/plan.jsonl"
+          tail -1 "$RUNNER_TEMP/plan.jsonl" | jq -e '.clips == 37557 and .missing == 0 and .characters == 0 and .migration_characters == 0'
+          python3 - <<'PY'
+          import json, runpy, os
+          from pathlib import Path
+          m = runpy.run_path('scripts/german-audio.py')
+          entries = m['inventory'](include_existing_advanced=True)
+          Path(os.environ['RUNNER_TEMP'], 'expected-catalog.json').write_text(json.dumps({k:v[0] for k,v in entries.items()}, ensure_ascii=False))
+          PY
+      - name: Verify live manifest, entire catalogue and all MP3 bytes
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { createHash } from 'node:crypto';
+          import { join } from 'node:path';
+          const origin='https://j-connect-global.com';
+          const expected='0a4a399ff16110b2c7540151eb468d381d2fda8e';
+          const tmp=process.env.RUNNER_TEMP;
+          async function get(url) {
+            let error;
+            for(let attempt=0;attempt<4;attempt++){
+              try{
+                const r=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(30000)});
+                if(r.status!==200) throw Error('HTTP '+r.status+' '+url);
+                return {bytes:Buffer.from(await r.arrayBuffer()),type:r.headers.get('content-type')||''};
+              }catch(e){error=e;if(attempt<3)await new Promise(r=>setTimeout(r,1000*2**attempt));}
+            }
+            throw error;
+          }
+          async function manifest(){
+            const m=JSON.parse((await get(origin+'/deployment-manifest.json')).bytes.toString());
+            assert.equal(m.commit_sha,expected);
+            console.log('Live deployment SHA '+m.commit_sha);
+          }
+          await manifest();
+          const raw=(await get(origin+'/assets/audio/de/catalog.js')).bytes.toString();
+          const match=raw.match(/^window\.JCGermanClips = (\{[^\n]*\});\r?\n/);
+          assert.ok(match,'Live catalogue format');
+          const catalog=JSON.parse(match[1]);
+          const wanted=JSON.parse(await readFile(join(tmp,'expected-catalog.json'),'utf8'));
+          assert.deepEqual(catalog,wanted,'All catalogue mappings must match exact source inventory');
+          const ids=[...new Set(Object.values(catalog))];
+          assert.equal(ids.length,37557);
+          let i=0,checked=0,bytes=0;
+          const hash=b=>createHash('sha256').update(b).digest('hex');
+          await Promise.all(Array.from({length:12},async()=>{
+            while(i<ids.length){
+              const id=ids[i++];
+              assert.match(id,/^[a-f0-9]{32}$/);
+              const file=id+'.mp3';
+              const original=await readFile(join(tmp,'audio',file));
+              const live=await get(origin+'/assets/audio/de/'+file);
+              assert.match(live.type,/^audio\/(?:mpeg|mp3|x-mpeg)(?:;|$)/i);
+              assert.equal(live.bytes.length,original.length,file+' length');
+              assert.equal(hash(live.bytes),hash(original),file+' SHA256');
+              bytes+=live.bytes.length;
+              if(++checked%1000===0)console.log('Live MP3 verified '+checked+'/'+ids.length);
+            }
+          }));
+          assert.equal(checked,37557);
+          assert.equal(bytes,386562912);
+          console.log('LIVE AUDIO PASS: '+checked+' MP3, '+bytes+' bytes, all catalogue mappings '+Object.keys(catalog).length+', exact SHA-256.');
+          await manifest();
+          JS
+      - name: Install pinned browser test dependencies
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+      - name: Live Japanese and English images and recorded audio at PC and mobile sizes
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from 'playwright';
+          const origin='https://j-connect-global.com';
+          const mirror='https://jconnect-media-germany.pages.dev';
+          const browser=await chromium.launch({args:['--autoplay-policy=no-user-gesture-required']});
+          try {
+            for(const lang of ['ja','en'])for(const width of [390,1440]){
+              const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:'block'});
+              await context.addInitScript(()=>{
+                localStorage.setItem('jconnect_cookie_consent','denied');
+                if(window.speechSynthesis) window.speechSynthesis.speak=()=>{throw Error('No speech fallback allowed in recorded playback QA');};
+              });
+              await context.route('**/*',route=>{
+                const url=new URL(route.request().url());
+                return ['GET','HEAD'].includes(route.request().method())&&[origin,mirror].includes(url.origin)
+                  ? route.continue():route.abort();
+              });
+              const p=await context.newPage();
+              const media=[];
+              p.on('response',r=>{if(r.url().includes('/assets/audio/de/')&&r.url().endsWith('.mp3'))media.push({url:r.url(),status:r.status()});});
+              const article=origin+'/germany/'+lang+'/events/cologne-christmas-markets-2026-guide/';
+              const resp=await p.goto(article,{waitUntil:'domcontentloaded'});
+              assert.ok(resp.ok());
+              assert.equal(await p.locator('link[rel="canonical"]').getAttribute('href'),article);
+              const og=await p.locator('meta[property="og:image"]').getAttribute('content');
+              assert.equal(new URL(og,origin).origin,origin);
+              const zoom=p.locator('a.article-inline-image-zoom[href^="'+mirror+'"]:visible').first();
+              await zoom.waitFor({state:'visible',timeout:30000});
+              await zoom.scrollIntoViewIfNeeded();
+              const src=await zoom.getAttribute('href');
+              await zoom.click();
+              const dialog=p.locator('#jc-article-image-dialog[open]');
+              await dialog.waitFor({state:'visible'});
+              await p.waitForFunction(()=>{const img=document.querySelector('#jc-article-image-dialog img');return img?.complete&&img.naturalWidth>0&&!img.hidden;});
+              assert.equal(await dialog.locator('img').getAttribute('src'),src);
+              await p.keyboard.press('Escape');
+              await dialog.waitFor({state:'hidden'});
+              assert.equal(p.url(),article);
+              console.log('LIVE IMAGE PASS '+lang+' '+width+'px');
+              const lesson=origin+'/germany/'+lang+'/learn-german/christmas-market-phrases/';
+              const lr=await p.goto(lesson,{waitUntil:'domcontentloaded'});
+              assert.ok(lr.ok());
+              await p.waitForFunction(()=>window.JCGermanAudio?.hasClips&&window.JCGermanClips);
+              for(const role of ['standard','dialogue']){
+                const result=await p.evaluate(async role=>{
+                  const [key,id]=Object.entries(window.JCGermanClips).filter(([k])=>k.startsWith(role+':')).sort((a,b)=>a[0].length-b[0].length)[0];
+                  await new Promise((resolve,reject)=>{
+                    const timer=setTimeout(()=>reject(Error('recorded playback timeout')),20000);
+                    window.JCGermanAudio.play(key.slice(role.length+1),{own:role==='dialogue',ended:()=>{clearTimeout(timer);resolve();},failed:()=>{clearTimeout(timer);reject(Error('recorded playback failed'));}});
+                  });
+                  return id;
+                },role);
+                assert.ok(media.some(x=>x.url.endsWith('/'+result+'.mp3')&&[200,206].includes(x.status)));
+                console.log('LIVE RECORDED PLAYBACK PASS '+lang+' '+width+'px '+role);
+              }
+              await context.close();
+            }
+          } finally {await browser.close();}
+          JS
+      - name: Ensure main and live manifest still match
+        run: |
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = 0a4a399ff16110b2c7540151eb468d381d2fda8e
+          node --input-type=module -e "const r=await fetch('https://j-connect-global.com/deployment-manifest.json'); if(!r.ok||(await r.json()).commit_sha!=='0a4a399ff16110b2c7540151eb468d381d2fda8e') process.exit(1); console.log('Final live manifest and main match')"

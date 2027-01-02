@@ -1,4 +1,5 @@
 import { parse, serialize } from "parse5";
+import { parse as parseJavaScript } from "acorn";
 import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
@@ -175,6 +176,26 @@ export async function compactStagedArticles(siteDir) {
   console.log("Staged article indentation: " + count + " pages, " + saved + " bytes saved.");
 }
 
+// Only trim indentation in the two media-related scripts, and keep the result
+// only if Acorn proves the parsed program (including literal values) is identical.
+export function trimMediaScriptIndentation(source) {
+  const compact = source.replace(/^[ \t]+/gm, "");
+  const ast = text => JSON.stringify(parseJavaScript(text, { ecmaVersion: "latest", sourceType: "script" }),
+    (key, value) => key === "start" || key === "end" ? undefined : value);
+  try { return ast(source) === ast(compact) ? compact : source; }
+  catch { return source; }
+}
+
+async function compactStagedMediaScripts(siteDir) {
+  for (const name of ["article-analytics.js", "article-image-lightbox.js"]) {
+    const file = path.join(siteDir, "assets/js", name);
+    if (!await existsType(file, "file")) continue;
+    const source = await readFile(file, "utf8");
+    const compact = trimMediaScriptIndentation(source);
+    if (compact.length < source.length) await writeFile(file, compact, "utf8");
+  }
+}
+
 export async function buildPagesArtifact({
   siteDir = path.join(rootDir, "_site"),
   now = new Date(),
@@ -223,6 +244,7 @@ export async function buildPagesArtifact({
   await publishAdvertising(resolvedSite, englishRelease.enabled, { preview });
   await compactStagedArticles(resolvedSite);
   await compactStagedDiagrams(resolvedSite);
+  await compactStagedMediaScripts(resolvedSite);
   await checkEditorialLanguage(path.join(rootDir, "content"));
   await checkEditorialLanguage(resolvedSite);
   return { siteDir: resolvedSite, commitSha: resolvedCommitSha, ...generated };

@@ -339,9 +339,17 @@ jobs:
       - name: Report editorial freshness
         run: node scripts/report-content-freshness.mjs --github-summary
 
-      - name: Report staged Pages size before upload
-        continue-on-error: true
-        run: node scripts/report-pages-size.mjs _site
+      - name: Verify pinned static media mirror and offload matching staged images
+        run: node scripts/pages-media.mjs offload --site _site
+
+      - name: Verify externalized artifact SEO
+        run: node scripts/validate-production-seo.mjs --site-dir _site --github-summary
+
+      - name: Confirm every staged MP3 is byte-identical to the audio store
+        run: node scripts/verify-pages-audio.mjs _site "$RUNNER_TEMP/german-audio-store"
+
+      - name: Enforce staged Pages size before upload
+        run: node scripts/report-pages-size.mjs _site --enforce
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5

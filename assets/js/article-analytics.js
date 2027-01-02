@@ -35,7 +35,9 @@
   function publicImagePath(image) {
     // Keep distinct mobile/desktop art but group responsive sizes of the same art.
     const url = new URL(image.currentSrc || image.src, location.origin);
-    if (url.origin !== location.origin || !/^\/assets\/(?:img|images)\//.test(url.pathname)) return "";
+    const local = url.origin === location.origin && /^\/assets\/(?:img|images)\//.test(url.pathname);
+    const mirror = url.origin === "https://jconnect-media-germany.pages.dev" && /^\/assets\/images\/(?:events|living)\/.+\.webp$/i.test(url.pathname);
+    if (!local && !mirror) return "";
     if (image.classList.contains("is-fallback-image") || url.pathname.includes("/placeholders/")) return "";
     return url.pathname.replace(/-\d+w(?=\.webp$)/, "");
   }

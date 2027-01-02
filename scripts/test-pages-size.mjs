@@ -1,16 +1,18 @@
 import assert from 'node:assert/strict';
-import { mkdir, mkdtemp, readFile, rm, symlink, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, rm, symlink, truncate, writeFile } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { formatPagesSize, measurePages, nearLimit, referenceBytes } from './report-pages-size.mjs';
+import { formatPagesSize, measurePages, nearLimit, referenceBytes, exceedsLimit } from './report-pages-size.mjs';
 
 const root = await mkdtemp(join(tmpdir(), 'jc-size-'));
 try {
-  assert.equal(nearLimit(949_999_999), false);
-  assert.equal(nearLimit(950_000_000), true);
+  assert.equal(nearLimit(899_999_999), false);
+  assert.equal(nearLimit(900_000_000), true);
   assert.equal(nearLimit(referenceBytes + 1), true);
+  assert.equal(exceedsLimit(referenceBytes), false);
+  assert.equal(exceedsLimit(referenceBytes + 1), true);
   const site = join(root, 'site');
   await mkdir(join(site, 'nested'), { recursive: true });
   await assert.rejects(measurePages(site), /Empty/);
@@ -29,6 +31,13 @@ try {
   });
   assert.equal(await readFile(summary, 'utf8'), formatPagesSize(totals));
   assert.doesNotMatch(output, /::warning|sample\.mp3|a\.WEBP/);
+  const sparse = join(site, 'oversize.bin');
+  await writeFile(sparse, '');
+  await truncate(sparse, referenceBytes);
+  assert.throws(() => execFileSync(process.execPath, [cli, site, '--enforce'], {
+    env: { ...process.env, GITHUB_STEP_SUMMARY: '' }, stdio: 'pipe', encoding: 'utf8'
+  }), /Publication blocked/);
+  await rm(sparse);
   if (process.platform !== 'win32') {
     await symlink(root, join(site, 'loop'));
     await assert.rejects(measurePages(site), /non-regular/);

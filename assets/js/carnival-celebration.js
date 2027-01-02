@@ -10,6 +10,7 @@
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'carnival-celebration-button';
+  button.id = 'jccb';
   button.textContent = labels.play;
   button.hidden = motion.matches;
   actions.append(button);
@@ -50,20 +51,25 @@
     if (active || motion.matches || document.hidden) return;
     const layer = document.createElement('div');
     layer.className = 'carnival-celebration-layer';
+    layer.id = 'jccl';
     const veil = document.createElement('div');
     veil.className = 'carnival-celebration-veil';
+    veil.id = 'jccv';
     veil.setAttribute('aria-hidden', 'true');
     const canvas = document.createElement('canvas');
     canvas.className = 'carnival-celebration-canvas';
+    canvas.id = 'jccc';
     canvas.setAttribute('aria-hidden', 'true');
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
     const greeting = document.createElement('div');
     greeting.className = 'carnival-celebration-greeting';
+    greeting.id = 'jccg';
     greeting.setAttribute('aria-hidden', 'true');
     greeting.hidden = true;
     const title = document.createElement('div');
     title.className = 'carnival-celebration-title';
+    title.id = 'jcct';
     for (const word of ['ALAAF!', 'HELAU!']) {
       const span = document.createElement('span');
       span.textContent = word;
@@ -71,11 +77,13 @@
     }
     const year = document.createElement('div');
     year.className = 'carnival-celebration-year';
+    year.id = 'jccy';
     year.textContent = 'KARNEVAL 2027';
     greeting.append(title, year);
     const dismiss = document.createElement('button');
     dismiss.type = 'button';
     dismiss.className = 'carnival-celebration-dismiss';
+    dismiss.id = 'jccd';
     dismiss.textContent = labels.stop;
     dismiss.addEventListener('click', () => { stop(); button.focus({ preventScroll: true }); });
     layer.append(veil, canvas, greeting, dismiss);

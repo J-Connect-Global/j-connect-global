@@ -7,7 +7,7 @@ permissions:
 jobs:
   verify-live:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
         with:
@@ -18,7 +18,11 @@ jobs:
       - name: Confirm exact deployed main and inventory stored audio (no generation)
         run: |
           set -eu
-          test "$(git ls-remote origin refs/heads/main | cut -f1)" = 0a4a399ff16110b2c7540151eb468d381d2fda8e
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = ab05f6cc3619481ae0a2e033d95abcc3861d6924
+          git fetch --no-tags --depth=1 origin ab05f6cc3619481ae0a2e033d95abcc3861d6924
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = ab05f6cc3619481ae0a2e033d95abcc3861d6924
+          node scripts/verify-deployment-sha.mjs --expected-sha ab05f6cc3619481ae0a2e033d95abcc3861d6924 --url https://j-connect-global.com/deployment-manifest.json --attempts 6 --delay-ms 10000
           git fetch --no-tags --depth=1 origin ba0b8f29abed1f0bd99ff508779990b1c3704270
           git fetch --no-tags --depth=1 origin refs/heads/german-audio-store
           git worktree add --detach "$RUNNER_TEMP/audio" FETCH_HEAD
@@ -32,62 +36,6 @@ jobs:
           entries = m['inventory'](include_existing_advanced=True)
           Path(os.environ['RUNNER_TEMP'], 'expected-catalog.json').write_text(json.dumps({k:v[0] for k,v in entries.items()}, ensure_ascii=False))
           PY
-      - name: Verify live manifest, entire catalogue and all MP3 bytes
-        run: |
-          node --input-type=module <<'JS'
-          import assert from 'node:assert/strict';
-          import { readFile } from 'node:fs/promises';
-          import { createHash } from 'node:crypto';
-          import { join } from 'node:path';
-          const origin='https://j-connect-global.com';
-          const expected='0a4a399ff16110b2c7540151eb468d381d2fda8e';
-          const tmp=process.env.RUNNER_TEMP;
-          async function get(url) {
-            let error;
-            for(let attempt=0;attempt<4;attempt++){
-              try{
-                const r=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(30000)});
-                if(r.status!==200) throw Error('HTTP '+r.status+' '+url);
-                return {bytes:Buffer.from(await r.arrayBuffer()),type:r.headers.get('content-type')||''};
-              }catch(e){error=e;if(attempt<3)await new Promise(r=>setTimeout(r,1000*2**attempt));}
-            }
-            throw error;
-          }
-          async function manifest(){
-            const m=JSON.parse((await get(origin+'/deployment-manifest.json')).bytes.toString());
-            assert.equal(m.commit_sha,expected);
-            console.log('Live deployment SHA '+m.commit_sha);
-          }
-          await manifest();
-          const raw=(await get(origin+'/assets/audio/de/catalog.js')).bytes.toString();
-          const match=raw.match(/^window\.JCGermanClips = (\{[^\n]*\});\r?\n/);
-          assert.ok(match,'Live catalogue format');
-          const catalog=JSON.parse(match[1]);
-          const wanted=JSON.parse(await readFile(join(tmp,'expected-catalog.json'),'utf8'));
-          assert.deepEqual(catalog,wanted,'All catalogue mappings must match exact source inventory');
-          const ids=[...new Set(Object.values(catalog))];
-          assert.equal(ids.length,37557);
-          let i=0,checked=0,bytes=0;
-          const hash=b=>createHash('sha256').update(b).digest('hex');
-          await Promise.all(Array.from({length:12},async()=>{
-            while(i<ids.length){
-              const id=ids[i++];
-              assert.match(id,/^[a-f0-9]{32}$/);
-              const file=id+'.mp3';
-              const original=await readFile(join(tmp,'audio',file));
-              const live=await get(origin+'/assets/audio/de/'+file);
-              assert.match(live.type,/^audio\/(?:mpeg|mp3|x-mpeg)(?:;|$)/i);
-              assert.equal(live.bytes.length,original.length,file+' length');
-              assert.equal(hash(live.bytes),hash(original),file+' SHA256');
-              bytes+=live.bytes.length;
-              if(++checked%1000===0)console.log('Live MP3 verified '+checked+'/'+ids.length);
-            }
-          }));
-          assert.equal(checked,37557);
-          assert.equal(bytes,386562912);
-          console.log('LIVE AUDIO PASS: '+checked+' MP3, '+bytes+' bytes, all catalogue mappings '+Object.keys(catalog).length+', exact SHA-256.');
-          await manifest();
-          JS
       - name: Install pinned browser test dependencies
         run: |
           npm ci --ignore-scripts
@@ -154,7 +102,83 @@ jobs:
             }
           } finally {await browser.close();}
           JS
+      - name: Verify live manifest, entire catalogue and all MP3 bytes
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile } from 'node:fs/promises';
+          import { createHash } from 'node:crypto';
+          import { join } from 'node:path';
+          const origin='https://j-connect-global.com';
+          const expected='ab05f6cc3619481ae0a2e033d95abcc3861d6924';
+          const tmp=process.env.RUNNER_TEMP;
+          // One worker, at most 2.5 requests per second, no rate-limit bypass.
+          const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+          let nextRequestAt=0, throttles=0;
+          async function get(url) {
+            let error;
+            for(let attempt=0;attempt<4;attempt++){
+              await sleep(Math.max(0,nextRequestAt-Date.now()));
+              nextRequestAt=Date.now()+400;
+              let r;
+              try { r=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(30000)}); }
+              catch(e){error=e;if(attempt<3)await sleep(2000*2**attempt);continue;}
+              if(r.status===429){
+                const header=r.headers.get('retry-after');
+                const seconds=header&&/^\d+$/.test(header)?Number(header)*1000:Date.parse(header||'')-Date.now();
+                const wait=Math.max(120000,Number.isFinite(seconds)?seconds:0);
+                await r.body?.cancel();
+                if(++throttles>2||attempt===3||wait>900000)throw Error('Rate limit persists; stopping verification without bypass: '+url);
+                nextRequestAt=Math.max(nextRequestAt,Date.now()+wait);
+                console.warn('HTTP 429: respecting Retry-After; pausing verification for '+Math.ceil(wait/1000)+' seconds');
+                error=Error('HTTP 429 '+url);
+                continue;
+              }
+              if([500,502,503,504].includes(r.status)){
+                error=Error('HTTP '+r.status+' '+url);
+                await r.body?.cancel();
+                if(attempt<3)await sleep(10000*2**attempt);
+                continue;
+              }
+              if(r.status!==200){await r.body?.cancel();throw Error('HTTP '+r.status+' '+url);}
+              try{return {bytes:Buffer.from(await r.arrayBuffer()),type:r.headers.get('content-type')||''};}
+              catch(e){error=e;if(attempt<3)await sleep(2000*2**attempt);}
+            }
+            throw error;
+          }
+          async function manifest(){
+            const m=JSON.parse((await get(origin+'/deployment-manifest.json')).bytes.toString());
+            assert.equal(m.commit_sha,expected);
+            console.log('Live deployment SHA '+m.commit_sha);
+          }
+          await manifest();
+          const raw=(await get(origin+'/assets/audio/de/catalog.js')).bytes.toString();
+          const match=raw.match(/^window\.JCGermanClips = (\{[^\n]*\});\r?\n/);
+          assert.ok(match,'Live catalogue format');
+          const catalog=JSON.parse(match[1]);
+          const wanted=JSON.parse(await readFile(join(tmp,'expected-catalog.json'),'utf8'));
+          assert.deepEqual(catalog,wanted,'All catalogue mappings must match exact source inventory');
+          const ids=[...new Set(Object.values(catalog))];
+          assert.equal(ids.length,37557);
+          let checked=0,bytes=0;
+          const hash=b=>createHash('sha256').update(b).digest('hex');
+          for(const id of ids){
+              assert.match(id,/^[a-f0-9]{32}$/);
+              const file=id+'.mp3';
+              const original=await readFile(join(tmp,'audio',file));
+              const live=await get(origin+'/assets/audio/de/'+file);
+              assert.match(live.type,/^audio\/(?:mpeg|mp3|x-mpeg)(?:;|$)/i);
+              assert.equal(live.bytes.length,original.length,file+' length');
+              assert.equal(hash(live.bytes),hash(original),file+' SHA256');
+              bytes+=live.bytes.length;
+              if(++checked%1000===0)console.log('Live MP3 verified '+checked+'/'+ids.length);
+          }
+          assert.equal(checked,37557);
+          assert.equal(bytes,386562912);
+          console.log('LIVE AUDIO PASS: '+checked+' MP3, '+bytes+' bytes, all catalogue mappings '+Object.keys(catalog).length+', exact SHA-256.');
+          await manifest();
+          JS
       - name: Ensure main and live manifest still match
         run: |
-          test "$(git ls-remote origin refs/heads/main | cut -f1)" = 0a4a399ff16110b2c7540151eb468d381d2fda8e
-          node --input-type=module -e "const r=await fetch('https://j-connect-global.com/deployment-manifest.json'); if(!r.ok||(await r.json()).commit_sha!=='0a4a399ff16110b2c7540151eb468d381d2fda8e') process.exit(1); console.log('Final live manifest and main match')"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = ab05f6cc3619481ae0a2e033d95abcc3861d6924
+          node --input-type=module -e "const r=await fetch('https://j-connect-global.com/deployment-manifest.json'); if(!r.ok||(await r.json()).commit_sha!=='ab05f6cc3619481ae0a2e033d95abcc3861d6924') process.exit(1); console.log('Final live manifest and main match')"

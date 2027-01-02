@@ -12,6 +12,8 @@
 
 ## 定期運用
 
+manifest・ミラー検証スクリプトを変更した PR は `Verify Pages media snapshot` で全件の HTTP/SHA-256 検証を実行する。日常の記事変更はこの全件照合を新規起動しない。
+
 本番ビルドは固定 manifest の SHA-256 と画像バイトを照合し、offload 対象の実 HTTP 応答をサンプリング。manifest 不一致・応答不正・音声 SHA 不一致・総容量超過なら公開しない。Cloudflare 独立静的サイトに Functions は追加しない。固定スナップショットは自動で更新しないため、日々の main push が Cloudflare の build quota を消費しない。容量の余裕が減ったときは、古い画像を残したまま新しい静的スナップショットを検証し、新しい pinned manifest に切り替えてから本体公開。既存 URL の付替えは別途互換性を確認する。
 
 ```

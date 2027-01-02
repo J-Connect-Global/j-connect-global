@@ -162,6 +162,7 @@ export async function verifyMirror(origin, records, all = false) {
       const data = Buffer.from(await response.arrayBuffer());
       if (data.length !== rec.bytes || sha(data) !== rec.sha256) throw Error(`Media bytes mismatch ${rec.path}`);
       checked++;
+      if (all && checked % 250 === 0) console.log(`Verified ${checked}/${sorted.length} image responses.`);
     }
   }
   await Promise.all(Array.from({ length: 8 }, worker));

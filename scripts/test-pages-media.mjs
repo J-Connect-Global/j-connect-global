@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { mkdtemp, mkdir, writeFile, readFile, rm, stat } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { parseManifest, planOffload, applyOffload, MEDIA_ORIGIN, makeSnapshot } from './pages-media.mjs';
+import { parseManifest, planOffload, applyOffload, MEDIA_ORIGIN, makeSnapshot, verifyMirror } from './pages-media.mjs';
 import { verifyPagesAudio } from './verify-pages-audio.mjs';
 import { trimMediaScriptIndentation } from './build-pages-artifact.mjs';
 
@@ -48,6 +48,19 @@ try {
   const snapshot = await makeSnapshot(snapshotRoot, path.join(snapshotRoot, '_media'));
   assert.equal(parseManifest(snapshot).size, 1);
   assert.deepEqual(await readFile(path.join(snapshotRoot, '_media', '.' + prefix + 'one.webp')), image);
+
+  // Transient CDN errors are retried, but a successful response must contain the exact bytes.
+  const realFetch = globalThis.fetch;
+  try {
+    let calls = 0;
+    globalThis.fetch = async () => ++calls === 1
+      ? new Response('temporary error', {status: 503})
+      : new Response(image, {headers: {'content-type': 'image/webp'}});
+    await verifyMirror(MEDIA_ORIGIN, new Map([[records[0].path, records[0]]]), true);
+    assert.equal(calls, 2);
+    globalThis.fetch = async () => new Response('different bytes', {headers: {'content-type': 'image/webp'}});
+    await assert.rejects(verifyMirror(MEDIA_ORIGIN, new Map([[records[0].path, records[0]]]), true), /Media bytes mismatch/);
+  } finally { globalThis.fetch = realFetch; }
 
   const store = path.join(tmp, 'store'), audioDir = path.join(site, 'assets/audio/de'), id = 'a'.repeat(32), mp3 = id + '.mp3';
   await put(path.join(audioDir, 'catalog.js'), `window.JCGermanClips = {"standard:Hallo":"${id}"};\nwindow.JCGermanAudioEndpoint = "";\n`);

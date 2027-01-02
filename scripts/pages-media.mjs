@@ -157,10 +157,25 @@ export async function verifyMirror(origin, records, all = false) {
   async function worker() {
     while (true) {
       const rec = subset.pop(); if (!rec) return;
-      const response = await fetch(origin + rec.path, { redirect: 'error', signal: AbortSignal.timeout(30_000) });
-      if (!response.ok || !response.headers.get('content-type')?.toLowerCase().startsWith('image/webp')) throw Error(`Media HTTP/type mismatch ${rec.path}`);
-      const data = Buffer.from(await response.arrayBuffer());
-      if (data.length !== rec.bytes || sha(data) !== rec.sha256) throw Error(`Media bytes mismatch ${rec.path}`);
+      // A transient CDN or network error must not cause a false pass or an
+      // immediate publish failure. Retry a bounded number of times; never
+      // accept different bytes or an unapproved response.
+      let error;
+      for (let attempt = 0; attempt < 3; attempt++) {
+        try {
+          const response = await fetch(origin + rec.path, { redirect: 'error', signal: AbortSignal.timeout(30_000) });
+          const type = response.headers.get('content-type') || '';
+          if (!response.ok || !type.toLowerCase().startsWith('image/webp')) throw Error(`Media HTTP/type mismatch ${rec.path} (${response.status}, ${type})`);
+          const data = Buffer.from(await response.arrayBuffer());
+          if (data.length !== rec.bytes || sha(data) !== rec.sha256) throw Error(`Media bytes mismatch ${rec.path}`);
+          error = undefined;
+          break;
+        } catch (e) {
+          error = e;
+          if (attempt < 2) await new Promise(resolve => setTimeout(resolve, 750 * 2 ** attempt));
+        }
+      }
+      if (error) throw error;
       checked++;
       if (all && checked % 250 === 0) console.log(`Verified ${checked}/${sorted.length} image responses.`);
     }

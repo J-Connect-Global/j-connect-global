@@ -5,6 +5,10 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { parseManifest, planOffload, applyOffload, MEDIA_ORIGIN, makeSnapshot } from './pages-media.mjs';
 import { verifyPagesAudio } from './verify-pages-audio.mjs';
+import { trimMediaScriptIndentation } from './build-pages-artifact.mjs';
+
+assert.equal(trimMediaScriptIndentation('function f(){\n  return true;\n}'), 'function f(){\nreturn true;\n}');
+assert.equal(trimMediaScriptIndentation('const s = `x\n  y`;'), 'const s = `x\n  y`;');
 
 const tmp = await mkdtemp(path.join(tmpdir(), 'jconnect-media-test-'));
 const site = path.join(tmp, 'site');

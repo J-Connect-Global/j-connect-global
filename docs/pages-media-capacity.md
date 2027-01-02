@@ -5,7 +5,7 @@
 ## 初回セットアップ（認証はオーナー承認必須）
 
 - Cloudflare Pages Free、独立した静的画像プロジェクト `jconnect-media-germany`。R2・Workers Functions・有料契約なし。Cloudflare Git 連携の権限は当該リポジトリだけ。既存の広告プレビュー用 token/project は絶対に流用しない。
-- 固定画像スナップショット用の専用 Git ブランチを作り、Cloudflare Pages の production branch に指定する。Build command `node scripts/pages-media.mjs snapshot`、Build output directory `_media`、Framework preset None。PR/main は Cloudflare に自動公開しない（preview builds を無効にする）。`_media` に公開済み WebP と manifest と index/404 だけを作る。音声、HTML 教材、管理画面、環境変数や秘密情報はコピーしない。
+- 固定画像スナップショット用の専用 Git ブランチを作り、Cloudflare Pages の production branch に指定する。Build command `test "$(git rev-parse HEAD)" = ef17f017aa5b414751d17f8b2042e95157b6a866 && node scripts/pages-media.mjs snapshot`（初期固定 SHA。スナップショット更新時のみ明示変更）、Build output directory `_media`、Framework preset None。PR/main は Cloudflare に自動公開しない（preview builds を無効にする）。`_media` に公開済み WebP と manifest と index/404 だけを作る。音声、HTML 教材、管理画面、環境変数や秘密情報はコピーしない。
 - `content/quality-baselines/pages-media.json` は固定した origin と manifest SHA-256。これはローカル作成時の値なので、**初回本番移行前に** `node scripts/pages-media.mjs verify --all` で実際の HTTPS 応答を全件バイト照合する。CF Free の 20,000 ファイルと 25 MiB/ファイル制限を超える snapshot は生成しない。
 - 本体のビルド・既存 SEO 検証後に、ステージ済みの画像のみ選択的に offload する。対象は明示参照があり、固定 manifest と完全一致する `assets/images/events` と `assets/images/living` 配下 WebP。元の Git ファイルは残し、未参照・相対/曖昧参照・SVG 内参照・SNS メタデータ参照・変更された画像は保護する。新しい画像はローカルのまま。画像の URL は選択したものだけ鏡の HTTPS URL へ書換。既存の画像 URL への直接外部リンクは別途移行計画が必要（GitHub Pages 側は HTTP リダイレクトを設定できない）。本体 DNS の変更は前提としない。
 - 初回は画像の全件 HTTP/SHA-256 検証、実ステージ容量、SEO、画像と拡大表示、日英記事、PC/スマホの固定教材再生を確認し、承認後のみ main をマージする。旧公開を残して失敗を診断する。

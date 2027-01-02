@@ -6,7 +6,7 @@ const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..")
 const IMAGE_ROOTS = [path.join("assets", "img"), path.join("assets", "images")];
 const IMAGE_EXTENSIONS = new Set([".avif", ".gif", ".jpeg", ".jpg", ".png", ".webp"]);
 const TEXT_EXTENSIONS = new Set([".css", ".html", ".js", ".json", ".mjs"]);
-const SKIPPED_DIRECTORIES = new Set([".git", "_site", "node_modules", "playwright-report", "test-results"]);
+const SKIPPED_DIRECTORIES = new Set([".git", "_site", "_media", "_preview", "node_modules", "playwright-report", "test-results"]);
 
 function read24LE(buffer, offset) {
   return buffer[offset] | (buffer[offset + 1] << 8) | (buffer[offset + 2] << 16);

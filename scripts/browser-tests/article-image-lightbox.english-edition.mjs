@@ -272,3 +272,35 @@ test('Article viewer assets are not loaded by the events listing', async ({page}
   await expect(page.locator('#jc-article-image-dialog')).toHaveCount(0);
   expect(viewerRequests).toEqual([]);
 });
+
+// A verified mirror uses the same bytes but a different, explicitly approved origin.
+for (const edition of ['ja', 'en']) {
+  test('Mirrored image enlarges in place (' + edition + ')', async ({page}) => {
+    const path = '/assets/images/events/cologne-christmas-market-3d-winter-20261205.webp';
+    const mirror = 'https://jconnect-media-germany.pages.dev' + path;
+    const route = '/germany/' + edition + '/events/cologne-christmas-markets-2026-guide/';
+    await page.addInitScript(() => localStorage.setItem('jconnect_cookie_consent', 'denied'));
+    await page.route(mirror, async request => {
+      const file = await page.request.get(path);
+      expect(file.ok()).toBe(true);
+      await request.fulfill({response:file, contentType:'image/webp'});
+    });
+    await page.route('**' + route, async request => {
+      const response = await request.fetch();
+      const html = (await response.text()).replaceAll('"' + path + '"', '"' + mirror + '"');
+      await request.fulfill({response,body:html});
+    });
+    await page.goto(route);
+    const link = page.locator('a.article-inline-image-zoom[href="' + mirror + '"]');
+    await expect(link).toHaveAttribute('aria-haspopup','dialog');
+    await link.scrollIntoViewIfNeeded();
+    await link.click();
+    const modal = page.locator('#jc-article-image-dialog');
+    const image = modal.locator('img');
+    await expect(modal).toBeVisible();
+    await expect(image).toHaveAttribute('src',mirror);
+    await expect.poll(() => image.evaluate(node => node.naturalWidth)).toBe(1440);
+    await modal.locator('.jc-article-lightbox-close').click();
+    await expect(modal).not.toBeVisible();
+  });
+}

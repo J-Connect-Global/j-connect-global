@@ -51,6 +51,7 @@ const steps = [
   ["Site identity", "scripts/validate-site-identity.mjs"],
   ["Production parity markers", "scripts/validate-production-parity.mjs"],
   ["Pages size reporting", "scripts/test-pages-size.mjs"],
+  ["Static Pages media and audio integrity gates", "scripts/test-pages-media.mjs"],
   ["Build Pages artifact", "scripts/build-pages-artifact.mjs", "--site-dir", "_site"],
   ["Article length boundaries", "scripts/test-article-length.mjs"],
   ["Bilingual article minimum", "scripts/validate-article-length.mjs"],

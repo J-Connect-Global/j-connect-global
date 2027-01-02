@@ -6,7 +6,8 @@ import { fileURLToPath } from 'node:url';
 
 // Use a conservative decimal comparison. GitHub does not report remaining space here.
 export const referenceBytes = 1_000_000_000;
-export const nearLimit = bytes => bytes >= referenceBytes * 0.95;
+export const nearLimit = bytes => bytes >= referenceBytes * 0.90;
+export const exceedsLimit = bytes => bytes > referenceBytes;
 export async function measurePages(dir) {
   const totals = { files: 0, bytes: 0, images: 0, audio: 0, video: 0, other: 0 };
   const pending = [dir];
@@ -55,10 +56,14 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const totals = await measurePages(process.argv[2]);
   const summary = formatPagesSize(totals);
   console.log(summary);
-  // Like the migration rehearsal, warn at 95%. This is advisory only.
+  // Warn at 90%; production must not upload more than 1 decimal GB.
   if (nearLimit(totals.bytes)) {
     console.log('::warning title=Pages size::Staged site uses ' + totals.bytes +
       ' bytes. Check capacity before adding media.');
   }
   if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, summary);
+  if (process.argv.includes('--enforce') && exceedsLimit(totals.bytes)) {
+    console.error('::error title=Pages capacity::Publication blocked: ' + totals.bytes + ' bytes exceeds ' + referenceBytes);
+    process.exitCode = 1;
+  }
 }

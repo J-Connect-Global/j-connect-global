@@ -15,7 +15,9 @@
       if (!raw) return null;
       try {
         const url = new URL(raw, location.href);
-        return url.origin === location.origin && /^\/assets\/(?:img|images)\/.+\.(?:svg|webp|png|jpe?g|avif|gif)$/i.test(url.pathname) ? url : null;
+        const local = url.origin === location.origin && /^\/assets\/(?:img|images)\/.+\.(?:svg|webp|png|jpe?g|avif|gif)$/i.test(url.pathname);
+        const mirror = url.origin === 'https://jconnect-media-germany.pages.dev' && /^\/assets\/images\/(?:events|living)\/.+\.webp$/i.test(url.pathname);
+        return local || mirror ? url : null;
       } catch { return null; }
     }
     const links = [...document.querySelectorAll('a.article-inline-image-zoom[href]')].filter(a => sourceOf(a) && a.querySelector('img'));
